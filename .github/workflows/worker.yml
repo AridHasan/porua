@@ -2,7 +2,7 @@ name: Set up Worker
 # Puts the tutor and student login on your free Cloudflare account. Run it once; it also runs when the Worker code changes.
 on:
   workflow_dispatch:
-  push: { branches: [main], paths: ["worker/**"] }
+  push: { branches: [main], paths: ["worker/**", "js/tongue.js"] }
 permissions: { contents: write }
 concurrency: { group: data }
 jobs:

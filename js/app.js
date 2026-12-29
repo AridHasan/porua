@@ -143,7 +143,7 @@ const screens = {
   },
   async learn(src, no) {
     const { b, c } = await lookup(src, no), old = b?.old; if (!b || !c) return go('#/study'); const p = await getPack(src, c.file), { learn } = await import('./learn.js'); if (!location.hash.includes('/learn/')) return;
-    document.body.classList.add('reading'); const end = learn(main, p, { title: p.title, child: child(), exit: () => go(`#/l/${src}/${no}`), openPage: n => go(`#/b/${src}/${n}`) }); stop = () => { end(); document.body.classList.remove('reading'); };
+    document.body.classList.add('reading'); const end = learn(main, p, { title: p.title, book: b, child: child(), exit: () => go(`#/l/${src}/${no}`), openPage: n => go(`#/b/${src}/${n}`) }); stop = () => { end(); document.body.classList.remove('reading'); };
   },
   async l(src, no, act) {
     const { b, c } = await lookup(src, no), old = b?.old; if (!b || !c) return go('#/study'); const p = await getPack(src, c.file), base = `#/l/${src}/${no}`, openPage = n => go(`#/b/${src}/${n}`), back = () => go(base);

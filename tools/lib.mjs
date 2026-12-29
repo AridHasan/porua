@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+import fs from 'node:fs'; import { langOf } from '../js/tongue.js';
 export const ROOT = new URL(process.env.DATA_DIR ? `file://${process.env.DATA_DIR}/` : '../data/', import.meta.url);
 export const read = (p, d) => { try { return JSON.parse(fs.readFileSync(new URL(p, ROOT), 'utf8')); } catch (e) { if (d !== undefined) return d; throw e; } };
 export const write = (p, o) => { const u = new URL(p, ROOT); fs.mkdirSync(new URL('./', u), { recursive: true }); fs.writeFileSync(u, JSON.stringify(o, null, 1)); };
@@ -18,8 +18,8 @@ export function chosenBooks(set, { cls = 0, stream = '', ids = [] } = {}) {
 export function allBooks({ earlier } = {}) {
   const out = new Map(), shelves = [...read('catalog.json').shelves, ...read('extra.json', { shelves: [] }).shelves];
   for (const s of shelves) for (const b of s.books) for (const [k, stream] of [['bn', s.stream === 'general' ? 'bn' : s.stream], ['en', 'en']]) {
-    const v = b[k]; if (v && !out.has(v.id)) out.set(v.id, { id: v.id, title: v.t, alt: v.alt, url: v.url, cls: s.classes[0], classes: s.classes, stream, year: s.year || 0, n: b.n, lang: stream === 'en' || /^English/.test(v.t) ? 'en' : 'bn' });
-    if (earlier && v?.prev && !out.has(v.prev)) out.set(v.prev, { id: v.prev, title: v.t, cls: s.classes[0], classes: s.classes, stream, year: v.prevY || s.year - 1, n: b.n, lang: stream === 'en' || /^English/.test(v.t) ? 'en' : 'bn' });
+    const v = b[k]; if (v && !out.has(v.id)) out.set(v.id, { id: v.id, title: v.t, alt: v.alt, url: v.url, cls: s.classes[0], classes: s.classes, stream, year: s.year || 0, n: b.n, lang: langOf(v.t, stream) });
+    if (earlier && v?.prev && !out.has(v.prev)) out.set(v.prev, { id: v.prev, title: v.t, cls: s.classes[0], classes: s.classes, stream, year: v.prevY || s.year - 1, n: b.n, lang: langOf(v.t, stream) });
   }
   return [...out.values()].sort((a, b) => b.year - a.year || a.n - b.n || a.cls - b.cls);
 }

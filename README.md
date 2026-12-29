@@ -80,7 +80,17 @@ The update has all the code and the hidden `.github` folder, but none of your le
 
 Do not drag a new version over the folder in Finder: a Mac replaces whole folders, which would remove your lessons from the copy. If Git asks you to log in, choose the browser. Never send `.env` files or keys.
 
+## Which language is used
+
+One rule, in `js/tongue.js`, for lessons, page quizzes and the tutor: English for English-version books and for English as a subject, Bangla for everything else. The language of the app's buttons does not matter. A question asked in English about a Bangla book is still answered in Bangla. In an English course, a student may ask in Bangla and gets a Bangla explanation with the English examples kept. If the model answers in the wrong language, the Worker has it rewritten before the student sees it. Lessons written earlier in the wrong language are written again, up to 12 in each run.
+
+The tutor is in the book reader and inside every lesson, where it knows which step the student is on. After a wrong answer the student can ask for a hint or the reason.
+
 ## The admin panel
+
+**Live view, at the top of Today.** It refreshes every 15 seconds: each book and chapter being written, its pages and step, how long it has taken, how much is left and when it should finish, what is next in line, and every prompt sent to the AI with the reply. The robot reports every 30 seconds on the branches `live-lessons` and `live-tests`. In a public repository anyone who looks there can read those prompts. They hold book text and instructions, never keys or anything about students.
+
+**Test the tutor** sends four real questions through your Worker and shows each answer, how long it took, and the real error if something is wrong. **Your own instruction to the AI**, under Lesson plan, is added to every new lesson.
 
 - **Today:** how many books got a chapter, what is running, and buttons to make lessons, make tests or look for new books right now.
 - **Lesson plan:** which school year, classes and versions get lessons, chapters per book per day, AI models, pause.

@@ -7,7 +7,8 @@ import { show3d } from './scene3d.js';
 import { scenesOf } from './learn.js';
 import { sound } from './sound.js';
 import { config } from './config.js';
-import { tutor, tutorOn } from './tutor.js';
+import { tutor, tutorOn, tutorTitle } from './tutor.js';
+import { langOf } from './tongue.js';
 import { icon } from './icons.js';
 
 const driveView = id => `https://drive.google.com/file/d/${id}/view`;
@@ -30,7 +31,7 @@ export async function reader(root, book, { page: startPage, openLesson }) {
     <footer id="rd-foot"></footer>
     <aside class="sheet" id="rd-sheet" hidden><div class="sheethead"><h2></h2><button class="ib" id="rd-x" aria-label="${L('বন্ধ করো', 'Close')}">${icon('x')}</button></div><div class="sheetbody"></div></aside></div>`;
   const paper = $('#rd-paper'), sheet = $('#rd-sheet');
-  const canAsk = tutorOn() || config.preview;
+  const canAsk = tutorOn() || config.preview, lang = langOf(book.t, book.stream);
   const open = (title, fill) => { hush(); $('h2', sheet).textContent = title; sheetStop?.(); sheetStop = null; const b = $('.sheetbody', sheet); b.innerHTML = ''; sheet.hidden = false; fill(b); $('.reader').classList.add('split'); };
   const close = () => { sheetStop?.(); sheetStop = null; sheet.hidden = true; $('.reader').classList.remove('split'); };
   $('#rd-x').onclick = close;
@@ -93,7 +94,7 @@ export async function reader(root, book, { page: startPage, openLesson }) {
   }
   async function makeQuiz(b) {
     const img = shot(); if (!tutorOn()) return b.innerHTML = `<p>${L('এটি চালু হবে সাইটে Worker বসানোর পর।', 'This starts working once the site’s Worker is set up.')}</p>`; const at = page; b.innerHTML = `<p>${L('পাতাটা পড়ে প্রশ্ন বানাচ্ছি', 'Reading the page and writing questions')}</p>`;
-    try { const r = await fetch(config.workerUrl.replace(/\/$/, '') + '/make', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ image: img, cls: book.cls, lang: state.lang }) }), j = await r.json(); if (r.status === 429) return b.innerHTML = `<p>${L('আজকের ভাগ শেষ। কাল আবার এসো।', 'Today’s share is used up. Come back tomorrow.')}</p>`; if (!r.ok || !j.quiz.length) throw 0;
+    try { const r = await fetch(config.workerUrl.replace(/\/$/, '') + '/make', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ image: img, cls: book.cls, lang }) }), j = await r.json(); if (r.status === 429) return b.innerHTML = `<p>${L('আজকের ভাগ শেষ। কাল আবার এসো।', 'Today’s share is used up. Come back tomorrow.')}</p>`; if (!r.ok || !j.quiz.length) throw 0;
       const qs = j.quiz.map((q, i) => ({ ...q, lv: 2, id: `${book.id}:p${at}:${Date.now().toString(36)}${i}`, key: `${book.id}:p${at}`, bookId: book.id })); b.innerHTML = `<div class="lab"></div><p class="dim">${L('AI-এর বানানো প্রশ্ন। সন্দেহ হলে পাতার সঙ্গে মিলিয়ে নাও।', 'Written by AI just now. If something looks wrong, trust the page.')}</p>`; G.quiz($('.lab', b), qs, { key: `${book.id}:p${at}`, done: close });
     } catch { b.innerHTML = `<p>${L('এই পাতা থেকে প্রশ্ন বানানো গেল না। লেখা আছে এমন পাতায় চেষ্টা করো।', 'No questions could be made from this page. Try a page with more text.')}</p>`; }
   }
@@ -196,7 +197,7 @@ export async function reader(root, book, { page: startPage, openLesson }) {
   async function ask(image) {
     const c = chapterAt(page); let notes = '';
     if (c) try { const p = await getPack(c.src, c.file); notes = p.summary.map(s => `${s.h}: ${s.t}`).join('\n').slice(0, 3000); } catch {}
-    open(L('টিউটরকে জিজ্ঞেস করো', 'Ask the tutor'), b => tutor(b, { book: book.t, page, notes, image, pageImage: () => shot() }));
+    open(tutorTitle(lang), b => sheetStop = tutor(b, { lang, cls: book.cls, book: book.t, page, notes, image, pageImage: () => shot() }));
   }
 
   // ---- fallback: Google's own viewer ----

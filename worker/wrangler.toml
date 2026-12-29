@@ -36,7 +36,7 @@ MODEL = "@cf/google/gemma-4-26b-a4b-it"
 [[ratelimits]]
 name = "LIMIT"
 namespace_id = "1001"
-simple = { limit = 8, period = 60 }
+simple = { limit = 20, period = 60 }
 [[ratelimits]]
 name = "LOGIN"
 namespace_id = "1002"

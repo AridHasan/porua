@@ -8,16 +8,17 @@ import { icon } from './icons.js';
 import { config } from './config.js';
 
 /** One question. Calls after(ok) when the student moves on. */
-export function question(el, it, { after, openPage, last, head = '', retry } = {}) {
+export function question(el, it, { after, openPage, last, head = '', retry, ask } = {}) {
   const order = shuffle(it.o.map((_, k) => k)); let first = true;
   el.innerHTML = `${head}<div class="qrow"><p class="q">${esc(it.q)}</p><button class="ib" data-say aria-label="${L('প্রশ্নটা শোনাও', 'Read the question aloud')}">${icon('sound')}</button></div><div class="opts">${order.map(k => `<button data-k="${k}">${esc(it.o[k])}</button>`).join('')}</div><div class="after" aria-live="polite"></div>`;
   $('[data-say]', el).onclick = async () => { if (!await readAloud([it.q, ...order.map(k => it.o[k] + '।')], { lang: /[\u0980-\u09ff]/.test(it.q) ? 'bn' : state.lang })) import('./core.js').then(c => c.toast(noVoice(L))); };
   $$('[data-k]', el).forEach(b => b.onclick = () => {
     const ok = +b.dataset.k === it.a; sound(ok ? 'yes' : 'no'); if (first) answered(it, ok); const was = first; first = false; if (was) el.dataset.ok = ok ? 1 : 0;
-    if (!ok && retry) { b.disabled = true; b.classList.add('wrong'); $('.after', el).innerHTML = `<p>${L('এটা নয়। আরেকবার ভাবো।', 'Not that one. Think again.')}</p>`; return; }
+    if (!ok && retry) { b.disabled = true; b.classList.add('wrong'); $('.after', el).innerHTML = `<p>${L('এটা নয়। আরেকবার ভাবো।', 'Not that one. Think again.')}</p>${ask ? `<button class="link" data-ask>${L('টিউটরের কাছে ইঙ্গিত নাও', 'Ask the tutor for a hint')}</button>` : ''}`; if (ask) $('[data-ask]', el).onclick = () => ask('hint', it, it.o[+b.dataset.k]); return; }
     $$('[data-k]', el).forEach(x => { x.disabled = true; if (+x.dataset.k === it.a) x.classList.add('right'); else if (x === b) x.classList.add('wrong'); });
     $('.after', el).innerHTML = `<p><b>${ok ? L('ঠিক।', 'Correct.') : L('এবার হলো না।', 'Not this time.')}</b> ${esc(it.why)}</p>${!ok && !it.id.startsWith('gen:') ? `<p class="dim">${L('প্রশ্নটা তোমার কার্ডে রাখা হলো।', 'This question is now in your cards.')}</p>` : ''}
       <div class="row between">${it.p && openPage ? `<button class="btn quiet" data-p>${L('বইয়ে দেখো', 'See it in the book')}</button>` : '<span></span>'}<button class="btn" data-go>${last ? L('ফল দেখো', 'See result') : L('এগিয়ে যাও', 'Continue')}</button></div>${config.workerUrl && !it.id.startsWith('gen:') && !it.id.startsWith('my-') ? `<button class="link flagq" data-bad>${L('প্রশ্নে ভুল আছে?', 'Is this question wrong?')}</button>` : ''}`;
+    if (!ok && ask) { $('.after', el).insertAdjacentHTML('beforeend', `<button class="link" data-ask>${L('কেন ভুল হলো? টিউটরকে জিজ্ঞেস করো', 'Why was it wrong? Ask the tutor')}</button>`); $('[data-ask]', el).onclick = () => ask('why', it, it.o[+b.dataset.k]); }
     if ($('[data-bad]', el)) $('[data-bad]', el).onclick = e => { e.currentTarget.outerHTML = `<p class="dim">${L('ধন্যবাদ। আমরা দেখব।', 'Thank you. We will look at it.')}</p>`; fetch(config.workerUrl.replace(/\/$/, '') + '/report', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ k: it.id, q: `${it.q} [${it.o[it.a]}]`, why: 'wrong' }) }).catch(() => {}); };
     if ($('[data-p]', el)) $('[data-p]', el).onclick = () => openPage(it.p);
     $('[data-go]', el).onclick = () => after(el.dataset.ok === '1'); $('[data-go]', el).focus({ preventScroll: true });
