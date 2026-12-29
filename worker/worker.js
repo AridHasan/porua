@@ -1,7 +1,7 @@
 // Porua Worker: (1) passes NCTB PDFs to the reader, (2) runs the live tutor on an open model,
-// (3) keeps an online copy of each student's progress, (4) checks guardians' email codes, (5) serves the admin panel.
+// (3) keeps an online copy of each student's progress, (4) checks PINs and guardians' email codes, (5) serves the admin panel.
 // There is no API key in here. Keys live in your GitHub secrets and are passed to Cloudflare when this is set up.
-import { Gate } from './gate.js'; import { send, codeMail, askMail, page, canMail, capOf } from './mail.js'; import { admin } from './admin.js';
+import { Gate, tidyPin } from './gate.js'; import { send, codeMail, askMail, page, canMail, capOf } from './mail.js'; import { admin } from './admin.js';
 export { Gate };
 const RULES = (cls, lang) => `You are a patient study helper for a Class ${cls} student in Bangladesh who is reading an NCTB textbook.
 Reply in ${lang === 'en' ? 'simple English' : 'simple, natural Bangla (Bengali script)'}. Use words a Class ${cls} student knows. Keep it under 120 words. Plain text only: no Markdown, no LaTeX.
@@ -73,6 +73,7 @@ export default {
     try {
       const m = url.pathname.match(/^\/pdf\/([\w-]{20,60})$/);
       if (m && (req.method === 'GET' || req.method === 'HEAD')) return await pdf(m[1], req, env, cors, json);
+      if (url.pathname === '/health') return json({ ok: 1, mail: ready(env), admin: !!env.ADMIN_EMAILS, github: !!env.ADMIN_GH_TOKEN }); // only yes or no, for the setup list at #/status
       if (url.pathname === '/ask' && req.method === 'POST') return await ask(req, env, json);
       if (url.pathname === '/make' && req.method === 'POST') return await make(req, env, json);
       const a = url.pathname.match(/^\/(account|mail|admin)\/([a-z]+)$/);
@@ -85,12 +86,12 @@ export default {
 
 const sha = async t => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, '0')).join('');
 const gate = async (env, o) => (await env.GATE.get(env.GATE.idFromName('gate')).fetch('https://gate/', { method: 'POST', body: JSON.stringify(o) })).json(), ipOf = req => req.headers.get('CF-Connecting-IP') || 'x', rules = env => env.SETTINGS_URL ? fetch(env.SETTINGS_URL, { cf: { cacheTtl: 300, cacheEverything: true } }).then(r => r.ok ? r.json() : {}).catch(() => ({})) : {};
-const ready = env => !!(env.GATE && canMail(env)), fail = (json, o) => json({ code: o.code }, { many: 429, full: 429, robot: 403, mail: 400, family: 403, guardian: 403 }[o.code] || 401);
+const ready = env => !!(env.GATE && canMail(env)), fail = (json, o) => json({ code: o.code }, { many: 429, full: 429, locked: 429, weak: 400, pinoff: 403, robot: 403, mail: 400, family: 403, guardian: 403 }[o.code] || 401);
 async function mail(op, req, env, json) {
-  if (!ready(env)) return json({ code: 'mailoff' }, 503); if (env.LOGIN) { const { success } = await env.LOGIN.limit({ key: ipOf(req) }); if (!success) return json({ code: 'locked' }, 429); }
-  const b = await req.json().catch(() => ({})), why = b.why === 'admin' ? 'admin' : 'in'; if (op === 'hello') return json(await gate(env, { op: 'hello' }));
-  if (op === 'start') { const r = await gate(env, { op: 'start', email: b.email, why, c: b.c, n: b.n, ip: (await sha('ip:' + ipOf(req))).slice(0, 24), cap: capOf(env), admins: (env.ADMIN_EMAILS || '').split(',') }); if (r.quiet) return json({ ok: 1 }); if (!/^\d{6}$/.test(r.code || '')) return fail(json, r); try { await send(env, String(b.email).trim(), ...codeMail(why, r.code, r.known)); } catch { return json({ code: 'post' }, 502); } return json({ ok: 1 }); }
-  if (op === 'check') { const r = await gate(env, { op: 'check', email: b.email, code: b.code, why }); if (!r.pass) return fail(json, r); for (const x of r.ids || []) { const p = await (await env.STUDENT.get(env.STUDENT.idFromName(x.id)).fetch('https://student/', { method: 'POST', body: '{"op":"card"}' })).json(); x.name = p.name || ''; x.ava = p.ava | 0; } return json(r); } return json({ code: 'op' }, 400);
+  if (!(op === 'pin' ? env.GATE : ready(env))) return json({ code: 'mailoff' }, 503); if (env.LOGIN) { const { success } = await env.LOGIN.limit({ key: ipOf(req) }); if (!success) return json({ code: 'locked' }, 429); }
+  const b = await req.json().catch(() => ({})), why = b.why === 'admin' ? 'admin' : 'in', want = b.want === 'pin' ? 'pin' : 'new'; if (op === 'hello') return json(await gate(env, { op: 'hello' }));
+  if (op === 'start') { const r = await gate(env, { op: 'start', email: b.email, why, want: why === 'in' ? want : '', c: b.c, n: b.n, ip: (await sha('ip:' + ipOf(req))).slice(0, 24), cap: capOf(env), admins: (env.ADMIN_EMAILS || '').split(',') }); if (r.quiet) return json({ ok: 1 }); if (!/^\d{6}$/.test(r.code || '')) return fail(json, r); try { await send(env, String(b.email).trim(), ...codeMail(why === 'in' ? want : why, r.code)); } catch { return json({ code: 'post' }, 502); } return json({ ok: 1 }); }
+  if (op === 'check' || op === 'pin') { const r = await gate(env, op === 'pin' ? { op: 'pin', email: b.email, pin: b.pin } : { op: 'check', email: b.email, code: b.code, why }); if (!r.pass) return fail(json, r); for (const x of r.ids || []) { const p = await (await env.STUDENT.get(env.STUDENT.idFromName(x.id)).fetch('https://student/', { method: 'POST', body: '{"op":"card"}' })).json(); x.name = p.name || ''; x.ava = p.ava | 0; } return json(r); } return json({ code: 'op' }, 400);
 }
 /** Sign-up details. Phone is the guardian's, in Bangladesh's format. What is required is set in the admin panel. */
 export function details(p, ask = {}) {
@@ -111,19 +112,20 @@ async function report(req, env, json) {
   const b = await req.json().catch(() => ({})); if (typeof b.k !== 'string' || !/^[\w-]{3,60}:\d{1,3}:[\w-]{1,20}$/.test(b.k)) return json({ code: 'bad' }, 400); return json(await gate(env, { op: 'report', k: b.k, q: String(b.q || '').slice(0, 300), why: ['wrong', 'unclear', 'offtopic'].includes(b.why) ? b.why : 'wrong' }));
 }
 async function account(op, req, env, json) {
-  if (!env.STUDENT) return json({ code: 'off' }, 503); if (!['new', 'enter', 'get', 'put', 'out', 'others', 'delete', 'board', 'info', 'ask'].includes(op)) return json({ code: 'not_found' }, 404);
-  if (env.LOGIN && ['new', 'enter', 'ask'].includes(op)) { const { success } = await env.LOGIN.limit({ key: ipOf(req) }); if (!success) return json({ code: 'locked' }, 429); }
+  if (!env.STUDENT) return json({ code: 'off' }, 503); if (!['new', 'enter', 'get', 'put', 'out', 'others', 'delete', 'board', 'info', 'pin', 'ask'].includes(op)) return json({ code: 'not_found' }, 404);
+  if (env.LOGIN && ['new', 'enter', 'pin', 'ask'].includes(op)) { const { success } = await env.LOGIN.limit({ key: ipOf(req) }); if (!success) return json({ code: 'locked' }, 429); }
   const raw = await req.text(); if (raw.length > 1_800_000) return json({ code: 'big' }, 413);
   let b; try { b = JSON.parse(raw); } catch { return json({ code: 'bad' }, 400); }
   const hex = k => typeof k === 'string' && /^[0-9a-f]{64}$/.test(k); if (!/^[2-9A-HJ-NP-Z]{8}$/.test(b.id || '') || !hex(b.key) || (['new', 'put'].includes(op) && (typeof b.data !== 'object' || !b.data?.days))) return json({ code: 'bad' }, 400);
   let family, info; if (op === 'new') { // nobody gets in without a guardian's email code, their agreement and complete details
-    if (!ready(env)) return json({ code: 'mailoff' }, 503); if (b.agree !== true) return json({ code: 'agree' }, 400); info = details(b.info, (await rules(env)).ask); if (info.code) return json(info, 400); family = await gate(env, { op: 'join', pass: b.pass }); if (!family.h) return fail(json, family); }
-  if (op === 'enter') { const m = await gate(env, { op: 'mine', pass: b.pass, id: b.id }); if (!m.ok) return fail(json, m); await inside(env, b.id, { op: 'enter', key: await sha(b.id + b.key) }); return json({ ok: 1 }); }
+    if (!ready(env)) return json({ code: 'mailoff' }, 503); if (b.agree !== true) return json({ code: 'agree' }, 400); if (!tidyPin(b.pin)) return json({ code: 'weak' }, 400); info = details(b.info, (await rules(env)).ask); if (info.code) return json(info, 400); family = await gate(env, { op: 'join', pass: b.pass }); if (!family.h) return fail(json, family); }
+  if (op === 'enter') { const m = await gate(env, { op: 'mine', pass: b.pass, id: b.id }); if (!m.ok) return fail(json, m); if (b.pin !== undefined) { const s = await gate(env, { op: 'setpin', id: b.id, pass: b.pass, pin: b.pin }); if (!s.ok) return fail(json, s); } await inside(env, b.id, { op: 'enter', key: await sha(b.id + b.key) }); return json({ ok: 1 }); }
   // What is stored is a hash of the key, so a leaked record does not let anyone log in.
-  const own = { info: 'who', ask: 'who' }[op] || op, r = await env.STUDENT.get(env.STUDENT.idFromName(b.id)).fetch('https://student/', { method: 'POST', body: JSON.stringify({ op: own, key: await sha(b.id + b.key), data: b.data, nick: b.nick, hide: b.hide, dist: info?.dist }) }), j = await r.json(); if (!r.ok) return json(j, r.status);
+  const own = { info: 'who', ask: 'who', pin: 'who' }[op] || op, r = await env.STUDENT.get(env.STUDENT.idFromName(b.id)).fetch('https://student/', { method: 'POST', body: JSON.stringify({ op: own, key: await sha(b.id + b.key), data: b.data, nick: b.nick, hide: b.hide, dist: info?.dist }) }), j = await r.json(); if (!r.ok) return json(j, r.status);
+  if (op === 'pin') { if (!env.GATE) return json({ code: 'off' }, 503); const s = await gate(env, { op: 'setpin', id: b.id, old: b.old, pass: b.pass, pin: b.pin }); return s.ok ? json(s) : fail(json, s); }
   if (op === 'info') { let p; if (b.info) { p = details(b.info, (await rules(env)).ask); if (p.code) return json(p, 400); await inside(env, b.id, { op: 'dist', dist: p.dist }); } return json(env.GATE ? await gate(env, { op: 'info', id: b.id, p }) : {}); }
   if (op === 'ask') { if (!ready(env)) return json({ code: 'mailoff' }, 503); const g = await gate(env, { op: 'guardian', id: b.id, email: b.email }); if (!g.ok) return fail(json, g); const m = await gate(env, { op: 'room', id: b.id, cap: capOf(env) }); if (!m.ok) return fail(json, m); const { pass } = await gate(env, { op: 'pass', o: { why: 'parent', id: b.id }, ms: 30 * 864e5 }); try { await send(env, String(b.email).trim(), ...askMail(`${new URL(req.url).origin}/parent?t=${encodeURIComponent(pass)}`)); } catch { return json({ code: 'post' }, 502); } return json({ ok: 1 }); }
-  if (op === 'new') await gate(env, { op: 'enter', id: b.id, h: family.h, p: { ...info, cls: j.sc?.cls || 0, ver: String(b.data.me?.stream || '').slice(0, 12) } }); if (op === 'delete' && env.GATE) await gate(env, { op: 'leave', id: b.id }); if (j.fresh && env.GATE) await gate(env, { op: 'seen', id: b.id, cls: j.sc?.cls || 0, ver: j.ver, pts: j.sc?.yp || 0 });
+  if (op === 'new') await gate(env, { op: 'enter', id: b.id, pin: b.pin, h: family.h, p: { ...info, cls: j.sc?.cls || 0, ver: String(b.data.me?.stream || '').slice(0, 12) } }); if (op === 'delete' && env.GATE) await gate(env, { op: 'leave', id: b.id }); if (j.fresh && env.GATE) await gate(env, { op: 'seen', id: b.id, cls: j.sc?.cls || 0, ver: j.ver, pts: j.sc?.yp || 0 });
   if (!env.BOARD) return json(j);
   // The ranking is chosen by the class on record here. Whatever class a phone asks for is ignored.
   const { sc, was, fresh, ver, ...rest } = j; if (was && (op === 'delete' || (sc && was !== sc.cls))) await rank(env, b.id, was, { op: 'drop' }); if (!sc?.cls) return json(rest);

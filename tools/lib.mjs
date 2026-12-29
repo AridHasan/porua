@@ -27,5 +27,5 @@ const isPdf = b => b.length > 1000 && String.fromCharCode(...b.slice(0, 1024)).i
 export async function getPdf(b, copies = {}) {
   const drive = process.env.DRIVE_BASE || 'https://drive.usercontent.google.com/download', c = copies[b.id], repo = process.env.GITHUB_REPOSITORY, from = [c?.r && repo && `https://github.com/${repo}/releases/download/${c.r}/${b.id}.pdf`, b.url, /^1[\w-]{32}$/.test(b.id) && `${drive}?id=${b.id}&export=download&confirm=t`, b.alt && b.alt.replace(/\/+$/, '') + '/download'].filter(Boolean); let why = 'no address';
   for (const u of from) try { const r = await fetch(u, { signal: AbortSignal.timeout(300000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Porua/1.0)' } }), d = new Uint8Array(await r.arrayBuffer()); if (r.ok && isPdf(d)) return d; why = `${new URL(u).host} did not return a PDF`; } catch (e) { why = `${new URL(u).host}: ${e.message}`; }
-  throw new Error(why);
+  throw Object.assign(new Error(why), { k: 'pdf' });
 }

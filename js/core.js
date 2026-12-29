@@ -1,5 +1,5 @@
 // Language, storage and small helpers shared by every screen.
-const fresh = () => ({ me: null, lang: 'bn', sound: true, books: {}, days: {}, cards: {}, gone: {}, quiz: {}, learn: {}, q: {}, lv: {}, mocks: [], draft: null, wseen: {}, large: false, my: {}, made: {}, last: null, best: {}, zone: {}, daily: {}, found: {}, course: {}, ok: 0, ava: 0, nick: null, auto: null, t: 0 });
+const fresh = () => ({ me: null, lang: 'bn', sound: true, books: {}, days: {}, cards: {}, gone: {}, quiz: {}, learn: {}, q: {}, lv: {}, mocks: [], draft: null, wseen: {}, large: false, my: {}, made: {}, last: null, best: {}, zone: {}, daily: {}, found: {}, course: {}, want: {}, ok: 0, ava: 0, nick: null, auto: null, t: 0 });
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }, del: k => { try { localStorage.removeItem(k); } catch {} } };
 
 // ---- Students on this phone. Each has a separate record. ----
@@ -105,10 +105,11 @@ const cache = {};
 export const getJSON = url => cache[url] ||= fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete cache[url]; throw e; });
 export const catalog = () => Promise.all([getJSON('data/catalog.json'), getJSON('data/extra.json').catch(() => ({ shelves: [] }))]).then(([c, x]) => ({ ...c, shelves: [...c.shelves, ...x.shelves] }));
 export const siteBooks = () => getJSON('data/books.json').catch(() => ({}));
-export const packIndex = () => getJSON('data/packs/index.json').catch(() => ({}));
+/** The list of lessons is looked up again every ten minutes, so new ones appear without closing the app. */
+let idxAt = 0; export const packIndex = () => { if (Date.now() - idxAt > 6e5) { idxAt = Date.now(); const old = cache['data/packs/index.json']; delete cache['data/packs/index.json']; if (old) getJSON('data/packs/index.json').catch(() => cache['data/packs/index.json'] = old); } return getJSON('data/packs/index.json').catch(() => ({})); };
 export const testCounts = () => getJSON('data/packs/tests.json').catch(() => ({}));
 /** What the owner set in the admin panel. */
-export const site = { top: 10, login: true, approval: false, ask: {}, courses: {}, hide: [], hideQ: [], checked: [], notice: {} };
+export const site = { top: 10, login: true, approval: false, progress: true, ask: {}, courses: {}, hide: [], hideQ: [], checked: [], notice: {} };
 export const loadSite = () => fetch('data/settings.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(s => Object.assign(site, s)).catch(() => site);
 const madePacks = {}; export const holdPack = p => { madePacks[p.book + ':' + p.no] = p; };
 export const getPack = (book, file) => file.startsWith('made:') ? Promise.resolve(madePacks[file.slice(5)]) : getJSON(`data/packs/${book}/${file}`).then(p => site.checked.includes(`${book}:${p.no}`) ? { ...p, reviewed: true } : p);

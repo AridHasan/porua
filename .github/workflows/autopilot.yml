@@ -15,7 +15,32 @@ permissions: { contents: write, issues: write, actions: write }
 concurrency: { group: "robot-${{ github.event_name == 'workflow_dispatch' && github.run_id || 'daily' }}" }   # a run you start yourself never waits for the daily one
 env: { GH_TOKEN: "${{ github.token }}", LIVE: "1", ONLY: "${{ inputs.only || 'everything' }}" }
 jobs:
-  books:
+  find:
+    name: Find new books
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: env.ONLY == 'everything' || env.ONLY == 'books'
+        name: Install tools
+        run: npm install --prefix tools --no-audit --no-fund
+      - id: books
+        if: env.ONLY == 'everything' || env.ONLY == 'books'
+        name: Look for new books on nctb.gov.bd
+        continue-on-error: true
+        run: node tools/build-catalog.mjs
+      - name: Save the book list
+        run: sh tools/save.sh "Update book list" data/catalog.json
+      - if: steps.books.outcome == 'failure'
+        name: Tell the owner NCTB could not be read
+        run: sh tools/alert.sh "looking for new books"
+  copy:
+    name: Copy books
+    needs: find
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -24,24 +49,21 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - if: env.ONLY == 'everything' || env.ONLY == 'books'
+        name: Install tools
         run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript
-      - id: books
-        if: env.ONLY == 'everything' || env.ONLY == 'books'
-        name: Look for new books on nctb.gov.bd
-        continue-on-error: true
-        run: node tools/build-catalog.mjs
-      - run: sh tools/save.sh "Update book list" data/catalog.json
       - id: copy
         if: env.ONLY == 'everything' || env.ONLY == 'books'
         name: Copy books
         continue-on-error: true
         run: node tools/mirror-books.mjs
-      - run: sh tools/save.sh "Copy books" data/books.json
-      - name: Tell the owner if something broke
-        if: steps.books.outcome == 'failure' || steps.copy.outcome == 'failure'
-        run: sh tools/alert.sh "books ${{ steps.books.outcome }}, copies ${{ steps.copy.outcome }}"
-  lessons:
-    needs: books
+      - name: Save the copies
+        run: sh tools/save.sh "Copy books" data/books.json
+      - if: steps.copy.outcome == 'failure'
+        name: Tell the owner copying failed
+        run: sh tools/alert.sh "copying books"
+  lessons:   # starts as soon as the book list is ready, without waiting for the copies
+    name: Write lessons
+    needs: find
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -51,6 +73,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - if: env.ONLY == 'everything' || env.ONLY == 'lessons'
+        name: Install tools
         run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'lessons'
@@ -58,11 +81,14 @@ jobs:
         continue-on-error: true
         run: node tools/make-lessons.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
-      - run: sh tools/save.sh "Add lessons" data/packs data/status.json && gh workflow run deploy.yml
+      - name: Save lessons
+        run: sh tools/save.sh "Add lessons" data/packs data/status.json && gh workflow run deploy.yml
       - if: steps.go.outcome == 'failure'
+        name: Tell the owner lessons stopped
         run: sh tools/alert.sh "lessons"
   tests:
-    needs: books
+    name: Write tests
+    needs: find
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -72,6 +98,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - if: env.ONLY == 'everything' || env.ONLY == 'tests'
+        name: Install tools
         run: npm install --prefix tools --no-audit --no-fund
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'tests'
@@ -79,6 +106,8 @@ jobs:
         continue-on-error: true
         run: node tools/make-tests.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
-      - run: sh tools/save.sh "Add tests" data/packs data/tests-status.json && gh workflow run deploy.yml
+      - name: Save tests
+        run: sh tools/save.sh "Add tests" data/packs data/tests-status.json && gh workflow run deploy.yml
       - if: steps.go.outcome == 'failure'
+        name: Tell the owner tests stopped
         run: sh tools/alert.sh "tests"

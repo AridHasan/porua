@@ -1,0 +1,7 @@
+# Scripts must keep Unix line endings, or the robot cannot run them after a push from Windows.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.pdf binary
+*.png binary
+*.woff2 binary
+*.jpg binary

@@ -15,7 +15,8 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 - **Nine optional courses that never run out:** drawing, handwriting, tunes and beats, code art, robot puzzles, sudoku, hidden patterns, abacus, and listen and spell. The phone makes each level from its number, so level 200 is as ready as level 1. Difficulty follows the class. Open to everyone; a guardian's permission can be required from the admin panel.
 - **Daily challenge, badges and animal avatars.**
 - **Reading aloud:** live, by the phone's own voice. No audio is stored. A phone without a Bangla voice shows how to add one.
-- **A record of the whole year:** login with a six-digit code sent to a guardian's email, no ID or password to remember, progress on any phone, several students on one phone, a yearly report, a kantha quilt that grows by a patch a day.
+- **A record of the whole year:** login with a guardian's email and the student's own PIN, progress on any phone, several students on one phone, a yearly report, a kantha quilt that grows by a patch a day.
+- **Lesson news:** the Learn page shows whether lessons are being written, and `#/status` shows everything: what is being written, time left, problems and how to fix them, and every book in every class. Students can ask to be told when a subject's first lesson arrives.
 - **My Books:** add any PDF, or write a book with text, pictures and questions.
 
 ## Set up once
@@ -26,6 +27,8 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 2. **Settings > Pages > Source: GitHub Actions**.
 3. **Settings > Actions > General > Workflow permissions: Read and write**.
 4. **Actions > Publish site > Run workflow**. Your site: `https://YOURNAME.github.io/porua/`.
+
+**See how it is going at any time:** `https://YOURNAME.github.io/porua/#/status`. It needs no login and no Cloudflare. It says whether the robot is running, how many books have today's chapter, what went wrong, and which button fixes it. A list at the bottom shows which setup steps are still to do.
 
 ### 2. Let it write lessons and tests (Gemma 4 and Gemini, free key)
 
@@ -52,6 +55,31 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 
 Your admin panel is at `https://YOURNAME.github.io/porua/#/admin`. It asks for your email and a code.
 
+## Keep your computer and GitHub in step
+
+The robot saves new lessons on GitHub several times a day, so your folder is always a little behind. `sync.sh` (Windows: `sync.cmd`) handles that: it takes in what the robot wrote, then sends your changes. For lessons, tests, book lists and admin panel settings, GitHub's copy always wins, so nothing the robot made is lost.
+
+**Once, if you do not have a connected folder yet.** Install Git from https://git-scm.com, make an empty public repository named `porua` on GitHub, unzip `porua.zip`, open a terminal in that `porua` folder and run:
+
+```
+git init -b main
+git remote add origin https://github.com/YOURNAME/porua.git
+sh sync.sh
+```
+
+On Windows run `.\sync.cmd` instead of the last line. If the project is on GitHub already, do not do this. Get a connected copy instead: `git clone https://github.com/YOURNAME/porua.git`
+
+**Every time you changed something:** run `sh sync.sh`, or double-click `sync.cmd` on Windows.
+
+**When you get a new version:** download `porua-update.zip` (not the full `porua.zip`) and do not unzip it yourself.
+
+- Mac or Linux: `sh sync.sh ~/Downloads/porua-update.zip`
+- Windows: drop the zip on `sync.cmd`
+
+The update has all the code and the hidden `.github` folder, but none of your lessons, books or settings, so it cannot overwrite them. If your folder is older and has no `sync.sh` yet, unpack the update into it once with `tar -xf ~/Downloads/porua-update.zip` (Mac and Windows 10 or later).
+
+Do not drag a new version over the folder in Finder: a Mac replaces whole folders, which would remove your lessons from the copy. If Git asks you to log in, choose the browser. Never send `.env` files or keys.
+
 ## The admin panel
 
 - **Today:** how many books got a chapter, what is running, and buttons to make lessons, make tests or look for new books right now.
@@ -64,10 +92,10 @@ Your admin panel is at `https://YOURNAME.github.io/porua/#/admin`. It asks for y
 ## What happens by itself, four times a day
 
 1. **Looks for new books** on nctb.gov.bd. When 2027 books appear they replace that class's 2026 books. Classes that are not out yet keep last year's.
-2. **Copies the books** to your repository's Releases, compressed, so nobody waits for NCTB's servers. As many as fit (600 MB) are placed right inside the site; the rest come through the Worker.
+2. **Copies the books**, at the same time as lessons are written, to your repository's Releases, compressed, so nobody waits for NCTB's servers. As many as fit (600 MB) are placed right inside the site; the rest come through the Worker.
 3. **Writes one new chapter for every unfinished book, every day**, whether or not anybody opened the app. Gemma 4 31B reads the pages a few at a time and writes the lesson; Gemma 4 26B answers every question without seeing the first answers, and questions where they disagree are dropped. If a chapter fails, the next one is tried the same day.
 4. **Writes extra test questions and game material with Gemini**, chapters with the fewest sets first. A second Gemini model checks the answers.
-5. **Publishes** as it goes, about every 45 minutes, with a note on every lesson that AI wrote it. If a step fails it opens an issue in the repository, and GitHub emails you.
+5. **Publishes** the first lesson straight away and the rest about every 30 minutes, with a note on every lesson that AI wrote it. If a step fails it opens an issue in the repository, and GitHub emails you.
 
 **Will the free quota be enough?** Developers report 30 requests and 16,000 input tokens a minute, and 14,400 requests a day, for each Gemma 4 model on a free key. The robot stays just under that. The catalogue holds 233 different books today, and by calculation one chapter for each takes roughly 8 hours of writing a day, spread over the four runs. This has not been measured with a real key. The admin panel shows each day how many books really got their chapter. Gemini's free limits are much smaller and change often. A book has 8 to 40 chapters, so most finish within a few weeks and then only get new test questions.
 
@@ -90,7 +118,7 @@ GitHub pauses scheduled workflows in public repositories with no activity for 60
 - **What is stored where.** Nickname, class, version, progress, points and sign-up details are in your own Cloudflare account. Email addresses are not stored by Porua, only a fingerprint that recognises the same address again. The Gmail address keeps a copy of each sent code in its Sent folder, so empty that now and then. Emails contain no student details. Drawings stay on the phone.
 - **Guardian's email.** A child who controls the email address can approve things alone. No free method fully prevents that.
 - **Robots.** Every account needs a working email, a small puzzle solved by the phone, and passes limits per address (4 students), per email and per day. That stops ordinary bots, not a determined person.
-- **About 450 emails a day.** Gmail stops a normal address at 500 in 24 hours and then blocks it for up to a day, so Porua stops at 450. Each login on a new phone uses one, and a student then stays logged in. When the limit is reached, students can study that day without logging in. For more, use a paid Google Workspace address and raise `MAIL_CAP` in `worker/wrangler.toml`, or use a mail service: with `BREVO_API_KEY` and `MAIL_FROM` instead of the Gmail secrets, Porua sends through Brevo.
+- **About 450 emails a day.** Gmail stops a normal address at 500 in 24 hours and then blocks it for up to a day, so Porua stops at 450. Only three things use one: opening a new account, a forgotten PIN, and your own admin login. Everyday login is an email and a PIN, checked without any email. Five wrong PINs in a row mean a 15-minute wait, and ten need a new PIN by email. When the limit is reached, students can study that day without logging in. For more, use a paid Google Workspace address and raise `MAIL_CAP` in `worker/wrangler.toml`, or use a mail service: with `BREVO_API_KEY` and `MAIL_FROM` instead of the Gmail secrets, Porua sends through Brevo.
 - **Tutor.** Runs on an open model. Cloudflare's free allowance is 10,000 neurons a day for the whole site, likely a few hundred questions.
 - **Copyright.** NCTB owns its textbooks. Your repository will hold copies, so ask NCTB for permission before a public launch or any commercial use. Add privately published books (most Class 11-12 subjects) only with the publisher's permission. Porua is not an official NCTB app.
 
