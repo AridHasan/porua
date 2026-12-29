@@ -1,0 +1,84 @@
+name: Autopilot
+# Four times a day: look for new books, copy them, write lessons (Gemma 4) and tests (Gemini). Nobody has to press anything.
+# Every unfinished book gets one new chapter a day. When all of them have it, the remaining runs end within minutes.
+on:
+  schedule: [{ cron: "17 18 * * *" }, { cron: "17 0 * * *" }, { cron: "17 6 * * *" }, { cron: "17 12 * * *" }]   # 12:17 am, 6:17 am, 12:17 pm and 6:17 pm in Dhaka
+  push: { branches: [main], paths: [".github/workflows/autopilot.yml", "data/extra.json"] }
+  workflow_dispatch:
+    inputs:
+      class: { description: "Only this class (empty = all)", default: "" }
+      stream: { description: "Only bn, en, madrasa or vocational (empty = all)", default: "" }
+      books: { description: "Only these book ids, separated by commas", default: "" }
+      extra: { description: "Write another chapter even if today's is done", type: boolean, default: false }
+      only: { description: "What to do", type: choice, options: [everything, lessons, tests, books], default: everything }
+permissions: { contents: write, issues: write, actions: write }
+concurrency: { group: "robot-${{ github.event_name == 'workflow_dispatch' && github.run_id || 'daily' }}" }   # a run you start yourself never waits for the daily one
+env: { GH_TOKEN: "${{ github.token }}", LIVE: "1", ONLY: "${{ inputs.only || 'everything' }}" }
+jobs:
+  books:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: env.ONLY == 'everything' || env.ONLY == 'books'
+        run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript
+      - id: books
+        if: env.ONLY == 'everything' || env.ONLY == 'books'
+        name: Look for new books on nctb.gov.bd
+        continue-on-error: true
+        run: node tools/build-catalog.mjs
+      - run: sh tools/save.sh "Update book list" data/catalog.json
+      - id: copy
+        if: env.ONLY == 'everything' || env.ONLY == 'books'
+        name: Copy books
+        continue-on-error: true
+        run: node tools/mirror-books.mjs
+      - run: sh tools/save.sh "Copy books" data/books.json
+      - name: Tell the owner if something broke
+        if: steps.books.outcome == 'failure' || steps.copy.outcome == 'failure'
+        run: sh tools/alert.sh "books ${{ steps.books.outcome }}, copies ${{ steps.copy.outcome }}"
+  lessons:
+    needs: books
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: env.ONLY == 'everything' || env.ONLY == 'lessons'
+        run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - id: go
+        if: env.ONLY == 'everything' || env.ONLY == 'lessons'
+        name: Write lessons with Gemma 4
+        continue-on-error: true
+        run: node tools/make-lessons.mjs
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
+      - run: sh tools/save.sh "Add lessons" data/packs data/status.json && gh workflow run deploy.yml
+      - if: steps.go.outcome == 'failure'
+        run: sh tools/alert.sh "lessons"
+  tests:
+    needs: books
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: env.ONLY == 'everything' || env.ONLY == 'tests'
+        run: npm install --prefix tools --no-audit --no-fund
+      - id: go
+        if: env.ONLY == 'everything' || env.ONLY == 'tests'
+        name: Write new test questions with Gemini
+        continue-on-error: true
+        run: node tools/make-tests.mjs
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
+      - run: sh tools/save.sh "Add tests" data/packs data/tests-status.json && gh workflow run deploy.yml
+      - if: steps.go.outcome == 'failure'
+        run: sh tools/alert.sh "tests"

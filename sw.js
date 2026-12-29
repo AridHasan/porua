@@ -1,0 +1,9 @@
+// Keeps the app and any lesson already opened working without internet.
+const V = 'porua-5', SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/core.js', 'js/config.js', 'js/icons.js', 'js/kantha.js', 'js/labs.js', 'js/games.js', 'js/bank.js', 'js/gen.js', 'js/learn.js', 'js/scene3d.js', 'js/sound.js', 'js/mock.js', 'js/mybooks.js', 'js/account.js', 'js/report.js', 'js/arcade.js', 'js/extras.js', 'js/board.js', 'js/voice.js', 'js/acts.js', 'js/expr.js', 'js/courses.js', 'js/art.js', 'js/minds.js', 'js/levels.js', 'js/pictures.js', 'js/seed.js', 'js/robot.js', 'js/signup.js', 'js/places.js', 'js/admin.js', 'data/settings.json', 'data/packs/tests.json', 'data/courses/draw.json', 'js/reader.js', 'js/tutor.js', 'vendor/pdfjs/pdf.min.mjs', 'vendor/pdfjs/pdf.worker.min.mjs', 'fonts/anek-bangla-bengali-wght-normal.woff2', 'fonts/anek-bangla-latin-wght-normal.woff2', 'data/catalog.json', 'data/packs/index.json', 'data/extra.json', 'data/books.json', 'data/site.json', 'data/models.json', 'vendor/three/three.module.min.js'];
+self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V && x.startsWith('porua-')).map(x => caches.delete(x)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', e => {
+  const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.includes('/books/')) return; // whole books are kept only when the student asks
+  // Fresh copy first, saved copy when offline.
+  e.respondWith(fetch(e.request).then(r => { if (r.status === 200) { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); } return r; }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || (e.request.mode === 'navigate' ? caches.match('index.html') : Response.error()))));
+});

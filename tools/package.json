@@ -1,0 +1,1 @@
+{"name":"porua-tools","private":true,"type":"module","dependencies":{"pdf-lib":"^1.17.1"},"scripts":{"catalog":"node build-catalog.mjs","lessons":"node make-lessons.mjs","test":"node --no-warnings --test --test-timeout=60000 porua.test.mjs maths.test.mjs games.test.mjs"}}

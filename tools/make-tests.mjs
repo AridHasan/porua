@@ -1,0 +1,36 @@
+// Writes extra test questions with Gemini, so a test on the same chapters never has to look the same twice.
+// Few requests a day are free, so the chapters with the fewest question sets come first.
+import { PDFDocument } from 'pdf-lib'; import { getPdf, read, write, settings, chosenBooks, dhakaDay } from './lib.mjs'; import { ai, Quota, goLive, S, I, B, A, O } from './ai.mjs';
+const env = process.env, set = settings(), STOP = Date.now() + (+(env.MAX_MINUTES || 300)) * 60000, MAX = +(env.MAX_SETS || 400), HANDS = +(env.HANDS || 4), LIVE_MS = +(env.LIVE_MINUTES || 60) * 60000;
+const str = s => typeof s === 'string' && s.trim().length > 0, plain = s => s.normalize('NFC').toLowerCase().replace(/[\s।,.?!'"‘’“”():;-]/g, '');
+/** Keeps questions that are complete, new, and answered the same way by a second model that did not see the first answers. */
+export function tidySet(r, agree, old, len) {
+  const seen = new Set(old.map(plain)), quiz = [], tf = [];
+  (r.quiz || []).forEach((q, i) => { if (!str(q.q) || !str(q.why) || seen.has(plain(q.q)) || q.o?.length !== 4 || !q.o.every(str) || new Set(q.o.map(plain)).size !== 4 || !(q.a >= 0 && q.a < 4) || agree?.quiz?.[i] !== q.a) return; seen.add(plain(q.q)); quiz.push({ q: q.q, o: q.o, a: q.a, why: q.why, p: q.p >= 1 && q.p <= len ? q.p : undefined, lv: Math.max(1, Math.min(3, q.lv | 0 || 2)) }); });
+  (r.tf || []).forEach((x, i) => { if (str(x.t) && !seen.has(plain(x.t)) && agree?.tf?.[i] === x.ok) { seen.add(plain(x.t)); tf.push([x.t, x.ok ? 1 : 0]); } });
+  const pairs = (r.pairs || []).filter(p => str(p.left) && str(p.right)).map(p => [p.left, p.right]), one = k => new Set(pairs.map(p => plain(p[k]))).size === pairs.length;
+  const written = (r.written || []).map(w => ({ ...(str(w.stem) ? { stem: w.stem } : {}), parts: (w.parts || []).filter(p => str(p.q) && str(p.a) && p.m > 0 && p.m <= 10).map(p => ({ q: p.q, m: p.m, a: p.a })) })).filter(w => w.parts.length);
+  return quiz.length >= 8 ? { quiz, tf, pairs: pairs.length > 3 && one(0) && one(1) ? pairs.slice(0, 8) : [], written } : null;
+}
+const SET = O({ quiz: A(O({ q: S, o: A(S), a: I, why: S, p: I, lv: I })), tf: A(O({ t: S, ok: B })), pairs: A(O({ left: S, right: S })), written: A(O({ stem: S, parts: A(O({ q: S, m: I, a: S })) })) }), CHECK = O({ quiz: A(I), tf: A(B) });
+async function main() {
+  if (!env.GEMINI_API_KEY) return console.log('No GEMINI_API_KEY secret, so no tests were written.'); if (set.paused || !set.tests) return console.log('Test writing is switched off in the admin panel.');
+  const bot = ai(set.testModels), index = read('packs/index.json', {}), have = read('packs/tests.json', {}), copies = read('books.json', {}), books = new Map(chosenBooks(set, { cls: +env.CLASS || 0, stream: env.STREAM || '' }).map(b => [b.id, b])), docs = new Map(); let made = 0, failed = 0, live = Date.now(), halt = null;
+  const doc = job => { if (!docs.has(job.id)) { if (docs.size > 8) docs.delete(docs.keys().next().value); docs.set(job.id, getPdf(job, copies).then(d => PDFDocument.load(d, { ignoreEncryption: true }))); } return docs.get(job.id); };
+  const todo = []; for (const [id, e] of Object.entries(index)) if (books.has(id)) for (const c of e.chapters) if ((have[id]?.[c.no] || 0) < set.testSets) todo.push({ job: books.get(id), c, n: have[id]?.[c.no] || 0 }); todo.sort((a, b) => a.n - b.n || a.c.no - b.c.no || a.job.cls - b.job.cls);
+  async function one({ job, c, n }) {
+    const p = read(`packs/${job.id}/${c.file}`), base = c.file.replace('.json', ''), earlier = Array.from({ length: n }, (_, k) => read(`packs/${job.id}/${base}.t${k + 1}.json`, { quiz: [], tf: [] })), old = [...p.quiz, ...earlier.flatMap(x => x.quiz)].map(q => q.q), said = earlier.flatMap(x => x.tf.map(t => t[0]));
+    const d = await doc(job), o = await PDFDocument.create(), to = Math.min(c.to, c.from + 29, d.getPageCount()); (await o.copyPages(d, Array.from({ length: to - c.from + 1 }, (_, i) => c.from - 1 + i))).forEach(x => o.addPage(x)); const pdf = await o.save(), L = job.lang === 'en' ? 'clear, simple English' : 'সহজ চলিত বাংলা (simple Bangla)';
+    const { data: r, model } = await bot.ask(`These pages are the chapter "${c.title}" of the Class ${job.cls} textbook "${job.title}" used in Bangladesh. Write a NEW test for students who have already taken tests on this chapter. Write in ${L}, using only what the pages teach, in your own words. Page numbers p count from 1 = the first page given here.
+quiz: 25 questions. 4 different options, exactly one correct, wrong options a student might really believe. a = index of the correct option from 0, why = one sentence. lv: 1 recall, 2 understand, 3 apply to a new situation; about a third each. Work out every answer before writing it.
+tf: 10 statements, about half true and half false, never trick wording; ok = true or false. pairs: 6 to 8 pairs for a memory game (term and meaning, cause and effect), each fits one partner only.
+written: ${job.cls > 5 ? '1 creative question in the Bangladeshi style: a short original stem, then four parts worth 1, 2, 3 and 4 marks' : '2 short written questions, stem may be empty'}, each part with marks m and a model answer a. Maths as plain text with Unicode signs, no LaTeX.
+Do not repeat or merely reword any of these questions that students have already seen:
+${[...old, ...said].map(q => '- ' + q).join('\n')}`, { pdf, schema: SET, temperature: .8 });
+    const { data: v } = await bot.ask(`Using only these textbook pages, answer the questions. Think each one through. quiz: the index (0 to 3) of the correct option for every question in order, or -1 if none or more than one is correct. tf: true or false for every statement in order.\nQUIZ\n${(r.quiz || []).map((q, i) => `${i}. ${q.q}\n${(q.o || []).map((x, k) => `   ${k}) ${x}`).join('\n')}`).join('\n')}\nTF\n${(r.tf || []).map((x, i) => `${i}. ${x.t}`).join('\n')}`, { pdf, schema: CHECK, temperature: 0, not: model });
+    const t = tidySet(r, v, [...old, ...said], to - c.from + 1); if (!t) throw new Error('too few usable questions'); t.quiz.forEach(q => { if (q.p) q.p += c.from - 1; }); write(`packs/${job.id}/${base}.t${n + 1}.json`, JSON.parse(JSON.stringify({ by: model, made: dhakaDay(), ...t }).normalize('NFC'))); (have[job.id] ||= {})[c.no] = n + 1; write('packs/tests.json', have); made++; console.log(`+ Class ${job.cls} ${job.title}: ${c.title}, set ${n + 1} (${t.quiz.length} questions)`);
+  }
+  const hand = async () => { while (!halt && todo.length && made < MAX && Date.now() < STOP) { try { await one(todo.shift()); } catch (x) { if (x instanceof Quota) halt = x; else { failed++; console.log('-', x.message); } } if (made && Date.now() - live > LIVE_MS) { live = Date.now(); goLive(`Tests: ${made} new sets`, 'data/packs'); } } };
+  await Promise.all(Array.from({ length: HANDS }, hand)); write('packs/tests.json', have); write('tests-status.json', { day: dhakaDay(), at: new Date().toISOString(), sets: made, problems: failed, total: Object.values(have).reduce((a, b) => a + Object.values(b).reduce((x, y) => x + y, 0), 0), models: bot.stats }); if (halt) console.log('Stopped:', halt.message); console.log(`${made} question sets written, ${failed} problems.`);
+}
+if (process.argv[1] && import.meta.url === (await import('node:url')).pathToFileURL(process.argv[1]).href) await main();

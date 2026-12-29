@@ -1,0 +1,108 @@
+# Porua (পড়ুয়া)
+
+An interactive learning platform for Bangladeshi students, Class 1 to 12, built around the NCTB textbooks. Bangla and English, phones first, works offline once opened.
+
+**What students get**
+
+- **Only their own class and version.** Class, version (Bangla, English, madrasa, vocational) and, from Class 9, group are chosen at the start. The class is then locked for the year; the version can be changed. Each subject shows this year's book and one earlier edition.
+- **Interactive lessons:** each subject is a path of chapters, and each chapter a short journey. One idea at a time, tap a word for its meaning, listen, fill the gap, turn 3D models (up to four per chapter), sort, match, then a final check.
+- **Living book pages:** buttons sit on the pictures and paragraphs of the real page: a question, a 3D model, a word, an experiment.
+- **Mock tests:** any mix of chapters, timer, written questions with model answers, results by chapter. Taking the same test again brings questions the student has not seen. Only when a chapter runs out do the oldest ones return, in a new order, and the app says so.
+- **Things to try in every lesson:** choices with consequences, sliders joined by a formula, find-them-all, guess the number. They are plain lesson data, so new lessons need no programming.
+- **Questions that adapt:** about 25 per chapter in three levels, missed ones come back first and turn into flashcards. Maths questions are made by code and never run out.
+- **Game rooms by class:** 3D blocks, a globe, balloons, a market, equations, projectiles and more, made harder class by class. Lower classes are always open. 1,000 points from correct answers open the next class's room.
+- **Class ranking:** the top 10 and the student's own place, with a button for the top 100. This week, this year, own district, and optional courses. Students see only their own class, under made-up names.
+- **Nine optional courses that never run out:** drawing, handwriting, tunes and beats, code art, robot puzzles, sudoku, hidden patterns, abacus, and listen and spell. The phone makes each level from its number, so level 200 is as ready as level 1. Difficulty follows the class. Open to everyone; a guardian's permission can be required from the admin panel.
+- **Daily challenge, badges and animal avatars.**
+- **Reading aloud:** live, by the phone's own voice. No audio is stored. A phone without a Bangla voice shows how to add one.
+- **A record of the whole year:** login with a six-digit code sent to a guardian's email, no ID or password to remember, progress on any phone, several students on one phone, a yearly report, a kantha quilt that grows by a patch a day.
+- **My Books:** add any PDF, or write a book with text, pictures and questions.
+
+## Set up once
+
+### 1. Put it online (GitHub, free)
+
+1. Create a **public** repository named `porua` and push everything here, including the hidden `.github` folder, to the `main` branch.
+2. **Settings > Pages > Source: GitHub Actions**.
+3. **Settings > Actions > General > Workflow permissions: Read and write**.
+4. **Actions > Publish site > Run workflow**. Your site: `https://YOURNAME.github.io/porua/`.
+
+### 2. Let it write lessons and tests (Gemma 4 and Gemini, free key)
+
+1. Get a key at https://aistudio.google.com/apikey.
+2. **Settings > Secrets and variables > Actions > New repository secret**: `GEMINI_API_KEY`.
+3. **Actions > Autopilot > Run workflow** to start now. After that it runs four times a day.
+
+### 3. Login, ranking, tutor and admin panel (Cloudflare and Gmail, free)
+
+1. **Cloudflare:** create a free account and open **Workers & Pages** once, so it gives you a `workers.dev` address. Create an API token from the **Edit Cloudflare Workers** template.
+2. **Gmail:** make a new Gmail address just for Porua, not your own, because students' families will see it. Turn on **2-Step Verification** for it at https://myaccount.google.com/security, then create an app password at https://myaccount.google.com/apppasswords. You get 16 letters. That is not the account's normal password, and you can cancel it any time.
+3. **GitHub token for the admin panel:** Settings (your own, not the repository's) > Developer settings > Fine-grained tokens. Choose only this repository, with **Actions: read and write** and **Contents: read and write**.
+4. Add these repository secrets:
+
+| Secret | What it is |
+| --- | --- |
+| `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | From Cloudflare |
+| `GMAIL_USER` | The new Gmail address |
+| `GMAIL_APP_PASSWORD` | The 16-letter app password |
+| `ADMIN_EMAILS` | Your email. Several, separated by commas |
+| `ADMIN_GH_TOKEN` | The GitHub token from step 3 |
+
+5. **Actions > Set up Worker > Run workflow**. It connects itself to the site. Run it again whenever you change one of these secrets.
+
+Your admin panel is at `https://YOURNAME.github.io/porua/#/admin`. It asks for your email and a code.
+
+## The admin panel
+
+- **Today:** how many books got a chapter, what is running, and buttons to make lessons, make tests or look for new books right now.
+- **Lesson plan:** which school year, classes and versions get lessons, chapters per book per day, AI models, pause.
+- **Books:** progress of every book; hide a chapter, have it written again, or mark it as checked by a teacher.
+- **Students:** search by class, district, school or phone; download the list; take someone out of the ranking; delete an account.
+- **Reports:** questions students say are wrong.
+- **Site:** size of the ranking, what sign-up asks for, optional courses, a notice for everyone.
+
+## What happens by itself, four times a day
+
+1. **Looks for new books** on nctb.gov.bd. When 2027 books appear they replace that class's 2026 books. Classes that are not out yet keep last year's.
+2. **Copies the books** to your repository's Releases, compressed, so nobody waits for NCTB's servers. As many as fit (600 MB) are placed right inside the site; the rest come through the Worker.
+3. **Writes one new chapter for every unfinished book, every day**, whether or not anybody opened the app. Gemma 4 31B reads the pages a few at a time and writes the lesson; Gemma 4 26B answers every question without seeing the first answers, and questions where they disagree are dropped. If a chapter fails, the next one is tried the same day.
+4. **Writes extra test questions and game material with Gemini**, chapters with the fewest sets first. A second Gemini model checks the answers.
+5. **Publishes** as it goes, about every 45 minutes, with a note on every lesson that AI wrote it. If a step fails it opens an issue in the repository, and GitHub emails you.
+
+**Will the free quota be enough?** Developers report 30 requests and 16,000 input tokens a minute, and 14,400 requests a day, for each Gemma 4 model on a free key. The robot stays just under that. The catalogue holds 233 different books today, and by calculation one chapter for each takes roughly 8 hours of writing a day, spread over the four runs. This has not been measured with a real key. The admin panel shows each day how many books really got their chapter. Gemini's free limits are much smaller and change often. A book has 8 to 40 chapters, so most finish within a few weeks and then only get new test questions.
+
+GitHub pauses scheduled workflows in public repositories with no activity for 60 days and emails you first. The daily commits normally prevent that.
+
+## Books
+
+- **Save them to a folder on your computer:** `npm install --prefix tools`, then `node tools/mirror-books.mjs --folder "C:/NCTB"` (add `--class 5` for one class). Folders are sorted by year, class and stream.
+- **Add a book NCTB does not supply, for everyone:** **Actions > Add a book**. Give a title, class and PDF link. Lessons are written for it from the next run.
+- **For one student:** Books > My Books, in the app. That copy stays on their phone.
+
+## Please know
+
+- **Gemini and children.** Google's Gemini API terms ask for users of 18 or over and do not allow the API in apps aimed at, or likely to be used by, under-18s. That is why no student ever talks to Gemini here: it only prepares lessons, tests and games beforehand, under your account. I believe that is a different thing, but it is not legal advice. Read https://ai.google.dev/gemini-api/terms.
+- **AI makes mistakes.** The second pass catches many wrong answers, not all. Lessons go live at once with a note saying AI wrote them. Mark a chapter as checked by a teacher in the admin panel and the note disappears.
+- **3D models are simple and not to scale.** They are built from basic shapes to explain one thing. They are not reconstructions of the book's photos.
+- **Ranking.** Points are counted on the student's phone. The server locks the class and caps points at 2,000 a day, which limits cheating but cannot fully stop it. A student can leave the ranking at any time.
+- **The class lock is per student profile.** A child can still make a new profile in another class, but starts there with no progress and no points.
+- **Children's data.** Sign-up asks for a guardian's email and phone, division, district, upazila and school. Bangladesh's Personal Data Protection law has rules for this, including a guardian's verifiable consent for children. Porua is built towards that: the code goes to the guardian, the email says what is stored, and a student can change or delete everything. But you are the one responsible for the data. Please have someone who knows the law check your set-up before a public launch, and ask only for what you will use: each field can be made optional or switched off in the admin panel.
+- **What is stored where.** Nickname, class, version, progress, points and sign-up details are in your own Cloudflare account. Email addresses are not stored by Porua, only a fingerprint that recognises the same address again. The Gmail address keeps a copy of each sent code in its Sent folder, so empty that now and then. Emails contain no student details. Drawings stay on the phone.
+- **Guardian's email.** A child who controls the email address can approve things alone. No free method fully prevents that.
+- **Robots.** Every account needs a working email, a small puzzle solved by the phone, and passes limits per address (4 students), per email and per day. That stops ordinary bots, not a determined person.
+- **About 450 emails a day.** Gmail stops a normal address at 500 in 24 hours and then blocks it for up to a day, so Porua stops at 450. Each login on a new phone uses one, and a student then stays logged in. When the limit is reached, students can study that day without logging in. For more, use a paid Google Workspace address and raise `MAIL_CAP` in `worker/wrangler.toml`, or use a mail service: with `BREVO_API_KEY` and `MAIL_FROM` instead of the Gmail secrets, Porua sends through Brevo.
+- **Tutor.** Runs on an open model. Cloudflare's free allowance is 10,000 neurons a day for the whole site, likely a few hundred questions.
+- **Copyright.** NCTB owns its textbooks. Your repository will hold copies, so ask NCTB for permission before a public launch or any commercial use. Add privately published books (most Class 11-12 subjects) only with the publisher's permission. Porua is not an official NCTB app.
+
+## Files
+
+| Folder | What it holds |
+| --- | --- |
+| `js/`, `css/`, `index.html` | The app. No build step. |
+| `data/` | Book list, lessons, tests, 3D models, drawings, settings |
+| `tools/` | The robot and its tests |
+| `worker/` | Accounts, email codes, ranking, admin, tutor, page quizzes, book delivery |
+
+Try it on your computer: `python3 -m http.server`, then http://localhost:8000. Tests: `npm install --prefix tools && npm test --prefix tools`.
+
+Included: PDF.js (Apache 2.0), three.js (MIT), Anek Bangla (OFL), each with its licence.

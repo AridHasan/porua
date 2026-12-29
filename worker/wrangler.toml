@@ -1,0 +1,43 @@
+name = "porua"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[ai]
+binding = "AI"
+
+# Student records. Included in Cloudflare's free plan; nothing to create by hand.
+[[durable_objects.bindings]]
+name = "STUDENT"
+class_name = "Student"
+[[durable_objects.bindings]]
+name = "BOARD"
+class_name = "Board"
+[[durable_objects.bindings]]
+name = "GATE"
+class_name = "Gate"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Student", "Board"]
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Gate"]
+
+# The "Set up Worker" action fills these in with your own addresses.
+[vars]
+SITE_ORIGIN = "https://YOURNAME.github.io"
+CATALOG_URL = "https://YOURNAME.github.io/porua/data/catalog.json"
+BOOKS_URL = "https://YOURNAME.github.io/porua/data/books.json"
+SETTINGS_URL = "https://YOURNAME.github.io/porua/data/settings.json"
+REPO = "YOURNAME/porua"
+# MAIL_CAP = "1900"   # only for a paid Google Workspace address. A normal Gmail stops at 450 by itself.
+RELEASES = "https://github.com/YOURNAME/porua/releases/download"
+MODEL = "@cf/google/gemma-4-26b-a4b-it"
+
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+simple = { limit = 8, period = 60 }
+[[ratelimits]]
+name = "LOGIN"
+namespace_id = "1002"
+simple = { limit = 20, period = 60 }

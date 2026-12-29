@@ -1,0 +1,7 @@
+// Adds a book that NCTB does not offer. Used by the "Add a book" action.
+import crypto from 'node:crypto'; import { read, write } from './lib.mjs';
+const e = process.env, t = (e.TITLE || '').trim().normalize('NFC'), link = (e.LINK || '').trim(), cls = (e.CLASS || '').split(/[,\s-]+/).map(Number).filter(n => n >= 1 && n <= 12), stream = ['bn', 'en', 'madrasa', 'vocational'].includes(e.STREAM) ? e.STREAM : 'bn';
+let u; try { u = new URL(link); } catch {} if (!t || !cls.length || u?.protocol !== 'https:') { console.error('Needed: a title, a class from 1 to 12 and an https link to a PDF.'); process.exit(1); }
+const g = /(^|\.)google\.com$/.test(u.hostname) && (link.match(/\/d\/([\w-]{25,})/) || link.match(/[?&]id=([\w-]{25,})/))?.[1], id = g || 'x-' + crypto.createHash('sha256').update(link).digest('hex').slice(0, 30), x = read('extra.json', { shelves: [] }), kind = stream === 'bn' || stream === 'en' ? 'general' : stream, sid = `added-${cls.join('-')}-${kind}`;
+let s = x.shelves.find(s => s.id === sid); if (!s) x.shelves.push(s = { id: sid, stream: kind, classes: cls, year: new Date().getFullYear(), books: [] }); if (s.books.some(b => b.bn.id === id)) { console.log('Already there.'); process.exit(0); }
+const v = { t, id, by: (e.PUBLISHER || '').trim() || undefined, ...(g ? {} : { url: link }) }; s.books.push({ n: 100 + s.books.length, bn: v, ...(stream === 'en' ? { en: v } : {}) }); write('extra.json', x); console.log('Added', t, 'to class', cls.join('-'));

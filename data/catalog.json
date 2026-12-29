@@ -1,0 +1,1832 @@
+{
+ "updated": "2026-12-29",
+ "shelves": [
+  {
+   "id": "1-general",
+   "stream": "general",
+   "classes": [
+    1
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9adec4774958d7b708cd",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "আমার বাংলা বই",
+      "id": "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy"
+     },
+     "en": {
+      "t": "আমার বাংলা বই",
+      "id": "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "English for Today",
+      "id": "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy"
+     },
+     "en": {
+      "t": "English for Today",
+      "id": "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "প্রাথমিক গণিত",
+      "id": "1V5eBwsQYrG-6qajVZUwwetml5Oezl10r"
+     },
+     "en": {
+      "t": "Elementary Mathematics",
+      "id": "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    1
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9b29c4774958d7b70995",
+   "books": []
+  },
+  {
+   "id": "2-general",
+   "stream": "general",
+   "classes": [
+    2
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9935c4774958d7b70508",
+   "books": []
+  },
+  {
+   "id": "2-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    2
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9b74c4774958d7b70a09",
+   "books": []
+  },
+  {
+   "id": "3-general",
+   "stream": "general",
+   "classes": [
+    3
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9980c4774958d7b70591",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "আমার বাংলা বই",
+      "id": "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz"
+     },
+     "en": {
+      "t": "আমার বাংলা বই",
+      "id": "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "English For Today",
+      "id": "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif"
+     },
+     "en": {
+      "t": "English For Today",
+      "id": "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "প্রাথমিক গণিত",
+      "id": "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC"
+     },
+     "en": {
+      "t": "Elementary Mathematics",
+      "id": "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "প্রাথমিক বিজ্ঞান",
+      "id": "1jn-X5lOgECnoypp29eYtYAw_DHZ9qhm6"
+     },
+     "en": {
+      "t": "Elementary Science",
+      "id": "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw"
+     },
+     "en": {
+      "t": "Bangladesh and Global Studies",
+      "id": "1WWn8zYXo56hGUYzl20_TJokOgr05ltig"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "ইসলাম শিক্ষা",
+      "id": "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y"
+     },
+     "en": {
+      "t": "Islamic Studies",
+      "id": "1_guOxSH27DQo8TWnoe5d0oeoF69jROfT"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "হিন্দুধর্ম শিক্ষা",
+      "id": "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0"
+     },
+     "en": {
+      "t": "Hindu Religion Studies",
+      "id": "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "বৌদ্ধধর্ম শিক্ষা",
+      "id": "1hStfhnRzkyVi-LIJ65Z2XNn-Ul-2wfC2"
+     },
+     "en": {
+      "t": "Buddhist Religion Studies",
+      "id": "1hPTTEmTG2XqcwYNAkEOq6PG13ulQC6in"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "খ্রিষ্টধর্ম শিক্ষা",
+      "id": "1g5celNzNGe0pLzfT28PWxCIEg1pmOg_Y"
+     },
+     "en": {
+      "t": "Christian Religion Studies",
+      "id": "1FoJO18h0TmwupjFBoLjAJlJW1gwYdoRn"
+     }
+    }
+   ]
+  },
+  {
+   "id": "3-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    3
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9b86c4774958d7b70a25",
+   "books": []
+  },
+  {
+   "id": "4-general",
+   "stream": "general",
+   "classes": [
+    4
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b99ccc4774958d7b70680",
+   "books": []
+  },
+  {
+   "id": "4-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    4
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b98d5c4774958d7b70484",
+   "books": []
+  },
+  {
+   "id": "5-general",
+   "stream": "general",
+   "classes": [
+    5
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9a68c4774958d7b707a5",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "আমার বাংলা বই",
+      "id": "1tl5r94UF_9NeFC9poSv5Fdv3pTF_Qr_g"
+     },
+     "en": {
+      "t": "আমার বাংলা বই",
+      "id": "1tl5r94UF_9NeFC9poSv5Fdv3pTF_Qr_g"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "English For Today",
+      "id": "1zMTa3Xo26hByw7UJdAubIJlMg-jEZLMX"
+     },
+     "en": {
+      "t": "English For Today",
+      "id": "1zMTa3Xo26hByw7UJdAubIJlMg-jEZLMX"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "প্রাথমিক গণিত",
+      "id": "1H4X4rFWz2gnNHBdPfBUcBw-E0tuHpLLR"
+     },
+     "en": {
+      "t": "Elementary Mathematics",
+      "id": "1HjEGQQLJdkehaeSol_0P83KhhelWlWZm"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "প্রাথমিক বিজ্ঞান",
+      "id": "14ejrQyTTMfy5JDPDcnPOcekBAn1b9Kdf"
+     },
+     "en": {
+      "t": "Elementary Science",
+      "id": "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN"
+     },
+     "en": {
+      "t": "Bangladesh and Global Studies",
+      "id": "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "ইসলাম শিক্ষা",
+      "id": "1SS08MLyximWuSMTPOph_NflIIMFR2OkV"
+     },
+     "en": {
+      "t": "Islamic Studies",
+      "id": "1mCvL6jWupWQAWIMzEWAkrVYjP8e50UGj"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "হিন্দুধর্ম শিক্ষা",
+      "id": "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp"
+     },
+     "en": {
+      "t": "Hindu Religion Studies",
+      "id": "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "বৌদ্ধধর্ম শিক্ষা",
+      "id": "1RypAhZAcSGOz88-2zhAMHVzbueMPbaiC"
+     },
+     "en": {
+      "t": "Buddhist Religion Studies",
+      "id": "1qsASAatkPTl0sRfKMhUTBmI71n6HcLhU"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "খ্রিষ্টধর্ম শিক্ষা",
+      "id": "1JZQ7ZkTHdfG9WdRKtT06E3BQrLOKg42a"
+     },
+     "en": {
+      "t": "Christian Religion Studies",
+      "id": "1NAv4_y4ymUfQDLurRBDrmPSXEixOWavX"
+     }
+    }
+   ]
+  },
+  {
+   "id": "5-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    5
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b99eec4774958d7b706d9",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "আমার বাংলা বই",
+      "id": "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "English For Today",
+      "id": "112C9w-PHTLTjy6agdDjmWoYRa1Taz3sH"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "গণিত",
+      "id": "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "বিজ্ঞান",
+      "id": "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "1X-_EqoLXLB3y4Dn28Qjmq_lJ4ekNV9Cz"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "কুরআন মাজিদ ও তাজভিদ",
+      "id": "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "আকাইদ ও ফিকহ",
+      "id": "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "আদদুরুসুল আরাবিয়্যাহ ওয়াল কাওয়াইদ",
+      "id": "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6-general",
+   "stream": "general",
+   "classes": [
+    6
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "চারুপাঠ",
+      "id": "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9"
+     },
+     "en": {
+      "t": "চারুপাঠ",
+      "id": "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "আনন্দপাঠ",
+      "id": "1tflfTwzd2s8maa45Vw7xjpShlQxQ3S0O"
+     },
+     "en": {
+      "t": "আনন্দপাঠ",
+      "id": "1tflfTwzd2s8maa45Vw7xjpShlQxQ3S0O"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "id": "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX"
+     },
+     "en": {
+      "t": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "id": "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "English For Today",
+      "id": "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB"
+     },
+     "en": {
+      "t": "English For Today",
+      "id": "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "English Grammar and Composition",
+      "id": "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe"
+     },
+     "en": {
+      "t": "English Grammar and Composition",
+      "id": "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "গণিত",
+      "id": "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm"
+     },
+     "en": {
+      "t": "Mathematics",
+      "id": "1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "id": "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-"
+     },
+     "en": {
+      "t": "Information and Communication Technology",
+      "id": "1nbu5OQxUUXQ3aqmrnu8bIxvH7soILyRz"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI"
+     },
+     "en": {
+      "t": "Bangladesh and Global Studies",
+      "id": "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "বিজ্ঞান",
+      "id": "10DVauOWIN6gPmKKjd-rxRPVLLyolBcJD"
+     },
+     "en": {
+      "t": "Science",
+      "id": "1PNOAPkCFrhcmUrPe-5btT7W1fVzJnghv"
+     }
+    },
+    {
+     "n": 10,
+     "bn": {
+      "t": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "id": "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON"
+     },
+     "en": {
+      "t": "Physical Education and Health",
+      "id": "1LpdPp-hzhOOgYTuvOqM7qe4I9vHLMm1E"
+     }
+    },
+    {
+     "n": 11,
+     "bn": {
+      "t": "কর্ম ও জীবনমুখী শিক্ষা",
+      "id": "1A8dGvGV4jvuNN932k_ITsFkFk_MPQyXa"
+     },
+     "en": {
+      "t": "Work and Life Oriented Education",
+      "id": "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9"
+     }
+    },
+    {
+     "n": 12,
+     "bn": {
+      "t": "কৃষিশিক্ষা",
+      "id": "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD"
+     },
+     "en": {
+      "t": "Agriculture Studies",
+      "id": "1JkwvqcFXDAxHpQNOCdqK7N1c3B6P8-GB"
+     }
+    },
+    {
+     "n": 13,
+     "bn": {
+      "t": "গার্হস্থ্যবিজ্ঞান",
+      "id": "1LPo9Myph0-bOXDQOjmR7wdMGmFHTenu3"
+     },
+     "en": {
+      "t": "Home Science",
+      "id": "133GxFnlHd-eIheS4PvDtyEVSCwf2rRia"
+     }
+    },
+    {
+     "n": 14,
+     "bn": {
+      "t": "চারু ও কারুকলা",
+      "id": "18yK5lW2VdxGXsuBaeBQDChlkJXcLDPfo"
+     },
+     "en": {
+      "t": "Arts and Crafts",
+      "id": "1yXWgJHUGfCU7Nw1BGT1iMBl8zeEqelS_"
+     }
+    },
+    {
+     "n": 15,
+     "bn": {
+      "t": "ইসলাম শিক্ষা",
+      "id": "1ZKj_ig4py_GvUxRtsBhCLgJMhmShcrGX"
+     },
+     "en": {
+      "t": "Islamic Studies",
+      "id": "1qQWF-tcdgXyO_F7N0kllv26S6On5aWxT"
+     }
+    },
+    {
+     "n": 16,
+     "bn": {
+      "t": "হিন্দুধর্ম শিক্ষা",
+      "id": "1lyza8ziLMuotkD-jK18uhxVYbs7Bl3SW"
+     },
+     "en": {
+      "t": "Hindu Religion Studies",
+      "id": "1ug5XK-LMw4oyxSUt6dB3E35NHcKZUUGt"
+     }
+    },
+    {
+     "n": 17,
+     "bn": {
+      "t": "খ্রীষ্টধর্ম শিক্ষা",
+      "id": "14C5MLUg2HMm1w8nH7dyTeJ4J2BseCWSN"
+     },
+     "en": {
+      "t": "Christian Religion Studies",
+      "id": "1og72UENzPbSE5ripEnqAoifThp18WtUO"
+     }
+    },
+    {
+     "n": 18,
+     "bn": {
+      "t": "বৌদ্ধধর্ম শিক্ষা",
+      "id": "13nH3rG-AWqTmjPBv83ohdRW1l3nDotvd"
+     },
+     "en": {
+      "t": "Buddhist Religion Studies",
+      "id": "1p51gqVQmeORUlxs1ZuwchkxYaHqZSs3H"
+     }
+    },
+    {
+     "n": 19,
+     "bn": {
+      "t": "সচিত্র আরবি পাঠ",
+      "id": "12tfybndKT3EjyeYgofS8wHWQoSrUU0FE"
+     },
+     "en": {
+      "t": "সচিত্র আরবি পাঠ",
+      "id": "12tfybndKT3EjyeYgofS8wHWQoSrUU0FE"
+     }
+    },
+    {
+     "n": 20,
+     "bn": {
+      "t": "সংস্কৃত",
+      "id": "1b3hRQyckERKpHfyG1CptWro-NbJf85x0"
+     },
+     "en": {
+      "t": "সংস্কৃত",
+      "id": "1b3hRQyckERKpHfyG1CptWro-NbJf85x0"
+     }
+    },
+    {
+     "n": 21,
+     "bn": {
+      "t": "পালি",
+      "id": "1cs-JEcmvNSslABAxvrnIrZEpujtYWkHE"
+     },
+     "en": {
+      "t": "পালি",
+      "id": "1cs-JEcmvNSslABAxvrnIrZEpujtYWkHE"
+     }
+    },
+    {
+     "n": 22,
+     "bn": {
+      "t": "সংগীত",
+      "id": "1OowiYOekdylcl3G5b26JNdbgq1izy9PU"
+     },
+     "en": {
+      "t": "সংগীত",
+      "id": "1OowiYOekdylcl3G5b26JNdbgq1izy9PU"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    6
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b992bc4774958d7b704fd",
+   "books": []
+  },
+  {
+   "id": "6-vocational",
+   "stream": "vocational",
+   "classes": [
+    6
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b988fc4774958d7b70428",
+   "books": []
+  },
+  {
+   "id": "7-general",
+   "stream": "general",
+   "classes": [
+    7
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9aeec4774958d7b70908",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "সপ্তবর্ণা",
+      "id": "1ckEB1y0SGO10-pfmplYFbxEUlOAWZ6tx"
+     },
+     "en": {
+      "t": "সপ্তবর্ণা",
+      "id": "1ckEB1y0SGO10-pfmplYFbxEUlOAWZ6tx"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "আনন্দপাঠ",
+      "id": "1Lny99FCqRPj0B1OkNE6TmuBVmlyIdht0"
+     },
+     "en": {
+      "t": "আনন্দপাঠ",
+      "id": "1Lny99FCqRPj0B1OkNE6TmuBVmlyIdht0"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "id": "1sjIDgfX268s2YwuFzVN9xD1-59V8el_L"
+     },
+     "en": {
+      "t": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "id": "1sjIDgfX268s2YwuFzVN9xD1-59V8el_L"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "English For Today",
+      "id": "1Wtqc-MSvKsZoXX_oag7tTZpQ_VB8z8DG"
+     },
+     "en": {
+      "t": "English For Today",
+      "id": "1Wtqc-MSvKsZoXX_oag7tTZpQ_VB8z8DG"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "English Grammar and Composition",
+      "id": "1ZGVzHw8KHYDxWTU_2m5JEDrhhW_bkyNF"
+     },
+     "en": {
+      "t": "English Grammar and Composition",
+      "id": "1ZGVzHw8KHYDxWTU_2m5JEDrhhW_bkyNF"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "গণিত",
+      "id": "1kMlc6PdjKBo7zNw_8wFg7-zMpTe__JTQ"
+     },
+     "en": {
+      "t": "Mathematics",
+      "id": "1ApxmGjYUBOiXprHvEPaPnKMVIDTgnPWy"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "id": "1vCUjD8YODj5iaMFu3j-Br1xbbukUhfzj"
+     },
+     "en": {
+      "t": "Information and Communication Technology",
+      "id": "1apkdtwiTShAEUw8uyPQgXMNsnSZLSH-F"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "1-Bh4zciohlzPkTm_TZ_AMUgOCipWCIZp"
+     },
+     "en": {
+      "t": "Bangladesh and Global Studies",
+      "id": "1dEMvAZFn1Oq3sB9noqRfJNrYcbis8okK"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "বিজ্ঞান",
+      "id": "1qBff8MLDQdilreUecN2cElXRoJnlQMW_"
+     },
+     "en": {
+      "t": "Science",
+      "id": "1uCJ-MtviXJSAg3q6IZC8hPnhueT7gua_"
+     }
+    },
+    {
+     "n": 10,
+     "bn": {
+      "t": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "id": "1V6qpPzg5el7NpjDtMyeC_CweCHy3_o8g"
+     },
+     "en": {
+      "t": "Physical Education and Health",
+      "id": "1e0LNnfMOQWaYmrfCiDI_YKtBma5yUrkT"
+     }
+    },
+    {
+     "n": 11,
+     "bn": {
+      "t": "কর্ম ও জীবনমুখী শিক্ষা",
+      "id": "1n3GnqJbtWEO4BygD8hAXZP_OS4YGu-yo"
+     },
+     "en": {
+      "t": "Work and Life Oriented Education",
+      "id": "1ZJsLuA-bBA4dp9vWlfWEbqP8Fsp95nSn"
+     }
+    },
+    {
+     "n": 12,
+     "bn": {
+      "t": "কৃষিশিক্ষা",
+      "id": "1Owrh1Whx-dLdhL89UAApvk0xj1JalkTw"
+     },
+     "en": {
+      "t": "Agriculture Studies",
+      "id": "1rZGm6M7owfxhKWPEkEDxc4LHlGBLIqxL"
+     }
+    },
+    {
+     "n": 13,
+     "bn": {
+      "t": "গার্হস্থ্যবিজ্ঞান",
+      "id": "1WY2zUdc0i35ENeGj-FA5xJ9OrGW2TcoQ"
+     },
+     "en": {
+      "t": "Home Science",
+      "id": "1gAzwalHxROhvRl2eHgKbN2vP5RV9OT1y"
+     }
+    },
+    {
+     "n": 14,
+     "bn": {
+      "t": "চারু ও কারুকলা",
+      "id": "12R9o9C4PFG3xwJoiC8auzFVk5UnXa5Pa"
+     },
+     "en": {
+      "t": "Arts and Crafts",
+      "id": "1CKNr0KWx4jkSNRz5UGVnggGUuZuhJq4z"
+     }
+    },
+    {
+     "n": 15,
+     "bn": {
+      "t": "ইসলাম শিক্ষা",
+      "id": "1wEvmaJ_PNQE7KMNJcFukoWSYYqjnFjRS"
+     },
+     "en": {
+      "t": "Islamic Studies",
+      "id": "1lm8gWM5gJyd0N-EIdp09gFZaLYLzA32Q"
+     }
+    },
+    {
+     "n": 16,
+     "bn": {
+      "t": "হিন্দুধর্ম শিক্ষা",
+      "id": "1vgNVMh8wqf9OU8LDZg57FPOF23O2qovO"
+     },
+     "en": {
+      "t": "Hindu Religion Studies",
+      "id": "10n8qx5WmKVKkcXE3UGcdeWS3ExgmhvwZ"
+     }
+    },
+    {
+     "n": 17,
+     "bn": {
+      "t": "খ্রীষ্টধর্ম শিক্ষা",
+      "id": "1mQBZRkdIM-AduCQ_LOJS-iy9by3kj8B0"
+     },
+     "en": {
+      "t": "Christian Religion Studies",
+      "id": "1aVLchP9ZqRNGknsO0jh6G5GkNCa2Ao9t"
+     }
+    },
+    {
+     "n": 18,
+     "bn": {
+      "t": "বৌদ্ধধর্ম শিক্ষা",
+      "id": "1GQTSwACAiwUv0C7Bq81Px-TILdT7wL_I"
+     },
+     "en": {
+      "t": "Buddhist Religion Studies",
+      "id": "11zamhKq0p62KVdCzAs13I6dX0NBRpi8b"
+     }
+    },
+    {
+     "n": 19,
+     "bn": {
+      "t": "সহজ আরবি পাঠ",
+      "id": "12cpR3_PtyNjDP8HxpP3tVvLSZHeWOx1s"
+     },
+     "en": {
+      "t": "সহজ আরবি পাঠ",
+      "id": "12cpR3_PtyNjDP8HxpP3tVvLSZHeWOx1s"
+     }
+    },
+    {
+     "n": 20,
+     "bn": {
+      "t": "সংস্কৃত",
+      "id": "1O7OxbpwIFNPXcMMjUYfiTnqkRmzBWDSD"
+     },
+     "en": {
+      "t": "সংস্কৃত",
+      "id": "1O7OxbpwIFNPXcMMjUYfiTnqkRmzBWDSD"
+     }
+    },
+    {
+     "n": 21,
+     "bn": {
+      "t": "পালি",
+      "id": "10Kp4LU4Aa1G0MI9GAA6xjfj27jmDk4p9"
+     },
+     "en": {
+      "t": "পালি",
+      "id": "10Kp4LU4Aa1G0MI9GAA6xjfj27jmDk4p9"
+     }
+    },
+    {
+     "n": 22,
+     "bn": {
+      "t": "সংগীত",
+      "id": "14XOao56uUWXLatKlsYC34KYzPeb823O9"
+     },
+     "en": {
+      "t": "সংগীত",
+      "id": "14XOao56uUWXLatKlsYC34KYzPeb823O9"
+     }
+    }
+   ]
+  },
+  {
+   "id": "7-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    7
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9aadc4774958d7b70849",
+   "books": []
+  },
+  {
+   "id": "7-vocational",
+   "stream": "vocational",
+   "classes": [
+    7
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b99cdc4774958d7b70682",
+   "books": []
+  },
+  {
+   "id": "8-general",
+   "stream": "general",
+   "classes": [
+    8
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9858c4774958d7b703d8",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "সাহিত্য-কণিকা",
+      "id": "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY"
+     },
+     "en": {
+      "t": "সাহিত্য-কণিকা",
+      "id": "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "আনন্দপাঠ",
+      "id": "1g77qC2lEOdnFqMYxM8DpyYzhS3m0wgLK"
+     },
+     "en": {
+      "t": "আনন্দপাঠ",
+      "id": "1g77qC2lEOdnFqMYxM8DpyYzhS3m0wgLK"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "id": "1O0aS5cJsRDqc47nIWY2uVLqldAEZGtk-"
+     },
+     "en": {
+      "t": "বাংলা ব্যাকরণ ও নির্মিতি",
+      "id": "1O0aS5cJsRDqc47nIWY2uVLqldAEZGtk-"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "English For Today",
+      "id": "1m7TlILofUr64YC61XBW96rhW0fvCI_dv"
+     },
+     "en": {
+      "t": "English For Today",
+      "id": "1m7TlILofUr64YC61XBW96rhW0fvCI_dv"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "English Grammar and Composition",
+      "id": "1OfJd_F1uVMqE1KDaQHKhN3mQ-LcPm7rt"
+     },
+     "en": {
+      "t": "English Grammar and Composition",
+      "id": "1OfJd_F1uVMqE1KDaQHKhN3mQ-LcPm7rt"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "গণিত",
+      "id": "12ygatNBK0ilJdccpnpuoT1N2G4pcaCya"
+     },
+     "en": {
+      "t": "Mathematics",
+      "id": "1_1n5BHhXtccoSvh030AijjVwrJe9an6Z"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "id": "1Iiil02LWRp7cZDjOyRF3Lsw3ECkuMWfn"
+     },
+     "en": {
+      "t": "Information and Communication Technology",
+      "id": "1oEuI_Jz62F3PrBn3M1doKwG2Y_qvf7d5"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "1aY3sFRDEQsAGUlUg3SvKgh5TI3lKJ1RB"
+     },
+     "en": {
+      "t": "Bangladesh and Global Studies",
+      "id": "1iS0uz1Ug1-J8NuJTnhXefVhGXNinltfc"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "বিজ্ঞান",
+      "id": "13Ms7Jse6GAssepHFewohlp_ioc-UuyjH"
+     },
+     "en": {
+      "t": "Science",
+      "id": "1Nr_XVz0fHd9V6AwqStfVwjT6rgMdCNAM"
+     }
+    },
+    {
+     "n": 10,
+     "bn": {
+      "t": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "id": "1MdFW8NrS2VSJyP76cpPS2peedOjdVgxd"
+     },
+     "en": {
+      "t": "Physical Education and Health",
+      "id": "1hJ9XpazoLHkA07xfbp9rgzeo4vqnbATy"
+     }
+    },
+    {
+     "n": 11,
+     "bn": {
+      "t": "কর্ম ও জীবনমুখী শিক্ষা",
+      "id": "1viLt9c64KAp3mC065pLOYCzcYFpF2536"
+     },
+     "en": {
+      "t": "Work and Life Oriented Education",
+      "id": "1lFT-G4HOD1NrV1Lx81nckAVG5lUpwWmo"
+     }
+    },
+    {
+     "n": 12,
+     "bn": {
+      "t": "কৃষিশিক্ষা",
+      "id": "1v0X0Ue9aG0TQrS_8eljyyE7iux9jvfh1"
+     },
+     "en": {
+      "t": "Agriculture Studies",
+      "id": "10gDAW7XrmSKxEoWnFTx7qQ7H3QcgOfou"
+     }
+    },
+    {
+     "n": 13,
+     "bn": {
+      "t": "গার্হস্থ্যবিজ্ঞান",
+      "id": "1r0OGrM-rtV8HLRDy-fYBLh5rU9QSPwZd"
+     },
+     "en": {
+      "t": "Home Science",
+      "id": "1Z91GGU1HWtJWbG80JrxbFjjAnrjyzL76"
+     }
+    },
+    {
+     "n": 14,
+     "bn": {
+      "t": "চারু ও কারুকলা",
+      "id": "1KxVp12VkGQwbF7yPHOrs9a-6N6n138DG"
+     },
+     "en": {
+      "t": "Arts and Crafts",
+      "id": "1HlOIb6uXfu4dDpOJoudgpYSi70VswVJW"
+     }
+    },
+    {
+     "n": 15,
+     "bn": {
+      "t": "ইসলাম শিক্ষা",
+      "id": "1G9Rd8sUl_8yonygVz5-kBFTJVkiXR97T"
+     },
+     "en": {
+      "t": "Islamic Studies",
+      "id": "1WB9eMmy0dqoSwFKjKwkB7g0Vg4xKe25S"
+     }
+    },
+    {
+     "n": 16,
+     "bn": {
+      "t": "হিন্দুধর্ম শিক্ষা",
+      "id": "1oBHy90td3J6cXppn9xEYXZMg8VMfVl0d"
+     },
+     "en": {
+      "t": "Hindu Religion Studies",
+      "id": "1KGe13Q9yo_zXOocalZ4-2rlEfL8qCFEN"
+     }
+    },
+    {
+     "n": 17,
+     "bn": {
+      "t": "খ্রীষ্টধর্ম শিক্ষা",
+      "id": "1OtKhYb1VrFsGhk1qLpKyhfKOYUDPLFA4"
+     },
+     "en": {
+      "t": "Christian Religion Studies",
+      "id": "1p824NCb1Q4POixJzhrx0Xf1tVWM_FL0E"
+     }
+    },
+    {
+     "n": 18,
+     "bn": {
+      "t": "বৌদ্ধধর্ম শিক্ষা",
+      "id": "1_dHx8m40WRerQwE_jEFWVVdv0F6aCE48"
+     },
+     "en": {
+      "t": "Buddhist Religion Studies",
+      "id": "1zYiTU9mxTr0x38ESfyNo3ogo1HDSFZbc"
+     }
+    },
+    {
+     "n": 19,
+     "bn": {
+      "t": "সহজ আরবি পাঠ",
+      "id": "1BlvWXeC5y3hP3HJKGgk1OToZyHsZ2Cjj"
+     },
+     "en": {
+      "t": "সহজ আরবি পাঠ",
+      "id": "1BlvWXeC5y3hP3HJKGgk1OToZyHsZ2Cjj"
+     }
+    },
+    {
+     "n": 20,
+     "bn": {
+      "t": "সংস্কৃত",
+      "id": "1W8w5VDRyBW-jjEAUvftRPQ3UrxoXmzUt"
+     },
+     "en": {
+      "t": "সংস্কৃত",
+      "id": "1W8w5VDRyBW-jjEAUvftRPQ3UrxoXmzUt"
+     }
+    },
+    {
+     "n": 21,
+     "bn": {
+      "t": "পালি",
+      "id": "12bk5JXQjh_PR70tYmjn9ANlQVJSkcThK"
+     },
+     "en": {
+      "t": "পালি",
+      "id": "12bk5JXQjh_PR70tYmjn9ANlQVJSkcThK"
+     }
+    },
+    {
+     "n": 22,
+     "bn": {
+      "t": "সংগীত",
+      "id": "1_ASqZJZq6TXOEVYd1qATbZcH25S2AtfT"
+     },
+     "en": {
+      "t": "সংগীত",
+      "id": "1_ASqZJZq6TXOEVYd1qATbZcH25S2AtfT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "8-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    8
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9900c4774958d7b704c2",
+   "books": []
+  },
+  {
+   "id": "8-vocational",
+   "stream": "vocational",
+   "classes": [
+    8
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9addc4774958d7b708ca",
+   "books": []
+  },
+  {
+   "id": "9-10-general",
+   "stream": "general",
+   "classes": [
+    9,
+    10
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b99afc4774958d7b70612",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "বাংলা সাহিত্য",
+      "id": "1yjdxHcyFeQLBKLD8tykuqGABh_CaCXIn"
+     },
+     "en": {
+      "t": "বাংলা সাহিত্য",
+      "id": "1yjdxHcyFeQLBKLD8tykuqGABh_CaCXIn"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "বাংলা সহপাঠ",
+      "id": "1NqVcm3tt4olBGRPqi_tVksF__yknMNL8"
+     },
+     "en": {
+      "t": "বাংলা সহপাঠ",
+      "id": "1NqVcm3tt4olBGRPqi_tVksF__yknMNL8"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+      "id": "1yqoG73PYj6F8xlB-WTNfGSUk9Yf1z_tR"
+     },
+     "en": {
+      "t": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+      "id": "1yqoG73PYj6F8xlB-WTNfGSUk9Yf1z_tR"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "English For Today",
+      "id": "119HUFSrDZ9GrG_cLGAgVVzM4XMPkA_1g"
+     },
+     "en": {
+      "t": "English For Today",
+      "id": "119HUFSrDZ9GrG_cLGAgVVzM4XMPkA_1g"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "English Grammar and Composition",
+      "id": "1bcIWidHEPsNpwx4Q9EXHdCbFA6HBQWbr"
+     },
+     "en": {
+      "t": "English Grammar and Composition",
+      "id": "1bcIWidHEPsNpwx4Q9EXHdCbFA6HBQWbr"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "গণিত",
+      "id": "1-Dj-9Y1Q79AWN7fViMR8fj4jvzDVNYYl"
+     },
+     "en": {
+      "t": "Mathematics",
+      "id": "1QkznFQZy71k2xylde15XouVNxa-hVgKc"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "id": "1jgAhqSmR6zXZzcSr0fpkWbcw3_07pPGe"
+     },
+     "en": {
+      "t": "Information and Communication Technology",
+      "id": "1qMc0X8jBaazNGRdENW_4RQrNFsiO3NRt"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "বিজ্ঞান",
+      "id": "1AYg7uY_WjVYJmoskhb0-D58iFPvgwmpJ"
+     },
+     "en": {
+      "t": "Science",
+      "id": "1TCyuezoQIAUCGYLUzDKJIb448kg0_7cQ"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "পদার্থবিজ্ঞান",
+      "id": "13P5E08HcNbpALj8-aC-RUCy0d3iwodet"
+     },
+     "en": {
+      "t": "Physics",
+      "id": "1PCiSEy9n4euVypxciw2-HVyaJvuF4H9t"
+     }
+    },
+    {
+     "n": 10,
+     "bn": {
+      "t": "রসায়ন",
+      "id": "1lbgge3uWpQmuHOBvlxJ4AuPP2Na1RYQ8"
+     },
+     "en": {
+      "t": "Chemistry",
+      "id": "1AEDinOTW1vjqL2cRJC8pZBST9ABqO5RB"
+     }
+    },
+    {
+     "n": 11,
+     "bn": {
+      "t": "জীববিজ্ঞান",
+      "id": "11WRMSWpqi4KtgxClDCBXely2XdiAhoju"
+     },
+     "en": {
+      "t": "Biology",
+      "id": "1z4jj_JyB3rbWyPXfWEsfkozFnlIlVv-I"
+     }
+    },
+    {
+     "n": 12,
+     "bn": {
+      "t": "উচ্চতর গণিত",
+      "id": "18osCGwa0nHp-q3XgkjEFcoBqteORdiXE"
+     },
+     "en": {
+      "t": "Higher Mathematics",
+      "id": "1-SER_5f6ePTJUSHUeyiU2-GkfRFFGtmJ"
+     }
+    },
+    {
+     "n": 13,
+     "bn": {
+      "t": "ভূগোল ও পরিবেশ",
+      "id": "1IBxZA_tZ8Ayhcm0s7IAOXaju0iFt2Xsc"
+     },
+     "en": {
+      "t": "Geography and Environment",
+      "id": "19IEFm5j95N_KRAKDDKSun5REhDKts-HO"
+     }
+    },
+    {
+     "n": 14,
+     "bn": {
+      "t": "অর্থনীতি",
+      "id": "1pr8PKw5S_eBcmwzBMmIzmsuqfjTX0iTo"
+     },
+     "en": {
+      "t": "Economics",
+      "id": "10c4HmrEcHcAebfZRerjAU2NfkJszDlKf"
+     }
+    },
+    {
+     "n": 15,
+     "bn": {
+      "t": "কৃষিশিক্ষা",
+      "id": "1vcbOBJYqqH9RrWM7q1FTSAWkFwhrhSwj"
+     },
+     "en": {
+      "t": "Agriculture Studies",
+      "id": "1ACj_VNapZbjfhStSpuYNP60SYld2cZRj"
+     }
+    },
+    {
+     "n": 16,
+     "bn": {
+      "t": "গার্হস্থ্যবিজ্ঞান",
+      "id": "1RaKjS79_GO6mP3nZ8fLTyqFa5s5fBdMm"
+     },
+     "en": {
+      "t": "Home Science",
+      "id": "1gsAbMAsKErRxpP4gim9_6MWy8EerLUUJ"
+     }
+    },
+    {
+     "n": 17,
+     "bn": {
+      "t": "পৌরনীতি ও নাগরিকতা",
+      "id": "1h5OQIDlC4TuOQjbaqlTVXa7QKUhAAAla"
+     },
+     "en": {
+      "t": "Civics and Citizenship",
+      "id": "1xYHmmx3jC3MoFlwerj4AIskSSbnR92wP"
+     }
+    },
+    {
+     "n": 18,
+     "bn": {
+      "t": "হিসাববিজ্ঞান",
+      "id": "1rdxqp5pbj4L_YOARjByJQm4YH8WhYm-D"
+     },
+     "en": {
+      "t": "Accounting",
+      "id": "1tUK9KCFk1sOcYj2eXo6uUtmTDNJQOgle"
+     }
+    },
+    {
+     "n": 19,
+     "bn": {
+      "t": "ফিন্যান্স ও ব্যাংকিং",
+      "id": "1mTSzCxZWjbmGZQWaiwV6y0Y170pwrNDD"
+     },
+     "en": {
+      "t": "Finance and Banking",
+      "id": "1hBS2yCf8DcsVvmkTFBy6deo9iHggX-G-"
+     }
+    },
+    {
+     "n": 20,
+     "bn": {
+      "t": "ব্যবসায় উদ্যোগ",
+      "id": "1eR_R_nf_GGgeDvRPiSeZa35o1gOtSO-3"
+     },
+     "en": {
+      "t": "Business Entrepreneurship",
+      "id": "1uW_mv260C02yvPaUsapyZN6WfudlneAk"
+     }
+    },
+    {
+     "n": 21,
+     "bn": {
+      "t": "ইসলাম শিক্ষা",
+      "id": "1-2tcr1JJFEB56yOlVhqRpssKJOIaXNM6"
+     },
+     "en": {
+      "t": "Islamic Studies",
+      "id": "1JVQUQJZX1tt0OzzsVskD33dGVR82BIOs"
+     }
+    },
+    {
+     "n": 22,
+     "bn": {
+      "t": "হিন্দুধর্ম শিক্ষা",
+      "id": "1hoqjWrhNdcWEcOmzX5x9-g9Zeav85RTl"
+     },
+     "en": {
+      "t": "Hindu Religion Studies",
+      "id": "1sewXn9WEXs7IbyXS1xwg3q4IqUlqJR_R"
+     }
+    },
+    {
+     "n": 23,
+     "bn": {
+      "t": "বৌদ্ধধর্ম শিক্ষা",
+      "id": "16414iujNW-t1KgfPQ-6DP_JD96jmMNFy"
+     },
+     "en": {
+      "t": "Buddhist Religion Studies",
+      "id": "1MLmMuLmZgbYHrtqEFdqVXftoT5AFODL1"
+     }
+    },
+    {
+     "n": 24,
+     "bn": {
+      "t": "খ্রীষ্টধর্ম শিক্ষা",
+      "id": "1wOP30jDvxRi1OlerfLcOkLLLzfUXsjhl"
+     },
+     "en": {
+      "t": "Christian Religion Studies",
+      "id": "1ggNoHPa4IYdFa1WjaayWk0k6Qe38xoUs"
+     }
+    },
+    {
+     "n": 25,
+     "bn": {
+      "t": "ক্যারিয়ার শিক্ষা",
+      "id": "1EuhyBut1DVTgv-gn0AdLxMtb8RWE4veB"
+     },
+     "en": {
+      "t": "Career Education",
+      "id": "1pC4sSiUfFUAl47mcP-wvg8_AL3exYz8s"
+     }
+    },
+    {
+     "n": 26,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "1y8nVlBXO8JA7yCVka_kaf2xFQZl5alS2"
+     },
+     "en": {
+      "t": "Bangladesh and Global Studies",
+      "id": "1qT-5d2cuSiMoHyfPa6wN6r0ljaFH9oih"
+     }
+    },
+    {
+     "n": 27,
+     "bn": {
+      "t": "চারু ও কারুকলা",
+      "id": "1vfgAb9Zu5LKTbv2PNN8ZzW-NU8Pdv0Ob"
+     },
+     "en": {
+      "t": "Arts and Crafts",
+      "id": "1kkfoPs8oZkm1T58iYFr5HGH2AeZngHd_"
+     }
+    },
+    {
+     "n": 28,
+     "bn": {
+      "t": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+      "id": "1fIva2037ZxRmu3kZRgRevoWt18yBo_22"
+     },
+     "en": {
+      "t": "History of Bangladesh and World Civilization",
+      "id": "1wBq52vcGNEYirC1UlqyxoMXgJRx9TPoa"
+     }
+    },
+    {
+     "n": 29,
+     "bn": {
+      "t": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+      "id": "1AjugtP-ryP2EP1dFYvZpxePwoKRx_1g_"
+     },
+     "en": {
+      "t": "Physical Education, Health Science and Sports",
+      "id": "14sWZ1nksPOXiuinfz5chpM5TGfHbxfjf"
+     }
+    },
+    {
+     "n": 30,
+     "bn": {
+      "t": "আরবি",
+      "id": "1F6dVVhNwBnC7KUU90D2PvdjOaCp-SBcP"
+     },
+     "en": {
+      "t": "আরবি",
+      "id": "1F6dVVhNwBnC7KUU90D2PvdjOaCp-SBcP"
+     }
+    },
+    {
+     "n": 31,
+     "bn": {
+      "t": "সংস্কৃত",
+      "id": "1cSuXq6Rb7jznSTKFfBz1itT5W_GHs0NZ"
+     },
+     "en": {
+      "t": "সংস্কৃত",
+      "id": "1cSuXq6Rb7jznSTKFfBz1itT5W_GHs0NZ"
+     }
+    },
+    {
+     "n": 32,
+     "bn": {
+      "t": "পালি",
+      "id": "1tCjLZUpzv3wKJPP8KCQlvgLOeKhJpcLQ"
+     },
+     "en": {
+      "t": "পালি",
+      "id": "1tCjLZUpzv3wKJPP8KCQlvgLOeKhJpcLQ"
+     }
+    },
+    {
+     "n": 33,
+     "bn": {
+      "t": "সংগীত",
+      "id": "1DUXoGjckESSMz-DDLhMX2H8x8pXv6cfj"
+     },
+     "en": {
+      "t": "সংগীত",
+      "id": "1DUXoGjckESSMz-DDLhMX2H8x8pXv6cfj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "9-10-madrasa",
+   "stream": "madrasa",
+   "classes": [
+    9,
+    10
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9a12c4774958d7b7071d",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "বাংলা সাহিত্য",
+      "id": "195L44HYMRbQAHT-ThH2ENCnlLWjRP-OS"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+      "id": "1oHzR0ffOAp1lK5chBNrUQ7UvuSsgwz-S"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "English For Today",
+      "id": "1i-1A6trC16MyWRhMuX45RBETLatYGp56"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "English Grammar and Composition",
+      "id": "1IhHnxcgBeFF1wxkaLy3nra2nWK333lO_"
+     }
+    },
+    {
+     "n": 5,
+     "bn": {
+      "t": "গণিত",
+      "id": "1co10gjXyx81bj3kgwP3NxRBsgtgm2M8P"
+     }
+    },
+    {
+     "n": 6,
+     "bn": {
+      "t": "বাংলাদেশ ও বিশ্বপরিচয়",
+      "id": "14sGflcjHDD85wgFnSjvczwyCaHAPyLRa"
+     }
+    },
+    {
+     "n": 7,
+     "bn": {
+      "t": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "id": "1YROt8TH3VbZp0DIBhUdzDBvrQUIKdHlX"
+     }
+    },
+    {
+     "n": 8,
+     "bn": {
+      "t": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+      "id": "1flDqNcAUBDAdLbLBfFJFi_vj1gDe_QKG"
+     }
+    },
+    {
+     "n": 9,
+     "bn": {
+      "t": "ক্যারিয়ার শিক্ষা",
+      "id": "1GFQOYx4uOVWDCmT0wUct-b9wIWnHOQOA"
+     }
+    },
+    {
+     "n": 10,
+     "bn": {
+      "t": "পদার্থবিজ্ঞান",
+      "id": "1butSoI_Azj9szRutRycXqFBN6T-EfG9L"
+     }
+    },
+    {
+     "n": 11,
+     "bn": {
+      "t": "রসায়ন",
+      "id": "1UDwHDfqFMToPTrq4GCZ7bc-R1oWFKAna"
+     }
+    },
+    {
+     "n": 12,
+     "bn": {
+      "t": "জীববিজ্ঞান",
+      "id": "16Tkk9scLsNr9Pn9jgLwHOYWOF0fnpKBD"
+     }
+    },
+    {
+     "n": 13,
+     "bn": {
+      "t": "উচ্চতর গণিত",
+      "id": "1TJiSwtu-Zi4L5tCeSeCcWtq4tBBcgWwr"
+     }
+    },
+    {
+     "n": 14,
+     "bn": {
+      "t": "পৌরনীতি ও নাগরিকতা",
+      "id": "1Zrb5hq0RLv-1PEMGVsn7-X0LDDIw-uyo"
+     }
+    },
+    {
+     "n": 15,
+     "bn": {
+      "t": "গার্হস্থ্যবিজ্ঞান",
+      "id": "1hssG9n0yKEsG5Y6_dUown2T4E4HUmjkG"
+     }
+    },
+    {
+     "n": 16,
+     "bn": {
+      "t": "কৃষিশিক্ষা",
+      "id": "1Ymtfu-xqPqaX9GwAeNo5q8yqEcJ4Rb7h"
+     }
+    },
+    {
+     "n": 17,
+     "bn": {
+      "t": "কুরআন মাজিদ ও তাজভিদ",
+      "id": "1Cpw25zwLigpxOlY_NOIj_R056GEbM0DG"
+     }
+    },
+    {
+     "n": 18,
+     "bn": {
+      "t": "আকাইদ ও ফিকহ",
+      "id": "1LQ5RWNTcOg3w1n9mPD_fubpxOpMqOXrB"
+     }
+    },
+    {
+     "n": 19,
+     "bn": {
+      "t": "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+      "id": "13MstdEbMTdP7cF2z463gtV3MHMe9tKqk"
+     }
+    },
+    {
+     "n": 20,
+     "bn": {
+      "t": "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+      "id": "1pOukZFtHMtn7eLaDUPy6awaZu8BXeSbM"
+     }
+    },
+    {
+     "n": 21,
+     "bn": {
+      "t": "হাদিস শরিফ",
+      "id": "1ZdYp6fx9FMye-9sV_Pu6HH2Rxl708Qh-"
+     }
+    },
+    {
+     "n": 22,
+     "bn": {
+      "t": "ইসলামের ইতিহাস",
+      "id": "1_1T6TRO-QOGxZ_SvcypzJKKthf0TJqBY"
+     }
+    }
+   ]
+  },
+  {
+   "id": "9-vocational",
+   "stream": "vocational",
+   "classes": [
+    9
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b99d9c4774958d7b706a4",
+   "books": []
+  },
+  {
+   "id": "10-vocational",
+   "stream": "vocational",
+   "classes": [
+    10
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/695b9994c4774958d7b705c5",
+   "books": []
+  },
+  {
+   "id": "11-12-general",
+   "stream": "general",
+   "classes": [
+    11,
+    12
+   ],
+   "year": 2026,
+   "page": "https://nctb.gov.bd/pages/static-pages/6ae03d7be0cf994829342115",
+   "books": [
+    {
+     "n": 1,
+     "bn": {
+      "t": "সাহিত্যপাঠ",
+      "id": "1Phwoz_V05F2-osoInOdhfyeO5JA8R8Oq"
+     },
+     "en": {
+      "t": "সাহিত্যপাঠ",
+      "id": "1Phwoz_V05F2-osoInOdhfyeO5JA8R8Oq"
+     }
+    },
+    {
+     "n": 2,
+     "bn": {
+      "t": "সহপাঠ",
+      "id": "12Ny1SzQIDpFXLS7InkPfuJUZHbIZyHrY"
+     },
+     "en": {
+      "t": "সহপাঠ",
+      "id": "12Ny1SzQIDpFXLS7InkPfuJUZHbIZyHrY"
+     }
+    },
+    {
+     "n": 3,
+     "bn": {
+      "t": "English for Today",
+      "id": "1Y_RjYybrW9YzXgsF517SFUlxshu2jOYb"
+     },
+     "en": {
+      "t": "English for Today",
+      "id": "1Y_RjYybrW9YzXgsF517SFUlxshu2jOYb"
+     }
+    },
+    {
+     "n": 4,
+     "bn": {
+      "t": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "id": "1MKVd6iyIwt9-4frohPbmw9aodZ2FEDkj"
+     },
+     "en": {
+      "t": "Information and Communication Technology",
+      "id": "1M41ItDU7oGZwVjkHo_wX8xKznfCUa5U4"
+     }
+    }
+   ]
+  }
+ ]
+}

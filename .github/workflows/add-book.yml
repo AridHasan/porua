@@ -1,0 +1,20 @@
+name: Add a book
+on:
+  workflow_dispatch:
+    inputs:
+      title: { description: "Title", required: true }
+      class: { description: "Class (for example 11 or 11,12)", required: true }
+      stream: { description: "Stream", type: choice, options: [bn, en, madrasa, vocational], default: bn }
+      link: { description: "Link to the PDF (Google Drive link shared with anyone, or https address)", required: true }
+      publisher: { description: "Publisher", default: "" }
+permissions: { contents: write }
+concurrency: { group: data }
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: node tools/add-book.mjs
+        env: { TITLE: "${{ inputs.title }}", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", LINK: "${{ inputs.link }}", PUBLISHER: "${{ inputs.publisher }}" }
+      - run: sh tools/save.sh "Add a book" data/extra.json

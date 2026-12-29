@@ -1,0 +1,66 @@
+// The lesson as a journey: one small idea at a time, and something to do after each.
+import { state, save, log, award, L, num, esc, $, $$, toast, dayKey, shuffle } from './core.js';
+import { pool, next, ladder } from './bank.js';
+import * as G from './games.js';
+import { LABS, run } from './labs.js';
+import { show3d } from './scene3d.js';
+import { bird, icon } from './icons.js';
+import { act } from './acts.js';
+import { sound } from './sound.js';
+import { readAloud, quiet, noVoice } from './voice.js';
+
+/** A lesson may have one 3D scene (older files) or several, each tied to a step. */
+export const scenesOf = p => p.scenes?.length ? p.scenes : p.scene ? [p.scene] : [];
+/** Builds the path from whatever the lesson has. */
+export function plan(p) {
+  const qs = pool(p), used = new Set(), out = [{ k: 'hook' }], at3 = scenesOf(p).map((s, j) => ({ k: '3d', j, at: s.at ?? null })), extra = [LABS[p.lab] && { k: 'lab' }, p.match?.length > 2 && { k: 'match' }, p.order?.items?.length > 2 && { k: 'order' }, p.sort && { k: 'sort' }].filter(Boolean);
+  p.summary.forEach((s, i) => {
+    out.push({ k: 'say', i }); const f = (p.fill || []).find(x => x.s === i), q = qs.filter(x => x.s === i && !used.has(x.id)).sort((a, b) => a.lv - b.lv)[0] || (qs[0]?.s === undefined && qs.find(x => !used.has(x.id)));
+    if (f) out.push({ k: 'fill', f }); if (q && (!f || i % 2)) { used.add(q.id); out.push({ k: 'q', id: q.id }); } const here = at3.filter(x => x.at === i); if (here.length) here.forEach(x => { out.push(x); at3.splice(at3.indexOf(x), 1); }); else { const free = at3.find(x => x.at === null || x.at < i); if (free) { out.push(free); at3.splice(at3.indexOf(free), 1); } else if (extra.length) out.push(extra.shift()); }
+    (p.acts || []).forEach((a, j) => { if (a.at === i) out.push({ k: 'act', j }); });
+  });
+  at3.forEach(x => out.push(x)); extra.forEach(x => out.push(x)); out.push({ k: 'final' }); return out;
+}
+export function learn(root, p, { exit, openPage, title, child }) {
+  const key = `${p.book}:${p.no}`, steps = plan(p), qs = pool(p), rec = state.learn[key] ||= { step: 0, stars: 0 }; let i = rec.step >= steps.length - 1 || rec.done ? 0 : rec.step, stopStep = null, good = 0, all = 0, alive = true;
+  root.innerHTML = `<div class="learn"><header><button class="ib" id="ln-x" aria-label="${L('বন্ধ করো', 'Close')}">${icon('x')}</button><div class="path" role="progressbar" aria-label="${esc(title)}"><i></i></div><button class="ib" id="ln-back" aria-label="${L('আগের ধাপ', 'Previous step')}">${icon('undo')}</button></header><div class="stagebox" id="ln-s"></div></div>`;
+  const box = $('#ln-s'), mark = ok => { all++; if (ok) good++; };
+  $('#ln-x').onclick = exit; $('#ln-back').onclick = () => { if (i) { i--; show(); } };
+  const go = () => { i++; rec.step = Math.max(rec.step || 0, i); save(); show(); };
+  const nextBtn = (t = L('এগিয়ে যাও', 'Continue')) => `<button class="btn wide" data-next>${t}</button>`, bind = () => { $('[data-next]', box).onclick = () => { sound('tap'); go(); }; };
+  function words(t) { let h = esc(t); for (const w of [...(p.words || [])].sort((a, b) => b.w.length - a.w.length)) { const e = esc(w.w); if (h.includes(e) && !h.includes(`>${e}<`)) h = h.replace(e, `<button class="gl" data-w="${esc(w.m)}">${e}</button>`); } return h; }
+  const talk = (html, mood = '') => `<div class="talk">${child ? bird(mood) : ''}<div class="bubble">${html}</div></div>`;
+  function show() {
+    stopStep?.(); stopStep = null; quiet(); if (!alive) return; const s = steps[i]; box.className = 'stagebox in-' + s.k; $('.path i', root).style.width = i / (steps.length - 1) * 100 + '%'; $('#ln-back').disabled = !i; scrollTo(0, 0);
+    if (s.k === 'hook') { box.innerHTML = `${talk(`<p class="big">${esc(p.hook || p.goal)}</p>`, 'think')}<p>${L('উত্তরটা মনে মনে ভাবো। তারপর চলো দেখি তুমি ঠিক ভেবেছিলে কি না।', 'Have a guess first. Then let us see if you were right.')}</p><p class="dim">${L('এই পাঠ শেষে:', 'By the end:')} ${esc(p.goal)}</p>${nextBtn(L('চলো শুরু করি', 'Let’s go'))}`; bind(); }
+    if (s.k === 'say') {
+      const x = p.summary[s.i], parts = x.t.match(/[^।.?!]+[।.?!]+(?=\s|$)|[^।.?!]+$/g)?.map(t => t.trim()).filter(Boolean) || [x.t]; let n = 1;
+      box.innerHTML = `<h2>${esc(x.h)}</h2>${talk('<div class="lines"></div>')}<div class="row wrap"><button class="btn quiet" data-hear>${icon('sound')} ${L('শোনাও', 'Listen')}</button>${x.p && openPage ? `<button class="btn quiet" data-p>${L('বইয়ের পাতা', 'Book page')}</button>` : ''}</div><p class="mean" aria-live="polite"></p>${nextBtn()}`;
+      const lines = $('.lines', box), draw = () => { lines.innerHTML = parts.slice(0, n).map((t, k) => `<p class="${k === n - 1 ? 'new' : ''}">${words(t)}</p>`).join(''); $('[data-next]', box).textContent = n < parts.length ? L('তারপর?', 'And then?') : L('বুঝেছি', 'Got it'); $$('.gl', box).forEach(b => b.onclick = () => { $('.mean', box).innerHTML = `<b>${esc(b.textContent)}</b>: ${esc(b.dataset.w)}`; sound('tap'); }); };
+      draw(); $('[data-next]', box).onclick = () => { sound('tap'); if (n < parts.length) { n++; draw(); } else { log('pages'); go(); } };
+      const hear = async () => { n = parts.length; draw(); if (!await readAloud([x.h + '।', ...parts], { lang: p.lang, mark: k => { if (box.contains(lines)) $$('.lines p', box).forEach((e, j) => e.classList.toggle('read', j === k - 1)); } })) toast(noVoice(L)); };
+      $('[data-hear]', box).onclick = hear; if (state.auto) hear();
+      if ($('[data-p]', box)) $('[data-p]', box).onclick = () => openPage(x.p);
+    }
+    if (s.k === 'q') G.question(box, qs.find(q => q.id === s.id), { retry: true, openPage, after: ok => { mark(ok); go(); } });
+    if (s.k === 'fill') G.fill(box, s.f, ok => { mark(ok); go(); });
+    if (s.k === 'match') G.match(box, p.match, go); if (s.k === 'sort') G.sort(box, p.sort, go); if (s.k === 'order') G.order(box, p.order, go);
+    if (s.k === 'act') act(box, p.acts[s.j], ok => { mark(ok); go(); });
+    if (s.k === '3d' || s.k === 'lab') {
+      box.innerHTML = `<h2>${s.k === '3d' ? esc(scenesOf(p)[s.j].title) : L(...LABS[p.lab].t)}</h2><div class="lab"></div>${nextBtn(L('দেখা হলো, এগোই', 'Seen it, continue'))}`; bind();
+      if (s.k === 'lab') stopStep = run[p.lab]($('.lab', box)); else { let off, dead; stopStep = () => { dead = true; off?.(); }; show3d($('.lab', box), scenesOf(p)[s.j]).then(f => dead ? f() : off = f); }
+    }
+    if (s.k === 'final') {
+      const lad = ladder(key), used = new Set(); let n = 0, right = 0; const size = Math.min(3, qs.length);
+      const one = () => { const it = n < size && next(qs, used, lad.lv); if (!it) return finish(right, size); used.add(it.id); G.question(box, it, { openPage, last: n + 1 >= size, head: `<p class="dim">${L('শেষ যাচাই', 'Final check')} ${num(n + 1)}/${num(size)}</p>`, after: ok => { mark(ok); lad.step(ok); if (ok) right++; n++; one(); } }); }; one();
+    }
+  }
+  function finish() {
+    const pc = all ? good / all : 1, stars = pc >= .85 ? 3 : pc >= .6 ? 2 : 1; const firstTime = !rec.done; rec.done ||= dayKey(); rec.stars = Math.max(rec.stars || 0, stars); rec.step = 0; if (firstTime) { G.lessonCards(p); award(20 * stars); } save(); sound('win');
+    $('.path i', root).style.width = '100%';
+    box.innerHTML = `<div class="finish">${child ? bird('happy') : ''}<div class="stars" role="img" aria-label="${L(`${num(stars)}টি ফুল`, `${stars} of 3 flowers`)}">${[1, 2, 3].map(n => icon('flower', n <= stars ? 'on' : '')).join('')}</div><p class="big">${[, L('শেষ করেছ! আরেকবার করলে আরও পাকা হবে।', 'You finished. One more go will make it stick.'), L('ভালো হয়েছে! দু-একটা জায়গা আবার দেখো।', 'Well done. One or two spots need another look.'), L('দারুণ! পাঠটা তোমার আয়ত্তে।', 'Excellent. This lesson is yours.')][stars]}</p>
+      <p>${esc(p.hook || '')}</p><p class="dim">${L('এবার উত্তরটা কাউকে নিজের ভাষায় বুঝিয়ে বলো। বোঝাতে পারলেই শেখা হয়।', 'Now explain the answer to someone in your own words. If you can teach it, you know it.')}</p>${firstTime ? `<p class="dim">${L(`${num(p.cards.length)}টি কার্ড তোমার তালিকায় যোগ হলো।`, `${p.cards.length} cards were added to your deck.`)}</p>` : ''}<button class="btn wide" id="ln-end">${L('শেষ', 'Done')}</button></div>`;
+    $('#ln-end').onclick = exit;
+  }
+  show(); return () => { alive = false; stopStep?.(); quiet(); };
+}
