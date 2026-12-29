@@ -16,16 +16,44 @@ export function chosenBooks(set, { cls = 0, stream = '', ids = [] } = {}) {
 }
 /** Every different PDF in the catalogue and in the books you added, newest school year first. */
 export function allBooks({ earlier } = {}) {
-  const out = new Map(), shelves = [...read('catalog.json').shelves, ...read('extra.json', { shelves: [] }).shelves];
+  const out = new Map(), shelves = [...fill(read('catalog.json').shelves), ...read('extra.json', { shelves: [] }).shelves];
   for (const s of shelves) for (const b of s.books) for (const [k, stream] of [['bn', s.stream === 'general' ? 'bn' : s.stream], ['en', 'en']]) {
     const v = b[k]; if (v && !out.has(v.id)) out.set(v.id, { id: v.id, title: v.t, alt: v.alt, url: v.url, cls: s.classes[0], classes: s.classes, stream, year: s.year || 0, n: b.n, lang: langOf(v.t, stream) });
     if (earlier && v?.prev && !out.has(v.prev)) out.set(v.prev, { id: v.prev, title: v.t, cls: s.classes[0], classes: s.classes, stream, year: v.prevY || s.year - 1, n: b.n, lang: langOf(v.t, stream) });
   }
   return [...out.values()].sort((a, b) => b.year - a.year || a.n - b.n || a.cls - b.cls);
 }
+/** NCTB's own second download links, collected by hand from its pages (tools/known-books.json). They keep working when Google Drive's limit is reached or the crawler cannot read nctb.gov.bd. */
+const KNOWN = process.env.DATA_DIR ? new URL('known-books.json', ROOT) : new URL('known-books.json', import.meta.url); let known = null;
+export const knownShelves = () => known ||= (() => { try { return JSON.parse(fs.readFileSync(KNOWN, 'utf8')).shelves; } catch { return []; } })();
+/** Adds missing links and missing shelves to a list of shelves. Newer school years are left alone. */
+export function fill(shelves, more = knownShelves()) {
+  const out = structuredClone(shelves); for (const k of more) {
+    const s = out.find(x => x.id === k.id); if (!s) { out.push(structuredClone(k)); continue; } if ((s.year || 0) > k.year) continue; if (!s.books.length) { Object.assign(s, structuredClone(k)); continue; }
+    const alt = new Map(k.books.flatMap(b => [b.bn, b.en]).filter(v => v?.alt).map(v => [v.id, v.alt])); for (const b of s.books) for (const v of [b.bn, b.en]) if (v && !v.alt && alt.has(v.id)) v.alt = alt.get(v.id);
+  } return out.sort((a, b) => a.classes[0] - b.classes[0] || a.stream.localeCompare(b.stream));
+}
+const altOf = id => { for (const s of knownShelves()) for (const b of s.books) for (const v of [b.bn, b.en]) if (v?.id === id) return v.alt; };
 const isPdf = b => b.length > 1000 && String.fromCharCode(...b.slice(0, 1024)).includes('%PDF');
+/** What each server did in this run, for the owner's live view: { host: { ok, bad, why } }. */
+export const hosts = {};
+const FRIEND = { 'drive.egovcloud.gov.bd': 'Government drive', 'drive.usercontent.google.com': 'Google Drive', 'github.com': 'Our own copy' }, lanes = new Map();
+/** At most two downloads at a time from one server, so a busy government server is not flooded. */
+async function lane(host, work) { const l = lanes.get(host) || { n: 0, wait: [] }; lanes.set(host, l); if (l.n >= 2) await new Promise(k => l.wait.push(k)); else l.n++; try { return await work(); } finally { const next = l.wait.shift(); if (next) next(); else l.n--; } }
+async function download(u) {
+  const r = await fetch(u, { signal: AbortSignal.timeout(+(process.env.PDF_TIMEOUT || 480000)), redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Porua/1.0)', Accept: 'application/pdf,*/*' } }), d = new Uint8Array(await r.arrayBuffer());
+  if (r.ok && isPdf(d)) return d; const page = new TextDecoder().decode(d.slice(0, 6000));
+  if (/quota|too many users|limit exceeded/i.test(page)) throw Object.assign(new Error('its download limit for this file is used up for now'), { k: 'drive', final: true });
+  throw Object.assign(new Error(r.ok ? 'it answered with a web page instead of the PDF' : `it answered ${r.status}`), { final: r.status < 500 && r.status !== 429 && r.status !== 408 });
+}
+const reason = e => e.cause?.code || e.cause?.message || (e.name === 'TimeoutError' ? 'it took too long' : e.message);
+/** Gets a book: our own copy, then the government drive (NCTB's link 2), then Google Drive (NCTB's link 1). Brief trouble is tried three times. */
 export async function getPdf(b, copies = {}) {
-  const drive = process.env.DRIVE_BASE || 'https://drive.usercontent.google.com/download', c = copies[b.id], repo = process.env.GITHUB_REPOSITORY, from = [c?.r && repo && `https://github.com/${repo}/releases/download/${c.r}/${b.id}.pdf`, b.url, /^1[\w-]{32}$/.test(b.id) && `${drive}?id=${b.id}&export=download&confirm=t`, b.alt && b.alt.replace(/\/+$/, '') + '/download'].filter(Boolean); let why = 'no address';
-  for (const u of from) try { const r = await fetch(u, { signal: AbortSignal.timeout(300000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Porua/1.0)' } }), d = new Uint8Array(await r.arrayBuffer()); if (r.ok && isPdf(d)) return d; why = `${new URL(u).host} did not return a PDF`; } catch (e) { why = `${new URL(u).host}: ${e.message}`; }
-  throw Object.assign(new Error(why), { k: 'pdf' });
+  const drive = process.env.DRIVE_BASE || 'https://drive.usercontent.google.com/download', c = copies[b.id], repo = process.env.GITHUB_REPOSITORY, alt = b.alt || altOf(b.id), from = [c?.r && repo && `https://github.com/${repo}/releases/download/${c.r}/${b.id}.pdf`, b.url, alt && alt.replace(/\/+$/, '').replace(/\/download$/, '') + '/download', /^1[\w-]{32}$/.test(b.id) && `${drive}?id=${b.id}&export=download&confirm=t`].filter(Boolean), why = [], kinds = [];
+  for (const u of from) {
+    const host = new URL(u).host, h = hosts[host] ||= { ok: 0, bad: 0 }; let last;
+    for (let go = 0; go < 3; go++) try { const d = await lane(host, () => download(u)); h.ok++; return d; } catch (e) { last = e; if (e.final) break; if (go < 2) await sleep(+(process.env.PDF_RETRY_MS || 8000) * (go + 1)); }
+    h.bad++; h.why = reason(last); why.push(`${FRIEND[host] || host}: ${h.why}`); kinds.push(last.k || 'pdf');
+  }
+  throw Object.assign(new Error(why.join('; ') || 'no address'), { k: kinds.length && kinds.every(k => k === 'drive') ? 'drive' : 'pdf' });
 }

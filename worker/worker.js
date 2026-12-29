@@ -170,13 +170,14 @@ async function pdf(id, req, env, cors, json) {
   // Only books in the published catalogue are passed through, so this cannot be used as an open proxy.
   const cat = await fetch(env.CATALOG_URL, { cf: { cacheTtl: 600, cacheEverything: true } });
   if (!cat.ok) return json({ code: 'catalog' }, 502);
-  const known = (await cat.json()).shelves.some(s => s.books.some(b => [b.bn?.id, b.en?.id, b.bn?.prev, b.en?.prev].includes(id)));
+  const books = (await cat.json()).shelves.flatMap(s => s.books.flatMap(b => [b.bn, b.en])).filter(Boolean), known = books.some(v => v.id === id || v.prev === id);
   const copies = env.BOOKS_URL ? await fetch(env.BOOKS_URL, { cf: { cacheTtl: 600, cacheEverything: true } }).then(r => r.ok ? r.json() : {}).catch(() => ({})) : {}, copy = copies[id];
   if (!known && !copy) return json({ code: 'unknown_book' }, 404);
   const h = {}, range = req.headers.get('Range'); if (range && /^bytes=\d*-\d*$/.test(range)) h.Range = range;
-  const from = copy?.r && env.RELEASES ? `${env.RELEASES}/${copy.r}/${id}.pdf` : `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`; // our own fast copy first, Google Drive otherwise
-  const r = await fetch(from, { method: req.method, headers: h, cf: { cacheTtl: 604800, cacheEverything: true } });
-  if (!r.ok || /text\/html/.test(r.headers.get('Content-Type') || '')) return json({ code: 'source' }, 502); // Drive answers with a web page when it is over quota
+  // Our own copy first, then the government drive (NCTB's second link), then Google Drive, which often reaches its limit at the new year.
+  const alt = books.find(v => v.id === id)?.alt, from = [copy?.r && env.RELEASES && `${env.RELEASES}/${copy.r}/${id}.pdf`, /^https:\/\/drive\.egovcloud\.gov\.bd\/index\.php\/s\/\w+$/.test(alt || '') && alt + '/download', `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`].filter(Boolean); let r;
+  for (const u of from) { const x = await fetch(u, { method: req.method, headers: h, cf: { cacheTtlByStatus: { '200-299': 604800, '300-599': 0 }, cacheEverything: true } }).catch(() => null); if (x?.ok && !/text\/html/.test(x.headers.get('Content-Type') || '')) { r = x; break; } } // a web page instead of a PDF means a limit or an error
+  if (!r) return json({ code: 'source' }, 502);
   const out = new Headers(cors); for (const k of ['Content-Length', 'Content-Range', 'Accept-Ranges']) if (r.headers.get(k)) out.set(k, r.headers.get(k));
   out.set('Content-Type', 'application/pdf'); out.set('Cache-Control', 'public, max-age=604800');
   return new Response(r.body, { status: r.status, headers: out });

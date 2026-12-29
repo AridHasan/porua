@@ -1,6 +1,6 @@
 // Writes extra test questions with Gemini, so a test on the same chapters never has to look the same twice.
 // Few requests a day are free, so the chapters with the fewest question sets come first.
-import { PDFDocument } from 'pdf-lib'; import { getPdf, read, write, settings, chosenBooks, dhakaDay } from './lib.mjs'; import { ai, Quota, goLive, S, I, B, A, O } from './ai.mjs'; import { tracker } from './live.mjs';
+import { PDFDocument } from 'pdf-lib'; import { getPdf, hosts, read, write, settings, chosenBooks, dhakaDay } from './lib.mjs'; import { ai, Quota, goLive, S, I, B, A, O } from './ai.mjs'; import { tracker } from './live.mjs';
 const env = process.env, set = settings(), STOP = Date.now() + (+(env.MAX_MINUTES || 300)) * 60000, MAX = +(env.MAX_SETS || 400), HANDS = +(env.HANDS || 4), LIVE_MS = +(env.LIVE_MINUTES || 60) * 60000;
 const str = s => typeof s === 'string' && s.trim().length > 0, plain = s => s.normalize('NFC').toLowerCase().replace(/[\s।,.?!'"‘’“”():;-]/g, '');
 /** Keeps questions that are complete, new, and answered the same way by a second model that did not see the first answers. */
@@ -14,7 +14,7 @@ export function tidySet(r, agree, old, len) {
 }
 const SET = O({ quiz: A(O({ q: S, o: A(S), a: I, why: S, p: I, lv: I })), tf: A(O({ t: S, ok: B })), pairs: A(O({ left: S, right: S })), written: A(O({ stem: S, parts: A(O({ q: S, m: I, a: S })) })) }), CHECK = O({ quiz: A(I), tf: A(B) });
 async function main() {
-  const T = tracker('tests', () => left()), left = () => ({ of: total, got: made, models: seen() }); let total = 0, made = 0, seen = () => ({});
+  const T = tracker('tests', () => left()), left = () => ({ of: total, got: made, models: seen(), hosts }); let total = 0, made = 0, seen = () => ({});
   if (!env.GEMINI_API_KEY) { console.log('No GEMINI_API_KEY secret, so no tests were written.'); return T.end('error', 'nokey'); } if (set.paused || !set.tests) { console.log('Test writing is switched off in the admin panel.'); return T.end('paused'); }
   const bot = ai(set.testModels, e => T.ask(e)), index = read('packs/index.json', {}), have = read('packs/tests.json', {}), copies = read('books.json', {}), books = new Map(chosenBooks(set, { cls: +env.CLASS || 0, stream: env.STREAM || '' }).map(b => [b.id, b])), docs = new Map(); let failed = 0, live = Date.now(), halt = null;
   const doc = job => { if (!docs.has(job.id)) { if (docs.size > 8) docs.delete(docs.keys().next().value); docs.set(job.id, getPdf(job, copies).then(d => PDFDocument.load(d, { ignoreEncryption: true }))); } return docs.get(job.id); };

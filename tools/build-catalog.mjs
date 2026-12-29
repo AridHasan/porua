@@ -2,7 +2,7 @@
 // It takes the newest school year it can find. A class whose new books are not out yet keeps last year's.
 //   node tools/build-catalog.mjs
 import fs from 'node:fs';
-import { pathToFileURL } from 'node:url';
+import { pathToFileURL } from 'node:url'; import { fill } from './lib.mjs';
 const HOME = process.env.NCTB_HOME || 'https://nctb.gov.bd/', OUT = new URL('../data/catalog.json', import.meta.url);
 const KNOWN = { 2025: '/pages/static-pages/6922df2c933eb65569e20586', 2026: '/pages/static-pages/695b97ffc4774958d7b70329' };
 const bn2en = s => s.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
@@ -108,13 +108,13 @@ export function merge(old, fresh) {
   return out.sort((a, b) => a.classes[0] - b.classes[0] || a.stream.localeCompare(b.stream));
 }
 async function main() {
-  const old = JSON.parse(fs.readFileSync(OUT, 'utf8')), found = { ...Object.fromEntries(Object.entries(KNOWN).map(([y, p]) => [y, new URL(p, HOME).href])) };
-  try { for (const l of links(unwrap(await get(HOME)), HOME)) { const m = bn2en(l.text).match(/(20\d\d)\s*শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক/); if (m) found[m[1]] = l.url; } } catch (e) { console.log('Home page not reachable:', e.message); }
-  let shelves = old.shelves, ok = false;
-  for (const y of Object.keys(found).map(Number).sort((a, b) => a - b).slice(-2)) try { shelves = merge({ shelves }, await crawlYear(found[y], y)); ok = true; } catch (e) { console.log(`Year ${y} failed:`, e.message); }
-  if (!ok) { console.error('NCTB could not be read. The catalogue was left as it is.'); process.exit(1); }
-  if (JSON.stringify(shelves) === JSON.stringify(old.shelves)) return console.log('Nothing new.');
-  fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString().slice(0, 10), shelves }, null, 1));
-  console.log('Saved', shelves.reduce((a, s) => a + s.books.length, 0), 'titles on', shelves.length, 'shelves.');
+  // First everything already known about NCTB's books, so the app is complete even when its site cannot be reached. Then the newest lists from the site itself.
+  const old = JSON.parse(fs.readFileSync(OUT, 'utf8')), found = { ...Object.fromEntries(Object.entries(KNOWN).map(([y, p]) => [y, new URL(p, HOME).href])) }; let shelves = fill(old.shelves), ok = false, problem = '';
+  const save = () => { const out = { updated: old.updated, ...(problem ? { problem } : {}), shelves }; if (JSON.stringify(shelves) !== JSON.stringify(old.shelves)) out.updated = new Date().toISOString().slice(0, 10); if (JSON.stringify(out) === JSON.stringify(old)) return console.log('Nothing new.'); fs.writeFileSync(OUT, JSON.stringify(out, null, 1)); console.log('Saved', shelves.reduce((a, s) => a + s.books.length, 0), 'titles on', shelves.length, 'shelves.'); };
+  if (process.argv.includes('--offline')) { problem = old.problem || ''; return save(); }
+  const why = e => `${e.message}${e.cause ? ` (${e.cause.code || e.cause.message})` : ''}`;
+  try { for (const l of links(unwrap(await get(HOME)), HOME)) { const m = bn2en(l.text).match(/(20\d\d)\s*শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক/); if (m) found[m[1]] = l.url; } } catch (e) { console.log('Home page not reachable:', problem = why(e)); }
+  for (const y of Object.keys(found).map(Number).sort((a, b) => a - b).slice(-2)) try { const got = await crawlYear(found[y], y); if (![...got.values()].some(s => s.books.length)) throw new Error('its pages held no book lists'); shelves = fill(merge({ shelves }, got)); ok = true; } catch (e) { console.log(`Year ${y} failed:`, problem = why(e)); }
+  if (ok) problem = ''; save(); if (!ok) { console.error('NCTB could not be read. The books already known are still used.'); process.exitCode = 1; }
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

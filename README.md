@@ -90,6 +90,8 @@ The tutor is in the book reader and inside every lesson, where it knows which st
 
 **Live view, at the top of Today.** It refreshes every 15 seconds: each book and chapter being written, its pages and step, how long it has taken, how much is left and when it should finish, what is next in line, and every prompt sent to the AI with the reply. The robot reports every 30 seconds on the branches `live-lessons` and `live-tests`. In a public repository anyone who looks there can read those prompts. They hold book text and instructions, never keys or anything about students.
 
+**Where the books come from**, in the same live view, shows how many books each server delivered and the exact reason for any that failed. If not one book could be downloaded, the headline says so instead of "round finished".
+
 **Test the tutor** sends four real questions through your Worker and shows each answer, how long it took, and the real error if something is wrong. **Your own instruction to the AI**, under Lesson plan, is added to every new lesson.
 
 - **Today:** how many books got a chapter, what is running, and buttons to make lessons, make tests or look for new books right now.
@@ -102,7 +104,8 @@ The tutor is in the book reader and inside every lesson, where it knows which st
 ## What happens by itself, four times a day
 
 1. **Looks for new books** on nctb.gov.bd. When 2027 books appear they replace that class's 2026 books. Classes that are not out yet keep last year's.
-2. **Copies the books**, at the same time as lessons are written, to your repository's Releases, compressed, so nobody waits for NCTB's servers. As many as fit (600 MB) are placed right inside the site; the rest come through the Worker.
+2. **Downloads each book** from the government drive (NCTB's "download link 2") first and Google Drive ("link 1") second. Google often answers "quota exceeded" around the new year, when the whole country downloads the same files. The links of 329 books are kept in `tools/known-books.json`, so this works even when nctb.gov.bd itself cannot be read. A book that fails is tried again 20 and 40 minutes later in the same run, and in every later run. At most two downloads at a time go to one server.
+   **Copies the books**, at the same time as lessons are written, to your repository's Releases, compressed, so nobody waits for NCTB's servers. As many as fit (600 MB) are placed right inside the site; the rest come through the Worker.
 3. **Writes one new chapter for every unfinished book, every day**, whether or not anybody opened the app. Gemma 4 31B reads the pages a few at a time and writes the lesson; Gemma 4 26B answers every question without seeing the first answers, and questions where they disagree are dropped. If a chapter fails, the next one is tried the same day.
 4. **Writes extra test questions and game material with Gemini**, chapters with the fewest sets first. A second Gemini model checks the answers.
 5. **Publishes** the first lesson straight away and the rest about every 30 minutes, with a note on every lesson that AI wrote it. If a step fails it opens an issue in the repository, and GitHub emails you.
