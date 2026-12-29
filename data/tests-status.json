@@ -1,8 +1,17 @@
 {
  "day": "2026-12-30",
- "at": "2026-12-29T20:12:28.748Z",
- "sets": 0,
- "problems": 3,
- "total": 0,
- "models": {}
+ "at": "2026-12-29T22:53:04.308Z",
+ "sets": 2,
+ "problems": 1,
+ "total": 2,
+ "models": {
+  "gemini-4-hydrogen": {
+   "calls": 3,
+   "tokens": 20767
+  },
+  "gemini-3.8-flash": {
+   "calls": 2,
+   "tokens": 13946
+  }
+ }
 }
