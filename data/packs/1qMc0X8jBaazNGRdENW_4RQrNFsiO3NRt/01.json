@@ -1,0 +1,743 @@
+{
+ "book": "1qMc0X8jBaazNGRdENW_4RQrNFsiO3NRt",
+ "no": 1,
+ "title": "Information and Communication Technology and Our Bangladesh",
+ "lang": "en",
+ "from": 6,
+ "to": 22,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-30",
+ "at": "2026-12-30T12:46:20.403Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "How can a single computer or a mobile phone change the way our entire country works?",
+ "goal": "Students will understand the history of ICT, the various digital services in Bangladesh, and how ICT impacts daily life.",
+ "summary": [
+  {
+   "h": "The Roots of ICT",
+   "t": "Learn about the pioneers who built our digital world. From Babbage to Zuckerberg, these people changed everything.",
+   "p": 8
+  },
+  {
+   "h": "Digital Learning",
+   "t": "E-learning uses the internet and multimedia to make studying easier. It helps solve problems like large class sizes.",
+   "p": 11
+  },
+  {
+   "h": "Smart Government",
+   "t": "E-governance makes government tasks faster and more transparent. You can check results or pay bills online.",
+   "p": 13
+  },
+  {
+   "h": "Life Made Easy",
+   "t": "E-services like e-ticketing and e-healthcare save us time. Farmers even get instructions via SMS!",
+   "p": 14
+  },
+  {
+   "h": "Shopping and Jobs",
+   "t": "E-commerce lets you buy things online. ICT also creates many new jobs in software and web development.",
+   "p": 16
+  },
+  {
+   "h": "A Digital Bangladesh",
+   "t": "The launch of Bangladesh satellite-1 is a huge step. We are building a better future through technology.",
+   "p": 20
+  }
+ ],
+ "words": [
+  {
+   "w": "E-learning",
+   "m": "Using ICT tools like the internet to enhance teaching and learning."
+  },
+  {
+   "w": "E-governance",
+   "m": "Using digital methods to improve government administration and transparency."
+  },
+  {
+   "w": "E-commerce",
+   "m": "Buying and selling goods online using digital payments."
+  },
+  {
+   "w": "E-service",
+   "m": "Services provided online or via mobile phones to save time and effort."
+  },
+  {
+   "w": "E-healthcare",
+   "m": "Getting medical advice remotely via mobile phones."
+  },
+  {
+   "w": "E-ticketing",
+   "m": "Purchasing travel tickets online to avoid long queues."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who is known as the father of the modern computer?",
+   "a": "Charles Babbage."
+  },
+  {
+   "q": "Who is recognized as the pioneer of the programming concept?",
+   "a": "Ada Lovelace."
+  },
+  {
+   "q": "What does e-learning use to enhance teaching?",
+   "a": "The internet, multimedia, and CD-ROMs."
+  },
+  {
+   "q": "What is the main goal of e-governance?",
+   "a": "To improve government administration, transparency, and accountability."
+  },
+  {
+   "q": "What is an example of an e-service for farmers?",
+   "a": "Receiving supply instructions via SMS."
+  },
+  {
+   "q": "What is e-commerce?",
+   "a": "Buying and selling goods online."
+  },
+  {
+   "q": "What is the purpose of LinkedIn?",
+   "a": "Professional networking and job searching."
+  },
+  {
+   "q": "How can e-ticketing help travelers?",
+   "a": "It allows them to purchase tickets online and avoid queues."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who is known as the father of the modern computer?",
+   "o": [
+    "Ada Lovelace",
+    "Charles Babbage",
+    "Bill Gates",
+    "Steve Jobs"
+   ],
+   "a": 1,
+   "why": "Charles Babbage designed the Difference Engine and Analytical Engine.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which person is recognized as the pioneer of the programming concept?",
+   "o": [
+    "Charles Babbage",
+    "Bill Gates",
+    "Ada Lovelace",
+    "Mark Zuckerberg"
+   ],
+   "a": 2,
+   "why": "Ada Lovelace worked with Babbage and is recognized as the programming pioneer.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Who invented the World Wide Web (WWW)?",
+   "o": [
+    "Tim Berners-Lee",
+    "Bill Gates",
+    "Steve Jobs",
+    "Mark Zuckerberg"
+   ],
+   "a": 0,
+   "why": "Timothy John Berners Lee invented the WWW.",
+   "p": 11,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is the main purpose of e-learning?",
+   "o": [
+    "To replace teachers entirely",
+    "To make studying easier using internet and multimedia",
+    "To increase the cost of education",
+    "To make classrooms larger"
+   ],
+   "a": 1,
+   "why": "E-learning uses ICT tools to enhance teaching and solve problems like large class sizes.",
+   "p": 11,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "A farmer receives instructions via SMS about when to supply sugar cane. This is an example of which service?",
+   "o": [
+    "E-commerce",
+    "E-governance",
+    "E-service",
+    "E-learning"
+   ],
+   "a": 2,
+   "why": "Providing supply instructions via SMS is an e-service for farmers.",
+   "p": 14,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Which platform is best suited for professional networking and job searching?",
+   "o": [
+    "Instagram",
+    "Facebook",
+    "LinkedIn",
+    "Twitter"
+   ],
+   "a": 2,
+   "why": "LinkedIn is the primary platform for professional networking.",
+   "p": 17,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What technology is used in quantum computing?",
+   "o": [
+    "Microprocessors",
+    "Qubits",
+    "Transistors",
+    "Fibre optics"
+   ],
+   "a": 1,
+   "why": "Quantum computing uses qubits to solve complex tasks.",
+   "p": 10,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "If a student wants to learn a new language using the internet and videos, they are using:",
+   "o": [
+    "E-commerce",
+    "E-learning",
+    "E-governance",
+    "E-service"
+   ],
+   "a": 1,
+   "why": "Using internet and multimedia for learning is e-learning.",
+   "p": 11,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "Which of these is NOT a primary driver of the 21st-century economy?",
+   "o": [
+    "Traditional resources",
+    "Globalization",
+    "ICT",
+    "Knowledge"
+   ],
+   "a": 0,
+   "why": "The 21st century is defined by a knowledge-based economy rather than traditional resources.",
+   "p": 7,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What was the invention of Guglielmo Marconi?",
+   "o": [
+    "The telephone",
+    "The radio",
+    "The computer",
+    "The e-mail"
+   ],
+   "a": 1,
+   "why": "Marconi is credited as the inventor of the radio.",
+   "p": 9,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these is a common way to pay for goods in e-commerce?",
+   "o": [
+    "Barter system",
+    "Cash on Delivery",
+    "Directly to the manufacturer",
+    "By exchanging services"
+   ],
+   "a": 1,
+   "why": "E-commerce allows payments via mobile banking, cards, or COD.",
+   "p": 16,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "How does the launch of Bangladesh satellite-1 help the country?",
+   "o": [
+    "It increases the speed of video games",
+    "It aids education, health, and national security",
+    "It makes social media more popular",
+    "It provides free internet to everyone"
+   ],
+   "a": 1,
+   "why": "The satellite launch is a significant step for national development.",
+   "p": 20,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "In a scenario where a person uses a mobile phone to get medical advice from a doctor far away, they are using:",
+   "o": [
+    "E-commerce",
+    "E-healthcare",
+    "E-service",
+    "E-governance"
+   ],
+   "a": 1,
+   "why": "E-healthcare enables remote medical advice via mobile phones.",
+   "p": 15,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a key skill for the 21st century?",
+   "o": [
+    "Physical strength",
+    "Critical thinking",
+    "Traditional farming",
+    "Manual labor"
+   ],
+   "a": 1,
+   "why": "Critical thinking and ICT proficiency are essential skills.",
+   "p": 7,
+   "lv": 2,
+   "s": 0
+  }
+ ],
+ "fill": [
+  {
+   "t": "The pioneer of the programming concept was ___.",
+   "o": [
+    "Ada Lovelace",
+    "Charles Babbage",
+    "Bill Gates"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "___ helps address challenges like large class sizes in Bangladesh.",
+   "o": [
+    "E-learning",
+    "E-commerce",
+    "E-governance"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Using digital methods to improve government administration is called ___.",
+   "o": [
+    "E-governance",
+    "E-commerce",
+    "E-learning"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "E-services like ___ allow people to collect land documents remotely.",
+   "o": [
+    "E-settlement records",
+    "E-ticketing",
+    "E-healthcare"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "___ involves buying and selling goods online.",
+   "o": [
+    "E-commerce",
+    "E-governance",
+    "E-learning"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "The launch of ___ was a significant step toward a Digital Bangladesh.",
+   "o": [
+    "Bangladesh satellite-1",
+    "Internet router",
+    "Mobile phone"
+   ],
+   "a": 0,
+   "s": 5
+  }
+ ],
+ "match": [],
+ "sort": {
+  "bins": [
+   "Social Networking",
+   "E-Services"
+  ],
+  "items": [
+   [
+    "Facebook",
+    0
+   ],
+   [
+    "Twitter",
+    0
+   ],
+   [
+    "Instagram",
+    0
+   ],
+   [
+    "LinkedIn",
+    0
+   ],
+   [
+    "E-ticketing",
+    1
+   ],
+   [
+    "E-healthcare",
+    1
+   ],
+   [
+    "e-permit for farmers",
+    1
+   ],
+   [
+    "E-settlement records",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to use E-governance for exam results",
+  "items": [
+   "Log in to the government portal",
+   "Search for your exam roll number",
+   "Select the result type",
+   "View and download the result"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is a student who lives in a remote village. He wants to learn advanced computer science, but his school has very few resources and a large class size. He decides to use the internet to watch educational videos and join online courses from global universities.",
+   "parts": [
+    {
+     "q": "What type of learning is Rahim using?",
+     "m": 1,
+     "a": "Rahim is using e-learning."
+    },
+    {
+     "q": "Explain two advantages of e-learning for students like Rahim.",
+     "m": 2,
+     "a": "Two advantages are: 1. It provides access to wide-ranging resources that are not available locally. 2. It helps solve the problem of large class sizes by allowing flexible learning."
+    },
+    {
+     "q": "Why is ICT proficiency considered a standard qualification for most jobs today?",
+     "m": 3,
+     "a": "ICT proficiency is essential because the 21st-century economy is knowledge-based. Most jobs now require digital skills to handle hardware, software, and web-based tasks efficiently."
+    },
+    {
+     "q": "How can e-governance and e-services improve the lives of the lives of people in rural areas?",
+     "m": 4,
+     "a": "E-governance improves lives by making government administration transparent and accountable. E-services like e-ticketing, e-healthcare, and e-permits for farmers allow people in rural areas to access services without traveling long distances, saving time and effort."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you use ICT in your school or home to help with your studies?",
+  "If you lived in a remote village, how could e-healthcare help your family?"
+ ],
+ "scenes": [
+  {
+   "title": "The Digital Network",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Server",
+     "d": "The main computer that stores and shares data with others.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      1.5,
+      0.5
+     ],
+     "c": "#444444"
+    },
+    {
+     "n": "Client PC 1",
+     "d": "A user computer that requests information from the server.",
+     "s": "box",
+     "p": [
+      -1.5,
+      -0.5,
+      0
+     ],
+     "z": [
+      0.4,
+      0.3,
+      0.4
+     ],
+     "c": "#888888"
+    },
+    {
+     "n": "Client PC 2",
+     "d": "A user computer that requests information from the server.",
+     "s": "box",
+     "p": [
+      1.5,
+      -0.5,
+      0
+     ],
+     "z": [
+      0.4,
+      0.3,
+      0.4
+     ],
+     "c": "#888888"
+    },
+    {
+     "n": "Connection 1",
+     "d": "The path data travels from server to client.",
+     "s": "cylinder",
+     "p": [
+      -0.75,
+      -0.25,
+      0
+     ],
+     "r": [
+      0,
+      90,
+      0
+     ],
+     "z": [
+      0.05,
+      0.05,
+      1
+     ],
+     "c": "#0000ff"
+    },
+    {
+     "n": "Connection 2",
+     "d": "The path data travels from server to client.",
+     "s": "cylinder",
+     "p": [
+      0.75,
+      -0.25,
+      0
+     ],
+     "r": [
+      0,
+      90,
+      0
+     ],
+     "z": [
+      0.05,
+      0.05,
+      1
+     ],
+     "c": "#0000ff"
+    }
+   ]
+  },
+  {
+   "title": "Bangladesh Satellite-1",
+   "at": 5,
+   "parts": [
+    {
+     "n": "Earth",
+     "d": "Our planet, which the satellite provides communication services to.",
+     "s": "sphere",
+     "p": [
+      0,
+      -1,
+      0
+     ],
+     "z": [
+      1.5,
+      1.5,
+      1.5
+     ],
+     "c": "#228b22"
+    },
+    {
+     "n": "Satellite Body",
+     "d": "The main structure of the satellite.",
+     "s": "box",
+     "p": [
+      0,
+      1.5,
+      0
+     ],
+     "z": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "c": "#cccccc"
+    },
+    {
+     "n": "Solar Panel 1",
+     "d": "Captures sunlight to power the satellite.",
+     "s": "box",
+     "p": [
+      -0.6,
+      1.5,
+      0
+     ],
+     "z": [
+      0.6,
+      0.1,
+      0.4
+     ],
+     "c": "#0000ff"
+    },
+    {
+     "n": "Solar Panel 2",
+     "d": "Same as Panel 1, but on the other side.",
+     "s": "box",
+     "p": [
+      0.6,
+      1.5,
+      0
+     ],
+     "z": [
+      0.6,
+      0.1,
+      0.4
+     ],
+     "c": "#0000ff"
+    },
+    {
+     "n": "Antenna",
+     "d": "Sends and receives signals to and from Earth.",
+     "s": "cone",
+     "p": [
+      0,
+      1.3,
+      0
+     ],
+     "z": [
+      0.2,
+      0.3
+     ],
+     "c": "#ffffff"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "Getting Government Help",
+   "text": "You want to check your exam results online instead of going to the office. What do you do?",
+   "options": [
+    {
+     "t": "Go to the school office and wait in a long line.",
+     "ok": false,
+     "say": "That takes a lot of time and effort!"
+    },
+    {
+     "t": "Visit the government web portal using a smartphone.",
+     "ok": true,
+     "say": "Correct! This is e-governance making your life easier."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 3,
+   "title": "tap everything that is an e-service",
+   "text": "Which of these help us save time and effort using ICT?",
+   "options": [
+    {
+     "t": "Booking a train ticket online",
+     "ok": true,
+     "say": "Yes, this is e-ticketing!"
+    },
+    {
+     "t": "Booking a ticket by going to the station",
+     "ok": false,
+     "say": "This is the traditional way, not an e-service."
+    },
+    {
+     "t": "t-Agriculture (SMS for farmers)",
+     "ok": true,
+     "say": "Yes, farmers get info via SMS!"
+    },
+    {
+     "t": "t-Healthcare (Online doctor consultation)",
+     "ok": true,
+     "say": "Yes, this is e-healthcare!"
+    },
+    {
+     "t": "t-Writing a letter by hand",
+     "ok": false,
+     "say": "This is not an ICT service."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.718,
+   "y": 0.833,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 8,
+   "x": 0.767,
+   "y": 0.454,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.211,
+   "y": 0.81,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 9,
+   "x": 0.764,
+   "y": 0.313,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 10,
+   "x": 0.264,
+   "y": 0.333,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 11,
+   "x": 0.76,
+   "y": 0.187,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 11,
+   "x": 0.241,
+   "y": 0.437,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 14,
+   "x": 0.714,
+   "y": 0.335,
+   "k": "q",
+   "i": 4
+  }
+ ]
+}
