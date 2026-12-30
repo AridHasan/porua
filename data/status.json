@@ -1,9 +1,9 @@
 {
  "day": "2026-12-30",
- "at": "2026-12-30T00:00:44.569Z",
+ "at": "2026-12-30T00:33:54.391Z",
  "running": true,
  "books": 329,
- "done": 1,
+ "done": 2,
  "whole": 0,
  "waiting": [
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy",
@@ -91,7 +91,6 @@
   "1hhab35eA0XHy8VqW6PYnJvgETgvZlAAE",
   "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk",
   "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw",
-  "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
   "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB",
   "1WwAgcX-CxgYEZv9kmjDDW5M-qzSJFxa3",
   "1vy3VXo5sKbdgsnsXBcJKIm3vOi0XpR5w",
@@ -335,16 +334,16 @@
   "1tCjLZUpzv3wKJPP8KCQlvgLOeKhJpcLQ",
   "1DUXoGjckESSMz-DDLhMX2H8x8pXv6cfj"
  ],
- "chapters": 1,
- "problems": 23,
+ "chapters": 2,
+ "problems": 32,
  "models": {
   "gemma-4-26b-a4b-it": {
-   "calls": 29,
-   "tokens": 56396
+   "calls": 32,
+   "tokens": 61345
   },
   "gemma-4-31b-it": {
-   "calls": 27,
-   "tokens": 49344
+   "calls": 42,
+   "tokens": 76006
   }
  },
  "log": [
@@ -356,9 +355,9 @@
   },
   {
    "d": "2026-12-30",
-   "books": 1,
+   "books": 2,
    "of": 329,
-   "chapters": 1
+   "chapters": 2
   }
  ]
 }

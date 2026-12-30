@@ -1,0 +1,769 @@
+{
+ "book": "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
+ "no": 1,
+ "title": "Our Environment",
+ "lang": "en",
+ "from": 6,
+ "to": 16,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-30",
+ "at": "2026-12-30T00:18:56.788Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "Did you know that everything around you is part of your environment?",
+ "goal": "You will be able to identify natural and social elements of your environment and learn how to keep it clean.",
+ "summary": [
+  {
+   "h": "What is Environment?",
+   "t": "The environment is everything around us. It consists of natural and social elements.",
+   "p": 6
+  },
+  {
+   "h": "Natural Elements",
+   "t": "These are things made by nature. Examples include the sun, water, and plants.",
+   "p": 6
+  },
+  {
+   "h": "Social Elements",
+   "t": "These are man-made things. Examples include houses and roads.",
+   "p": 6
+  },
+  {
+   "h": "Caring for our Environment",
+   "t": "We should keep our environment clean. This includes picking up litter and arranging our desks.",
+   "p": 14
+  }
+ ],
+ "words": [
+  {
+   "w": "Environment",
+   "m": "Everything that is around us."
+  },
+  {
+   "w": "Natural elements",
+   "m": "Things made by nature, like the sun and plants."
+  },
+  {
+   "w": "Social elements",
+   "m": "Things made by people, like roads and houses."
+  },
+  {
+   "w": "Litter",
+   "m": "Trash or rubbish left lying around."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What does the environment consist of?",
+   "a": "Natural and social elements."
+  },
+  {
+   "q": "What are natural elements?",
+   "a": "Things like the sun, water, and plants."
+  },
+  {
+   "q": "What are social elements?",
+   "a": "Things like houses and roads."
+  },
+  {
+   "q": "Are houses natural or social elements?",
+   "a": "Social elements."
+  },
+  {
+   "q": "Is the sun a natural element?",
+   "a": "Yes, it is."
+  },
+  {
+   "q": "How can we help our environment?",
+   "a": "By cleaning up and picking up litter."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the environment?",
+   "o": [
+    "Everything around us",
+    "Only the trees and plants",
+    "Only the houses and roads",
+    "Things made by people"
+   ],
+   "a": 0,
+   "why": "The environment is defined as everything around us.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these is a natural element of the environment?",
+   "o": [
+    "A house",
+    "A road",
+    "The sun",
+    "A desk"
+   ],
+   "a": 2,
+   "why": "The sun is made by nature, not by people.",
+   "p": 6,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What are social elements?",
+   "o": [
+    "Things made by nature",
+    "Things made by people",
+    "Things that can grow",
+    "Things that are in the sky"
+   ],
+   "a": 1,
+   "why": "Social elements are man-made things.",
+   "p": 6,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which of these is an example of a social element?",
+   "o": [
+    "Water",
+    "Plants",
+    "A road",
+    "The sun"
+   ],
+   "a": 2,
+   "why": "Roads are man-made things.",
+   "p": 6,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "If you see a piece of trash on the floor, what is the best thing to do?",
+   "o": [
+    "Walk away from it",
+    "Wait for someone else to pick it up",
+    "Pick it up and put it in a bin",
+    "Kick it under a desk"
+   ],
+   "a": 2,
+   "why": "Picking up litter helps keep the environment clean.",
+   "p": 14,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Why is a plant considered a natural element?",
+   "o": [
+    "Because it is made by people",
+    "Because it is made by nature",
+    "Because it is in a house",
+    "Because it is green"
+   ],
+   "a": 1,
+   "why": "Natural elements are things made by nature.",
+   "p": 6,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Why is a house considered a social element?",
+   "o": [
+    "Because it is made by nature",
+    "Because it is made by people",
+    "Because it is made of wood",
+    "Because people live in it"
+   ],
+   "a": 1,
+   "why": "Social elements are man-made things.",
+   "p": 6,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Which of these is NOT a natural element?",
+   "o": [
+    "Water",
+    "The sun",
+    "A road",
+    "Plants"
+   ],
+   "a": 2,
+   "why": "A road is a social element because it is man-made.",
+   "p": 6,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Which of these is NOT a social element?",
+   "o": [
+    "A house",
+    "A road",
+    "A desk",
+    "Water"
+   ],
+   "a": 3,
+   "why": "Water is a natural element, not man-made.",
+   "p": 6,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "If you are walking in a park and see a flower, what kind of element is it?",
+   "o": [
+    "Social",
+    "Natural",
+    "Man-made",
+    "None of these"
+   ],
+   "a": 1,
+   "why": "Flowers are plants, and plants are natural elements.",
+   "p": 6,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "If you are walking on a sidewalk, what kind of element is it?",
+   "o": [
+    "Natural",
+    "Social",
+    "Nature-made",
+    "None of these"
+   ],
+   "a": 1,
+   "why": "Sidewalks are man-made, so they are social elements.",
+   "p": 6,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "What happens when we pick up litter?",
+   "o": [
+    "The environment becomes dirty",
+    "The environment stays dirty",
+    "The environment becomes clean",
+    "Nothing happens"
+   ],
+   "a": 2,
+   "why": "Picking up litter is a way to keep the environment clean.",
+   "p": 14,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a way to care for the environment?",
+   "o": [
+    "Throwing trash on the road",
+    "Picking up litter",
+    "Leaving desks messy",
+    "Breaking plants"
+   ],
+   "a": 1,
+   "why": "Picking up litter is an example of caring for the environment.",
+   "p": 14,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "If you see a classmate leaving a wrapper on the floor, what should you do?",
+   "o": [
+    "Leave it there",
+    "Tell them to put it in the bin",
+    "Throw more trash",
+    "Ignore it"
+   ],
+   "a": 1,
+   "why": "Encouraging others to keep the environment clean is caring for the environment.",
+   "p": 14,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "What is the main difference between natural and social elements?",
+   "o": [
+    "Natural elements are big, social are small",
+    "Natural are made by nature, social are made by people",
+    "Natural elements are always green",
+    "Social elements are always grey"
+   ],
+   "a": 1,
+   "why": "Natural elements are nature-made, while social elements are man-made.",
+   "p": 6,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "If you arrange your desk, you are:",
+   "o": [
+    "Making the environment dirty",
+    "Caring for your environment",
+    "Creating a social element",
+    "Creating a natural element"
+   ],
+   "a": 1,
+   "why": "Arranging desks is a way to keep the environment clean.",
+   "p": 14,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a natural element found in the sky?",
+   "o": [
+    "An airplane",
+    "A kite",
+    "The sun",
+    "A birdhouse"
+   ],
+   "a": 2,
+   "why": "The sun is a natural element made by nature.",
+   "p": 6,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "Which of these is a social element found in a school?",
+   "o": [
+    "The grass",
+    "The trees",
+    "The desks",
+    "The rain"
+   ],
+   "a": 2,
+   "why": "Desks are man-made things, so they are social elements.",
+   "p": 6,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "What is the best way to keep your school environment clean?",
+   "o": [
+    "Throwing trash in the bin",
+    "Leaving trash on the floor",
+    "Throwing trash out the window",
+    "Waiting for the cleaner"
+   ],
+   "a": 0,
+   "why": "Using a bin for trash is a way to keep the environment clean.",
+   "p": 14,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "If you see a cat near a fence, the cat is a:",
+   "o": [
+    "Social element",
+    "Man-made element",
+    "Natural element",
+    "None of these"
+   ],
+   "a": 2,
+   "why": "Animals like cats are part of nature.",
+   "p": 14,
+   "lv": 3,
+   "s": 1
+  }
+ ],
+ "fill": [
+  {
+   "t": "The environment consists of natural and ___ elements.",
+   "o": [
+    "social",
+    "water",
+    "sun"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The sun, water, and plants are ___ elements.",
+   "o": [
+    "natural",
+    "social",
+    "man-made"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Houses and roads are ___ elements.",
+   "o": [
+    "social",
+    "natural",
+    "green"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "We should keep our environment clean by picking up ___.",
+   "o": [
+    "litter",
+    "plants",
+    "water"
+   ],
+   "a": 0,
+   "s": 3
+  }
+ ],
+ "match": [
+  [
+   "Natural Elements",
+   "Made by nature"
+  ],
+  [
+   "Social Elements",
+   "Made by people"
+  ],
+  [
+   "Sun",
+   "Natural element"
+  ],
+  [
+   "Road",
+   "Social element"
+  ],
+  [
+   "Picking up litter",
+   "Caring for environment"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Natural Elements",
+   "Social Elements"
+  ],
+  "items": [
+   [
+    "Sun",
+    0
+   ],
+   [
+    "Water",
+    0
+   ],
+   [
+    "Plants",
+    0
+   ],
+   [
+    "House",
+    1
+   ],
+   [
+    "Road",
+    1
+   ],
+   [
+    "Desk",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to care for the environment",
+  "items": [
+   "Find litter on the floor",
+   "Pick up the litter",
+   "Put the litter in a bin"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer the following questions about the environment:",
+   "parts": [
+    {
+     "q": "What is the environment?",
+     "m": 2,
+     "a": "The environment is everything around us."
+    },
+    {
+     "q": "What is the difference between natural and social elements?",
+     "m": 3,
+     "a": "Natural elements are things made by nature, like the sun and water. Social elements are man-made things, like houses and roads."
+    },
+    {
+     "q": "How can you help keep your environment clean?",
+     "m": 3,
+     "a": "I can help keep the environment clean by picking up litter and arranging my desk."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your classroom. Can you find three social elements?",
+  "What are some things you can do at home to keep your environment clean?"
+ ],
+ "scenes": [
+  {
+   "title": "Our Environment",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Ground",
+     "d": "The earth we stand on.",
+     "s": "box",
+     "p": [
+      0,
+      -0.1,
+      0
+     ],
+     "z": [
+      6,
+      0.2,
+      6
+     ],
+     "c": "#228B22"
+    },
+    {
+     "n": "Sun",
+     "d": "A natural element that gives light.",
+     "s": "sphere",
+     "p": [
+      2,
+      2.5,
+      -2
+     ],
+     "z": [
+      0.5
+     ],
+     "c": "#FFFF00"
+    },
+    {
+     "n": "Tree",
+     "d": "A natural plant that grows in the soil.",
+     "s": "cylinder",
+     "p": [
+      -1.5,
+      0.5,
+      1
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Tree Leaves",
+     "d": "The green part of the tree.",
+     "s": "sphere",
+     "p": [
+      -1.5,
+      1.1,
+      1
+     ],
+     "z": [
+      0.6
+     ],
+     "c": "#006400"
+    },
+    {
+     "n": "Pond",
+     "d": "A natural water body.",
+     "s": "cylinder",
+     "p": [
+      1,
+      -0.05,
+      1
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.1
+     ],
+     "c": "#4169E1"
+    },
+    {
+     "n": "House",
+     "d": "A social element made by people.",
+     "s": "box",
+     "p": [
+      0,
+      0.5,
+      -1
+     ],
+     "z": [
+      1,
+      1,
+      1
+     ],
+     "c": "#D2B48C"
+    },
+    {
+     "n": "Roof",
+     "d": "The top of the house.",
+     "s": "cone",
+     "p": [
+      0,
+      1.1,
+      -1
+     ],
+     "z": [
+      0.8,
+      0.4
+     ],
+     "c": "#A52A2A"
+    },
+    {
+     "n": "Road",
+     "d": "A man-made path for travel.",
+     "s": "box",
+     "p": [
+      0,
+      -0.05,
+      0
+     ],
+     "z": [
+      1,
+      0.1,
+      4
+     ],
+     "c": "#808080"
+    },
+    {
+     "n": "Rickshaw Wheel 1",
+     "d": "Part of a man-made vehicle.",
+     "s": "ring",
+     "p": [
+      0.3,
+      0.1,
+      0
+     ],
+     "r": [
+      0,
+      90,
+      0
+     ],
+     "z": [
+      0.2,
+      0.05
+     ],
+     "c": "#000000"
+    },
+    {
+     "n": "Rickshaw Wheel 2",
+     "d": "Part of a man-made vehicle.",
+     "s": "ring",
+     "p": [
+      0.3,
+      0.1,
+      0.6
+     ],
+     "r": [
+      0,
+      90,
+      0
+     ],
+     "z": [
+      0.2,
+      0.05
+     ],
+     "c": "#000000"
+    },
+    {
+     "n": "Rickshaw Seat",
+     "d": "Where the passenger sits.",
+     "s": "box",
+     "p": [
+      0.3,
+      0.2,
+      0.3
+     ],
+     "z": [
+      0.4,
+      0.2,
+      0.5
+     ],
+     "c": "#FF0000"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "pickall",
+   "at": 1,
+   "title": "Tap everything that is natural",
+   "text": "Look at the scene and pick the things made by nature.",
+   "options": [
+    {
+     "t": "Sun",
+     "ok": true,
+     "say": "Yes! The sun is natural."
+    },
+    {
+     "t": "Tree",
+     "ok": true,
+     "say": "Yes! Trees are natural."
+    },
+    {
+     "t": "Water",
+     "ok": true,
+     "say": "Yes! Water is natural."
+    },
+    {
+     "t": "House",
+     "ok": false,
+     "say": "No, a house is man-made."
+    },
+    {
+     "t": "Road",
+     "ok": false,
+     "say": "No, roads are man-made."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "You see some candy wrappers on the ground in your schoolyard. What should you do?",
+   "options": [
+    {
+     "t": "Leave them there",
+     "ok": false,
+     "say": "The environment stays dirty and looks bad."
+    },
+    {
+     "t": "Pick them up and put them in the bin",
+     "ok": true,
+     "say": "Great! Now the schoolyard is clean and healthy."
+    },
+    {
+     "t": "toss them further away",
+     "ok": false,
+     "say": "TheH environment becomes even more polluted."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 14,
+   "x": 0.337,
+   "y": 0.276,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 14,
+   "x": 0.337,
+   "y": 0.456,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 14,
+   "x": 0.337,
+   "y": 0.643,
+   "k": "q",
+   "i": 12
+  }
+ ]
+}
