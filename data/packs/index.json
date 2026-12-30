@@ -4910,7 +4910,16 @@
  },
  "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 7,
+    "to": 22,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -4976,6 +4985,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
   }
  },
  "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh": {
@@ -5374,7 +5387,10 @@
     "from": 159,
     "to": 164
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1SS08MLyximWuSMTPOph_NflIIMFR2OkV": {
   "class": 5,
@@ -5558,11 +5574,52 @@
  "1RypAhZAcSGOz88-2zhAMHVzbueMPbaiC": {
   "class": 5,
   "chapters": [],
-  "pages": 106
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের মহাজীবন ও শিক্ষা",
+    "from": 6,
+    "to": 34
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 35,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "দশশীল, দান ও কর্মফল",
+    "from": 46,
+    "to": 69
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় আচার-অনুষ্ঠান ও মহাতীর্থ",
+    "from": 70,
+    "to": 87
+   },
+   {
+    "no": 5,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 88,
+    "to": 103
+   }
+  ]
  },
  "1qsASAatkPTl0sRfKMhUTBmI71n6HcLhU": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Great Life and Teachings of Gautama Buddha",
+    "from": 1,
+    "to": 29,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -5571,7 +5628,11 @@
     "from": 1,
     "to": 29
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1JZQ7ZkTHdfG9WdRKtT06E3BQrLOKg42a": {
   "class": 5,
@@ -5706,7 +5767,10 @@
     "from": 55,
     "to": 59
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1wuzaKieUBLCip_XrQITyjc1GrldoujeQ": {
   "class": 6,
@@ -5821,6 +5885,13 @@
     "from": 101,
     "to": 105
    }
+  ],
+  "tries": {
+   "1": 2,
+   "2": 1
+  },
+  "skip": [
+   1
   ]
  },
  "1tflfTwzd2s8maa45Vw7xjpShlQxQ3S0O": {
@@ -6594,7 +6665,103 @@
  },
  "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 230,
+  "toc": [
+   {
+    "no": 1,
+    "title": "اَللّٰهُ خَالِقٌ",
+    "from": 13,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "بُنِيَ الْإِسْلَامُ عَلَىٰ خَمْسٍ",
+    "from": 19,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "اَلْحِوَارُ فِي الْمَكْتَبَةِ",
+    "from": 23,
+    "to": 25
+   },
+   {
+    "no": 4,
+    "title": "مَا أَجْمَلَ الْكَمْبِيُوتَرَ",
+    "from": 26,
+    "to": 30
+   },
+   {
+    "no": 5,
+    "title": "جَدِّي وَ جَدَّتِي",
+    "from": 31,
+    "to": 39
+   },
+   {
+    "no": 6,
+    "title": "الْحِوَارُ بَيْنَ الطَّالِبِ وَالْبَائِعِ",
+    "from": 40,
+    "to": 43
+   },
+   {
+    "no": 7,
+    "title": "الْمُفْرَدَاتُ الْهَامَّةُ",
+    "from": 44,
+    "to": 49
+   },
+   {
+    "no": 8,
+    "title": "رِضَا الرَّبِّ وَسُخْطُهُ",
+    "from": 50,
+    "to": 51
+   },
+   {
+    "no": 9,
+    "title": "اِقْرَأْ اِقْرَأْ",
+    "from": 52,
+    "to": 57
+   },
+   {
+    "no": 10,
+    "title": "حَدِيْقَةُ الْحَيَوَانَاتِ",
+    "from": 58,
+    "to": 59
+   },
+   {
+    "no": 11,
+    "title": "مَصْعَبُ بْنُ عُمَيْرٍ",
+    "from": 60,
+    "to": 70
+   },
+   {
+    "no": 12,
+    "title": "خَيْرُ الْأَصْحَابِ",
+    "from": 71,
+    "to": 94
+   },
+   {
+    "no": 13,
+    "title": "حُقُوْقُ الْجَارِ",
+    "from": 95,
+    "to": 103
+   },
+   {
+    "no": 14,
+    "title": "الْمَسْجِدُ الْأَقْصَىٰ",
+    "from": 104,
+    "to": 106
+   },
+   {
+    "no": 15,
+    "title": "الْمُسَابَقَةُ الثَّقَافِيَّةُ",
+    "from": 107,
+    "to": 109
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1NPpobeFqF6MvaDoFGU-R7QlgTE7BoRSX": {
   "class": 6,
@@ -6906,12 +7073,68 @@
     "from": 124,
     "to": 138
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm": {
   "class": 6,
   "chapters": [],
-  "pages": 161
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 6,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "অনুপাত ও শতকরা",
+    "from": 43,
+    "to": 63
+   },
+   {
+    "no": 3,
+    "title": "পূর্ণসংখ্যা",
+    "from": 64,
+    "to": 80
+   },
+   {
+    "no": 4,
+    "title": "বীজগণিতীয় রাশি",
+    "from": 81,
+    "to": 99
+   },
+   {
+    "no": 5,
+    "title": "সরল সমীকরণ",
+    "from": 100,
+    "to": 110
+   },
+   {
+    "no": 6,
+    "title": "জ্যামিতির মৌলিক ধারণা",
+    "from": 111,
+    "to": 128
+   },
+   {
+    "no": 7,
+    "title": "ব্যবহারিক জ্যামিতি",
+    "from": 129,
+    "to": 141
+   },
+   {
+    "no": 8,
+    "title": "তথ্য ও উপাত্ত",
+    "from": 142,
+    "to": 154
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3": {
   "class": 6,
@@ -7021,12 +7244,47 @@
     "from": 61,
     "to": 67
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-": {
   "class": 6,
   "chapters": [],
-  "pages": 74
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি সংশ্লিষ্ট যন্ত্রপাতি",
+    "from": 22,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+    "from": 42,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "ওয়ার্ড প্রসেসিং",
+    "from": 52,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "ইন্টারনেট পরিচিতি",
+    "from": 62,
+    "to": 74
+   }
+  ]
  },
  "1nbu5OQxUUXQ3aqmrnu8bIxvH7soILyRz": {
   "class": 6,
