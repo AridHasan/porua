@@ -1523,7 +1523,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -2725,11 +2726,13 @@
   "tries": {
    "1": 2,
    "2": 2,
-   "3": 1
+   "3": 2,
+   "4": 1
   },
   "skip": [
    1,
-   2
+   2,
+   3
   ]
  },
  "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y": {
@@ -3133,11 +3136,23 @@
     "from": 130,
     "to": 134
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1DwA4VyeXq8zQwyb1yzTBs7kcZJ2gfFzL": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "রূপময় বাংলাদেশ",
+    "from": 1,
+    "to": 1,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -3278,7 +3293,11 @@
     "from": 120,
     "to": 134
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4": {
   "class": 4,
@@ -3417,8 +3436,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ACMCZw6qi8cC-K8n7Q7Na7jiFEKHzmiY": {
   "class": 4,
@@ -3566,7 +3588,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -4044,7 +4067,10 @@
     "from": 69,
     "to": 76
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1xmARvGHyEiEr7GQtnyrVqhXVDfb_Y7mc": {
   "class": 4,
@@ -6616,8 +6642,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1L_SsS_xzhGjTHedEJyB1oQCWXJrMkwS7": {
   "class": 4,
@@ -8074,7 +8103,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -8153,8 +8183,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD": {
   "class": 6,
