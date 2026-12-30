@@ -5532,7 +5532,10 @@
     "from": 90,
     "to": 105
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe": {
   "class": 5,
@@ -5959,7 +5962,10 @@
     "from": 59,
     "to": 65
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1fW4DrixN5T6D6tyaPH_ukwGtd0nUSsWW": {
   "class": 6,
@@ -7246,8 +7252,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-": {
   "class": 6,
@@ -7423,50 +7432,14 @@
    {
     "no": 1,
     "title": "History of social Evolution",
-    "from": 6,
-    "to": 14
+    "from": 11,
+    "to": 19
    },
    {
     "no": 2,
     "title": "History of Bangladesh",
-    "from": 15,
-    "to": 24
-   },
-   {
-    "no": 3,
-    "title": "Culture and society of Bangladesh",
-    "from": 25,
-    "to": 29
-   },
-   {
-    "no": 4,
-    "title": "Economy of Bangladesh",
-    "from": 30,
-    "to": 39
-   },
-   {
-    "no": 5,
-    "title": "Bangladesh and Her Citizens",
-    "from": 40,
-    "to": 48
-   },
-   {
-    "no": 6,
-    "title": "Environment of Bangladesh",
-    "from": 49,
-    "to": 54
-   },
-   {
-    "no": 7,
-    "title": "Children’s Growth and Obstacles: Socialization",
-    "from": 55,
-    "to": 61
-   },
-   {
-    "no": 8,
-    "title": "Bangladesh and Regional Co-operation",
-    "from": 62,
-    "to": 68
+    "from": 20,
+    "to": 23
    }
   ]
  },
@@ -7578,7 +7551,7 @@
   "toc": [
    {
     "no": 1,
-    "title": "কর্মেই আনন্দ",
+    "title": "কর্মই আনন্দ",
     "from": 6,
     "to": 30
    },
@@ -7604,86 +7577,14 @@
    {
     "no": 1,
     "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
-    "from": 1,
-    "to": 2
-   },
-   {
-    "no": 2,
-    "title": "জীবজগৎ",
     "from": 11,
     "to": 20
    },
    {
-    "no": 3,
-    "title": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন",
+    "no": 2,
+    "title": "জীবজগৎ",
     "from": 21,
-    "to": 27
-   },
-   {
-    "no": 4,
-    "title": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য",
-    "from": 28,
-    "to": 37
-   },
-   {
-    "no": 5,
-    "title": "সালোকসংশ্লেষণ",
-    "from": 38,
-    "to": 41
-   },
-   {
-    "no": 6,
-    "title": "সংবেদী অঙ্গ",
-    "from": 42,
-    "to": 49
-   },
-   {
-    "no": 7,
-    "title": "পদার্থের বৈশিষ্ট্য এবং বাহ্যিক প্রভাব",
-    "from": 50,
-    "to": 59
-   },
-   {
-    "no": 8,
-    "title": "মিশ্রণ",
-    "from": 60,
-    "to": 72
-   },
-   {
-    "no": 9,
-    "title": "আলোর ঘটনা",
-    "from": 73,
-    "to": 81
-   },
-   {
-    "no": 10,
-    "title": "গতি",
-    "from": 82,
-    "to": 92
-   },
-   {
-    "no": 11,
-    "title": "বল এবং সরল যন্ত্র",
-    "from": 93,
-    "to": 102
-   },
-   {
-    "no": 12,
-    "title": "পৃথিবীর উৎপত্তি ও গঠন",
-    "from": 103,
-    "to": 112
-   },
-   {
-    "no": 13,
-    "title": "খাদ্য ও পুষ্টি",
-    "from": 113,
-    "to": 123
-   },
-   {
-    "no": 14,
-    "title": "পরিবেশের ভারসাম্য এবং আমাদের জীবন",
-    "from": 124,
-    "to": 139
+    "to": 23
    }
   ]
  },
@@ -7695,8 +7596,86 @@
    {
     "no": 1,
     "title": "Scientific Process and Measurement",
-    "from": 1,
-    "to": 5
+    "from": 11,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "Living World",
+    "from": 23,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "Cellular Organization of Plants and Animals",
+    "from": 28,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Morphology of Plants",
+    "from": 37,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "Photosynthesis",
+    "from": 49,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "Sensory Organs",
+    "from": 54,
+    "to": 62
+   },
+   {
+    "no": 7,
+    "title": "Properties of Matter and External Effect",
+    "from": 63,
+    "to": 74
+   },
+   {
+    "no": 8,
+    "title": "Mixture",
+    "from": 75,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "Phenomenon of Light",
+    "from": 90,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Motion",
+    "from": 101,
+    "to": 113
+   },
+   {
+    "no": 11,
+    "title": "Force and Simple Machines",
+    "from": 114,
+    "to": 124
+   },
+   {
+    "no": 12,
+    "title": "Origin and Formation of the Earth",
+    "from": 125,
+    "to": 135
+   },
+   {
+    "no": 13,
+    "title": "Food and Nutrition",
+    "from": 136,
+    "to": 147
+   },
+   {
+    "no": 14,
+    "title": "Environmental Balance and Our Life",
+    "from": 148,
+    "to": 158
    }
   ]
  },
@@ -7715,33 +7694,12 @@
     "no": 2,
     "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
     "from": 15,
-    "to": 33
-   },
-   {
-    "no": 3,
-    "title": "কৃষি উপকরণ",
-    "from": 34,
-    "to": 51
-   },
-   {
-    "no": 4,
-    "title": "কৃষি ও জলবায়ু",
-    "from": 52,
-    "to": 63
-   },
-   {
-    "no": 5,
-    "title": "কৃষিজ উৎপাদন",
-    "from": 64,
-    "to": 94
-   },
-   {
-    "no": 6,
-    "title": "বনায়ন",
-    "from": 95,
-    "to": 113
+    "to": 24
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON": {
   "class": 6,
@@ -7750,33 +7708,33 @@
   "toc": [
    {
     "no": 1,
-    "title": "শরীরচর্চা ও সুন্নুজীবন",
-    "from": 1,
-    "to": 15
+    "title": "শরীরচর্চা ও সুস্থজীবন",
+    "from": 6,
+    "to": 20
    },
    {
     "no": 2,
     "title": "স্কাউটিং ও গার্ল গাইডিং",
-    "from": 16,
-    "to": 29
+    "from": 21,
+    "to": 34
    },
    {
     "no": 3,
     "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি ও স্বাস্থ্যসেবা",
-    "from": 30,
-    "to": 41
+    "from": 35,
+    "to": 46
    },
    {
     "no": 4,
     "title": "আমাদের জীবনে বয়ঃসন্ধিকাল",
-    "from": 42,
-    "to": 49
+    "from": 47,
+    "to": 54
    },
    {
     "no": 5,
     "title": "জীবনের জন্য খেলাধুলা",
-    "from": 50,
-    "to": 68
+    "from": 55,
+    "to": 73
    }
   ]
  },
@@ -7824,27 +7782,15 @@
   "toc": [
    {
     "no": 1,
-    "title": "ক বিভাগ- গৃহ ও গৃহ ব্যবস্থাপনা (১-২২)",
-    "from": 1,
-    "to": 22
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 13,
+    "to": 21
    },
    {
     "no": 2,
-    "title": "খ বিভাগ- শিশু বিকাশ ও পারিবারিক সম্পর্ক (২৩-৫৯)",
-    "from": 23,
-    "to": 59
-   },
-   {
-    "no": 3,
-    "title": "গ বিভাগ- খাদ্য ও খাদ্য ব্যবস্থাপনা (৬০-৯৮)",
-    "from": 60,
-    "to": 98
-   },
-   {
-    "no": 4,
-    "title": "ঘ বিভাগ- বস্ত্র ও পরিচ্ছেদ (৯৯-১৩২)",
-    "from": 99,
-    "to": 132
+    "title": "গৃহের পরিষ্কার-পরিচ্ছন্নতা",
+    "from": 22,
+    "to": 24
    }
   ]
  },
@@ -7876,7 +7822,27 @@
  "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9": {
   "class": 6,
   "chapters": [],
-  "pages": 70
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Pleasure at Work",
+    "from": 6,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "Our Essential Tasks",
+    "from": 29,
+    "to": 43
+   },
+   {
+    "no": 3,
+    "title": "Success in Education",
+    "from": 44,
+    "to": 69
+   }
+  ]
  },
  "1qOIvmKcAUEeK_hfqwMTLaJJJopbsjoHx": {
   "class": 6,
@@ -7885,33 +7851,33 @@
   "toc": [
    {
     "no": 1,
-    "title": "শরীরচর্চা ও সুন্নু জীবন",
-    "from": 1,
-    "to": 15
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 20
    },
    {
     "no": 2,
     "title": "স্কাউটিং ও গার্ল গাইডিং",
-    "from": 16,
-    "to": 29
+    "from": 21,
+    "to": 34
    },
    {
     "no": 3,
     "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি ও স্বাস্থ্যসেবা",
-    "from": 30,
-    "to": 41
+    "from": 35,
+    "to": 46
    },
    {
     "no": 4,
     "title": "আমাদের জীবনে বয়ঃসন্ধিকাল",
-    "from": 42,
-    "to": 49
+    "from": 47,
+    "to": 54
    },
    {
     "no": 5,
     "title": "জীবনের জন্য খেলাধুলা",
-    "from": 50,
-    "to": 68
+    "from": 55,
+    "to": 73
    }
   ]
  },
@@ -8071,6 +8037,49 @@
     "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
     "from": 176,
     "to": 182
+   }
+  ]
+ },
+ "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD": {
+  "class": 6,
+  "chapters": [],
+  "pages": 113,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
+    "from": 14,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "কৃষি উপকরণ",
+    "from": 33,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 51,
+    "to": 62
+   },
+   {
+    "no": 5,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 63,
+    "to": 93
+   },
+   {
+    "no": 6,
+    "title": "বনায়ন",
+    "from": 94,
+    "to": 113
    }
   ]
  }
