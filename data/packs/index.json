@@ -12153,8 +12153,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "10Kp4LU4Aa1G0MI9GAA6xjfj27jmDk4p9": {
   "class": 7,
@@ -12175,8 +12178,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1iG2xKTs-LMmmhz7vfYp2OcK-cqakCMXq": {
   "class": 8,
@@ -12363,8 +12369,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY": {
   "class": 8,
@@ -12736,12 +12745,24 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1OfJd_F1uVMqE1KDaQHKhN3mQ-LcPm7rt": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 57,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 250,
   "toc": [
    {
@@ -12810,7 +12831,14 @@
     "from": 185,
     "to": 192
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1yH05cWFYIXLcuFuRlFg7artnUiI-idL7": {
   "class": 8,
@@ -13112,7 +13140,16 @@
  },
  "1TKT4_Er5EtMU1IBtS5rjdlCHJ2z4byFH": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রাণিজগতের শ্রেণিবিন্যাস",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -13199,7 +13236,11 @@
     "from": 152,
     "to": 161
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1Iiil02LWRp7cZDjOyRF3Lsw3ECkuMWfn": {
   "class": 8,

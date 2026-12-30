@@ -1,0 +1,641 @@
+{
+ "book": "1OfJd_F1uVMqE1KDaQHKhN3mQ-LcPm7rt",
+ "no": 1,
+ "title": "Parts of Speech",
+ "lang": "en",
+ "from": 6,
+ "to": 57,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-30T23:35:07.414Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "Can one single word change its entire job in a sentence?",
+ "goal": "Students will be able to identify and use the eight parts of speech, including different types of nouns, adjectives, verbs, and adverbs.",
+ "summary": [
+  {
+   "h": "The Eight Parts of Speech",
+   "t": "Words are classified into eight groups based on how they work. These groups include nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions, and interjections.",
+   "p": 6
+  },
+  {
+   "h": "Exploring Nouns",
+   "t": "Nouns name people, places, animals, or things. They can be common, proper, abstract, concrete, or collective.",
+   "p": 13
+  },
+  {
+   "h": "Counting Nouns",
+   "t": "Some nouns are countable and can be made plural. Others are uncountable and cannot be counted.",
+   "p": 18
+  },
+  {
+   "h": "Adjectives and Verbs",
+   "t": "Adjectives describe nouns or pronouns. Verbs show action or a state of being.",
+   "p": 30
+  },
+  {
+   "h": "Adverbs and their Types",
+   "t": "Adverbs modify verbs, adjectives, or other adverbs. They tell us how, when, where, or how often something happens.",
+   "p": 36
+  }
+ ],
+ "words": [
+  {
+   "w": "Nouns",
+   "m": "Words that name people, animals, places, things, or ideas."
+  },
+  {
+   "w": "Pronouns",
+   "m": "Words that replace nouns to avoid repetition."
+  },
+  {
+   "w": "Adjectives",
+   "m": "Words that describe nouns or pronouns."
+  },
+  {
+   "w": "Verbs",
+   "m": "Words that express action or a state of being."
+  },
+  {
+   "w": "Adverbs",
+   "m": "Words that modify verbs, adjectives, or other adverbs."
+  },
+  {
+   "w": "Prepositions",
+   "m": "Words that show relations between nouns or pronouns and other words."
+  },
+  {
+   "w": "Conjunctions",
+   "m": "Words that join words, phrases, or clauses."
+  },
+  {
+   "w": "Interjections",
+   "m": "Words that express strong emotion."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are the eight parts of speech?",
+   "a": "Nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions, and interjections."
+  },
+  {
+   "q": "What is a proper noun?",
+   "a": "A name for a specific item that always starts with a capital letter."
+  },
+  {
+   "q": "What is an abstract noun?",
+   "a": "Something that cannot be touched or seen, like peace or courage."
+  },
+  {
+   "q": "What is a collective noun?",
+   "a": "A noun that refers to a group of things, like a family or a team."
+  },
+  {
+   "q": "What is a transitive verb?",
+   "a": "A verb that requires an object to complete its meaning."
+  },
+  {
+   "q": "What is an adverb of manner?",
+   "a": "An adverb that describes how an action is performed, such as 'quickly'."
+  },
+  {
+   "q": "What is an uncountable noun?",
+   "a": "A noun that cannot be counted and has only a singular form, like 'sugar'."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a proper noun?",
+   "o": [
+    "writer",
+    "Humayun Ahamed",
+    "city",
+    "happiness"
+   ],
+   "a": 1,
+   "why": "Proper nouns name specific items and always start with a capital letter.",
+   "p": 13,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "In the sentence 'The soldiers were badly injured', what part of speech is 'badly'?",
+   "o": [
+    "adjective",
+    "noun",
+    "adverb",
+    "verb"
+   ],
+   "a": 2,
+   "why": "Badly describes how the soldiers were injured, which is an adverb of manner.",
+   "p": 42,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which word can be used with both countable and uncountable nouns?",
+   "o": [
+    "many",
+    "much",
+    "a few",
+    "some"
+   ],
+   "a": 3,
+   "why": "The notes state that 'some' works for both countable and uncountable nouns.",
+   "p": 24,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Identify the verb in: 'Sumona is a brilliant student.'",
+   "o": [
+    "Sumona",
+    "is",
+    "brilliant",
+    "student"
+   ],
+   "a": 1,
+   "why": "In this sentence, 'is' is a linking verb that states something.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of the following is an uncountable noun?",
+   "o": [
+    "book",
+    "sugar",
+    "table",
+    "doctor"
+   ],
+   "a": 1,
+   "why": "Uncountable nouns cannot be counted and only have a singular form.",
+   "p": 21,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which sentence uses an adjective of quality?",
+   "o": [
+    "This is a large house.",
+    "I have two pens.",
+    "Which book is yours?",
+    "That is my bag."
+   ],
+   "a": 0,
+   "why": "Large describes the nature of the noun 'house'.",
+   "p": 30,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "What is an irregular plural of 'mouse'?",
+   "o": [
+    "mouses",
+    "mices",
+    "mice",
+    "mousies"
+   ],
+   "a": 2,
+   "why": "Irregular plural nouns have unique forms like 'mice' for 'mouse'.",
+   "p": 20,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which word is an adverb of frequency?",
+   "o": [
+    "quickly",
+    "here",
+    "always",
+    "tomorrow"
+   ],
+   "a": 2,
+   "why": "Always describes how often an action occurs.",
+   "p": 45,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which of these is an abstract noun?",
+   "o": [
+    "table",
+    "courage",
+    "building",
+    "gold"
+   ],
+   "a": 1,
+   "why": "Abstract nouns represent things that cannot be touched or seen.",
+   "p": 13,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "In the sentence 'She shouted loudly', what type of verb is 'shouted'?",
+   "o": [
+    "transitive",
+    "intransitive",
+    "auxiliary",
+    "modal"
+   ],
+   "a": 1,
+   "why": "Intransitive verbs do not take an object to complete their meaning.",
+   "p": 35,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which word is an interrogative adjective?",
+   "o": [
+    "this",
+    "what",
+    "beautiful",
+    "often"
+   ],
+   "a": 1,
+   "why": "Interrogative adjectives are used to ask questions about nouns using 'what', 'which', or 'whose'.",
+   "p": 30,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Which of these is an adverb of place?",
+   "o": [
+    "yesterday",
+    "happily",
+    "outside",
+    "often"
+   ],
+   "a": 2,
+   "why": "Outside tells us where something happens.",
+   "p": 43,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What is a verb phrase?",
+   "o": [
+    "A noun and a verb",
+    "An auxiliary verb and a main verb",
+    "A pronoun and an adjective",
+    "A verb and an adverb"
+   ],
+   "a": 1,
+   "why": "A verb phrase consists of an auxiliary verb and a main verb.",
+   "p": 33,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a collective noun?",
+   "o": [
+    "army",
+    "happiness",
+    "water",
+    "man"
+   ],
+   "a": 0,
+   "why": "Collective nouns refer to groups of things.",
+   "p": 14,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which word is an adverb of time?",
+   "o": [
+    "afterwards",
+    "well",
+    "here",
+    "rarely"
+   ],
+   "a": 0,
+   "why": "Afterwards tells us when something happens.",
+   "p": 44,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which of these is a modal auxiliary verb?",
+   "o": [
+    "is",
+    "do",
+    "must",
+    "have"
+   ],
+   "a": 2,
+   "why": "Modal auxiliary verbs include 'must', 'can', 'could', etc.",
+   "p": 33,
+   "lv": 1,
+   "s": 3
+  }
+ ],
+ "fill": [
+  {
+   "t": "Nouns name people, animals, places, or ___.",
+   "o": [
+    "things",
+    "ideas",
+    "actions"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A ___ noun names a specific item and starts with a capital letter.",
+   "o": [
+    "proper",
+    "common",
+    "abstract"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Most countable nouns become plural by adding ___.",
+   "o": [
+    "s",
+    "es",
+    "ies"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Adjectives ___ nouns or pronouns.",
+   "o": [
+    "describe",
+    "modify",
+    "replace"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Adverbs tell us ___ something happens.",
+   "o": [
+    "how",
+    "what",
+    "who"
+   ],
+   "a": 0,
+   "s": 4
+  }
+ ],
+ "match": [
+  [
+   "Common Noun",
+   "writer"
+  ],
+  [
+   "Proper Noun",
+   "Humayun Ahamed"
+  ],
+  [
+   "Abstract Noun",
+   "peace"
+  ],
+  [
+   "Collective Noun",
+   "army"
+  ],
+  [
+   "Concrete Noun",
+   "building"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Countable Nouns",
+   "Uncountable Nouns"
+  ],
+  "items": [
+   [
+    "books",
+    0
+   ],
+   [
+    "sugar",
+    1
+   ],
+   [
+    "tables",
+    0
+   ],
+   [
+    "honesty",
+    1
+   ],
+   [
+    "doctors",
+    0
+   ],
+   [
+    "gold",
+    1
+   ],
+   [
+    "furniture",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Learning Parts of Speech",
+  "items": [
+   "Identify the eight parts of speech",
+   "Explore nouns and their types",
+   "Learn about adjectives and verbs",
+   "Study adverbs and their types"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rina is a very hardworking student. She always completes her homework on time. Yesterday, she went to the market to buy some fresh vegetables.",
+   "parts": [
+    {
+     "q": "Identify the noun in the sentence 'Rina is a very hardworking student.'",
+     "m": 1,
+     "a": "Rina"
+    },
+    {
+     "q": "Identify the adjective in the sentence 'Rina is a very hardworking student.'",
+     "m": 2,
+     "a": "hardworking"
+    },
+    {
+     "q": "Identify the adverb in the sentence 'She always completes her homework on time.'",
+     "m": 3,
+     "a": "always"
+    },
+    {
+     "q": "Identify the verb in the sentence 'Yesterday, she went to the market to buy some fresh vegetables.'",
+     "m": 4,
+     "a": "went"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your classroom. Can you find three concrete nouns and two abstract nouns?",
+  "How often do you go to the playground at your school? Use an adverb of frequency in your answer."
+ ],
+ "scenes": [
+  {
+   "title": "The World of Nouns",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Forest Ground",
+     "d": "The base where everything happens.",
+     "s": "box",
+     "p": [
+      0,
+      -1,
+      0
+     ],
+     "z": [
+      5,
+      0.1,
+      5
+     ],
+     "c": "#228B22"
+    },
+    {
+     "n": "Rabbit",
+     "d": "A concrete noun representing an animal.",
+     "s": "sphere",
+     "p": [
+      1,
+      0,
+      1
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#FFFFFF"
+    },
+    {
+     "n": "Deer",
+     "d": "A concrete noun representing a animal.",
+     "s": "ellipsoid",
+     "p": [
+      -1,
+      0,
+      -1
+     ],
+     "r": [
+      0,
+      45,
+      0
+     ],
+     "z": [
+      0.5,
+      0.8,
+      0.5
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Tree",
+     "d": "A concrete noun representing a plant.",
+     "s": "cylinder",
+     "p": [
+      2,
+      0,
+      -2
+     ],
+     "z": [
+      0.2,
+      0.2,
+      1.5
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Sky",
+     "d": "A background element representing the environment.",
+     "s": "sphere",
+     "p": [
+      0,
+      5,
+      0
+     ],
+     "z": [
+      6,
+      6,
+      6
+     ],
+     "c": "#87CEEB",
+     "o": 0.3
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You are walking in the forest and see a rabbit. What do you want to do?",
+   "options": [
+    {
+     "t": "Watch it quietly",
+     "ok": true,
+     "say": "You observe the noun 'rabbit' in action!"
+    },
+    {
+     "t": "Run towards it",
+     "ok": false,
+     "say": "The rabbit runs away! You missed the chance to observe."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 11,
+   "x": 0.665,
+   "y": 0.685,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 13,
+   "x": 0.441,
+   "y": 0.644,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 14,
+   "x": 0.499,
+   "y": 0.53,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 20,
+   "x": 0.385,
+   "y": 0.35,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 21,
+   "x": 0.45,
+   "y": 0.23,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.53,
+   "k": "q",
+   "i": 2
+  }
+ ]
+}
