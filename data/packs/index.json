@@ -9519,8 +9519,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1OowiYOekdylcl3G5b26JNdbgq1izy9PU": {
   "class": 6,
@@ -9582,7 +9585,8 @@
   ],
   "tries": {
    "1": 2,
-   "2": 2
+   "2": 2,
+   "3": 1
   },
   "skip": [
    1,
@@ -9871,11 +9875,12 @@
   "tries": {
    "1": 2,
    "2": 2,
-   "3": 1
+   "3": 2
   },
   "skip": [
    1,
-   2
+   2,
+   3
   ]
  },
  "1RxFvF4Fnq2O6zcnsDDQUafz8CA5RwUxz": {
@@ -10340,7 +10345,16 @@
  },
  "1vCUjD8YODj5iaMFu3j-Br1xbbukUhfzj": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 7,
+    "to": 22,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -10373,7 +10387,11 @@
     "from": 67,
     "to": 78
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1apkdtwiTShAEUw8uyPQgXMNsnSZLSH-F": {
   "class": 7,
@@ -10926,7 +10944,10 @@
     "from": 110,
     "to": 129
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1n3GnqJbtWEO4BygD8hAXZP_OS4YGu-yo": {
   "class": 7,
@@ -11002,7 +11023,16 @@
  },
  "1Owrh1Whx-dLdhL89UAApvk0xj1JalkTw": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কৃষি এবং আমাদের সংস্কৃতি",
+    "from": 6,
+    "to": 20,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -11041,7 +11071,11 @@
     "from": 110,
     "to": 130
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1rZGm6M7owfxhKWPEkEDxc4LHlGBLIqxL": {
   "class": 7,
