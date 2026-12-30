@@ -18251,7 +18251,16 @@
  },
  "1YlPPHBuGbkEW7fN7V8iTKd0d7FjqYn-g": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কম্পিউটার এইডেড ডিজাইনের প্রস্তুতি",
+    "from": 6,
+    "to": 57,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -18278,31 +18287,374 @@
     "from": 133,
     "to": 167
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1h5OQIDlC4TuOQjbaqlTVXa7QKUhAAAla": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পৌরনীতি ও নাগরিকতা",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "নাগরিক ও নাগরিকতা",
+    "from": 17,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "আইন, স্বাধীনতা ও সাম্য",
+    "from": 27,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "রাষ্ট্র ও সরকার ব্যবস্থা",
+    "from": 35,
+    "to": 50
+   },
+   {
+    "no": 5,
+    "title": "সংবিধান",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের সরকার ব্যবস্থা",
+    "from": 61,
+    "to": 75
+   },
+   {
+    "no": 7,
+    "title": "গণতন্ত্রে রাজনৈতিক দল ও নির্বাচন ব্যবস্থা",
+    "from": 76,
+    "to": 83
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের স্থানীয় সরকার ব্যবস্থা",
+    "from": 84,
+    "to": 100
+   },
+   {
+    "no": 9,
+    "title": "নাগরিক সমস্যা ও আমাদের করণীয়",
+    "from": 101,
+    "to": 117
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+    "from": 118,
+    "to": 132
+   }
+  ]
  },
  "1xYHmmx3jC3MoFlwerj4AIskSSbnR92wP": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 140,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Civics and Citizenship",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Citizen and Citizenship",
+    "from": 18,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "Law, Liberty and Equality",
+    "from": 28,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "State and System of Government",
+    "from": 37,
+    "to": 52
+   },
+   {
+    "no": 5,
+    "title": "Constitution",
+    "from": 53,
+    "to": 62
+   },
+   {
+    "no": 6,
+    "title": "Government System In Bangladesh",
+    "from": 63,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "Political Parties and Election System in Democracy",
+    "from": 78,
+    "to": 86
+   },
+   {
+    "no": 8,
+    "title": "Local Government System in Bangladesh",
+    "from": 87,
+    "to": 105
+   },
+   {
+    "no": 9,
+    "title": "Problems of Citizens and Our Responsibilities",
+    "from": 106,
+    "to": 124
+   },
+   {
+    "no": 10,
+    "title": "Bangladesh and International Organizations",
+    "from": 125,
+    "to": 139
+   }
+  ]
  },
  "1Cpw25zwLigpxOlY_NOIj_R056GEbM0DG": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 458,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম ভাগ : সূরা আল বাকারা",
+    "from": 18,
+    "to": 230
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় ভাগ : সূরা আলে ইমরান",
+    "from": 232,
+    "to": 350
+   },
+   {
+    "no": 3,
+    "title": "নির্বাচিত বিষয়সমূহ",
+    "from": 352,
+    "to": 416
+   },
+   {
+    "no": 4,
+    "title": "তাজভিদ শিক্ষা",
+    "from": 418,
+    "to": 458
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1mR52vc-9qamUrx_8JfZMWZfI9nm8WPXE": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সেফটি ফর সিভিল ড্রাফটিং উইথ ক্যাড",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "ড্রয়িং শিট স্থাপন ও সাধারণ ড্রয়িং অনুশীলন",
+    "from": 21,
+    "to": 46
+   },
+   {
+    "no": 3,
+    "title": "রেখা বর্ণমালা ও জ্যামিতিক চিত্র অনুশীলন",
+    "from": 47,
+    "to": 79
+   },
+   {
+    "no": 4,
+    "title": "দ্বিমাত্রিক-ত্রিমাত্রিক দৃশ্য ও প্রজেকশন অঙ্কন",
+    "from": 80,
+    "to": 100
+   },
+   {
+    "no": 5,
+    "title": "একতলা ইমারতের স্থাপত্যিক অঙ্কন",
+    "from": 101,
+    "to": 113
+   }
+  ]
  },
  "1rdxqp5pbj4L_YOARjByJQm4YH8WhYm-D": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 222,
+  "toc": [
+   {
+    "no": 1,
+    "title": "হিসাববিজ্ঞান পরিচিতি",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "লেনদেন",
+    "from": 13,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "দু তরফা দাখिला পদ্ধতি",
+    "from": 32,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "মূলধন ও মুনাফা জাতীয় লেনদেন",
+    "from": 45,
+    "to": 55
+   },
+   {
+    "no": 5,
+    "title": "হিসাব",
+    "from": 56,
+    "to": 66
+   },
+   {
+    "no": 6,
+    "title": "জাবেদা",
+    "from": 67,
+    "to": 86
+   },
+   {
+    "no": 7,
+    "title": "খতিয়ান",
+    "from": 87,
+    "to": 111
+   },
+   {
+    "no": 8,
+    "title": "নগদান বই",
+    "from": 112,
+    "to": 133
+   },
+   {
+    "no": 9,
+    "title": "রেওয়ামিল",
+    "from": 134,
+    "to": 148
+   },
+   {
+    "no": 10,
+    "title": "আর্থিক বিবরণী",
+    "from": 149,
+    "to": 184
+   },
+   {
+    "no": 11,
+    "title": "পণ্যের ক্রয়মূল্য, উৎপাদন ব্যয় ও বিক্রয়মূল্য",
+    "from": 185,
+    "to": 199
+   },
+   {
+    "no": 12,
+    "title": "পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব",
+    "from": 200,
+    "to": 218
+   }
+  ]
  },
  "1tUK9KCFk1sOcYj2eXo6uUtmTDNJQOgle": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 238,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Accounting",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "Transaction",
+    "from": 14,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "Double Entry System",
+    "from": 38,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "Capital and Revenue Transactions",
+    "from": 52,
+    "to": 62
+   },
+   {
+    "no": 5,
+    "title": "Accounts",
+    "from": 63,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "Journal",
+    "from": 74,
+    "to": 95
+   },
+   {
+    "no": 7,
+    "title": "Ledger",
+    "from": 96,
+    "to": 119
+   },
+   {
+    "no": 8,
+    "title": "Cash Book",
+    "from": 120,
+    "to": 143
+   },
+   {
+    "no": 9,
+    "title": "Trial Balance",
+    "from": 144,
+    "to": 160
+   },
+   {
+    "no": 10,
+    "title": "Financial Statements",
+    "from": 161,
+    "to": 199
+   },
+   {
+    "no": 11,
+    "title": "Purchase Price of Products, Production Cost and Selling Price",
+    "from": 200,
+    "to": 216
+   },
+   {
+    "no": 12,
+    "title": "Account of Family and Self Employment Initiative",
+    "from": 217,
+    "to": 235
+   }
+  ]
  },
  "1LQ5RWNTcOg3w1n9mPD_fubpxOpMqOXrB": {
   "class": 9,
@@ -18310,6 +18662,203 @@
  },
  "1VaRj5yNu5YKrRPci052yZiQOLFBvm-oZ": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কম্পিউটার ও অটোক্যাড এর মৌলিক দক্ষতা",
+    "from": 6,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "ড্র-কমান্ড",
+    "from": 32,
+    "to": 60
+   },
+   {
+    "no": 3,
+    "title": "মডিফাই-কমান্ড",
+    "from": 61,
+    "to": 86
+   },
+   {
+    "no": 4,
+    "title": "লেয়ারের মাধ্যমে ড্রয়িং ও প্রিন্টিং",
+    "from": 87,
+    "to": 113
+   }
+  ]
+ },
+ "1mTSzCxZWjbmGZQWaiwV6y0Y170pwrNDD": {
+  "class": 9,
+  "chapters": [],
+  "pages": 140,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অর্থায়ন ও ব্যবসায় অর্থায়ন",
+    "from": 11,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "অর্থায়নের উৎস",
+    "from": 20,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "শেয়ার, বন্ড ও ডিবেঞ্চার",
+    "from": 34,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "অর্থের সময়মূল্য",
+    "from": 45,
+    "to": 54
+   },
+   {
+    "no": 5,
+    "title": "ঝুঁকি ও অনিশ্চয়তা",
+    "from": 55,
+    "to": 63
+   },
+   {
+    "no": 6,
+    "title": "মূলধনি আয়-ব্যয় প্রাক্কলন",
+    "from": 64,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "মূলধন ব্যয়",
+    "from": 78,
+    "to": 87
+   },
+   {
+    "no": 8,
+    "title": "মুদ্রা, ব্যাংক ও ব্যাংকিং",
+    "from": 88,
+    "to": 94
+   },
+   {
+    "no": 9,
+    "title": "ব্যাংকিং ব্যবসায় ও তার ধরন",
+    "from": 95,
+    "to": 104
+   },
+   {
+    "no": 10,
+    "title": "বাণিজ্যিক ব্যাংক",
+    "from": 105,
+    "to": 112
+   },
+   {
+    "no": 11,
+    "title": "ব্যাংকের আমানত",
+    "from": 113,
+    "to": 122
+   },
+   {
+    "no": 12,
+    "title": "ব্যাংক ও গ্রাহক",
+    "from": 123,
+    "to": 128
+   },
+   {
+    "no": 13,
+    "title": "কেন্দ্রীয় ব্যাংক",
+    "from": 129,
+    "to": 140
+   }
+  ]
+ },
+ "1hBS2yCf8DcsVvmkTFBy6deo9iHggX-G-": {
+  "class": 9,
+  "chapters": [],
+  "pages": 154,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Finance and Business Finance",
+    "from": 6,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "Sources of Finance",
+    "from": 23,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "Share, Bond and Debenture",
+    "from": 38,
+    "to": 49
+   },
+   {
+    "no": 4,
+    "title": "Time Value of Money",
+    "from": 50,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "Risk and Uncertainty",
+    "from": 60,
+    "to": 69
+   },
+   {
+    "no": 6,
+    "title": "Capital Budgeting",
+    "from": 70,
+    "to": 84
+   },
+   {
+    "no": 7,
+    "title": "Cost of Capital",
+    "from": 85,
+    "to": 96
+   },
+   {
+    "no": 8,
+    "title": "Currency, Bank and Banking",
+    "from": 97,
+    "to": 104
+   },
+   {
+    "no": 9,
+    "title": "Banking Business and Types",
+    "from": 105,
+    "to": 115
+   },
+   {
+    "no": 10,
+    "title": "Commercial Banks",
+    "from": 116,
+    "to": 124
+   },
+   {
+    "no": 11,
+    "title": "Bank Deposit",
+    "from": 125,
+    "to": 136
+   },
+   {
+    "no": 12,
+    "title": "Bank and Client",
+    "from": 137,
+    "to": 142
+   },
+   {
+    "no": 13,
+    "title": "Central Bank",
+    "from": 143,
+    "to": 153
+   }
+  ]
  }
 }
