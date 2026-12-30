@@ -4111,7 +4111,16 @@
  },
  "1_BoWlbnyPjiiR7VBbhJSsYbG9YCIdhSy": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "১ম অধ্যায় নাজেরা পঠন",
+    "from": 1,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -4135,6 +4144,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1YWpeZDJccxTUQ2li1w-VgWOVIrH_xYVo": {
@@ -4852,7 +4865,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -5015,7 +5029,10 @@
     "from": 171,
     "to": 190
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1": {
   "class": 5,
@@ -6685,7 +6702,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -8112,7 +8130,16 @@
  },
  "1vnX9wkO0qjom7DAbsOFAZMuHgq9WYNCP": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 30,
+    "to": 47,
+    "file": "02.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 182,
   "toc": [
    {
@@ -8187,7 +8214,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD": {
   "class": 6,
