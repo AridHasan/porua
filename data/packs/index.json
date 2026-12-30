@@ -18105,8 +18105,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ACj_VNapZbjfhStSpuYNP60SYld2cZRj": {
   "class": 9,
@@ -19249,7 +19252,10 @@
     "from": 143,
     "to": 154
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1uW_mv260C02yvPaUsapyZN6WfudlneAk": {
   "class": 9,
@@ -19258,7 +19264,46 @@
  },
  "1pOukZFtHMtn7eLaDUPy6awaZu8BXeSbM": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 262,
+  "toc": [
+   {
+    "no": 1,
+    "title": "الْبَابُ الْأَوَّلُ عِلْمُ الصَّرْفِ",
+    "from": 1,
+    "to": 4
+   },
+   {
+    "no": 2,
+    "title": "الْبَابُ الثَّانِي عِلْمُ النَّحْوِ",
+    "from": 45,
+    "to": 63
+   },
+   {
+    "no": 3,
+    "title": "الْبَابُ الثَّالِثُ الْإِسْمُ الْمُعْرَبُ وَغَيْرُ الْمُنْصَرِفِ",
+    "from": 64,
+    "to": 71
+   },
+   {
+    "no": 4,
+    "title": "الْبَابُ الرَّابِعُ الطَّلَبُ وَالرِّسَالَةُ وَالْأَمْثَالُ",
+    "from": 72,
+    "to": 77
+   },
+   {
+    "no": 5,
+    "title": "الْبَابُ الْخَامِسُ الْإِنْشَاءُ",
+    "from": 78,
+    "to": 89
+   },
+   {
+    "no": 6,
+    "title": "الْأَسْمَاءُ الْمَرْفُوعَةُ وَالْمَنْصُوبَةُ وَالْمَجْرُورَةُ",
+    "from": 90,
+    "to": 262
+   }
+  ]
  },
  "1m-WwS8GNwX3NabgAZQHBdJ06wfoh1tDL": {
   "class": 9,
@@ -19308,6 +19353,458 @@
   "pages": 229
  },
  "1ZdYp6fx9FMye-9sV_Pu6HH2Rxl708Qh-": {
+  "class": 9,
+  "chapters": []
+ },
+ "1hoqjWrhNdcWEcOmzX5x9-g9Zeav85RTl": {
+  "class": 9,
+  "chapters": [],
+  "pages": 158,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সৃষ্ট, সৃষ্টি ও তাঁর উপাসনা",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "no": 2,
+    "title": "হিন্দুধর্মের উদ্ভব ও ক্রমবিকাশ",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "no": 3,
+    "title": "হিন্দুধর্মের বৈশিষ্ট্য",
+    "from": 31,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "হিন্দুধর্মীয় আচার-অনুষ্ঠান",
+    "from": 43,
+    "to": 50
+   },
+   {
+    "no": 5,
+    "title": "হিন্দুধর্মে সংস্কার",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "দেব-দেবী ও পূজা",
+    "from": 61,
+    "to": 76
+   },
+   {
+    "no": 7,
+    "title": "যোগসাধনা",
+    "from": 77,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "ধর্মগ্রন্থে নৈতিক শিক্ষা",
+    "from": 90,
+    "to": 100
+   },
+   {
+    "no": 9,
+    "title": "ধর্মীয় উপাখ্যান ও নৈতিক শিক্ষা",
+    "from": 101,
+    "to": 107
+   },
+   {
+    "no": 10,
+    "title": "ধর্মপথ ও আদর্শ জীবন",
+    "from": 108,
+    "to": 122
+   },
+   {
+    "no": 11,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 123,
+    "to": 158
+   }
+  ]
+ },
+ "1sewXn9WEXs7IbyXS1xwg3q4IqUlqJR_R": {
+  "class": 9,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Creator, Creation and His Worship",
+    "from": 1,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Origin and Evolution of Hinduism",
+    "from": 19,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "Characteristics of Hindu Religion",
+    "from": 29,
+    "to": 40
+   },
+   {
+    "no": 4,
+    "title": "Religious Customs and Ceremonies",
+    "from": 41,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "Rituals in Hindu Religion",
+    "from": 49,
+    "to": 58
+   },
+   {
+    "no": 6,
+    "title": "Deities and Puja",
+    "from": 59,
+    "to": 74
+   },
+   {
+    "no": 7,
+    "title": "Yogasadhana",
+    "from": 75,
+    "to": 87
+   },
+   {
+    "no": 8,
+    "title": "Moral Education in Hindu Religious Book",
+    "from": 88,
+    "to": 97
+   },
+   {
+    "no": 9,
+    "title": "Religious Stories and Moral Education",
+    "from": 98,
+    "to": 104
+   },
+   {
+    "no": 10,
+    "title": "The Ways of Religion and Ideal Life",
+    "from": 105,
+    "to": 117
+   },
+   {
+    "no": 11,
+    "title": "Avatar and Stories of Ideal Characters",
+    "from": 118,
+    "to": 143
+   }
+  ]
+ },
+ "1_1T6TRO-QOGxZ_SvcypzJKKthf0TJqBY": {
+  "class": 9,
+  "chapters": [],
+  "pages": 190
+ },
+ "1PokQSmkOEnaTPc4Y5Nn2zn5J2_5lrGxI": {
+  "class": 9,
+  "chapters": [],
+  "pages": 154,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রিপারেটরি প্রসেস-১",
+    "from": 4,
+    "to": 4
+   },
+   {
+    "no": 2,
+    "title": "প্রিপারেটরি প্রসেস- ২",
+    "from": 5,
+    "to": 5
+   },
+   {
+    "no": 3,
+    "title": "ডাইং সম্পর্কে প্রাথমিক ধারণা",
+    "from": 6,
+    "to": 6
+   },
+   {
+    "no": 4,
+    "title": "টেক্সটাইল ডাইজ-১",
+    "from": 7,
+    "to": 7
+   },
+   {
+    "no": 5,
+    "title": "টেক্সটাইল প্রিন্টিং মেশিন ও ইকুইপমেন্ট",
+    "from": 8,
+    "to": 154
+   }
+  ]
+ },
+ "16414iujNW-t1KgfPQ-6DP_JD96jmMNFy": {
+  "class": 9,
+  "chapters": [],
+  "pages": 156,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের জীবন ও শিক্ষা",
+    "from": 1,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "বুদ্ধ ও বোধিসত্ত্ব",
+    "from": 22,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "ত্রিপিটক",
+    "from": 34,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "সূত্র ও নীতিগাথা",
+    "from": 49,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "বৌদ্ধ কর্মবাদ",
+    "from": 62,
+    "to": 74
+   },
+   {
+    "no": 6,
+    "title": "অট্ঠকথা",
+    "from": 75,
+    "to": 87
+   },
+   {
+    "no": 7,
+    "title": "নির্বাণ",
+    "from": 88,
+    "to": 96
+   },
+   {
+    "no": 8,
+    "title": "সঙ্গীত",
+    "from": 97,
+    "to": 110
+   },
+   {
+    "no": 9,
+    "title": "জাতক",
+    "from": 111,
+    "to": 121
+   },
+   {
+    "no": 10,
+    "title": "চরিতমালা",
+    "from": 122,
+    "to": 137
+   },
+   {
+    "no": 11,
+    "title": "বৌদ্ধ ভিক্ষু ও গৃহীদের নিত্যকর্ম ও অনুশাসন",
+    "from": 138,
+    "to": 150
+   }
+  ]
+ },
+ "1MLmMuLmZgbYHrtqEFdqVXftoT5AFODL1": {
+  "class": 9,
+  "chapters": [],
+  "pages": 188,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Life and Education of Gautama Buddha",
+    "from": 1,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "Buddha and Bodhisattva",
+    "from": 26,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "Tipitaka",
+    "from": 41,
+    "to": 61
+   },
+   {
+    "no": 4,
+    "title": "Sutta and Moral Verses",
+    "from": 62,
+    "to": 75
+   },
+   {
+    "no": 5,
+    "title": "Buddhist Kammavada",
+    "from": 76,
+    "to": 91
+   },
+   {
+    "no": 6,
+    "title": "Atthakatha",
+    "from": 92,
+    "to": 107
+   },
+   {
+    "no": 7,
+    "title": "Nibbana",
+    "from": 108,
+    "to": 117
+   },
+   {
+    "no": 8,
+    "title": "The Councils",
+    "from": 118,
+    "to": 134
+   },
+   {
+    "no": 9,
+    "title": "Jataka",
+    "from": 135,
+    "to": 147
+   },
+   {
+    "no": 10,
+    "title": "Biographies",
+    "from": 148,
+    "to": 166
+   },
+   {
+    "no": 11,
+    "title": "The Daily Activities and Duties of the Buddhist Bhikkhus and Devotees",
+    "from": 167,
+    "to": 182
+   }
+  ]
+ },
+ "1F-Sd7B7Gst5Mi3azJPVKzYw5engB1czt": {
+  "class": 9,
+  "chapters": [],
+  "pages": 156
+ },
+ "1wOP30jDvxRi1OlerfLcOkLLLzfUXsjhl": {
+  "class": 9,
+  "chapters": []
+ },
+ "1ggNoHPa4IYdFa1WjaayWk0k6Qe38xoUs": {
+  "class": 9,
+  "chapters": [],
+  "pages": 164,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Call to Freedom",
+    "from": 9,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Freedom and Me",
+    "from": 21,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "My Freedom and My Society",
+    "from": 34,
+    "to": 46
+   },
+   {
+    "no": 4,
+    "title": "Growing in Freedom",
+    "from": 47,
+    "to": 56
+   },
+   {
+    "no": 5,
+    "title": "Freedom and Obedience",
+    "from": 57,
+    "to": 66
+   },
+   {
+    "no": 6,
+    "title": "Trusted Friend",
+    "from": 67,
+    "to": 75
+   },
+   {
+    "no": 7,
+    "title": "Man and Woman",
+    "from": 76,
+    "to": 84
+   },
+   {
+    "no": 8,
+    "title": "Freedom and Vocation",
+    "from": 85,
+    "to": 95
+   },
+   {
+    "no": 9,
+    "title": "In front of the Father",
+    "from": 96,
+    "to": 105
+   },
+   {
+    "no": 10,
+    "title": "Healing the Sick World",
+    "from": 106,
+    "to": 114
+   },
+   {
+    "no": 11,
+    "title": "The Silent Voice of Conscience",
+    "from": 115,
+    "to": 126
+   },
+   {
+    "no": 12,
+    "title": "Severe Pain of the Heart",
+    "from": 127,
+    "to": 135
+   },
+   {
+    "no": 13,
+    "title": "Violence and Peace",
+    "from": 136,
+    "to": 144
+   },
+   {
+    "no": 14,
+    "title": "We Want a Changed World",
+    "from": 145,
+    "to": 153
+   },
+   {
+    "no": 15,
+    "title": "Our Way of Freedom",
+    "from": 154,
+    "to": 162
+   }
+  ]
+ },
+ "1YwWXCjX4QRuI5Q_ezj-dgLTB7gX3qSu7": {
+  "class": 9,
+  "chapters": []
+ },
+ "1EuhyBut1DVTgv-gn0AdLxMtb8RWE4veB": {
+  "class": 9,
+  "chapters": []
+ },
+ "1pC4sSiUfFUAl47mcP-wvg8_AL3exYz8s": {
   "class": 9,
   "chapters": []
  }
