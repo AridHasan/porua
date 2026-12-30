@@ -17301,7 +17301,10 @@
     "from": 310,
     "to": 325
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1WuXXShFLGmaP7VLrRViwag3_WtzQdj6E": {
   "class": 9,
@@ -17530,37 +17533,782 @@
  },
  "1TJiSwtu-Zi4L5tCeSeCcWtq4tBBcgWwr": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 342,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সেট ও ফাংশন",
+    "from": 5,
+    "to": 41
+   },
+   {
+    "no": 2,
+    "title": "বীজগণিতিক রাশি",
+    "from": 42,
+    "to": 66
+   },
+   {
+    "no": 3,
+    "title": "জ্যামিতি",
+    "from": 67,
+    "to": 85
+   },
+   {
+    "no": 4,
+    "title": "জ্যামিতিক অঙ্কন",
+    "from": 86,
+    "to": 99
+   },
+   {
+    "no": 5,
+    "title": "সমীকরণ",
+    "from": 100,
+    "to": 126
+   },
+   {
+    "no": 6,
+    "title": "অসমতা",
+    "from": 127,
+    "to": 139
+   },
+   {
+    "no": 7,
+    "title": "অসীম ধারা",
+    "from": 140,
+    "to": 149
+   },
+   {
+    "no": 8,
+    "title": "ত্রিকোণমিতি",
+    "from": 150,
+    "to": 196
+   },
+   {
+    "no": 9,
+    "title": "সূচকীয় ও লগারিদমীয় ফাংশন",
+    "from": 197,
+    "to": 226
+   },
+   {
+    "no": 10,
+    "title": "দ্বিপদী বিস্তৃতি",
+    "from": 227,
+    "to": 242
+   },
+   {
+    "no": 11,
+    "title": "স্থানাঙ্ক জ্যামিতি",
+    "from": 243,
+    "to": 274
+   },
+   {
+    "no": 12,
+    "title": "সমতলীয় ভেক্টর",
+    "from": 275,
+    "to": 290
+   },
+   {
+    "no": 13,
+    "title": "ঘন জ্যামিতি",
+    "from": 291,
+    "to": 309
+   },
+   {
+    "no": 14,
+    "title": "সম্ভাবনা",
+    "from": 310,
+    "to": 342
+   }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1s_U-vePyy97q4NLNtPKPTiYSB36xXTp9": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কুলিং সিস্টেম",
+    "from": 11,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "লুব্রিকেটিং সিস্টেম",
+    "from": 27,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "সাসপেনশন সিস্টেম",
+    "from": 49,
+    "to": 66
+   },
+   {
+    "no": 4,
+    "title": "ফুয়েল সিস্টেম",
+    "from": 70,
+    "to": 93
+   },
+   {
+    "no": 5,
+    "title": "স্টিয়ারিং",
+    "from": 101,
+    "to": 121
+   },
+   {
+    "no": 6,
+    "title": "ব্রেক সিস্টেম",
+    "from": 125,
+    "to": 144
+   }
+  ]
  },
  "1pr8PKw5S_eBcmwzBMmIzmsuqfjTX0iTo": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 158,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অর্থনীতি পরিচয়",
+    "from": 6,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "অর্থনীতির গুরুত্বপূর্ণ ধারণাসমূহ",
+    "from": 20,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "উপযোগ, চাহিদা, জোগান ও ভারসাম্য",
+    "from": 34,
+    "to": 47
+   },
+   {
+    "no": 4,
+    "title": "উৎপাদন ও সংগঠন",
+    "from": 48,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "বাজার",
+    "from": 62,
+    "to": 74
+   },
+   {
+    "no": 6,
+    "title": "জাতীয় আয় ও এর পরিমাপ",
+    "from": 75,
+    "to": 85
+   },
+   {
+    "no": 7,
+    "title": "অর্থ ও ব্যাংকব্যবস্থা",
+    "from": 86,
+    "to": 106
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের অর্থনীতি",
+    "from": 107,
+    "to": 123
+   },
+   {
+    "no": 9,
+    "title": "বাংলাদেশের গুরুত্বপূর্ণ অর্থনৈতিক প্রসঙ্গ",
+    "from": 124,
+    "to": 140
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশ সরকারের অর্থব্যবস্থা",
+    "from": 141,
+    "to": 157
+   }
+  ]
  },
  "10c4HmrEcHcAebfZRerjAU2NfkJszDlKf": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 178,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Economics",
+    "from": 6,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "The Important Ideas of Economics",
+    "from": 24,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "Utility, Demand, Supply, and Equilibrium",
+    "from": 40,
+    "to": 55
+   },
+   {
+    "no": 4,
+    "title": "Production and Organization",
+    "from": 56,
+    "to": 71
+   },
+   {
+    "no": 5,
+    "title": "Market",
+    "from": 72,
+    "to": 84
+   },
+   {
+    "no": 6,
+    "title": "National Income and Its Measurement",
+    "from": 85,
+    "to": 96
+   },
+   {
+    "no": 7,
+    "title": "Money and Banking System",
+    "from": 97,
+    "to": 118
+   },
+   {
+    "no": 8,
+    "title": "The Economy of Bangladesh",
+    "from": 119,
+    "to": 139
+   },
+   {
+    "no": 9,
+    "title": "Important Economic Issues in Bangladesh",
+    "from": 140,
+    "to": 159
+   },
+   {
+    "no": 10,
+    "title": "The Public Finance of Bangladesh Government",
+    "from": 160,
+    "to": 177
+   }
+  ]
  },
  "1Zrb5hq0RLv-1PEMGVsn7-X0LDDIw-uyo": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 133,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পৌরনীতি ও নাগরিকতা",
+    "from": 11,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "নাগরিক ও নাগরিকতা",
+    "from": 22,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "আইন, স্বাধীনতা ও সাম্য",
+    "from": 27,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "রাষ্ট্র ও সরকার ব্যবস্থা",
+    "from": 35,
+    "to": 50
+   },
+   {
+    "no": 5,
+    "title": "সংবিধান",
+    "from": 51,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের সরকার ব্যবস্থা",
+    "from": 61,
+    "to": 75
+   },
+   {
+    "no": 7,
+    "title": "গণতন্ত্রে রাজনৈতিক দল ও নির্বাচন ব্যবস্থা",
+    "from": 76,
+    "to": 83
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের স্থানীয় সরকার ব্যবস্থা",
+    "from": 84,
+    "to": 100
+   },
+   {
+    "no": 9,
+    "title": "নাগরিক সমস্যা ও আমাদের করণীয়",
+    "from": 101,
+    "to": 117
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+    "from": 118,
+    "to": 132
+   }
+  ]
  },
  "1EKgUG2jJMZUsG0Z-pQvXpyNs9X2dnEq3": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ওয়ার্কশপে নিরাপত্তা",
+    "from": 5,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "ম্যাশনারির কাজে টুলস, ইকুইপমেন্ট এবং মালামাল",
+    "from": 22,
+    "to": 53
+   },
+   {
+    "no": 3,
+    "title": "ভূমির উপর ৩:৪:৫ পদ্ধতিতে সমকোণ",
+    "from": 54,
+    "to": 75
+   },
+   {
+    "no": 4,
+    "title": "ইটের ক্লোজার",
+    "from": 76,
+    "to": 91
+   },
+   {
+    "no": 5,
+    "title": "ইটের সোলিং",
+    "from": 92,
+    "to": 108
+   },
+   {
+    "no": 6,
+    "title": "মসলা তৈরি",
+    "from": 109,
+    "to": 134
+   }
+  ]
  },
  "1vcbOBJYqqH9RrWM7q1FTSAWkFwhrhSwj": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 234,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কৃষি প্রযুক্তি",
+    "from": 11,
+    "to": 40
+   },
+   {
+    "no": 2,
+    "title": "কৃষি উপকরণ",
+    "from": 41,
+    "to": 74
+   },
+   {
+    "no": 3,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 75,
+    "to": 98
+   },
+   {
+    "no": 4,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 99,
+    "to": 179
+   },
+   {
+    "no": 5,
+    "title": "বনায়ন",
+    "from": 180,
+    "to": 206
+   },
+   {
+    "no": 6,
+    "title": "কৃষি সমবায়",
+    "from": 207,
+    "to": 214
+   },
+   {
+    "no": 7,
+    "title": "পারিবারিক খামার",
+    "from": 215,
+    "to": 233
+   }
+  ]
  },
  "1ACj_VNapZbjfhStSpuYNP60SYld2cZRj": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 262,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Agricultural Technology",
+    "from": 6,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "Agricultural Inputs",
+    "from": 43,
+    "to": 80
+   },
+   {
+    "no": 3,
+    "title": "Agriculture and Climate",
+    "from": 81,
+    "to": 109
+   },
+   {
+    "no": 4,
+    "title": "Agricultural Produciton",
+    "from": 110,
+    "to": 201
+   },
+   {
+    "no": 5,
+    "title": "Afforestation",
+    "from": 202,
+    "to": 231
+   },
+   {
+    "no": 6,
+    "title": "Agricultural Co-opratives",
+    "from": 232,
+    "to": 241
+   },
+   {
+    "no": 7,
+    "title": "Household Farming",
+    "from": 242,
+    "to": 261
+   }
+  ]
  },
  "1hssG9n0yKEsG5Y6_dUown2T4E4HUmjkG": {
+  "class": 9,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনা",
+    "from": 13,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "গৃহ ব্যবস্থাপক",
+    "from": 22,
+    "to": 24
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1R9DWGRr5Ck4Qe7chwrLQUNdWCvnM0mFa": {
+  "class": 9,
+  "chapters": [],
+  "pages": 154,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মেকানিক্যাল ড্রাফটিং কাজে স্বাস্থ্য নিরাপত্তা ও সতর্কতা",
+    "from": 6,
+    "to": 36
+   },
+   {
+    "no": 2,
+    "title": "ড্রাফটিং কাজে ব্যবহৃত টুলস, ইকুইপমেন্ট ও যন্ত্রপাতি",
+    "from": 37,
+    "to": 62
+   },
+   {
+    "no": 3,
+    "title": "পারফর্ম বেসিক জিওমেট্রিক্যাল ড্রইং",
+    "from": 63,
+    "to": 129
+   },
+   {
+    "no": 4,
+    "title": "পারফর্ম প্রজেকশন ড্রইং অ্যান্ড ড্রাফটিং",
+    "from": 130,
+    "to": 154
+   }
+  ]
+ },
+ "1RaKjS79_GO6mP3nZ8fLTyqFa5s5fBdMm": {
+  "class": 9,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনা",
+    "from": 13,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "গৃহ ব্যবস্থাপক",
+    "from": 22,
+    "to": 24
+   }
+  ]
+ },
+ "1gsAbMAsKErRxpP4gim9_6MWy8EerLUUJ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 222,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Home Management",
+    "from": 13,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "Home Manager",
+    "from": 24,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "Home Resource",
+    "from": 27,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "Home Resource Management",
+    "from": 35,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "Interior Decoration of Home",
+    "from": 46,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "Growth and Development of Child",
+    "from": 63,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "Child Development & Family Environment",
+    "from": 78,
+    "to": 90
+   },
+   {
+    "no": 8,
+    "title": "Psycho-Social Problems of Adolescence-Remedies and Prevention",
+    "from": 91,
+    "to": 100
+   },
+   {
+    "no": 9,
+    "title": "Retarded Child",
+    "from": 101,
+    "to": 108
+   },
+   {
+    "no": 10,
+    "title": "Functions of Food and Nutrients",
+    "from": 110,
+    "to": 136
+   },
+   {
+    "no": 11,
+    "title": "Digestion of Foods and Planning of Meals",
+    "from": 137,
+    "to": 144
+   },
+   {
+    "no": 12,
+    "title": "Disciplined Lifestyle and Meal Planning",
+    "from": 145,
+    "to": 154
+   },
+   {
+    "no": 13,
+    "title": "Preparing and Serving of Food",
+    "from": 155,
+    "to": 167
+   },
+   {
+    "no": 14,
+    "title": "Textile Fibres",
+    "from": 169,
+    "to": 179
+   },
+   {
+    "no": 15,
+    "title": "Art Elements and Art Principles of Textile",
+    "from": 180,
+    "to": 191
+   },
+   {
+    "no": 16,
+    "title": "Printing and Colouring in Clothing",
+    "from": 192,
+    "to": 195
+   },
+   {
+    "no": 17,
+    "title": "Drafting",
+    "from": 196,
+    "to": 202
+   },
+   {
+    "no": 18,
+    "title": "Clothing Care & Tidiness in Clothing",
+    "from": 203,
+    "to": 222
+   }
+  ]
+ },
+ "1Ymtfu-xqPqaX9GwAeNo5q8yqEcJ4Rb7h": {
+  "class": 9,
+  "chapters": [],
+  "pages": 234,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কৃষি প্রযুক্তি",
+    "from": 6,
+    "to": 35
+   },
+   {
+    "no": 2,
+    "title": "কৃষি উপকরণ",
+    "from": 36,
+    "to": 69
+   },
+   {
+    "no": 3,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 70,
+    "to": 93
+   },
+   {
+    "no": 4,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 94,
+    "to": 174
+   },
+   {
+    "no": 5,
+    "title": "বনায়ন",
+    "from": 175,
+    "to": 201
+   },
+   {
+    "no": 6,
+    "title": "কৃষি সমবায়",
+    "from": 202,
+    "to": 209
+   },
+   {
+    "no": 7,
+    "title": "পারিবারিক খামার",
+    "from": 210,
+    "to": 228
+   }
+  ]
+ },
+ "1YlPPHBuGbkEW7fN7V8iTKd0d7FjqYn-g": {
+  "class": 9,
+  "chapters": [],
+  "pages": 170,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কম্পিউটার এইডেড ডিজাইনের প্রস্তুতি",
+    "from": 6,
+    "to": 57
+   },
+   {
+    "no": 2,
+    "title": "ক্যাড-এ কম্পিউটার ও সংশ্লিষ্ট যন্ত্রপাতি পরিচালনা",
+    "from": 58,
+    "to": 100
+   },
+   {
+    "no": 3,
+    "title": "পারফর্ম মেকানিক্যাল ওয়ার্কিং ড্রইং",
+    "from": 101,
+    "to": 132
+   },
+   {
+    "no": 4,
+    "title": "CAM পরিচিতি ও ব্যবহার কৌশল",
+    "from": 133,
+    "to": 167
+   }
+  ]
+ },
+ "1h5OQIDlC4TuOQjbaqlTVXa7QKUhAAAla": {
+  "class": 9,
+  "chapters": []
+ },
+ "1xYHmmx3jC3MoFlwerj4AIskSSbnR92wP": {
+  "class": 9,
+  "chapters": []
+ },
+ "1Cpw25zwLigpxOlY_NOIj_R056GEbM0DG": {
+  "class": 9,
+  "chapters": []
+ },
+ "1mR52vc-9qamUrx_8JfZMWZfI9nm8WPXE": {
+  "class": 9,
+  "chapters": []
+ },
+ "1rdxqp5pbj4L_YOARjByJQm4YH8WhYm-D": {
+  "class": 9,
+  "chapters": []
+ },
+ "1tUK9KCFk1sOcYj2eXo6uUtmTDNJQOgle": {
+  "class": 9,
+  "chapters": []
+ },
+ "1LQ5RWNTcOg3w1n9mPD_fubpxOpMqOXrB": {
+  "class": 9,
+  "chapters": []
+ },
+ "1VaRj5yNu5YKrRPci052yZiQOLFBvm-oZ": {
   "class": 9,
   "chapters": []
  }
