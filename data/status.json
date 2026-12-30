@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "at": "2026-12-30T02:46:32.181Z",
+ "at": "2026-12-30T03:19:04.761Z",
  "running": true,
  "books": 329,
  "done": 2,
@@ -335,15 +335,15 @@
   "1DUXoGjckESSMz-DDLhMX2H8x8pXv6cfj"
  ],
  "chapters": 2,
- "problems": 75,
+ "problems": 81,
  "models": {
   "gemma-4-26b-a4b-it": {
-   "calls": 63,
-   "tokens": 128603
+   "calls": 67,
+   "tokens": 137663
   },
   "gemma-4-31b-it": {
-   "calls": 81,
-   "tokens": 154155
+   "calls": 89,
+   "tokens": 173722
   }
  },
  "log": [
