@@ -1510,7 +1510,16 @@
  },
  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের কথা",
+    "from": 1,
+    "to": 2,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -1690,6 +1699,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
   }
  },
  "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG": {
@@ -2666,8 +2679,12 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2,
+   "2": 1
+  },
+  "skip": [
+   1
+  ]
  },
  "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y": {
   "class": 3,
@@ -3218,7 +3235,10 @@
     "from": 4,
     "to": 5
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1jAYbdXXv3Ssj83C3aRvfMDjs16WfERKv": {
   "class": 4,
@@ -3479,7 +3499,10 @@
     "from": 139,
     "to": 148
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1ZZW1CKVkRWykvMTDeaVa5BP_PXbbOoHf": {
   "class": 4,
@@ -3625,7 +3648,10 @@
     "from": 144,
     "to": 153
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1WwAgcX-CxgYEZv9kmjDDW5M-qzSJFxa3": {
   "class": 4,
@@ -3716,7 +3742,10 @@
     "from": 108,
     "to": 108
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1vy3VXo5sKbdgsnsXBcJKIm3vOi0XpR5w": {
   "class": 4,
@@ -3898,7 +3927,10 @@
     "from": 108,
     "to": 115
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1sZupwNI7-P5rWtUlA0CYy28TxmHJXpZ2": {
   "class": 4,
@@ -3997,7 +4029,10 @@
     "from": 24,
     "to": 32
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1YWpeZDJccxTUQ2li1w-VgWOVIrH_xYVo": {
   "class": 4,
@@ -4240,7 +4275,16 @@
  },
  "1xAk2RlKFAsk9BBfqDBzqJhA8c3GxMCFn": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Ten Commandments and Moral Education",
+    "from": 3,
+    "to": 22,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -4273,7 +4317,11 @@
     "from": 125,
     "to": 150
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1tl5r94UF_9NeFC9poSv5Fdv3pTF_Qr_g": {
   "class": 5,
@@ -4568,12 +4616,154 @@
  "1zMTa3Xo26hByw7UJdAubIJlMg-jEZLMX": {
   "class": 5,
   "chapters": [],
-  "pages": 118
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "At the Library",
+    "from": 7,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "Our School Garden",
+    "from": 13,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "Be Quiet, Please",
+    "from": 18,
+    "to": 21
+   },
+   {
+    "no": 4,
+    "title": "My Home District",
+    "from": 22,
+    "to": 29
+   },
+   {
+    "no": 5,
+    "title": "Student Council",
+    "from": 30,
+    "to": 35
+   },
+   {
+    "no": 6,
+    "title": "An Email from Indonesia",
+    "from": 36,
+    "to": 40
+   },
+   {
+    "no": 7,
+    "title": "The Sundarbans",
+    "from": 41,
+    "to": 44
+   },
+   {
+    "no": 8,
+    "title": "A Field Trip to Remember",
+    "from": 45,
+    "to": 52
+   },
+   {
+    "no": 9,
+    "title": "Get Ready to Listen",
+    "from": 53,
+    "to": 57
+   },
+   {
+    "no": 10,
+    "title": "Poem: The Swing",
+    "from": 58,
+    "to": 59
+   },
+   {
+    "no": 11,
+    "title": "Making Requests",
+    "from": 60,
+    "to": 66
+   },
+   {
+    "no": 12,
+    "title": "Eating Healthy",
+    "from": 67,
+    "to": 74
+   },
+   {
+    "no": 13,
+    "title": "Quality Time Together",
+    "from": 75,
+    "to": 79
+   },
+   {
+    "no": 14,
+    "title": "The Champion Girl",
+    "from": 80,
+    "to": 84
+   },
+   {
+    "no": 15,
+    "title": "Poem: The Secret Song",
+    "from": 85,
+    "to": 87
+   },
+   {
+    "no": 16,
+    "title": "The Giving Tree",
+    "from": 88,
+    "to": 96
+   },
+   {
+    "no": 17,
+    "title": "The Air We Share",
+    "from": 97,
+    "to": 102
+   },
+   {
+    "no": 18,
+    "title": "Nakshi Kantha",
+    "from": 103,
+    "to": 105
+   },
+   {
+    "no": 19,
+    "title": "The Wind and the Sun",
+    "from": 106,
+    "to": 111
+   },
+   {
+    "no": 20,
+    "title": "Writing a Story",
+    "from": 112,
+    "to": 118
+   }
+  ]
  },
  "112C9w-PHTLTjy6agdDjmWoYRa1Taz3sH": {
   "class": 5,
   "chapters": [],
-  "pages": 118
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "At the Library",
+    "from": 7,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "Our School Garden",
+    "from": 13,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "Be Quiet, Please",
+    "from": 18,
+    "to": 18
+   }
+  ]
  },
  "1H4X4rFWz2gnNHBdPfBUcBw-E0tuHpLLR": {
   "class": 5,
@@ -6096,11 +6286,23 @@
     "from": 87,
     "to": 104
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1hEwEXqeE9omSCGc_uQqkKqcOKcKav5-L": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ঈমান",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -6151,7 +6353,11 @@
     "from": 63,
     "to": 67
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp": {
   "class": 5,
@@ -7335,8 +7541,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1vnX9wkO0qjom7DAbsOFAZMuHgq9WYNCP": {
   "class": 4,
