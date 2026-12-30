@@ -10976,7 +10976,10 @@
     "from": 14,
     "to": 19
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1CKNr0KWx4jkSNRz5UGVnggGUuZuhJq4z": {
   "class": 7,
@@ -11027,12 +11030,36 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1mFJyUB84005KU9Rx4h5Wv4Y5QSgJf1H8": {
   "class": 7,
-  "chapters": []
+  "chapters": [],
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 11,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "আদ দ্বীন",
+    "from": 16,
+    "to": 21
+   },
+   {
+    "no": 3,
+    "title": "আল্লাহর প্রতি ইমান",
+    "from": 22,
+    "to": 23
+   }
+  ]
  },
  "1wEvmaJ_PNQE7KMNJcFukoWSYYqjnFjRS": {
   "class": 7,
@@ -11106,6 +11133,12 @@
     "from": 110,
     "to": 126
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1WpdwWKbF5DNLG2PpvUdVjRIbyN8h_12Q": {
@@ -11129,7 +11162,16 @@
  },
  "1vgNVMh8wqf9OU8LDZg57FPOF23O2qovO": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরের স্বরূপ",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -11180,7 +11222,11 @@
     "from": 74,
     "to": 84
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "10n8qx5WmKVKkcXE3UGcdeWS3ExgmhvwZ": {
   "class": 7,
@@ -11333,7 +11379,10 @@
     "from": 84,
     "to": 93
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1aVLchP9ZqRNGknsO0jh6G5GkNCa2Ao9t": {
   "class": 7,
@@ -11404,10 +11453,1334 @@
  },
  "1GQTSwACAiwUv0C7Bq81Px-TILdT7wL_I": {
   "class": 7,
-  "chapters": []
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের নৈতিক শিক্ষা",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "বন্দনা",
+    "from": 21,
+    "to": 23
+   }
+  ]
  },
  "11zamhKq0p62KVdCzAs13I6dX0NBRpi8b": {
   "class": 7,
-  "chapters": []
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Gautama Buddha's Moral Education",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Bandana (worship)",
+    "from": 18,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "Sila",
+    "from": 26,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "Dana (gift)",
+    "from": 39,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "Sutra And NithiGatha",
+    "from": 48,
+    "to": 63
+   },
+   {
+    "no": 6,
+    "title": "Arya Astan ik Marga",
+    "from": 64,
+    "to": 71
+   },
+   {
+    "no": 7,
+    "title": "Religious Rituals And Festivals",
+    "from": 72,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "Biographies",
+    "from": 90,
+    "to": 101
+   },
+   {
+    "no": 9,
+    "title": "Jataka",
+    "from": 102,
+    "to": 117
+   },
+   {
+    "no": 10,
+    "title": "Buddhist Heritage And Worth Seeing Places",
+    "from": 118,
+    "to": 130
+   },
+   {
+    "no": 11,
+    "title": "Role of Buddhists Kings in Buddhism: Emperor Asoka",
+    "from": 131,
+    "to": 141
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "12cpR3_PtyNjDP8HxpP3tVvLSZHeWOx1s": {
+  "class": 7,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পরিচ্ছেদ-এক : আল্লাহর বাণী",
+    "from": 10,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "পরিচ্ছেদ-দুই : রাসূল (সাঃ)-এর হাদিস",
+    "from": 14,
+    "to": 18
+   },
+   {
+    "no": 3,
+    "title": "পরিচ্ছেদ-তিন : আরবিতে সপ্তাহের সাত দিনের নাম",
+    "from": 19,
+    "to": 22
+   }
+  ]
+ },
+ "1O7OxbpwIFNPXcMMjUYfiTnqkRmzBWDSD": {
+  "class": 7,
+  "chapters": [],
+  "pages": 69,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কৃষক-রাজহংসী-কথা",
+    "from": 10,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "কাক-শগাল-কথা",
+    "from": 12,
+    "to": 13
+   },
+   {
+    "no": 3,
+    "title": "মিথ্যাবাদী মেষপালকঃ",
+    "from": 14,
+    "to": 15
+   },
+   {
+    "no": 4,
+    "title": "হংস-কাক-ব্যাধ-কথা",
+    "from": 16,
+    "to": 17
+   },
+   {
+    "no": 5,
+    "title": "সিংহ-মূষিক-কথা",
+    "from": 18,
+    "to": 19
+   },
+   {
+    "no": 6,
+    "title": "ভক্তঃ প্রহ্লাদঃ",
+    "from": 20,
+    "to": 22
+   }
+  ]
+ },
+ "1iA5mUf4rtpJP9i7ysWwSc7YB2OszRsBG": {
+  "class": 8,
+  "chapters": [],
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অতিথির স্মৃতি",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "পড়ে পাওয়া",
+    "from": 16,
+    "to": 22
+   }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
+ },
+ "1PCL2hTvpzVzMFy1g2ApN_7edN5iuDNQv": {
+  "class": 8,
+  "chapters": [],
+  "pages": 158,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পাইপের নানা কথা",
+    "from": 6,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "এসো হ্যাক'স দিয়ে কিছু করি",
+    "from": 32,
+    "to": 51
+   },
+   {
+    "no": 3,
+    "title": "আধুনিকতার ছোঁয়ায় কাচ ও থাই অ্যালুমিনিয়াম",
+    "from": 52,
+    "to": 70
+   },
+   {
+    "no": 4,
+    "title": "কাঠ বা টিম্বার ও লোহা নিয়ে কিছু কথা",
+    "from": 71,
+    "to": 86
+   },
+   {
+    "no": 5,
+    "title": "এসো বৈদ্যুতিক সার্কিট তৈরি করি",
+    "from": 87,
+    "to": 110
+   },
+   {
+    "no": 6,
+    "title": "হাউজ ওয়্যারিং ও আর্থিং এর প্রাথমিক কথা",
+    "from": 111,
+    "to": 137
+   },
+   {
+    "no": 7,
+    "title": "প্রকৌশল শিক্ষার কর্মক্ষেত্র",
+    "from": 138,
+    "to": 157
+   }
+  ]
+ },
+ "14XOao56uUWXLatKlsYC34KYzPeb823O9": {
+  "class": 7,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংগীতের নীতি",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "ইতিহাস",
+    "from": 11,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "শাস্ত্রীয়সংগীত",
+    "from": 35,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "বাংলাগান",
+    "from": 51,
+    "to": 93
+   }
+  ]
+ },
+ "10Kp4LU4Aa1G0MI9GAA6xjfj27jmDk4p9": {
+  "class": 7,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মহাবগ্গ",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "জাতকমালা",
+    "from": 15,
+    "to": 23
+   }
+  ]
+ },
+ "1iG2xKTs-LMmmhz7vfYp2OcK-cqakCMXq": {
+  "class": 8,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "ধ্বনি ও বর্ণ",
+    "from": 14,
+    "to": 18
+   },
+   {
+    "no": 3,
+    "title": "সন্ধি",
+    "from": 21,
+    "to": 25
+   },
+   {
+    "no": 4,
+    "title": "শব্দ ও পদ",
+    "from": 30,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "শব্দগঠন",
+    "from": 49,
+    "to": 59
+   },
+   {
+    "no": 6,
+    "title": "বাক্য",
+    "from": 60,
+    "to": 65
+   },
+   {
+    "no": 7,
+    "title": "বিরামচিহ্ন",
+    "from": 66,
+    "to": 70
+   },
+   {
+    "no": 8,
+    "title": "বানান",
+    "from": 71,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "অভিধান",
+    "from": 76,
+    "to": 76
+   },
+   {
+    "no": 10,
+    "title": "বর্ণানুক্রম",
+    "from": 77,
+    "to": 78
+   },
+   {
+    "no": 11,
+    "title": "ভুক্তি ও শীর্ষ শব্দ",
+    "from": 79,
+    "to": 82
+   },
+   {
+    "no": 12,
+    "title": "শব্দার্থ",
+    "from": 83,
+    "to": 96
+   },
+   {
+    "no": 13,
+    "title": "অনুধাবন শক্তি",
+    "from": 97,
+    "to": 97
+   },
+   {
+    "no": 14,
+    "title": "সারাংশ ও সারমর্ম",
+    "from": 98,
+    "to": 101
+   },
+   {
+    "no": 15,
+    "title": "ভাব-সম্প্রসারণ",
+    "from": 102,
+    "to": 106
+   },
+   {
+    "no": 16,
+    "title": "পত্র রচনা",
+    "from": 107,
+    "to": 116
+   },
+   {
+    "no": 17,
+    "title": "প্রবন্ধ রচনা",
+    "from": 117,
+    "to": 142
+   }
+  ]
+ },
+ "1aPGxW3oSh43_ZPoO2ahdlhBpKYlgwKH1": {
+  "class": 8,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "A Glimpse of Our Culture",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Food and Nutrition",
+    "from": 18,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "Health and Hygiene",
+    "from": 25,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "Check Your References",
+    "from": 39,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "Humans and Environment",
+    "from": 49,
+    "to": 66
+   },
+   {
+    "no": 6,
+    "title": "Going on a Trip",
+    "from": 67,
+    "to": 84
+   },
+   {
+    "no": 7,
+    "title": "Occupations at Risk",
+    "from": 85,
+    "to": 98
+   },
+   {
+    "no": 8,
+    "title": "News! News! News!",
+    "from": 99,
+    "to": 117
+   },
+   {
+    "no": 9,
+    "title": "Things that Have Changed Our Lives",
+    "from": 118,
+    "to": 136
+   },
+   {
+    "no": 10,
+    "title": "Fables",
+    "from": 137,
+    "to": 145
+   },
+   {
+    "no": 11,
+    "title": "Women’s Role in Uprisings",
+    "from": 146,
+    "to": 149
+   }
+  ]
+ },
+ "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY": {
+  "class": 8,
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অতিথির স্মৃতি",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "পড়ে পাওয়া",
+    "from": 16,
+    "to": 22
+   }
+  ]
+ },
+ "1g77qC2lEOdnFqMYxM8DpyYzhS3m0wgLK": {
+  "class": 8,
+  "chapters": [],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কাকতাড়ুয়া",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "নয়া পতন",
+    "from": 13,
+    "to": 18
+   }
+  ]
+ },
+ "1O0aS5cJsRDqc47nIWY2uVLqldAEZGtk-": {
+  "class": 8,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা",
+    "from": 5,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "ধ্বনি ও বর্ণ",
+    "from": 13,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "সন্ধি",
+    "from": 20,
+    "to": 24
+   },
+   {
+    "no": 4,
+    "title": "শব্দ ও পদ",
+    "from": 29,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "শব্দগঠন",
+    "from": 48,
+    "to": 58
+   },
+   {
+    "no": 6,
+    "title": "বাক্য",
+    "from": 59,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "বিরামচিহ্ন",
+    "from": 65,
+    "to": 69
+   },
+   {
+    "no": 8,
+    "title": "বানান",
+    "from": 70,
+    "to": 74
+   },
+   {
+    "no": 9,
+    "title": "অভিধান",
+    "from": 75,
+    "to": 75
+   },
+   {
+    "no": 10,
+    "title": "বর্ণানুক্রম",
+    "from": 75,
+    "to": 75
+   },
+   {
+    "no": 11,
+    "title": "ভুক্তি ও শীর্ষ শব্দ",
+    "from": 76,
+    "to": 77
+   },
+   {
+    "no": 12,
+    "title": "শব্দার্থ",
+    "from": 78,
+    "to": 78
+   },
+   {
+    "no": 13,
+    "title": "একই শব্দ বিভিন্ন অর্থে প্রয়োগ করে বাক্য রচনা",
+    "from": 78,
+    "to": 84
+   },
+   {
+    "no": 14,
+    "title": "সমার্থক শব্দ প্রয়োগে বাক্য রচনা",
+    "from": 85,
+    "to": 90
+   },
+   {
+    "no": 15,
+    "title": "বিপরীতার্থক শব্দ প্রয়োগে বাক্য রচনা",
+    "from": 91,
+    "to": 91
+   },
+   {
+    "no": 16,
+    "title": "বাগধারা",
+    "from": 92,
+    "to": 95
+   },
+   {
+    "no": 17,
+    "title": "অনুধাবন শক্তি",
+    "from": 96,
+    "to": 96
+   },
+   {
+    "no": 18,
+    "title": "সারাংশ ও সারমর্ম",
+    "from": 97,
+    "to": 102
+   },
+   {
+    "no": 19,
+    "title": "ভাব-সম্প্রসারণ",
+    "from": 103,
+    "to": 105
+   },
+   {
+    "no": 20,
+    "title": "পত্র রচনা",
+    "from": 106,
+    "to": 106
+   },
+   {
+    "no": 21,
+    "title": "ব্যক্তিগত পত্র",
+    "from": 106,
+    "to": 109
+   },
+   {
+    "no": 22,
+    "title": "আবেদন পত্র",
+    "from": 110,
+    "to": 113
+   },
+   {
+    "no": 23,
+    "title": "আমন্ত্রণ পত্র",
+    "from": 114,
+    "to": 115
+   },
+   {
+    "no": 24,
+    "title": "প্রবন্ধ রচনা",
+    "from": 116,
+    "to": 116
+   },
+   {
+    "no": 25,
+    "title": "বাংলাদেশের ষড়ঋতু",
+    "from": 116,
+    "to": 117
+   },
+   {
+    "no": 26,
+    "title": "বাংলা নববর্ষ",
+    "from": 118,
+    "to": 119
+   },
+   {
+    "no": 27,
+    "title": "বিজয় দিবস",
+    "from": 120,
+    "to": 120
+   },
+   {
+    "no": 28,
+    "title": "ট্রেনে ভ্রমণ",
+    "from": 121,
+    "to": 122
+   },
+   {
+    "no": 29,
+    "title": "মুক্তিযুদ্ধ জাদুঘর",
+    "from": 123,
+    "to": 125
+   },
+   {
+    "no": 30,
+    "title": "আমার ছেলেবেলা",
+    "from": 126,
+    "to": 126
+   },
+   {
+    "no": 31,
+    "title": "বাংলাদেশের কৃষক",
+    "from": 127,
+    "to": 128
+   },
+   {
+    "no": 32,
+    "title": "দৈনন্দিন জীবন ও বিজ্ঞান",
+    "from": 129,
+    "to": 129
+   },
+   {
+    "no": 33,
+    "title": "ছাত্রজীবনের দায়িত্ব ও কর্তব্য",
+    "from": 130,
+    "to": 131
+   },
+   {
+    "no": 34,
+    "title": "শ্রমের মর্যাদা",
+    "from": 132,
+    "to": 133
+   },
+   {
+    "no": 35,
+    "title": "পাঠাগারের প্রয়োজনীয়তা",
+    "from": 134,
+    "to": 134
+   },
+   {
+    "no": 36,
+    "title": "কর্মমুখী শিক্ষা",
+    "from": 135,
+    "to": 136
+   },
+   {
+    "no": 37,
+    "title": "অধ্যবসায়",
+    "from": 137,
+    "to": 138
+   },
+   {
+    "no": 38,
+    "title": "স্বদেশ প্রেম",
+    "from": 139,
+    "to": 142
+   }
+  ]
+ },
+ "17MwggQQ-O24KsxAOSmQ7AFUWvRzGHEOI": {
+  "class": 8,
+  "chapters": [],
+  "pages": 250,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 57
+   },
+   {
+    "no": 2,
+    "title": "Modals",
+    "from": 58,
+    "to": 74
+   },
+   {
+    "no": 3,
+    "title": "Articles, linking words and Possessives",
+    "from": 75,
+    "to": 94
+   },
+   {
+    "no": 4,
+    "title": "Degrees of Adjectives",
+    "from": 95,
+    "to": 103
+   },
+   {
+    "no": 5,
+    "title": "Tenses",
+    "from": 104,
+    "to": 129
+   },
+   {
+    "no": 6,
+    "title": "Infinitive, Gerund and Participle",
+    "from": 130,
+    "to": 140
+   },
+   {
+    "no": 7,
+    "title": "Sentences",
+    "from": 141,
+    "to": 154
+   },
+   {
+    "no": 8,
+    "title": "Voice",
+    "from": 155,
+    "to": 167
+   },
+   {
+    "no": 9,
+    "title": "Direct and Indirect Speech",
+    "from": 168,
+    "to": 180
+   },
+   {
+    "no": 10,
+    "title": "Suffixes and Prefixes",
+    "from": 181,
+    "to": 184
+   },
+   {
+    "no": 11,
+    "title": "Capitalisation and Punctuation",
+    "from": 185,
+    "to": 192
+   },
+   {
+    "no": 12,
+    "title": "Writing process",
+    "from": 193,
+    "to": 199
+   },
+   {
+    "no": 13,
+    "title": "Letter writing",
+    "from": 200,
+    "to": 208
+   },
+   {
+    "no": 14,
+    "title": "Writing email",
+    "from": 209,
+    "to": 213
+   },
+   {
+    "no": 15,
+    "title": "Developing Composition",
+    "from": 214,
+    "to": 250
+   }
+  ]
+ },
+ "1OfJd_F1uVMqE1KDaQHKhN3mQ-LcPm7rt": {
+  "class": 8,
+  "chapters": [],
+  "pages": 250,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 57
+   },
+   {
+    "no": 2,
+    "title": "Modals",
+    "from": 58,
+    "to": 74
+   },
+   {
+    "no": 3,
+    "title": "Articles, linking words and Possessives",
+    "from": 75,
+    "to": 94
+   },
+   {
+    "no": 4,
+    "title": "Degrees of Adjectives",
+    "from": 95,
+    "to": 103
+   },
+   {
+    "no": 5,
+    "title": "Tenses",
+    "from": 104,
+    "to": 129
+   },
+   {
+    "no": 6,
+    "title": "Infinitive, Gerund and Participle",
+    "from": 130,
+    "to": 140
+   },
+   {
+    "no": 7,
+    "title": "Sentences",
+    "from": 141,
+    "to": 154
+   },
+   {
+    "no": 8,
+    "title": "Voice",
+    "from": 155,
+    "to": 167
+   },
+   {
+    "no": 9,
+    "title": "Direct and Indirect Speech",
+    "from": 168,
+    "to": 180
+   },
+   {
+    "no": 10,
+    "title": "Suffixes and Prefixes",
+    "from": 181,
+    "to": 184
+   },
+   {
+    "no": 11,
+    "title": "Capitalisation and Punctuation",
+    "from": 185,
+    "to": 192
+   }
+  ]
+ },
+ "1yH05cWFYIXLcuFuRlFg7artnUiI-idL7": {
+  "class": 8,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্যাটার্ন",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "মুনাফা",
+    "from": 17,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "পরিমাপ",
+    "from": 33,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "বীজগণিতীয় সূত্রাবলি ও প্রয়োগ",
+    "from": 52,
+    "to": 79
+   },
+   {
+    "no": 5,
+    "title": "বীজগণিতীয় ভগ্নাংশ",
+    "from": 80,
+    "to": 101
+   },
+   {
+    "no": 6,
+    "title": "সরল সহসমীকরণ",
+    "from": 102,
+    "to": 119
+   },
+   {
+    "no": 7,
+    "title": "সেট",
+    "from": 120,
+    "to": 129
+   },
+   {
+    "no": 8,
+    "title": "চতুর্ভুজ",
+    "from": 130,
+    "to": 145
+   },
+   {
+    "no": 9,
+    "title": "পিথাগোরাসের উপপাদ্য",
+    "from": 146,
+    "to": 152
+   },
+   {
+    "no": 10,
+    "title": "বৃত্ত",
+    "from": 153,
+    "to": 163
+   },
+   {
+    "no": 11,
+    "title": "তথ্য ও উপাত্ত",
+    "from": 164,
+    "to": 179
+   }
+  ]
+ },
+ "1m7TlILofUr64YC61XBW96rhW0fvCI_dv": {
+  "class": 8,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "A Glimpse of Our Culture",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Food and Nutrition",
+    "from": 18,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "Health and Hygiene",
+    "from": 25,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "Check Your References",
+    "from": 39,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "Humans and Environment",
+    "from": 49,
+    "to": 66
+   },
+   {
+    "no": 6,
+    "title": "Going on a Trip",
+    "from": 67,
+    "to": 84
+   },
+   {
+    "no": 7,
+    "title": "Occupations at Risk",
+    "from": 85,
+    "to": 98
+   },
+   {
+    "no": 8,
+    "title": "News! News! News!",
+    "from": 99,
+    "to": 117
+   },
+   {
+    "no": 9,
+    "title": "Things that Have Changed Our Lives",
+    "from": 118,
+    "to": 136
+   },
+   {
+    "no": 10,
+    "title": "Fables",
+    "from": 137,
+    "to": 145
+   },
+   {
+    "no": 11,
+    "title": "Women’s Role in Uprisings",
+    "from": 146,
+    "to": 149
+   }
+  ]
+ },
+ "12ygatNBK0ilJdccpnpuoT1N2G4pcaCya": {
+  "class": 8,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্যাটার্ন",
+    "from": 11,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "মুনাফা",
+    "from": 22,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "পরিমাপ",
+    "from": 33,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "বীজগণিতীয় সূত্রাবলি ও প্রয়োগ",
+    "from": 52,
+    "to": 79
+   },
+   {
+    "no": 5,
+    "title": "বীজগণিতীয় ভগ্নাংশ",
+    "from": 80,
+    "to": 101
+   },
+   {
+    "no": 6,
+    "title": "সরল সহসমীকরণ",
+    "from": 102,
+    "to": 119
+   },
+   {
+    "no": 7,
+    "title": "সেট",
+    "from": 120,
+    "to": 129
+   },
+   {
+    "no": 8,
+    "title": "চতুর্ভুজ",
+    "from": 130,
+    "to": 145
+   },
+   {
+    "no": 9,
+    "title": "পিথাগোরাসের উপপাদ্য",
+    "from": 146,
+    "to": 152
+   },
+   {
+    "no": 10,
+    "title": "বৃত্ত",
+    "from": 153,
+    "to": 163
+   },
+   {
+    "no": 11,
+    "title": "তথ্য ও উপাত্ত",
+    "from": 164,
+    "to": 179
+   }
+  ]
+ },
+ "1_1n5BHhXtccoSvh030AijjVwrJe9an6Z": {
+  "class": 8,
+  "chapters": [],
+  "pages": 202,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Patterns",
+    "from": 11,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "Profits",
+    "from": 22,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Measurement",
+    "from": 34,
+    "to": 52
+   },
+   {
+    "no": 4,
+    "title": "Algebraic Formulae and Applications",
+    "from": 53,
+    "to": 81
+   },
+   {
+    "no": 5,
+    "title": "Algebraic Fractions",
+    "from": 82,
+    "to": 105
+   },
+   {
+    "no": 6,
+    "title": "Simple Simultaneous Equations",
+    "from": 106,
+    "to": 125
+   },
+   {
+    "no": 7,
+    "title": "Set",
+    "from": 126,
+    "to": 137
+   },
+   {
+    "no": 8,
+    "title": "Quadrilateral",
+    "from": 138,
+    "to": 156
+   },
+   {
+    "no": 9,
+    "title": "Pythagoras Theorem",
+    "from": 157,
+    "to": 163
+   },
+   {
+    "no": 10,
+    "title": "Circle",
+    "from": 164,
+    "to": 175
+   },
+   {
+    "no": 11,
+    "title": "Information and Data",
+    "from": 176,
+    "to": 192
+   }
+  ]
+ },
+ "1TKT4_Er5EtMU1IBtS5rjdlCHJ2z4byFH": {
+  "class": 8,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাণিজগতের শ্রেণিবিন্যাস",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "জীবের বৃদ্ধি ও বংশগতি",
+    "from": 18,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "ব্যাপন, অভিস্রবণ ও প্রস্বেদন",
+    "from": 29,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "উদ্ভিদের বংশ বৃদ্ধি",
+    "from": 39,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "সমন্বয় ও নিঃসরণ",
+    "from": 50,
+    "to": 59
+   },
+   {
+    "no": 6,
+    "title": "পরমাণুর গঠন",
+    "from": 60,
+    "to": 69
+   },
+   {
+    "no": 7,
+    "title": "পৃথিবী ও মহাকর্ষ",
+    "from": 70,
+    "to": 79
+   },
+   {
+    "no": 8,
+    "title": "রাসায়নিক বিক্রিয়া",
+    "from": 80,
+    "to": 93
+   },
+   {
+    "no": 9,
+    "title": "বর্তনী ও চলবিদ্যুৎ",
+    "from": 94,
+    "to": 102
+   },
+   {
+    "no": 10,
+    "title": "অম্ল, ক্ষারক ও লবণ",
+    "from": 103,
+    "to": 112
+   },
+   {
+    "no": 11,
+    "title": "আলো",
+    "from": 113,
+    "to": 123
+   },
+   {
+    "no": 12,
+    "title": "মহাকাশ ও উপগ্রহ",
+    "from": 124,
+    "to": 133
+   },
+   {
+    "no": 13,
+    "title": "খাদ্য ও পুষ্টি",
+    "from": 134,
+    "to": 151
+   },
+   {
+    "no": 14,
+    "title": "পরিবেশ এবং বাস্তুতন্ত্র",
+    "from": 152,
+    "to": 161
+   }
+  ]
+ },
+ "1Iiil02LWRp7cZDjOyRF3Lsw3ECkuMWfn": {
+  "class": 8,
+  "chapters": [],
+  "pages": 85,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব",
+    "from": 10,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "কম্পিউটার নেটওয়ার্ক",
+    "from": 24,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার",
+    "from": 41,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "স্প্রেডশিটের ব্যবহার",
+    "from": 57,
+    "to": 67
+   },
+   {
+    "no": 5,
+    "title": "শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার",
+    "from": 68,
+    "to": 82
+   }
+  ]
  }
 }
