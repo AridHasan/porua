@@ -8900,7 +8900,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -9291,8 +9292,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ckEB1y0SGO10-pfmplYFbxEUlOAWZ6tx": {
   "class": 7,
@@ -9311,7 +9315,10 @@
     "from": 18,
     "to": 22
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1sjIDgfX268s2YwuFzVN9xD1-59V8el_L": {
   "class": 7,
@@ -9445,7 +9452,10 @@
     "from": 104,
     "to": 113
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1VObRqdZYh7TJo37QBRV8mqCWaO5tV-1n": {
   "class": 7,
@@ -9566,6 +9576,12 @@
     "from": 183,
     "to": 195
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1RxFvF4Fnq2O6zcnsDDQUafz8CA5RwUxz": {
@@ -9640,6 +9656,12 @@
     "from": 104,
     "to": 113
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1ZGVzHw8KHYDxWTU_2m5JEDrhhW_bkyNF": {
@@ -9761,7 +9783,10 @@
     "from": 182,
     "to": 194
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1B2DG6YjA2umNgtR1XKBPB1JtaIAshvLs": {
   "class": 7,
@@ -9940,8 +9965,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ApxmGjYUBOiXprHvEPaPnKMVIDTgnPWy": {
   "class": 7,
@@ -10052,5 +10080,724 @@
     "to": 78
    }
   ]
+ },
+ "1apkdtwiTShAEUw8uyPQgXMNsnSZLSH-F": {
+  "class": 7,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Information and Communication Technology in daily life",
+    "from": 7,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "Computer Oriented Devices",
+    "from": 24,
+    "to": 43
+   },
+   {
+    "no": 3,
+    "title": "Safe and Ethical Use",
+    "from": 44,
+    "to": 59
+   },
+   {
+    "no": 4,
+    "title": "Word Processing",
+    "from": 60,
+    "to": 67
+   },
+   {
+    "no": 5,
+    "title": "Use of the Internet in Education",
+    "from": 68,
+    "to": 78
+   }
+  ]
+ },
+ "1-Bh4zciohlzPkTm_TZ_AMUgOCipWCIZp": {
+  "class": 7,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশের মুক্তিসংগ্রাম ও গণআন্দোলন",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের সংস্কৃতি ও সাংস্কৃতিক বৈচিত্র্য",
+    "from": 22,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "পরিবারে শিশুর বেড়ে ওঠা",
+    "from": 34,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের অর্থনীতি",
+    "from": 40,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক",
+    "from": 50,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের জলবায়ু",
+    "from": 58,
+    "to": 68
+   },
+   {
+    "no": 7,
+    "title": "বাংলাদেশের জনসংখ্যা পরিচিতি",
+    "from": 69,
+    "to": 81
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের সামাজিক সমস্যা",
+    "from": 82,
+    "to": 88
+   },
+   {
+    "no": 9,
+    "title": "বাংলাদেশে প্রবীণ ব্যক্তি ও নারীর অধিকার",
+    "from": 89,
+    "to": 98
+   },
+   {
+    "no": 10,
+    "title": "এশিয়ার কয়েকটি দেশ",
+    "from": 99,
+    "to": 106
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশ ও আন্তর্জাতিক সহযোগিতা",
+    "from": 107,
+    "to": 117
+   }
+  ]
+ },
+ "1dEMvAZFn1Oq3sB9noqRfJNrYcbis8okK": {
+  "class": 7,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Struggle for Liberation and Mass Movements of Bangladesh",
+    "from": 11,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "Culture and Cultural Diversity of Bangladesh",
+    "from": 22,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Growth of a Child in a Family",
+    "from": 34,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "Economy of Bangladesh",
+    "from": 40,
+    "to": 50
+   },
+   {
+    "no": 5,
+    "title": "Bangladesh and Citizen of Bangladesh",
+    "from": 51,
+    "to": 58
+   },
+   {
+    "no": 6,
+    "title": "Climate of Bangladesh",
+    "from": 59,
+    "to": 69
+   },
+   {
+    "no": 7,
+    "title": "Introduction to Population of Bangladesh",
+    "from": 70,
+    "to": 82
+   },
+   {
+    "no": 8,
+    "title": "Social Problems in Bangladesh",
+    "from": 83,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "Rights of Senior Citizens and Women in Bangladesh",
+    "from": 90,
+    "to": 99
+   },
+   {
+    "no": 10,
+    "title": "Some Countries in Asia",
+    "from": 100,
+    "to": 106
+   },
+   {
+    "no": 11,
+    "title": "Bangladesh and International Cooperation",
+    "from": 107,
+    "to": 117
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1cBWEpfSmjrE4_2J3uHFkotGAbXgfEcHA": {
+  "class": 7,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 7,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "কম্পিউটার-সংশ্লিষ্ট যন্ত্রপাতি",
+    "from": 23,
+    "to": 42
+   },
+   {
+    "no": 3,
+    "title": "নিরাপদ ও নৈতিক ব্যবহার",
+    "from": 43,
+    "to": 58
+   },
+   {
+    "no": 4,
+    "title": "ওয়ার্ড প্রসেসিং",
+    "from": 59,
+    "to": 66
+   },
+   {
+    "no": 5,
+    "title": "শিক্ষায় ইন্টারনেটের ব্যবহার",
+    "from": 67,
+    "to": 78
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1qBff8MLDQdilreUecN2cElXRoJnlQMW_": {
+  "class": 7,
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "নিম্নশ্রেণির জীব",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন",
+    "from": 15,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "শ্বসন",
+    "from": 37,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "পরিপাকতন্ত্র এবং রক্ত সংবহনতন্ত্র",
+    "from": 46,
+    "to": 59
+   },
+   {
+    "no": 6,
+    "title": "পদার্থের গঠন",
+    "from": 60,
+    "to": 70
+   },
+   {
+    "no": 7,
+    "title": "শক্তির ব্যবহার",
+    "from": 71,
+    "to": 84
+   },
+   {
+    "no": 8,
+    "title": "শব্দের কথা",
+    "from": 85,
+    "to": 94
+   },
+   {
+    "no": 9,
+    "title": "তাপ ও তাপমাত্রা",
+    "from": 95,
+    "to": 105
+   },
+   {
+    "no": 10,
+    "title": "বিদ্যুৎ ও চুম্বকের ঘটনা",
+    "from": 106,
+    "to": 116
+   },
+   {
+    "no": 11,
+    "title": "পারিপার্শ্বিক পরিবর্তন ও বিভিন্ন ঘটনা",
+    "from": 117,
+    "to": 127
+   },
+   {
+    "no": 12,
+    "title": "সৌরজগৎ ও আমাদের পৃথিবী",
+    "from": 128,
+    "to": 139
+   },
+   {
+    "no": 13,
+    "title": "প্রাকৃতিক পরিবেশ এবং দূষণ",
+    "from": 140,
+    "to": 150
+   },
+   {
+    "no": 14,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 151,
+    "to": 165
+   }
+  ]
+ },
+ "1uCJ-MtviXJSAg3q6IZC8hPnhueT7gua_": {
+  "class": 7,
+  "chapters": [],
+  "pages": 181,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Lower Organisms",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "Cellular Organisation of Plants and Animals",
+    "from": 17,
+    "to": 29
+   },
+   {
+    "no": 3,
+    "title": "External Morphology of Plants",
+    "from": 30,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "Respiration",
+    "from": 40,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "Digestive System and Blood Circulation System",
+    "from": 50,
+    "to": 64
+   },
+   {
+    "no": 6,
+    "title": "Structure of Matter",
+    "from": 65,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "The Use of Energy",
+    "from": 78,
+    "to": 92
+   },
+   {
+    "no": 8,
+    "title": "About Sound",
+    "from": 93,
+    "to": 103
+   },
+   {
+    "no": 9,
+    "title": "Heat and Temperature",
+    "from": 104,
+    "to": 115
+   },
+   {
+    "no": 10,
+    "title": "Phenomena of Electricity and Magnet",
+    "from": 116,
+    "to": 126
+   },
+   {
+    "no": 11,
+    "title": "Change in Surrounding and Various Incidents",
+    "from": 127,
+    "to": 139
+   },
+   {
+    "no": 12,
+    "title": "The Solar System and Our Earth",
+    "from": 140,
+    "to": 153
+   },
+   {
+    "no": 13,
+    "title": "Environment and Pollution",
+    "from": 154,
+    "to": 165
+   },
+   {
+    "no": 14,
+    "title": "Change of Climate",
+    "from": 166,
+    "to": 180
+   }
+  ]
+ },
+ "1-2RuyQoTUZEwDlllxireViHHPhF8_Z88": {
+  "class": 7,
+  "chapters": [],
+  "pages": 58,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কর্ম ও মানবিকতা",
+    "from": 7,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "পারিবারিক কাজ ও পেশা",
+    "from": 28,
+    "to": 42
+   },
+   {
+    "no": 3,
+    "title": "শিক্ষা পরিকল্পনা ও কর্মক্ষেত্রে সফলতা",
+    "from": 43,
+    "to": 58
+   }
+  ]
+ },
+ "1V6qpPzg5el7NpjDtMyeC_CweCHy3_o8g": {
+  "class": 7,
+  "chapters": [],
+  "pages": 62,
+  "toc": [
+   {
+    "no": 1,
+    "title": "শারীরচর্চা ও সুস্থজীবন",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "স্কাউটিং ও গার্ল গাইডিং",
+    "from": 17,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি ও স্বাস্থ্যসেবা",
+    "from": 29,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকালে ব্যক্তিগত নিরাপত্তা",
+    "from": 36,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "জীবনের জন্য খেলাধুলা",
+    "from": 39,
+    "to": 61
+   }
+  ]
+ },
+ "1e0LNnfMOQWaYmrfCiDI_YKtBma5yUrkT": {
+  "class": 7,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy Life",
+    "from": 6,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "Scouting and Girl Guiding",
+    "from": 20,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "Introduction to Health Science and Health Service",
+    "from": 35,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "The Personal Safety of Adolescence",
+    "from": 43,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Sports for life",
+    "from": 47,
+    "to": 77
+   }
+  ]
+ },
+ "1NxplpBpLOZ9TxDXYRp1ck9GRsRXnM46K": {
+  "class": 7,
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কৃষি এবং আমাদের সংস্কৃতি",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি",
+    "from": 21,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "কৃষি উপকরণ",
+    "from": 42,
+    "to": 60
+   },
+   {
+    "no": 4,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 61,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 79,
+    "to": 109
+   },
+   {
+    "no": 6,
+    "title": "বনায়ন",
+    "from": 110,
+    "to": 129
+   }
+  ]
+ },
+ "1n3GnqJbtWEO4BygD8hAXZP_OS4YGu-yo": {
+  "class": 7,
+  "chapters": [],
+  "pages": 58,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কর্ম ও মানবিকতা",
+    "from": 6,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "পারিবারিক কাজ ও পেশা",
+    "from": 27,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "শিক্ষা পরিকল্পনা ও কর্মক্ষেত্রে সফলতা",
+    "from": 42,
+    "to": 57
+   }
+  ]
+ },
+ "1ZJsLuA-bBA4dp9vWlfWEbqP8Fsp95nSn": {
+  "class": 7,
+  "chapters": [],
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Work and Humanity",
+    "from": 6,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "Domestic Work and Profession",
+    "from": 29,
+    "to": 46
+   },
+   {
+    "no": 3,
+    "title": "Educational Planning and Success at Work",
+    "from": 47,
+    "to": 69
+   }
+  ]
+ },
+ "1K67xyp78Gu1aKKTDqAWvghGAGoT6VdyD": {
+  "class": 7,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনা ও গৃহসম্পদ",
+    "from": 13,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "গৃহসামগ্রী ক্রয়",
+    "from": 23,
+    "to": 24
+   }
+  ]
+ },
+ "1Owrh1Whx-dLdhL89UAApvk0xj1JalkTw": {
+  "class": 7,
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কৃষি এবং আমাদের সংস্কৃতি",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি",
+    "from": 21,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "কৃষি উপকরণ",
+    "from": 42,
+    "to": 60
+   },
+   {
+    "no": 4,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 61,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 79,
+    "to": 109
+   },
+   {
+    "no": 6,
+    "title": "বনায়ন",
+    "from": 110,
+    "to": 130
+   }
+  ]
+ },
+ "1rZGm6M7owfxhKWPEkEDxc4LHlGBLIqxL": {
+  "class": 7,
+  "chapters": []
+ },
+ "1YDLeVp3dGeIpWqubZP90gKPTCnJrV3qb": {
+  "class": 7,
+  "chapters": [],
+  "pages": 62,
+  "toc": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থজীবন",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "স্কাউটিং ও গার্ল গাইডিং",
+    "from": 17,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি ও স্বাস্থ্যসেবা",
+    "from": 29,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকালে ব্যক্তিগত নিরাপত্তা",
+    "from": 36,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "জীবনের জন্য খেলাধুলা",
+    "from": 39,
+    "to": 61
+   }
+  ]
+ },
+ "1WY2zUdc0i35ENeGj-FA5xJ9OrGW2TcoQ": {
+  "class": 7,
+  "chapters": []
+ },
+ "1gAzwalHxROhvRl2eHgKbN2vP5RV9OT1y": {
+  "class": 7,
+  "chapters": []
+ },
+ "1Zo5hTyVLqctJNKvknOlrlXOXuZSQkcZb": {
+  "class": 7,
+  "chapters": []
+ },
+ "12R9o9C4PFG3xwJoiC8auzFVk5UnXa5Pa": {
+  "class": 7,
+  "chapters": []
  }
 }
