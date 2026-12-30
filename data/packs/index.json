@@ -13169,7 +13169,10 @@
     "from": 153,
     "to": 160
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1OEPyJeg4GybJK7Hhcmmvx7mBoqQHXjca": {
   "class": 8,
@@ -13294,6 +13297,12 @@
     "from": 55,
     "to": 85
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1lFT-G4HOD1NrV1Lx81nckAVG5lUpwWmo": {
@@ -13484,7 +13493,10 @@
     "from": 39,
     "to": 73
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1r0OGrM-rtV8HLRDy-fYBLh5rU9QSPwZd": {
   "class": 8,
@@ -13618,7 +13630,10 @@
     "from": 123,
     "to": 152
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1Z91GGU1HWtJWbG80JrxbFjjAnrjyzL76": {
   "class": 8,
@@ -13713,7 +13728,22 @@
  },
  "1SF5lGRLXZy8WD4BHA_NAJHeTk0jcO-M9": {
   "class": 8,
-  "chapters": []
+  "chapters": [],
+  "pages": 277,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় : আল কুরআনের পরিচয় ও ইতিহাস",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় : তাজভিদসহ পঠন ও অর্থসহ মুখস্থকরণ",
+    "from": 16,
+    "to": 29
+   }
+  ]
  },
  "1KxVp12VkGQwbF7yPHOrs9a-6N6n138DG": {
   "class": 8,
@@ -13767,6 +13797,685 @@
     "title": "রং ও রঙিন ছবি",
     "from": 65,
     "to": 72
+   }
+  ]
+ },
+ "1HlOIb6uXfu4dDpOJoudgpYSi70VswVJW": {
+  "class": 8,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Ancient Fine Arts and Tradition of Bangladesh",
+    "from": 7,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "Contribution of Fine Arts and Artists on the Emergence of Bangladesh",
+    "from": 13,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "Famous Artists and Their Artworks",
+    "from": 24,
+    "to": 33
+   },
+   {
+    "no": 4,
+    "title": "Fine Arts",
+    "from": 34,
+    "to": 40
+   },
+   {
+    "no": 5,
+    "title": "Different Mediums and Elements of Painting",
+    "from": 41,
+    "to": 44
+   },
+   {
+    "no": 6,
+    "title": "Subject Based Paintings/Drawings and Design",
+    "from": 45,
+    "to": 49
+   },
+   {
+    "no": 7,
+    "title": "Arts of Different Mediums",
+    "from": 50,
+    "to": 70
+   },
+   {
+    "no": 8,
+    "title": "Appendix",
+    "from": 71,
+    "to": 78
+   }
+  ]
+ },
+ "1NpKSru1RixyEa4YlOSuMpXIUGTYveVgw": {
+  "class": 8,
+  "chapters": [],
+  "pages": 214,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও দ্বীন",
+    "from": 11,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "আল ইমান বিল্লাহ",
+    "from": 23,
+    "to": 214
+   }
+  ]
+ },
+ "1G9Rd8sUl_8yonygVz5-kBFTJVkiXR97T": {
+  "class": 8,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 6,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "ইবাদত",
+    "from": 31,
+    "to": 48
+   },
+   {
+    "no": 3,
+    "title": "কুরআন ও হাদিস শিক্ষা",
+    "from": 49,
+    "to": 88
+   },
+   {
+    "no": 4,
+    "title": "আখলাক",
+    "from": 89,
+    "to": 114
+   },
+   {
+    "no": 5,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 115,
+    "to": 142
+   }
+  ]
+ },
+ "1WB9eMmy0dqoSwFKjKwkB7g0Vg4xKe25S": {
+  "class": 8,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Ibadat",
+    "from": 32,
+    "to": 56
+   },
+   {
+    "no": 3,
+    "title": "The Learning of Quran Majid and Hadith",
+    "from": 57,
+    "to": 95
+   },
+   {
+    "no": 4,
+    "title": "Akhlaq",
+    "from": 96,
+    "to": 123
+   },
+   {
+    "no": 5,
+    "title": "Ideal Lives",
+    "from": 124,
+    "to": 150
+   }
+  ]
+ },
+ "1WXvvl1zT1OBYuNX216VMRcZhOe4McifW": {
+  "class": 8,
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "حَقُّ اللهِ وَحَقُّ الْوَالِدَيْنِ وَالنَّاسِ",
+    "from": 12,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "لِمَاذَا ضَعْفُ الْمُسْلِمُونَ",
+    "from": 18,
+    "to": 22
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1oBHy90td3J6cXppn9xEYXZMg8VMfVl0d": {
+  "class": 8,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরের স্বরূপ",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "ধর্মগ্রন্থ",
+    "from": 15,
+    "to": 29
+   },
+   {
+    "no": 3,
+    "title": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস",
+    "from": 30,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "নিত্যকর্ম ও যোগাসন",
+    "from": 44,
+    "to": 53
+   },
+   {
+    "no": 5,
+    "title": "দেব-দেবী ও পূজা-পার্বণ",
+    "from": 54,
+    "to": 65
+   },
+   {
+    "no": 6,
+    "title": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা",
+    "from": 66,
+    "to": 76
+   },
+   {
+    "no": 7,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 77,
+    "to": 100
+   },
+   {
+    "no": 8,
+    "title": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ",
+    "from": 101,
+    "to": 117
+   }
+  ]
+ },
+ "1KGe13Q9yo_zXOocalZ4-2rlEfL8qCFEN": {
+  "class": 8,
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Nature of God",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "The Scripture",
+    "from": 17,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "The Nature and Belief of Hinduism",
+    "from": 35,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "Daily Practice (Nitya Karma) and Seat of Meditation (yogasana)",
+    "from": 52,
+    "to": 62
+   },
+   {
+    "no": 5,
+    "title": "Gods and Goddesses and their worships",
+    "from": 63,
+    "to": 75
+   },
+   {
+    "no": 6,
+    "title": "Moral Teachings in Religious Stories",
+    "from": 76,
+    "to": 88
+   },
+   {
+    "no": 7,
+    "title": "Avatar and Ideal Biographies",
+    "from": 89,
+    "to": 114
+   },
+   {
+    "no": 8,
+    "title": "Hindu Religion and Moral Values",
+    "from": 115,
+    "to": 128
+   }
+  ]
+ },
+ "1KYI770d0BDLVznCPXhQ_AdVR-gceO_iF": {
+  "class": 8,
+  "chapters": [],
+  "pages": 226,
+  "toc": [
+   {
+    "no": 1,
+    "title": "عِلْمُ الصَّرْفِ",
+    "from": 11,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "الْكَلِمَةُ وَأَقْسَامُهَا",
+    "from": 14,
+    "to": 18
+   },
+   {
+    "no": 3,
+    "title": "الْفِعْلُ وَأَقْسَامُهُ",
+    "from": 19,
+    "to": 22
+   },
+   {
+    "no": 4,
+    "title": "أَجْنَاسُ الْكَلِمَةِ",
+    "from": 23,
+    "to": 226
+   }
+  ]
+ },
+ "1OtKhYb1VrFsGhk1qLpKyhfKOYUDPLFA4": {
+  "class": 8,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পবিত্র আত্মা",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "ঈশ্বরের সৃষ্টির লালন",
+    "from": 17,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "ঈশ্বর ও মানুষ",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "মানুষের পতনের ফল",
+    "from": 37,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "যীশুর বাণী প্রচারের মূলভাব",
+    "from": 47,
+    "to": 58
+   },
+   {
+    "no": 6,
+    "title": "যীশুর আহ্বানে পিতরের সাড়া দান",
+    "from": 59,
+    "to": 68
+   },
+   {
+    "no": 7,
+    "title": "যীশুর আশ্চর্য কাজ ও ঐশ্বরজ্য",
+    "from": 69,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "খ্রীষ্টমণ্ডলী",
+    "from": 78,
+    "to": 83
+   },
+   {
+    "no": 9,
+    "title": "ন্যায়তা, শান্তি ও আত্মসংযম",
+    "from": 84,
+    "to": 99
+   },
+   {
+    "no": 10,
+    "title": "ঈশ্বরের সেবক থিওটনিয়াস অমল গাঙ্গুলী",
+    "from": 100,
+    "to": 113
+   }
+  ]
+ },
+ "1p824NCb1Q4POixJzhrx0Xf1tVWM_FL0E": {
+  "class": 8,
+  "chapters": [],
+  "pages": 108,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Holy Spirit",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "Nurturing the Creation of God",
+    "from": 16,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "God and Man",
+    "from": 25,
+    "to": 33
+   },
+   {
+    "no": 4,
+    "title": "The Consequences of the Fall of Man",
+    "from": 34,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "Principle Themes of the Preaching of Jesus",
+    "from": 43,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "Peter's Response to Jesus' Calling",
+    "from": 54,
+    "to": 63
+   },
+   {
+    "no": 7,
+    "title": "Miracles and Divine Kingdom of Jesus",
+    "from": 64,
+    "to": 72
+   },
+   {
+    "no": 8,
+    "title": "Christian Church",
+    "from": 73,
+    "to": 78
+   },
+   {
+    "no": 9,
+    "title": "Justice, Peace and Self-Control",
+    "from": 79,
+    "to": 93
+   },
+   {
+    "no": 10,
+    "title": "Theotonius Amol Ganguly as the Servant of God",
+    "from": 94,
+    "to": 107
+   }
+  ]
+ },
+ "1_dHx8m40WRerQwE_jEFWVVdv0F6aCE48": {
+  "class": 8,
+  "chapters": [],
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের সাম্যনীতি",
+    "from": 11,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "বন্দনা",
+    "from": 20,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "শীল",
+    "from": 26,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "দান",
+    "from": 36,
+    "to": 44
+   },
+   {
+    "no": 5,
+    "title": "সূত্র ও নীতিগাথা",
+    "from": 45,
+    "to": 56
+   },
+   {
+    "no": 6,
+    "title": "পারমী",
+    "from": 57,
+    "to": 68
+   },
+   {
+    "no": 7,
+    "title": "ধর্মীয় আচার অনুষ্ঠান ও উৎসব",
+    "from": 69,
+    "to": 84
+   },
+   {
+    "no": 8,
+    "title": "চরিতমালা",
+    "from": 85,
+    "to": 97
+   },
+   {
+    "no": 9,
+    "title": "জাতক",
+    "from": 98,
+    "to": 116
+   },
+   {
+    "no": 10,
+    "title": "বৌদ্ধ তীর্থস্থান",
+    "from": 117,
+    "to": 128
+   },
+   {
+    "no": 11,
+    "title": "বৌদ্ধধর্মে রাজন্যবর্গের অবদান: সম্রাট কনিষ্ক",
+    "from": 129,
+    "to": 135
+   }
+  ]
+ },
+ "1zYiTU9mxTr0x38ESfyNo3ogo1HDSFZbc": {
+  "class": 8,
+  "chapters": [],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Principles of Equality of Gautama Buddha",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "Vandana (Adoration)",
+    "from": 16,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "Sila (Precepts)",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Charity",
+    "from": 37,
+    "to": 44
+   },
+   {
+    "no": 5,
+    "title": "Suttas and Moral Teachings",
+    "from": 45,
+    "to": 55
+   },
+   {
+    "no": 6,
+    "title": "Parami",
+    "from": 56,
+    "to": 68
+   },
+   {
+    "no": 7,
+    "title": "Rituals and Ceremonies",
+    "from": 69,
+    "to": 82
+   },
+   {
+    "no": 8,
+    "title": "Biographies",
+    "from": 83,
+    "to": 95
+   },
+   {
+    "no": 9,
+    "title": "Jataka",
+    "from": 96,
+    "to": 113
+   },
+   {
+    "no": 10,
+    "title": "The sacred places for the Buddhist",
+    "from": 114,
+    "to": 125
+   },
+   {
+    "no": 11,
+    "title": "Contribution of the aristocrats Buddhism : Emperor Kaniska",
+    "from": 126,
+    "to": 132
+   }
+  ]
+ },
+ "1BlvWXeC5y3hP3HJKGgk1OToZyHsZ2Cjj": {
+  "class": 8,
+  "chapters": []
+ },
+ "1W8w5VDRyBW-jjEAUvftRPQ3UrxoXmzUt": {
+  "class": 8,
+  "chapters": [],
+  "pages": 121,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কপটবন্ধু-কথা",
+    "from": 11,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "বিহগ-বানর-কথা",
+    "from": 14,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "ব্রাহ্মণ-শকুশরাব-কথা",
+    "from": 17,
+    "to": 19
+   },
+   {
+    "no": 4,
+    "title": "জরতগব-কথা",
+    "from": 20,
+    "to": 22
+   },
+   {
+    "no": 5,
+    "title": "ভৈরবব্যাধ-কথা",
+    "from": 23,
+    "to": 23
+   }
+  ]
+ },
+ "12bk5JXQjh_PR70tYmjn9ANlQVJSkcThK": {
+  "class": 8,
+  "chapters": []
+ },
+ "1mIWFC38ESkruWIozwTKp4muHM5BU0o2k": {
+  "class": 9,
+  "chapters": [],
+  "pages": 140,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অ্যাগ্রোবেসড ফুড কাজে নিরাপত্তা অনুশীলন",
+    "from": 5,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "কৃষি ফসল, খাদ্য ও পুষ্টি",
+    "from": 32,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "ধানের পরিচিতি, প্রক্রিয়াজাতকরণ ও সংরক্ষণ",
+    "from": 45,
+    "to": 76
+   },
+   {
+    "no": 4,
+    "title": "ডালের পরিচিতি, প্রক্রিয়াজাতকরণ ও সংরক্ষণ",
+    "from": 77,
+    "to": 99
+   },
+   {
+    "no": 5,
+    "title": "তৈলবীজের পরিচিতি, প্রক্রিয়াজাতকরণ ও সংরক্ষণ",
+    "from": 100,
+    "to": 123
+   },
+   {
+    "no": 6,
+    "title": "আলুর পরিচিতি, প্রক্রিয়াজাতকরণ ও সংরক্ষণ",
+    "from": 124,
+    "to": 138
    }
   ]
  }
