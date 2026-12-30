@@ -13973,7 +13973,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -14747,7 +14748,16 @@
  },
  "1vMY2vf-EomoFQsozJtWg5hRUTCuPOrCx": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "নতুন বা পুরাতন সারফেসে চুনকামকরণ",
+    "from": 6,
+    "to": 32,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 154,
   "toc": [
    {
@@ -14780,7 +14790,14 @@
     "from": 121,
     "to": 154
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1i-1A6trC16MyWRhMuX45RBETLatYGp56": {
   "class": 9,
@@ -15021,11 +15038,272 @@
  },
  "1IhHnxcgBeFF1wxkaLy3nra2nWK333lO_": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 322,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Noun",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Pronouns and Possessives",
+    "from": 19,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "Adjectives",
+    "from": 27,
+    "to": 37
+   },
+   {
+    "no": 4,
+    "title": "Verbs and Tenses",
+    "from": 38,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "Verbs: Modals",
+    "from": 79,
+    "to": 101
+   },
+   {
+    "no": 6,
+    "title": "Kinds of Verbs",
+    "from": 102,
+    "to": 115
+   },
+   {
+    "no": 7,
+    "title": "The Adverb",
+    "from": 116,
+    "to": 122
+   },
+   {
+    "no": 8,
+    "title": "The Preposition",
+    "from": 123,
+    "to": 130
+   },
+   {
+    "no": 9,
+    "title": "Sentences",
+    "from": 131,
+    "to": 171
+   },
+   {
+    "no": 10,
+    "title": "Introductory 'it' & 'there'",
+    "from": 172,
+    "to": 176
+   },
+   {
+    "no": 11,
+    "title": "Conditionals",
+    "from": 177,
+    "to": 184
+   },
+   {
+    "no": 12,
+    "title": "The Passive",
+    "from": 185,
+    "to": 195
+   },
+   {
+    "no": 13,
+    "title": "Speech",
+    "from": 196,
+    "to": 213
+   },
+   {
+    "no": 14,
+    "title": "Letters",
+    "from": 214,
+    "to": 227
+   },
+   {
+    "no": 15,
+    "title": "CV & Cover Letter",
+    "from": 228,
+    "to": 236
+   },
+   {
+    "no": 16,
+    "title": "E-mails",
+    "from": 237,
+    "to": 241
+   },
+   {
+    "no": 17,
+    "title": "Short Composition : Paragraphs",
+    "from": 242,
+    "to": 267
+   },
+   {
+    "no": 18,
+    "title": "Short Composition",
+    "from": 268,
+    "to": 277
+   },
+   {
+    "no": 19,
+    "title": "Completing Stories",
+    "from": 278,
+    "to": 281
+   },
+   {
+    "no": 20,
+    "title": "Writing Summaries",
+    "from": 282,
+    "to": 291
+   },
+   {
+    "no": 21,
+    "title": "Describing Graphs and Charts",
+    "from": 292,
+    "to": 304
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1bcIWidHEPsNpwx4Q9EXHdCbFA6HBQWbr": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 338,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Noun",
+    "from": 5,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Pronouns and Possessives",
+    "from": 18,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "Adjectives",
+    "from": 26,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Verbs and Tenses",
+    "from": 37,
+    "to": 77
+   },
+   {
+    "no": 5,
+    "title": "Verbs: Modals",
+    "from": 78,
+    "to": 100
+   },
+   {
+    "no": 6,
+    "title": "Kinds of Verbs",
+    "from": 101,
+    "to": 114
+   },
+   {
+    "no": 7,
+    "title": "The Adverb",
+    "from": 115,
+    "to": 121
+   },
+   {
+    "no": 8,
+    "title": "The Preposition",
+    "from": 122,
+    "to": 129
+   },
+   {
+    "no": 9,
+    "title": "Sentences",
+    "from": 130,
+    "to": 170
+   },
+   {
+    "no": 10,
+    "title": "Introductory 'it' & 'there'",
+    "from": 171,
+    "to": 175
+   },
+   {
+    "no": 11,
+    "title": "Conditionals",
+    "from": 176,
+    "to": 183
+   },
+   {
+    "no": 12,
+    "title": "The Passive",
+    "from": 184,
+    "to": 194
+   },
+   {
+    "no": 13,
+    "title": "Speech",
+    "from": 195,
+    "to": 212
+   },
+   {
+    "no": 14,
+    "title": "Letters",
+    "from": 213,
+    "to": 226
+   },
+   {
+    "no": 15,
+    "title": "CV & Cover Letter",
+    "from": 227,
+    "to": 235
+   },
+   {
+    "no": 16,
+    "title": "E-mails",
+    "from": 236,
+    "to": 240
+   },
+   {
+    "no": 17,
+    "title": "Short Composition : Paragraphs",
+    "from": 241,
+    "to": 266
+   },
+   {
+    "no": 18,
+    "title": "Short Composition",
+    "from": 267,
+    "to": 276
+   },
+   {
+    "no": 19,
+    "title": "Completing Stories",
+    "from": 277,
+    "to": 280
+   },
+   {
+    "no": 20,
+    "title": "Writing Summaries",
+    "from": 281,
+    "to": 290
+   },
+   {
+    "no": 21,
+    "title": "Describing Graphs and Charts",
+    "from": 291,
+    "to": 338
+   }
+  ]
  },
  "1co10gjXyx81bj3kgwP3NxRBsgtgm2M8P": {
   "class": 9,
@@ -15051,6 +15329,288 @@
   ]
  },
  "1-Dj-9Y1Q79AWN7fViMR8fj4jvzDVNYYl": {
+  "class": 9,
+  "chapters": []
+ },
+ "1QkznFQZy71k2xylde15XouVNxa-hVgKc": {
+  "class": 9,
+  "chapters": [],
+  "pages": 390,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Real Numbers",
+    "from": 6,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "Sets and Functions",
+    "from": 27,
+    "to": 49
+   },
+   {
+    "no": 3,
+    "title": "Algebraic Expressions",
+    "from": 50,
+    "to": 84
+   },
+   {
+    "no": 4,
+    "title": "Exponents and Logarithms",
+    "from": 85,
+    "to": 102
+   },
+   {
+    "no": 5,
+    "title": "Equations in One Variable",
+    "from": 103,
+    "to": 122
+   },
+   {
+    "no": 6,
+    "title": "Lines, Angles and Triangles",
+    "from": 123,
+    "to": 150
+   },
+   {
+    "no": 7,
+    "title": "Practical Geometry",
+    "from": 151,
+    "to": 168
+   },
+   {
+    "no": 8,
+    "title": "Circle",
+    "from": 169,
+    "to": 192
+   },
+   {
+    "no": 9,
+    "title": "Trigonometric Ratio",
+    "from": 193,
+    "to": 217
+   },
+   {
+    "no": 10,
+    "title": "Distance and Elevation",
+    "from": 218,
+    "to": 226
+   },
+   {
+    "no": 11,
+    "title": "Algebraic Ratio and Proportion",
+    "from": 227,
+    "to": 246
+   },
+   {
+    "no": 12,
+    "title": "Simple Simultaneous Equations in Two Variables",
+    "from": 247,
+    "to": 274
+   },
+   {
+    "no": 13,
+    "title": "Finite Series",
+    "from": 275,
+    "to": 293
+   },
+   {
+    "no": 14,
+    "title": "Ratio, Similarity and Symmetry",
+    "from": 294,
+    "to": 314
+   },
+   {
+    "no": 15,
+    "title": "Area Related Theorems and Constructions",
+    "from": 315,
+    "to": 323
+   },
+   {
+    "no": 16,
+    "title": "Mensuration",
+    "from": 324,
+    "to": 357
+   },
+   {
+    "no": 17,
+    "title": "Statistics",
+    "from": 358,
+    "to": 379
+   }
+  ]
+ },
+ "14sGflcjHDD85wgFnSjvczwyCaHAPyLRa": {
+  "class": 9,
+  "chapters": [],
+  "pages": 206,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭-১৯৭০)",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের স্বাধীনতা",
+    "from": 19,
+    "to": 30
+   },
+   {
+    "no": 3,
+    "title": "সৌরজগৎ ও ভূমণ্ডল",
+    "from": 31,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের ভূপ্রকৃতি ও জলবায়ু",
+    "from": 49,
+    "to": 65
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ",
+    "from": 66,
+    "to": 78
+   },
+   {
+    "no": 6,
+    "title": "রাষ্ট্র, নাগরিকতা ও আইন",
+    "from": 79,
+    "to": 89
+   },
+   {
+    "no": 7,
+    "title": "বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসন ব্যবস্থা",
+    "from": 90,
+    "to": 102
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের গণতন্ত্র ও নির্বাচন ব্যবস্থা",
+    "from": 103,
+    "to": 111
+   },
+   {
+    "no": 9,
+    "title": "জাতিসংঘ ও বাংলাদেশ",
+    "from": 112,
+    "to": 121
+   },
+   {
+    "no": 10,
+    "title": "জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা",
+    "from": 122,
+    "to": 133
+   },
+   {
+    "no": 11,
+    "title": "অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি",
+    "from": 134,
+    "to": 157
+   },
+   {
+    "no": 12,
+    "title": "বাংলাদেশ সরকারের অর্থ ও ব্যাংক ব্যবস্থা",
+    "from": 158,
+    "to": 172
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ",
+    "from": 173,
+    "to": 182
+   },
+   {
+    "no": 14,
+    "title": "বাংলাদেশের সামাজিক পরিবর্তন",
+    "from": 183,
+    "to": 189
+   },
+   {
+    "no": 15,
+    "title": "বাংলাদেশের সামাজিক সমস্যা ও প্রতিকার",
+    "from": 190,
+    "to": 205
+   }
+  ]
+ },
+ "15itF58ZK0LCvvvDCJCap9NRiUauQzJLS": {
+  "class": 9,
+  "chapters": [],
+  "pages": 146,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কাঠের কাজ সম্পর্কিত স্বাস্থ্য, নিরাপত্তা, এবং নৈতিকতা",
+    "from": 6,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "বিপজ্জনক পদার্থ চিহ্নিত ও পরিহার",
+    "from": 31,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "কাজের জন্য কাঠ প্রস্তুত",
+    "from": 41,
+    "to": 71
+   },
+   {
+    "no": 4,
+    "title": "আসবাবপত্র সেক্টরের জন্য হস্তচালিত এবং বহনযোগ্য বৈদ্যুতিক যন্ত্রপাতির ব্যবহার",
+    "from": 72,
+    "to": 93
+   },
+   {
+    "no": 5,
+    "title": "হার্ডওয়্যারের ব্যবহার",
+    "from": 94,
+    "to": 117
+   },
+   {
+    "no": 6,
+    "title": "কাঠের কাজে ব্যবহৃত জোড় সমূহ",
+    "from": 118,
+    "to": 145
+   }
+  ]
+ },
+ "1jgAhqSmR6zXZzcSr0fpkWbcw3_07pPGe": {
+  "class": 9,
+  "chapters": [],
+  "pages": 140,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি ও আমাদের বাংলাদেশ",
+    "from": 6,
+    "to": 19
+   }
+  ]
+ },
+ "1qMc0X8jBaazNGRdENW_4RQrNFsiO3NRt": {
+  "class": 9,
+  "chapters": []
+ },
+ "1YROt8TH3VbZp0DIBhUdzDBvrQUIKdHlX": {
+  "class": 9,
+  "chapters": []
+ },
+ "1AYg7uY_WjVYJmoskhb0-D58iFPvgwmpJ": {
+  "class": 9,
+  "chapters": []
+ },
+ "1TCyuezoQIAUCGYLUzDKJIb448kg0_7cQ": {
+  "class": 9,
+  "chapters": []
+ },
+ "1flDqNcAUBDAdLbLBfFJFi_vj1gDe_QKG": {
   "class": 9,
   "chapters": []
  }
