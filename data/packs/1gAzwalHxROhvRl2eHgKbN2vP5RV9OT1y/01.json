@@ -1,0 +1,761 @@
+{
+ "book": "1gAzwalHxROhvRl2eHgKbN2vP5RV9OT1y",
+ "no": 1,
+ "title": "Steps of Home Management and Household Resources",
+ "lang": "en",
+ "from": 8,
+ "to": 21,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-30T23:06:51.332Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "Have you ever wondered how a family manages to do so many things every day without running out of time or money?",
+ "goal": "Students will be able to identify the steps of home management and distinguish between human and materialistic resources.",
+ "summary": [
+  {
+   "h": "Steps of Management",
+   "t": "First, we plan our activities. Then, we organize people and resources. Next, we control the work by monitoring progress. Finally, we evaluate to see if goals were met.",
+   "p": 8
+  },
+  {
+   "h": "Understanding Resources",
+   "t": "Resources are tools we use to meet our needs. They can be personal qualities or material items. We use them together to reach our goals.",
+   "p": 9
+  },
+  {
+   "h": "Human vs Materialistic",
+   "t": "Human resources are internal qualities like knowledge and energy. Materialistic resources are things we can see and touch, like money and houses.",
+   "p": 12
+  },
+  {
+   "h": "Managing Time and Energy",
+   "t": "Time and energy are very important. Time is limited and cannot be saved for later. Energy should be used wisely by following a schedule and taking rest.",
+   "p": 15
+  },
+  {
+   "h": "Simplifying Work",
+   "t": "We can make work easier by using simplification techniques. This means doing more work with less time and energy. We can use better tools or change how we move.",
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Planning",
+   "m": "Deciding what to do in advance."
+  },
+  {
+   "w": "Organizing",
+   "m": "Coordinating people and resources to achieve a goal."
+  },
+  {
+   "w": "Controlling",
+   "m": "Monitoring progress and adjusting plans if needed."
+  },
+  {
+   "w": "Evaluation",
+   "m": "Checking if the goals were actually met."
+  },
+  {
+   "w": "Resources",
+   "m": "Items or qualities used to meet needs."
+  },
+  {
+   "w": "Human resources",
+   "m": "Internal qualities like skills and attitude."
+  },
+  {
+   "w": "Materialistic resources",
+   "m": "Physical items like money and property."
+  },
+  {
+   "w": "Simplification",
+   "m": "Doing more work with less time and energy."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are the four steps of home management?",
+   "a": "Planning, organizing, controlling, and evaluation."
+  },
+  {
+   "q": "What is the second stage of home management?",
+   "a": "Organizing."
+  },
+  {
+   "q": "What is the third stage of home management?",
+   "a": "Controlling."
+  },
+  {
+   "q": "What is a human resource?",
+   "a": "An internal quality like knowledge, energy, or skill."
+  },
+  {
+   "q": "What is a materialistic resource?",
+   "a": "A physical item like money, land, or a house."
+  },
+  {
+   "q": "Which materialistic resource is the most valuable?",
+   "a": "Money."
+  },
+  {
+   "q": "Is time a resource that can be saved for later?",
+   "a": "No, time is limited and cannot be saved."
+  },
+  {
+   "q": "What is simplification?",
+   "a": "Doing more work with less time and energy."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the first step in the management process?",
+   "o": [
+    "Organizing",
+    "Planning",
+    "Evaluating",
+    "Controlling"
+   ],
+   "a": 1,
+   "why": "Planning is the very first stage of management.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these is an example of a human resource?",
+   "o": [
+    "Money",
+    "House",
+    "Knowledge",
+    "Furniture"
+   ],
+   "a": 2,
+   "why": "Knowledge is an internal quality of a person, making it a human resource.",
+   "p": 12,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "If a family fails to meet a goal, what should they do during the evaluation stage?",
+   "o": [
+    "Stop working",
+    "Identify the causes of failure",
+    "Buy more resources",
+    "Change the plan immediately"
+   ],
+   "a": 1,
+   "why": "Evaluation helps identify why goals were not met to improve future plans.",
+   "p": 9,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Why is money considered the most valuable materialistic resource?",
+   "o": [
+    "It is a physical item",
+    "It can be used to buy other resources",
+    "It is easy to carry",
+    "It belongs to the family"
+   ],
+   "a": 1,
+   "why": "Money is unique because it can be the mode of exchange to acquire other goods.",
+   "p": 13,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "How can a student use energy more wisely?",
+   "o": [
+    "By working all day without rest",
+    "By following a strict schedule and taking rest",
+    "By doing only heavy work",
+    "By avoiding all physical activities"
+   ],
+   "a": 1,
+   "why": "Managing energy requires a balance of work and rest through a schedule.",
+   "p": 15,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which technique helps simplify work by changing the way you move?",
+   "o": [
+    "Using better tools",
+    "Changing the workplace",
+    "Changing postures and motion",
+    "Buying different products"
+   ],
+   "a": 2,
+   "why": "Changing how you move or your body position is a motion technique.",
+   "p": 16,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "What happens to the ownership of human resources like skills?",
+   "o": [
+    "They can be sold to others",
+    "They can be transferred to someone else",
+    "They cannot be transferred",
+    "They can be lost easily"
+   ],
+   "a": 2,
+   "why": "Unlike money, you cannot give your intelligence or skills to another person.",
+   "p": 11,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Which of these is a materialistic resource?",
+   "o": [
+    "Energy",
+    "Skill",
+    "Attitude",
+    "Land"
+   ],
+   "a": 3,
+   "why": "Land is a physical item that can be seen and touched.",
+   "p": 12,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which step involves monitoring progress and adjusting plans?",
+   "o": [
+    "Planning",
+    "Organizing",
+    "Controlling",
+    "Evaluating"
+   ],
+   "a": 2,
+   "why": "Controlling is the third stage which includes monitoring and adjusting.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is a characteristic of time?",
+   "o": [
+    "It can be saved for later",
+    "It is limited",
+    "It can be bought with money",
+    "It is infinite"
+   ],
+   "a": 1,
+   "why": "Time is a limited resource that cannot be stored.",
+   "p": 14,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which of these is NOT a way to use energy wisely?",
+   "o": [
+    "Doing light work after heavy work",
+    "Prioritizing activities",
+    "Using a work list",
+    "Working without any rest"
+   ],
+   "a": 3,
+   "why": "Working without rest leads to exhaustion, as seen in the example of Nilu.",
+   "p": 15,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a human resource?",
+   "o": [
+    "Money",
+    "Social advantage",
+    "Time",
+    "Property"
+   ],
+   "a": 2,
+   "why": "Time is a human resource because it is an internal quality of a person.",
+   "p": 13,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "What is the main purpose of evaluation?",
+   "o": [
+    "To see if goals were met",
+    "a way to measure value",
+    "To organize people",
+    "To plan activities"
+   ],
+   "a": 0,
+   "why": "Evaluation is the final stage to assess if goals were achieved.",
+   "p": 9,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these can be increased through income-generating activities?",
+   "o": [
+    "Time",
+    "Skill",
+    "Money",
+    "Knowledge"
+   ],
+   "a": 2,
+   "why": "Money and property can grow through work and business.",
+   "p": 11,
+   "lv": 3,
+   "s": 1
+  }
+ ],
+ "fill": [
+  {
+   "t": "The first step in management is ___.",
+   "o": [
+    "planning",
+    "organizing",
+    "evaluating"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The step where we check if goals were met is ___.",
+   "o": [
+    "evaluation",
+    "planning",
+    "organizing"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Human resources are ___ qualities.",
+   "o": [
+    "internal",
+    "material",
+    "external"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Money is a ___ resource.",
+   "o": [
+    "materialistic",
+    "human",
+    "internal"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Time is a ___ resource.",
+   "o": [
+    "limited",
+    "unlimited",
+    "endless"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "To make work easier, we use ___ techniques.",
+   "o": [
+    "simplification",
+    "complication",
+    "organization"
+   ],
+   "a": 0,
+   "s": 4
+  }
+ ],
+ "match": [
+  [
+   "Human Resource",
+   "Knowledge"
+  ],
+  [
+   "Materialistic Resource",
+   "Money"
+  ],
+  [
+   "Planning",
+   "First Step"
+  ],
+  [
+   "Controlling",
+   "Monitoring Progress"
+  ],
+  [
+   "Evaluation",
+   "Final Step"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Human Resources",
+   "Materialistic Resources"
+  ],
+  "items": [
+   [
+    "Energy",
+    0
+   ],
+   [
+    "Time",
+    0
+   ],
+   [
+    "Skill",
+    0
+   ],
+   [
+    "Knowledge",
+    0
+   ],
+   [
+    "Attitude",
+    0
+   ],
+   [
+    "Money",
+    1
+   ],
+   [
+    "House",
+    1
+   ],
+   [
+    "land",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Home Management",
+  "items": [
+   "Planning",
+   "Organizing",
+   "Controlling",
+   "Evaluating"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim's family wants to organize a small birthday party for his sister. They need to decide what to food to buy, how much money to spend, and who will help with the tasks.",
+   "parts": [
+    {
+     "q": "What is the first step Rahim's family should take?",
+     "m": 1,
+     "a": "The first step is planning the activities and budget."
+    },
+    {
+     "q": "Identify one human resource and one materialistic resource the family can use.",
+     "m": 2,
+     "a": "A human resource is their skill or energy, and a materialistic resource is money."
+    },
+    {
+     "q": "Explain how the family can use the 'Controlling' step to ensure the party is successful.",
+     "m": 3,
+     "a": "They can monitor the progress of the food preparation and adjust plans if things go wrong."
+    },
+    {
+     "q": "How can the family use simplification techniques to make the party preparations easier and efficient?",
+     "m": 4,
+     "a": "They can use better tools like an electric mixer or buy pre-cut vegetables to save time and energy."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you use your personal skills (human resources) to help your family at home?",
+  "If you had to plan a class party, which resources would you need to use?"
+ ],
+ "scenes": [
+  {
+   "title": "Workspace Reach",
+   "at": 4,
+   "parts": [
+    {
+     "n": "Table Top",
+     "d": "The surface where work is done.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      3
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Table Leg 1",
+     "d": "Supports the table.",
+     "s": "cylinder",
+     "p": [
+      -1.2,
+      -0.5,
+      -1.2
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Table Leg 2",
+     "d": "Supports the table.",
+     "s": "cylinder",
+     "p": [
+      1.2,
+      -0.5,
+      -1.2
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Table Leg 3",
+     "d": "Supports the table.",
+     "s": "cylinder",
+     "p": [
+      -1.2,
+      -0.5,
+      1.2
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Table Leg 4",
+     "d": "Supports the table.",
+     "s": "cylinder",
+     "p": [
+      1.2,
+      -0.5,
+      1.2
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Comfortable Zone",
+     "d": "The area where you can reach without moving your body.",
+     "s": "sphere",
+     "p": [
+      0,
+      0.2,
+      0
+     ],
+     "z": [
+      0.8
+     ],
+     "c": "#00FF00",
+     "o": 0.3
+    },
+    {
+     "n": "Normal Zone",
+     "d": "The area you can reach by moving your arms.",
+     "s": "sphere",
+     "p": [
+      0,
+      0.2,
+      0
+     ],
+     "z": [
+      1.5
+     ],
+     "c": "#FFFF00",
+     "o": 0.2
+    },
+    {
+     "n": "Maximum Zone",
+     "d": "The area you can reach by stretching your arm fully.",
+     "s": "sphere",
+     "p": [
+      0,
+      0.2,
+      0
+     ],
+     "z": [
+      2.2
+     ],
+     "c": "#FF0000",
+     "o": 0.15
+    }
+   ]
+  },
+  {
+   "title": "Household Resources",
+   "at": 2,
+   "parts": [
+    {
+     "n": "House",
+     "d": "A materialistic resource for shelter.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      1,
+      1
+     ],
+     "c": "#FFFFFF"
+    },
+    {
+     "n": "Roof",
+     "d": "Part of the house resource.",
+     "s": "cone",
+     "p": [
+      -1,
+      1,
+      0
+     ],
+     "z": [
+      1.2,
+      0.8
+     ],
+     "c": "#B22222"
+    },
+    {
+     "n": "Money Coin",
+     "d": "A material resource used to buy things.",
+     "s": "cylinder",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.3,
+      0.3,
+      0.05
+     ],
+     "c": "#FFD700"
+    },
+    {
+     "n": "Book",
+     "d": "Represents knowledge as a human resource.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.4,
+      0.6,
+      0.1
+     ],
+     "c": "#4169E1"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You want to organize a family dinner party. Which step of management should you do first?",
+   "options": [
+    {
+     "t": "Plan the menu and guest list",
+     "ok": true,
+     "say": "Correct! Planning is the first step of management."
+    },
+    {
+     "t": "Evaluate if the dinner was a success",
+     "ok": false,
+     "say": "No, you can't evaluate until the dinner is over!"
+    },
+    {
+     "t": "t",
+     "ok": false,
+     "say": "You need a plan before you can organize people."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 2,
+   "title": "tap everything that is a Human Resource",
+   "text": "Identify the internal qualities that help us reach our goals.",
+   "options": [
+    {
+     "t": "Knowledge",
+     "ok": true,
+     "say": "Yes, knowledge is a human resource."
+    },
+    {
+     "t": "Money",
+     "ok": false,
+     "say": "No, money is a materialistic resource."
+    },
+    {
+     "t": "Energy",
+     "ok": true,
+     "say": "Yes, energy is the human resource we use to work."
+    },
+    {
+     "t": "House",
+     "ok": false,
+     "say": "No, a house is a materialistic resource."
+    },
+    {
+     "t": "t",
+     "ok": false,
+     "say": "No, that is a material item."
+    },
+    {
+     "t": "Skills",
+     "ok": true,
+     "say": "Yes, skills are internal human resources."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.24,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.63,
+   "k": "3d",
+   "i": 1
+  },
+  {
+   "p": 17,
+   "x": 0.245,
+   "y": 0.225,
+   "k": "3d",
+   "i": 0
+  }
+ ]
+}
