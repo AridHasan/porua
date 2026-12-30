@@ -1,34 +1,49 @@
 {
- "day": "2026-12-30",
- "at": "2026-12-30T14:54:19.286Z",
- "sets": 17,
- "problems": 1,
- "total": 28,
+ "day": "2026-12-31",
+ "at": "2026-12-30T19:39:57.233Z",
+ "sets": 7,
+ "problems": 0,
+ "total": 35,
  "models": {
   "gemini-4-hydrogen": {
-   "calls": 6,
-   "tokens": 67170,
+   "calls": 3,
+   "tokens": 38620,
    "refused": 1
   },
   "gemini-3.8-flash": {
-   "calls": 1,
-   "tokens": 15111,
+   "calls": 3,
+   "tokens": 31915,
    "refused": 1
   },
   "gemini-3.6-flash": {
-   "calls": 12,
-   "tokens": 134759,
+   "calls": 3,
+   "tokens": 27765,
    "refused": 1
   },
   "gemini-3.5-flash-lite": {
-   "calls": 14,
-   "tokens": 131750,
-   "refused": 0
+   "calls": 3,
+   "tokens": 49593,
+   "refused": 1
   },
   "gemini-3.1-flash-lite": {
-   "calls": 1,
-   "tokens": 11278,
+   "calls": 2,
+   "tokens": 45764,
    "refused": 1
+  },
+  "gemini-3.7-flash": {
+   "calls": 0,
+   "tokens": 0,
+   "refused": 1
+  },
+  "gemini-3.5-flash": {
+   "calls": 0,
+   "tokens": 0,
+   "refused": 1
+  },
+  "gemini-2.5-flash": {
+   "calls": 0,
+   "tokens": 0,
+   "refused": 0
   }
  }
 }
