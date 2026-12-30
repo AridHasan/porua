@@ -1,47 +1,84 @@
 // Talks to Google's free models at the pace they allow. Used only by the nightly robot, never by a student's phone.
-import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { sleep } from './lib.mjs';
-const env = process.env, KEY = env.GEMINI_API_KEY, BASE = env.GEMINI_BASE || 'https://generativelanguage.googleapis.com/v1beta', MINUTE = +(env.WINDOW_MS || 60000), RETRY = +(env.RETRY_MS || 62000);
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { PDFDocument } from 'pdf-lib'; import { sleep } from './lib.mjs';
+const env = process.env, KEY = env.GEMINI_API_KEY, BASE = env.GEMINI_BASE || 'https://generativelanguage.googleapis.com/v1beta', MINUTE = +(env.WINDOW_MS || 60000) * 1.03, RETRY = +(env.RETRY_MS || 60000);
 /** Nothing more can be asked in this run. k says why: quota (used up for today), badkey (Google refuses the key) or model (no such models any more). */
 export class Quota extends Error { constructor(m, k = 'quota') { super(m); this.k = k; } }
 const odd = (m, k) => Object.assign(new Error(m), { k });
 export const isGemma = m => m.startsWith('gemma');
-/** Requests and input tokens a minute, a little under what free keys report. Gemma: many requests a day, few tokens a minute. */
-const pace = m => { const r = isGemma(m) ? [28, 15000] : /flash-lite/.test(m) ? [14, 230000] : [5, 230000]; return { rpm: +(env.RPM || r[0]), tpm: +(env.TPM || r[1]) }; };
+/** Requests and input tokens a minute that this job allows itself, a little under Google's free limits (Gemma 30 and 16,000; Flash-Lite 15 and 250,000; Flash 5 and 250,000).
+ * Limits belong to the whole Google project and lessons and tests run side by side, so each of the two takes half of Flash-Lite. */
+const pace = m => { const r = isGemma(m) ? [26, 14400] : /flash-lite/.test(m) ? [7, 110000] : [4, 110000]; return { rpm: +(env.RPM || r[0]), tpm: +(env.TPM || r[1]) }; };
 /** Google documents picture input for Gemma, not PDF, so its pages are drawn as JPEGs. */
 export function pictures(pdf, side = 1500, quality = 74) { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'pg-')); try { fs.writeFileSync(d + '/a.pdf', pdf); execFileSync('pdftoppm', ['-jpeg', '-scale-to', String(side), '-jpegopt', `quality=${quality}`, d + '/a.pdf', d + '/p'], { maxBuffer: 1e8, stdio: ['ignore', 'ignore', 'pipe'] }); const files = fs.readdirSync(d).filter(f => f.endsWith('.jpg')).sort(), size = files.reduce((a, f) => a + fs.statSync(path.join(d, f)).size, 0); if (size > 13e6 && side > 800) return pictures(pdf, Math.round(side * .8), Math.max(50, quality - 8)); return files.map(f => ({ inline_data: { mime_type: 'image/jpeg', data: fs.readFileSync(path.join(d, f)).toString('base64') } })); } finally { fs.rmSync(d, { recursive: true, force: true }); } }
-const guess = t => { const wide = (t.match(/[^\x00-\x7f]/g) || []).length; return Math.ceil(wide / 2.2 + (t.length - wide) / 3.6); };
-/** watch(event) hears about every request: what was asked, of which model, how long it took and what came back. */
+const letters = t => { const wide = (t.match(/[^\x00-\x7f]/g) || []).length; return [wide, t.length - wide]; }, guess = t => { const [w, a] = letters(t); return Math.ceil(w / 2 + a / 3.6); };
+/** Shortens notes evenly, page by page, until they are about `tokens` long. */
+export function trim(notes, tokens) { const all = notes.reduce((a, n) => a + guess(n), 0); return all <= tokens ? notes : notes.map(n => n.slice(0, Math.max(60, Math.floor(n.length * tokens / all)))); }
+/** Reads an answer that arrives piece by piece (or in one piece) and joins it. */
+async function listen(r, beat) {
+  const d = new TextDecoder(); let b = ''; for await (const c of r.body) { beat(); b += d.decode(c, { stream: true }); } b += d.decode();
+  const all = /^\s*data:/m.test(b) && !/^\s*[[{]/.test(b) ? b.split(/\r?\n/).filter(l => l.startsWith('data:')).map(l => { try { return JSON.parse(l.slice(5)); } catch { return {}; } }) : [].concat(JSON.parse(b)), bad = all.find(x => x.error)?.error;
+  return { bad, text: all.flatMap(x => x.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('').trim().replace(/^```(?:json)?\s*|\s*```$/g, ''), use: all.map(x => x.usageMetadata).filter(Boolean).at(-1) || {}, end: all.map(x => x.candidates?.[0]?.finishReason).filter(Boolean).at(-1) };
+}
+/** What Google says when it refuses for too many requests: which limit, how high it is and how long to wait. */
+function refusal(why) { let d = []; try { d = [].concat(JSON.parse(why))[0].error.details || []; } catch {} const v = d.flatMap(x => x.violations || []), t = v.find(x => /Token/i.test(x.quotaId + x.quotaMetric)); return { day: /PerDay/i.test(why), minute: /PerMinute/i.test(why), tokens: +t?.quotaValue || 0, wait: parseFloat(d.find(x => x.retryDelay)?.retryDelay) * 1000 || 0 }; }
+/** All requests of a job go through one queue, so its hands never send more together than Google allows.
+ * watch(event) hears about every request: what was asked, of which model, how long it took and what came back. */
 export function ai(models, watch = () => {}) {
-  let count = 0;
-  const chain = [...models], out = new Set(), gone = new Set(), used = new Map(), plain = new Set(), coarse = new Set(), stats = {};
-  /** Waits until this model has room in the current minute. */
-  async function room(m, tokens) { const { rpm, tpm } = pace(m), w = used.get(m) || used.set(m, []).get(m); for (;;) { const t = Date.now(); while (w.length && w[0].t <= t - MINUTE) w.shift(); if (!w.length || (w.length < rpm && w.reduce((a, x) => a + x.n, 0) + tokens <= tpm)) { const x = { t, n: tokens }; w.push(x); return x; } await sleep(Math.max(5, w[0].t + MINUTE - t + 5)); } }
-  const free = (m, n) => { const w = (used.get(m) || []).filter(x => x.t > Date.now() - MINUTE); return pace(m).tpm - w.reduce((a, x) => a + x.n, 0) >= n; };
+  let count = 0, timer; const chain = [...models], found = [], out = new Set(), gone = new Set(), stats = {}, state = new Map(), queue = [], less = new Map();
+  /** per model: w = what was sent in the last minute, hold = Google asked to wait until then, cut = how much of the limit we dare to use, bn = tokens for one Bangla letter, pages = real tokens for each guessed one on pictures. Both are learned from the answers */
+  const st = m => state.get(m) || state.set(m, { w: [], hold: 0, cut: 1, at: 0, cap: Infinity, pages: 1 }).get(m), top = m => Math.min(pace(m).tpm, st(m).cap);
+  /** 0 when this model can take n more tokens now, otherwise when to look again. */
+  function when(m, n, t) {
+    const s = st(m), { rpm } = pace(m), lim = top(m) * s.cut; while (s.w.length && s.w[0].t <= t - MINUTE) s.w.shift(); if (t < s.hold) return s.hold; if (!s.w.length) return 0;
+    const gap = s.w.at(-1).t + MINUTE / rpm * .8; if (t < gap) return gap; if (s.w.length >= rpm) return s.w[s.w.length - rpm].t + MINUTE;
+    let sum = s.w.reduce((a, x) => a + x.n, 0); if (sum + n <= lim) return 0; for (const x of s.w) { sum -= x.n; if (sum + n <= lim) return x.t + MINUTE; } return s.w.at(-1).t + MINUTE;
+  }
+  /** Lets requests go in order: work that finishes a lesson first, then whoever waited longest. A model that an earlier request is waiting for is kept for it. */
+  function pump() {
+    clearTimeout(timer); const t = Date.now(), kept = new Set(); let next = Infinity; queue.sort((a, b) => b.pr - a.pr || a.no - b.no);
+    for (const q of [...queue]) { const ms = q.models(); let go = !ms.length ? null : undefined, slot; for (const m of ms) { if (kept.has(m)) continue; const n = q.size(m), at = when(m, n, t); if (!at) { go = m; st(m).w.push(slot = { t, n }); break; } next = Math.min(next, at); } if (go === undefined) { ms.forEach(m => kept.add(m)); continue; } queue.splice(queue.indexOf(q), 1); q.ok({ model: go, slot }); }
+    if (queue.length && next < Infinity) timer = setTimeout(pump, Math.max(3, next - t + 3));
+  }
+  const bn = { gemma: .55, gemini: .55 }, fam = m => isGemma(m) ? 'gemma' : 'gemini'; // models of one family count alike
+  const room = (models, size, pr) => new Promise(ok => { queue.push({ models, size, pr, ok, no: ++count }); pump(); });
   async function newer() { if (!chain.some(m => !isGemma(m))) return null; const r = await fetch(`${BASE}/models?pageSize=200`, { headers: { 'x-goog-api-key': KEY } }); if (!r.ok) return null; const ver = n => (n.match(/gemini-(\d+(?:\.\d+)?)/) || [])[1] || 0; return ((await r.json()).models || []).filter(m => m.supportedGenerationMethods?.includes('generateContent')).map(m => m.name.replace('models/', '')).filter(n => /^gemini-[\d.]+-flash(-lite)?$/.test(n) && !chain.includes(n)).sort((a, b) => ver(b) - ver(a))[0] || null; }
-  /** ask(prompt, {pdf, schema, temperature, not, any}). `not` keeps the checker different from the writer; `any` takes whichever model has room now. Returns {data, model}. */
+  /** ask(prompt, {pdf, schema, temperature, models, not, pr, think}). `models` in order of preference (a later one is used when the earlier ones are busy), `not` keeps the checker different from the writer, `pr` = higher goes first. Returns {data, model}. */
   async function ask(prompt, o = {}) {
     const id = ++count, tell = e => { try { watch({ id, ...o.tag, ...e }); } catch {} };
     try { return await request(prompt, o, tell); } catch (e) { tell({ state: 'bad', why: e.message }); throw e; }
   }
-  async function request(prompt, { pdf, schema, temperature = .3, not = '', any = false }, tell) {
-    tell({ state: 'wait', prompt, schema }); const drawn = m => isGemma(m) || pdf?.length > 13e6; let last, asked = false, pics;
+  async function request(prompt, { pdf, schema, temperature = .3, not = '', models: mine, pr = 0, think = false, pages: many }, tell) {
+    tell({ state: 'wait', prompt, schema }); const drawn = m => isGemma(m) || pdf?.length > 13e6, pages = many || pdf ? many || await PDFDocument.load(pdf, { ignoreEncryption: true }).then(d => d.getPageCount(), () => 8) : 0; let asked = false, pics, bad = 0, limits = 0, try1 = 0;
+    const [wide, plain] = letters(prompt), words = m => wide * bn[fam(m)] + plain / 3.6 + 400, size = m => Math.ceil(words(m) + pages * (drawn(m) ? 1120 : 600) * st(m).pages), left = () => [...(mine || chain), ...found].filter((m, i, a) => !out.has(m) && a.indexOf(m) === i);
+    const pick = () => { const ok = left().filter(m => size(m) <= top(m)), other = ok.filter(m => m !== not); return other.length ? other : ok; };
     for (;;) {
-      const ok = chain.filter(m => !out.has(m)), pages = pdf ? (pics?.length || 8) : 0, size = m => guess(prompt) + pages * (drawn(m) ? 1120 : 600); let model = ok.filter(m => m !== not); if (any) model = [...model.filter(m => free(m, size(m))), ...model]; model = model[0] || ok[0];
-      if (!model) { if (!asked) { asked = true; const m = await newer().catch(() => null); if (m) { console.log(`  trying a newer model: ${m}`); chain.push(m); continue; } } throw gone.size === chain.length ? new Quota('Google does not offer any of these models', 'model') : new Quota('every free model has used up its share for today'); }
-      for (let i = 0, wait = 0; i < 5; i++) {
-        let parts = []; if (pdf) { if (drawn(model)) { try { parts = pics ||= pictures(pdf); } catch { throw odd('the pages could not be drawn', 'pdf'); } } else parts = [{ inline_data: { mime_type: 'application/pdf', data: Buffer.from(pdf).toString('base64') } }]; }
-        tell({ state: 'wait', model, pics: pdf ? (drawn(model) ? parts.length : 'pdf') : 0 }); const slot = await room(model, size(model)); tell({ state: 'sent', model, try: i + 1 }); const t0 = Date.now(), cfg = { temperature, ...(pdf && isGemma(model) && !coarse.has(model) ? { mediaResolution: 'MEDIA_RESOLUTION_HIGH' } : {}), ...(plain.has(model) ? {} : { responseMimeType: 'application/json', responseSchema: schema }) }, text = plain.has(model) ? `${prompt}\nReply with JSON only, in exactly this shape (OpenAPI schema): ${JSON.stringify(schema)}` : prompt;
-        const r = await fetch(`${BASE}/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, signal: AbortSignal.timeout(600000), body: JSON.stringify({ contents: [{ parts: [...parts, { text }] }], generationConfig: cfg }) }).catch(e => ({ ok: false, status: 599, text: async () => e.message })), s = stats[model] ||= { calls: 0, tokens: 0 };
-        if (r.ok) { const j = await r.json().catch(() => ({})), n = j.usageMetadata?.promptTokenCount; if (n) slot.n = n; s.calls++; s.tokens += n || size(model); const t = (j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('').trim().replace(/^```(?:json)?\s*|\s*```$/g, ''); try { const data = JSON.parse(t); tell({ state: 'ok', ms: Date.now() - t0, in: n || 0, out: j.usageMetadata?.candidatesTokenCount || 0, reply: t }); return { data, model }; } catch { tell({ state: 'again', why: 'The reply was not complete JSON', reply: t }); last = odd(`${model} did not return valid JSON`, 'answer'); if (i >= 2) throw last; continue; } }
-        const why = (await r.text()).slice(0, 2000); if (r.status === 401 || /API[ _]key/i.test(why) && [400, 403].includes(r.status)) throw new Quota(`Google refused the key: ${(why.match(/"message":\s*"([^"]+)/) || [, 'API key'])[1]}`, 'badkey');
-        if (r.status === 429) { tell({ state: 'limit', why: /PerDay/i.test(why) ? `${model}: today’s free share is used up` : `${model}: too many requests this minute, waiting` }); if (/PerMinute/i.test(why) && !/PerDay/i.test(why) && wait++ < 12) { i--; await sleep(RETRY * (.7 + Math.random() * .8)); continue; } if (/PerDay/i.test(why) || i >= 2) { console.log(`  ${model} has no free quota left today`); out.add(model); break; } await sleep(RETRY); continue; }
-        if (r.status === 404 || r.status === 403) { console.log(`  ${model} is not available`); out.add(model); gone.add(model); break; }
-        if (r.status === 400 && !coarse.has(model) && cfg.mediaResolution) { coarse.add(model); continue; } if (r.status === 400 && !plain.has(model)) { plain.add(model); continue; } // some models refuse these options
-        if (r.status >= 500) { tell({ state: 'again', why: `${model} answered ${r.status}, trying again` }); last = odd(`${model} ${r.status}`, r.status === 599 ? 'net' : 'busy'); if (i >= 3) throw last; await sleep(RETRY / 6 * (i + 1)); continue; } throw new Error(`${model} ${r.status}: ${why.slice(0, 200)}`);
+      if (!left().length) { if (!asked) { asked = true; const m = (mine || chain).some(m => !isGemma(m)) && await newer().catch(() => null); if (m) { console.log(`  trying a newer model: ${m}`); chain.push(m); found.push(m); continue; } } throw (mine || chain).every(m => gone.has(m)) ? new Quota('Google does not offer any of these models', 'model') : new Quota('every free model has used up its share for today'); }
+      if (!pick().length) throw odd('this is too much for one request', 'big');
+      const { model, slot } = await room(pick, size, pr); if (!model) continue; const s = stats[model] ||= { calls: 0, tokens: 0, refused: 0 }, z = st(model), L = less.get(model) || less.set(model, new Set()).get(model);
+      let parts = []; if (pdf) { if (drawn(model)) { try { parts = pics ||= pictures(pdf); } catch { throw odd('the pages could not be drawn', 'pdf'); } } else parts = [{ inline_data: { mime_type: 'application/pdf', data: Buffer.from(pdf).toString('base64') } }]; }
+      // Gemma 4 thinks for minutes before it answers unless it is told not to.
+      const cfg = { temperature, ...(isGemma(model) ? { maxOutputTokens: 16384 } : {}), ...(isGemma(model) && !L.has('think') ? { thinkingConfig: think ? { thinkingLevel: 'high', includeThoughts: true } : { thinkingLevel: 'minimal' } } : {}), ...(pdf && isGemma(model) && !L.has('fine') ? { mediaResolution: 'MEDIA_RESOLUTION_HIGH' } : {}), ...(L.has('schema') ? {} : { responseMimeType: 'application/json', responseSchema: schema }) }, text = L.has('schema') ? `${prompt}\nReply with JSON only, in exactly this shape (OpenAPI schema): ${JSON.stringify(schema)}` : prompt;
+      tell({ state: 'sent', model, try: ++try1, pics: pdf ? (drawn(model) ? parts.length : 'pdf') : 0 }); const t0 = slot.t = Date.now(), stop = new AbortController(); let quiet, dead = setTimeout(() => stop.abort(), 9 * 60000); const beat = (ms = +(env.QUIET_MS || 90000)) => { clearTimeout(quiet); quiet = setTimeout(() => stop.abort(), ms); };
+      let status = 599, why = '', a; try {
+        beat(+(env.FIRST_MS || 240000)); const r = await fetch(`${BASE}/models/${model}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, signal: stop.signal, body: JSON.stringify({ contents: [{ parts: [...parts, { text }] }], generationConfig: cfg }) });
+        status = r.status; if (r.ok) { status = 599; a = await listen(r, () => beat()); status = a.bad ? a.bad.code || 500 : 200; why = a.bad ? JSON.stringify({ error: a.bad }) : ''; } else why = await r.text();
+      } catch (e) { why = stop.signal.aborted ? 'no answer for a long time' : e.cause?.code || e.message; } finally { clearTimeout(quiet); clearTimeout(dead); }
+      if (status === 200) {
+        const n = a.use.promptTokenCount; if (n) { const f = fam(model); if (!pdf) { if (wide > 1500) bn[f] = Math.min(2, Math.max(.2, bn[f] * .5 + (n - plain / 3.6 - 400) / wide * .5)); } else z.pages = Math.min(3, Math.max(.2, z.pages * .7 + Math.max(0, n - words(model)) / (pages * (drawn(model) ? 1120 : 600)) * .3)); slot.n = n; } z.cut = Math.min(1, z.cut + .02); s.calls++; s.tokens += n || slot.n;
+        try { const data = JSON.parse(a.text); tell({ state: 'ok', ms: Date.now() - t0, in: n || 0, out: a.use.candidatesTokenCount || 0, reply: a.text }); return { data, model }; } catch { tell({ state: 'again', why: a.end === 'MAX_TOKENS' ? 'The reply was too long and was cut off' : 'The reply was not complete JSON', reply: a.text }); if (++bad >= 3) throw odd(`${model} did not return valid JSON`, 'answer'); continue; }
       }
+      const said = (why.match(/"message":\s*"([^"]+)/) || [, why])[1].slice(0, 200); if (status === 401 || /API[ _]key/i.test(why) && [400, 403].includes(status)) throw new Quota(`Google refused the key: ${said || 'API key'}`, 'badkey');
+      if (status === 429) {
+        const q = refusal(why), now = Date.now(); s.refused++; tell({ state: 'limit', why: q.day ? `${model}: today’s free share is used up` : `${model}: too many requests this minute, waiting` });
+        if (q.day || !q.minute && limits >= 3) { console.log(`  ${model} has no free quota left today`); out.add(model); pump(); continue; } if (++limits > 12) throw odd(`${model} kept refusing: too many requests`, 'busy');
+        if (q.tokens) z.cap = q.tokens * .9; if (slot.t > z.at) { z.at = now; z.cut = Math.max(.4, z.cut * .85); } z.hold = Math.max(z.hold, now + Math.min(q.wait || RETRY / 2, MINUTE * 1.5) + Math.random() * RETRY / 20); pump(); continue; // everybody waits, not only this request
+      }
+      if (status === 404 || status === 403) { console.log(`  ${model} is not available`); out.add(model); gone.add(model); pump(); continue; }
+      if (status === 400) { const k = cfg.thinkingConfig && /think/i.test(why) ? 'think' : cfg.mediaResolution ? 'fine' : cfg.thinkingConfig ? 'think' : !L.has('schema') ? 'schema' : ''; if (k) { L.add(k); continue; } } // some models refuse these options
+      if (status >= 500) { tell({ state: 'again', why: status === 599 ? `${model}: ${why}, trying again` : `${model} answered ${status}, trying again` }); if (++bad >= 4) throw odd(status === 599 ? `${model}: ${why}` : `${model} ${status}`, status === 599 ? 'net' : 'busy'); z.hold = Math.max(z.hold, Date.now() + RETRY / 10 * bad); continue; } throw new Error(`${model} ${status}: ${said}`);
     }
   }
-  return { ask, stats, spent: () => chain.filter(m => out.has(m)), left: () => chain.some(m => !out.has(m)) };
+  return { ask, stats, spent: () => chain.filter(m => out.has(m)), left: () => chain.some(m => !out.has(m)), /** true while a model that takes many pages at once is still free */ wide: ms => ms.some(m => !isGemma(m) && !out.has(m)) };
 }
 export const S = { type: 'STRING' }, I = { type: 'INTEGER' }, N = { type: 'NUMBER' }, B = { type: 'BOOLEAN' }, A = items => ({ type: 'ARRAY', items }), O = (properties, skip = []) => ({ type: 'OBJECT', properties, required: Object.keys(properties).filter(k => !skip.includes(k)) }), E = (...e) => ({ type: 'STRING', enum: e });
 /** Commits what is ready and asks GitHub to publish it now. Does nothing on your own computer. */

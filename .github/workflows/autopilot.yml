@@ -12,11 +12,11 @@ on:
       extra: { description: "Write another chapter even if today's is done", type: boolean, default: false }
       only: { description: "What to do", type: choice, options: [everything, lessons, tests, books], default: everything }
 permissions: { contents: write, issues: write, actions: write }
-concurrency: { group: "robot-${{ github.event_name == 'workflow_dispatch' && github.run_id || 'daily' }}" }   # a run you start yourself never waits for the daily one
 env: { GH_TOKEN: "${{ github.token }}", LIVE: "1", ONLY: "${{ inputs.only || 'everything' }}" }
 jobs:
   find:
     name: Find new books
+    concurrency: { group: find }
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -43,6 +43,7 @@ jobs:
         run: sh tools/alert.sh "looking for new books"
   copy:
     name: Copy books
+    concurrency: { group: copy }
     needs: find
     if: always()
     runs-on: ubuntu-latest
@@ -67,12 +68,14 @@ jobs:
       - if: steps.copy.outcome == 'failure'
         name: Tell the owner copying failed
         run: sh tools/alert.sh "copying books"
-  lessons:   # starts as soon as the book list is ready, without waiting for the copies
+  lessons:   # starts at once with the books already known, without waiting for the search or the copies
     name: Write lessons
-    needs: find
-    if: always()
+    # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
+    concurrency:
+      group: "lessons-${{ (inputs.only || 'everything') != 'tests' && inputs.only != 'books' && 'one' || github.run_id }}"
+      cancel-in-progress: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -83,6 +86,8 @@ jobs:
         run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Check the certificates of NCTB's servers
         run: f=$(sh tools/certs.sh nctb.gov.bd drive.egovcloud.gov.bd); [ -z "$f" ] || echo "NODE_EXTRA_CA_CERTS=$f" >> "$GITHUB_ENV"
+      - name: Use the books already known
+        run: node tools/build-catalog.mjs --offline
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'lessons'
         name: Write lessons with Gemma 4
@@ -90,16 +95,22 @@ jobs:
         run: node tools/make-lessons.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
       - name: Save lessons
+        if: always()   # also when another run takes over
         run: sh tools/save.sh "Add lessons" data/packs data/status.json && gh workflow run deploy.yml
       - if: steps.go.outcome == 'failure'
         name: Tell the owner lessons stopped
         run: sh tools/alert.sh "lessons"
+      - if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.books != '' || inputs.class != '' || inputs.stream != '' || inputs.extra) }}
+        name: Carry on with all the other books
+        run: gh workflow run autopilot.yml -f only=lessons
   tests:
     name: Write tests
-    needs: find
-    if: always()
+    # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
+    concurrency:
+      group: "tests-${{ (inputs.only || 'everything') != 'lessons' && inputs.only != 'books' && 'one' || github.run_id }}"
+      cancel-in-progress: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -110,6 +121,8 @@ jobs:
         run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Check the certificates of NCTB's servers
         run: f=$(sh tools/certs.sh nctb.gov.bd drive.egovcloud.gov.bd); [ -z "$f" ] || echo "NODE_EXTRA_CA_CERTS=$f" >> "$GITHUB_ENV"
+      - name: Use the books already known
+        run: node tools/build-catalog.mjs --offline
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'tests'
         name: Write new test questions with Gemini
@@ -117,6 +130,7 @@ jobs:
         run: node tools/make-tests.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
       - name: Save tests
+        if: always()
         run: sh tools/save.sh "Add tests" data/packs data/tests-status.json && gh workflow run deploy.yml
       - if: steps.go.outcome == 'failure'
         name: Tell the owner tests stopped
