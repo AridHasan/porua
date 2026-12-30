@@ -18808,7 +18808,34 @@
  },
  "1LQ5RWNTcOg3w1n9mPD_fubpxOpMqOXrB": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 258,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম ভাগ : আল আকাইদ",
+    "from": 1,
+    "to": 46
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় ভাগ : আল ফিকহ",
+    "from": 47,
+    "to": 125
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় ভাগ: আল আখলাক",
+    "from": 126,
+    "to": 169
+   },
+   {
+    "no": 4,
+    "title": "চতুর্থ ভাগ : উসুলুল ফিকহ",
+    "from": 170,
+    "to": 252
+   }
+  ]
  },
  "1VaRj5yNu5YKrRPci052yZiQOLFBvm-oZ": {
   "class": 9,
@@ -19500,12 +19527,50 @@
     "from": 118,
     "to": 143
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1_1T6TRO-QOGxZ_SvcypzJKKthf0TJqBY": {
   "class": 9,
   "chapters": [],
-  "pages": 190
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাক-ইসলামি পটভূমি ও রাসূল (সা.) এর মাক্কি জীবন",
+    "from": 1,
+    "to": 41
+   },
+   {
+    "no": 2,
+    "title": "মুহাম্মাদ (সা.) এর মাদানি জীবন",
+    "from": 42,
+    "to": 78
+   },
+   {
+    "no": 3,
+    "title": "খুলাফায়ে রাশেদিন",
+    "from": 79,
+    "to": 149
+   },
+   {
+    "no": 4,
+    "title": "ভারতীয় উপমহাদেশে মুসলমানদের আগমন",
+    "from": 150,
+    "to": 177
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশে ইসলাম",
+    "from": 178,
+    "to": 190
+   }
+  ]
  },
  "1PokQSmkOEnaTPc4Y5Nn2zn5J2_5lrGxI": {
   "class": 9,
@@ -19542,7 +19607,10 @@
     "from": 8,
     "to": 154
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "16414iujNW-t1KgfPQ-6DP_JD96jmMNFy": {
   "class": 9,
@@ -19693,11 +19761,139 @@
  "1F-Sd7B7Gst5Mi3azJPVKzYw5engB1czt": {
   "class": 9,
   "chapters": [],
-  "pages": 156
+  "pages": 156,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ইলেকট্রিক্যাল মেইনটেন্যান্স কাজে নিরাপত্তা অনুশীলন",
+    "from": 1,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "হ্যান্ড টুলস, পাওয়ার টুলস এবং পরিমাপক যন্ত্রের ব্যবহার",
+    "from": 28,
+    "to": 59
+   },
+   {
+    "no": 3,
+    "title": "বৈদ্যুতিক কাজের প্রাথমিক ধারণা",
+    "from": 60,
+    "to": 88
+   },
+   {
+    "no": 4,
+    "title": "বৈদ্যুতিক তার, ক্যাবল ও তারের জয়েন্ট",
+    "from": 89,
+    "to": 118
+   },
+   {
+    "no": 5,
+    "title": "ইলেকট্রিক্যাল সার্কিট",
+    "from": 119,
+    "to": 150
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1wOP30jDvxRi1OlerfLcOkLLLzfUXsjhl": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 149,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মুক্তির পথে আহ্বান",
+    "from": 1,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "স্বাধীনতা ও আমি",
+    "from": 10,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "আমার স্বাধীনতা ও সমাজ",
+    "from": 25,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "স্বাধীনতায় বেড়ে ওঠা",
+    "from": 37,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "স্বাধীনতা ও বাধ্যতা",
+    "from": 46,
+    "to": 54
+   },
+   {
+    "no": 6,
+    "title": "বিশ্বস্ত বন্ধু",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "পুরুষ ও নারী",
+    "from": 65,
+    "to": 72
+   },
+   {
+    "no": 8,
+    "title": "স্বাধীনতা ও জীবনা আহ্বান",
+    "from": 73,
+    "to": 82
+   },
+   {
+    "no": 9,
+    "title": "পিতার সম্মুখে",
+    "from": 83,
+    "to": 91
+   },
+   {
+    "no": 10,
+    "title": "অসুস্থ বিশ্বের নিরাময়",
+    "from": 92,
+    "to": 99
+   },
+   {
+    "no": 11,
+    "title": "বিবেকের নীরব কণ্ঠস্বর",
+    "from": 100,
+    "to": 110
+   },
+   {
+    "no": 12,
+    "title": "হৃদয়ের তীব্র যন্ত্রণা",
+    "from": 111,
+    "to": 118
+   },
+   {
+    "no": 13,
+    "title": "সহিষ্ণতা ও শান্তি",
+    "from": 119,
+    "to": 126
+   },
+   {
+    "no": 14,
+    "title": "পরিবর্তিত বিশ্ব চাই",
+    "from": 127,
+    "to": 134
+   },
+   {
+    "no": 15,
+    "title": "আমাদের মুক্তির পথ",
+    "from": 135,
+    "to": 149
+   }
+  ]
  },
  "1ggNoHPa4IYdFa1WjaayWk0k6Qe38xoUs": {
   "class": 9,
@@ -19805,6 +20001,420 @@
   "chapters": []
  },
  "1pC4sSiUfFUAl47mcP-wvg8_AL3exYz8s": {
+  "class": 9,
+  "chapters": []
+ },
+ "1DuJ6yqYW_3qxwpmtjRpGzBQxFukO78RS": {
+  "class": 9,
+  "chapters": [],
+  "pages": 186,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ইঞ্জিন ফান্ডামেন্টালস",
+    "from": 6,
+    "to": 54
+   },
+   {
+    "no": 2,
+    "title": "ইঞ্জিন কুলিং সিস্টেম",
+    "from": 55,
+    "to": 76
+   },
+   {
+    "no": 3,
+    "title": "ইঞ্জিন লুব্রিকেটিং সিস্টেম",
+    "from": 77,
+    "to": 96
+   },
+   {
+    "no": 4,
+    "title": "ইঞ্জিন ফুয়েল সিস্টেম",
+    "from": 97,
+    "to": 153
+   },
+   {
+    "no": 5,
+    "title": "ইঞ্জিন ইগনিশন ও স্টাটিং সিস্টেম",
+    "from": 154,
+    "to": 185
+   }
+  ]
+ },
+ "1y8nVlBXO8JA7yCVka_kaf2xFQZl5alS2": {
+  "class": 9,
+  "chapters": [],
+  "pages": 206,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭-১৯৭০)",
+    "from": 1,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের স্বাধীনতা",
+    "from": 14,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "সৌরজগৎ ও ভুবন",
+    "from": 26,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের ভূপ্রকৃতি ও জলবায়ু",
+    "from": 45,
+    "to": 60
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ",
+    "from": 61,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "রাষ্ট্র, নাগরিকতা ও আইন",
+    "from": 74,
+    "to": 84
+   },
+   {
+    "no": 7,
+    "title": "বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসন ব্যবস্থা",
+    "from": 85,
+    "to": 97
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের গণতন্ত্র ও নির্বাচন ব্যবস্থা",
+    "from": 98,
+    "to": 106
+   },
+   {
+    "no": 9,
+    "title": "জাতিসংঘ ও বাংলাদেশ",
+    "from": 107,
+    "to": 116
+   },
+   {
+    "no": 10,
+    "title": "জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা",
+    "from": 117,
+    "to": 128
+   },
+   {
+    "no": 11,
+    "title": "অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি",
+    "from": 129,
+    "to": 152
+   },
+   {
+    "no": 12,
+    "title": "বাংলাদেশ সরকারের অর্থ ও ব্যাংক ব্যবস্থা",
+    "from": 153,
+    "to": 163
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ",
+    "from": 164,
+    "to": 177
+   },
+   {
+    "no": 14,
+    "title": "বাংলাদেশের সামাজিক পরিবর্তন",
+    "from": 178,
+    "to": 184
+   },
+   {
+    "no": 15,
+    "title": "বাংলাদেশের সামাজিক সমস্যা ও প্রতিকার",
+    "from": 185,
+    "to": 200
+   }
+  ]
+ },
+ "1vfgAb9Zu5LKTbv2PNN8ZzW-NU8Pdv0Ob": {
+  "class": 9,
+  "chapters": [],
+  "pages": 126,
+  "toc": [
+   {
+    "no": 1,
+    "title": "শিল্পকলা",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "দেশ-বিদেশের উল্লেখযোগ্য শিল্পী ও শিল্পকর্ম",
+    "from": 11,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "বাঙালি লোকজীবনে চারু ও কারুকলা",
+    "from": 32,
+    "to": 41
+   },
+   {
+    "no": 4,
+    "title": "আঁকতে হলে জানতে হবে",
+    "from": 42,
+    "to": 55
+   },
+   {
+    "no": 5,
+    "title": "ব্যবহারিক শিল্পকলা",
+    "from": 56,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "বাস্তব ও স্মৃতি থেকে অনুশীলন",
+    "from": 74,
+    "to": 79
+   },
+   {
+    "no": 7,
+    "title": "কারুকলা",
+    "from": 80,
+    "to": 112
+   },
+   {
+    "no": 8,
+    "title": "রঙিন ছবি",
+    "from": 113,
+    "to": 120
+   }
+  ]
+ },
+ "1kkfoPs8oZkm1T58iYFr5HGH2AeZngHd_": {
+  "class": 9,
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Fine Arts",
+    "from": 1,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "The Great National and International Artists and Artworks",
+    "from": 12,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Fine arts and crafts in Bengali Rural Life",
+    "from": 34,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "Learn and Draw",
+    "from": 45,
+    "to": 58
+   },
+   {
+    "no": 5,
+    "title": "Practical Art",
+    "from": 59,
+    "to": 76
+   },
+   {
+    "no": 6,
+    "title": "Practice from Practical Objects and Memory",
+    "from": 77,
+    "to": 82
+   },
+   {
+    "no": 7,
+    "title": "Crafts",
+    "from": 83,
+    "to": 116
+   },
+   {
+    "no": 8,
+    "title": "Color picture",
+    "from": 117,
+    "to": 124
+   }
+  ]
+ },
+ "1f16NT7WgWTJVTdsA9YepFHebxV6XxTxu": {
+  "class": 9,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মৎস্য হ্যাচারি, হ্যাচারি সংশ্লিষ্ট উপকরণ ও যন্ত্রপাতি",
+    "from": 1,
+    "to": 3
+   },
+   {
+    "no": 2,
+    "title": "রুই জাতীয় মাছের ব্রড পালন",
+    "from": 32,
+    "to": 59
+   },
+   {
+    "no": 3,
+    "title": "রুই জাতীয় মাছের প্রনোদিত প্রজনন",
+    "from": 60,
+    "to": 89
+   },
+   {
+    "no": 4,
+    "title": "চাইনিজ কার্প মাছের প্রনোদিত প্রজনন",
+    "from": 90,
+    "to": 112
+   }
+  ]
+ },
+ "1fIva2037ZxRmu3kZRgRevoWt18yBo_22": {
+  "class": 9,
+  "chapters": [],
+  "pages": 194
+ },
+ "15lRcV4P7xzQ7c1Ypm7rn5XCpuST5j59z": {
+  "class": 9,
+  "chapters": [],
+  "pages": 188,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশের মৎস্য সম্পদ ও চাষযোগ্য দেশি এবং বিদেশি মাছের পরিচিতি",
+    "from": 1,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "মাছচাষে পুকুরের মাটি ও পানির গুণাগুণ",
+    "from": 43,
+    "to": 84
+   },
+   {
+    "no": 3,
+    "title": "কার্প জাতীয় মাছের মিশ্র চাষ",
+    "from": 85,
+    "to": 141
+   },
+   {
+    "no": 4,
+    "title": "মনোসেক্স ট্যালোপিয়ার একক চাষ",
+    "from": 142,
+    "to": 182
+   }
+  ]
+ },
+ "1AjugtP-ryP2EP1dFYvZpxePwoKRx_1g_": {
+  "class": 9,
+  "chapters": [],
+  "pages": 156
+ },
+ "1wBq52vcGNEYirC1UlqyxoMXgJRx9TPoa": {
+  "class": 9,
+  "chapters": [],
+  "pages": 233,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to History",
+    "from": 5,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "World Civilization",
+    "from": 12,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "Janapadas of Ancient Bengal",
+    "from": 40,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "Political History of Ancient Bengal (326 B.C. -1204 A.D.)",
+    "from": 45,
+    "to": 60
+   },
+   {
+    "no": 5,
+    "title": "Social, Economic and Cultural History of Ancient Bengal",
+    "from": 61,
+    "to": 72
+   },
+   {
+    "no": 6,
+    "title": "Political History of Bengal in the Middle Age (1204-1757 A.D.)",
+    "from": 73,
+    "to": 99
+   },
+   {
+    "no": 7,
+    "title": "Social, Economic and Cultural History of the Medieval Bengal",
+    "from": 100,
+    "to": 116
+   },
+   {
+    "no": 8,
+    "title": "The Beginning of British Rule in Bengal",
+    "from": 117,
+    "to": 132
+   },
+   {
+    "no": 9,
+    "title": "Resistance, Renaissance and Reform Movements in Bengal during British Rule",
+    "from": 133,
+    "to": 148
+   },
+   {
+    "no": 10,
+    "title": "Movements for Right to Self-determination in Bengal during British Period",
+    "from": 149,
+    "to": 174
+   },
+   {
+    "no": 11,
+    "title": "The Language Movement and Subsequent Political Events",
+    "from": 175,
+    "to": 186
+   },
+   {
+    "no": 12,
+    "title": "Military Rule and the Movements for Right of Self-determination (1958-1969A.D.)",
+    "from": 187,
+    "to": 201
+   },
+   {
+    "no": 13,
+    "title": "The Liberation War of Bangladesh and Mass Movements",
+    "from": 202,
+    "to": 231
+   }
+  ]
+ },
+ "14sWZ1nksPOXiuinfz5chpM5TGfHbxfjf": {
+  "class": 9,
+  "chapters": [],
+  "pages": 186
+ },
+ "1-wicYlbAL0ftI4D3NK9dhIejjLEhiir8": {
+  "class": 9,
+  "chapters": []
+ },
+ "1F6dVVhNwBnC7KUU90D2PvdjOaCp-SBcP": {
   "class": 9,
   "chapters": []
  }
