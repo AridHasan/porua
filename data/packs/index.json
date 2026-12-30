@@ -974,8 +974,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1hhab35eA0XHy8VqW6PYnJvgETgvZlAAE": {
   "class": 1,
@@ -1190,7 +1193,10 @@
     "from": 62,
     "to": 74
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1_7ZrKovn4gnFnnxt84e6XyzzyDbvOFQY": {
   "class": 2,
@@ -1393,7 +1399,10 @@
     "from": 125,
     "to": 137
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ": {
   "class": 2,
@@ -1512,6 +1521,12 @@
     "from": 80,
     "to": 82
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz": {
@@ -2202,7 +2217,10 @@
     "from": 154,
     "to": 162
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1UUENxZqFaumaueCb6ygHadr5Bv1Noi4w": {
   "class": 3,
@@ -2706,7 +2724,8 @@
   ],
   "tries": {
    "1": 2,
-   "2": 2
+   "2": 2,
+   "3": 1
   },
   "skip": [
    1,
@@ -2752,7 +2771,16 @@
  },
  "1_guOxSH27DQo8TWnoe5d0oeoF69jROfT": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and Creations",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -2785,7 +2813,11 @@
     "from": 65,
     "to": 77
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm": {
   "class": 3,
@@ -6453,7 +6485,10 @@
     "from": 31,
     "to": 34
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0": {
   "class": 3,
@@ -6579,7 +6614,10 @@
     "from": 1,
     "to": 10
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1L_SsS_xzhGjTHedEJyB1oQCWXJrMkwS7": {
   "class": 4,
@@ -7552,8 +7590,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC": {
   "class": 2,
