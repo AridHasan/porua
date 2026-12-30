@@ -14704,7 +14704,46 @@
  },
  "1oHzR0ffOAp1lK5chBNrUQ7UvuSsgwz-S": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 218,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "no": 2,
+    "title": "বাংলা ব্যাকরণ",
+    "from": 8,
+    "to": 9
+   },
+   {
+    "no": 3,
+    "title": "বাংলা ভাষার রীতি ও বিভাজন",
+    "from": 10,
+    "to": 13
+   },
+   {
+    "no": 4,
+    "title": "বাগযন্ত্র",
+    "from": 14,
+    "to": 16
+   },
+   {
+    "no": 5,
+    "title": "ধ্বনি ও বর্ণ",
+    "from": 17,
+    "to": 18
+   }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1yqoG73PYj6F8xlB-WTNfGSUk9Yf1z_tR": {
   "class": 9,
@@ -16572,7 +16611,88 @@
  },
  "1butSoI_Azj9szRutRycXqFBN6T-EfG9L": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 366,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভৌত রাশি এবং তাদের পরিমাপ",
+    "from": 6,
+    "to": 36
+   },
+   {
+    "no": 2,
+    "title": "গতি",
+    "from": 37,
+    "to": 66
+   },
+   {
+    "no": 3,
+    "title": "বল",
+    "from": 67,
+    "to": 102
+   },
+   {
+    "no": 4,
+    "title": "কাজ, ক্ষমতা ও শক্তি",
+    "from": 103,
+    "to": 131
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের অবস্থা ও চাপ",
+    "from": 132,
+    "to": 163
+   },
+   {
+    "no": 6,
+    "title": "বস্তুর ওপর তাপের প্রভাব",
+    "from": 164,
+    "to": 190
+   },
+   {
+    "no": 7,
+    "title": "তরঙ্গ ও শব্দ",
+    "from": 191,
+    "to": 214
+   },
+   {
+    "no": 8,
+    "title": "আলোর প্রতিফলন",
+    "from": 215,
+    "to": 245
+   },
+   {
+    "no": 9,
+    "title": "আলোর প্রতিসরণ",
+    "from": 246,
+    "to": 274
+   },
+   {
+    "no": 10,
+    "title": "স্থির বিদ্যুৎ",
+    "from": 275,
+    "to": 302
+   },
+   {
+    "no": 11,
+    "title": "চল বিদ্যুৎ",
+    "from": 303,
+    "to": 325
+   },
+   {
+    "no": 12,
+    "title": "বিদ্যুতের চৌম্বক ক্রিয়া",
+    "from": 326,
+    "to": 350
+   },
+   {
+    "no": 13,
+    "title": "তেজস্ক্রিয়তা ও ইলেকট্রনিকস",
+    "from": 351,
+    "to": 366
+   }
+  ]
  },
  "1SqhUrd7YayR_MogVej30wRMSxWg7EoOj": {
   "class": 9,
@@ -16619,19 +16739,295 @@
  },
  "11WRMSWpqi4KtgxClDCBXely2XdiAhoju": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 326,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবনপাঠ",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "জীবকোষ ও টিস্যু",
+    "from": 22,
+    "to": 54
+   },
+   {
+    "no": 3,
+    "title": "কোষ বিভাজন",
+    "from": 55,
+    "to": 68
+   },
+   {
+    "no": 4,
+    "title": "জীবনীশক্তি",
+    "from": 69,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "খাদ্য, পুষ্টি এবং পরিপাক",
+    "from": 79,
+    "to": 129
+   },
+   {
+    "no": 6,
+    "title": "জীবে পরিবহন",
+    "from": 130,
+    "to": 164
+   },
+   {
+    "no": 7,
+    "title": "গ্যাসীয় বিনিময়",
+    "from": 165,
+    "to": 182
+   },
+   {
+    "no": 8,
+    "title": "রেচন প্রক্রিয়া",
+    "from": 183,
+    "to": 194
+   },
+   {
+    "no": 9,
+    "title": "দৃঢ়তা প্রদান ও চলন",
+    "from": 195,
+    "to": 208
+   },
+   {
+    "no": 10,
+    "title": "সমন্বয়",
+    "from": 209,
+    "to": 235
+   },
+   {
+    "no": 11,
+    "title": "জীবের প্রজনন",
+    "from": 236,
+    "to": 258
+   },
+   {
+    "no": 12,
+    "title": "জীবের বংশগতি ও জৈব অভিব্যক্তি",
+    "from": 259,
+    "to": 286
+   },
+   {
+    "no": 13,
+    "title": "জীবের পরিবেশ",
+    "from": 287,
+    "to": 309
+   },
+   {
+    "no": 14,
+    "title": "জীবপ্রযুক্তি",
+    "from": 310,
+    "to": 325
+   }
+  ]
  },
  "1z4jj_JyB3rbWyPXfWEsfkozFnlIlVv-I": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 318,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Lessons on Life",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Cells and Tissues of Organisms",
+    "from": 21,
+    "to": 52
+   },
+   {
+    "no": 3,
+    "title": "Cell Division",
+    "from": 53,
+    "to": 65
+   },
+   {
+    "no": 4,
+    "title": "Bioenergetics",
+    "from": 66,
+    "to": 86
+   },
+   {
+    "no": 5,
+    "title": "Food, Nutrition and Digestion",
+    "from": 87,
+    "to": 126
+   },
+   {
+    "no": 6,
+    "title": "Transport in Organisms",
+    "from": 127,
+    "to": 161
+   },
+   {
+    "no": 7,
+    "title": "Exchange of Gases",
+    "from": 162,
+    "to": 179
+   },
+   {
+    "no": 8,
+    "title": "Excretory System",
+    "from": 180,
+    "to": 190
+   },
+   {
+    "no": 9,
+    "title": "Firmness and Locomotion",
+    "from": 191,
+    "to": 203
+   },
+   {
+    "no": 10,
+    "title": "Co-ordination",
+    "from": 204,
+    "to": 230
+   },
+   {
+    "no": 11,
+    "title": "Reproduction in Organism",
+    "from": 231,
+    "to": 253
+   },
+   {
+    "no": 12,
+    "title": "Heredity in Organisms and Biological Evolution",
+    "from": 254,
+    "to": 282
+   },
+   {
+    "no": 13,
+    "title": "Environment of life",
+    "from": 283,
+    "to": 305
+   },
+   {
+    "no": 14,
+    "title": "Biotechnology",
+    "from": 306,
+    "to": 317
+   }
+  ]
  },
  "1UDwHDfqFMToPTrq4GCZ7bc-R1oWFKAna": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 310,
+  "toc": [
+   {
+    "no": 1,
+    "title": "রসায়নের ধারণা",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "পদার্থের অবস্থা",
+    "from": 22,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "পদার্থের গঠন",
+    "from": 40,
+    "to": 63
+   },
+   {
+    "no": 4,
+    "title": "পর্যায় সারণি",
+    "from": 64,
+    "to": 86
+   },
+   {
+    "no": 5,
+    "title": "রাসায়নিক বন্ধন",
+    "from": 87,
+    "to": 113
+   },
+   {
+    "no": 6,
+    "title": "মোলের ধারণা ও রাসায়নিক গণনা",
+    "from": 114,
+    "to": 146
+   },
+   {
+    "no": 7,
+    "title": "রাসায়নিক বিক্রিয়া",
+    "from": 147,
+    "to": 172
+   },
+   {
+    "no": 8,
+    "title": "রসায়ন ও শক্তি",
+    "from": 173,
+    "to": 210
+   },
+   {
+    "no": 9,
+    "title": "এসিড-ক্ষারক সমতা",
+    "from": 211,
+    "to": 237
+   },
+   {
+    "no": 10,
+    "title": "খনিজ সম্পদ: ধাতু-অধাতু",
+    "from": 238,
+    "to": 265
+   },
+   {
+    "no": 11,
+    "title": "খনিজ সম্পদ: জীবাশ্ম",
+    "from": 266,
+    "to": 291
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে রসায়ন",
+    "from": 292,
+    "to": 310
+   }
+  ]
  },
  "1-djDdUlhnsOs6zawaIVgNkEKkfqAOKf5": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 168,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক্স বেসিকস",
+    "from": 6,
+    "to": 49
+   },
+   {
+    "no": 2,
+    "title": "হেলথ, সেফটি অ্যান্ড ইথিকস ফর আইসিটি",
+    "from": 50,
+    "to": 72
+   },
+   {
+    "no": 3,
+    "title": "ডেস্কটপ কম্পিউটার অ্যাসেম্বলিং",
+    "from": 73,
+    "to": 126
+   },
+   {
+    "no": 4,
+    "title": "সফটওয়্যার ইনস্টলেশন",
+    "from": 127,
+    "to": 167
+   }
+  ]
  },
  "18osCGwa0nHp-q3XgkjEFcoBqteORdiXE": {
   "class": 9,
@@ -16642,6 +17038,30 @@
   "chapters": []
  },
  "16Tkk9scLsNr9Pn9jgLwHOYWOF0fnpKBD": {
+  "class": 9,
+  "chapters": []
+ },
+ "1WuXXShFLGmaP7VLrRViwag3_WtzQdj6E": {
+  "class": 9,
+  "chapters": []
+ },
+ "1IBxZA_tZ8Ayhcm0s7IAOXaju0iFt2Xsc": {
+  "class": 9,
+  "chapters": []
+ },
+ "19IEFm5j95N_KRAKDDKSun5REhDKts-HO": {
+  "class": 9,
+  "chapters": []
+ },
+ "1TJiSwtu-Zi4L5tCeSeCcWtq4tBBcgWwr": {
+  "class": 9,
+  "chapters": []
+ },
+ "1s_U-vePyy97q4NLNtPKPTiYSB36xXTp9": {
+  "class": 9,
+  "chapters": []
+ },
+ "1pr8PKw5S_eBcmwzBMmIzmsuqfjTX0iTo": {
   "class": 9,
   "chapters": []
  }
