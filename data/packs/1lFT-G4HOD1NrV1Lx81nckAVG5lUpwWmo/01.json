@@ -1,0 +1,654 @@
+{
+ "book": "1lFT-G4HOD1NrV1Lx81nckAVG5lUpwWmo",
+ "no": 1,
+ "title": "Intellectual Labour, Physical Labour and Self-exploration",
+ "lang": "en",
+ "from": 6,
+ "to": 42,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-30T23:46:13.178Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "Did you know that a simple wheel or a piece of writing changed the entire world?",
+ "goal": "Students will be able to explain the difference between intellectual and physical labour, understand the importance of self-dignity and self-confidence, and recognize the value of creativity in life.",
+ "summary": [
+  {
+   "h": "The Power of Labour",
+   "t": "Humans use both physical and intellectual labour to survive. Physical labour involves using the body, while intellectual labour uses the mind to solve problems.",
+   "p": 6
+  },
+  {
+   "h": "Evolution of Tools",
+   "t": "Early humans used friction to make fire. They invented the wheel and the potter's wheel to make life easier. These inventions combine both types of labour.",
+   "p": 13
+  },
+  {
+   "h": "The Role of Writing",
+   "t": "Writing was invented to save important ideas for the future. It allows us to share knowledge across different times and places.",
+   "p": 18
+  },
+  {
+   "h": "The Rise of Robots",
+   "t": "Robots are machines built to perform difficult or dangerous tasks. Modern robots can even speak, dance, and move their eyes.",
+   "p": 24
+  },
+  {
+   "h": "Self-Dignity and Respect",
+   "t": "People with self-dignity always tell the truth. They respect everyone regardless of their background.",
+   "p": 30
+  },
+  {
+   "h": "Self-Confidence and Creativity",
+   "t": "Self-confidence helps you handle challenges and succeed. Creative people focus on service to humanity and finding joy in their work.",
+   "p": 38
+  }
+ ],
+ "words": [
+  {
+   "w": "Intellectual labour",
+   "m": "Using the mind to research, observe, and invent things."
+  },
+  {
+   "w": "Meritorious enterprise",
+   "m": "An activity that combines physical labour with intellectual research."
+  },
+  {
+   "w": "Self-dignity",
+   "m": "Having self-respect and behaving with integrity and truthfulness."
+  },
+  {
+   "w": "Self-confidence",
+   "m": "The belief in your own abilities and the courage to act."
+  },
+  {
+   "w": "Creativity",
+   "m": "The ability to think in new ways and serve others through innovation."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are the two main types of labour?",
+   "a": "Physical labour and intellectual labour."
+  },
+  {
+   "q": "What did early humans use to create fire?",
+   "a": "Friction from stones."
+  },
+  {
+   "q": "What was the purpose of the invention of the wheel?",
+   "a": "To solve physical problems like carrying heavy loads."
+  },
+  {
+   "q": "Who coined the term 'robot'?",
+   "a": "Karel Capek."
+  },
+  {
+   "q": "What is a characteristic of a person with self-dignity?",
+   "a": "They always tell the truth and respect everyone."
+  },
+  {
+   "q": "What is self-reliance?",
+   "a": "A part of self-confidence achieved through efficiency and ability."
+  },
+  {
+   "q": "What do creative people value most?",
+   "a": "Service to humanity and the pleasure of the work itself."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did early humans first discover that meat could be cooked?",
+   "o": [
+    "By using friction from stones",
+    "By observing animals eating burnt meat from forest fires",
+    "By brainstorming in social groups",
+    "By using the potter's wheel"
+   ],
+   "a": 1,
+   "why": "Early humans observed animals eating burnt meat from forest fires to discover cooking.",
+   "p": 12,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Why is the invention of the wheel considered a 'meritorious enterprise'?",
+   "o": [
+    "Because it was made 5600 years ago",
+    "Because it allowed humans to move to cities",
+    "Because it combines physical labor with intellectual research",
+    "Because it was invented by the Phoenicians"
+   ],
+   "a": 2,
+   "why": "Inventing tools like the wheel is meritorious because it merges physical effort with mental research and observation.",
+   "p": 15,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What was the primary purpose for the invention of writing?",
+   "o": [
+    "To make communication faster",
+    "To preserve important ideas and knowledge for future generations",
+    "To help the Phoenicians trade with others",
+    "To replace the need for physical travel"
+   ],
+   "a": 1,
+   "why": "Writing was invented to save important ideas so they could be shared across different times and places.",
+   "p": 18,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "According to the text, what is a key limitation of a robot?",
+   "o": [
+    "They cannot speak or dance",
+    "They are made of nuts and bolts",
+    "They cannot act independently",
+    "They cannot perform dangerous tasks"
+   ],
+   "a": 2,
+   "why": "The text states that a robot is made of parts like nuts and bolts but cannot act independently.",
+   "p": 24,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "How does self-confidence contribute to success in a professional career?",
+   "o": [
+    "By allowing a person to avoid all risks",
+    "By ensuring they never make a mistake",
+    "By helping them handle multi-dimensional development and changes",
+    "By making them believe everything they hear without questioning"
+   ],
+   "a": 2,
+   "why": "Self-confidence allows a person to acquire desired changes and handle complex development.",
+   "p": 33,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "What is the main focus of a creative person according to the notes?",
+   "o": [
+    "Maximizing financial profit",
+    "Following old methods strictly to avoid risk",
+    "Service to humanity and finding joy in the work itself",
+    "Working alone without any help from others"
+   ],
+   "a": 2,
+   "why": "Creative people prioritize service to humanity and find pleasure in the work they do.",
+   "p": 38,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "If a student studies regularly and prepares for exams with confidence, they are demonstrating:",
+   "o": [
+    "Intellectual labor only",
+    "Self-respect",
+    "Blind faith",
+    "Lack of creativity"
+   ],
+   "a": 1,
+   "why": "A self-respected student is one who studies regularly and prepares for exams with confidence.",
+   "p": 30,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "A person who plans their work with foresight and wisdom to avoid obstacles is showing:",
+   "o": [
+    "Physical labor",
+    "Self-reliance",
+    "Self-confidence",
+    "Self-dignity"
+   ],
+   "a": 2,
+   "why": "Self-confident people use planning, foresight, and wisdom to increase success and avoid obstacles.",
+   "p": 34,
+   "lv": 3,
+   "s": 5
+  },
+  {
+   "q": "Which of these is an example of intellectual labor used to improve a physical product?",
+   "o": [
+    "Carrying heavy stones using tree trunks",
+    "Using the potter's wheel to improve pot design",
+    "Using nuts and bolts to build a robot",
+    "Telling the truth in the workplace"
+   ],
+   "a": 1,
+   "why": "The invention of the potter's wheel is an example of intellectual labor that improved the quality and design of pots.",
+   "p": 16,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "Who coined the term 'robot' in the 1920s?",
+   "o": [
+    "Aristotle",
+    "Leonardo da Vinci",
+    "Henry Ford",
+    "Karel Capek"
+   ],
+   "a": 3,
+   "why": "The term 'robot' was coined by the playwright Karel Capek in the 1920s.",
+   "p": 25,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which professional is mentioned as contributing to society through both physical and intellectual labor?",
+   "o": [
+    "Only physicians",
+    "Blacksmiths, carpenters, and weavers",
+    "Only factory workers",
+    "Only engineers"
+   ],
+   "a": 1,
+   "why": "The text explicitly honors blacksmiths, carpenters, and weavers for their combined labor.",
+   "p": 17,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "If a student scores 25 on the self-esteem evaluation, what does this indicate?",
+   "o": [
+    "They are very good",
+    "They are almost a person of self-esteem",
+    "They have components of self-respect but need work",
+    "They have no self-respect at all"
+   ],
+   "a": 2,
+   "why": "A score between 21 and 30 shows that the person has components of self-respect.",
+   "p": 32,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "What did Aristotle envision in 320 BC regarding machines?",
+   "o": [
+    "A machine that could speak and dance",
+    "A machine to execute tasks to reduce the hardship of slavery",
+    "A machine to make pots more efficiently",
+    "A machine to create fire through friction"
+   ],
+   "a": 1,
+   "why": "Aristotle thought of a machine that could execute tasks on command to alleviate the hardship of slavery.",
+   "p": 24,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which of the following best describes 'self-reliance' in the context of self-confidence?",
+   "o": [
+    "Having blind faith in others",
+    "Achieving efficiency, ability, and recognition",
+    "Avoiding all social interactions",
+    "Working without any plan"
+   ],
+   "a": 1,
+   "why": "Self-reliance is achieved through efficiency, ability, and recognition.",
+   "p": 33,
+   "lv": 2,
+   "s": 5
+  }
+ ],
+ "fill": [
+  {
+   "t": "Humans use both physical and ___ labour.",
+   "o": [
+    "intellectual",
+    "physical",
+    "manual"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The invention of the wheel is a great example of ___ labour.",
+   "o": [
+    "intellectual",
+    "physical",
+    "manual"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Writing was invented to ___ ideas and knowledge.",
+   "o": [
+    "preserve",
+    "hide",
+    "destroy"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "A person with self-dignity always tells the ___ .",
+   "o": [
+    "truth",
+    "lies",
+    "secrets"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Self-confidence involves ___ , which is achieved through efficiency and ability.",
+   "o": [
+    "self-reliance",
+    "fear",
+    "laziness"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "A creative person seeks ___ and finds pleasure in their work.",
+   "o": [
+    "truth",
+    "money",
+    "fame"
+   ],
+   "a": 0,
+   "s": 5
+  }
+ ],
+ "match": [
+  [
+   "Phoenicians",
+   "Oldest known writing practice"
+  ],
+  [
+   "Karel Capek",
+   "Coined the term 'robot'"
+  ],
+  [
+   "Aristotle",
+   "Envisioned machines to end slavery hardship"
+  ],
+  [
+   "Leonardo da Vinci",
+   "Planned inventions limited by technology"
+  ],
+  [
+   "Henry Ford",
+   "Used automatic machines in factories"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Physical Labour",
+   "Intellectual Labour"
+  ],
+  "items": [
+   [
+    "Creating fire through friction",
+    0
+   ],
+   [
+    "Dragging stones with tree trunks",
+    0
+   ],
+   [
+    "Inventing the wheel",
+    1
+   ],
+   [
+    "Designing the potter's wheel",
+    1
+   ],
+   [
+    "Writing to preserve knowledge",
+    1
+   ],
+   [
+    "Planning a robot's movements",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Evolution of Transporting Heavy Loads",
+  "items": [
+   "Carrying loads by hand",
+   "Dragging loads using tree trunks",
+   "Using wheels on carts",
+   "Developing modern tires"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Siam and Rakib are two students in the same class. Siam always completes his assignments on time, speaks the truth even when it is difficult, and respects all his classmates regardless of their family background. Rakib, on the other hand, often copies others' work and ignores the instructions of his teachers.",
+   "parts": [
+    {
+     "q": "What is the term used for the quality Siam is demonstrating?",
+     "m": 1,
+     "a": "Siam is demonstrating self-dignity (or self-respect)."
+    },
+    {
+     "q": "Why is Siam's behavior considered a sign of self-dignity?",
+     "m": 2,
+     "a": "Siam's behavior shows self-dignity because he tells the truth, performs his duties with integrity, and respects everyone regardless of their background, which are key traits of a person with self-esteem."
+    },
+    {
+     "q": "Explain the importance of self-dignity in a student's life based on the text.",
+     "m": 3,
+     "a": "Self-dignity is important because it leads a student to study regularly, prepare for exams with confidence, and act with integrity. It prevents them from destroying others' resources or damaging property and ensures they treat others with respect."
+    },
+    {
+     "q": "How would the outcome of Rakib's student life differ if he developed self-confidence and creativity?",
+     "m": 4,
+     "a": "If Rakib developed self-confidence, he would become self-reliant through efficiency and ability, allowing him to handle challenges and achieve success. If he also became creative, he would focus on service to humanity and find joy in his work rather than just copying others. This would transform him from a student who neglects work to one who is innovative and takes pride in his own achievements."
+    }
+   ]
+  },
+  {
+   "stem": "Mr. Karim is a skilled carpenter. For years, he followed the traditional designs of his teacher. Later, he started observing how people used his furniture and observing nature to create new, more comfortable designs. He now uses his skills to help the community by making affordable furniture for the poor.",
+   "parts": [
+    {
+     "q": "What type of labour did Mr. Karim use when he first started making furniture?",
+     "m": 1,
+     "a": "Mr. Karim primarily used physical labour (and basic intellectual labour) by following traditional designs."
+    },
+    {
+     "q": "How did Mr. Karim's approach change when he started creating new designs?",
+     "m": 2,
+     "a": "His approach changed because he began using intellectual labour—specifically observation and research—to innovate and create designs that were more than just traditional."
+    },
+    {
+     "q": "q: Describe the characteristics of a creative person as seen in Mr. Karim's actions.",
+     "m": 3,
+     "a": "Mr. Karim shows characteristics of a creative person because he is open-minded, seeks truth, and focuses on service to humanity (making affordable furniture for the poor) rather than just earning money."
+    },
+    {
+     "q": "Evaluate the role of both physical and intellectual labour in Mr. Karim's success.",
+     "m": 4,
+     "a": "Mr. Karim's success is a result of the combination of both labours. His physical labour allowed him to actually build the furniture, while his intellectual labour (observation and research) allowed him to improve the quality and design. This combination is called a 'meritorious enterprise,' as it transforms a simple task into an innovative contribution to society."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you show self-dignity at your school or with your friends?",
+  "How can you use your creativity to solve a problem in your village or home?"
+ ],
+ "scenes": [
+  {
+   "title": "The Power of Labour",
+   "at": 0,
+   "parts": [
+    {
+     "n": "caveman_body",
+     "d": "The physical body of the early human.",
+     "s": "capsule",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      1.5,
+      0.5
+     ],
+     "c": "#d2b48c"
+    },
+    {
+     "n": "club",
+     "d": "A tool used for physical labour.",
+     "s": "cylinder",
+     "p": [
+      0.8,
+      0.5,
+      0
+     ],
+     "r": [
+      45,
+      0,
+      0
+     ],
+     "z": [
+      0.2,
+      0.2,
+      1.2
+     ],
+     "c": "#8b4513"
+    },
+    {
+     "n": "thought_bubble",
+     "d": "Represents intellectual labour and ideas.",
+     "s": "sphere",
+     "p": [
+      1,
+      1.5,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#ffffff",
+     "o": 0.5
+    },
+    {
+     "n": "nut",
+     "d": "A small object to be cracked.",
+     "s": "sphere",
+     "p": [
+      0.5,
+      0,
+      0
+     ],
+     "z": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "c": "#deb887"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You are hungry and see a pile of nuts on the ground. How will you get them?",
+   "options": [
+    {
+     "t": "Use your hands to pick them up.",
+     "ok": true,
+     "say": "That is physical labour! You used your body to work."
+    },
+    {
+     "t": "Sit and think about a better way to get them.",
+     "ok": false,
+     "say": "Thinking is intellectual labour. It helps you plan better!"
+    },
+    {
+     "t": "Wait for someone to else to do it.",
+     "ok": false,
+     "say": "That is not labour at all. You need to work to survive!"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.3,
+   "y": 0.57,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 15,
+   "x": 0.3,
+   "y": 0.55,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 17,
+   "x": 0.5,
+   "y": 0.24,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.725,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.49,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 25,
+   "x": 0.23,
+   "y": 0.465,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 30,
+   "x": 0.271,
+   "y": 0.618,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 33,
+   "x": 0.704,
+   "y": 0.553,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 38,
+   "x": 0.5,
+   "y": 0.724,
+   "k": "q",
+   "i": 5
+  }
+ ]
+}

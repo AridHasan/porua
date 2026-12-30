@@ -13478,7 +13478,16 @@
  },
  "13Ms7Jse6GAssepHFewohlp_ioc-UuyjH": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "জীবের বৃদ্ধি ও বংশগতি",
+    "from": 22,
+    "to": 27,
+    "file": "02.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -13567,7 +13576,14 @@
    }
   ],
   "tries": {
-   "1": 1
+   "1": 2
+  },
+  "skip": [
+   1
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1Nr_XVz0fHd9V6AwqStfVwjT6rgMdCNAM": {
@@ -13801,7 +13817,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -13809,7 +13826,16 @@
  },
  "1lFT-G4HOD1NrV1Lx81nckAVG5lUpwWmo": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Intellectual Labour, Physical Labour and Self-exploration",
+    "from": 6,
+    "to": 42,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -13830,7 +13856,11 @@
     "from": 60,
     "to": 89
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1AmutSUAgNPZ4aRu9Z2q7yE-Pbno2o5kC": {
   "class": 8,
@@ -14140,8 +14170,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1Z91GGU1HWtJWbG80JrxbFjjAnrjyzL76": {
   "class": 8,
@@ -14236,7 +14269,16 @@
  },
  "1SF5lGRLXZy8WD4BHA_NAJHeTk0jcO-M9": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় : তাজভিদসহ পঠন ও অর্থসহ মুখস্থকরণ",
+    "from": 16,
+    "to": 29,
+    "file": "02.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 277,
   "toc": [
    {
@@ -14257,7 +14299,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1KxVp12VkGQwbF7yPHOrs9a-6N6n138DG": {
   "class": 8,
@@ -14312,11 +14358,23 @@
     "from": 65,
     "to": 72
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1HlOIb6uXfu4dDpOJoudgpYSi70VswVJW": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Contribution of Fine Arts and Artists on the Emergence of Bangladesh",
+    "from": 13,
+    "to": 23,
+    "file": "02.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -14369,11 +14427,16 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1NpKSru1RixyEa4YlOSuMpXIUGTYveVgw": {
   "class": 8,
@@ -14488,10 +14551,11 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2
   },
   "skip": [
-   1
+   1,
+   2
   ]
  },
  "1oBHy90td3J6cXppn9xEYXZMg8VMfVl0d": {

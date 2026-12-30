@@ -1,10 +1,10 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-30T23:41:31.613Z",
+ "at": "2026-12-30T23:56:40.195Z",
  "running": true,
  "books": 450,
- "done": 16,
- "whole": 6,
+ "done": 20,
+ "whole": 8,
  "waiting": [
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy",
   "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA",
@@ -190,7 +190,6 @@
   "1hE5MPU8Zx2YvdAhBlUpksTekrky6-Gd3",
   "1qBff8MLDQdilreUecN2cElXRoJnlQMW_",
   "1-2RuyQoTUZEwDlllxireViHHPhF8_Z88",
-  "13Ms7Jse6GAssepHFewohlp_ioc-UuyjH",
   "1Nr_XVz0fHd9V6AwqStfVwjT6rgMdCNAM",
   "1OEPyJeg4GybJK7Hhcmmvx7mBoqQHXjca",
   "13P5E08HcNbpALj8-aC-RUCy0d3iwodet",
@@ -216,7 +215,6 @@
   "1ZJsLuA-bBA4dp9vWlfWEbqP8Fsp95nSn",
   "1K67xyp78Gu1aKKTDqAWvghGAGoT6VdyD",
   "1viLt9c64KAp3mC065pLOYCzcYFpF2536",
-  "1lFT-G4HOD1NrV1Lx81nckAVG5lUpwWmo",
   "1AmutSUAgNPZ4aRu9Z2q7yE-Pbno2o5kC",
   "11WRMSWpqi4KtgxClDCBXely2XdiAhoju",
   "1z4jj_JyB3rbWyPXfWEsfkozFnlIlVv-I",
@@ -243,7 +241,6 @@
   "1Zo5hTyVLqctJNKvknOlrlXOXuZSQkcZb",
   "1r0OGrM-rtV8HLRDy-fYBLh5rU9QSPwZd",
   "1Z91GGU1HWtJWbG80JrxbFjjAnrjyzL76",
-  "1SF5lGRLXZy8WD4BHA_NAJHeTk0jcO-M9",
   "1IBxZA_tZ8Ayhcm0s7IAOXaju0iFt2Xsc",
   "19IEFm5j95N_KRAKDDKSun5REhDKts-HO",
   "1TJiSwtu-Zi4L5tCeSeCcWtq4tBBcgWwr",
@@ -255,7 +252,6 @@
   "12R9o9C4PFG3xwJoiC8auzFVk5UnXa5Pa",
   "1CKNr0KWx4jkSNRz5UGVnggGUuZuhJq4z",
   "1KxVp12VkGQwbF7yPHOrs9a-6N6n138DG",
-  "1HlOIb6uXfu4dDpOJoudgpYSi70VswVJW",
   "1NpKSru1RixyEa4YlOSuMpXIUGTYveVgw",
   "1pr8PKw5S_eBcmwzBMmIzmsuqfjTX0iTo",
   "10c4HmrEcHcAebfZRerjAU2NfkJszDlKf",
@@ -269,7 +265,6 @@
   "1lm8gWM5gJyd0N-EIdp09gFZaLYLzA32Q",
   "1G9Rd8sUl_8yonygVz5-kBFTJVkiXR97T",
   "1WB9eMmy0dqoSwFKjKwkB7g0Vg4xKe25S",
-  "1WXvvl1zT1OBYuNX216VMRcZhOe4McifW",
   "1vcbOBJYqqH9RrWM7q1FTSAWkFwhrhSwj",
   "1ACj_VNapZbjfhStSpuYNP60SYld2cZRj",
   "1hssG9n0yKEsG5Y6_dUown2T4E4HUmjkG",
@@ -435,8 +430,8 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 16,
- "problems": 259,
+ "chapters": 20,
+ "problems": 277,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 0,
@@ -447,12 +442,12 @@
    "tokens": 4519
   },
   "gemma-4-31b-it": {
-   "calls": 169,
-   "tokens": 227610
+   "calls": 187,
+   "tokens": 252425
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 776,
-   "tokens": 1025144
+   "calls": 842,
+   "tokens": 1118171
   }
  },
  "log": [
@@ -470,13 +465,13 @@
   },
   {
    "d": "2026-12-31",
-   "books": 16,
-   "of": 444,
-   "chapters": 16
+   "books": 20,
+   "of": 442,
+   "chapters": 20
   }
  ],
  "pace": {
-  "each": 733,
-  "took": 759
+  "each": 632,
+  "took": 721
  }
 }
