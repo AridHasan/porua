@@ -436,7 +436,10 @@
     "from": 80,
     "to": 80
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA": {
   "class": 1,
@@ -767,7 +770,10 @@
     "from": 89,
     "to": 90
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "18jBhx_tCsjE2x2MFOmoJU-xwXGm88bCq": {
   "class": 1,
@@ -994,7 +1000,10 @@
     "from": 4,
     "to": 4
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3": {
   "class": 2,
@@ -1188,6 +1197,12 @@
     "from": 1,
     "to": 3
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1timM9_-X87oqE-C5yCsV5kYf2JKydzEK": {
@@ -1255,11 +1270,23 @@
     "from": 99,
     "to": 106
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 10,
+    "to": 48,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 137,
   "toc": [
    {
@@ -1304,7 +1331,14 @@
     "from": 134,
     "to": 137
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1yofkAU1FjyoYcx2nZGEqhlnH4xbE9YHJ": {
   "class": 2,
@@ -1965,7 +1999,87 @@
  "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC": {
   "class": 3,
   "chapters": [],
-  "pages": 162
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "যোগ",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "বিয়োগ",
+    "from": 37,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "যোগ ও বিয়োগের সম্পর্ক",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "গুণ",
+    "from": 48,
+    "to": 68
+   },
+   {
+    "no": 6,
+    "title": "ভাগ",
+    "from": 69,
+    "to": 83
+   },
+   {
+    "no": 7,
+    "title": "গুণ ও ভাগের সম্পর্ক",
+    "from": 84,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "যোগ, বিয়োগ, গুণ ও ভাগসংক্রান্ত সমস্যা",
+    "from": 90,
+    "to": 96
+   },
+   {
+    "no": 9,
+    "title": "ভগ্নাংশ",
+    "from": 97,
+    "to": 112
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 113,
+    "to": 123
+   },
+   {
+    "no": 11,
+    "title": "পরিমাপ",
+    "from": 124,
+    "to": 138
+   },
+   {
+    "no": 12,
+    "title": "জ্যামিতি",
+    "from": 139,
+    "to": 154
+   },
+   {
+    "no": 13,
+    "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
+    "from": 155,
+    "to": 162
+   }
+  ]
  },
  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
   "class": 3,
@@ -5453,7 +5567,120 @@
  "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5": {
   "class": 1,
   "chapters": [],
-  "pages": 122
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Comparison",
+    "from": 8,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "Counting",
+    "from": 12,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "Numbers (1 to 10)",
+    "from": 16,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "Concept of Addition",
+    "from": 36,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "Concept of Subtraction",
+    "from": 50,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "Numbers (11 to 20)",
+    "from": 61,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "Addition (11 to 20)",
+    "from": 65,
+    "to": 72
+   },
+   {
+    "no": 8,
+    "title": "Subtraction (11 to 20)",
+    "from": 73,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "Numbers (21 to 40)",
+    "from": 76,
+    "to": 80
+   },
+   {
+    "no": 10,
+    "title": "Place Value",
+    "from": 81,
+    "to": 85
+   },
+   {
+    "no": 11,
+    "title": "Let us do",
+    "from": 86,
+    "to": 88
+   },
+   {
+    "no": 12,
+    "title": "Geometry",
+    "from": 89,
+    "to": 92
+   },
+   {
+    "no": 13,
+    "title": "Pattern",
+    "from": 93,
+    "to": 98
+   },
+   {
+    "no": 14,
+    "title": "Numbers (41 to 100)",
+    "from": 99,
+    "to": 103
+   },
+   {
+    "no": 15,
+    "title": "Addition",
+    "from": 104,
+    "to": 107
+   },
+   {
+    "no": 16,
+    "title": "Subtraction",
+    "from": 108,
+    "to": 111
+   },
+   {
+    "no": 17,
+    "title": "Bangladeshi Currency",
+    "from": 112,
+    "to": 115
+   },
+   {
+    "no": 18,
+    "title": "Let us do",
+    "from": 116,
+    "to": 122
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "11ocXh6iuZtju1iD2jaJzJ6kPFLELOeqq": {
   "class": 2,
@@ -6392,5 +6619,106 @@
   "class": 6,
   "chapters": [],
   "pages": 70
+ },
+ "112Zt1Me1BUmvToLaRL-E3JFYiYQnkocJ": {
+  "class": 1,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "اَلَدَّرْسُ الْأَوَّلُ",
+    "from": 13,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "اَلَدَّرْسُ الثَّانِي",
+    "from": 14,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "اَلَدَّرْسُ الثَّالِثُ",
+    "from": 16,
+    "to": 17
+   },
+   {
+    "no": 4,
+    "title": "اَلَدَّرْسُ الرَّابِعُ",
+    "from": 20,
+    "to": 20
+   },
+   {
+    "no": 5,
+    "title": "اَلَدَّرْسُ الْخَامِسُ",
+    "from": 21,
+    "to": 21
+   },
+   {
+    "no": 6,
+    "title": "اَلَدَّرْسُ السَّادِسُ",
+    "from": 22,
+    "to": 22
+   },
+   {
+    "no": 7,
+    "title": "اَلَدَّرْسُ السَّابِعُ",
+    "from": 23,
+    "to": 74
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC": {
+  "class": 2,
+  "chapters": [],
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 10,
+    "to": 48
+   },
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 49,
+    "to": 81
+   },
+   {
+    "no": 3,
+    "title": "গুণ",
+    "from": 82,
+    "to": 110
+   },
+   {
+    "no": 4,
+    "title": "জ্যামিতিক আকৃতি ও প্যাটার্ন",
+    "from": 111,
+    "to": 117
+   },
+   {
+    "no": 5,
+    "title": "পরিমাপ",
+    "from": 118,
+    "to": 129
+   },
+   {
+    "no": 6,
+    "title": "মুদ্রা",
+    "from": 130,
+    "to": 133
+   },
+   {
+    "no": 7,
+    "title": "উপাত্ত",
+    "from": 134,
+    "to": 137
+   }
+  ]
  }
 }
