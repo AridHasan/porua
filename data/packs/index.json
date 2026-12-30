@@ -19529,7 +19529,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -19609,8 +19610,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "16414iujNW-t1KgfPQ-6DP_JD96jmMNFy": {
   "class": 9,
@@ -19795,8 +19799,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1wOP30jDvxRi1OlerfLcOkLLLzfUXsjhl": {
   "class": 9,
@@ -19893,7 +19900,10 @@
     "from": 135,
     "to": 149
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1ggNoHPa4IYdFa1WjaayWk0k6Qe38xoUs": {
   "class": 9,
@@ -20317,8 +20327,86 @@
  },
  "1AjugtP-ryP2EP1dFYvZpxePwoKRx_1g_": {
   "class": 9,
-  "chapters": [],
-  "pages": 156
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সুস্থজীবনের জন্য শারীরিক শিক্ষা",
+    "from": 1,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
+  "pages": 156,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সুস্থজীবনের জন্য শারীরিক শিক্ষা",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "শারীরিক সক্ষমতা",
+    "from": 11,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "মানসিক স্বাস্থ্য ও অবসাদ",
+    "from": 20,
+    "to": 27
+   },
+   {
+    "no": 4,
+    "title": "স্বাস্থ্যবিজ্ঞান ও স্বাস্থ্যসেবা",
+    "from": 28,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "স্বাস্থ্যের জন্য পুষ্টি",
+    "from": 39,
+    "to": 48
+   },
+   {
+    "no": 6,
+    "title": "মাদকাসক্তি ও এইডস",
+    "from": 49,
+    "to": 59
+   },
+   {
+    "no": 7,
+    "title": "বয়ঃসন্ধিকাল ও প্রজনন স্বাস্থ্য",
+    "from": 60,
+    "to": 74
+   },
+   {
+    "no": 8,
+    "title": "দলগত খেলা",
+    "from": 75,
+    "to": 114
+   },
+   {
+    "no": 9,
+    "title": "অ্যাথলেটিক্স ও সাঁতার",
+    "from": 115,
+    "to": 138
+   },
+   {
+    "no": 10,
+    "title": "খেলাধুলার দুর্ঘটনা",
+    "from": 139,
+    "to": 150
+   }
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1wBq52vcGNEYirC1UlqyxoMXgJRx9TPoa": {
   "class": 9,
@@ -20408,13 +20496,319 @@
  "14sWZ1nksPOXiuinfz5chpM5TGfHbxfjf": {
   "class": 9,
   "chapters": [],
-  "pages": 186
+  "pages": 186,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Physical Education for Healthy Life",
+    "from": 1,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "Physical Fitness",
+    "from": 13,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "Mental Health and Fatigue",
+    "from": 25,
+    "to": 33
+   },
+   {
+    "no": 4,
+    "title": "Health Science and Health Service",
+    "from": 34,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "Nutrition for Health",
+    "from": 48,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "Drug Addiction and AIDS",
+    "from": 58,
+    "to": 70
+   },
+   {
+    "no": 7,
+    "title": "Puberty & Reproductive Health",
+    "from": 71,
+    "to": 88
+   },
+   {
+    "no": 8,
+    "title": "Team Game",
+    "from": 89,
+    "to": 136
+   },
+   {
+    "no": 9,
+    "title": "Athletics and Swimming",
+    "from": 137,
+    "to": 163
+   },
+   {
+    "no": 10,
+    "title": "The Accidents during Games",
+    "from": 164,
+    "to": 180
+   }
+  ]
  },
  "1-wicYlbAL0ftI4D3NK9dhIejjLEhiir8": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কর্মক্ষেত্রে পেশাগত নিরাপত্তা ও স্বাস্থ্য",
+    "from": 6,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "কোয়ালিটি এবং খাদ্য নিরাপত্তা প্রোগ্রাম",
+    "from": 26,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "খাদ্য শিল্পে কাজ",
+    "from": 46,
+    "to": 66
+   },
+   {
+    "no": 4,
+    "title": "খাদ্য উপকরণ ও কাঁচামাল",
+    "from": 67,
+    "to": 84
+   },
+   {
+    "no": 5,
+    "title": "খাদ্য উৎপাদন পরিচালনা",
+    "from": 85,
+    "to": 112
+   },
+   {
+    "no": 6,
+    "title": "খাদ্য দূষণ ও পচন নিয়ন্ত্রণ",
+    "from": 113,
+    "to": 132
+   },
+   {
+    "no": 7,
+    "title": "খাদ্য প্যাকেজিং",
+    "from": 133,
+    "to": 149
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1F6dVVhNwBnC7KUU90D2PvdjOaCp-SBcP": {
+  "class": 9,
+  "chapters": []
+ },
+ "1R5FWYOS1NiZcQUmnTkQVpzJ0JjwZ_2hT": {
+  "class": 9,
+  "chapters": [],
+  "pages": 140,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বেকারি পণ্যের খামির তৈরিকরণ",
+    "from": 6,
+    "to": 37
+   },
+   {
+    "no": 2,
+    "title": "ব্রেড তৈরিকরণ",
+    "from": 38,
+    "to": 54
+   },
+   {
+    "no": 3,
+    "title": "বেকারি বিস্কুট তৈরিকরণ",
+    "from": 55,
+    "to": 67
+   },
+   {
+    "no": 4,
+    "title": "কেক তৈরিকরণ",
+    "from": 68,
+    "to": 87
+   },
+   {
+    "no": 5,
+    "title": "কেক ডেকোরেশন",
+    "from": 88,
+    "to": 98
+   },
+   {
+    "no": 6,
+    "title": "পেস্ট্রি ডো তৈরিকরণ",
+    "from": 99,
+    "to": 114
+   },
+   {
+    "no": 7,
+    "title": "পেস্ট্রি ফিল তৈরিকরণ",
+    "from": 115,
+    "to": 123
+   },
+   {
+    "no": 8,
+    "title": "পেস্ট্রি পণ্য তৈরিকরণ",
+    "from": 124,
+    "to": 139
+   }
+  ]
+ },
+ "1qeDKeKmZiOtAoxVkVRqLr2haFYFzQxSW": {
+  "class": 9,
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "যান্ত্রিক কাজে বৈদ্যুতিক সরঞ্জাম",
+    "from": 1,
+    "to": 38
+   },
+   {
+    "no": 2,
+    "title": "কী-কাপলিং অ্যান্ড বিয়ারিং",
+    "from": 39,
+    "to": 66
+   },
+   {
+    "no": 3,
+    "title": "জিগ ও ফিক্সচার সেটিং",
+    "from": 67,
+    "to": 87
+   },
+   {
+    "no": 4,
+    "title": "পাইপ ও পাইপ ফিটিংস",
+    "from": 88,
+    "to": 114
+   },
+   {
+    "no": 5,
+    "title": "কুল্যান্ট ও লুব্রিকেন্ট",
+    "from": 115,
+    "to": 132
+   }
+  ]
+ },
+ "1DUXoGjckESSMz-DDLhMX2H8x8pXv6cfj": {
+  "class": 9,
+  "chapters": [],
+  "pages": 198,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংগীতের নীতি",
+    "from": 7,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "ইতিহাস",
+    "from": 19,
+    "to": 80
+   },
+   {
+    "no": 3,
+    "title": "শাস্ত্রীয়সংগীত",
+    "from": 81,
+    "to": 119
+   },
+   {
+    "no": 4,
+    "title": "বাংলাগান",
+    "from": 120,
+    "to": 198
+   }
+  ]
+ },
+ "1fuR-4vZ0iMpcxtuYgWxnJJnU6ryUB-Rq": {
+  "class": 9,
+  "chapters": []
+ },
+ "1uZlmlEbeNitbTqwBr42Ggjnc8sQwuMo-": {
+  "class": 9,
+  "chapters": [],
+  "pages": 126,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গবাদি পশুর দেহের ভিন্ন অজা পরিচিতি",
+    "from": 1,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "প্রজননক্ষম ষাঁড় ও গাভী নির্বাচন",
+    "from": 31,
+    "to": 57
+   },
+   {
+    "no": 3,
+    "title": "প্রজননক্ষম পীঠা নির্বাচন",
+    "from": 58,
+    "to": 77
+   },
+   {
+    "no": 4,
+    "title": "ষাঁড়ের বীর্য সংগ্রহ ও সংরক্ষণ",
+    "from": 78,
+    "to": 98
+   },
+   {
+    "no": 5,
+    "title": "গাভীর কৃত্রিম প্রজনন",
+    "from": 99,
+    "to": 120
+   }
+  ]
+ },
+ "1JGwFd9HFF4pBH3YzSE3ixKbXgPhl__4o": {
+  "class": 9,
+  "chapters": []
+ },
+ "10926MN4KUqyOspffJ4YChejWxnx8MZhU": {
+  "class": 9,
+  "chapters": []
+ },
+ "1M7leS84Q4_KhwUr9TNjgFoiPe4bXdnp6": {
+  "class": 9,
+  "chapters": []
+ },
+ "1P7L8bAqLYnhHe-UufX1oMUHKtNBgVUxx": {
+  "class": 9,
+  "chapters": []
+ },
+ "1GosCs5IpBTPWrliCGjkxfBa38TqIfgSx": {
+  "class": 9,
+  "chapters": []
+ },
+ "1dBujPH0CnPyZHn-VwQgfRtLK11SpnD_3": {
+  "class": 9,
+  "chapters": []
+ },
+ "1LvTSNYmm-G8sweQ8WyU_KIyKZqEaBxWQ": {
+  "class": 9,
+  "chapters": []
+ },
+ "1EYxwKxxx4v4PVG8rdOHLstwfpMOPMIYZ": {
   "class": 9,
   "chapters": []
  }
