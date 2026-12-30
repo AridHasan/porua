@@ -3501,8 +3501,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ZZW1CKVkRWykvMTDeaVa5BP_PXbbOoHf": {
   "class": 4,
@@ -3929,8 +3932,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1sZupwNI7-P5rWtUlA0CYy28TxmHJXpZ2": {
   "class": 4,
@@ -4106,7 +4112,10 @@
     "from": 78,
     "to": 92
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1rhuwqA0wqOkyyxj6OwV8qlyR6OHg848I": {
   "class": 4,
@@ -4964,7 +4973,10 @@
     "from": 185,
     "to": 190
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh": {
   "class": 5,
@@ -5054,7 +5066,90 @@
  "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG": {
   "class": 5,
   "chapters": [],
-  "pages": 166
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+    "from": 17,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "খাদ্য",
+    "from": 28,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকাল",
+    "from": 37,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের গঠন",
+    "from": 46,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "শক্তির রূপান্তর",
+    "from": 54,
+    "to": 66
+   },
+   {
+    "no": 7,
+    "title": "বলের ধারণা",
+    "from": 67,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "ভূমিলূপ",
+    "from": 78,
+    "to": 90
+   },
+   {
+    "no": 9,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 91,
+    "to": 96
+   },
+   {
+    "no": 10,
+    "title": "পৃথিবীর গতি",
+    "from": 97,
+    "to": 107
+   },
+   {
+    "no": 11,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 108,
+    "to": 123
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে প্রযুক্তি",
+    "from": 124,
+    "to": 134
+   },
+   {
+    "no": 13,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 135,
+    "to": 161
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN": {
   "class": 5,
@@ -5078,7 +5173,105 @@
  "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma": {
   "class": 5,
   "chapters": [],
-  "pages": 166
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Climate Change and Its Socio-economic Impacts",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "We are Human Beings",
+    "from": 14,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "The Ethnic Communities of Bangladesh",
+    "from": 24,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Our Memorable Leaders",
+    "from": 37,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "Our Liberation War",
+    "from": 46,
+    "to": 65
+   },
+   {
+    "no": 6,
+    "title": "Historical Sites and Monuments of Bangladesh",
+    "from": 66,
+    "to": 81
+   },
+   {
+    "no": 7,
+    "title": "Cultural Diversity of South Asia",
+    "from": 82,
+    "to": 91
+   },
+   {
+    "no": 8,
+    "title": "Regional and International Associations",
+    "from": 92,
+    "to": 98
+   },
+   {
+    "no": 9,
+    "title": "My Rights and Duties in the State and the Society",
+    "from": 99,
+    "to": 114
+   },
+   {
+    "no": 10,
+    "title": "Moral and Social Behaviour",
+    "from": 115,
+    "to": 119
+   },
+   {
+    "no": 11,
+    "title": "Communication Map of Bangladesh",
+    "from": 120,
+    "to": 130
+   },
+   {
+    "no": 12,
+    "title": "Forests and Natural Tourism Sites in Bangladesh",
+    "from": 131,
+    "to": 137
+   },
+   {
+    "no": 13,
+    "title": "Natural Resources of Bangladesh",
+    "from": 138,
+    "to": 145
+   },
+   {
+    "no": 14,
+    "title": "Population and Human Resources of Bangladesh",
+    "from": 146,
+    "to": 152
+   },
+   {
+    "no": 15,
+    "title": "Personal Budget and Bank",
+    "from": 153,
+    "to": 158
+   },
+   {
+    "no": 16,
+    "title": "Emergency Situations",
+    "from": 159,
+    "to": 166
+   }
+  ]
  },
  "1X-_EqoLXLB3y4Dn28Qjmq_lJ4ekNV9Cz": {
   "class": 5,
@@ -6288,8 +6481,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1hEwEXqeE9omSCGc_uQqkKqcOKcKav5-L": {
   "class": 4,
