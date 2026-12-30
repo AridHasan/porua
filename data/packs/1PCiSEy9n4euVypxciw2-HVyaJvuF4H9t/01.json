@@ -1,0 +1,705 @@
+{
+ "book": "1PCiSEy9n4euVypxciw2-HVyaJvuF4H9t",
+ "no": 1,
+ "title": "Physical Quantities and Their Measurements",
+ "lang": "en",
+ "from": 6,
+ "to": 35,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-30",
+ "at": "2026-12-30T18:17:52.255Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "Can you measure the exact weight of a single atom or the distance to a far-off star?",
+ "goal": "Students will understand physical quantities, SI units, and how to measure things accurately.",
+ "summary": [
+  {
+   "h": "What is Physics?",
+   "t": "Physics is the study of the natural world. We use logic, experiments, and observations to learn.",
+   "p": 6
+  },
+  {
+   "h": "Physical Quantities",
+   "t": "Anything that can be measured is a physical quantity. Some are fundamental, like mass and time. Others are derived from them.",
+   "p": 18
+  },
+  {
+   "h": "SI Units and Constants",
+   "t": "We use SI units to communicate measurements globally. These units are now defined using physical constants like the speed of light.",
+   "p": 19
+  },
+  {
+   "h": "Prefixes and Dimensions",
+   "t": "Prefixes help us write very large or small numbers easily. Dimensions show the power of fundamental quantities in a derived quantity.",
+   "p": 22
+  },
+  {
+   "h": "Measuring Tools",
+   "t": "We use tools like meter scales and vernier calipers for different lengths. Every measurement has a small error because of instrument limits.",
+   "p": 24
+  }
+ ],
+ "words": [
+  {
+   "w": "Physical quantity",
+   "m": "Anything that can be measured."
+  },
+  {
+   "w": "Fundamental quantities",
+   "m": "The seven basic quantities like length, mass, and time."
+  },
+  {
+   "w": "Derived quantities",
+   "m": "Quantities expressed using fundamental ones."
+  },
+  {
+   "w": "SI units",
+   "m": "Internationally recognized units for measurements."
+  },
+  {
+   "w": "Prefixes",
+   "m": "Symbols like kilo or milli used to express large or small numbers."
+  },
+  {
+   "w": "Dimensions",
+   "m": "The power of fundamental quantities in a derived quantity."
+  },
+  {
+   "w": "Vernier calipers",
+   "m": "A tool used for measuring very small lengths."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a physical quantity?",
+   "a": "Anything that can be measured."
+  },
+  {
+   "q": "How many fundamental quantities are there?",
+   "a": "Seven."
+  },
+  {
+   "q": "What is the unit of mass in SI?",
+   "a": "Kilogram."
+  },
+  {
+   "q": "What is the unit of temperature in SI?",
+   "a": "Kelvin."
+  },
+  {
+   "q": "What is the dimension of force?",
+   "a": "[MLT^-2]."
+  },
+  {
+   "q": "What is the unit of luminous intensity?",
+   "a": "Candela."
+  },
+  {
+   "q": "What is the purpose of a vernier scale?",
+   "a": "To measure very small lengths more accurately than a meter scale."
+  },
+  {
+   "q": "What does 'error in measurement' mean?",
+   "a": "The inherent limit of an instrument's accuracy."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the study of the natural world using logic, experiments, and observations called?",
+   "o": [
+    "Chemistry",
+    "Physics",
+    "Biology",
+    "Mathematics"
+   ],
+   "a": 1,
+   "why": "Physics is defined as the gradual development of knowledge about the natural world through logic, laboratory experiments, and nature observations.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Who proved that light is a wave in 1801?",
+   "o": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Thomas Young",
+    "Max Planck"
+   ],
+   "a": 2,
+   "why": "Young proved light is a wave in 1801.",
+   "p": 12,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is the name of the particle proposed to explain the mass of other particles?",
+   "o": [
+    "Electron",
+    "Quark",
+    "Higgs Boson",
+    "Neutron"
+   ],
+   "a": 2,
+   "why": "The Higgs Boson was proposed to explain mass and identified in 2013.",
+   "p": 14,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which instrument did Jagadish Chandra Bose invent to record plant growth?",
+   "o": [
+    "Vernier Caliper",
+    "Cresco graph",
+    "Particle Accelerator",
+    "Electrometer"
+   ],
+   "a": 1,
+   "why": "Jagadish Chandra Bose invented the Cresco graph to record plant growth.",
+   "p": 15,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of the following is a fundamental physical quantity?",
+   "o": [
+    "Velocity",
+    "Force",
+    "Mass",
+    "Acceleration"
+   ],
+   "a": 2,
+   "why": "Mass is one of the seven fundamental quantities listed on page 13.",
+   "p": 18,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What is a derived quantity?",
+   "o": [
+    "A quantity that cannot be measured",
+    "A quantity expressed using fundamental quantities",
+    "A quantity that is always a constant",
+    "A quantity that has no unit"
+   ],
+   "a": 1,
+   "why": "Derived quantities are those expressed using the seven fundamental ones.",
+   "p": 18,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Which constant is used to define the SI unit of the kilogram?",
+   "o": [
+    "Speed of light",
+    "Boltzmann constant",
+    "Planck's constant",
+    "Avogadro's number"
+   ],
+   "a": 2,
+   "why": "The kilogram is now defined using Planck's constant (h).",
+   "p": 20,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "If a length is written as 4.0 ± 0.5 cm, what is the range of the actual value?",
+   "o": [
+    "4.0 cm to 4.5 cm",
+    "3.5 cm to 4.5 cm",
+    "3.5 cm to 4.0 cm",
+    "0.5 cm to 4.5 cm"
+   ],
+   "a": 1,
+   "why": "The notation ± 0.5 means the value can be 0.5 less or 0.5 more than 4.0.",
+   "p": 30,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "What is the dimension of force?",
+   "o": [
+    "LT^-1",
+    "LT^-2",
+    "MLT^-2",
+    "MLT^-1"
+   ],
+   "a": 2,
+   "why": "Force is expressed as [MLT^-2] in the notes.",
+   "p": 22,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "If a main scale is divided into 10 divisions and the vernier scale has 9 divisions, what is the value of one vernier division?",
+   "o": [
+    "1/10 mm",
+    "9/10 mm",
+    "1 mm",
+    "10/9 mm"
+   ],
+   "a": 1,
+   "why": "Each vernier division equals 9/10 mm, and the next marks are separated by 1/10 mm increments.",
+   "p": 24,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "Which prefix represents 10^-3?",
+   "o": [
+    "Kilo",
+    "Mega",
+    "Micro",
+    "Milli"
+   ],
+   "a": 3,
+   "why": "The prefix milli represents 10^-3.",
+   "p": 21,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What does Einstein's equation E = mc^2 imply?",
+   "o": [
+    "Energy and mass are unrelated",
+    "Mass can be converted into energy",
+    "Light velocity changes with mass",
+    "Energy cannot be created"
+   ],
+   "a": 1,
+   "why": "Einstein's equation E = mc^2 shows that mass can convert to energy.",
+   "p": 13,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Which of these is a rule for writing unit symbols?",
+   "o": [
+    "Do not leave a space between number and unit",
+    "Use italic font for unit symbols",
+    "Use capital letters for units named after scientists",
+    "Attach prefixes with a space"
+   ],
+   "a": 2,
+   "why": "Capital letters are used for units named after scientists, such as N for Newton.",
+   "p": 23,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Who showed that the universe is expanding in 1924?",
+   "o": [
+    "Einstein",
+    "Hubble",
+    "Dirac",
+    "Bohr"
+   ],
+   "a": 1,
+   "why": "In 1924, Hubble showed the universe is expanding.",
+   "p": 14,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is the dimension of velocity?",
+   "o": [
+    "LT^-1",
+    "LT^-2",
+    "MLT^-1",
+    "MLT^-2"
+   ],
+   "a": 0,
+   "why": "Velocity has dimensions [LT^-1].",
+   "p": 22,
+   "lv": 2,
+   "s": 3
+  }
+ ],
+ "fill": [
+  {
+   "t": "Anything that can be measured is a ___ quantity.",
+   "o": [
+    "physical",
+    "time",
+    "mass"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "The seven basic quantities are called ___ quantities.",
+   "o": [
+    "fundamental",
+    "derived",
+    "complex"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "SI units are ___ recognized units.",
+   "o": [
+    "internationally",
+    "locally",
+    "secretly"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Prefixes like kilo help express ___ numbers.",
+   "o": [
+    "large",
+    "small",
+    "zero"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Every measurement has an inherent ___ due to instrument limits.",
+   "o": [
+    "error",
+    "truth",
+    "perfection"
+   ],
+   "a": 0,
+   "s": 4
+  }
+ ],
+ "match": [
+  [
+   "Candela",
+   "Luminous Intensity"
+  ],
+  [
+   "Kelvin",
+   "Temperature"
+  ],
+  [
+   "Ampere",
+   "Electric Current"
+  ],
+  [
+   "Mole",
+   "Amount of Substance"
+  ],
+  [
+   "Kilogram",
+   "Mass"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Fundamental Quantity",
+   "Derived Quantity"
+  ],
+  "items": [
+   [
+    "Length",
+    0
+   ],
+   [
+    "Time",
+    0
+   ],
+   [
+    "Velocity",
+    1
+   ],
+   [
+    "Acceleration",
+    1
+   ],
+   [
+    "Force",
+    1
+   ],
+   [
+    "tTemperature",
+    0
+   ]
+  ]
+ },
+ "order": {
+  "title": "Timeline of Scientific Discoveries",
+  "items": [
+   "Coulomb's law of force (1778)",
+   "Volta's electric battery (1800)",
+   "Young's proof of light as a wave (1801)",
+   "Dalton's atomic theory (1803)",
+   "Oersted's electricity and magnets (1820)"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is using a meter scale to measure the length of his notebook. He notices that the scale is marked in millimeters. He also reads about how scientists use different units to ensure measurements are the same everywhere in the world.",
+   "parts": [
+    {
+     "q": "What is a physical quantity?",
+     "m": 1,
+     "a": "A physical quantity is anything that can be measured."
+    },
+    {
+     "q": "Why are SI units used globally?",
+     "m": 2,
+     "a": "SI units are internationally recognized units used to communicate measurements globally, ensuring consistency and accuracy in scientific communication across different countries."
+    },
+    {
+     "q": "Explain the difference between fundamental and derived quantities with examples from the text.",
+     "m": 3,
+     "a": "Fundamental quantities are basic quantities that cannot be derived from others, such as mass (kg) and time (s). Derived quantities are those that are expressed using fundamental quantities, such as velocity [LT^-1] and force [MLT^-2]."
+    },
+    {
+     "q": "If Rahim measures an object and writes the result as 7 ± 0.5 mm, explain what this means and why such errors occur in measurement.",
+     "m": 4,
+     "a": "The measurement 7 ± 0.5 mm means the actual length of the object is between 6.5 mm and 7.5 mm. Errors in measurement occur because instruments have inherent limits; accuracy depends on how finely a scale is graduated, meaning no instrument can provide a perfectly exact value."
+    }
+   ]
+  },
+  {
+   "stem": "Sumi is reading a biography of Jagadish Chandra Bose and a chapter on modern physics. She learns about how the nature of light and the structure of the atom have evolved over time through the work of many scientists.",
+   "parts": [
+    {
+     "q": "Who discovered the electron?",
+     "m": 1,
+     "a": "Thomson discovered the electron."
+    },
+    {
+     "q": "What is the Higgs Boson?",
+     "m": 2,
+     "a": "The Higgs Boson is a particle proposed to explain why other particles have mass, and it was identified in 2013."
+    },
+    {
+     "q": "Describe the contributions of Jagadish Chandra Bose to the field of radio and plants.",
+     "m": 3,
+     "a": "Jagadish Chandra Bose sent the first wireless radio signal in 1895 and used semiconductor junctions to detect radio signals. In plant physiology, he invented the Cresco graph to record plant growth and proved that plant responses to stimuli are electrical."
+    },
+    {
+     "q": "Discuss how the understanding of the atom has changed from Dalton to the modern Standard Model.",
+     "m": 4,
+     "a": "Dalton introduced the basic atomic theory in 1803. Later, Thomson discovered the electron and Rutherford showed that atoms have a nucleus. Modern physics reveals that atoms consist of a nucleus with protons and neutrons surrounded by electrons, and further, protons and neutrons are made of quarks. The Standard Model now explains these particle structures, although it cannot explain particle mass."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your classroom. Can you find three things that you can measure? What quantities would you use?",
+  "If you wanted to measure the thickness of a single hair in your village, what tool would you use?"
+ ],
+ "scenes": [
+  {
+   "title": "Vernier Caliper Model",
+   "at": 4,
+   "parts": [
+    {
+     "n": "Main Scale",
+     "d": "The fixed scale that provides the primary measurement in centimeters.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      4,
+      0.2,
+      0.1
+     ],
+     "c": "#C0C0C0"
+    },
+    {
+     "n": "Vernier Scale",
+     "d": "The sliding scale used to find the precise decimal fraction of a unit.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0.05
+     ],
+     "z": [
+      1,
+      0.3,
+      0.1
+     ],
+     "c": "#A9A9A9"
+    },
+    {
+     "n": "Fixed Jaw",
+     "d": "The stationary part of the caliper that holds one side of the object.",
+     "s": "box",
+     "p": [
+      -2,
+      -0.3,
+      0
+     ],
+     "z": [
+      0.2,
+      0.6,
+      0.1
+     ],
+     "c": "#C0C0C0"
+    },
+    {
+     "n": "Sliding Jaw",
+     "d": "The part that moves to grip the object and determine its width.",
+     "s": "box",
+     "p": [
+      1,
+      -0.3,
+      0
+     ],
+     "z": [
+      0.2,
+      0.6,
+      0.1
+     ],
+     "c": "#A9A9A9"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 1,
+   "title": "What is a Physical Quantity?",
+   "text": "You are helping your friend organize a science project. They ask you to list things that can be measured. Which of these is a physical quantity?",
+   "options": [
+    {
+     "t": "The smell of a flower",
+     "ok": false,
+     "say": "Smell cannot be measured with a number and a unit. It is a sensation."
+    },
+    {
+     "t": "The mass of a stone",
+     "ok": true,
+     "say": "Correct! Mass can be measured using a balance and expressed in kilograms."
+    },
+    {
+     "t": "The feeling of happiness",
+     "ok": false,
+     "say": "Happiness is an emotion and cannot be measured with a physical tool."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 2,
+   "title": "Tap everything that is an SI Base Unit",
+   "text": "The International System of Units (SI) uses base units for fundamental quantities. Which of these are they?",
+   "options": [
+    {
+     "t": "Meter (m)",
+     "ok": true,
+     "say": "Yes, the meter is the SI unit for length."
+    },
+    {
+     "t": "Kilogram (kg)",
+     "ok": true,
+     "say": "Yes, the kilogram is the SI unit for mass."
+    },
+    {
+     "t": "Liter (L)",
+     "ok": false,
+     "say": "The liter is used for volume, but it is not a base SI unit."
+    },
+    {
+     "t": "Second (s)",
+     "ok": true,
+     "say": "Yes, the second is the SI unit for time."
+    },
+    {
+     "t": "Celsius (°C)",
+     "ok": false,
+     "say": "The SI base unit for temperature is actually the Kelvin (K)."
+    },
+    {
+     "t": "Ampere (A)",
+     "ok": true,
+     "say": "Yes, the ampere is the SI unit for electric current."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.465,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.184,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.285,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 15,
+   "x": 0.73,
+   "y": 0.403,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.515,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 20,
+   "x": 0.5,
+   "y": 0.16,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 22,
+   "x": 0.5,
+   "y": 0.28,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 22,
+   "x": 0.5,
+   "y": 0.73,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.15,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 30,
+   "x": 0.7,
+   "y": 0.8,
+   "k": "q",
+   "i": 7
+  }
+ ]
+}

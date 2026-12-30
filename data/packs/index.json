@@ -16408,7 +16408,16 @@
  },
  "1PCiSEy9n4euVypxciw2-HVyaJvuF4H9t": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Physical Quantities and Their Measurements",
+    "from": 6,
+    "to": 35,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 366,
   "toc": [
    {
@@ -16489,7 +16498,14 @@
     "from": 352,
     "to": 366
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1GFQOYx4uOVWDCmT0wUct-b9wIWnHOQOA": {
   "class": 9,
@@ -17422,8 +17438,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1WuXXShFLGmaP7VLrRViwag3_WtzQdj6E": {
   "class": 9,
