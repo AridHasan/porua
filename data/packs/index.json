@@ -13743,6 +13743,12 @@
     "from": 16,
     "to": 29
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1KxVp12VkGQwbF7yPHOrs9a-6N6n138DG": {
@@ -13967,8 +13973,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1oBHy90td3J6cXppn9xEYXZMg8VMfVl0d": {
   "class": 8,
@@ -14176,7 +14185,10 @@
     "from": 100,
     "to": 113
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1p824NCb1Q4POixJzhrx0Xf1tVWM_FL0E": {
   "class": 8,
@@ -14243,7 +14255,10 @@
     "from": 94,
     "to": 107
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1_dHx8m40WRerQwE_jEFWVVdv0F6aCE48": {
   "class": 8,
@@ -14389,11 +14404,35 @@
     "from": 126,
     "to": 132
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1BlvWXeC5y3hP3HJKGgk1OToZyHsZ2Cjj": {
   "class": 8,
-  "chapters": []
+  "chapters": [],
+  "pages": 149,
+  "toc": [
+   {
+    "no": 1,
+    "title": "بِرُّ الْوَالِدَيْنِ",
+    "from": 11,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "حَقُّ الْمُسْلِمِ",
+    "from": 17,
+    "to": 21
+   },
+   {
+    "no": 3,
+    "title": "فِي حَدِيقَةِ الْحَيَوَانَاتِ",
+    "from": 22,
+    "to": 149
+   }
+  ]
  },
  "1W8w5VDRyBW-jjEAUvftRPQ3UrxoXmzUt": {
   "class": 8,
@@ -14434,7 +14473,22 @@
  },
  "12bk5JXQjh_PR70tYmjn9ANlQVJSkcThK": {
   "class": 8,
-  "chapters": []
+  "chapters": [],
+  "pages": 157,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মহাবগগ",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "জাতক",
+    "from": 14,
+    "to": 17
+   }
+  ]
  },
  "1mIWFC38ESkruWIozwTKp4muHM5BU0o2k": {
   "class": 9,
@@ -14478,5 +14532,526 @@
     "to": 138
    }
   ]
+ },
+ "1_ASqZJZq6TXOEVYd1qATbZcH25S2AtfT": {
+  "class": 8,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংগীতের নীতি",
+    "from": 10,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "ইতিহাস",
+    "from": 18,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "শাস্ত্ৰীয়সংগীত",
+    "from": 35,
+    "to": 54
+   },
+   {
+    "no": 4,
+    "title": "বাংলাগান",
+    "from": 55,
+    "to": 100
+   }
+  ]
+ },
+ "1yjdxHcyFeQLBKLD8tykuqGABh_CaCXIn": {
+  "class": 9,
+  "chapters": [],
+  "pages": 262,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রত্যুপকার",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "ফুলের বিবাহ",
+    "from": 11,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "সুভা",
+    "from": 16,
+    "to": 23
+   }
+  ]
+ },
+ "1Ki0Oegy6qb7S2JKbKnFfUT3lS_StpPVk": {
+  "class": 9,
+  "chapters": [],
+  "pages": 144,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ফল ও সবজির পরিচিতি",
+    "from": 6,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "ফল ও সবজি সংগ্রহকরণ ও অপচয়",
+    "from": 29,
+    "to": 52
+   },
+   {
+    "no": 3,
+    "title": "ফল ও সবজি মোড়কীকরণ",
+    "from": 53,
+    "to": 86
+   },
+   {
+    "no": 4,
+    "title": "ফল ও সবজির শ্রেণিবিভাগ ও মান নিয়ন্ত্রণ",
+    "from": 87,
+    "to": 122
+   },
+   {
+    "no": 5,
+    "title": "নিরাপদ খাদ্য, খাদ্য দূষণ ও পচন নিয়ন্ত্রণ",
+    "from": 123,
+    "to": 143
+   }
+  ]
+ },
+ "195L44HYMRbQAHT-ThH2ENCnlLWjRP-OS": {
+  "class": 9,
+  "chapters": [],
+  "pages": 261,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রত্যুপকার",
+    "from": 10,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "ফুলের বিবাহ",
+    "from": 15,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "সুভা",
+    "from": 20,
+    "to": 22
+   }
+  ]
+ },
+ "1NqVcm3tt4olBGRPqi_tVksF__yknMNL8": {
+  "class": 9,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "১৯৭১",
+    "from": 16,
+    "to": 66
+   },
+   {
+    "no": 2,
+    "title": "বহিপীর",
+    "from": 73,
+    "to": 102
+   }
+  ]
+ },
+ "1dwxaTMC6YDvszR-mSZUWMSIiNHBITSFJ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বিল্ডিং মেইনটেন্যান্স কাজে নিরাপত্তা অনুশীলন",
+    "from": 6,
+    "to": 39
+   },
+   {
+    "no": 2,
+    "title": "মর্টার তৈরিকরণ",
+    "from": 40,
+    "to": 72
+   },
+   {
+    "no": 3,
+    "title": "ইটের গাঁথুনি তৈরিকরণ",
+    "from": 73,
+    "to": 108
+   },
+   {
+    "no": 4,
+    "title": "ব্লকের গাঁথুনি তৈরিকরণ",
+    "from": 109,
+    "to": 141
+   }
+  ]
+ },
+ "1oHzR0ffOAp1lK5chBNrUQ7UvuSsgwz-S": {
+  "class": 9,
+  "chapters": []
+ },
+ "1yqoG73PYj6F8xlB-WTNfGSUk9Yf1z_tR": {
+  "class": 9,
+  "chapters": [],
+  "pages": 218,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "no": 2,
+    "title": "বাংলা ব্যাকরণ",
+    "from": 8,
+    "to": 9
+   },
+   {
+    "no": 3,
+    "title": "বাংলা ভাষার রীতি ও বিভাজন",
+    "from": 10,
+    "to": 13
+   },
+   {
+    "no": 4,
+    "title": "বাগ্যন্ত্র",
+    "from": 14,
+    "to": 16
+   },
+   {
+    "no": 5,
+    "title": "ধ্বনি ও বর্ণ",
+    "from": 17,
+    "to": 18
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1vMY2vf-EomoFQsozJtWg5hRUTCuPOrCx": {
+  "class": 9,
+  "chapters": [],
+  "pages": 154,
+  "toc": [
+   {
+    "no": 1,
+    "title": "নতুন বা পুরাতন সারফেসে চুনকামকরণ",
+    "from": 6,
+    "to": 32
+   },
+   {
+    "no": 2,
+    "title": "নতুন বা পুরাতন সারফেসে ডিস্টেম্পারকরণ",
+    "from": 33,
+    "to": 55
+   },
+   {
+    "no": 3,
+    "title": "বিভিন্ন মাপে টাইলস কাটিংকরণ",
+    "from": 56,
+    "to": 85
+   },
+   {
+    "no": 4,
+    "title": "ফ্লোর বা মেঝেতে টাইলস স্থাপনকরণ",
+    "from": 86,
+    "to": 120
+   },
+   {
+    "no": 5,
+    "title": "ফ্লোর বা মেঝেতে মার্বেল স্থাপনকরণ",
+    "from": 121,
+    "to": 154
+   }
+  ]
+ },
+ "1i-1A6trC16MyWRhMuX45RBETLatYGp56": {
+  "class": 9,
+  "chapters": [],
+  "pages": 214,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Sense of Self",
+    "from": 7,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Climate Change",
+    "from": 19,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "Pastimes",
+    "from": 29,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "Events and Festivals",
+    "from": 44,
+    "to": 55
+   },
+   {
+    "no": 5,
+    "title": "Problems Around Us",
+    "from": 56,
+    "to": 69
+   },
+   {
+    "no": 6,
+    "title": "Our Neighbours",
+    "from": 70,
+    "to": 89
+   },
+   {
+    "no": 7,
+    "title": "People Who Stand Out",
+    "from": 90,
+    "to": 107
+   },
+   {
+    "no": 8,
+    "title": "World Heritage",
+    "from": 108,
+    "to": 118
+   },
+   {
+    "no": 9,
+    "title": "Unconventional Jobs",
+    "from": 119,
+    "to": 127
+   },
+   {
+    "no": 10,
+    "title": "Dreams",
+    "from": 128,
+    "to": 137
+   },
+   {
+    "no": 11,
+    "title": "Reading from English Literature",
+    "from": 138,
+    "to": 156
+   },
+   {
+    "no": 12,
+    "title": "Roots",
+    "from": 157,
+    "to": 169
+   },
+   {
+    "no": 13,
+    "title": "Loneliness",
+    "from": 170,
+    "to": 180
+   },
+   {
+    "no": 14,
+    "title": "Renewable Energy",
+    "from": 181,
+    "to": 190
+   },
+   {
+    "no": 15,
+    "title": "Media and Modes of E-communication",
+    "from": 191,
+    "to": 201
+   },
+   {
+    "no": 16,
+    "title": "Graffiti",
+    "from": 202,
+    "to": 206
+   }
+  ]
+ },
+ "119HUFSrDZ9GrG_cLGAgVVzM4XMPkA_1g": {
+  "class": 9,
+  "chapters": [],
+  "pages": 214,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Sense of Self",
+    "from": 7,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "Climate Change",
+    "from": 14,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "Pastimes",
+    "from": 29,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "Events and Festivals",
+    "from": 44,
+    "to": 55
+   },
+   {
+    "no": 5,
+    "title": "Problems Around Us",
+    "from": 56,
+    "to": 69
+   },
+   {
+    "no": 6,
+    "title": "Our Neighbours",
+    "from": 70,
+    "to": 89
+   },
+   {
+    "no": 7,
+    "title": "People Who Stand Out",
+    "from": 90,
+    "to": 107
+   },
+   {
+    "no": 8,
+    "title": "World Heritage",
+    "from": 108,
+    "to": 118
+   },
+   {
+    "no": 9,
+    "title": "Unconventional Jobs",
+    "from": 119,
+    "to": 127
+   },
+   {
+    "no": 10,
+    "title": "Dreams",
+    "from": 128,
+    "to": 137
+   },
+   {
+    "no": 11,
+    "title": "Reading from English Literature",
+    "from": 138,
+    "to": 156
+   },
+   {
+    "no": 12,
+    "title": "Roots",
+    "from": 157,
+    "to": 169
+   },
+   {
+    "no": 13,
+    "title": "Loneliness",
+    "from": 170,
+    "to": 180
+   },
+   {
+    "no": 14,
+    "title": "Renewable Energy",
+    "from": 181,
+    "to": 190
+   },
+   {
+    "no": 15,
+    "title": "Media and Modes of E-communication",
+    "from": 191,
+    "to": 201
+   },
+   {
+    "no": 16,
+    "title": "Graffiti",
+    "from": 202,
+    "to": 206
+   }
+  ]
+ },
+ "197xJmkFGCh9OE4B6IF0HzqMWIfwUeCZ6": {
+  "class": 9,
+  "chapters": [],
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জেনারেল ইলেকট্রনিক্স বিষয়ক স্বাস্থ্য ও নিরাপত্তা",
+    "from": 6,
+    "to": 36
+   },
+   {
+    "no": 2,
+    "title": "ইলেকট্রনিক কাজে ব্যবহৃত হ্যান্ড টুলস, পরিমাপ যন্ত্র এবং কম্পোনেন্টসমূহের ব্যবহার ও টেস্টিং",
+    "from": 37,
+    "to": 105
+   },
+   {
+    "no": 3,
+    "title": "লো ভোল্টেজ ডিসি পাওয়ার সাপ্লাই তৈরি ও মেরামত",
+    "from": 106,
+    "to": 143
+   },
+   {
+    "no": 4,
+    "title": "ইলেকট্রনিক হোম অ্যাপ্লায়েন্স মেরামত ও রক্ষণাবেক্ষণ",
+    "from": 144,
+    "to": 173
+   }
+  ]
+ },
+ "1IhHnxcgBeFF1wxkaLy3nra2nWK333lO_": {
+  "class": 9,
+  "chapters": []
+ },
+ "1bcIWidHEPsNpwx4Q9EXHdCbFA6HBQWbr": {
+  "class": 9,
+  "chapters": []
+ },
+ "1co10gjXyx81bj3kgwP3NxRBsgtgm2M8P": {
+  "class": 9,
+  "chapters": []
+ },
+ "1rufpJclPRaSOS36jD0Cd3UTEdbSfhDZJ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ইন্টারনেট এবং কেবল টিভি বেসিকস",
+    "from": 6,
+    "to": 59
+   },
+   {
+    "no": 2,
+    "title": "ইন্টারনেট পরিষেবাসমূহ এবং কেবল টিভি নেটওয়ার্কিং",
+    "from": 60,
+    "to": 113
+   }
+  ]
+ },
+ "1-Dj-9Y1Q79AWN7fViMR8fj4jvzDVNYYl": {
+  "class": 9,
+  "chapters": []
  }
 }
