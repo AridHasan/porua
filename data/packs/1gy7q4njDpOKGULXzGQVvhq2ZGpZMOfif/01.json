@@ -1,0 +1,706 @@
+{
+ "book": "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif",
+ "no": 1,
+ "title": "Greetings, Farewells, Introductions and Numbers",
+ "lang": "en",
+ "from": 6,
+ "to": 25,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-30",
+ "at": "2026-12-30T14:41:24.567Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "How do you say hello to a new friend?",
+ "goal": "The student will be able to greet others, introduce themselves and their friends, and use numbers from 1 to 30.",
+ "summary": [
+  {
+   "h": "Saying Hello",
+   "t": "You can greet people in the morning. You can ask how they are. You can say you are good.",
+   "p": 7
+  },
+  {
+   "h": "Talking About You",
+   "t": "You can tell people your name. You can say your favorite game or color. You can share your favorite subject.",
+   "p": 9
+  },
+  {
+   "h": "Meeting New People",
+   "t": "You can introduce yourself to others. You can also introduce a friend to someone else. Use polite phrases like Nice to meet you.",
+   "p": 13
+  },
+  {
+   "h": "Saying Goodbye",
+   "t": "You can say goodbye to your teacher. You can say Good night to your family. You can also say see you tomorrow.",
+   "p": 16
+  },
+  {
+   "h": "Learning Numbers",
+   "t": "You can learn numbers from 1 to 30. You can write numbers in words. You can use a calendar to see numbers.",
+   "p": 18
+  }
+ ],
+ "words": [
+  {
+   "w": "Greetings",
+   "m": "Words used to say hello."
+  },
+  {
+   "w": "Farewells",
+   "m": "Ways to say goodbye."
+  },
+  {
+   "w": "Introductions",
+   "m": "Telling someone your name and details."
+  },
+  {
+   "w": "Favourite",
+   "m": "Something you like the most."
+  },
+  {
+   "w": "Numbers",
+   "m": "The symbols and words used for counting. "
+  }
+ ],
+ "cards": [
+  {
+   "q": "How do Fatiha and Sanjoy greet each other?",
+   "a": "They greet each other in the morning."
+  },
+  {
+   "q": "What does Sakiba like?",
+   "a": "She likes football and English."
+  },
+  {
+   "q": "What does Zahid like?",
+   "a": "He likes cricket."
+  },
+  {
+   "q": "What is a polite phrase when meeting someone?",
+   "a": "Nice to meet you."
+  },
+  {
+   "q": "What does Ripa say to her teacher?",
+   "a": "She bids goodbye."
+  },
+  {
+   "q": "What does Jerin say about her age?",
+   "a": "She is 8 years old."
+  },
+  {
+   "q": "What is a phrase used at night?",
+   "a": "Good night."
+  },
+  {
+   "q": "How many numbers are in the lesson?",
+   "a": "Numbers 1 to 30."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What do Fatiha and Sanjoy say in the morning?",
+   "o": [
+    "Good night",
+    "Good morning",
+    "Good afternoon",
+    "Goodbye"
+   ],
+   "a": 1,
+   "why": "They greet each other in the morning.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "If you want to tell someone your name, what do you say?",
+   "o": [
+    "My name is...",
+    "I am good",
+    "Nice to meet you",
+    "See you tomorrow"
+   ],
+   "a": 0,
+   "why": "You use this phrase to tell your name.",
+   "p": 9,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Zahid likes which game?",
+   "o": [
+    "Football",
+    "Cricket",
+    "Tennis",
+    "Basketball"
+   ],
+   "a": 1,
+   "why": "The notes say Zahid likes cricket.",
+   "p": 10,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What should you say to your teacher when leaving school?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Goodbye",
+    "Good night"
+   ],
+   "a": 2,
+   "why": "Goodbye is used when leaving.",
+   "p": 14,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "What do you say to your family before sleeping?",
+   "o": [
+    "Good morning",
+    "Good night",
+    "Good afternoon",
+    "See you tomorrow"
+   ],
+   "a": 1,
+   "why": "Good night is used at bedtime.",
+   "p": 16,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a number word?",
+   "o": [
+    "One",
+    "Hello",
+    "Blue",
+    "School"
+   ],
+   "a": 0,
+   "why": "One is a number.",
+   "p": 18,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "How do you write the number 12 in words?",
+   "o": [
+    "Twelve",
+    "Twenty",
+    "Two",
+    "Ten"
+   ],
+   "a": 0,
+   "why": "Twelve is the word for 12.",
+   "p": 25,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "If you meet a new person, what is a polite thing to say?",
+   "o": [
+    "Hello",
+    "Nice to meet you",
+    "Goodbye",
+    "My name is"
+   ],
+   "a": 1,
+   "why": "It is a polite way to introduce yourself or others.",
+   "p": 13,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Sakiba likes which subject?",
+   "o": [
+    "Math",
+    "English",
+    "Science",
+    "History"
+   ],
+   "a": 1,
+   "why": "The notes say Sakiba likes English.",
+   "p": 10,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "What is the next number after 15?",
+   "o": [
+    "14",
+    "16",
+    "17",
+    "18"
+   ],
+   "a": 1,
+   "why": "16 comes after 15.",
+   "p": 20,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "How old is Jerin?",
+   "o": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "a": 1,
+   "why": "The notes say Jerin is 8 years old.",
+   "p": 21,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "If you meet a friend at 2:00 PM, what do you say?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Good night",
+    "Goodbye"
+   ],
+   "a": 1,
+   "why": "2:00 PM is in the afternoon.",
+   "p": 12,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Which number comes before 11?",
+   "o": [
+    "10",
+    "12",
+    "9",
+    "13"
+   ],
+   "a": 0,
+   "why": "10 is before 11.",
+   "p": 20,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What does Faria do when she introduces Rita to Rahat?",
+   "o": [
+    "She says goodbye",
+    "She introduces Rita",
+    "She plays a game",
+    "She buys medicine"
+   ],
+   "a": 1,
+   "why": "Faria introduces her cousin Rita.",
+   "p": 13,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the number 20 in words?",
+   "o": [
+    "Twelve",
+    "Twenty",
+    "Ten",
+    "Two"
+   ],
+   "a": 1,
+   "why": "Twenty is the word for 20.",
+   "p": 25,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "If you want to share your favorite color, how do you start?",
+   "o": [
+    "My favorite color is...",
+    "My name is...",
+    "I am good",
+    "Nice to meet you"
+   ],
+   "a": 0,
+   "why": "You use this phrase to talk about your favorite thing.",
+   "p": 9,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "What is the missing number in this sequence: 25, 26, 27, ...?",
+   "o": [
+    "28",
+    "29",
+    "30",
+    "24"
+   ],
+   "a": 0,
+   "why": "28 follows 27.",
+   "p": 18,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "Which greeting is used when you are leaving?",
+   "o": [
+    "Hello",
+    "Good morning",
+    "Goodbye",
+    "Good afternoon"
+   ],
+   "a": 2,
+   "why": "You say goodbye when you are parting ways.",
+   "p": 16,
+   "lv": 2,
+   "s": 0
+  }
+ ],
+ "fill": [
+  {
+   "t": "In the morning, you can say Good ___.",
+   "o": [
+    "morning",
+    "afternoon",
+    "night"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "You can tell people your ___.",
+   "o": [
+    "name",
+    "school",
+    "color"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "You can introduce a ___.",
+   "o": [
+    "friend",
+    "book",
+    "pen"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "You can say ___ to your teacher.",
+   "o": [
+    "goodbye",
+    "hello",
+    "morning"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "You can write ___ in words.",
+   "o": [
+    "numbers",
+    "colors",
+    "games"
+   ],
+   "a": 0,
+   "s": 4
+  }
+ ],
+ "match": [
+  [
+   "Good morning",
+   "In the morning"
+  ],
+  [
+   "Good night",
+   "At bedtime"
+  ],
+  [
+   "Good afternoon",
+   "In the afternoon"
+  ],
+  [
+   "Good bye",
+   "When leaving"
+  ],
+  [
+   "Nice to meet you",
+   "Meeting new people"
+  ],
+  [
+   "Good bye song",
+   "Finishing school"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Numbers",
+   "Greetings"
+  ],
+  "items": [
+   [
+    "Hello",
+    1
+   ],
+   [
+    "Good morning",
+    1
+   ],
+   [
+    "Good night",
+    1
+   ],
+   [
+    "one",
+    0
+   ],
+   [
+    "ten",
+    0
+   ],
+   [
+    "twenty",
+    0
+   ],
+   [
+    "thirty",
+    0
+   ],
+   [
+    "Goodbye",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of the Lesson",
+  "items": [
+   "Saying Hello",
+   "Talking About You",
+   "Meeting New People",
+   "Saying Goodbye",
+   "Learning Numbers"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer the following questions.",
+   "parts": [
+    {
+     "q": "What is your name?",
+     "m": 2,
+     "a": "My name is [Student Name]."
+    },
+    {
+     "q": "Write the number 15 in words.",
+     "m": 2,
+     "a": "fifteen"
+    },
+    {
+     "q": "What is your favorite subject?",
+     "m": 2,
+     "a": "My favorite subject is [Subject Name]."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Who do you greet in the morning at your home?",
+  "How many students are in your class?"
+ ],
+ "scenes": [
+  {
+   "title": "A Schoolyard Scene",
+   "at": 0,
+   "parts": [
+    {
+     "n": "ground",
+     "d": "The place where children stand and play.",
+     "s": "cylinder",
+     "p": [
+      0,
+      -0.5,
+      0
+     ],
+     "z": [
+      3,
+      3,
+      0.1
+     ],
+     "c": "#7cfc00"
+    },
+    {
+     "n": "school_building",
+     "d": "The place where children go to learn.",
+     "s": "box",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      2,
+      2,
+      1.5
+     ],
+     "c": "#f0f8ff"
+    },
+    {
+     "n": "tree",
+     "d": "A tree for shade in the schoolyard.",
+     "s": "cylinder",
+     "p": [
+      -1.5,
+      0.5,
+      0
+     ],
+     "z": [
+      0.2,
+      0.2,
+      1.5
+     ],
+     "c": "#8b4513"
+    },
+    {
+     "n": "tree_leaves",
+     "d": "Green leaves on the tree.",
+     "s": "sphere",
+     "p": [
+      -1.5,
+      1.5,
+      0
+     ],
+     "z": [
+      1,
+      1,
+      1
+     ],
+     "c": "#228b22"
+    },
+    {
+     "n": "...more_parts",
+     "d": "Extra parts for the model.",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "c": "#ff0000"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "Saying Hello",
+   "text": "You meet a friend in the morning. What do you say?",
+   "options": [
+    {
+     "t": "Good morning! How are you?",
+     "ok": true,
+     "say": "Your friend smiles and says, 'Hello! I am good, thank you!'"
+    },
+    {
+     "t": "Goodbye!",
+     "ok": false,
+     "say": "That is not a morning greeting. You might feel a lonely friend."
+    },
+    {
+     "t": "What is your name?",
+     "ok": false,
+     "say": "It is a good question, but first, greet them first!"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.371,
+   "y": 0.091,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.475,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.346,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.364,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.341,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.341,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 14,
+   "x": 0.5,
+   "y": 0.342,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.279,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 16,
+   "x": 0.715,
+   "y": 0.625,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.364,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 21,
+   "x": 0.292,
+   "y": 0.288,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 25,
+   "x": 0.499,
+   "y": 0.286,
+   "k": "q",
+   "i": 6
+  }
+ ]
+}

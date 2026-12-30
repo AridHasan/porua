@@ -1894,7 +1894,16 @@
  },
  "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Farewells, Introductions and Numbers",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2026-12-30"
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -1945,7 +1954,11 @@
     "from": 114,
     "to": 130
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-30",
+   "n": 1
+  }
  },
  "1knrgbdhFf5iZm2Z8LNs4olTva5pnvwG3": {
   "class": 3,
