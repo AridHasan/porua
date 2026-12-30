@@ -7420,7 +7420,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -7590,6 +7591,12 @@
     "from": 56,
     "to": 64
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o": {
@@ -7611,8 +7618,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "112Zt1Me1BUmvToLaRL-E3JFYiYQnkocJ": {
   "class": 1,
@@ -7875,8 +7885,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON": {
   "class": 6,
@@ -8007,7 +8020,16 @@
  },
  "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Pleasure at Work",
+    "from": 6,
+    "to": 28,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -8031,6 +8053,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1qOIvmKcAUEeK_hfqwMTLaJJJopbsjoHx": {
@@ -8290,7 +8316,10 @@
     "from": 94,
     "to": 113
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1JkwvqcFXDAxHpQNOCdqK7N1c3B6P8-GB": {
   "class": 6,
@@ -8443,7 +8472,10 @@
     "from": 22,
     "to": 24
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "133GxFnlHd-eIheS4PvDtyEVSCwf2rRia": {
   "class": 6,
@@ -8630,7 +8662,10 @@
     "from": 14,
     "to": 19
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1RexfMFVRKH4R8S3J44J2W9PMkX90Jdvx": {
   "class": 6,
@@ -8853,7 +8888,10 @@
     "from": 111,
     "to": 118
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1lyza8ziLMuotkD-jK18uhxVYbs7Bl3SW": {
   "class": 6,
@@ -8934,7 +8972,16 @@
  },
  "1RA67guStXzeec5-SScE2scC2tVJwn08j": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "تَعْرِيفُ عِلْمِ الصَّرْفِ",
+    "from": 6,
+    "to": 7,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -8967,7 +9014,14 @@
     "from": 18,
     "to": 18
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "14C5MLUg2HMm1w8nH7dyTeJ4J2BseCWSN": {
   "class": 6,

@@ -1,0 +1,853 @@
+{
+ "book": "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9",
+ "no": 1,
+ "title": "Pleasure at Work",
+ "lang": "en",
+ "from": 6,
+ "to": 28,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-30T22:11:09.684Z",
+ "checked": true,
+ "reviewed": false,
+ "hook": "Did you know that some people can turn old trash into beautiful art or climb the highest mountain in the world just by believing in themselves?",
+ "goal": "You will be able to explain self-confidence, creativity, and the difference between physical and intellectual labor.",
+ "summary": [
+  {
+   "h": "Self-Confidence",
+   "t": "Self-confidence is believing in your own knowledge and skills. It helps you overcome obstacles and achieve success. It is different from over-confidence, which is a wrong belief in your abilities.",
+   "p": 13
+  },
+  {
+   "h": "The Power of Creativity",
+   "t": "Creativity means making something new or doing things in a fresh way. You can use your imagination to make useful items from recycled materials. Everyone has the ability to be creative.",
+   "p": 16
+  },
+  {
+   "h": "Creative Legends",
+   "t": "Famous people like Rabindranath Tagore and Thomas Edison used creativity in art, writing, and science. Leonardo De Vinci studied nature to design amazing inventions. Their work shows how creativity changes the world.",
+   "p": 20
+  },
+  {
+   "h": "Physical Labour",
+   "t": "Physical labour is manual work done with the body, like farming or cleaning. It keeps the body healthy and strong. We must respect everyone who does physical labour.",
+   "p": 21
+  },
+  {
+   "h": "Intellectual Labour",
+   "t": "Intellectual labour is mental work using thoughts, memory, and knowledge. Examples include solving math problems or diagnosing diseases. Humans use this to innovate and create new things.",
+   "p": 24
+  },
+  {
+   "h": "The Path to Success",
+   "t": "Hard work and honesty are the keys to success. Completing your work increases your self-respect. Combining physical and intellectual labour helps you finish tasks properly.",
+   "p": 6
+  }
+ ],
+ "words": [
+  {
+   "w": "Self-confidence",
+   "m": "Belief and reliance on one's own knowledge and abilities."
+  },
+  {
+   "w": "Over-confidence",
+   "m": "A wrong belief in one's abilities that can lead to mistakes."
+  },
+  {
+   "w": "Creativity",
+   "m": "The ability to create something new or do things in a fresh way."
+  },
+  {
+   "w": "Physical labour",
+   "m": "Manual work performed using the body."
+  },
+  {
+   "w": "Intellectual labour",
+   "m": "Mental work using thoughts, memory, and knowledge."
+  },
+  {
+   "w": "Self-respect",
+   "m": "Pride and confidence in one's own dignity."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is self-confidence?",
+   "a": "Belief and reliance on one's own knowledge, abilities, and skills."
+  },
+  {
+   "q": "How is over-confidence different from self-confidence?",
+   "a": "Over-confidence is a wrong belief in one's abilities, while self-confidence is based on actual awareness of abilities."
+  },
+  {
+   "q": "What does creativity mean?",
+   "a": "Creating something new or doing work in a fresh and new way."
+  },
+  {
+   "q": "Who invented the electric bulb and gramophone?",
+   "a": "Thomas Alva Edison."
+  },
+  {
+   "q": "What is physical labour?",
+   "a": "Manual work such as sports, farming, or cleaning the house."
+  },
+  {
+   "q": "What is intellectual labour?",
+   "a": "Mental work using thoughts, memory, and knowledge."
+  },
+  {
+   "q": "Give an example of intellectual labour.",
+   "a": "Solving a riddle or a doctor diagnosing a disease."
+  },
+  {
+   "q": "What are the keys to success according to Roton Sarker's story?",
+   "a": "Hard work and honesty."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the definition of self-confidence?",
+   "o": [
+    "Believing in others' abilities",
+    "Believing in your own knowledge and skills",
+    "Being better than everyone else",
+    "Thinking you can fly without wings"
+   ],
+   "a": 1,
+   "why": "Self-confidence is believing in your own knowledge and skills.",
+   "p": 13,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How is over-confidence different from self-confidence?",
+   "o": [
+    "Over-confidence is better than self-confidence",
+    "Over-confidence is a wrong belief in your abilities",
+    "Over-confidence is the same as self-confidence",
+    "Over-confidence is having no confidence at all"
+   ],
+   "a": 1,
+   "why": "Over-confidence is a wrong belief in your abilities, unlike true self-confidence.",
+   "p": 13,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Who was the first Bangladeshi to climb Mount Everest?",
+   "o": [
+    "Rabindranath Tagore",
+    "Thomas Edison",
+    "Musa Ibrahim",
+    "Leonardo De Vinci"
+   ],
+   "a": 2,
+   "why": "Musa Ibrahim overcame physical challenges and oxygen shortages to climb Mount Everest.",
+   "p": 14,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What does creativity mean?",
+   "o": [
+    "Doing things in a boring way",
+    "Making something new or doing things in a fresh way",
+    "Copying what others do",
+    "Only making art"
+   ],
+   "a": 1,
+   "why": "Creativity means making something new or doing things in a fresh way.",
+   "p": 16,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "If you have old pens and glass, what is a creative way to use them?",
+   "o": [
+    "Throw them away",
+    "Make a paperweight or a pen stand",
+    "Keep them in a box",
+    "Sell them as trash"
+   ],
+   "a": 1,
+   "why": "Using recycled materials to make useful items is a form of creativity.",
+   "p": 16,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "Which of these people is known for inventing the electric bulb?",
+   "o": [
+    "Rabindranath Tagore",
+    "Thomas Edison",
+    "Zainul Abedin",
+    "Leonardo De Vinci"
+   ],
+   "a": 1,
+   "why": "Thomas Alva Edison invented the electric bulb.",
+   "p": 20,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which artist is famous for his paintings of daily life?",
+   "o": [
+    "Zainul Abedin",
+    "Leonardo De Vinci",
+    "Thomas Edison",
+    "Rabindranath Tagore"
+   ],
+   "a": 0,
+   "why": "Shilpachariya Zainul Abedin is known for his paintings of daily life.",
+   "p": 20,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What did Leonardo De Vinci study to create his designs?",
+   "o": [
+    "Machines only",
+    "Nature",
+    "History books",
+    "Only math"
+   ],
+   "a": 1,
+   "why": "He studied nature to design amazing inventions like the helicopter.",
+   "p": 21,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What is physical labour?",
+   "o": [
+    "Mental work using thoughts",
+    "Manual work done with the body",
+    "Work done by machines",
+    "Work done while sleeping"
+   ],
+   "a": 1,
+   "why": "Physical labour is manual work done with the body.",
+   "p": 21,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which of these is an example of physical labour?",
+   "o": [
+    "Solving a math problem",
+    "Diagnosing a disease",
+    "Pulling a rickshaw",
+    "Writing a book"
+   ],
+   "a": 2,
+   "why": "Pulling a rickshaw is a manual task done with the body.",
+   "p": 21,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Why should we respect people who do physical labour?",
+   "o": [
+    "Because they are rich",
+    "Because they provide essential services",
+    "Because they are faster than us",
+    "Because they don't use their minds"
+   ],
+   "a": 1,
+   "why": "We must respect them because they provide essential services.",
+   "p": 21,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "What is intellectual labour?",
+   "o": [
+    "Work using the body only",
+    "Mental work using thoughts and memory",
+    "Work done by machines",
+    "Work using tools only"
+   ],
+   "a": 1,
+   "why": "Intellectual labour is mental work using thoughts, memory, and knowledge.",
+   "p": 24,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Which of these is an example of intellectual labour?",
+   "o": [
+    "Farming",
+    "Cleaning a house",
+    "Solving a riddle",
+    "Washing dishes"
+   ],
+   "a": 2,
+   "why": "Solving a riddle requires mental effort and knowledge.",
+   "p": 24,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "How do humans differ from machines?",
+   "o": [
+    "Humans can work faster",
+    "Humans can think and dream",
+    "Humans are stronger",
+    "Humans can use electricity"
+   ],
+   "a": 1,
+   "why": "Humans can think, dream, and use intellectual labour to innovate.",
+   "p": 26,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "If a doctor is treating a patient, what kind of labour is being used?",
+   "o": [
+    "Only physical labour",
+    "Only intellectual labour",
+    "Both physical and intellectual labour",
+    "Neither labour"
+   ],
+   "a": 2,
+   "why": "A doctor uses both thinking (intellectual) and physical action to help a patient.",
+   "p": 24,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "What is the main goal of using intellectual labour?",
+   "o": [
+    "To make weapons",
+    "To improve life and innovate",
+    "To make people work harder",
+    "To make more money"
+   ],
+   "a": 1,
+   "why": "Intellectual labour should be used for improvement and innovation.",
+   "p": 26,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What does hard work and honesty lead to?",
+   "o": [
+    "Nothing",
+    "Success",
+    "Failure",
+    "Over-confidence"
+   ],
+   "a": 1,
+   "why": "Hardwork and honesty are the keys to success.",
+   "p": 22,
+   "lv": 1,
+   "s": 5
+  }
+ ],
+ "fill": [
+  {
+   "t": "Self-confidence is different from ___, which is a wrong belief in one's abilities.",
+   "o": [
+    "over-confidence",
+    "creativity",
+    "intellectual labour"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "___ means creating something new or doing work in a fresh and new way.",
+   "o": [
+    "Creativity",
+    "Physical labour",
+    "Self-respect"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Leonardo De Vinci was a versatile artist and inventor who studied ___ to create his designs.",
+   "o": [
+    "nature",
+    "machines",
+    "books"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "___ labour includes manual tasks like cleaning the house or farming.",
+   "o": [
+    "Physical",
+    "Intellectual",
+    "Creative"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "___ labour is mental work that uses memory and knowledge.",
+   "o": [
+    "Intellectual",
+    "Physical",
+    "Manual"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Hard work and ___ are the keys to success.",
+   "o": [
+    "honesty",
+    "over-confidence",
+    "luck"
+   ],
+   "a": 0,
+   "s": 5
+  }
+ ],
+ "match": [
+  [
+   "Thomas Edison",
+   "Electric bulb"
+  ],
+  [
+   "Rabindranath Tagore",
+   "Write stories and poems"
+  ],
+  [
+   "Zainul Abedin",
+   "Paintings of daily life"
+  ],
+  [
+   "Leonardo De Vinci",
+   "Helicopter design"
+  ],
+  [
+   "Physical labour",
+   "Manual work"
+  ],
+  [
+   "Intellectual labour",
+   "Mental work"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Creative Works",
+   "Types of Labour"
+  ],
+  "items": [
+   [
+    "Making a pen stand from old pens",
+    0
+   ],
+   [
+    "Solving a math problem",
+    1
+   ],
+   [
+    "t",
+    1
+   ],
+   [
+    "Making paper flowers",
+    0
+   ],
+   [
+    "Pulling a rickshaw",
+    1
+   ],
+   [
+    "t",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to be Creative in Class",
+  "items": [
+   "Tidy the room",
+   "Label your books",
+   "Draw margins in exercise books",
+   "Create posters"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is a student in Class 6. He loves to draw, but his family's income is very low. He decides to use recycled materials to make useful things for his school.",
+   "parts": [
+    {
+     "q": "What kind of activity is Rahim doing?",
+     "m": 1,
+     "a": "He is being creative by using recycled materials to make new and useful things."
+    },
+    {
+     "q": "How can creativity help Rahim?",
+     "m": 2,
+     "a": "Creativity can help Rahim make useful items without spending much money, which can help his family."
+    },
+    {
+     "q": "Why is it important to use imagination in creativity?",
+     "m": 3,
+     "a": "Creativity involves using your imagination to make something new, beautiful, and essential from available materials."
+    },
+    {
+     "q": "What are two creative things Rahim can make for his classroom?",
+     "m": 4,
+     "a": "Two things he can make are paperweights from old glass or pen stands from old pens."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What are some things you are confident in doing at home or in your school?",
+  "Look around your room; what is one thing you could make from recycled materials to be creative?"
+ ],
+ "scenes": [
+  {
+   "title": "The Mind of Confidence",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Confidence Star",
+     "d": "The bright feeling of believing in yourself.",
+     "s": "sphere",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      0.5
+     ],
+     "c": "#ffff00"
+    },
+    {
+     "n": "Doubt Cloud",
+     "d": "The feeling of being unsure of yourself.",
+     "s": "sphere",
+     "p": [
+      0,
+      2,
+      0
+     ],
+     "z": [
+      1
+     ],
+     "c": "#cccccc",
+     "o": 0.7
+    },
+    {
+     "n": "Stage Floor",
+     "d": "The base where we stand with our skills.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      3
+     ],
+     "c": "#8b4513"
+    }
+   ]
+  },
+  {
+   "title": "Creative Legends",
+   "at": 2,
+   "parts": [
+    {
+     "n": "Writing Pen",
+     "d": "Used by Tagore to write beautiful poems.",
+     "s": "cylinder",
+     "p": [
+      -1.5,
+      0,
+      0
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#000000"
+    },
+    {
+     "n": "Light Bulb",
+     "d": "Edison's invention that changed the world.",
+     "s": "sphere",
+     "p": [
+      1.5,
+      0,
+      0
+     ],
+     "z": [
+      0.5
+     ],
+     "c": "#ffff00",
+     "o": 0.6
+    },
+    {
+     "n": "Sketchpad",
+     "d": "Honoring Da Vinci's observation of nature.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      1.5,
+      0.1
+     ],
+     "c": "#f5f5dc"
+    }
+   ]
+  },
+  {
+   "title": "Types of Labour",
+   "at": 4,
+   "parts": [
+    {
+     "n": "Farm Field",
+     "d": "Strong body work like farming.",
+     "s": "earth",
+     "p": [
+      0,
+      -1,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      3
+     ],
+     "c": "#228b22"
+    },
+    {
+     "n": "Study Desk",
+     "d": "Mental work like studying.",
+     "s": "box",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      1,
+      1,
+      1
+     ],
+     "c": "#8b4513"
+    },
+    {
+     "n": "Book",
+     "d": "Knowledge used in intellectual labour.",
+     "s": "box",
+     "p": [
+      0,
+      2,
+      0
+     ],
+     "z": [
+      0.3,
+      0.4,
+      0.1
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Hoe",
+     "d": "A tool for physical labour.",
+     "s": "cylinder",
+     "p": [
+      -1.5,
+      -1,
+      0
+     ],
+     "r": [
+      45,
+      0,
+      0
+     ],
+     "z": [
+      0.2,
+      0.2,
+      0.8
+     ],
+     "c": "#8b4513"
+    },
+    {
+     "n": "Laptop",
+     "d": "Modern tool for intellectual work.",
+     "s": "box",
+     "p": [
+      1.5,
+      1,
+      0
+     ],
+     "z": [
+      0.5,
+      0.4,
+      0.1
+     ],
+     "c": "#333333"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You have a difficult math problem to solve. You feel unsure. What is the best way to act?",
+   "options": [
+    {
+     "t": "Try to solve it using what you know.",
+     "ok": true,
+     "say": "Great! That is self-confidence. You used your skills to try."
+    },
+    {
+     "t": "Wait for someone else to do it.",
+     "ok": false,
+     "say": "That is being passive. Self-confidence means taking action."
+    },
+    {
+     "t": "Pretend you know it and act bossy.",
+     "ok": false,
+     "say": "That is over-confidence. It is not helpful for learning."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 3,
+   "title": "Tap everything that is Physical Labour",
+   "text": "Can you identify the types of work done with the body?",
+   "options": [
+    {
+     "t": "Farming",
+     "ok": true,
+     "say": "Yes! Farming uses the body to work the land."
+    },
+    {
+     "t": "Solving Math",
+     "ok": false,
+     "say": "No, that is intellectual labour."
+    },
+    {
+     "t": "Cleaning a Room",
+     "ok": true,
+     "say": "Yes! Cleaning is physical work."
+    },
+    {
+     "t": "Writing a Poem",
+     "ok": false,
+     "say": "No, that is mental work."
+    },
+    {
+     "t": "Riding a Bicycle",
+     "ok": true,
+     "say": "Yes! Moving your body is physical labour."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 5,
+   "title": "The Honest Worker",
+   "text": "You finished your homework early. You want to play. What should you do to feel good about your work?",
+   "options": [
+    {
+     "t": "Check it carefully for mistakes.",
+     "ok": true,
+     "say": "Well done! Completing your work with honesty increases your self-respect."
+    },
+    {
+     "t": "Leave it messy and run to play.",
+     "ok": false,
+     "say": "That is not being thorough. Finishing work properly brings satisfaction."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.513,
+   "y": 0.424,
+   "k": "3d",
+   "i": 2
+  },
+  {
+   "p": 14,
+   "x": 0.24,
+   "y": 0.25,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.77,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 20,
+   "x": 0.825,
+   "y": 0.296,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 20,
+   "x": 0.812,
+   "y": 0.505,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 21,
+   "x": 0.212,
+   "y": 0.821,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 21,
+   "x": 0.731,
+   "y": 0.915,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 24,
+   "x": 0.692,
+   "y": 0.256,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 24,
+   "x": 0.302,
+   "y": 0.531,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 26,
+   "x": 0.498,
+   "y": 0.415,
+   "k": "q",
+   "i": 13
+  }
+ ]
+}
