@@ -5518,8 +5518,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1SS08MLyximWuSMTPOph_NflIIMFR2OkV": {
   "class": 5,
@@ -6093,8 +6096,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1fW4DrixN5T6D6tyaPH_ukwGtd0nUSsWW": {
   "class": 6,
@@ -6703,10 +6709,11 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2
   },
   "skip": [
-   1
+   1,
+   2
   ]
  },
  "1hEwEXqeE9omSCGc_uQqkKqcOKcKav5-L": {
@@ -7015,7 +7022,16 @@
  },
  "1BgtvHGIKb9IstXkn_OziI0ECQ76s4W-b": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 1,
+    "to": 1,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 161,
   "toc": [
    {
@@ -7066,7 +7082,11 @@
     "from": 137,
     "to": 137
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe": {
   "class": 6,
