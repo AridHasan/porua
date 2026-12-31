@@ -1,54 +1,72 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T02:41:11.899Z",
- "sets": 3,
+ "at": "2026-12-31T03:21:22.406Z",
+ "sets": 0,
  "problems": 0,
  "total": 44,
  "models": {
   "gemini-4-hydrogen": {
-   "calls": 1,
-   "tokens": 7456,
-   "refused": 1
+   "calls": 0,
+   "tokens": 0,
+   "refused": 1,
+   "ms": 0,
+   "wait": 0
   },
   "gemini-3.8-flash": {
-   "calls": 1,
-   "tokens": 8422,
-   "refused": 1
+   "calls": 0,
+   "tokens": 0,
+   "refused": 1,
+   "ms": 0,
+   "wait": 0
   },
   "gemini-3.6-flash": {
-   "calls": 1,
-   "tokens": 8014,
-   "refused": 1
+   "calls": 0,
+   "tokens": 0,
+   "refused": 1,
+   "ms": 0,
+   "wait": 0
   },
   "gemini-3.5-flash-lite": {
    "calls": 1,
-   "tokens": 6475,
-   "refused": 1
+   "tokens": 3153,
+   "refused": 1,
+   "ms": 11918,
+   "wait": 322
   },
   "gemini-3.1-flash-lite": {
    "calls": 1,
    "tokens": 1584,
-   "refused": 1
+   "refused": 1,
+   "ms": 8867,
+   "wait": 576
   },
   "gemini-3.7-flash": {
-   "calls": 2,
-   "tokens": 17321,
-   "refused": 1
+   "calls": 0,
+   "tokens": 0,
+   "refused": 1,
+   "ms": 0,
+   "wait": 0
   },
   "gemini-3.5-flash": {
    "calls": 0,
    "tokens": 0,
-   "refused": 1
+   "refused": 1,
+   "ms": 0,
+   "wait": 0
   },
   "gemini-2.5-flash": {
    "calls": 0,
    "tokens": 0,
-   "refused": 0
+   "refused": 0,
+   "ms": 0,
+   "wait": 0
   },
   "gemini-2.5-flash-lite": {
    "calls": 0,
    "tokens": 0,
-   "refused": 0
+   "refused": 0,
+   "ms": 0,
+   "wait": 0
   }
  }
 }
