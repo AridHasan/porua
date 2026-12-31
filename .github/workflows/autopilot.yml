@@ -155,30 +155,30 @@ jobs:
       - if: steps.go.outcome == 'failure'
         name: Tell the owner tests stopped
         run: sh tools/alert.sh "tests"
-  videos:   # turns finished lessons into films and uploads them to your YouTube channel. Uses only Google's speech model, which has a free share of its own, so it can work next to everything else.
+  videos:   # works next to the lesson writer: each finished lesson gets its natural voice, then its film, then goes to your YouTube channel. Uses only Google's speech model, which has a free share of its own, so it can work next to everything else.
     name: Make videos
     needs: tidy
     if: ${{ !cancelled() }}
-    concurrency: { group: "videos-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'videos' || inputs.only == 'voices') && 'one' || github.run_id }}" }
+    concurrency: { group: "videos-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'lessons' || inputs.only == 'videos' || inputs.only == 'voices') && 'one' || github.run_id }}" }
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 345
     env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", FORCE: "${{ inputs.only == 'videos' && '1' || '' }}" }
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - if: env.ONLY == 'everything' || env.ONLY == 'videos' || env.ONLY == 'voices'
+      - if: env.ONLY == 'everything' || env.ONLY == 'lessons' || env.ONLY == 'videos' || env.ONLY == 'voices'
         name: Install tools
         run: |
           mkdir -p data/said; [ -f data/said/index.json ] || echo '{}' > data/said/index.json
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
           [ -z "$YT_REFRESH_TOKEN" ] || npm install --prefix tools --no-save --no-audit --no-fund puppeteer-core@26
       - id: go
-        if: env.ONLY == 'everything' || env.ONLY == 'videos' || env.ONLY == 'voices'
-        name: Give lessons a natural voice, make videos and upload them
+        if: env.ONLY == 'everything' || env.ONLY == 'lessons' || env.ONLY == 'videos' || env.ONLY == 'voices'
+        name: Give each lesson a natural voice, make its video and upload it
         continue-on-error: true
-        run: node tools/build-catalog.mjs --offline && node tools/make-videos.mjs
+        run: node tools/build-catalog.mjs --offline && VIDEO_MINUTES=320 node tools/make-videos.mjs
       - name: Save the voices and the list of videos
         if: always()
         run: "[ ! -d data/said ] || sh tools/save.sh 'Add voices and videos' data/said data/videos.json; gh workflow run deploy.yml"

@@ -1,5 +1,7 @@
 // The natural voice of the videos: Google's Gemini speech models, with the same free key that writes the lessons. Used only by the robot, never on a student's phone.
-// The free share is small (people report 10 requests a day for each of the two models, 3 a minute), so a whole video is spoken in ONE request and then cut into its sentences.
+// The speech model sounds best, but its free share is small (people report 10 requests a day for each of the two models, 3 a minute), so a whole video is spoken in ONE request and then cut into its sentences.
+// When that share is used up, the Live model (tools/live-voice.mjs) goes on with the same voices.
+import { speakLive } from './live-voice.mjs';
 const env = process.env, BASE = () => env.GEMINI_BASE || 'https://generativelanguage.googleapis.com/v1beta', MODELS = (env.VOICE_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(','), RATE = 24000, SPACE = +(env.VOICE_WAIT || 21000), sleep = ms => new Promise(k => setTimeout(k, ms)), odd = (m, k) => Object.assign(new Error(m), { k });
 /** How the teacher speaks, by class: playful with the little ones, calm and exact with the big ones. */
 const style = (lang, cls) => `${cls <= 3 ? 'a gentle, cheerful primary school teacher talking to small children, playful and encouraging, slowly and very clearly' : cls <= 5 ? 'a warm, cheerful school teacher talking to children, lively and encouraging, clearly and at a calm pace' : cls <= 8 ? 'a friendly, lively school teacher talking to her or his class, curious and clear, at a natural pace' : 'a respected, friendly teacher of older students, calm, clear and confident, at a natural pace'}, really teaching and not reading aloud, stressing the important words, with the voice rising at questions${lang === 'en' ? '' : ', in the standard Bangla spoken in Dhaka'}`;
@@ -41,15 +43,20 @@ export function cut(a, texts) {
   const at = []; if (n > 1) for (let x = row.filter(Boolean).map(x => ({ x, v: x.v + Math.abs(end - x.c.m - size[n - 1] * per) / (size[n - 1] * per + 40) * 1.6 })).sort((x, y) => x.v - y.v)[0]?.x; x; x = x.p) at.unshift(Math.round(x.c.m)); const ends = [first, ...at, end];
   return texts.map((_, i) => { let x = ends[i], y = ends[i + 1]; while (x < y && e[x] < low) x++; while (y > x && e[y - 1] < low) y--; return a.slice(Math.max(0, (x - 5) * H), Math.min(a.length, (y + 8) * H)); });
 }
-/** Says all texts in one go so that it sounds like one lesson and one request is enough. Empty texts stay null. */
-export async function speak(texts, { voice, lang = 'bn', most = 6800, share = {}, cls = 6 }) {
+const smooth = out => { // the same loudness from beginning to end
+  let s = 0, n = 0; for (const p of out) if (p) for (const v of p) if (Math.abs(v) > .01) { s += v * v; n++; } const gain = Math.min(4, .11 / Math.sqrt(s / Math.max(1, n))); for (const p of out) if (p) for (let i = 0; i < p.length; i++) { const v = p[i] * gain; p[i] = Math.abs(v) < .8 ? v : Math.sign(v) * (.8 + .18 * Math.tanh((Math.abs(v) - .8) / .18)); } return out; };
+/** With the speech model, all texts in one go: it sounds like one lesson and needs one request. */
+async function speakStudio(texts, { voice, lang, most, share, cls }) {
   const out = texts.map(() => null), groups = []; let g = [], size = 0; texts.forEach((t, i) => { if (!t) return; if (size + t.length > most && g.length) { groups.push(g); g = []; size = 0; } g.push(i); size += t.length; }); if (g.length) groups.push(g);
   for (const ids of groups) {
-    const T = ids.map(i => texts[i].replace(/[<>]/g, ' ')), chars = T.reduce((s, t) => s + t.length, 0); let ok = false; for (let go = 0; go < 2 && !ok; go++) {
-      const parts = cut(await say(T.join('\n<long pause>\n'), voice, lang, share, cls), T), sec = parts.reduce((s, p) => s + p.length, 0) / RATE, pace = chars / sec, off = parts.filter((p, n) => { const x = p.length / RATE / ((T[n].length + 4) / pace); return x < .35 || x > 3; }).length; ok = pace > 5 && pace < 30 && off <= Math.max(1, T.length * .08); if (ok) ids.forEach((i, n) => out[i] = parts[n]); } if (!ok) throw odd('Google’s voice left something out twice', 'unclear');
-  }
-  // The same loudness from beginning to end.
-  let s = 0, n = 0; for (const p of out) if (p) for (const v of p) if (Math.abs(v) > .01) { s += v * v; n++; } const gain = Math.min(4, .11 / Math.sqrt(s / Math.max(1, n))); for (const p of out) if (p) for (let i = 0; i < p.length; i++) { const v = p[i] * gain; p[i] = Math.abs(v) < .8 ? v : Math.sign(v) * (.8 + .18 * Math.tanh((Math.abs(v) - .8) / .18)); } return out;
+    const T = ids.map(i => texts[i].replace(/[<>]/g, ' ')), chars = T.reduce((s, t) => s + t.length, 0), parts = cut(await say(T.join('\n<long pause>\n'), voice, lang, share, cls), T), sec = parts.reduce((s, p) => s + p.length, 0) / RATE, pace = chars / sec, off = parts.filter((p, n) => { const x = p.length / RATE / ((T[n].length + 4) / pace); return x < .35 || x > 3; }).length;
+    if (!(pace > 5 && pace < 30 && off <= Math.max(1, T.length * .08))) throw odd('Google’s voice left something out', 'unclear'); ids.forEach((i, n) => out[i] = parts[n]); } return out;
+}
+/** Says all texts naturally: with the speech model while its small daily share lasts, otherwise with the Live model, which has the same voices. Empty texts stay null. `how` hears which one it was. */
+export async function speak(texts, { voice, lang = 'bn', most = 6800, share = {}, cls = 6, how = () => {} }) {
+  let first; try { const out = await speakStudio(texts, { voice, lang, most, share, cls }); how('studio'); return smooth(out); } catch (e) { first = e; }
+  if (env.LIVE_VOICE === '0' || /^voice/.test(voice)) throw first; // voices made in AI Studio exist only for the speech model
+  try { const out = await speakLive(texts, { voice, style: style(lang, cls), key: key ||= env.GEMINI_API_KEY.trim(), cut }); how('live'); return smooth(out); } catch (e) { throw e.k === 'voice' && first.k !== 'voice' ? first : e; }
 }
 /** Sound as a WAV file. */
 const wav = a => { const b = Buffer.alloc(44 + a.length * 2); b.write('RIFF'); b.writeUInt32LE(36 + a.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(RATE, 24); b.writeUInt32LE(RATE * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(a.length * 2, 40); for (let i = 0; i < a.length; i++) b.writeInt16LE(Math.max(-1, Math.min(1, a[i])) * 32767 | 0, 44 + i * 2); return b; };
