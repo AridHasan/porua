@@ -1,7 +1,19 @@
 {
  "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমার পরিচয়",
+    "from": 10,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -328,7 +340,11 @@
     "from": 89,
     "to": 90
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA": {
   "class": 1,
@@ -2401,7 +2417,8 @@
  },
  "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC": {
   "class": 3,
-  "chapters": []
+  "chapters": [],
+  "pages": 162
  },
  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
   "class": 3,
