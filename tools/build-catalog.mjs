@@ -58,7 +58,9 @@ export function booksIn(html, base) {
   }
   return books;
 }
+const TILL = Date.now() + (+(process.env.CRAWL_MINUTES || 12)) * 60000;
 async function get(url) {
+  if (Date.now() > TILL) throw new Error('NCTB answered too slowly, so the search was ended');
   for (let i = 0; ; i++) try {
     const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PoruaCatalogue/1.0)' }, signal: AbortSignal.timeout(45000) });
     if (!r.ok) throw new Error(r.status + ' ' + url); return await r.text();

@@ -1,6 +1,7 @@
 name: Autopilot
-# Four times a day: look for new books, copy them, write lessons (Gemma 4) and tests (Gemini). Nobody has to press anything.
+# Four times a day: look for new books, copy them, write lessons, then extra test questions. Nobody has to press anything.
 # Every unfinished book gets one new chapter a day. When all of them have it, the remaining runs end within minutes.
+# Every run ends by itself: lessons after the time chosen in the admin panel (3 hours), tests after an hour and a half. Older runs that are still open are ended first.
 on:
   schedule: [{ cron: "17 18 * * *" }, { cron: "17 0 * * *" }, { cron: "17 6 * * *" }, { cron: "17 12 * * *" }]   # 12:17 am, 6:17 am, 12:17 pm and 6:17 pm in Dhaka
   push: { branches: [main], paths: [".github/workflows/autopilot.yml", "data/extra.json"] }
@@ -14,11 +15,21 @@ on:
 permissions: { contents: write, issues: write, actions: write }
 env: { GH_TOKEN: "${{ github.token }}", LIVE: "1", ONLY: "${{ inputs.only || 'everything' }}" }
 jobs:
+  tidy:
+    name: End older runs
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - continue-on-error: true
+        name: End older runs that are still open
+        run: sh tools/clean-runs.sh
   find:
     name: Find new books
     concurrency: { group: find }
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -47,7 +58,7 @@ jobs:
     needs: find
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 95
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -64,18 +75,21 @@ jobs:
         continue-on-error: true
         run: node tools/mirror-books.mjs
       - name: Save the copies
+        if: always()
         run: sh tools/save.sh "Copy books" data/books.json
       - if: steps.copy.outcome == 'failure'
         name: Tell the owner copying failed
         run: sh tools/alert.sh "copying books"
   lessons:   # starts at once with the books already known, without waiting for the search or the copies
     name: Write lessons
+    needs: tidy
+    if: ${{ !cancelled() }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:
       group: "lessons-${{ (inputs.only || 'everything') != 'tests' && inputs.only != 'books' && 'one' || github.run_id }}"
       cancel-in-progress: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 335
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -93,7 +107,7 @@ jobs:
         with: { path: ~/porua-notes, key: "notes-${{ github.run_id }}-${{ github.run_attempt }}", restore-keys: notes- }
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'lessons'
-        name: Write lessons with Gemma 4
+        name: Write lessons
         continue-on-error: true
         run: LITE_RPM=11 NOTES_DIR="$HOME/porua-notes" node tools/make-lessons.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
@@ -108,17 +122,16 @@ jobs:
       - if: steps.go.outcome == 'failure'
         name: Tell the owner lessons stopped
         run: sh tools/alert.sh "lessons"
-      - if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && (inputs.books != '' || inputs.class != '' || inputs.stream != '' || inputs.extra) }}
-        name: Carry on with all the other books
-        run: gh workflow run autopilot.yml -f only=lessons
-  tests:
+  tests:   # after the lessons, because both use Gemma and its free limit is small
     name: Write tests
+    needs: lessons
+    if: ${{ !cancelled() && needs.lessons.result != 'cancelled' }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:
       group: "tests-${{ (inputs.only || 'everything') != 'lessons' && inputs.only != 'books' && 'one' || github.run_id }}"
       cancel-in-progress: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 115
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -126,16 +139,14 @@ jobs:
         with: { node-version: 22 }
       - if: env.ONLY == 'everything' || env.ONLY == 'tests'
         name: Install tools
-        run: npm install --prefix tools --no-audit --no-fund && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
-      - name: Check the certificates of NCTB's servers
-        run: f=$(sh tools/certs.sh nctb.gov.bd drive.egovcloud.gov.bd); [ -z "$f" ] || echo "NODE_EXTRA_CA_CERTS=$f" >> "$GITHUB_ENV"
+        run: npm install --prefix tools --no-audit --no-fund
       - name: Use the books already known
         run: node tools/build-catalog.mjs --offline
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'tests'
-        name: Write new test questions with Gemini
+        name: Write new test questions
         continue-on-error: true
-        run: LITE_RPM=3 LITE_MAX=30 node tools/make-tests.mjs   # most of Flash-Lite's daily share is for the lessons
+        run: LITE_RPM=11 node tools/make-tests.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
       - name: Save tests
         if: always()
@@ -143,3 +154,12 @@ jobs:
       - if: steps.go.outcome == 'failure'
         name: Tell the owner tests stopped
         run: sh tools/alert.sh "tests"
+  after:
+    name: Carry on with the other books
+    needs: [lessons, tests]
+    if: ${{ !cancelled() && needs.lessons.result != 'cancelled' && github.event_name == 'workflow_dispatch' && (inputs.books != '' || inputs.class != '' || inputs.stream != '' || inputs.extra) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { GH_REPO: "${{ github.repository }}" }
+    steps:
+      - run: gh workflow run autopilot.yml -f only=lessons

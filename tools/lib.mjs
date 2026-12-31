@@ -6,8 +6,8 @@ export const sleep = ms => new Promise(k => setTimeout(k, ms));
 export const dhakaDay = (t = Date.now()) => new Date(t + 6 * 3600e3).toISOString().slice(0, 10);
 /** Your choices from the admin panel. Anything missing falls back to the usual. */
 export function settings() {
-  const base = { year: 'auto', classes: [], streams: [], perBook: 1, fast: true, more: false, paused: false, lessonModels: ['gemma-4-31b-it', 'gemma-4-26b-a4b-it'], readModels: ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'], checkModels: ['gemini-decision-2', 'gemini-decision-1'], testModels: ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'], tests: true, testSets: 5, hide: [], redo: {}, checked: [] }, s = { ...base, ...read('settings.json', {}) };
-  for (const k of ['lessonModels', 'testModels']) if (!Array.isArray(s[k]) || !s[k].length) s[k] = base[k]; if (!Array.isArray(s.readModels)) s.readModels = base.readModels; if (!Array.isArray(s.checkModels)) s.checkModels = base.checkModels; s.perBook = Math.max(1, Math.min(5, s.perBook | 0 || 1)); return s;
+  const base = { year: 'auto', classes: [], streams: [], perBook: 1, hours: 3, fast: true, more: false, paused: false, lessonModels: ['gemma-4-31b-it', 'gemma-4-26b-a4b-it'], readModels: ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'], checkModels: ['gemini-decision-2', 'gemini-decision-1'], testModels: ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'], tests: true, testSets: 5, hide: [], redo: {}, checked: [] }, s = { ...base, ...read('settings.json', {}) };
+  for (const k of ['lessonModels', 'testModels']) if (!Array.isArray(s[k]) || !s[k].length) s[k] = base[k]; if (!Array.isArray(s.readModels)) s.readModels = base.readModels; if (!Array.isArray(s.checkModels)) s.checkModels = base.checkModels; s.hours = Math.max(1, Math.min(5, +s.hours || 3)); s.perBook = Math.max(1, Math.min(5, s.perBook | 0 || 1)); return s;
 }
 /** The books that should get lessons: one school year if you chose one, otherwise the newest edition of each. */
 export function chosenBooks(set, { cls = 0, stream = '', ids = [] } = {}) {
@@ -40,8 +40,13 @@ export const hosts = {};
 const FRIEND = { 'drive.egovcloud.gov.bd': 'Government drive', 'drive.usercontent.google.com': 'Google Drive', 'github.com': 'Our own copy' }, lanes = new Map();
 /** At most two downloads at a time from one server, so a busy government server is not flooded. */
 async function lane(host, work) { const l = lanes.get(host) || { n: 0, wait: [] }; lanes.set(host, l); if (l.n >= 2) await new Promise(k => l.wait.push(k)); else l.n++; try { return await work(); } finally { const next = l.wait.shift(); if (next) next(); else l.n--; } }
+/** After `until` no download starts or goes on. */
+export const limits = { until: Infinity };
 async function download(u) {
-  const r = await fetch(u, { signal: AbortSignal.timeout(+(process.env.PDF_TIMEOUT || 480000)), redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Porua/1.0)', Accept: 'application/pdf,*/*' } }), d = new Uint8Array(await r.arrayBuffer());
+  // A slow server may take its time, a silent one may not: nothing for a minute, or eight minutes in all, and it is given up.
+  const stop = new AbortController(), quiet = +(process.env.PDF_QUIET_MS || 60000), end = setTimeout(() => stop.abort(), Math.min(+(process.env.PDF_TIMEOUT || 480000), Math.max(1000, limits.until + 60000 - Date.now()))); let t; const beat = () => { clearTimeout(t); t = setTimeout(() => stop.abort(), quiet); }; let r, d;
+  try { beat(); r = await fetch(u, { signal: stop.signal, redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Porua/1.0)', Accept: 'application/pdf,*/*' } }); const c = []; if (r.body) for await (const x of r.body) { beat(); c.push(x); } d = new Uint8Array(Buffer.concat(c)); }
+  catch (e) { throw Object.assign(new Error(stop.signal.aborted ? 'it stopped answering' : reason(e)), { silent: true, cause: e.cause }); } finally { clearTimeout(t); clearTimeout(end); }
   if (r.ok && isPdf(d)) return d; const page = new TextDecoder().decode(d.slice(0, 6000));
   if (/quota|too many users|limit exceeded/i.test(page)) throw Object.assign(new Error('its download limit for this file is used up for now'), { k: 'drive', final: true });
   throw Object.assign(new Error(r.ok ? 'it answered with a web page instead of the PDF' : `it answered ${r.status}`), { final: r.status < 500 && r.status !== 429 && r.status !== 408 });
@@ -51,8 +56,8 @@ const reason = e => e.cause?.code || e.cause?.message || (e.name === 'TimeoutErr
 export async function getPdf(b, copies = {}) {
   const drive = process.env.DRIVE_BASE || 'https://drive.usercontent.google.com/download', c = copies[b.id], repo = process.env.GITHUB_REPOSITORY, alt = b.alt || altOf(b.id), from = [c?.r && repo && `https://github.com/${repo}/releases/download/${c.r}/${b.id}.pdf`, b.url, alt && alt.replace(/\/+$/, '').replace(/\/download$/, '') + '/download', /^1[\w-]{32}$/.test(b.id) && `${drive}?id=${b.id}&export=download&confirm=t`].filter(Boolean), why = [], kinds = [];
   for (const u of from) {
-    const host = new URL(u).host, h = hosts[host] ||= { ok: 0, bad: 0 }; let last;
-    for (let go = 0; go < 3; go++) try { const d = await lane(host, () => download(u)); h.ok++; return d; } catch (e) { last = e; if (e.final) break; if (go < 2) await sleep(+(process.env.PDF_RETRY_MS || 8000) * (go + 1)); }
+    const host = new URL(u).host, h = hosts[host] ||= { ok: 0, bad: 0 }; let last; const down = () => (h.row || 0) >= 6 && Date.now() - h.at < +(process.env.HOST_REST_MS || 600000); // six silent tries in a row: leave this server alone for ten minutes
+    for (let go = 0; go < 3; go++) try { const d = await lane(host, () => { if (Date.now() > limits.until) throw Object.assign(new Error('the time for this run was up'), { final: true, k: 'net' }); if (down()) throw Object.assign(new Error('it is not answering at the moment'), { final: true }); return download(u); }); h.ok++; h.row = 0; return d; } catch (e) { last = e; if (e.silent) { h.row = (h.row || 0) + 1; h.at = Date.now(); } if (e.final) break; if (go < 2) await sleep(+(process.env.PDF_RETRY_MS || 8000) * (go + 1)); }
     h.bad++; h.why = reason(last); why.push(`${FRIEND[host] || host}: ${h.why}`); kinds.push(last.k || 'pdf');
   }
   throw Object.assign(new Error(why.join('; ') || 'no address'), { k: kinds.length && kinds.every(k => k === 'drive') ? 'drive' : 'pdf' });

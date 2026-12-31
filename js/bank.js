@@ -13,7 +13,7 @@ export function derive(p) {
   const O = p.order; if (O?.items?.length > 2) { const l = O.items; add(`${O.title}. ${T('সবার আগে কোনটি?', 'Which comes first?')}`, l.slice(0, 4), l.join(', '), 2); add(`${O.title}. ${T('সবার শেষে কোনটি?', 'Which comes last?')}`, l.slice(-4).reverse(), l.join(', '), 2); }
   return out;
 }
-/** The question sets Gemini wrote later for this chapter. */
+/** The question sets the robot wrote later for this chapter. */
 export async function extraSets(src, c) { const n = (await testCounts())[src]?.[c.no] || 0, base = c.file.replace('.json', ''); return c.file.startsWith('made:') ? [] : (await Promise.all(Array.from({ length: n }, (_, k) => getJSON(`data/packs/${src}/${base}.t${k + 1}.json`).catch(() => null)))).filter(Boolean); }
 export async function poolFor(chapters) { return (await Promise.all(chapters.map(async c => { const p = await getPack(c.src, c.file), more = await extraSets(c.src, c), all = pool(p, { bookId: c.book.id, bookT: c.book.t, sub: c.book.sub, p2: !c.old }, [...p.quiz, ...more.flatMap(x => x.quiz), ...derive(p)]); return [...new Map(all.map(q => [q.id, q])).values()]; }))).flat(); }
 /** Picks test questions: never seen before first, then the ones seen longest ago. Every chosen chapter gets a fair share. */

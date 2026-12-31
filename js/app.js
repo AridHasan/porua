@@ -32,7 +32,7 @@ const isNew = c => c.d && c.d >= dayKey(addDays(new Date(), -1));
 const home = b => '#/s/' + (b.now || b.id);
 const lessonRow = c => { const r = state.learn[key(c)], total = 3; return `<a href="${link(c)}" class="les"><span class="no">${num(c.no)}</span><span><b>${esc(c.title)}</b><small>${esc(c.book.t)}</small></span>${r?.done ? flowers(r.stars) : r?.step ? `<em>${L('চলছে', 'Started')}</em>` : icon('next')}</a>`; };
 
-/** Some games also use statements and pairs from the student's own lessons, written by Gemini overnight. */
+/** Some games also use statements and pairs from the student's own lessons, written by the robot. */
 async function feedGames(z) { feed.c = 0; if (z !== +state.me.cls || feed.from === z) { if (feed.from === z) feed.c = z; return; } try { const ls = shuffle((await lessons()).filter(c => !c.old)).slice(0, 6), sets = (await Promise.all(ls.map(c => extraSets(c.src, c)))).flat(), packs = await Promise.all(ls.map(c => getPack(c.src, c.file))); feed.tf = sets.flatMap(s => s.tf || []); feed.pairs = [...sets.map(s => s.pairs), ...packs.map(p => p.match)].filter(p => p?.length > 3 && p.every(x => x.every(t => t.length < 26))); feed.from = feed.c = z; } catch { feed.c = 0; } }
 let modelCache; const getModels = async () => modelCache ||= await fetch('data/models.json').then(r => r.json()).catch(() => []);
 const screens = {
