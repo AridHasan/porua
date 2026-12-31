@@ -124,6 +124,15 @@
     "file": "01.json",
     "d": "2026-12-31",
     "full": 1
+   },
+   {
+    "no": 2,
+    "title": "এসো রঙ করি ও আঁকি",
+    "from": 2,
+    "to": 2,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
    }
   ],
   "pages": 90,
@@ -452,7 +461,7 @@
   },
   "day": {
    "d": "2026-12-31",
-   "n": 1
+   "n": 2
   }
  },
  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA": {
@@ -6282,7 +6291,19 @@
  },
  "1V5eBwsQYrG-6qajVZUwwetml5Oezl10r": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "গণনা",
+    "from": 11,
+    "to": 14,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -6399,7 +6420,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5": {
   "class": 1,
