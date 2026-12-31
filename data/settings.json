@@ -2,12 +2,22 @@
  "year": "auto",
  "classes": [],
  "streams": [],
- "perBook": 1,
+ "perRun": 5,
+ "renew": {
+  "all": "2026-12-31T14:31:46.209Z"
+ },
+ "video": {},
  "more": false,
+ "hours": 5,
+ "fast": true,
  "paused": false,
  "lessonModels": [
   "gemma-4-31b-it",
   "gemma-4-26b-a4b-it"
+ ],
+ "readModels": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
  "testModels": [
   "gemini-4-hydrogen",
@@ -18,7 +28,16 @@
  ],
  "tests": true,
  "testSets": 5,
+ "hint": "",
  "top": 10,
+ "login": true,
+ "progress": true,
+ "approval": false,
+ "ask": {
+  "school": "must",
+  "place": "must",
+  "phone": "must"
+ },
  "courses": {
   "draw": true,
   "write": true,
@@ -34,10 +53,9 @@
  "redo": {},
  "checked": [],
  "hideQ": [],
+ "say": {},
  "notice": {
   "bn": "",
   "en": ""
- },
- "login": true,
- "approval": false
+ }
 }
