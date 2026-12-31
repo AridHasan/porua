@@ -1,0 +1,82 @@
+// How a lesson is taught: the instructions the AI writers follow, an example of a good step, and the marks a finished lesson gets.
+// Change the teaching here. Everything about files, limits and models is in make-lessons.mjs.
+import { S, I, N, B, A, O, E } from './ai.mjs'; import { SHOWS, TEACH, PASS, extras, cleanShow } from '../js/step.js'; import { KIT, kitList } from '../js/kit.js';
+export const STEP = { h: S, t: S, show: O({ k: E('none', ...Object.keys(SHOWS)), title: S, a: A(S), b: A(S), c: A(S) }), ex: S, slip: S, key: S };
+export const SCENES = A(O({ m: E(...Object.keys(KIT)), of: S, at: I, say: S }));
+const SUBJECTS = [
+  ['society', /ইতিহাস|সমাজ|সামাজিক|বাংলাদেশ|বিশ্বপরিচয়|ভূগোল|পৌরনীতি|নাগরিক|অর্থনীতি|সভ্যতা|history|social|geograph|civic|econom|global/i, `Tell it as cause and result: what the situation was, what people did, what changed. Use "time" for dates, "flow" for causes and results, "compare" for two periods, places or systems. Keep to what the pages say, in a calm and fair voice. Give names, places and dates exactly.`],
+  ['maths', /গণিত|হিসাববিজ্ঞান|পরিসংখ্যান|math|accounting|statistic/i, `This is a book of sums. Teach every rule through solving: first a small problem with easy numbers, then the rule, then why the rule works. At least half of the steps carry a "sum" picture that solves one problem completely, one operation on each line with its reason. Do not only talk about a method, show it being used. Work out every number twice.`],
+  ['science', /বিজ্ঞান|পদার্থ|রসায়ন|জীব|কৃষি|গার্হস্থ্য|স্বাস্থ্য|science|physics|chemistry|biology|agricultur|health/i, `Start from something the student can see, touch or try at home, then explain what happens inside it, then name it. Always say WHY something happens, not only that it happens. For a formula say what each letter means and its unit, and solve one small problem with a "sum" picture.`],
+  ['language', /বাংলা(?!দেশ)|ব্যাকরণ|সাহিত্য|english|আনন্দপাঠ|চারুপাঠ|সপ্তবর্ণা|সাহিত্য কণিকা|grammar|আরবি|arabic/i, `For a story, poem or essay: who, where, what happens and why, then what it means and what we can learn, always in your own words. Never copy lines of a poem or story. Explain hard words inside a sentence. For grammar: show an example sentence first, take it apart with a "parts" picture, then give the rule, then one example that looks right but is wrong.`],
+  ['ict', /তথ্য ও যোগাযোগ|তথ্য|আইসিটি|ict|computer|digital|প্রযুক্তি/i, `Explain with things the student uses: a phone, mobile banking, a shop. For anything that is done in steps, give the steps in order in a "flow" picture. For program code or number systems, work through one small example with a "sum" picture.`],
+  ['religion', /ইসলাম|হিন্দু|বৌদ্ধ|খ্রিষ্ট|খ্রিস্ট|কুরআন|আকাইদ|ফিকহ|হাদিস|ধর্ম|নৈতিক|islam|hindu|buddh|christian|quran|religio|moral|aqaid|fiqh|hadith/i, `Write with respect and state only what the pages say. Do not add rulings, opinions, comparisons or quotations of your own. Show how the teaching looks in daily behaviour. No 3D model of a holy person, a deity or a holy place.`],
+].map(([k, r, t]) => [k, new RegExp(r.source.normalize('NFC'), 'i'), t]);
+export const subject = name => (t => (SUBJECTS.find(([k, r]) => k === 'religion' && r.test(t)) || SUBJECTS.find(([, r]) => r.test(t)))?.[0] || 'general')(String(name).normalize('NFC'));
+const age = c => c <= 2 ? `The student is 6 to 8 years old and has just learned to read. t = 2 or 3 sentences of at most 7 words. Only words a small child says at home.` : c <= 5 ? `The student is 9 to 11 years old. t = 3 or 4 sentences of at most 11 words. No abstract words without something to picture.` : c <= 8 ? `The student is 12 to 14 years old. t = 3 to 5 sentences of at most 14 words. Explain each new term in the sentence where it appears.` : `The student is preparing for the ${c > 10 ? 'HSC' : 'SSC'} exam. t = 3 to 6 sentences of at most 18 words. Give the exact definition, conditions and units that an examiner wants, but first make the idea clear in plain words.`;
+const GOOD = {
+  bn: { weak: { h: 'বাষ্পীভবন', t: 'বাষ্পীভবন একটি গুরুত্বপূর্ণ প্রক্রিয়া। তরল পদার্থ বায়বীয় অবস্থায় পরিণত হওয়াকে বাষ্পীভবন বলে। এটি বিভিন্ন কারণে ঘটে।' }, good: { h: 'ভেজা কাপড়ের পানি বাতাসে মিশে যায়', t: 'ভেজা জামা রোদে দিলে কিছুক্ষণ পর শুকিয়ে যায়। পানিটা কিন্তু হারায় না। রোদের তাপে পানির কণা ছটফট করতে থাকে, আর ওপরের কণাগুলো ছুটে বাতাসে মিশে যায়। তরল এভাবে গ্যাস হয়ে উড়ে যাওয়াকে বলে বাষ্পীভবন।', show: { k: 'flow', title: 'ভেজা জামা শুকায় যেভাবে', a: ['রোদের তাপ', 'কণা জোরে নড়ে', 'কণা ছুটে বেরোয়', 'জামা শুকনো'], b: ['জামার পানি গরম হয়', 'তাপ মানে কণার নড়াচড়া', 'পানি বাষ্প হয়ে বাতাসে মেশে', 'পানি এখন বাতাসে'], c: [] }, ex: 'একই জামা ভাঁজ করে রাখলে সারা দিন ভেজা থাকে, মেলে দিলে এক ঘণ্টায় শুকায়। মেলে দিলে বেশি পানি একসঙ্গে বাতাসের ছোঁয়া পায়।', slip: 'অনেকে ভাবে পানি ফুটলে তবেই বাষ্প হয়। আসলে যেকোনো তাপমাত্রায় বাষ্পীভবন চলে, ফোটালে শুধু দ্রুত হয়।', key: 'তাপ বেশি, বাতাস বেশি, জায়গা বেশি: বাষ্পীভবন দ্রুত।' } },
+  en: { weak: { h: 'Evaporation', t: 'Evaporation is an important process. The change of a liquid into a gas is called evaporation. It happens for various reasons.' }, good: { h: 'The water in wet clothes goes into the air', t: 'Hang a wet shirt in the sun and soon it is dry. The water is not lost. The heat makes its tiny particles move faster, and those at the top fly off into the air. When a liquid turns into a gas like this, we call it evaporation.', show: { k: 'flow', title: 'How a wet shirt dries', a: ['Heat of the sun', 'Particles move faster', 'Particles fly off', 'Dry shirt'], b: ['The water gets warm', 'Heat means movement', 'Water becomes vapour in the air', 'The water is now in the air'], c: [] }, ex: 'Leave the shirt folded and it stays wet all day. Spread it out and it dries in an hour, because more water touches the air at once.', slip: 'Many think water must boil to become vapour. In fact it evaporates at any temperature, boiling only makes it faster.', key: 'More heat, more wind, more surface: faster evaporation.' } },
+};
+/** The heart of it all: how to plan and write the steps. */
+export function teaching(job, c, n) {
+  const cls = job.cls, sub = SUBJECTS.find(s => s[0] === subject(job.title)), g = GOOD[job.lang === 'en' ? 'en' : 'bn'];
+  return `You are the teacher this student will remember all their life. The student sits alone with a phone. There is nobody to ask, and one confusing step makes them close the lesson. ${age(cls)}
+PLAN FIRST, in your head: What must the student be able to DO at the end? Which ideas lead there, each one standing on the ones before? Where do students of this age get lost? What can they already see at home, in the field, at the market or at school in Bangladesh that is the same idea?
+${sub ? sub[2] + '\n' : ''}hook = a small puzzle from daily life that the student cannot quite answer yet, and can answer after the lesson. goal = what the student will be able to do, starting from "you can".
+summary = the steps, one idea in each, in the order they should be learned, about ${n} steps or more. Every fact, rule, example and kind of exercise must be taught in some step. Leave nothing out, and never squeeze several ideas into one step to save space.
+Each step has:
+h = the idea itself as a short sentence, not just a name.
+t = the explanation. Begin with something to see or feel, then what is going on, then why, and only then the name for it. Every sentence follows from the one before. Talk to the student.
+show = one picture that carries the idea of THIS step, for at least two of every three steps. Choose the kind that fits the idea and use different kinds. title = what the picture says. a, b, c are lists of the same length, every entry only a few words:
+  "flow" something that happens in order, or cause and result: a = 3 to 6 stages, b = what happens there.
+  "cycle" the same, when the end leads back to the beginning.
+  "compare" two things side by side: title = "first | second", a = what is compared, b = the first, c = the second.
+  "tree" kinds or parts of one whole: title = the whole, a = the kinds, b = an example of each.
+  "time" a = dates or stages, b = what happened.
+  "sum" one problem solved completely: title = the problem, a = every line of the working, b = the reason for that line. The last line is the answer.
+  "bars" amounts to compare: title = what and in which unit, a = names, b = only the number.
+  "formula" title = the formula, a = each letter, b = what it means, c = its unit.
+  "parts" a sentence, word, number or expression taken apart: title = the whole, a = its pieces in order, b = what each piece is.
+  Use "none" with empty lists only when no kind fits.
+ex = one NEW example, not in t: real things, real amounts, a place or name from Bangladesh. At most 2 sentences. For at least two of every three steps.
+slip = the wrong idea that students really have about this, then the right one. Leave empty when there is no real one, never invent a silly one.
+key = the one line to remember, short enough to say in one breath.
+A WEAK STEP, never write like this: ${JSON.stringify(g.weak)}
+Why it is weak: the heading is only a name, the definition comes before the student can picture anything, nothing says why, and "important process" and "various reasons" say nothing.
+A GOOD STEP on the same idea. Match its quality, not its topic or its sentences: ${JSON.stringify(g.good)}
+Never write: "in this chapter", "the book says", "is very important", "various", "etc.", empty praise, or a sentence that could stand in any lesson.`;
+}
+/** Which ready-made 3D models exist for this class, and how to choose. */
+export const models3d = (job, c) => `scenes = 3D models the student can turn, take apart and explore. They are ready-made, you only choose. ${c.part ? '0 to 2' : '0 to 4'}, each one only where it really shows what that step teaches. None is better than one that does not fit. m = the id, of = the choice written behind the model (empty when there is none), at = index of the step it belongs to, say = one sentence that tells the student what to look for in the model. The models:
+${kitList(job.cls)}`;
+export const quizRules = (job, c) => `quiz: ${c.part ? '10 to 14' : '16 to 20'} questions covering all the steps. Every question makes the student think: a new situation, a prediction, a cause, a mistake to find, a small sum. Not more than a third may be plain recall. 4 different options of about the same length, exactly one correct. Each wrong option is what a student gets by one real mistake, never a joke. a = index of the correct option. why = one or two sentences: why it is right, and what is wrong with the most tempting other one. p = page number of that step. lv: 1 recall, 2 understand, 3 apply to a new situation. s = index of the step it belongs to. No "all of the above", no "which is correct?" without saying about what, no two questions the same. Work out every answer before writing it.
+match: 4 to 6 pairs, each left fits one right only. bins and items: two categories and 6 to 8 things. orderTitle and order: 3 to 6 things in their one correct order (time, size, steps). Leave any of these empty when the chapter does not suit it.
+written: ${job.cls > 5 ? '2 creative questions in the Bangladeshi style: a short original stem from daily life, then four parts worth 1, 2, 3 and 4 marks' : '3 short written questions, stem may be empty'}, each part with marks m and a model answer a that would get full marks.`;
+const ACTS = `acts: 2 to 4 activities, different kinds, each at = index of its step:
+"story": text = a short everyday situation that needs this lesson, title = what do you do?, options = 2 or 3 choices, ok = true for the good one, say = what happens next for each choice.
+"pickall": title = "tap everything that ...", options = 5 to 7 things, ok = true for 2 to 5 of them, say = why.
+"tune": only when a real formula or rule connects numbers. vars = 1 to 3 sliders (id = one Latin letter, n = name, min, max, step, start, unit), out = the result (n = name, f = formula using only those ids, numbers, + - * / ^ ( ) and sqrt, unit), title = what to try, text = what to notice.
+"guess": a number from the lesson worth being surprised by: title = the question, min, max, answer, unit, text = one sentence about the real answer.`;
+/** The second teacher: reads the whole lesson as a strict colleague and hands back the steps that must be better. */
+export const askPolish = (job, c, L, about, list, bad, notes) => `Below is a lesson another teacher wrote on ${about}, for a Class ${job.cls} student. Write in ${L}. You are the head teacher, and only the best leaves your desk. Read it as the weakest student in the class: where would they stop understanding? Then make it better.
+fix = every step that is not yet excellent, written again completely (i = its index; h, t, show, ex, slip and key all filled in as below). ${bad.length ? 'At least the steps named under PROBLEMS, and any other that is dull, unclear, too short to understand, or without a reason why.' : 'Any that is dull, unclear, too short to understand, or without a reason why.'} Leave out the steps that are already excellent. Keep every fact of the old step. Add only everyday examples and explanations that you are certain of. Do not change the order or the number of steps.
+HOW A GOOD STEP IS WRITTEN
+${teaching(job, c, list.length)}
+${models3d(job, c)}
+${ACTS}
+Maths as plain text with Unicode signs, no LaTeX.
+PROBLEMS
+${bad.map(x => `${x.i === undefined ? 'whole lesson' : 'step ' + x.i}: ${x.why}`).join('\n') || '(none found by the computer)'}
+STEPS
+${list.map((s, i) => `${i}. ${JSON.stringify({ h: s.h, t: s.t, ...extras(s) })}`).join('\n')}${notes ? `\nNOTES FROM THE BOOK, for facts only\n${notes}` : ''}`;
+const DULL = (r => new RegExp(r.source.normalize('NFC'), 'i'))(/(এই|এ) (অধ্যায়|পাঠ|অধ্যায়ে|পাঠে)|বইয়ে বলা|পাঠ্যবইয়ে|খুবই? গুরুত্বপূর্ণ|বিভিন্ন কারণে|ইত্যাদি ইত্যাদি|in this (chapter|lesson)|the (text)?book says|very important|various (reasons|factors)/i), sent = t => String(t).match(/[^।.?!]+(?:[।.?!](?!\s|$)[^।.?!]*)*[।.?!]*/g)?.map(x => x.trim()).filter(Boolean) || [];
+/** What is wrong with a lesson, step by step, as far as a computer can see it, and its mark out of 100. */
+export function inspect(list, job) {
+  const bad = [], n = list.length, long = job.cls <= 2 ? 11 : job.cls <= 5 ? 16 : job.cls <= 8 ? 20 : 26, x = list.map(extras), say = (i, why) => bad.push({ i, why }); let clear = 0;
+  list.forEach((s, i) => { const t = sent(s.t), w = t.map(y => y.split(/\s+/).length), before = bad.length; if (t.length < (job.cls <= 2 ? 2 : 3)) say(i, 'too short to understand, explain it with a beginning, a reason and a result'); if (w.some(k => k > long)) say(i, `a sentence is too long (${Math.max(...w)} words), split it`); if (DULL.test(s.t.normalize('NFC'))) say(i, 'uses an empty phrase'); if (s.h.trim().split(/\s+/).length < 2) say(i, 'the heading is only a name, make it say the idea'); if (list.some((y, j) => j < i && y.h.trim() === s.h.trim())) say(i, 'same heading as an earlier step'); if (s.show?.k && s.show.k !== 'none' && !x[i].show) say(i, 'its picture is incomplete: lists of the same length, and "first | second" as the title of compare'); if (bad.length === before) clear++; });
+  const lack = (k, share, why) => { const none = x.map((y, i) => y[k] ? -1 : i).filter(i => i >= 0), need = Math.ceil(n * share) - (n - none.length); if (need > 0) none.sort((a, b) => list[b].t.length - list[a].t.length).slice(0, need).forEach(i => say(i, why)); return Math.min(1, (n - none.length) / Math.max(1, Math.ceil(n * share))); };
+  const shows = lack('show', .6, 'has no picture (show)'), exs = lack('ex', .6, 'has no example from daily life'), keys = lack('key', .7, 'has no line to remember'), slips = lack('slip', .25, 'say what students often get wrong here'), kinds = new Set(x.map(y => y.show?.k).filter(Boolean)).size, want = Math.min(3, Math.ceil(n / 3)), sums = x.filter(y => y.show?.k === 'sum').length;
+  if (kinds < want) bad.push({ why: `only ${kinds} kind(s) of picture, use at least ${want}` }); const math = subject(job.title) === 'maths' ? Math.min(1, sums / Math.max(1, Math.ceil(n * .35))) : 1; if (math < 1) bad.push({ why: 'too few problems are solved line by line ("sum" pictures)' });
+  return { bad: bad.slice(0, 60), score: Math.round((n ? clear / n : 0) * 35 + shows * 22 + exs * 18 + keys * 8 + slips * 7 + Math.min(1, kinds / want) * 5 + math * 5) };
+}
+export { cleanShow, extras, TEACH, PASS };

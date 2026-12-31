@@ -60,11 +60,14 @@ export const GOAL = { pages: 3, quiz: 5, cards: 5 };
 export function today() { const k = dayKey(); return S.days[k] ||= { pages: 0, quiz: 0, cards: 0 }; }
 export const stitches = d => !d ? 0 : ['pages', 'quiz', 'cards'].filter(k => (d[k] || 0) >= GOAL[k]).length;
 export const touched = d => !!d && (d.pages || d.quiz || d.cards) > 0;
+/** Test users, named by the owner in the admin panel, may look at every class. Their own class stays on record; this only changes what they see. */
+export function viewAs(cls, stream) { S.home ||= { ...S.me }; const h = S.home; if (!streamsFor(+cls).includes(stream)) stream = 'bn'; if (+cls === +h.cls && stream === h.stream) goHome(); else { S.me = { ...S.me, cls: +cls, stream }; delete S.me.group; save(true); } }
+export function goHome() { if (S.home) { S.me = S.home; delete S.home; save(true); } }
 // ---- Points. Only right answers earn them, and harder ones earn more. ----
 export const NEED = 1000; // points in one class's games that open the next class
 let zoneCls = null; export const setZone = c => { zoneCls = c; }; export const zoneNow = () => zoneCls || S.me?.cls || 1;
 /** Own class and every class below are open. Each class above opens with points earned in the one before it. */
-export function unlocked(c) { if (c <= +S.me.cls) return true; for (let k = +S.me.cls; k < c; k++) if ((S.zone[k] || 0) < NEED) return false; return c <= 12; }
+export function unlocked(c) { if (S.tester || c <= +S.me.cls) return true; for (let k = +S.me.cls; k < c; k++) if ((S.zone[k] || 0) < NEED) return false; return c <= 12; }
 export const points = () => { const y = String(new Date().getFullYear()); return Object.entries(S.days).reduce((a, [k, d]) => a + (k.startsWith(y) ? d.pts || 0 : 0), 0); };
 export function award(p) {
   const c = zoneNow(), below = Math.max(0, S.me.cls - c); p = Math.max(1, Math.round(p * Math.max(.2, 1 - .2 * below))); // easier classes pay less
@@ -112,7 +115,7 @@ export const testCounts = () => getJSON('data/packs/tests.json').catch(() => ({}
 export const site = { top: 10, login: true, approval: false, progress: true, ask: {}, courses: {}, hide: [], hideQ: [], checked: [], say: {}, notice: {} };
 export const loadSite = () => fetch('data/settings.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(s => Object.assign(site, s)).catch(() => site);
 const madePacks = {}; export const holdPack = p => { madePacks[p.book + ':' + p.no] = p; };
-export const getPack = (book, file) => file.startsWith('made:') ? Promise.resolve(madePacks[file.slice(5)]) : getJSON(`data/packs/${book}/${file}`).then(p => site.checked.includes(`${book}:${p.no}`) ? { ...p, reviewed: true } : p);
+export const getPack = (book, file) => file.startsWith('made:') ? Promise.resolve(madePacks[file.slice(5)]) : getJSON(`data/packs/${book}/${file}`).then(p => p.scenes?.length || p.scene ? import('./scenes.js').then(m => m.readyScenes(p)) : p).then(p => site.checked.includes(`${book}:${p.no}`) ? { ...p, reviewed: true } : p);
 
 export const STREAMS = {
   bn: ['বাংলা ভার্সন', 'Bangla version'], en: ['ইংরেজি ভার্সন', 'English version'],
