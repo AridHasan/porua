@@ -1473,7 +1473,17 @@
  },
  "1yofkAU1FjyoYcx2nZGEqhlnH4xbE9YHJ": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Values",
+    "from": 1,
+    "to": 39,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 137,
   "toc": [
    {
@@ -1521,6 +1531,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ": {
@@ -2286,7 +2300,17 @@
  },
  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Numbers",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -2370,6 +2394,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1UUENxZqFaumaueCb6ygHadr5Bv1Noi4w": {
@@ -2472,7 +2500,17 @@
  },
  "1jn-X5lOgECnoypp29eYtYAw_DHZ9qhm6": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 154,
   "toc": [
    {
@@ -2541,7 +2579,11 @@
     "from": 139,
     "to": 150
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk": {
   "class": 3,
@@ -2618,7 +2660,17 @@
  },
  "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আমরা সবাই মানুষ",
+    "from": 17,
+    "to": 25,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -2700,7 +2752,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1WWn8zYXo56hGUYzl20_TJokOgr05ltig": {
   "class": 3,
@@ -7912,7 +7968,19 @@
  },
  "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 10,
+    "to": 48,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 137,
   "toc": [
    {
@@ -7957,7 +8025,11 @@
     "from": 134,
     "to": 137
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1lHtDGleEErb82E6A1dy2W4tO9iduVfXz": {
   "class": 6,

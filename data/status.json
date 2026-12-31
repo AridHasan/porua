@@ -1,9 +1,9 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T04:46:04.845Z",
+ "at": "2026-12-31T05:08:22.773Z",
  "running": true,
  "books": 450,
- "done": 44,
+ "done": 49,
  "whole": 8,
  "waiting": [
   "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz",
@@ -43,10 +43,7 @@
   "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5",
   "1QgTfOFPGli-OlXPVrOMioKGNmcyFN-VW",
   "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq",
-  "1yofkAU1FjyoYcx2nZGEqhlnH4xbE9YHJ",
-  "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC",
   "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC",
-  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n",
   "1UUENxZqFaumaueCb6ygHadr5Bv1Noi4w",
   "1ACMCZw6qi8cC-K8n7Q7Na7jiFEKHzmiY",
   "1H4X4rFWz2gnNHBdPfBUcBw-E0tuHpLLR",
@@ -64,7 +61,6 @@
   "1UqalVZOhbNe7DXcDz-pCmjldrrR5Ebki",
   "1Y_RjYybrW9YzXgsF517SFUlxshu2jOYb",
   "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ",
-  "1jn-X5lOgECnoypp29eYtYAw_DHZ9qhm6",
   "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk",
   "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0",
   "1c4IxTVZLnNXnI1t2aCWSKWuHCxT988NL",
@@ -84,7 +80,6 @@
   "1JREgHyx6ItBsTbD2QwuaNe1Snih4EgC2",
   "1MKVd6iyIwt9-4frohPbmw9aodZ2FEDkj",
   "1M41ItDU7oGZwVjkHo_wX8xKznfCUa5U4",
-  "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw",
   "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
   "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB",
   "1WwAgcX-CxgYEZv9kmjDDW5M-qzSJFxa3",
@@ -406,8 +401,8 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 46,
- "problems": 1,
+ "chapters": 51,
+ "problems": 2,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 1,
@@ -418,16 +413,16 @@
    "tokens": 5842
   },
   "gemma-4-31b-it": {
-   "calls": 424,
-   "tokens": 592478
+   "calls": 461,
+   "tokens": 648005
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1443,
-   "tokens": 1983720
+   "calls": 1478,
+   "tokens": 2046365
   },
   "gemini-decision-2": {
-   "calls": 46,
-   "tokens": 129435
+   "calls": 58,
+   "tokens": 215552
   }
  },
  "log": [
@@ -445,13 +440,13 @@
   },
   {
    "d": "2026-12-31",
-   "books": 44,
+   "books": 49,
    "of": 442,
-   "chapters": 46
+   "chapters": 51
   }
  ],
  "pace": {
-  "each": 280,
-  "took": 1048
+  "each": 275,
+  "took": 1036
  }
 }
