@@ -1,0 +1,1370 @@
+{
+ "book": "1nbu5OQxUUXQ3aqmrnu8bIxvH7soILyRz",
+ "no": 1,
+ "title": "Introducing Information and Communication Technology",
+ "lang": "en",
+ "from": 6,
+ "to": 24,
+ "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+ "checkedBy": "gemini-3.5-flash-lite, gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T11:14:15.284Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Did you know that a tiny mobile phone in your pocket is more powerful than the first computer ever built, which took up an entire house?",
+ "goal": "By the end of this lesson, you will understand what ICT is, how it transforms raw data into useful information, and how it is changing our world.",
+ "summary": [
+  {
+   "h": "What is ICT?",
+   "t": "ICT stands for Information and Communication Technology. It includes tools like computers, radios, and mobile phones. These tools help us send, receive, and store information.",
+   "p": 6
+  },
+  {
+   "h": "Learning Goals",
+   "t": "In this chapter, you will learn to define ICT and understand the difference between data and information. You will also explore how ICT is used, why it is important, and how to create a school poster using digital tools.",
+   "p": 6
+  },
+  {
+   "h": "Real-life Examples",
+   "t": "ICT helps fishermen get weather news via radio. Farmers learn new techniques from TV. Students get exam results via SMS and research topics using the internet.",
+   "p": 7
+  },
+  {
+   "h": "Connecting People and Sharing Information",
+   "t": "ICT helps people stay connected and share important information easily. This includes updates like weather news, farming advice, exam results, research findings, and entertainment.",
+   "p": 8
+  },
+  {
+   "h": "Fast Communication",
+   "t": "Modern technology allows us to communicate instantly. We can now send letters, voice messages, pictures, and videos to anyone in just a few seconds.",
+   "p": 9
+  },
+  {
+   "h": "The Digital Age",
+   "t": "We live in a digital age where technology makes life comfortable. We call the world a Global Village because we can communicate instantly. However, we must be careful as some technology can be harmful.",
+   "p": 10
+  },
+  {
+   "h": "Data vs. Information",
+   "t": "Data are raw facts without meaning. Information is data that has been processed to have meaning. Information helps us gain knowledge.",
+   "p": 12
+  },
+  {
+   "h": "The Power of ICT",
+   "t": "ICT has evolved from simple writing to the Information Super Highway. It is changing fields like medicine and science. Anyone can use ICT to change the world.",
+   "p": 14
+  },
+  {
+   "h": "ICT Devices and Evolution",
+   "t": "Computers have evolved from bulky CPUs and monitors into laptops, tablets, and smartphones. Mobile phones now allow us to browse the internet and communicate instantly.",
+   "p": 15
+  },
+  {
+   "h": "What is ICT?",
+   "t": "ICT does more than just move information. It helps us process and analyze data using computers to create knowledge.",
+   "p": 15
+  },
+  {
+   "h": "ICT and Social Life",
+   "t": "Some people spend too much time on digital communication. This can make them unsocial because they mistake it for real human interaction.",
+   "p": 15
+  },
+  {
+   "h": "Social Communication and Entertainment",
+   "t": "Mobile phones enable SMS, email, chatting, and social media. Entertainment relies on ICT for books, movies, music, and games, but indoor computer games must be controlled.",
+   "p": 16
+  },
+  {
+   "h": "ICT in Entertainment",
+   "t": "We use ICT to read books, watch movies, listen to songs, and play games. We can even watch big football and cricket matches at home. However, children should not spend too much time on games indoors, as it can hurt their physical and mental growth.",
+   "p": 16
+  },
+  {
+   "h": "ICT in Education",
+   "t": "ICT makes learning interesting and removes the need to memorize without understanding. Thousands of books can be stored in an e-book device.",
+   "p": 17
+  },
+  {
+   "h": "ICT in Healthcare",
+   "t": "Doctors use modern ICT instruments to diagnose diseases. They also use ICT to keep patient medical histories organized.",
+   "p": 17
+  },
+  {
+   "h": "ICT in Medical Treatment and Research",
+   "t": "Medical diagnosis is easier with modern instruments, and telemedicine provides medical services over the phone. Scientists use ICT for complex research like discovering the genome sequence of jute.",
+   "p": 18
+  },
+  {
+   "h": "ICT in Agriculture and Safety",
+   "t": "Farmers get help through radio, TV, websites, and mobile phones. ICT also saves lives by warning people in coastal areas about disasters via radio and TV.",
+   "p": 18
+  },
+  {
+   "h": "ICT in Agriculture and Weather",
+   "t": "Farmers get solutions through agricultural websites and mobile phones. ICT weather forecasts provide advance warnings for cyclonic storms to save lives.",
+   "p": 19
+  },
+  {
+   "h": "Mass Media, Publication, and Banking",
+   "t": "Mass media shares news globally, and government textbooks use ICT for publication and e-books. Banking services allow deposits and withdrawals anytime using ATM cards and online services.",
+   "p": 20
+  },
+  {
+   "h": "ICT in Education",
+   "t": "The government uses ICT to make attractive illustrations for 40 crore new books every year. Students can also download e-books from the NCTB website.",
+   "p": 20
+  },
+  {
+   "h": "ICT in Arts, Commerce, and Governance",
+   "t": "Animation brings extinct animals to life in arts and culture. E-commerce enables online shopping, e-governance speeds up official work, and police use close-circuit cameras.",
+   "p": 21
+  },
+  {
+   "h": "ICT in Science and Security",
+   "t": "Animation can bring extinct animals like the T-rex to life. Police use ICT and CCTV cameras to monitor areas and catch criminals.",
+   "p": 21
+  },
+  {
+   "h": "ICT in Industry and Economy",
+   "t": "Defence, factories, and transport all depend on ICT. Countries that use ICT to analyze information become the wealthiest in the world.",
+   "p": 21
+  },
+  {
+   "h": "Significance of ICT and Knowledge",
+   "t": "ICT completely changes sectors and makes our lives easier. Knowledge is the best asset of a nation, and countries using ICT to analyse information are the wealthiest.",
+   "p": 22
+  },
+  {
+   "h": "Everyday Uses of ICT",
+   "t": "ICT is used in daily tools like digital cameras, washing machines, microwave ovens, CT scanners, and GPS for driving cars.",
+   "p": 23
+  },
+  {
+   "h": "Examples of ICT in Daily Life",
+   "t": "We use ICT in many ways: mobile phones, digital cameras, PCs, and TVs. It is also in ATMs, washing machines, microwave ovens, e-books, and CT scans.",
+   "p": 23
+  },
+  {
+   "h": "Sample Questions",
+   "t": "You can practice with multiple-choice questions and reading passages. These cover topics like opening a bank account for scholarship money and ICT inventions. You can also answer short questions about the global village, ATM cards, and agricultural technology.",
+   "p": 24
+  },
+  {
+   "h": "Review and Practice",
+   "t": "Practice questions include how to open a bank account for scholarship money. You should also study the benefits and negative impacts of ICT.",
+   "p": 24
+  }
+ ],
+ "words": [
+  {
+   "w": "ICT",
+   "m": "Tools used to send, receive, and store information."
+  },
+  {
+   "w": "Data",
+   "m": "Raw facts or figures without context."
+  },
+  {
+   "w": "Information",
+   "m": "Data that has been processed to have meaning."
+  },
+  {
+   "w": "Global Village",
+   "m": "The world connected by technology for instant communication."
+  },
+  {
+   "w": "Digital Age",
+   "m": "The current era defined by digital electronics."
+  },
+  {
+   "w": "Information Super Highway",
+   "m": "The network that makes sharing information easy globally."
+  },
+  {
+   "w": "Smartphone",
+   "m": "A small mobile phone with advanced computing capabilities and internet access."
+  },
+  {
+   "w": "E-book",
+   "m": "A digital version of a book that can be read on a device like an e-book reader or computer."
+  },
+  {
+   "w": "Telemedicine",
+   "m": "Providing medical services over the telephone or internet."
+  },
+  {
+   "w": "Genome",
+   "m": "The complete set of genetic material of an organism."
+  },
+  {
+   "w": "ATM",
+   "m": "Automated Teller Machine used for banking transactions like withdrawing money."
+  },
+  {
+   "w": "E-commerce",
+   "m": "Buying and selling goods and services on the internet."
+  },
+  {
+   "w": "E-governance",
+   "m": "Performing official government work using ICT systems."
+  },
+  {
+   "w": "GPS",
+   "m": "Global Positioning System used for navigation and finding locations."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the difference between data and information?",
+   "a": "Data is raw facts; information is processed data with meaning."
+  },
+  {
+   "q": "What does ICT stand for?",
+   "a": "Information and Communication Technology."
+  },
+  {
+   "q": "Why is the world called a Global Village?",
+   "a": "Because technology allows us to communicate with anyone instantly."
+  },
+  {
+   "q": "What is the role of a computer in processing?",
+   "a": "It processes data to generate useful information."
+  },
+  {
+   "q": "Name one way ICT helps farmers.",
+   "a": "By providing information on new farming techniques via TV."
+  },
+  {
+   "q": "What devices can store thousands of books in digital form?",
+   "a": "E-book devices"
+  },
+  {
+   "q": "What is medical service over the telephone called?",
+   "a": "Telemedicine"
+  },
+  {
+   "q": "What scientific sequence of jute was discovered using ICT?",
+   "a": "Genome sequence"
+  },
+  {
+   "q": "What card is used at an ATM to withdraw money?",
+   "a": "ATM card"
+  },
+  {
+   "q": "What system allows shopping on the internet?",
+   "a": "E-commerce"
+  },
+  {
+   "q": "What system is used for navigation while driving a car?",
+   "a": "GPS"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the main purpose of ICT?",
+   "o": [
+    "To make computers",
+    "To transfer, preserve, and analyze information",
+    "To watch movies only",
+    "To replace teachers"
+   ],
+   "a": 1,
+   "why": "ICT is defined as the technology used to transfer, preserve, and analyze information.",
+   "p": 11,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Which of these is an example of data?",
+   "o": [
+    "A student's name",
+    "A list of random numbers",
+    "A report card",
+    "A weather forecast"
+   ],
+   "a": 1,
+   "why": "Data are raw facts or figures without context or meaning.",
+   "p": 12,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Why is the world called a Global Village?",
+   "o": [
+    "Because everyone lives in one village",
+    "Because technology connects us instantly",
+    "Because we all use the same computers",
+    "Because there are no more countries"
+   ],
+   "a": 1,
+   "why": "Technology allows us to communicate instantly, making the world feel like a small village.",
+   "p": 10,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "What did people use to transfer information before the invention of paper?",
+   "o": [
+    "Computers",
+    "Clay, stones, and barks",
+    "Mobile phones",
+    "Radio"
+   ],
+   "a": 1,
+   "why": "Before paper, people wrote on clay, stones, and barks to preserve information.",
+   "p": 9,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How did Hasan earn Tk 1,500,000.00?",
+   "o": [
+    "By winning a lottery",
+    "By selling strawberries",
+    "By working in a bank",
+    "By fishing"
+   ],
+   "a": 1,
+   "why": "Hasan learned about cultivating strawberries from a TV program and earned money by selling them.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the correct order in the knowledge pyramid from bottom to top?",
+   "o": [
+    "Data, Information, Knowledge, Wisdom",
+    "Wisdom, Knowledge, Information, Data",
+    "Information, Data, Knowledge, Wisdom",
+    "Data, Knowledge, Information, Wisdom"
+   ],
+   "a": 0,
+   "why": "The pyramid starts with raw data at the base and builds up to wisdom.",
+   "p": 12,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What was the name of the first computer?",
+   "o": [
+    "Apple",
+    "ENIAC",
+    "Super Computer",
+    "Digital"
+   ],
+   "a": 1,
+   "why": "The first computer was named ENIAC and it required a big house.",
+   "p": 11,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "What makes information useful?",
+   "o": [
+    "It should be long and complex",
+    "It should be clear, concise, and relevant",
+    "It should be kept secret",
+    "It should be written on paper"
+   ],
+   "a": 1,
+   "why": "To be useful, information must be clear, concise, relevant, and necessary.",
+   "p": 13,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is true about modern technology?",
+   "o": [
+    "It is always good for the environment",
+    "It is only for rich people",
+    "It can sometimes be harmful",
+    "It has not changed our lives"
+   ],
+   "a": 2,
+   "why": "While technology makes life comfortable, some can be dangerous or harmful to the environment.",
+   "p": 10,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "How did Rashed get information for his essay?",
+   "o": [
+    "From a radio",
+    "From the internet",
+    "From a newspaper",
+    "From his teacher"
+   ],
+   "a": 1,
+   "why": "Rashed used the internet on a computer to download information about the liberation war.",
+   "p": 8,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What has connected the world into a global village?",
+   "o": [
+    "Computer",
+    "Internet",
+    "Land phone",
+    "Mobile phone"
+   ],
+   "a": 1,
+   "why": "The internet connects the world into a global village.",
+   "p": 24,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What can children use to store thousands of books instead of carrying heavy bags?",
+   "o": [
+    "Television",
+    "E-book device",
+    "Microwave oven",
+    "ATM card"
+   ],
+   "a": 1,
+   "why": "E-book devices allow students to keep thousands of books.",
+   "p": 17,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "What is medical treatment over the telephone called?",
+   "o": [
+    "E-commerce",
+    "Telemedicine",
+    "E-governance",
+    "Genome"
+   ],
+   "a": 1,
+   "why": "Medical services over telephone are called telemedicine.",
+   "p": 18,
+   "lv": 1,
+   "s": 15
+  },
+  {
+   "q": "Which scientific discovery in Bangladesh was conducted using ICT?",
+   "o": [
+    "Genome sequence of jute",
+    "Solar system",
+    "Water cycle",
+    "Gravity"
+   ],
+   "a": 0,
+   "why": "Scientists discovered the genome sequence of jute using ICT.",
+   "p": 18,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "How can farmers get solutions to their agricultural problems quickly?",
+   "o": [
+    "Through mobile phones and websites",
+    "By watching cartoon movies",
+    "Using ATM cards",
+    "Through close-circuit cameras"
+   ],
+   "a": 0,
+   "why": "Farmers can have solutions to agricultural problems through mobile phones and websites.",
+   "p": 18,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "Why is advance weather forecasting important for coastal people?",
+   "o": [
+    "To plan picnics",
+    "To warn them about cyclonic storms",
+    "To play computer games",
+    "To buy books"
+   ],
+   "a": 1,
+   "why": "Advance weather warnings help protect people from devastating cyclonic storms.",
+   "p": 19,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "What system allows shopping on the internet instead of going to physical shops?",
+   "o": [
+    "E-governance",
+    "E-commerce",
+    "Telemedicine",
+    "GPS"
+   ],
+   "a": 1,
+   "why": "E-commerce is the system of doing shopping on the internet.",
+   "p": 21,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "What is considered the best asset of a nation today?",
+   "o": [
+    "Petroleum",
+    "Iron-mine",
+    "Gold mine",
+    "Knowledge"
+   ],
+   "a": 3,
+   "why": "Knowledge born from analysis of information is considered the best asset of a nation.",
+   "p": 22,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "Which technology is used for driving a car and finding locations?",
+   "o": [
+    "GPS",
+    "ATM",
+    "CT scan",
+    "Microwave"
+   ],
+   "a": 0,
+   "why": "GPS is used for driving cars and navigation.",
+   "p": 23,
+   "lv": 1,
+   "s": 24
+  }
+ ],
+ "fill": [
+  {
+   "t": "Tools like computers and mobile phones are part of ___.",
+   "o": [
+    "ICT",
+    "Data",
+    "Paper"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Shraboni received her exam results through an ___.",
+   "o": [
+    "SMS",
+    "Radio",
+    "Letter"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "We call the current era the ___ age.",
+   "o": [
+    "digital",
+    "stone",
+    "paper"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Raw facts without context are called ___.",
+   "o": [
+    "data",
+    "knowledge",
+    "wisdom"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "The ___ makes sharing information easy for everyone.",
+   "o": [
+    "Information Super Highway",
+    "Post office",
+    "Ship"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Computers have become smaller like notebooks, tablets, or ___.",
+   "o": [
+    "smartphones",
+    "televisions",
+    "radios"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Some people spend too much time on mechanical communication and become ___.",
+   "o": [
+    "unsocial",
+    "farmers",
+    "scientists"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "Students will be able to keep thousands of books along with textbooks in an ___ device.",
+   "o": [
+    "e-book",
+    "audio",
+    "video"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Medical services provided over telephone is called ___.",
+   "o": [
+    "telemedicine",
+    "e-commerce",
+    "e-governance"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "ICT weather forecasts help warn coastal people about cyclonic ___.",
+   "o": [
+    "storms",
+    "droughts",
+    "volcanoes"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "Account holders can withdraw money at any moment by using bank cards where ___ is available.",
+   "o": [
+    "ATM",
+    "GPS",
+    "SMS"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "Police departments largely use ICT and ___ cameras to arrest offenders.",
+   "o": [
+    "close-circuit",
+    "digital",
+    "polaroid"
+   ],
+   "a": 0,
+   "s": 20
+  },
+  {
+   "t": "The country that has educated people and knowledge is practiced is the most ___ country.",
+   "o": [
+    "resourceful",
+    "populated",
+    "isolated"
+   ],
+   "a": 0,
+   "s": 23
+  },
+  {
+   "t": "Drivers can use ___ to navigate and drive cars.",
+   "o": [
+    "GPS",
+    "ATM",
+    "SMS"
+   ],
+   "a": 0,
+   "s": 24
+  }
+ ],
+ "match": [
+  [
+   "Data",
+   "Raw facts"
+  ],
+  [
+   "Information",
+   "Processed data"
+  ],
+  [
+   "ENIAC",
+   "First computer"
+  ],
+  [
+   "Global Village",
+   "Connected world"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Old Methods",
+   "Modern Methods"
+  ],
+  "items": [
+   [
+    "Writing on bark",
+    0
+   ],
+   [
+    "Sending an SMS",
+    1
+   ],
+   [
+    "Writing on clay",
+    0
+   ],
+   [
+    "Using the internet",
+    1
+   ],
+   [
+    "Writing on stone",
+    0
+   ],
+   [
+    "Using a multimedia projector",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Evolution of Information Transfer",
+  "items": [
+   "Writing on clay and stones",
+   "Writing on paper",
+   "Sending letters by ship or train",
+   "Using the internet and wireless technology"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Your friend is confused about why their marks in different subjects are called 'data' but the report card is called 'information'.",
+   "parts": [
+    {
+     "q": "Define data in this context.",
+     "m": 1,
+     "a": "Data are the individual marks in each subject."
+    },
+    {
+     "q": "Explain why the report card is information.",
+     "m": 2,
+     "a": "The report card processes those marks to give a meaningful summary like GPA."
+    },
+    {
+     "q": "Give another example of data.",
+     "m": 3,
+     "a": "A list of temperatures for a week."
+    },
+    {
+     "q": "How does that data become information?",
+     "m": 4,
+     "a": "By calculating the average temperature to understand the weather trend."
+    }
+   ]
+  },
+  {
+   "stem": "Technology has changed how we communicate. Think about how your grandparents communicated compared to you.",
+   "parts": [
+    {
+     "q": "How did they send messages?",
+     "m": 1,
+     "a": "They sent letters by post."
+    },
+    {
+     "q": "How long did it take?",
+     "m": 2,
+     "a": "It took one to two weeks."
+    },
+    {
+     "q": "How do you send messages now?",
+     "m": 3,
+     "a": "I use mobile phones or the internet."
+    },
+    {
+     "q": "How long does it take now?",
+     "m": 4,
+     "a": "It takes only a few seconds."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim uses a smartphone to read e-books, check weather forecasts, and communicate with his friends.",
+   "parts": [
+    {
+     "q": "What device is Rahim using?",
+     "m": 1,
+     "a": "Smartphone."
+    },
+    {
+     "q": "Name two ways Rahim uses this device based on the stem.",
+     "m": 2,
+     "a": "Reading e-books and checking weather forecasts."
+    },
+    {
+     "q": "Explain how e-books help students in education.",
+     "m": 3,
+     "a": "E-books allow students to keep thousands of books in a small device so they do not need to carry a heavy bag full of books."
+    },
+    {
+     "q": "Describe how weather forecasts help protect people in coastal areas.",
+     "m": 4,
+     "a": "Weather forecasts provide advance news of rain and cyclonic storms so coastal people can be warned through radio and television to prevent loss of lives."
+    }
+   ]
+  },
+  {
+   "stem": "Mina's father visits an ATM booth to withdraw money and uses online services for his bank account.",
+   "parts": [
+    {
+     "q": "Where does Mina's father go to withdraw money?",
+     "m": 1,
+     "a": "An ATM booth."
+    },
+    {
+     "q": "What card does he need for banking transactions at the ATM?",
+     "m": 2,
+     "a": "An ATM card or bank card."
+    },
+    {
+     "q": "Explain how banking services have become easier with ICT.",
+     "m": 3,
+     "a": "Account holders can deposit and collect money from any of the branches at any moment using online services and ATM cards without visiting a specific bank branch."
+    },
+    {
+     "q": "Discuss how knowledge and ICT make a country wealthy and resourceful.",
+     "m": 4,
+     "a": "Knowledge is born from the analysis of information. Countries that collect and analyse information using ICT are able to build prosperous nations, making knowledge the best asset instead of traditional physical resources."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Can you identify three pieces of technology in your home and explain how they help your family?",
+  "How does the internet help you learn new things for your school projects?",
+  "How does your family use information and communication technology at home for entertainment or banking?",
+  "In what ways can your school use ICT devices like computers or e-books to make learning more interesting?"
+ ],
+ "scenes": [
+  {
+   "title": "ICT Devices Collection",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Smartphone",
+     "d": "A mobile device for communication and internet.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      1,
+      0.1
+     ],
+     "c": "#000000"
+    },
+    {
+     "n": "Smartphone Screen",
+     "d": "The display area of the phone.",
+     "s": "box",
+     "p": [
+      0,
+      0.05,
+      0.06
+     ],
+     "z": [
+      0.45,
+      0.9,
+      0.04
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Radio",
+     "d": "A device for listening to news and music.",
+     "s": "box",
+     "p": [
+      -1.5,
+      0,
+      0
+     ],
+     "z": [
+      0.8,
+      1,
+      2
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Radio Dial",
+     "d": "The tuning knob for radio stations.",
+     "s": "cylinder",
+     "p": [
+      -1.5,
+      0.5,
+      0
+     ],
+     "z": [
+      0.2,
+      0.2,
+      0.1
+     ],
+     "c": "#C0C0C0"
+    },
+    {
+     "n": "Television",
+     "d": "A large screen for watching news or shows.",
+     "s": "box",
+     "p": [
+      1.5,
+      0.5,
+      0
+     ],
+     "z": [
+      2,
+      1.5,
+      0.2
+     ],
+     "c": "#333333"
+    },
+    {
+     "n": "TV Screen",
+     "d": "The display part of the tube.",
+     "s": "box",
+     "p": [
+      1.5,
+      0.5,
+      0
+     ],
+     "z": [
+      1.8,
+      1.3,
+      0.05
+     ],
+     "c": "#ADD8E6"
+    }
+   ]
+  },
+  {
+   "title": "Fisherman's Communication",
+   "at": 2,
+   "parts": [
+    {
+     "n": "Boat",
+     "d": "A simple boat for fishing.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      -1
+     ],
+     "z": [
+      2,
+      5,
+      0.5
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Fisherman",
+     "d": "A person fishing.",
+     "s": "capsule",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      0.3,
+      1,
+      0.3
+     ],
+     "c": "#FFDAB9"
+    },
+    {
+     "n": "Boat Seat",
+     "d": "A place to sit.",
+     "s": "cylinder",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      0.4,
+      0.4,
+      0.5
+     ],
+     "c": "#555555"
+    },
+    {
+     "n": "Radio",
+     "d": "A handheld radio used to hear weather.",
+     "s": "box",
+     "p": [
+      0.2,
+      1.5,
+      0.1
+     ],
+     "z": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "c": "#000000"
+    },
+    {
+     "n": "Water",
+     "d": "The sea around the boat.",
+     "s": "box",
+     "p": [
+      0,
+      -0.5,
+      -2
+     ],
+     "z": [
+      6,
+      0.5,
+      6
+     ],
+     "c": "#8890a8",
+     "o": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Knowledge Pyramid",
+   "at": 6,
+   "parts": [
+    {
+     "n": "Base Layer (Data)",
+     "d": "Raw facts and numbers.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      3,
+      0.5,
+      3
+     ],
+     "c": "#D3D3D3"
+    },
+    {
+     "n": "Middle Layer (Information)",
+     "d": "Processed data that makes sense.",
+     "s": "box",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      2,
+      0.5,
+      2
+     ],
+     "c": "#ADD8E6"
+    },
+    {
+     "n": "top Layer (Knowledge)",
+     "d": "The understanding gained from information.",
+     "s": "box",
+     "p": [
+      0,
+      2,
+      0
+     ],
+     "z": [
+      1,
+      0.5,
+      1
+     ],
+     "c": "#FFD700"
+    }
+   ]
+  },
+  {
+   "title": "ICT Device Evolution",
+   "at": 8,
+   "parts": [
+    {
+     "n": "Laptop Screen",
+     "d": "The display showing information.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      0.1,
+      1.5,
+      2
+     ],
+     "c": "#CCCCCC"
+    },
+    {
+     "n": "Laptop Keyboard",
+     "d": "The input area for typing.",
+     "s": "box",
+     "p": [
+      -1,
+      -0.2,
+      0.5
+     ],
+     "z": [
+      2,
+      0.1,
+      1.5
+     ],
+     "c": "#888888"
+    },
+    {
+     "n": "Smartphone",
+     "d": "A small, portable device for internet and communication.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.4,
+      0.8,
+      0.1
+     ],
+     "c": "#333333"
+    },
+    {
+     "n": "Phone Screen",
+     "d": "The touch interface of the phone.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0.06
+     ],
+     "z": [
+      0.35,
+      0.7,
+      0.04
+     ],
+     "c": "#ADD8E6"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You are a student and you want to find out about a topic for your school project. How do you use ICT?",
+   "options": [
+    {
+     "t": "Use a mobile phone to search the internet.",
+     "ok": true,
+     "say": "Great! The internet allows you to research research topics quickly and easily. That's ICT in action! "
+    },
+    {
+     "t": "Ask a neighbor for a very old book that might be not there.",
+     "ok": false,
+     "say": "That's a bit slow. Using the internet is much faster and much more reliable for modern life. "
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 5,
+   "title": "Global Village Concept",
+   "text": "The world is now a Global Village because we can communicate instantly. Why is this true?",
+   "options": [
+    {
+     "t": "Because we can talk to people in other countries using the internet and video calls.",
+     "ok": true,
+     "say": "Exactly! ICT makes the world feel small and easily connected."
+    },
+    {
+     "t": "Because we can send a very slow mail via a very old letter.",
+     "ok": false,
+     "say": "text_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_text_error_error_error_error_errorerror_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error_error"
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 8,
+   "title": "Tap everything that is an ICT device",
+   "text": "Which of these are used to process or share information?",
+   "options": [
+    {
+     "t": "Smartphone",
+     "ok": true,
+     "say": "Yes, it's a portable computer!"
+    },
+    {
+     "t": "Laptop",
+     "ok": true,
+     "say": "Yes, it's used for work and study!"
+    },
+    {
+     "t": "Wooden Table",
+     "ok": false,
+     "say": "No, a table doesn't process information."
+    },
+    {
+     "t": "Tablet",
+     "ok": true,
+     "say": "Yes, it's a mix of a phone and laptop!"
+    },
+    {
+     "t": "Paper Book",
+     "ok": false,
+     "say": "No, though it contains info, it's not an ICT device."
+    },
+    {
+     "t": "Digital Camera",
+     "ok": true,
+     "say": "Yes, it captures digital images!"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.35,
+   "y": 0.48,
+   "k": "3d",
+   "i": 1
+  },
+  {
+   "p": 7,
+   "x": 0.72,
+   "y": 0.48,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 8,
+   "x": 0.3,
+   "y": 0.48,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 10,
+   "x": 0.28,
+   "y": 0.5,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 11,
+   "x": 0.28,
+   "y": 0.25,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 11,
+   "x": 0.72,
+   "y": 0.25,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "3d",
+   "i": 2
+  },
+  {
+   "p": 13,
+   "x": 0.75,
+   "y": 0.55,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 15,
+   "x": 0.75,
+   "y": 0.68,
+   "k": "3d",
+   "i": 3
+  },
+  {
+   "p": 17,
+   "x": 0.25,
+   "y": 0.45,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 18,
+   "x": 0.78,
+   "y": 0.21,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 18,
+   "x": 0.48,
+   "y": 0.55,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.18,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 21,
+   "x": 0.66,
+   "y": 0.21,
+   "k": "q",
+   "i": 16
+  },
+  {
+   "p": 22,
+   "x": 0.61,
+   "y": 0.57,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 23,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 18
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "What is ICT?",
+   "pages": [
+    6,
+    14
+   ]
+  },
+  {
+   "at": 8,
+   "h": "ICT Devices and Evolution",
+   "pages": [
+    15,
+    24
+   ]
+  }
+ ]
+}

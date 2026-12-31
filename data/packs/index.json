@@ -6616,7 +6616,17 @@
  },
  "1JZQ7ZkTHdfG9WdRKtT06E3BQrLOKg42a": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বিশ্বাসমন্ত্র ও খ্রীষ্টবিশ্বাসীর জীবন",
+    "from": 9,
+    "to": 34,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -6649,7 +6659,11 @@
     "from": 119,
     "to": 146
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1NAv4_y4ymUfQDLurRBDrmPSXEixOWavX": {
   "class": 5,
@@ -6686,11 +6700,24 @@
     "from": 119,
     "to": 146
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সততার পুরস্কার",
+    "from": 1,
+    "to": 6,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -6750,6 +6777,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1wuzaKieUBLCip_XrQITyjc1GrldoujeQ": {
@@ -8154,7 +8185,19 @@
  },
  "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 11,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -8217,11 +8260,30 @@
     "from": 101,
     "to": 106
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1kwlR7XZyuhKBv1vuYREIYkTPPFETtM_e": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "জীবজগৎ",
+    "from": 11,
+    "to": 20,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -8314,7 +8376,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm": {
   "class": 6,
@@ -8493,7 +8559,19 @@
  },
  "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -8526,11 +8604,25 @@
     "from": 62,
     "to": 74
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1nbu5OQxUUXQ3aqmrnu8bIxvH7soILyRz": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introducing Information and Communication Technology",
+    "from": 6,
+    "to": 24,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -8563,11 +8655,27 @@
     "from": 69,
     "to": 82
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1e41toBjC48CRIeuN3CJ2B0e4lQzmzthM": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 1,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -8600,7 +8708,11 @@
     "from": 57,
     "to": 74
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI": {
   "class": 6,
@@ -8852,7 +8964,17 @@
  },
  "10DVauOWIN6gPmKKjd-rxRPVLLyolBcJD": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 11,
+    "to": 20,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 139,
   "toc": [
    {
@@ -8867,7 +8989,11 @@
     "from": 21,
     "to": 23
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1PNOAPkCFrhcmUrPe-5btT7W1fVzJnghv": {
   "class": 6,
@@ -8965,7 +9091,17 @@
  },
  "1hE5MPU8Zx2YvdAhBlUpksTekrky6-Gd3": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
+    "from": 15,
+    "to": 24,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 113,
   "toc": [
    {
@@ -8986,7 +9122,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON": {
   "class": 6,
@@ -9649,7 +9789,7 @@
     "no": 7,
     "title": "Changes During Adolescence and Maintaining Self- Security",
     "from": 66,
-    "to": 72
+    "to": 73
    },
    {
     "no": 8,
@@ -9673,7 +9813,7 @@
     "no": 11,
     "title": "Food Habit",
     "from": 101,
-    "to": 108
+    "to": 109
    },
    {
     "no": 12,

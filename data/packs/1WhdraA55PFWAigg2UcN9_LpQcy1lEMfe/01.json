@@ -1,0 +1,1488 @@
+{
+ "book": "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe",
+ "no": 1,
+ "title": "Parts of Speech",
+ "lang": "en",
+ "from": 6,
+ "to": 30,
+ "by": "gemma-4-26b-a4b-it, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+ "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T11:18:45.654Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Did you know that every single word you speak is actually part of a special group?",
+ "goal": "You will be able to identify and use nouns and pronouns correctly in your sentences.",
+ "summary": [
+  {
+   "h": "The Eight Parts of Speech",
+   "t": "English has eight parts of speech. These are Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction, and Interjection.",
+   "p": 6
+  },
+  {
+   "h": "What is a Noun?",
+   "t": "A noun is a naming word. It names people, countries, cities, foods, fruits, flowers, animals, qualities, institutions, and relations. Examples include Shanta, Rajshahi, and school.",
+   "p": 6
+  },
+  {
+   "h": "Examples of Nouns",
+   "t": "Look at words like Shanta, Rajshahi, parents, student, school, books, and music. These are all nouns.",
+   "p": 6
+  },
+  {
+   "h": "Singular and Plural Nouns",
+   "t": "Nouns can be singular if they mean one person or thing. They are plural if they mean more than one. For example, cat is singular and cats is plural.",
+   "p": 7
+  },
+  {
+   "h": "Singular and Plural Nouns",
+   "t": "Singular nouns name one thing, like cat, dog, cow, bus, and watch. Plural nouns name more than one, like cats, dogs, cows, buses, and watches.",
+   "p": 7
+  },
+  {
+   "h": "Noun Categories",
+   "t": "The list of categories for nouns is endless. You can add many more to your list.",
+   "p": 7
+  },
+  {
+   "h": "Making Plurals",
+   "t": "Usually, we add s, es, or ies to make a noun plural. Words ending in s, x, or ch take es. Words ending in y take ies. Some are irregular, like man becoming men or tooth becoming teeth.",
+   "p": 8
+  },
+  {
+   "h": "Irregular Plurals",
+   "t": "Some nouns are irregular. They do not follow normal rules, such as man/men, child/children, tooth/teeth, mouse/mice, and goose/geese.",
+   "p": 8
+  },
+  {
+   "h": "Countable and Uncountable Nouns",
+   "t": "Countable nouns can be counted, like pencil. Uncountable nouns cannot be counted, like oil. Countable nouns have plural forms, but uncountable nouns do not.",
+   "p": 9
+  },
+  {
+   "h": "Countable and Uncountable Nouns",
+   "t": "Countable nouns can be counted, like pencil and eraser. Uncountable nouns cannot be counted, like toothpaste, soap, and oil.",
+   "p": 9
+  },
+  {
+   "h": "Measuring Uncountable Nouns",
+   "t": "We use measure words for uncountable nouns. Examples include a tube of toothpaste or a bottle of oil. You can ask 'how many' for countable nouns.",
+   "p": 10
+  },
+  {
+   "h": "Using Countable Nouns",
+   "t": "Countable nouns have both singular and plural forms. For uncountable nouns, we use units like two tubes of toothpaste, three bars of soap, and four bottles of oil.",
+   "p": 10
+  },
+  {
+   "h": "Nouns that Change Role",
+   "t": "Some nouns can be both countable and uncountable. 'Television' as a machine is countable, but as entertainment is uncountable. 'Chicken' as an animal is countable, but as food is uncountable.",
+   "p": 11
+  },
+  {
+   "h": "Introduction to Pronouns",
+   "t": "Pronouns are words used in place of a noun. They help us avoid repeating names. Examples include they, me, their, and we.",
+   "p": 12
+  },
+  {
+   "h": "Types of Pronouns",
+   "t": "Pronouns have different forms. These are Subject, Object, and Possessive forms. You must choose the correct form based on how the pronoun is used in the sentence.",
+   "p": 13
+  },
+  {
+   "h": "Pronouns: Forms and Types",
+   "t": "Pronouns have different forms. These include Subject (I, we, you, he, she, they), Object (me, us, you, him, her, them), and Possessive (my/mine, our/ours, your/yours, his, her/hers, their/theirs).",
+   "p": 13
+  },
+  {
+   "h": "Adjectives",
+   "t": "An adjective is a word that describes, qualifies, or modifies a noun or pronoun. In Mr. Haque's passage, 'happy' describes Mr. Haque, 'intelligent' describes his wife, and 'bright' describes students. Adjectives tell us more about people, places, or things.",
+   "p": 14
+  },
+  {
+   "h": "Describing People and Things",
+   "t": "Words like 'gentle' and 'polite' can describe children. 'Proud' describes parents, while 'rich' and 'arrogant' describe family or attitude.",
+   "p": 14
+  },
+  {
+   "h": "Positions of Adjectives",
+   "t": "Adjectives can be placed in different positions in a sentence. An adjective can be used before a noun, after a be verb, or after an object. Positions of adjectives in sentences can vary.",
+   "p": 15
+  },
+  {
+   "h": "Degrees of Adjectives",
+   "t": "Adjectives have three degrees to show comparison. The positive degree refers to one person like 'rich'. The comparative degree involves comparison between two like 'richer'. The superlative degree refers to one among many like 'the richest'.",
+   "p": 15
+  },
+  {
+   "h": "Adjectives After Objects",
+   "t": "An adjective can sometimes be placed after an object in a sentence. This helps describe the object clearly.",
+   "p": 15
+  },
+  {
+   "h": "Verbs and Action Verbs",
+   "t": "Verbs state something or indicate action in a sentence. Action verbs refer to physical or mental actions like teach, spend, buy, enjoy, and borrow. They tell us what someone is doing.",
+   "p": 16
+  },
+  {
+   "h": "State Verbs",
+   "t": "State verbs or 'to be' verbs indicate conditions or states rather than actions. Words like 'am', 'is', and 'are' are state verbs. They connect the subject to a description.",
+   "p": 16
+  },
+  {
+   "h": "Degrees of Comparison",
+   "t": "The positive form is used when there is no comparison. The superlative form is used when comparing more than two things.",
+   "p": 16
+  },
+  {
+   "h": "Regular and Irregular Verbs",
+   "t": "Regular verbs form their past and past participle forms by adding 'd' or 'ed' to the base form, such as accept and accepted. Irregular verbs do not take 'd' or 'ed', such as write, wrote, and written.",
+   "p": 17
+  },
+  {
+   "h": "Past Actions and Verbs",
+   "t": "Words like 'invited', 'entered', and 'failed' show past time. They describe actions that happened in the past with results still present.",
+   "p": 17
+  },
+  {
+   "h": "Regular Verbs Table",
+   "t": "Examples of regular verbs include accept, ask, bark, brush, call, and close. These follow a standard pattern.",
+   "p": 18
+  },
+  {
+   "h": "Verb Practice Table",
+   "t": "A large list of verbs for practice includes dance, defeat, end, fear, gain, gather, hope, inform, join, jump, laugh, live, mark, mix, notice, open, play, quarrel, and rain.",
+   "p": 19
+  },
+  {
+   "h": "Irregular Verbs",
+   "t": "Irregular verbs do not follow standard patterns. Examples include arise, bear, begin, choose, draw, drive, eat, fall, fight, and give.",
+   "p": 19
+  },
+  {
+   "h": "Auxiliary Verbs",
+   "t": "Auxiliary verbs or helping verbs come before action verbs. They help form continuous tenses, negatives, and interrogatives. Words like 'do', 'have', 'am', 'is', and 'did' are auxiliary verbs.",
+   "p": 20
+  },
+  {
+   "h": "Auxiliary Verbs",
+   "t": "An auxiliary verb has no meaning of its own. It is used alongside a principal verb to help form sentences.",
+   "p": 20
+  },
+  {
+   "h": "Using Do, Does, and Did",
+   "t": "'Do' and 'does' are used in the present simple tense. 'Did' is used in the past simple tense to make questions and negative sentences.",
+   "p": 21
+  },
+  {
+   "h": "Modals",
+   "t": "Modals are auxiliary verbs like can, must, and should. They show ability, permission, or obligation. They never change form for the subject.",
+   "p": 22
+  },
+  {
+   "h": "Introduction to Modals",
+   "t": "Modals are auxiliary verbs used before action verbs. They express things like ability, permission, possibility, necessity, or advice.",
+   "p": 22
+  },
+  {
+   "h": "Common Modals",
+   "t": "Common modals include can, could, may, might, shall, should, will, would, must, and ought to. They are always followed by an infinitive without 'to'.",
+   "p": 22
+  },
+  {
+   "h": "Meaning of Modals",
+   "t": "A single modal can have different meanings depending on the context. For example, 'I could not go there' shows a past ability or possibility.",
+   "p": 22
+  },
+  {
+   "h": "Specific Modal Uses",
+   "t": "May and might show permission or possibility. Shall and should show suggestion, advice, or obligation. Will and would show offers or polite requests. Must and ought to show necessity or determination.",
+   "p": 23
+  },
+  {
+   "h": "Negative Modals",
+   "t": "To make a modal negative, put the negative word after it. Remember that cannot is one word.",
+   "p": 24
+  },
+  {
+   "h": "Adverbs",
+   "t": "Adverbs describe time, place, or manner. They modify verbs, adjectives, or other adverbs.",
+   "p": 24
+  },
+  {
+   "h": "Adverbs",
+   "t": "Adverbs are categorized by their function. They include adverbs of time, place, and manner. Some adverbs also act as linkers like 'firstly' or 'secondly'.",
+   "p": 24
+  },
+  {
+   "h": "Adverb Placement",
+   "t": "Adverbs of frequency go between the subject and verb. Other adverbs usually follow the verb.",
+   "p": 25
+  },
+  {
+   "h": "Prepositions",
+   "t": "Prepositions show relationships like time and space. They are placed before nouns.",
+   "p": 27
+  },
+  {
+   "h": "Prepositions",
+   "t": "Prepositions express relationships of time, space, and other connections. Examples include 'on', 'at', 'in', and 'from'. Common prepositions include under, over, between, and through.",
+   "p": 27
+  },
+  {
+   "h": "Conjunctions",
+   "t": "Conjunctions join words or ideas. Common ones are and, but, so, and because.",
+   "p": 29
+  },
+  {
+   "h": "Interjections",
+   "t": "Interjections express strong emotions. They are often followed by an exclamation mark.",
+   "p": 30
+  },
+  {
+   "h": "Interjections",
+   "t": "Interjections express strong feelings like joy, surprise, or disgust. Examples include 'Alas!', 'Wow!', 'Ugh!', and 'Hurrah!'.",
+   "p": 30
+  }
+ ],
+ "words": [
+  {
+   "w": "Noun",
+   "m": "A word that names a person, place, thing, or idea."
+  },
+  {
+   "w": "Pronoun",
+   "m": "A word used instead of a noun to avoid repetition."
+  },
+  {
+   "w": "Singular",
+   "m": "Referring to only one person or thing."
+  },
+  {
+   "w": "Plural",
+   "m": "s, es, or ies added to the word to mean more than one."
+  },
+  {
+   "w": "Countable",
+   "m": "Nouns that can be counted using numbers."
+  },
+  {
+   "w": "Uncountable",
+   "m": "m"
+  },
+  {
+   "w": "Possessive",
+   "m": "A pronoun form that shows ownership."
+  },
+  {
+   "w": "Adjective",
+   "m": "A word that describes or modifies a noun or pronoun."
+  },
+  {
+   "w": "Positive degree",
+   "m": "The base form of an adjective used when there is no comparison."
+  },
+  {
+   "w": "Comparative degree",
+   "m": "The form of an adjective used when comparing two persons or things."
+  },
+  {
+   "w": "Superlative degree",
+   "m": "The form of an adjective used when comparing more than two things."
+  },
+  {
+   "w": "Action verb",
+   "m": "A verb that refers to an action."
+  },
+  {
+   "w": "State verb",
+   "m": "A verb that indicates a condition or state."
+  },
+  {
+   "w": "Regular verb",
+   "m": "A verb that forms its past tense by adding d or ed."
+  },
+  {
+   "w": "Auxiliary verb",
+   "m": "A helping verb that comes before an action verb to form tenses or questions."
+  },
+  {
+   "w": "Modal",
+   "m": "An auxiliary verb expressing mood or intent."
+  },
+  {
+   "w": "Adverb",
+   "m": "A word that describes how, when, or where an action happens."
+  },
+  {
+   "w": "Preposition",
+   "m": "A word showing the relationship between a noun and another part of the sentence."
+  },
+  {
+   "w": "Conjunction",
+   "m": "A word used to connect clauses or sentences."
+  },
+  {
+   "w": "Interjection",
+   "m": "A word used to express strong feeling."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a noun?",
+   "a": "A naming word that names people, places, things, and more."
+  },
+  {
+   "q": "What is the difference between singular and plural nouns?",
+   "a": "Singular means one, while plural is more than one."
+  },
+  {
+   "q": "What are some irregular plural nouns?",
+   "a": "Examples include men, children, teeth, mice, and geese."
+  },
+  {
+   "q": "How do you measure uncountable nouns?",
+   "a": "By using measure words like 'a bottle of' or 'a bar of'."
+  },
+  {
+   "q": "What is a purpose of a pronoun?",
+   "a": "To be used in place of a noun to avoid repeating the same name."
+  },
+  {
+   "q": "What are the three forms of pronouns mentioned?",
+   "a": "Subject, Object, and Possessive forms."
+  },
+  {
+   "q": "What is an adjective?",
+   "a": "A word that describes, qualifies, or modifies a noun or pronoun."
+  },
+  {
+   "q": "What are the three degrees of adjectives?",
+   "a": "Positive, comparative, and superlative degrees."
+  },
+  {
+   "q": "What is an action verb?",
+   "a": "A verb that refers to an action like teach, buy, or borrow."
+  },
+  {
+   "q": "What is a regular verb?",
+   "a": "A verb that takes 'd' or 'ed' to form its past and past participle forms."
+  },
+  {
+   "q": "What is an auxiliary verb?",
+   "a": "A helping verb that comes before action verbs to help form tenses, negatives, and interrogatives."
+  },
+  {
+   "q": "What is a modal?",
+   "a": "An auxiliary verb used to express ability, permission, or obligation."
+  },
+  {
+   "q": "Where do adverbs of frequency go?",
+   "a": "Between the subject and the verb."
+  },
+  {
+   "q": "What do prepositions show?",
+   "a": "Relationships of time, space, and other connections."
+  },
+  {
+   "q": "Give an example of an interjection.",
+   "a": "Wow! or Alas!"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many parts of speech are there in English?",
+   "o": [
+    "Six",
+    "Seven",
+    "Eight",
+    "Nine"
+   ],
+   "a": 2,
+   "why": "English has eight parts of speech.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these is a noun?",
+   "o": [
+    "Run",
+    "Beautiful",
+    "Shanta",
+    "Quickly"
+   ],
+   "a": 2,
+   "why": "Shanta is a name of a person, which is a noun.",
+   "p": 6,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What is the plural form of 'bus'?",
+   "o": [
+    "Buss",
+    "Buses",
+    "Buseses",
+    "Busies"
+   ],
+   "a": 1,
+   "why": "Words ending in 's' take 'es' to become plural.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What is the plural form of 'child'?",
+   "o": [
+    "Childs",
+    "Childrens",
+    "Children",
+    "Childes"
+   ],
+   "a": 2,
+   "why": "Child is an irregular plural noun.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which of these is an uncountable noun?",
+   "o": [
+    "Pencil",
+    "Eraser",
+    "Oil",
+    "Book"
+   ],
+   "a": 2,
+   "why": "Oil cannot be counted one by one.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "If you want to measure toothpaste, how should you say it?",
+   "o": [
+    "One toothpaste",
+    "A tube of toothpaste",
+    "Two toothpastes",
+    "Three toothpastes"
+   ],
+   "a": 1,
+   "why": "We use measure words like 'tube' for uncountable nouns.",
+   "p": 10,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "In the sentence 'The chicken is in the garden', what kind of noun is 'chicken'?",
+   "o": [
+    "Countable",
+    "Uncountable",
+    "Both",
+    "None"
+   ],
+   "a": 0,
+   "why": "When referring to the animal, chicken is countable.",
+   "p": 11,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Which word is a pronoun?",
+   "o": [
+    "School",
+    "They",
+    "Delicious",
+    "Slowly"
+   ],
+   "a": 1,
+   "why": "They is a word used in place of a noun.",
+   "p": 12,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "Identify the correct subject pronoun in this sentence: '___ is my friend.'",
+   "o": [
+    "Me",
+    "Him",
+    "She",
+    "Us"
+   ],
+   "a": 2,
+   "why": "She is a subject pronoun used at the beginning of a sentence.",
+   "p": 13,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Choose the correct possessive pronoun: 'That book is ___.'",
+   "o": [
+    "My",
+    "Me",
+    "Mine",
+    "Us"
+   ],
+   "a": 2,
+   "why": "Mine is the possessive form used to show ownership.",
+   "p": 13,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "Which of these is a plural noun?",
+   "o": [
+    "Watch",
+    "Box",
+    "Boxes",
+    "Dog"
+   ],
+   "a": 2,
+   "why": "Boxes is the plural form of box.",
+   "p": 7,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which of these is an object pronoun?",
+   "o": [
+    "I",
+    "We",
+    "Them",
+    "They"
+   ],
+   "a": 2,
+   "why": "Them is an object pronoun.",
+   "p": 13,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "What does an adjective do?",
+   "o": [
+    "Describes a noun or pronoun",
+    "Shows an action",
+    "Connects two sentences",
+    "Replaces a noun"
+   ],
+   "a": 0,
+   "why": "An adjective describes, qualifies, or modifies a noun or pronoun.",
+   "p": 14,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "In the sentence 'Mr. Haque is a happy man', what does 'happy' describe?",
+   "o": [
+    "Mr. Haque",
+    "His wife",
+    "His children",
+    "His brother"
+   ],
+   "a": 0,
+   "why": "The adjective 'happy' describes the man named Mr. Haque.",
+   "p": 14,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "In the sentence 'The cat was dead', where is the adjective used?",
+   "o": [
+    "Before a noun",
+    "After a be verb",
+    "At the very beginning",
+    "Before the subject"
+   ],
+   "a": 1,
+   "why": "In the second sentence, the adjective 'dead' is used after the verb/be verb.",
+   "p": 15,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "Which degree of adjective is used when comparing two persons or things?",
+   "o": [
+    "Positive degree",
+    "Comparative degree",
+    "Superlative degree",
+    "Simple degree"
+   ],
+   "a": 1,
+   "why": "When a comparison between two is involved, it is known as the comparative degree.",
+   "p": 15,
+   "lv": 1,
+   "s": 19
+  },
+  {
+   "q": "What degree is the word 'richest'?",
+   "o": [
+    "Positive degree",
+    "Comparative degree",
+    "Superlative degree",
+    "Action degree"
+   ],
+   "a": 2,
+   "why": "When one among many is referred to, like 'the richest', it is known as the superlative degree.",
+   "p": 15,
+   "lv": 2,
+   "s": 19
+  },
+  {
+   "q": "Which of these is an action verb from Lesson 5?",
+   "o": [
+    "am",
+    "is",
+    "borrow",
+    "are"
+   ],
+   "a": 2,
+   "why": "Borrow refers to an action, whereas am, is, and are indicate states.",
+   "p": 16,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "What are verbs like 'am', 'is', and 'are' called?",
+   "o": [
+    "Action verbs",
+    "State verbs or 'to be' verbs",
+    "Regular verbs",
+    "Auxiliary verbs"
+   ],
+   "a": 1,
+   "why": "'am', 'is' and 'are' indicate conditions or states and are called state verbs or 'to be' verbs.",
+   "p": 16,
+   "lv": 1,
+   "s": 22
+  },
+  {
+   "q": "Why are verbs like 'invited', 'entered', and 'failed' called regular verbs?",
+   "o": [
+    "Because they add 'd' or 'ed' to form past forms",
+    "Because they do not change at all",
+    "Because they use auxiliary verbs",
+    "Because they show present state"
+   ],
+   "a": 0,
+   "why": "'d' or 'ed' has been added to base forms to form past forms, making them regular verbs.",
+   "p": 17,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "Which of the following is an irregular verb?",
+   "o": [
+    "accept",
+    "ask",
+    "write",
+    "jump"
+   ],
+   "a": 2,
+   "why": "'write' does not take 'd' or 'ed' to form its past form (wrote), making it an irregular verb.",
+   "p": 17,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "What is the past form of the irregular verb 'buy'?",
+   "o": [
+    "buyed",
+    "bought",
+    "buying",
+    "buys"
+   ],
+   "a": 1,
+   "why": "The text shows 'bought' as the past and past participle form of buy.",
+   "p": 17,
+   "lv": 3,
+   "s": 24
+  },
+  {
+   "q": "What is the main role of auxiliary verbs?",
+   "o": [
+    "To replace nouns in sentences",
+    "To come before action verbs and help form continuous tenses, negatives, and interrogatives",
+    "To describe the quality of a person",
+    "To show comparison between three things"
+   ],
+   "a": 1,
+   "why": "Auxiliary verbs come before action verbs and help form continuous tenses, negatives, and interrogatives.",
+   "p": 20,
+   "lv": 2,
+   "s": 29
+  },
+  {
+   "q": "Which auxiliary verbs are used in the present simple tense?",
+   "o": [
+    "did",
+    "was and were",
+    "do and does",
+    "had"
+   ],
+   "a": 2,
+   "why": "'do' and 'does' are used in the present simple tense as auxiliary verbs.",
+   "p": 21,
+   "lv": 3,
+   "s": 29
+  },
+  {
+   "q": "Which of these is a modal?",
+   "o": [
+    "run",
+    "should",
+    "happy",
+    "quickly"
+   ],
+   "a": 1,
+   "why": "Should is an auxiliary verb used to give advice.",
+   "p": 22,
+   "lv": 1,
+   "s": 32
+  },
+  {
+   "q": "How is 'cannot' written?",
+   "o": [
+    "can not",
+    "cannot",
+    "can-not",
+    "can't"
+   ],
+   "a": 1,
+   "why": "The text states that cannot is a single word.",
+   "p": 24,
+   "lv": 1,
+   "s": 37
+  },
+  {
+   "q": "Which is an adverb of place?",
+   "o": [
+    "yesterday",
+    "upstairs",
+    "fast",
+    "often"
+   ],
+   "a": 1,
+   "why": "Upstairs indicates a location.",
+   "p": 25,
+   "lv": 2,
+   "s": 38
+  },
+  {
+   "q": "Where does 'often' go in a sentence?",
+   "o": [
+    "at the end",
+    "at the start",
+    "between subject and verb",
+    "after the object"
+   ],
+   "a": 2,
+   "why": "Adverbs of frequency are placed between the subject and the verb.",
+   "p": 26,
+   "lv": 2,
+   "s": 40
+  },
+  {
+   "q": "Which word is a preposition?",
+   "o": [
+    "and",
+    "on",
+    "wow",
+    "fast"
+   ],
+   "a": 1,
+   "why": "On is used to show position or time.",
+   "p": 27,
+   "lv": 1,
+   "s": 41
+  },
+  {
+   "q": "Which is a conjunction?",
+   "o": [
+    "but",
+    "in",
+    "alas",
+    "always"
+   ],
+   "a": 0,
+   "why": "But is used to join two contrasting ideas.",
+   "p": 29,
+   "lv": 2,
+   "s": 43
+  },
+  {
+   "q": "Which is an interjection?",
+   "o": [
+    "because",
+    "hurrah",
+    "slowly",
+    "must"
+   ],
+   "a": 1,
+   "why": "Hurrah expresses a strong feeling of joy.",
+   "p": 30,
+   "lv": 1,
+   "s": 44
+  },
+  {
+   "q": "Which adverb modifies an adjective?",
+   "o": [
+    "very badly",
+    "fairly clever",
+    "runs fast",
+    "rains hard"
+   ],
+   "a": 1,
+   "why": "Fairly modifies the adjective clever.",
+   "p": 26,
+   "lv": 3,
+   "s": 38
+  }
+ ],
+ "fill": [
+  {
+   "t": "English has ___ parts of speech.",
+   "o": [
+    "eight",
+    "seven",
+    "ten"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A ___ is a naming word.",
+   "o": [
+    "noun",
+    "pronoun",
+    "verb"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "More than one person or thing is called a ___ noun.",
+   "o": [
+    "plural",
+    "singular",
+    "countable"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "The plural of 'child' is ___.",
+   "o": [
+    "children",
+    "childs",
+    "childes"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Oil is an example of an ___ noun.",
+   "o": [
+    "uncountable",
+    "countable",
+    "singular"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "To measure soap, we use the phrase 'a ___ of soap'.",
+   "o": [
+    "bar",
+    "tube",
+    "bottle"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "When 'chicken' means the food, it is ___.",
+   "o": [
+    "uncountable",
+    "countable",
+    "singular"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "___ are words used in place of nouns.",
+   "o": [
+    "pronouns",
+    "nouns",
+    "adjectives"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "The pronoun 'mine' is a ___ form.",
+   "o": [
+    "possessive",
+    "subject",
+    "object"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "You ___ take more rest.",
+   "o": [
+    "should",
+    "can",
+    "will"
+   ],
+   "a": 0,
+   "s": 32
+  },
+  {
+   "t": "I ___ go there.",
+   "o": [
+    "cannot",
+    "can not",
+    "can-not"
+   ],
+   "a": 0,
+   "s": 37
+  },
+  {
+   "t": "He runs ___.",
+   "o": [
+    "fast",
+    "slowly",
+    "quickly"
+   ],
+   "a": 0,
+   "s": 38
+  },
+  {
+   "t": "He ___ reads loudly.",
+   "o": [
+    "never",
+    "fast",
+    "hard"
+   ],
+   "a": 0,
+   "s": 40
+  },
+  {
+   "t": "He was born ___ 9 February.",
+   "o": [
+    "on",
+    "at",
+    "in"
+   ],
+   "a": 0,
+   "s": 41
+  },
+  {
+   "t": "She stopped ___ she was hurt.",
+   "o": [
+    "because",
+    "and",
+    "but"
+   ],
+   "a": 0,
+   "s": 43
+  },
+  {
+   "t": "___! We won the match.",
+   "o": [
+    "Hurrah",
+    "Alas",
+    "Ugh"
+   ],
+   "a": 0,
+   "s": 44
+  }
+ ],
+ "match": [
+  [
+   "Singular",
+   "Cat"
+  ],
+  [
+   "Plural",
+   "Cats"
+  ],
+  [
+   "Man",
+   "Men"
+  ],
+  [
+   "right_not_found",
+   "right_not_found"
+  ],
+  [
+   "Tooth",
+   "Teeth"
+  ],
+  [
+   "Mouse",
+   "mice"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Countable Nouns",
+   "Uncountable Nouns"
+  ],
+  "items": [
+   [
+    "Pencil",
+    0
+   ],
+   [
+    "Eraser",
+    0
+   ],
+   [
+    "Oil",
+    1
+   ],
+   [
+    "bin_not_found",
+    1
+   ],
+   [
+    "Soap",
+    1
+   ],
+   [
+    "bin_not_found",
+    1
+   ],
+   [
+    "Books",
+    0
+   ],
+   [
+    "Toothpaste",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Making Plurals",
+  "items": [
+   "Add s",
+   "Add es",
+   "Add ies"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is a student. He goes to school every day. He loves his books and his teachers. He brings a pencil and an eraser to school.",
+   "parts": [
+    {
+     "q": "Identify the noun in the first sentence.",
+     "m": 1,
+     "a": "student"
+    },
+    {
+     "q": "Write the plural form of 'student'.",
+     "m": 2,
+     "a": "students"
+    },
+    {
+     "q": "Countable or Uncountable: Is 'pencil' countable or uncountable?",
+     "m": 3,
+     "a": "Pencil is a countable noun because it can be counted."
+    },
+    {
+     "q": "Write a sentence using a ",
+     "m": 4,
+     "a": "He uses a tube of toothpaste to brush his teeth."
+    }
+   ]
+  },
+  {
+   "stem": "Sima is a girl. She has a cat and two dogs. She likes to eat chicken for dinner. She has many books in her room.",
+   "parts": [
+    {
+     "q": "Identify the noun in the second sentence.",
+     "m": 1,
+     "a": "cat"
+    },
+    {
+     "q": "A plural noun: Write the plural form of 'dog'.",
+     "m": 2,
+     "a": "students"
+    },
+    {
+     "q": "Countable or Uncountable: Is 'chicken' countable or uncountable?",
+     "m": 3,
+     "a": "Chicken can be both countable and uncountable depending on how it is used."
+    },
+    {
+     "q": "Write a sentence using a possessive pronoun.",
+     "m": 4,
+     "a": "She has her books. The books are hers."
+    }
+   ]
+  },
+  {
+   "stem": "Read about adjectives and identify their degrees and types of verbs in a short description of Rina's family in Dhaka.",
+   "parts": [
+    {
+     "q": "What is an adjective?",
+     "m": 1,
+     "a": "An adjective is a word that describes, qualifies, or modifies a noun or pronoun."
+    },
+    {
+     "q": "Give the comparative and superlative degrees of 'rich'.",
+     "m": 2,
+     "a": "The comparative degree is 'richer' and the superlative degree is 'the richest'."
+    },
+    {
+     "q": "Differentiate between a regular verb and an irregular verb with one example each.",
+     "m": 3,
+     "a": "A regular verb takes 'd' or 'ed' in its past form (e.g., accept - accepted), whereas an irregular verb does not take 'd' or 'ed' (e.g., write - wrote)."
+    },
+    {
+     "q": "Explain what auxiliary verbs do and give two examples of auxiliary verbs used in the present continuous tense.",
+     "m": 4,
+     "a": "Auxiliary verbs come before action verbs and help form continuous tenses, negatives, and interrogatives without having any meaning of their own. Two examples used in the present continuous tense are 'am' and 'is'."
+    }
+   ]
+  },
+  {
+   "stem": "Your friend is planning a trip to Dhaka.",
+   "parts": [
+    {
+     "q": "Write a sentence using 'will' about their trip.",
+     "m": 1,
+     "a": "He will go to Dhaka tomorrow."
+    },
+    {
+     "q": "Write a sentence using 'because' to explain why they are going.",
+     "m": 2,
+     "a": "He is going to Dhaka because he has business there."
+    },
+    {
+     "q": "Write a sentence using an adverb of manner to describe how they travel.",
+     "m": 3,
+     "a": "He travels very fast by train."
+    },
+    {
+     "q": "Write a sentence using an interjection about the trip.",
+     "m": 4,
+     "a": "Wow! He is finally going to Dhaka."
+    }
+   ]
+  },
+  {
+   "stem": "You are describing your daily routine.",
+   "parts": [
+    {
+     "q": "Write a sentence using 'always' to describe a habit.",
+     "m": 1,
+     "a": "I always wake up early."
+    },
+    {
+     "q": "Write a sentence using 'at' to describe a time.",
+     "m": 2,
+     "a": "I eat breakfast at 7 o'clock."
+    },
+    {
+     "q": "Write a sentence using 'and' to join two activities.",
+     "m": 3,
+     "a": "I study and play with my friends."
+    },
+    {
+     "q": "Write a sentence using 'should' to give yourself advice.",
+     "m": 4,
+     "a": "I should finish my homework before I play."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your room. Can you find three countable nouns and three uncountable nouns?",
+  "In your family, how would you use a pronoun to talk about your parents without repeating their names?",
+  "Look around your classroom and find two objects. Can you describe them using adjectives?",
+  "Think of what you did yesterday evening. Can you name two action verbs and two auxiliary verbs you used?"
+ ],
+ "scenes": [
+  {
+   "title": "The Noun World",
+   "at": 1,
+   "parts": [
+    {
+     "n": "Desk",
+     "d": "A noun naming a piece of furniture.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1.5,
+      0.8,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Book",
+     "d": "A noun naming an object.",
+     "s": "box",
+     "p": [
+      0.3,
+      0.5,
+      0
+     ],
+     "z": [
+      0.2,
+      0.1,
+      0.3
+     ],
+     "c": "#FFD700"
+    },
+    {
+     "n": "Cat",
+     "d": "A noun naming an animal.",
+     "s": "ellipsoid",
+     "p": [
+      -0.5,
+      0.1,
+      0.3
+     ],
+     "z": [
+      0.3,
+      0.2,
+      0.4
+     ],
+     "c": "#C0C0C0"
+    }
+   ]
+  },
+  {
+   "title": "The Modal Stage",
+   "at": 32,
+   "parts": [
+    {
+     "n": "Ability Pedestal",
+     "d": "Holds the 'can' card to show ability.",
+     "s": "cylinder",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      1
+     ],
+     "c": "#888888"
+    },
+    {
+     "n": "Permission Pedestal",
+     "d": "Holds the 'may' card to asking for permission.",
+     "s": "cylinder",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      1
+     ],
+     "c": "#888888"
+    },
+    {
+     "n": "Can Card",
+     "d": "Shows the word 'can' for ability.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      1.2
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.1
+     ],
+     "c": "#ffff00"
+    },
+    {
+     "n": "May Card",
+     "d": "Shows the word 'may' for permission.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      1.2
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.1
+     ],
+     "c": "#00ff00"
+    },
+    {
+     "n": "Obligation Pedestal",
+     "d": "Holds the $\\text{must}$ card to show obligation.",
+     "s": "cylinder",
+     "p": [
+      0,
+      0,
+      -1
+     ],
+     "z": [
+      0.5,
+      0.5,
+      1
+     ],
+     "c": "#888888"
+    },
+    {
+     "n": "Must Card",
+     "d": "Shows the function of 'must' for obligation.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      -0.2
+     ],
+     "z": [
+      0.05,
+      0.05,
+      0.04
+     ],
+     "c": "#ff0000"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "pickall",
+   "at": 1,
+   "title": "Tap all the Nouns",
+   "text": "Nouns are naming words. Can you find all the things that have names?",
+   "options": [
+    {
+     "t": "Shanta",
+     "ok": true,
+     "say": "Yes, Shanta is a person's name!"
+    },
+    {
+     "t": "Run",
+     "ok": false,
+     "say": "No, run is an action, not a name."
+    },
+    {
+     "t": "Rajshahi",
+     "ok": true,
+     "say": "Correct! Rajshahi is a city name."
+    },
+    {
+     "t": "Happy",
+     "ok": false,
+     "say": "No, happy describes a feeling."
+    },
+    {
+     "t": "School",
+     "ok": true,
+     "say": "Yes, school is a place name!"
+    },
+    {
+     "t": "Quickly",
+     "ok": false,
+     "say": "No, quickly describes how something is done."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 16,
+   "title": "What do you do?",
+   "text": "Mr. Haque is feeling very happy. He wants to share his happiness with his family. What will he do?",
+   "options": [
+    {
+     "t": "Talk to his wife about his good news.",
+     "ok": true,
+     "say": "That's a great choice! His wife is intelligent and they'll both be happy."
+    },
+    {
+     "t": "Sit alone and be sad.",
+     "ok": false,
+     "say": "That' man's a happy man! He's not sitting alone and being sad."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 32,
+   "title": "Can you help?",
+   "text": "Your friend wants to know if you can help them with homework. How do you respond?",
+   "options": [
+    {
+     "t": "I can help you.",
+     "ok": true,
+     "say": "Great! You used 'can' to show your ability to help."
+    },
+    {
+     "t": "I must help you.",
+     "ok": false,
+     "say": "That sounds very serious! 'Must' shows a strong obligation, like a rule."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 22,
+   "x": 0.5,
+   "y": 0.8,
+   "k": "q",
+   "i": 24
+  },
+  {
+   "p": 29,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "q",
+   "i": 29
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "The Eight Parts of Speech",
+   "pages": [
+    6,
+    13
+   ]
+  },
+  {
+   "at": 16,
+   "h": "Adjectives",
+   "pages": [
+    14,
+    21
+   ]
+  },
+  {
+   "at": 32,
+   "h": "Modals",
+   "pages": [
+    22,
+    30
+   ]
+  }
+ ]
+}
