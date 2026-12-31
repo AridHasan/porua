@@ -18953,8 +18953,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1Ymtfu-xqPqaX9GwAeNo5q8yqEcJ4Rb7h": {
   "class": 9,
@@ -19051,7 +19054,16 @@
  },
  "1h5OQIDlC4TuOQjbaqlTVXa7QKUhAAAla": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "পৌরনীতি ও নাগরিকতা",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -19114,7 +19126,14 @@
     "from": 118,
     "to": 132
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1xYHmmx3jC3MoFlwerj4AIskSSbnR92wP": {
   "class": 9,
@@ -19252,7 +19271,10 @@
     "from": 101,
     "to": 113
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1rdxqp5pbj4L_YOARjByJQm4YH8WhYm-D": {
   "class": 9,
@@ -19806,7 +19828,10 @@
     "from": 5,
     "to": 8
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1eR_R_nf_GGgeDvRPiSeZa35o1gOtSO-3": {
   "class": 9,
@@ -19887,13 +19912,90 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1uW_mv260C02yvPaUsapyZN6WfudlneAk": {
   "class": 9,
   "chapters": [],
-  "pages": 169
+  "pages": 169,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Business",
+    "from": 9,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "Business Entrepreneurship and Entrepreneur",
+    "from": 23,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "Self-employment",
+    "from": 35,
+    "to": 49
+   },
+   {
+    "no": 4,
+    "title": "Business Based on Ownership",
+    "from": 50,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "Legal Aspects of Business",
+    "from": 79,
+    "to": 89
+   },
+   {
+    "no": 6,
+    "title": "Business Plan",
+    "from": 90,
+    "to": 100
+   },
+   {
+    "no": 7,
+    "title": "Industries of Bangladesh",
+    "from": 101,
+    "to": 113
+   },
+   {
+    "no": 8,
+    "title": "Management of Business Organization",
+    "from": 114,
+    "to": 126
+   },
+   {
+    "no": 9,
+    "title": "Marketing",
+    "from": 127,
+    "to": 137
+   },
+   {
+    "no": 10,
+    "title": "Assistance for Entrepreneurship Development",
+    "from": 138,
+    "to": 148
+   },
+   {
+    "no": 11,
+    "title": "Ethics and Social Responsibilities in Business",
+    "from": 149,
+    "to": 158
+   },
+   {
+    "no": 12,
+    "title": "Lessons to learn from the Lives of Successful Entrepreneurs",
+    "from": 159,
+    "to": 169
+   }
+  ]
  },
  "1pOukZFtHMtn7eLaDUPy6awaZu8BXeSbM": {
   "class": 9,
@@ -19941,7 +20043,51 @@
  "1m-WwS8GNwX3NabgAZQHBdJ06wfoh1tDL": {
   "class": 9,
   "chapters": [],
-  "pages": 174
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "হেলথ অ্যান্ড সেফটি ফর অ্যাপারেল ম্যানুফ্যাকচারিং বেসিকস",
+    "from": 1,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "পোশাক ও কাঁচামালের মৌলিক ধারণা",
+    "from": 27,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "সেলাই, মেশিন ও টুলস",
+    "from": 48,
+    "to": 88
+   },
+   {
+    "no": 4,
+    "title": "পেটিকোট মেকিং",
+    "from": 89,
+    "to": 106
+   },
+   {
+    "no": 5,
+    "title": "ইজার প্যান্ট মেকিং",
+    "from": 107,
+    "to": 123
+   },
+   {
+    "no": 6,
+    "title": "কামিজ মেকিং",
+    "from": 124,
+    "to": 148
+   },
+   {
+    "no": 7,
+    "title": "সালোয়ার মেকিং",
+    "from": 149,
+    "to": 168
+   }
+  ]
  },
  "1-2tcr1JJFEB56yOlVhqRpssKJOIaXNM6": {
   "class": 9,
@@ -19987,7 +20133,8 @@
  },
  "1ZdYp6fx9FMye-9sV_Pu6HH2Rxl708Qh-": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 370
  },
  "1hoqjWrhNdcWEcOmzX5x9-g9Zeav85RTl": {
   "class": 9,
@@ -21980,5 +22127,10 @@
   "tries": {
    "1": 1
   }
+ },
+ "1EMTCT1EBJnoOuQlzWzbcb2eVMkmz1_3J": {
+  "class": 9,
+  "chapters": [],
+  "pages": 176
  }
 }
