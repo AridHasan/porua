@@ -1005,7 +1005,17 @@
  },
  "1cPWmd0GOITHffO2oQd0gPHGRVZcyttot": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "১ম পরিচ্ছেদ আরবি হরফ পরিচিতি ও উচ্চারণ শিক্ষা",
+    "from": 5,
+    "to": 8,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 50,
   "toc": [
    {
@@ -1039,7 +1049,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1hhab35eA0XHy8VqW6PYnJvgETgvZlAAE": {
   "class": 1,
