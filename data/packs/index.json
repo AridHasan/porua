@@ -4545,10 +4545,11 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2
   },
   "skip": [
-   1
+   1,
+   2
   ]
  },
  "1xmARvGHyEiEr7GQtnyrVqhXVDfb_Y7mc": {
@@ -4631,7 +4632,19 @@
  },
  "1YWpeZDJccxTUQ2li1w-VgWOVIrH_xYVo": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 14,
+    "to": 33,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -4670,7 +4683,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1JxBSAPEYJ2sS3KqSQLB6MJo7wR3mNjQw": {
   "class": 4,
@@ -5100,8 +5117,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG": {
   "class": 5,
@@ -5437,7 +5457,17 @@
  },
  "1H4X4rFWz2gnNHBdPfBUcBw-E0tuHpLLR": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 8,
+    "to": 23,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -5500,7 +5530,11 @@
     "from": 186,
     "to": 190
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1HjEGQQLJdkehaeSol_0P83KhhelWlWZm": {
   "class": 5,
@@ -5657,7 +5691,19 @@
  },
  "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Habitat of Organisms",
+    "from": 1,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 9,
+    "again": 0
+   }
+  ],
   "pages": 174,
   "toc": [
    {
@@ -5741,6 +5787,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG": {
@@ -5833,7 +5883,17 @@
  },
  "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 1,
+    "to": 8,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -5848,7 +5908,11 @@
     "from": 8,
     "to": 9
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma": {
   "class": 5,
@@ -5955,7 +6019,17 @@
  },
  "1X-_EqoLXLB3y4Dn28Qjmq_lJ4ekNV9Cz": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আমরা মানুষ",
+    "from": 14,
+    "to": 15,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -6060,7 +6134,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1SS08MLyximWuSMTPOph_NflIIMFR2OkV": {
   "class": 5,
@@ -6071,7 +6149,7 @@
     "no": 1,
     "title": "আকাইদ ও ইবাদত",
     "from": 5,
-    "to": 23
+    "to": 35
    },
    {
     "no": 2,
@@ -6145,7 +6223,7 @@
     "no": 1,
     "title": "নাজেরা পাঠন",
     "from": 5,
-    "to": 55
+    "to": 59
    },
    {
     "no": 2,
