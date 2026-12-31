@@ -4996,7 +4996,8 @@
   "tries": {
    "1": 2,
    "2": 2,
-   "3": 2
+   "3": 2,
+   "4": 1
   },
   "skip": [
    1,
@@ -11894,7 +11895,19 @@
  },
  "1RxFvF4Fnq2O6zcnsDDQUafz8CA5RwUxz": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "মূলদ ও অমূলদ সংখ্যা",
+    "from": 6,
+    "to": 22,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 7,
+    "again": 0
+   }
+  ],
   "pages": 181,
   "toc": [
    {
@@ -11904,7 +11917,11 @@
     "to": 22
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1Wtqc-MSvKsZoXX_oag7tTZpQ_VB8z8DG": {
   "class": 7,
@@ -13362,7 +13379,17 @@
  },
  "1rZGm6M7owfxhKWPEkEDxc4LHlGBLIqxL": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Agriculture and Our Culture",
+    "from": 7,
+    "to": 23,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -13401,7 +13428,11 @@
     "from": 115,
     "to": 138
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1YDLeVp3dGeIpWqubZP90gKPTCnJrV3qb": {
   "class": 7,
@@ -13592,7 +13623,17 @@
  },
  "1Zo5hTyVLqctJNKvknOlrlXOXuZSQkcZb": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আল কুরআনের পরিচয় ও ইতিহাস",
+    "from": 11,
+    "to": 18,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 146,
   "toc": [
    {
@@ -13607,7 +13648,11 @@
     "from": 19,
     "to": 23
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "12R9o9C4PFG3xwJoiC8auzFVk5UnXa5Pa": {
   "class": 7,
@@ -14165,7 +14210,19 @@
  },
  "1aVLchP9ZqRNGknsO0jh6G5GkNCa2Ao9t": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Lord Jesus Christ, God's Only Son",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 8,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -14228,7 +14285,11 @@
     "from": 91,
     "to": 101
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1GQTSwACAiwUv0C7Bq81Px-TILdT7wL_I": {
   "class": 7,
@@ -14365,7 +14426,10 @@
     "from": 19,
     "to": 22
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1O7OxbpwIFNPXcMMjUYfiTnqkRmzBWDSD": {
   "class": 7,
@@ -14442,7 +14506,19 @@
  },
  "1PCL2hTvpzVzMFy1g2ApN_7edN5iuDNQv": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "পাইপের নানা কথা",
+    "from": 6,
+    "to": 31,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 158,
   "toc": [
    {
@@ -14490,6 +14566,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "14XOao56uUWXLatKlsYC34KYzPeb823O9": {
@@ -14531,7 +14611,17 @@
  },
  "10Kp4LU4Aa1G0MI9GAA6xjfj27jmDk4p9": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "জাতকমালা",
+    "from": 15,
+    "to": 23,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -14552,11 +14642,25 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1iG2xKTs-LMmmhz7vfYp2OcK-cqakCMXq": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -14665,11 +14769,26 @@
   "tries": {
    "1": 1
   },
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1aPGxW3oSh43_ZPoO2ahdlhBpKYlgwKH1": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "A Glimpse of Our Culture",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "of": "1m7TlILofUr64YC61XBW96rhW0fvCI_dv"
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -14742,11 +14861,13 @@
   "tries": {
    "1": 2
   },
-  "skip": [
-   1
-  ],
+  "skip": [],
   "same": "1m7TlILofUr64YC61XBW96rhW0fvCI_dv",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY": {
   "class": 8,
@@ -14769,7 +14890,19 @@
  },
  "1g77qC2lEOdnFqMYxM8DpyYzhS3m0wgLK": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কাকতাড়ুয়া",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -14784,11 +14917,25 @@
     "from": 13,
     "to": 18
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1O0aS5cJsRDqc47nIWY2uVLqldAEZGtk-": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা",
+    "from": 5,
+    "to": 12,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -15019,7 +15166,11 @@
     "from": 139,
     "to": 142
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "17MwggQQ-O24KsxAOSmQ7AFUWvRzGHEOI": {
   "class": 8,
@@ -15290,7 +15441,17 @@
  },
  "1m7TlILofUr64YC61XBW96rhW0fvCI_dv": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "A Glimpse of Our Culture",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -15362,6 +15523,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "12ygatNBK0ilJdccpnpuoT1N2G4pcaCya": {
@@ -15708,7 +15873,9 @@
     "from": 18,
     "to": 23
    }
-  ]
+  ],
+  "same": "1aY3sFRDEQsAGUlUg3SvKgh5TI3lKJ1RB",
+  "by": 0
  },
  "1iS0uz1Ug1-J8NuJTnhXefVhGXNinltfc": {
   "class": 8,
@@ -15731,7 +15898,7 @@
     "no": 3,
     "title": "The Liberation War of Bangladesh And Democratic Struggles",
     "from": 27,
-    "to": 48
+    "to": 51
    },
    {
     "no": 4,
@@ -15849,7 +16016,8 @@
     "from": 70,
     "to": 84
    }
-  ]
+  ],
+  "same": 0
  },
  "13Ms7Jse6GAssepHFewohlp_ioc-UuyjH": {
   "class": 8,
@@ -16078,7 +16246,9 @@
     "from": 55,
     "to": 85
    }
-  ]
+  ],
+  "same": "1viLt9c64KAp3mC065pLOYCzcYFpF2536",
+  "by": 0
  },
  "1MdFW8NrS2VSJyP76cpPS2peedOjdVgxd": {
   "class": 8,
