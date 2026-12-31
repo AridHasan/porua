@@ -1,0 +1,656 @@
+{
+ "book": "112C9w-PHTLTjy6agdDjmWoYRa1Taz3sH",
+ "no": 1,
+ "title": "At the Library",
+ "lang": "en",
+ "from": 7,
+ "to": 12,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T08:44:30.550Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Have you ever wondered what secrets are hidden inside the books at a library?",
+ "goal": "Students will be able to talk about library visits, reading interests, and use correct word stress and voice inflection in English.",
+ "summary": [
+  {
+   "h": "Meeting at the Library",
+   "t": "Rina and Omar are at a public library. They meet a new girl named Rupa. They introduce themselves and talk about books.",
+   "p": 7
+  },
+  {
+   "h": "Introduction",
+   "t": "Look at the pictures in Section 1.1. Practice asking and answering questions with your partner.",
+   "p": 7
+  },
+  {
+   "h": "Rupa's Story",
+   "t": "Rupa tells us that her family has just moved to the neighborhood.",
+   "p": 7
+  },
+  {
+   "h": "Talking About Books",
+   "t": "Rupa loves storybooks and science fiction. Omar enjoys reading biographies of famous people. Rina also finds science fiction interesting. Rupa is waiting for her library card.",
+   "p": 8
+  },
+  {
+   "h": "Checking the Story",
+   "t": "We can ask questions about the story. Where are they? Who is the new person? What books do they like?",
+   "p": 9
+  },
+  {
+   "h": "Learning Word Stress",
+   "t": "In some words, one part is said louder or stronger. This is called a stressed syllable. We can clap our hands to the rhythm of these syllables.",
+   "p": 9
+  },
+  {
+   "h": "New Words",
+   "t": "Learn these words from the dialogue: neighbourhood, tomorrow, enjoy, famous, biographies, fiction, wonderful, and hopefully.",
+   "p": 9
+  },
+  {
+   "h": "Word Stress",
+   "t": "Section 3.1.1 helps you practice stress. Clap your hands when you say words like apple, teacher, birthday, picnic, potato, banana, remember, computer, today, thirteen, thirty, and decide.",
+   "p": 9
+  },
+  {
+   "h": "Learning Stressed Words",
+   "t": "Some words in a sentence are said with more emphasis to help people understand. These are called stressed words. They tell us about time, kind, choice, or when something happens.",
+   "p": 10
+  },
+  {
+   "h": "Grammar and Meaning",
+   "t": "'Just' tells when something happened. 'Storybooks' tells what kind of books they are. 'Kind' asks about choice. 'Science fictions' tells a favorite kind of book. 'Tomorrow' asks about when.",
+   "p": 10
+  },
+  {
+   "h": "Voice Inflection",
+   "t": "Our voices go up or down when we speak. Voices go up for greetings and yes/no questions. Voices go down for statements and questions starting with Who, What, When, Where, Why, or How.",
+   "p": 11
+  },
+  {
+   "h": "Voice Inflection",
+   "t": "In Section 3.3.1, practice how your voice changes. Voices go down for answers like 'Hi', 'Yes, I am', or 'No, I couldn't'. Write 'up' or 'down' in the boxes.",
+   "p": 11
+  },
+  {
+   "h": "Practice and Act",
+   "t": "Now it is time to practice. We can practice voice inflection by saying sentences aloud. We can also act out the whole dialogue with proper stress and voice.",
+   "p": 12
+  }
+ ],
+ "words": [
+  {
+   "w": "biographies",
+   "m": "books about the lives of famous people"
+  },
+  {
+   "w": "science fiction",
+   "m": "stories about science and the future"
+  },
+  {
+   "w": "stressed syllable",
+   "m": "the part of a word that is said louder"
+  },
+  {
+   "w": "stressed words",
+   "m": "words in a sentence said with more emphasis"
+  },
+  {
+   "w": "voice inflection",
+   "m": "the way our voice goes up or down when speaking"
+  }
+ ],
+ "cards": [
+  {
+   "q": "Where are Rina, Omar, and Rupa?",
+   "a": "They are at a public library."
+  },
+  {
+   "q": "What kind of books does Rupa love?",
+   "a": "She loves storybooks and science fiction."
+  },
+  {
+   "q": "What does Omar like to read?",
+   "a": "He enjoys reading biographies of famous people."
+  },
+  {
+   "q": "What is a stressed syllable?",
+   "a": "A part of a word that is said louder or with more emphasis."
+  },
+  {
+   "q": "When does your voice go up in a question?",
+   "a": "When it is a 'yes' or 'no' question, like 'Are you new here?'"
+  },
+  {
+   "q": "When does your voice go down in a question?",
+   "a": "When it starts with Who, What, When, Where, Why, or How."
+  },
+  {
+   "q": "What is a stressed word?",
+   "a": "A word in a sentence that is said louder to help people understand the important part."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where are Rina, Omar, and Rupa meeting?",
+   "o": [
+    "At a school",
+    "At a public library",
+    "At a bookstore",
+    "At a park"
+   ],
+   "a": 1,
+   "why": "The text says Rina and Omar are at a public library.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Who is the new person the friends meet?",
+   "o": [
+    "Rina",
+    "Omar",
+    "Rupa",
+    "A librarian"
+   ],
+   "a": 2,
+   "why": "The text states they meet a new girl named Rupa.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What kind of books does Omar enjoy reading?",
+   "o": [
+    "Storybooks",
+    "Science fiction",
+    "Biographies of famous people",
+    "Textbooks"
+   ],
+   "a": 2,
+   "why": "Omar enjoys reading biographies of famous people.",
+   "p": 8,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which book genre do both Rupa and Rina find interesting?",
+   "o": [
+    "Biographies",
+    "Science fiction",
+    "Poetry",
+    "History books"
+   ],
+   "a": 1,
+   "why": "Rupa loves science fiction and Rina also finds it interesting.",
+   "p": 8,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Why is Rupa waiting?",
+   "o": [
+    "For a book",
+    "For her friend",
+    "For her library card",
+    "For the librarian"
+   ],
+   "a": 2,
+   "why": "Rupa is waiting for her library card.",
+   "p": 8,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What is a stressed syllable?",
+   "o": [
+    "A part of a word said louder or stronger",
+    "A word that is whispered",
+    "A word that is spelled wrong",
+    "A very long word"
+   ],
+   "a": 0,
+   "why": "A stressed syllable is one part of a word said louder or stronger.",
+   "p": 9,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "How can students practice the rhythm of stressed syllables?",
+   "o": [
+    "By singing a song",
+    "By clapping their hands",
+    "By writing the words",
+    "By reading silently"
+   ],
+   "a": 1,
+   "why": "We can clap our hands to the rhythm of these syllables.",
+   "p": 9,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "What is the purpose of stressed words in a sentence?",
+   "o": [
+    "To make the sentence longer",
+    "To help people understand",
+    "To make the speaker sound angry",
+    "To change the meaning of the word"
+   ],
+   "a": 1,
+   "why": "Stressed words are said with more emphasis to help people understand.",
+   "p": 10,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Which of these can a stressed word tell us about?",
+   "o": [
+    "The color of a book",
+    "The price of a card",
+    "The kind or choice of something",
+    "The name of the library"
+   ],
+   "a": 2,
+   "why": "Stressed words tell us about time, kind, choice, or when something happens.",
+   "p": 10,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "When does the voice usually go up?",
+   "o": [
+    "For statements",
+    "For Who/What questions",
+    "For greetings and yes/no questions",
+    "For reading biographies"
+   ],
+   "a": 2,
+   "why": "Voices go up for greetings and yes/no questions.",
+   "p": 11,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "If you ask 'Where is the library?', how should your voice sound at the end?",
+   "o": [
+    "Go up",
+    "Go down",
+    "Stay the same",
+    "Be whispered"
+   ],
+   "a": 1,
+   "why": "Questions starting with 'Where' cause the voice to go down.",
+   "p": 11,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "If you say 'Hello!', how should your voice sound?",
+   "o": [
+    "Go down",
+    "Go up",
+    "Be flat",
+    "Be silent"
+   ],
+   "a": 1,
+   "why": "Voices go up for greetings.",
+   "p": 11,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "If you ask 'Do you like books?', how should your voice sound?",
+   "o": [
+    "Go down",
+    "Go up",
+    "Stay flat",
+    "Be whispered"
+   ],
+   "a": 1,
+   "why": "This is a yes/no question, so the voice goes up.",
+   "p": 11,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "What is the best way to practice voice inflection and stress?",
+   "o": [
+    "Reading silently in a book",
+    "Writing the dialogue in a notebook",
+    "Saying sentences aloud and acting out the dialogue",
+    "Counting the number of syllables"
+   ],
+   "a": 2,
+   "why": "Practice involves saying sentences aloud and acting out the dialogue.",
+   "p": 12,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "What is the main goal of using voice inflection and stress in speech?",
+   "o": [
+    "To speak as fast as possible",
+    "To make the speaker sound like a robot",
+    "To help the listener understand the meaning",
+    "To avoid using syllables"
+   ],
+   "a": 2,
+   "why": "Stress and inflection are used to help people understand the meaning of what is said.",
+   "p": 10,
+   "lv": 3,
+   "s": 8
+  }
+ ],
+ "fill": [
+  {
+   "t": "Rina and Omar are at the ___.",
+   "o": [
+    "library",
+    "school",
+    "park"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Rupa loves reading ___.",
+   "o": [
+    "storybooks",
+    "math books",
+    "cookbooks"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "A part of a word said louder is a ___.",
+   "o": [
+    "stressed syllable",
+    "quiet part",
+    "short part"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Our voices go ___ for yes/no questions.",
+   "o": [
+    "up",
+    "down",
+    "sideways"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "We can ___ the dialogue with proper stress.",
+   "o": [
+    "act out",
+    "hide",
+    "forget"
+   ],
+   "a": 0,
+   "s": 12
+  }
+ ],
+ "match": [
+  [
+   "Omar",
+   "Biographies"
+  ],
+  [
+   "Rupa",
+   "Science fiction"
+  ],
+  [
+   "Stressed Syllable",
+   "Louder part of a word"
+  ],
+  [
+   "Yes/No Question",
+   "Voice goes up"
+  ],
+  [
+   "Who/What Question",
+   "Voice goes down"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Voice Goes Up",
+   "Voice Goes Down"
+  ],
+  "items": [
+   [
+    "Greetings",
+    0
+   ],
+   [
+    "Yes/No Questions",
+    0
+   ],
+   [
+    "Statements",
+    1
+   ],
+   [
+    "Where Questions",
+    1
+   ],
+   [
+    "Why Questions",
+    1
+   ],
+   [
+    "How Questions",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to Practice Speaking",
+  "items": [
+   "Learn stressed syllables",
+   "Learn stressed words",
+   "Practice voice inflection",
+   "Act out the dialogue"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer the following questions based on the lesson.",
+   "parts": [
+    {
+     "q": "What are the different types of books mentioned in the lesson?",
+     "m": 2,
+     "a": "The types of books mentioned are storybooks, science fiction, and biographies of famous people."
+    },
+    {
+     "q": "Explain the difference between a stressed syllable and a stressed word.",
+     "m": 3,
+     "a": "A stressed syllable is one part of a word said louder or stronger, while a stressed word is a whole word in a sentence said with more emphasis to help people understand."
+    },
+    {
+     "q": "How does voice inflection change based on the type of sentence?",
+     "m": 3,
+     "a": "Voices go up for greetings and yes/no questions, and they go down for statements and questions starting with Who, What, When, Where, Why, or How."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Do you have a library in your village or school?"
+ ],
+ "scenes": [
+  {
+   "title": "The Library Entrance",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Library Sign",
+     "d": "A sign that tells people this is a public library.",
+     "s": "box",
+     "p": [
+      0,
+      2.5,
+      0
+     ],
+     "z": [
+      1.5,
+      0.5,
+      0.2
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Sign Post",
+     "d": "The pole that holds the sign up.",
+     "s": "cylinder",
+     "p": [
+      0,
+      1,
+      0
+     ],
+     "z": [
+      0.2,
+      0.2,
+      2
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Library Door",
+     "d": "A door to enter the library.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1.5,
+      2.5,
+      0.1
+     ],
+     "c": "#A52A2A"
+    },
+    {
+     "n": "Omar's Body",
+     "d": "A boy walking towards the0 entrance.",
+     "s": "capsule",
+     "p": [
+      -1,
+      0.5,
+      0
+     ],
+     "z": [
+      0.5,
+      1.5,
+      0.5
+     ],
+     "c": "#0000ff"
+    },
+    {
+     "n": "Rina's Body",
+     "d": "A girl walking towards the entrance.",
+     "s": "capsule",
+     "p": [
+      1,
+      0.5,
+      0
+     ],
+     "z": [
+      0.5,
+      1.5,
+      0.5
+     ],
+     "c": "#ff00ff"
+    },
+    {
+     "n": "Rupa's Body",
+     "d": "A new girl joining the group.",
+     "s": "ring",
+     "p": [
+      0,
+      0.5,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#00ff00"
+    },
+    {
+     "n": "Ground",
+     "d": "The floor of the library entrance area.",
+     "s": "box",
+     "p": [
+      0,
+      -0.5,
+      0
+     ],
+     "z": [
+      4,
+      0.1,
+      4
+     ],
+     "c": "#cccccc"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "Meeting Rupa",
+   "text": "You are walking to the library. You see Rina and Omar. Who do you want to talk to?",
+   "options": [
+    {
+     "t": "Talk to Rina and Omar",
+     "ok": true,
+     "say": "They welcome you to the library!\""
+    },
+    {
+     "t": "Run away from the library",
+     "ok": false,
+     "say": "Oh no! You missed a chance to make a new friend at the library!\""
+    },
+    {
+     "t": "Just watch them",
+     "ok": false,
+     "say": "genre: You stay quiet and don't say anything. It's a bit lonely."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.288,
+   "y": 0.308,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.703,
+   "y": 0.308,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.499,
+   "y": 0.3,
+   "k": "q",
+   "i": 2
+  }
+ ]
+}

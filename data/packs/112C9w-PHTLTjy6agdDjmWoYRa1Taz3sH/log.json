@@ -1,0 +1,112 @@
+{
+ "1": {
+  "at": "2026-12-31T08:44:30.550Z",
+  "title": "At the Library",
+  "from": 7,
+  "to": 12,
+  "pages": 6,
+  "read": 6,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 12,
+    "steps": 13,
+    "q": 15,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 13,
+  "q": 15,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 11,
+  "found": [
+   {
+    "p": 7,
+    "t": "Section 1.1 asks students to look at pictures and practice asking and answering questions in pairs."
+   },
+   {
+    "p": 7,
+    "t": "Rupa explains her family just moved to the neighborhood."
+   },
+   {
+    "p": 9,
+    "t": "It lists words from the dialogue: neighbourhood, tomorrow, enjoy, famous, biographies, fiction, wonderful, hopefully."
+   },
+   {
+    "p": 9,
+    "t": "Section 3.1.1 asks students to clap their hands when saying words with stressed syllables using examples like apple, teacher, birthday, picnic, potato, banana, remember, computer, today, thirteen, thi"
+   },
+   {
+    "p": 10,
+    "t": "'just' in 'My family has just moved to this neighbourhood' tells the time of something happened."
+   },
+   {
+    "p": 10,
+    "t": "'storybooks' in 'I love to read storybooks' tells what kind of books."
+   },
+   {
+    "p": 10,
+    "t": "'kind' in 'What kind of books do you like?' asks about choice."
+   },
+   {
+    "p": 10,
+    "t": "'science fictions' in 'I find science fictions very interesting' tells the favourite kind of book."
+   },
+   {
+    "p": 10,
+    "t": "'tomorrow' in 'Will you come to the library tomorrow?' asks about when."
+   },
+   {
+    "p": 11,
+    "t": "Voices go down for answers to these questions, like 'Hi' or 'Yes, I am.' or 'No, I couldn't.'."
+   },
+   {
+    "p": 12,
+    "t": "Section 3.3.1 provides an exercise to practice voice inflection by writing 'up' or 'down' in a blank box."
+   }
+  ],
+  "left": [],
+  "readIn": 186,
+  "writtenIn": 240,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    1,
+    43,
+    32
+   ],
+   "write": [
+    1,
+    18,
+    0
+   ],
+   "check": [
+    2,
+    16,
+    0
+   ],
+   "3d": [
+    2,
+    102,
+    21
+   ],
+   "quiz": [
+    2,
+    121,
+    79
+   ],
+   "add": [
+    1,
+    7,
+    0
+   ]
+  }
+ }
+}

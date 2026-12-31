@@ -4544,7 +4544,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -4665,8 +4666,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1JxBSAPEYJ2sS3KqSQLB6MJo7wR3mNjQw": {
   "class": 4,
@@ -4852,8 +4856,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1TSukmeDPLFBuuQEf8GsEe77d4h7tVNrQ": {
   "class": 4,
@@ -5091,7 +5098,10 @@
     "from": 130,
     "to": 142
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG": {
   "class": 5,
@@ -5240,7 +5250,17 @@
  },
  "1zMTa3Xo26hByw7UJdAubIJlMg-jEZLMX": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Our School Garden",
+    "from": 13,
+    "to": 17,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -5370,11 +5390,25 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "112C9w-PHTLTjy6agdDjmWoYRa1Taz3sH": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "At the Library",
+    "from": 7,
+    "to": 12,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -5395,7 +5429,11 @@
     "from": 18,
     "to": 18
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1H4X4rFWz2gnNHBdPfBUcBw-E0tuHpLLR": {
   "class": 5,
