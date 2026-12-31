@@ -7,7 +7,7 @@ import { show3d } from './scene3d.js';
 import { bird, icon } from './icons.js';
 import { act } from './acts.js';
 import { sound, calm } from './sound.js';
-import { readAloud, quiet, noVoice, warm } from './voice.js';
+import { readAloud, playTrack, quiet, noVoice, warm } from './voice.js'; import { load } from './said.js';
 import { tutor, tutorOn, tutorTitle } from './tutor.js';
 import { langOf } from './tongue.js';
 import { config } from './config.js';
@@ -28,7 +28,7 @@ export function plan(p) {
 }
 /** The steps around step i, for the tutor: in a long lesson the beginning is not what the student is asking about. */
 export const near = (p, i = 0) => p.summary.slice(Math.max(0, Math.min(i - 4, p.summary.length - 9))).map(s => `${s.h}: ${spoken(s, p.lang)}`).join('\n').slice(0, 3000);
-export function learn(root, p, { part, exit, openPage, title, child, book }) {
+export function learn(root, p, { part, exit, openPage, title, child, book, said }) {
   const key = `${p.book}:${p.no}`, steps = plan(p), qs = pool(p), rec = state.learn[key] ||= { step: 0, stars: 0 }; if (rec.v !== p.at) { if (rec.v || p.full) rec.step = 0; rec.v = p.at; } /* a lesson that was written again starts from the beginning */ let i = p.parts?.[part] ? part && steps.findIndex(s => s.k === 'part' && s.n === part) + 1 : rec.step >= steps.length - 1 || rec.done ? 0 : rec.step, stopStep = null, good = 0, all = 0, alive = true;
   root.innerHTML = `<div class="learn"><header><button class="ib" id="ln-x" aria-label="${L('বন্ধ করো', 'Close')}">${icon('x')}</button><div class="path" role="progressbar" aria-label="${esc(title)}"><i></i></div><button class="ib" id="ln-back" aria-label="${L('আগের ধাপ', 'Previous step')}">${icon('undo')}</button></header><div class="stagebox" id="ln-s"></div>${tutorOn() || config.preview ? `<button class="askme" id="ln-ask">${icon('q')} ${L('বুঝিনি, জিজ্ঞেস করি', 'I have a question')}</button><aside class="sheet" id="ln-sheet" hidden><div class="sheethead"><h2></h2><button class="ib" id="ln-sx" aria-label="${L('বন্ধ করো', 'Close')}">${icon('x')}</button></div><div class="sheetbody"></div></aside>` : ''}</div>`;
   const box = $('#ln-s'), mark = ok => { all++; if (ok) good++; };
@@ -57,7 +57,7 @@ export function learn(root, p, { part, exit, openPage, title, child, book }) {
       const label = () => { $('[data-next]', box).textContent = n >= total ? L('বুঝেছি', 'Got it') : n < beats.length ? L('তারপর?', 'And then?') : more[n - beats.length][1]; };
       const open = quietly => { const k = n - 1, d = k < beats.length ? add(lines, beats[k].map(t => `<p>${words(t)}</p>`).join('')) : add(rest, more[k - beats.length][0]); if (k >= beats.length && x.show && k === beats.length) wire(d, x.show); label(); if (!quietly && n > 1) d.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
       open(); $('[data-next]', box).onclick = () => { sound('tap'); if (n < total) { n++; open(); } else { log('pages'); go(); } };
-      const hear = async () => { while (n < total) { n++; open(true); } $$('.s-sum li[hidden]', box).forEach(l => l.hidden = false); $('[data-line]', box)?.remove(); const say = [x.h + '।', ...sent], tail = []; for (const [k, t] of [['ex', x.ex], ['slip', x.slip], ['key', x.key]]) if (t) { tail.push($(`.bx.${k} p`, box)); say.push(t); } const marks = [null, ...$$('.lines p', box), ...tail]; if (!await readAloud(say, { lang: p.lang, mark: k => { if (!box.contains(lines)) return; marks.forEach((e, j) => e?.classList.toggle('read', j === k)); if (k > sent.length) marks[k]?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } })) toast(noVoice(L)); };
+      const hear = async () => { while (n < total) { n++; open(true); } $$('.s-sum li[hidden]', box).forEach(l => l.hidden = false); $('[data-line]', box)?.remove(); const say = [x.h + '।', ...sent], tail = []; for (const [k, t] of [['ex', x.ex], ['slip', x.slip], ['key', x.key]]) if (t) { tail.push($(`.bx.${k} p`, box)); say.push(t); } const marks = [null, ...$$('.lines p', box), ...tail]; const mark = k => { if (!box.contains(lines)) return; marks.forEach((e, j) => e?.classList.toggle('read', j === k)); if (k > sent.length) marks[k]?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, v = said?.step(s.i); if (v?.cuts.length === say.length && await playTrack(load(v.r), v.cuts, { mark })) return; if (!await readAloud(say, { lang: p.lang, mark })) toast(noVoice(L)); };
       $('[data-hear]', box).onclick = hear; if (state.auto) hear();
       if ($('[data-p]', box)) $('[data-p]', box).onclick = () => openPage(x.p);
     }
@@ -81,5 +81,5 @@ export function learn(root, p, { part, exit, openPage, title, child, book }) {
       <p>${esc(p.hook || '')}</p><p class="dim">${L('এবার উত্তরটা কাউকে নিজের ভাষায় বুঝিয়ে বলো। বোঝাতে পারলেই শেখা হয়।', 'Now explain the answer to someone in your own words. If you can teach it, you know it.')}</p>${firstTime ? `<p class="dim">${L(`${num(p.cards.length)}টি কার্ড তোমার তালিকায় যোগ হলো।`, `${p.cards.length} cards were added to your deck.`)}</p>` : ''}<button class="btn wide" id="ln-end">${L('শেষ', 'Done')}</button></div>`;
     $('#ln-end').onclick = exit;
   }
-  if (p.lang !== 'en') warm(); calm(!state.auto); show(); return () => { calm(false); alive = false; shut(); stopStep?.(); quiet(); };
+  if (!said && p.lang !== 'en') warm(); calm(!state.auto); show(); return () => { calm(false); alive = false; shut(); stopStep?.(); quiet(); };
 }

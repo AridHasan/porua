@@ -10,7 +10,7 @@ stop() { say "$*"; exit 1; }
 main() {
 zip=$1; case "$zip" in ''|/*|?:*) ;; *) zip="$PWD/$zip" ;; esac
 cd "$(dirname "$0")" || exit 1
-ROBOT="data/packs data/books.json data/catalog.json data/extra.json data/status.json data/tests-status.json data/videos.json data/site.json data/settings.json"
+ROBOT="data/packs data/books.json data/catalog.json data/extra.json data/status.json data/tests-status.json data/said data/videos.json data/site.json data/settings.json"
 git rev-parse --is-inside-work-tree >/dev/null 2>&1 && [ -z "$(git rev-parse --show-prefix)" ] || stop "This folder is not connected to GitHub yet. README.md, 'Keep your computer and GitHub in step', shows how."
 git remote get-url origin >/dev/null 2>&1 || stop "This folder has no GitHub address yet. Run: git remote add origin https://github.com/YOURNAME/porua.git"
 [ "$(git symbolic-ref --short HEAD 2>/dev/null)" = main ] || stop "You are not on the main branch. Run: git checkout main"

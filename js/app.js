@@ -1,5 +1,5 @@
 import { tubeOf, state, save, replaceState, user, unlocked, ui, speakAt, setZone, points, award, chaptersOf, NEED, L, num, esc, $, $$, dayKey, addDays, today, stitches, touched, streak, GOAL, STREAMS, className, streamsFor, viewAs, shelfFor, findBook, catalog, packIndex, getPack, lessons, dueCards, dropCard, editCard, addCard, log, toast, hush, shuffle, site, loadSite, GROUPS, hasGroup, forMe } from './core.js';
-import { config } from './config.js';
+import { config } from './config.js'; import { saidFor } from './said.js';
 import { patch, motif } from './kantha.js';
 import { LABS, run } from './labs.js';
 import * as G from './games.js';
@@ -146,11 +146,11 @@ const screens = {
   },
   async film(src, no, reel = 0) {
     const { b, c } = await lookup(src, no); if (!b || !c) return go('#/study'); const p = await getPack(src, c.file), { watch, reels } = await import('./watch.js'), R = reels(p); reel = Math.min(R.length - 1, Math.max(0, +reel || 0)); if (!location.hash.includes('/film/')) return;
-    document.body.classList.add('reading'); main.innerHTML = `<section class="wrap filmp">${crumb(p.title, `#/l/${src}/${no}`)}${R.length > 1 ? `<div class="row wrap chips">${R.map((_, i) => `<a href="#/film/${src}/${no}/${i}" ${i === reel ? 'aria-current="true" class="on"' : ''}>${L('পর্ব', 'Part')} ${num(i + 1)}</a>`).join('')}</div>` : ''}<div id="fm"></div></section>`; const end = await watch($('#fm'), p, { reel, book: b, next: reel < R.length - 1 ? () => go(`#/film/${src}/${no}/${reel + 1}`) : null, done: () => go(`#/learn/${src}/${no}`) }), off = () => { end(); document.body.classList.remove('reading'); }; if ($('#fm')) stop = off; else off();
+    document.body.classList.add('reading'); main.innerHTML = `<section class="wrap filmp">${crumb(p.title, `#/l/${src}/${no}`)}${R.length > 1 ? `<div class="row wrap chips">${R.map((_, i) => `<a href="#/film/${src}/${no}/${i}" ${i === reel ? 'aria-current="true" class="on"' : ''}>${L('পর্ব', 'Part')} ${num(i + 1)}</a>`).join('')}</div>` : ''}<div id="fm"></div></section>`; const said = await saidFor([`${src}:${no}`, `${c.of}:${no}`], p), end = await watch($('#fm'), p, { said, reel, book: b, next: reel < R.length - 1 ? () => go(`#/film/${src}/${no}/${reel + 1}`) : null, done: () => go(`#/learn/${src}/${no}`) }), off = () => { end(); document.body.classList.remove('reading'); }; if ($('#fm')) stop = off; else off();
   },
   async learn(src, no, part) {
-    const { b, c } = await lookup(src, no), old = b?.old; if (!b || !c) return go('#/study'); const p = await getPack(src, c.file), { learn } = await import('./learn.js'); if (!location.hash.includes('/learn/')) return;
-    document.body.classList.add('reading'); const end = learn(main, p, { title: p.title, book: b, child: child(), part: part === undefined ? undefined : +part, exit: () => go(`#/l/${src}/${no}`), openPage: n => go(`#/b/${src}/${n}`) }); stop = () => { end(); document.body.classList.remove('reading'); };
+    const { b, c } = await lookup(src, no), old = b?.old; if (!b || !c) return go('#/study'); const p = await getPack(src, c.file), { learn } = await import('./learn.js'), said = await saidFor([`${src}:${no}`, `${c.of}:${no}`], p); if (!location.hash.includes('/learn/')) return;
+    document.body.classList.add('reading'); const end = learn(main, p, { said, title: p.title, book: b, child: child(), part: part === undefined ? undefined : +part, exit: () => go(`#/l/${src}/${no}`), openPage: n => go(`#/b/${src}/${n}`) }); stop = () => { end(); document.body.classList.remove('reading'); };
   },
   async l(src, no, act) {
     const { b, c } = await lookup(src, no), old = b?.old; if (!b || !c) return go('#/study'); const p = await getPack(src, c.file), base = `#/l/${src}/${no}`, openPage = n => go(`#/b/${src}/${n}`), back = () => go(base);

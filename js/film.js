@@ -22,6 +22,8 @@ export function script(p, reel = 0) {
   }
   quiz(Math.max(from, to - 3), to); add('end', T('আজ যা শিখলে, একবার দেখে নাও। এবার অ্যাপে ঢুকে নিজে চেষ্টা করো।', 'Look once more at what you learned today. Now open the app and try it yourself.'), { keys: p.summary.slice(from, to).filter(x => x.key).map(x => x.key).slice(0, 6) }); return out;
 }
+/** A short sign for everything that is said, so a recording is never played to a lesson that has changed since. */
+export const tally = b => { let h = 2166136261; for (const c of b.map(x => x.say).join('\n')) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
 /** Seconds a beat needs when nothing can be heard. */
 export const length = b => b.wait || Math.max(1.6, b.say.length / 13 + .7);
 const ease = t => t <= 0 ? 0 : t >= 1 ? 1 : 1 - (1 - t) ** 3, pic = svg => new Promise(k => { const i = new Image(); i.onload = () => k(i); i.onerror = () => k(null); i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" ')); });

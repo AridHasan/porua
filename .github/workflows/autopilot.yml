@@ -11,7 +11,7 @@ on:
       stream: { description: "Only bn, en, madrasa or vocational (empty = all)", default: "" }
       books: { description: "Only these book ids, separated by commas", default: "" }
       extra: { description: "Write another chapter even if today's is done", type: boolean, default: false }
-      only: { description: "What to do", type: choice, options: [everything, lessons, tests, books, videos], default: everything }
+      only: { description: "What to do", type: choice, options: [everything, lessons, tests, books, videos, voices], default: everything }
 permissions: { contents: write, issues: write, actions: write }
 env: { GH_TOKEN: "${{ github.token }}", LIVE: "1", ONLY: "${{ inputs.only || 'everything' }}" }
 jobs:
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
-      - if: env.ONLY != 'videos'
+      - if: env.ONLY != 'videos' && env.ONLY != 'voices'
         continue-on-error: true
         name: End older runs that are still open
         run: sh tools/clean-runs.sh
@@ -87,7 +87,7 @@ jobs:
     if: ${{ !cancelled() }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:
-      group: "lessons-${{ (inputs.only || 'everything') != 'tests' && inputs.only != 'books' && inputs.only != 'videos' && 'one' || github.run_id }}"
+      group: "lessons-${{ (inputs.only || 'everything') != 'tests' && inputs.only != 'books' && inputs.only != 'videos' && inputs.only != 'voices' && 'one' || github.run_id }}"
       cancel-in-progress: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
     timeout-minutes: 335
@@ -129,7 +129,7 @@ jobs:
     if: ${{ !cancelled() && needs.lessons.result != 'cancelled' }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:
-      group: "tests-${{ (inputs.only || 'everything') != 'lessons' && inputs.only != 'books' && inputs.only != 'videos' && 'one' || github.run_id }}"
+      group: "tests-${{ (inputs.only || 'everything') != 'lessons' && inputs.only != 'books' && inputs.only != 'videos' && inputs.only != 'voices' && 'one' || github.run_id }}"
       cancel-in-progress: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
     timeout-minutes: 115
@@ -159,7 +159,7 @@ jobs:
     name: Make videos
     needs: tidy
     if: ${{ !cancelled() }}
-    concurrency: { group: "videos-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'videos') && 'one' || github.run_id }}" }
+    concurrency: { group: "videos-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'videos' || inputs.only == 'voices') && 'one' || github.run_id }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 130
     env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", FORCE: "${{ inputs.only == 'videos' && '1' || '' }}" }
@@ -168,17 +168,20 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - if: env.YT_REFRESH_TOKEN != '' && (env.ONLY == 'everything' || env.ONLY == 'videos')
+      - if: env.ONLY == 'everything' || env.ONLY == 'videos' || env.ONLY == 'voices'
         name: Install tools
-        run: npm install --prefix tools --no-save --no-audit --no-fund puppeteer-core@26 && { command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }; }
+        run: |
+          mkdir -p data/said; [ -f data/said/index.json ] || echo '{}' > data/said/index.json
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          [ -z "$YT_REFRESH_TOKEN" ] || npm install --prefix tools --no-save --no-audit --no-fund puppeteer-core@26
       - id: go
-        if: env.ONLY == 'everything' || env.ONLY == 'videos'
-        name: Make and upload videos
+        if: env.ONLY == 'everything' || env.ONLY == 'videos' || env.ONLY == 'voices'
+        name: Give lessons a natural voice, make videos and upload them
         continue-on-error: true
         run: node tools/build-catalog.mjs --offline && node tools/make-videos.mjs
-      - name: Save the list of videos
+      - name: Save the voices and the list of videos
         if: always()
-        run: sh tools/save.sh "Add videos" data/videos.json && gh workflow run deploy.yml
+        run: "[ ! -d data/said ] || sh tools/save.sh 'Add voices and videos' data/said data/videos.json; gh workflow run deploy.yml"
       - if: steps.go.outcome == 'failure'
         name: Tell the owner videos stopped
         run: sh tools/alert.sh "videos"

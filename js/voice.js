@@ -9,10 +9,10 @@ let W = null, ctx = null, state = '', broken = false, later = null, waiting = ne
 
 // ---------- the bar at the bottom while it reads ----------
 const stop = () => { quiet(); };
-function show(text, pct) {
+function show(text, pct, plain) {
   if (!bar) { bar = document.createElement('div'); bar.id = 'vbar'; bar.setAttribute('role', 'status'); document.body.append(bar); }
-  bar.innerHTML = `<div class="vt"><span>${text}</span>${pct === undefined ? '' : `<i style="--p:${pct}%"></i>`}</div><button data-w aria-expanded="${pick}">${L('কণ্ঠ', 'Voice')} ${num(opt.who + 1)}</button><button data-s aria-pressed="${!!opt.slow}">${L('ধীরে', 'Slow')}</button><button data-x aria-label="${L('থামাও', 'Stop')}">✕</button>${pick ? `<div class="vp" role="group" aria-label="${L('কণ্ঠ বাছো', 'Choose a voice')}">${WHO.map((_, i) => `<button data-v="${i}" aria-pressed="${i === opt.who}">${num(i + 1)}</button>`).join('')}</div>` : ''}`; bar.hidden = false;
-  bar.querySelector('[data-x]').onclick = stop; bar.querySelector('[data-w]').onclick = () => { pick = !pick; show(text, pct); }; bar.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { opt.who = +b.dataset.v; keep(); again?.(); }); bar.querySelector('[data-s]').onclick = () => { opt.slow = opt.slow ? 0 : 1; keep(); again?.(); };
+  bar.innerHTML = `<div class="vt"><span>${text}</span>${pct === undefined ? '' : `<i style="--p:${pct}%"></i>`}</div>${plain ? '' : `<button data-w aria-expanded="${pick}">${L('কণ্ঠ', 'Voice')} ${num(opt.who + 1)}</button><button data-s aria-pressed="${!!opt.slow}">${L('ধীরে', 'Slow')}</button>`}<button data-x aria-label="${L('থামাও', 'Stop')}">✕</button>${pick && !plain ? `<div class="vp" role="group" aria-label="${L('কণ্ঠ বাছো', 'Choose a voice')}">${WHO.map((_, i) => `<button data-v="${i}" aria-pressed="${i === opt.who}">${num(i + 1)}</button>`).join('')}</div>` : ''}`; bar.hidden = false;
+  bar.querySelector('[data-x]').onclick = stop; if (!plain) bar.querySelector('[data-w]').onclick = () => { pick = !pick; show(text, pct); }; bar.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { opt.who = +b.dataset.v; keep(); again?.(); }); if (!plain) bar.querySelector('[data-s]').onclick = () => { opt.slow = opt.slow ? 0 : 1; keep(); again?.(); };
 }
 const hide = () => { if (bar) bar.hidden = true; };
 /** The voice comes out dull and a little boomy. This brings it to the tone of a person speaking, and evens out loud and soft. */
@@ -70,6 +70,13 @@ async function phone(sentences, code, mark, me) {
 async function start(sentences, mark, from) {
   const me = now, r = await own(sentences, mark, from); if (r === true || me !== now) return true; if (r === 'net') { refused = false; return 'net'; }
   const all = await voices(); if (!best(all, 'bn') && (all.length || !y)) return false; phone(sentences.slice(from), 'bn', i => mark(i < 0 ? i : i + from), me); return true;
+}
+/** Plays pieces of a recording that lie one after another. load(ctx) brings the sound, cuts = [[from, seconds], …], mark(i) as below. False when it cannot be played. Must be called in the tap itself. */
+export async function playTrack(load, cuts, { mark = () => {}, silent = false } = {}) {
+  quiet(); told = mark; const me = now; try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (navigator.audioSession) navigator.audioSession.type = 'playback'; if (ctx.state !== 'running') ctx.resume().catch(() => {}); } catch { return false; }
+  if (!silent) show(L('একটু দাঁড়াও', 'One moment'), undefined, true); let buf; try { buf = await load(ctx); } catch { if (me === now) { told = null; hide(); } return me !== now; } if (me !== now) return true; if (!silent) show(L('পড়ে শোনাচ্ছি', 'Reading aloud'), undefined, true);
+  const from = cuts[0][0], [z, len] = cuts.at(-1), s = ctx.createBufferSource(), t0 = ctx.currentTime + .05; s.buffer = buf; s.connect(ctx.destination); s.start(t0, Math.max(0, from - .03), z + len - from + .2); playing.push(s); let i = -1;
+  const tick = () => { if (me !== now) return; const t = ctx.currentTime - t0 + from; while (i + 1 < cuts.length && t >= cuts[i + 1][0] - .05) mark(++i); if (t >= z + len + .12) { playing = playing.filter(p => p !== s); told = null; hide(); return mark(-1); } setTimeout(tick, 40); }; tick(); return true;
 }
 /** Reads sentences one after another. mark(i) says which one is being read, -1 when finished. Resolves false when nothing here can read the language. */
 export async function readAloud(sentences, { lang = 'bn', mark = () => {} } = {}) {
