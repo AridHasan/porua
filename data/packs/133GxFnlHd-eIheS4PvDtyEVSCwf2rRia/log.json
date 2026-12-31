@@ -1,0 +1,192 @@
+{
+ "1": {
+  "at": "2026-12-31T23:40:31.511Z",
+  "title": "Preliminary Concept Of Home And Home Environment",
+  "from": 7,
+  "to": 17,
+  "pages": 11,
+  "read": 8,
+  "again": [
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "blank": [],
+  "unread": [
+   10,
+   11,
+   14
+  ],
+  "parts": [
+   {
+    "from": 7,
+    "to": 17,
+    "steps": 22,
+    "q": 16,
+    "asked": 16,
+    "d3": 2
+   }
+  ],
+  "steps": 22,
+  "q": 16,
+  "d3": 2,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 13,
+  "found": [
+   {
+    "p": 7,
+    "t": "Primitive humans used natural shelters like forests, bushes, large trees, caves, etc., to protect themselves from wild animals, storms, rain, heat, and cold."
+   },
+   {
+    "p": 7,
+    "t": "A home is defined as a place where a family lives and fulfills basic needs like food, textile, clothing, education, health, security, recreation, and more."
+   },
+   {
+    "p": 7,
+    "t": "Home environment includes everything within and around the home, such as various rooms, verandah, roof/thatch, courtyard, compound, etc."
+   },
+   {
+    "p": 8,
+    "t": "A healthy home environment should have entry of sunlight and air ventilation, a supply of pure drinking water, regular cleaning of the inside and outside, safe disposal of waste water and human wastes"
+   },
+   {
+    "p": 9,
+    "t": "Formal spaces include the drawing room, dining room, guest room, portico, driveway, and stairs/staircase."
+   },
+   {
+    "p": 9,
+    "t": "Informal spaces are used for personal or private activities like resting, sleeping, studying, or dressing and making-up, where privacy is maintained."
+   },
+   {
+    "p": 12,
+    "t": "Laundry appliances like buckets, mugs, washing machines, and irons are kept in the bathroom or on ironing boards."
+   },
+   {
+    "p": 12,
+    "t": "Garments and clothing are kept on dress-stands, wardrobes, almirahs, or chests of drawers, with shoes, sandals, and socks stored on the lowest shelf of a dress-stand or clothes-horse."
+   },
+   {
+    "p": 12,
+    "t": "Toiletries for make-up, including shampoos, combs, face powders, cold cream, lipstick, perfumes, shaving brushes, and shaving razors, can be stored on a dressing table or in a suitable location in a d"
+   },
+   {
+    "p": 12,
+    "t": "First Aid Materials like cotton, bandages, Dettol, hot or cold water bags, spirit, burnol, pain relievers, and antiseptic powder or ointment should be kept in a specific box called a 'First Aid Box' i"
+   },
+   {
+    "p": 13,
+    "t": "Cow-dung or organic manure should be mixed with soil to make it fertile."
+   },
+   {
+    "p": 13,
+    "t": "Soil at the base of the saplings should be loosened with a spoon or spatula to help sun-rays and air reach the soil and retain moisture."
+   },
+   {
+    "p": 15,
+    "t": "A healthy plant or tree requires a lively sapling or well-bred seeds, light, air, water, manured and good soil, and regular care."
+   }
+  ],
+  "left": [
+   {
+    "p": 7,
+    "t": "Primitive humans used natural shelters like forests, bushes, large trees, caves, etc., to protect themselves from wild animals, storms, rain, heat, and cold."
+   },
+   {
+    "p": 7,
+    "t": "A home is defined as a place where a family lives and fulfills basic needs like food, textile, clothing, education, health, security, recreation, and more."
+   },
+   {
+    "p": 7,
+    "t": "Home environment includes everything within and around the home, such as various rooms, verandah, roof/thatch, courtyard, compound, etc."
+   },
+   {
+    "p": 8,
+    "t": "A healthy home environment should have entry of sunlight and air ventilation, a supply of pure drinking water, regular cleaning of the inside and outside, safe disposal of waste water and human wastes"
+   },
+   {
+    "p": 9,
+    "t": "Formal spaces include the drawing room, dining room, guest room, portico, driveway, and stairs/staircase."
+   },
+   {
+    "p": 9,
+    "t": "Informal spaces are used for personal or private activities like resting, sleeping, studying, or dressing and making-up, where privacy is maintained."
+   },
+   {
+    "p": 12,
+    "t": "Laundry appliances like buckets, mugs, washing machines, and irons are kept in the bathroom or on ironing boards."
+   },
+   {
+    "p": 12,
+    "t": "Garments and clothing are kept on dress-stands, wardrobes, almirahs, or chests of drawers, with shoes, sandals, and socks stored on the lowest shelf of a dress-stand or clothes-horse."
+   },
+   {
+    "p": 12,
+    "t": "Toiletries for make-up, including shampoos, combs, face powders, cold cream, lipstick, perfumes, shaving brushes, and shaving razors, can be stored on a dressing table or in a suitable location in a d"
+   },
+   {
+    "p": 12,
+    "t": "First Aid Materials like cotton, bandages, Dettol, hot or cold water bags, spirit, burnol, pain relievers, and antiseptic powder or ointment should be kept in a specific box called a 'First Aid Box' i"
+   },
+   {
+    "p": 13,
+    "t": "Cow-dung or organic manure should be mixed with soil to make it fertile."
+   },
+   {
+    "p": 13,
+    "t": "Soil at the base of the saplings should be loosened with a spoon or spatula to help sun-rays and air reach the soil and retain moisture."
+   },
+   {
+    "p": 15,
+    "t": "A healthy plant or tree requires a lively sapling or well-bred seeds, light, air, water, manured and good soil, and regular care."
+   }
+  ],
+  "readIn": 412,
+  "writtenIn": 3988,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    5,
+    43,
+    708
+   ],
+   "write": [
+    2,
+    439,
+    277
+   ],
+   "3d": [
+    1,
+    50,
+    522
+   ],
+   "check": [
+    2,
+    19,
+    15
+   ],
+   "add": [
+    5,
+    1251,
+    205
+   ],
+   "quiz": [
+    4,
+    1164,
+    46
+   ]
+  },
+  "score": 98,
+  "before": 94,
+  "better": "gemma-4-31b-it",
+  "pics": 22,
+  "ex": 22,
+  "v": 2
+ }
+}
