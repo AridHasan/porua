@@ -7668,7 +7668,21 @@
  },
  "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "মিনু",
+    "from": 16,
+    "to": 20,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 11,
+    "again": 0
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -7689,11 +7703,30 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1wuzaKieUBLCip_XrQITyjc1GrldoujeQ": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "মিনু",
+    "from": 16,
+    "to": 20,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 11,
+    "again": 0,
+    "of": "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9"
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -7710,7 +7743,11 @@
    }
   ],
   "same": "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1NPpobeFqF6MvaDoFGU-R7QlgTE7BoRSX": {
   "class": 6,
@@ -9609,7 +9646,21 @@
  },
  "1yXWgJHUGfCU7Nw1BGT1iMBl8zeEqelS_": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "An Introduction to Arts and Crafts",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 16,
+    "again": 0
+   }
+  ],
   "pages": 72,
   "toc": [
    {
@@ -9654,7 +9705,11 @@
     "from": 64,
     "to": 71
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1RexfMFVRKH4R8S3J44J2W9PMkX90Jdvx": {
   "class": 6,
@@ -9738,7 +9793,21 @@
  },
  "1qQWF-tcdgXyO_F7N0kllv26S6On5aWxT": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid",
+    "from": 6,
+    "to": 24,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "miss": 57,
+    "again": 0
+   }
+  ],
   "pages": 126,
   "toc": [
    {
@@ -9771,6 +9840,270 @@
     "from": 109,
     "to": 125
    }
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
+ },
+ "10DmphJ7IFpiwtiiN1zccRmJsdNg2YTVl": {
+  "class": 6,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "الدَّرْسُ الْأَوَّلُ مَعْرِفَةُ اللهِ بِالْخَلْقِ",
+    "from": 3,
+    "to": 7
+   },
+   {
+    "no": 2,
+    "title": "الدَّرْسُ الثَّانِي الْكَرِيمُ إِذَا وَعَدَ وَفَى",
+    "from": 8,
+    "to": 12
+   },
+   {
+    "no": 3,
+    "title": "الدَّرْسُ الثَّالِثُ نَعْتُ الرَّسُولِ ﷺ",
+    "from": 13,
+    "to": 16
+   },
+   {
+    "no": 4,
+    "title": "الدَّرْسُ الرَّابِعُ بُطُولَةُ فَتَاةٍ",
+    "from": 17,
+    "to": 21
+   },
+   {
+    "no": 5,
+    "title": "الدَّرْسُ الْخَامِسُ الْحِوَارُ بَيْنَ الطَّالِبَيْنِ فِي السَّكَنِ",
+    "from": 22,
+    "to": 28
+   },
+   {
+    "no": 6,
+    "title": "الدَّرْسُ السَّادِسُ التَّعَاوُنُ لِلْبِلَادِ",
+    "from": 29,
+    "to": 32
+   },
+   {
+    "no": 7,
+    "title": "الدَّرْسُ السَّابِعُ قَدْرُ الْمُعَلِّمِ",
+    "from": 33,
+    "to": 36
+   },
+   {
+    "no": 8,
+    "title": "الدَّرْسُ الثَّامِنُ فِي حَدِيقَةِ الْحَيَوَانَاتِ",
+    "from": 37,
+    "to": 42
+   },
+   {
+    "no": 9,
+    "title": "الدَّرْسُ التَّاسِعُ فَضْلُ الْوَالِدَيْنِ",
+    "from": 43,
+    "to": 46
+   },
+   {
+    "no": 10,
+    "title": "الدَّرْسُ الْعَاشِرُ الْمُفْرَدَاتُ الْهَامَّةُ",
+    "from": 47,
+    "to": 50
+   },
+   {
+    "no": 11,
+    "title": "الدَّرْسُ الْحَادِي عَشَرَ الرِّيَاضَةُ الْجِسْمَانِيَّةُ",
+    "from": 51,
+    "to": 54
+   },
+   {
+    "no": 12,
+    "title": "الدَّرْسُ الثَّانِي عَشَرَ فِي مَكْتَبِ الْمُشْرِفِ",
+    "from": 55,
+    "to": 62
+   },
+   {
+    "no": 13,
+    "title": "الدَّرْسُ الثَّالِثُ عَشَرَ يَا إِلَهِي",
+    "from": 63,
+    "to": 67
+   },
+   {
+    "no": 14,
+    "title": "الدَّرْسُ الرَّابِعُ عَشَرَ لُزُومُ اتِّبَاعِ النِّظَامِ",
+    "from": 68,
+    "to": 73
+   },
+   {
+    "no": 15,
+    "title": "الدَّرْسُ الْخَامِسُ عَشَرَ الْإِتِّصَالُ بِالْجَوَّالِ",
+    "from": 74,
+    "to": 84
+   },
+   {
+    "no": 16,
+    "title": "الدَّرْسُ السَّادِسُ عَشَرَ يَا بِلَادِي",
+    "from": 85,
+    "to": 89
+   },
+   {
+    "no": 17,
+    "title": "الدَّرْسُ السَّابِعُ عَشَرَ الصِّدْقُ يُنْجِي",
+    "from": 90,
+    "to": 94
+   },
+   {
+    "no": 18,
+    "title": "الدَّرْسُ الثَّامِنُ عَشَرَ مَحْمُودٌ يُطْعِمُ الْجَائِعَ",
+    "from": 95,
+    "to": 102
+   },
+   {
+    "no": 19,
+    "title": "الدَّرْسُ التَّاسِعُ عَشَرَ الْجِدُّ وَالْجُهْدُ",
+    "from": 103,
+    "to": 106
+   },
+   {
+    "no": 20,
+    "title": "الدَّرْسُ الْعِشْرُونَ الْمُفْرَدَاتُ الْهَامَّةُ",
+    "from": 107,
+    "to": 110
+   }
   ]
+ },
+ "1lyza8ziLMuotkD-jK18uhxVYbs7Bl3SW": {
+  "class": 6,
+  "chapters": [],
+  "pages": 90,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সৃষ্ট ও সৃষ্টি",
+    "from": 6,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "ধর্মগ্রন্থ",
+    "from": 12,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস",
+    "from": 23,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "নিত্যকর্ম ও যোগাসন",
+    "from": 35,
+    "to": 43
+   },
+   {
+    "no": 5,
+    "title": "দেব-দেবী ও পূজা-পার্বণ",
+    "from": 44,
+    "to": 52
+   },
+   {
+    "no": 6,
+    "title": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা",
+    "from": 53,
+    "to": 61
+   },
+   {
+    "no": 7,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 62,
+    "to": 76
+   },
+   {
+    "no": 8,
+    "title": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ",
+    "from": 77,
+    "to": 87
+   }
+  ]
+ },
+ "1ug5XK-LMw4oyxSUt6dB3E35NHcKZUUGt": {
+  "class": 6,
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Creator and Creation",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "Sacred Scriptures",
+    "from": 14,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "Nature and Faith of Hindu Religion",
+    "from": 26,
+    "to": 37
+   },
+   {
+    "no": 4,
+    "title": "Daily Religious Practices and Yoga-Posture",
+    "from": 38,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Deities & Puja-Festival",
+    "from": 47,
+    "to": 56
+   },
+   {
+    "no": 6,
+    "title": "Moral Education in the Religious Tales (Legends)",
+    "from": 57,
+    "to": 66
+   },
+   {
+    "no": 7,
+    "title": "Life-sketch of Ideal Persons",
+    "from": 67,
+    "to": 83
+   },
+   {
+    "no": 8,
+    "title": "Hindu Religion and Moral Values",
+    "from": 84,
+    "to": 97
+   }
+  ]
+ },
+ "1RA67guStXzeec5-SScE2scC2tVJwn08j": {
+  "class": 6,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "الْوَحْدَةُ الْأُولَى قِسْمُ عِلْمِ الصَّرْفِ",
+    "from": 1,
+    "to": 5
+   },
+   {
+    "no": 2,
+    "title": "الْوَحْدَةُ الثَّانِيَةُ قِسْمُ عِلْمِ النَّحْوِ",
+    "from": 6,
+    "to": 10
+   }
+  ]
+ },
+ "14C5MLUg2HMm1w8nH7dyTeJ4J2BseCWSN": {
+  "class": 6,
+  "chapters": []
  }
 }

@@ -1,0 +1,659 @@
+{
+ "book": "1yXWgJHUGfCU7Nw1BGT1iMBl8zeEqelS_",
+ "no": 1,
+ "title": "An Introduction to Arts and Crafts",
+ "lang": "en",
+ "from": 6,
+ "to": 12,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-01",
+ "at": "2026-12-31T23:20:52.146Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do people from different countries understand the same drawing without speaking?",
+ "goal": "you can explain the history of arts and crafts and identify different types of folk art.",
+ "summary": [
+  {
+   "h": "Painting is a way to express beauty",
+   "t": "Imagine you are looking at a beautiful sunset. You want to share that feeling of beauty with others. You use colors on paper or a wall to show what you saw. This way of expressing beauty is called fine arts.",
+   "ex": "An artist in Dhaka might paint a large, colorful landscape of the Buriganga river on a canvas.",
+   "slip": "Some think art is only on paper. In fact, you can paint on glass, metal, or even cement slabs.",
+   "key": "Fine arts use colors and materials to express beauty.",
+   "show": {
+    "k": "tree",
+    "title": "Materials for Fine Arts",
+    "a": [
+     "Paper",
+     "Walls",
+     "Canvas",
+     "Wood"
+    ],
+    "b": [
+     "School notebooks",
+     "Street murals",
+     "Artist canvases",
+     "Wooden planks"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "People used leaves to write and draw long ago",
+   "t": "Look at an old, dry palm leaf. Long ago, people used these leaves to record their stories. They used sharp tools to scratch or draw on them. This early way of writing and drawing is how history began.",
+   "ex": "In old museums, you can find very old writing on dried palm leaves.",
+   "slip": "Students might think writing only started with paper. Actually, writing began on whatever nature provided, like leaves.",
+   "key": "Leaves and trees were our first paper.",
+   "show": {
+    "k": "flow",
+    "title": "How people wrote on leaves",
+    "a": [
+     "Sharp tool",
+     "Scratch on leaf",
+     "Dried leaf",
+     "Stored record"
+    ],
+    "b": [
+     "A point is used",
+     "Lines are made",
+     "The writing is set",
+     "The story is kept"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Different colors have different uses",
+   "t": "Not all paints are the same. Some you mix with water, like water colors. Some are made of wax, like pastel sticks. Others are mixed with oil, which takes longer to dry. The right choice of color depends on what you are painting on.",
+   "ex": "A student in your class might use water color for a school project because it is easy to clean up.",
+   "slip": "Many think all colors are the same. But water color and oil color need different tools and dry at different speeds.",
+   "key": "Water, wax, or oil: choose the right color for your material.",
+   "show": {
+    "k": "compare",
+    "title": "Water color | Oil color",
+    "a": [
+     "Mix",
+     "Dry time",
+     "Surface",
+     "Beginner friendly"
+    ],
+    "b": [
+     "Water",
+     "Fast",
+     "Paper",
+     "Yes"
+    ],
+    "c": [
+     "Oil or turpentine",
+     "Slow",
+     "Canvas or wood",
+     "No (harder) able to blend more slowly'"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Tools help us create art",
+   "t": "To make a mark on a surface, you need a tool. You might use a pencil to sketch, a brush to spread paint, or a pen for fine lines. For crafts, you might use a hammer or a chisel to carve into wood or stone. These tools help you shape your material.",
+   "ex": "A sculptor in Rajshahi uses a chisel to carve a detailed design into a piece of stone.",
+   "key": "Tools are the instruments that let us shape art and crafts.",
+   "show": {
+    "k": "tree",
+    "title": "Art and Craft Tools",
+    "a": [
+     "Painting",
+     "Drawing",
+     "Carving"
+    ],
+    "b": [
+     "Brushes, inks",
+     "Pencils, pens",
+     "Chisels, hammers, knives"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Crafts are useful items with designs.",
+   "t": "Look around your home for things made of cane or bamboo. These are crafts, which are objects made with art. They include furniture, plates, or even tools like sickles.",
+   "ex": "A cane chair in a restaurant in Rajshahi is a beautiful craft.",
+   "key": "Crafts are useful things with art.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Crafts",
+    "a": [
+     "Furniture",
+     "Tools",
+     "Household items"
+    ],
+    "b": [
+     "Cane chairs",
+     "Sickles",
+     "Earthenware"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Art made by ordinary people is folk art.",
+   "t": "Some beautiful things are made by villagers. These are called folk art. Examples include nakshikantha, earthen dolls, and gold ornaments.",
+   "ex": "A grandmother in a village might sew a beautiful nakshikantha.",
+   "key": "Folk art is art made by people.",
+   "p": 8
+  },
+  {
+   "h": "Musical instruments are also crafts",
+   "t": "Some objects are made to be useful, but they are also beautiful. A drum or a flute is a tool for music, but the artist who makes it is also designing it. Because they are both useful and artistic, we call these musical instruments crafts.",
+   "ex": "A flute player at a village fair uses a bamboo flute that is beautifully carved with patterns.",
+   "key": "Crafts are objects that are both useful and artistic.",
+   "show": {
+    "k": "tree",
+    "title": "Traditional Bangladeshi Musical Crafts",
+    "a": [
+     "Stringed",
+     "Drums",
+     "Wind"
+    ],
+    "b": [
+     "Ektara, Dotara, Sarengiee",
+     "Tabla, Baya, Dhol",
+     "Flute"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Primitive people used nature to make art",
+   "t": "Thousands of years ago, people lived in caves. They did not have shops to buy paint. They used animal fat mixed with colorful soil to make paint. They used sharpened animal bones or hair tied together to make brushes. This is how they first started making art.",
+   "ex": "A primitive person might have used a bone to scratch a drawing of a mammoth on a cave wall.",
+   "slip": "Many think primitive people used brushes. In fact, they used bones and animal hair tied together.",
+   "key": "Primitive art used materials from nature, like bones and soil.",
+   "show": {
+    "k": "flow",
+    "title": "How primitive people made paint",
+    "a": [
+     "Colorful soil",
+     "Animal fat",
+     "Mix them",
+     "Cave wall"
+    ],
+    "b": [
+     "Find colorful earth",
+     "Gather fat from animals",
+     "Mix to make a paste",
+     "Paint animals on the wall"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Art is a language everyone understands",
+   "t": "If you see a picture of a lion, you know it is a lion, no matter what language you speak. You do not need words to understand the feeling of a beauty or a sad picture. This is why we say art is an international language.",
+   "ex": "A person from America and a person from Bangladesh can both understand a drawing of a tree without speaking a word.",
+   "key": "Art is an international language because it needs no words.",
+   "show": {
+    "k": "compare",
+    "title": "Spoken Language | Art",
+    "a": [
+     "Understanding",
+     "Who can understand",
+     "Need for words"
+    ],
+    "b": [
+     "Need to learn the word for 'lion'",
+     "Only people who speak the same language",
+     "Yes"
+    ],
+    "c": [
+     "See the picture of a lion",
+     "Anyone in the world",
+     "No'"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Ancient civilizations left art behind.",
+   "t": "We learn about the past through art. People in Egypt or the Indus civilization left sculptures and buildings. Their art tells their story.",
+   "ex": "A person studying history in Sylhet might look at ancient Egyptian paintings.",
+   "key": "Art tells the history of people.",
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "Fine arts",
+   "m": "Beautiful things like paintings and drawings."
+  },
+  {
+   "w": "Nakshikantha",
+   "m": "embroidered cloth used in Bangladesh."
+  },
+  {
+   "w": "collector",
+   "m": "an artist or person who collects art."
+  },
+  {
+   "w": "Folk art",
+   "m": "Art made by ordinary people."
+  },
+  {
+   "w": "Byson",
+   "m": "Large animals like Bysons and Mammoths."
+  },
+  {
+   "w": "Shika",
+   "m": "Items made with jute."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is fine arts?",
+   "a": "Beautiful things like paintings and drawings."
+  },
+  {
+   "q": "What are three types of colors?",
+   "a": "Water color, pastel color, and oil color."
+  },
+  {
+   "q": "q_what_is_folk_art?",
+   "a": "Whether it is gold or silver ornaments, it is folk art."
+  },
+  {
+   "q": "What is an international language?",
+   "a": "Art and painting because they can be understood by everyone."
+  },
+  {
+   "q": "What did primitive people use for colors?",
+   "a": "They mixed animal fat with soil."
+  },
+  {
+   "q": "What is an la_instrument_instrument?",
+   "a": "Whether it is Ektara or Tabla, it is a craft."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If you want to paint a large mural on a street wall in Dhaka, which material is most likely to be the best choice?",
+   "o": [
+    "A school notebook",
+    "A piece of glass",
+    "A street wall",
+    "A small canvas"
+   ],
+   "a": 2,
+   "why": "The text mentions street murals are painted on walls. A notebook is too small for a mural.",
+   "p": 6,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Why would a professional artist choose oil colors over water colors for a specific painting?",
+   "o": [
+    "Because oil colors dry faster than water colors",
+    "Because they are easier to clean up for students",
+    "Because they allow the artist to blend colors more slowly",
+    "Because they are only used on paper"
+   ],
+   "a": 2,
+   "why": "Oil colors take longer to dry, which allows for slower blending. Water colors dry fast.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "A student is using a pencil to sketch a design before painting. Which category of tool is the student using?",
+   "o": [
+    "Painting tools",
+    "Drawing tools",
+    "Carving tools",
+    "Craft tools"
+   ],
+   "a": 1,
+   "why": "Pencils and pens are listed as drawing tools. Brushes are painting tools.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "What makes a cane chair in a Rajshahi restaurant a 'craft' rather than just a piece of furniture?",
+   "o": [
+    "Because it is made of cane",
+    "Because it is useful and has art",
+    "Because it is made by a professional artist",
+    "Because it is only for decoration"
+   ],
+   "a": 1,
+   "why": "Crafts are defined as objects that are both useful and artistic. Just being made of cane doesn't make it a craft.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "If a grandmother in a village sews a nakshikantha, why is this considered folk art?",
+   "o": [
+    "Because it is made by an ordinary person",
+    "Because it 모든것을 (everything) uses colors",
+    "Because it is a useful tool",
+    "Because it is made of cloth"
+   ],
+   "a": 0,
+   "why": "Folk art is defined as art made by ordinary people, such as villagers.",
+   "p": 8,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "If a primitive person wanted to make paint, what would they have to mix together?",
+   "o": [
+    "Colorful soil and animal fat",
+    "Animal hair and colorful soil",
+    "Animal bones and animal fat",
+    "Colorful soil and water"
+   ],
+   "a": 0,
+   "why": "Primitive paint was made by mixing colorful soil and animal fat.",
+   "p": 10,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Two people from different countries who speak different languages can understand a painting of a lion. Why is this possible?",
+   "o": [
+    "Because they both know the word for lion",
+    "Because art is an international language",
+    "Because they have learned art history",
+    "Because they are both artists"
+   ],
+   "a": 1,
+   "why": "Art is an international language because it needs no words to be understood.",
+   "p": 11,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "How do we learn about the history of the Indus civilization through their art?",
+   "o": [
+    "By reading books about them",
+    "By looking at their sculptures and buildings",
+    "By learning their spoken language",
+    "By painting like they primitive people did"
+   ],
+   "a": 1,
+   "why": "Ancient civilizations left sculptures and buildings that tell their story.",
+   "p": 11,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "If you are a beginner artist and want a paint that is easy to clean up and dries fast, which should you choose?",
+   "o": [
+    "Oil color",
+    "Water color",
+    "Pastel sticks",
+    "Acrylic paint"
+   ],
+   "a": 1,
+   "why": "Water colors are beginner-friendly, dry fast, and are easy to clean up.",
+   "p": 7,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "If you are carving a detailed design into a piece of stone, which tool would be most appropriate?",
+   "o": [
+    "A brush",
+    "A pencil",
+    "A chisel",
+    "A pen"
+   ],
+   "a": 2,
+   "why": "Chisels and hammers are used for carving into wood or stone.",
+   "p": 7,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Which of these is an example of a craft that is used as a tool?",
+   "o": [
+    "A cane chair",
+    "A sickle",
+    "An earthen doll",
+    "A nakshikantha"
+   ],
+   "a": 1,
+   "why": "The text lists sickles as examples of tools that are crafts.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Which of these musical instruments is a 'wind' instrument craft?",
+   "o": [
+    "Ektara",
+    "Tabla",
+    "Flute",
+    "Dhol"
+   ],
+   "a": 2,
+   "why": "The flute is listed as a wind instrument craft.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What was the mistake in thinking that primitive people only used brushes made of animal hair?",
+   "o": [
+    "They used colorful soil instead of paint",
+    "They used animal fat to mix the soil",
+    "They used sharpened animal bones to make marks",
+    "They used animal hair tied together"
+   ],
+   "a": 2,
+   "why": "The text explicitly states that primitive people used bones to scratch drawings, not just brushes.",
+   "p": 10,
+   "lv": 2,
+   "s": 7
+  }
+ ],
+ "fill": [
+  {
+   "t": "Painting is a part of ___.",
+   "o": [
+    "fine arts",
+    "crafts",
+    "tools"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "___ is a famous folk-art of Bangladesh.",
+   "o": [
+    "Nakshikantha",
+    "oil painting",
+    "brass plate"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Primitive people drew on ___ walls.",
+   "o": [
+    "cave-wall",
+    "paper",
+    "building-wall"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Art is an ___ language.",
+   "o": [
+    "international",
+    "local",
+    "secret"
+   ],
+   "a": 0,
+   "s": 8
+  }
+ ],
+ "match": [],
+ "sort": {
+  "bins": [
+   "Fine Arts/Folk Art",
+   "Crafts"
+  ],
+  "items": [
+   [
+    "Canvas painting",
+    0
+   ],
+   [
+    "Cane chair",
+    1
+   ],
+   [
+    "Nakshikantha",
+    0
+   ],
+   [
+    "t",
+    1
+   ],
+   [
+    "Sickle",
+    1
+   ],
+   [
+    "Earthen doll",
+    0
+   ],
+   [
+    "t",
+    1
+   ],
+   [
+    "t",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to make primitive paint",
+  "items": [
+   "Find colorful earth",
+   "Gather fat from animals",
+   "Mix them to make a paste",
+   "Paint animals on the wall"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Sumi is a student in Class 6. She wants to paint a picture of a sunset she saw at the riverbank. She also sees her grandmother sewing a beautiful cloth with patterns, and her father's cane chair which has a beautiful design.",
+   "parts": [
+    {
+     "q": "What is the way of expressing beauty called?",
+     "m": 1,
+     "a": "The way of expressing beauty is called fine arts."
+    },
+    {
+     "q": "Why is the painting of the sunset a form of fine art?",
+     "m": 2,
+     "a": "The painting of the sunset is fine art because Sumi is using colors on a surface to express the beauty she saw."
+    },
+    {
+     "q": "Explain why the cane chair is considered a craft.",
+     "m": 3,
+     "a": "The cane chair is considered a craft because it is a useful object (furniture) that also has an artistic design."
+    },
+    {
+     "q": "Compare the difference between folk art and fine art in the context of Sumi's grandmother's work.",
+     "m": 4,
+     "a": "Sumi's grandmother's work is folk art because it is made by an ordinary person in a village. Fine art is used to express beauty, while folk art is specifically the art made by ordinary people. In this case, the grandmother's work is an artistic expression of beauty (fine art) and a craft (useful item) but it is made by ordinary people, which makes it folk art."
+    }
+   ]
+  },
+  {
+   "stem": "A group of students visited a museum. They saw ancient Egyptian paintings and some primitive cave paintings of animals, and a bamboo flute carved with patterns.",
+   "parts": [
+    {
+     "q": "What are we call the art made by primitive people?",
+     "m": 1,
+     "a": "Primitive art."
+    },
+    {
+     "q": "q",
+     "m": 2,
+     "a": "a"
+    },
+    {
+     "q": "Explain why the bamboo flute is a craft.",
+     "m": 3,
+     "a": "The bamboo flute is a craft because it is both useful as a tool for music and artistic because it is beautifully carved with patterns."
+    },
+    {
+     "q": "Why is art called an international language?",
+     "m": 4,
+     "a": "Art is an international language because it does not need words or spoken language to be understood. Anyone in the world, regardless of what language they speak, can understand the feeling of beauty or the subject of a picture, such as a lion, without needing to learn a word for it."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How many crafts can you find in your house?",
+  "How can you use art to draw something without using a pen or pencil?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 4,
+   "say": "Look at the bamboo furniture and the craft items around the village home."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You want to show your friend how beautiful the Buriganga river looks at sunset. How do you do it?",
+   "options": [
+    {
+     "t": "Tell them about it in a sentence",
+     "ok": false,
+     "say": "That is a story, but a picture can show the beauty more clearly."
+    },
+    {
+     "t": "Paint a picture of the sunset on a canvas",
+     "ok": true,
+     "say": "Correct! This is using fine arts to express beauty."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.39,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.748,
+   "y": 0.651,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.712,
+   "k": "q",
+   "i": 5
+  }
+ ]
+}
