@@ -1,0 +1,59 @@
+{
+ "1": {
+  "at": "2026-12-31T19:07:57.072Z",
+  "title": "আমার পরিচয়",
+  "from": 10,
+  "to": 11,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 10,
+    "to": 11,
+    "steps": 4,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 4,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 7,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 71,
+  "writtenIn": 7,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    10,
+    61
+   ],
+   "3d": [
+    1,
+    2,
+    5
+   ],
+   "check": [
+    2,
+    0,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 84,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 3,
+  "ex": 4,
+  "v": 2,
+  "of": "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3"
+ }
+}
