@@ -1,0 +1,391 @@
+{
+ "by": "gemini-3.1-flash-lite",
+ "made": "2026-12-31",
+ "quiz": [
+  {
+   "q": "Which of these words has the emphasis on the first syllable?",
+   "o": [
+    "potato",
+    "today",
+    "apple",
+    "decide"
+   ],
+   "a": 2,
+   "why": "Apple is pronounced with the stress on the first syllable, unlike the others.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "If you hear the word 'thirteen', how does the stress pattern work?",
+   "o": [
+    "The first part is stronger",
+    "The second part is stronger",
+    "Both parts are equal",
+    "There is no stress"
+   ],
+   "a": 1,
+   "why": "The word thirteen typically has the stress on the second syllable.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "Why do we use stressed words in a sentence?",
+   "o": [
+    "To make the speaker sound louder",
+    "To help the listener understand meaning",
+    "To make the sentence shorter",
+    "To change the tone of the greeting"
+   ],
+   "a": 1,
+   "why": "Stressed words are used to help people understand specific details.",
+   "p": 10,
+   "lv": 2
+  },
+  {
+   "q": "What information does the word 'tomorrow' provide in a sentence?",
+   "o": [
+    "Kind of book",
+    "Time",
+    "Choice",
+    "A greeting"
+   ],
+   "a": 1,
+   "why": "The text explains that tomorrow is used to ask or state when something happens.",
+   "p": 10,
+   "lv": 1
+  },
+  {
+   "q": "When you say a statement, what should your voice do at the end?",
+   "o": [
+    "Go up",
+    "Go down",
+    "Stay flat",
+    "Become whispery"
+   ],
+   "a": 1,
+   "why": "The lesson states that voices go down for statements.",
+   "p": 11,
+   "lv": 1
+  },
+  {
+   "q": "What does the word 'biographies' refer to in the context of the story?",
+   "o": [
+    "Books about science",
+    "Books about real people's lives",
+    "Books about the future",
+    "Books about imaginary worlds"
+   ],
+   "a": 1,
+   "why": "Biographies are books about the lives of famous people.",
+   "p": 8,
+   "lv": 2
+  },
+  {
+   "q": "If you are practicing the word 'computer', where is the stress?",
+   "o": [
+    "On the first part",
+    "On the second part",
+    "On the last part",
+    "It has no stress"
+   ],
+   "a": 1,
+   "why": "The word computer has the stress on the second syllable.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "Which of these questions requires your voice to go down at the end?",
+   "o": [
+    "What is your name?",
+    "Are you okay?",
+    "Is this your book?",
+    "Hello there!"
+   ],
+   "a": 0,
+   "why": "Questions starting with 'What' go down, while yes/no questions go up.",
+   "p": 11,
+   "lv": 3
+  },
+  {
+   "q": "What is the primary method suggested to feel the rhythm of syllables?",
+   "o": [
+    "Writing them down",
+    "Clapping hands",
+    "Singing them",
+    "Using a dictionary"
+   ],
+   "a": 1,
+   "why": "The text suggests clapping hands to the rhythm of syllables.",
+   "p": 9,
+   "lv": 1
+  },
+  {
+   "q": "Which word is stressed to indicate a specific moment in time?",
+   "o": [
+    "Just",
+    "Wonderful",
+    "Fiction",
+    "Famous"
+   ],
+   "a": 0,
+   "why": "The text explicitly states 'just' tells us when something happened.",
+   "p": 10,
+   "lv": 2
+  },
+  {
+   "q": "If someone asks 'How are you?', what should the pitch do at the end?",
+   "o": [
+    "Go up",
+    "Go down",
+    "Remain steady",
+    "Vibrate"
+   ],
+   "a": 1,
+   "why": "Questions starting with 'How' cause the voice to go down.",
+   "p": 11,
+   "lv": 3
+  },
+  {
+   "q": "What kind of book does Omar prefer?",
+   "o": [
+    "Science fiction",
+    "Fairy tales",
+    "Biographies",
+    "History"
+   ],
+   "a": 2,
+   "why": "Omar specifically enjoys reading biographies of famous people.",
+   "p": 8,
+   "lv": 1
+  },
+  {
+   "q": "When saying the word 'potato', how many syllables are stressed?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "a": 0,
+   "why": "In word stress, one specific part of the word is said louder.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "How should you change your voice when greeting someone?",
+   "o": [
+    "Make it go down",
+    "Make it go up",
+    "Keep it flat",
+    "Make it very loud"
+   ],
+   "a": 1,
+   "why": "The text says voices go up for greetings.",
+   "p": 11,
+   "lv": 1
+  },
+  {
+   "q": "Which of these words is likely used to ask about a choice?",
+   "o": [
+    "Tomorrow",
+    "Kind",
+    "Just",
+    "Wonderful"
+   ],
+   "a": 1,
+   "why": "The text notes that 'kind' is used when asking about choice.",
+   "p": 10,
+   "lv": 2
+  },
+  {
+   "q": "What is the result of acting out the dialogue?",
+   "o": [
+    "Learning to write better",
+    "Practicing stress and inflection",
+    "Memorizing the library map",
+    "Identifying new authors"
+   ],
+   "a": 1,
+   "why": "The final section suggests acting out the dialogue to practice stress and voice.",
+   "p": 12,
+   "lv": 3
+  },
+  {
+   "q": "If you are saying 'thirty', where is the stress?",
+   "o": [
+    "On the first syllable",
+    "On the second syllable",
+    "On both equally",
+    "On the last letter"
+   ],
+   "a": 0,
+   "why": "Thirty has the stress on the first syllable.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "What is the main topic of conversation between Rina, Omar, and Rupa?",
+   "o": [
+    "Science experiments",
+    "Their favorite books",
+    "The school schedule",
+    "The library rules"
+   ],
+   "a": 1,
+   "why": "The characters spend their time introducing themselves and talking about books.",
+   "p": 7,
+   "lv": 1
+  },
+  {
+   "q": "Which word in the provided list means 'happily or with desire'?",
+   "o": [
+    "Hopefully",
+    "Wonderful",
+    "Famous",
+    "Fiction"
+   ],
+   "a": 0,
+   "why": "Hopefully is one of the new words introduced in the vocabulary list.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "If someone asks 'Why are you here?', how does the voice move?",
+   "o": [
+    "Up",
+    "Down",
+    "Stays neutral",
+    "Starts low then goes high"
+   ],
+   "a": 1,
+   "why": "Questions starting with 'Why' require the voice to go down.",
+   "p": 11,
+   "lv": 3
+  },
+  {
+   "q": "What information does the word 'science fiction' provide?",
+   "o": [
+    "Time of day",
+    "Favorite kind of book",
+    "A greeting",
+    "A choice of library card"
+   ],
+   "a": 1,
+   "why": "The text lists science fiction as a favorite kind of book.",
+   "p": 10,
+   "lv": 1
+  },
+  {
+   "q": "Why do we clap our hands when saying words like 'picnic'?",
+   "o": [
+    "To exercise",
+    "To show the rhythm of syllables",
+    "To keep quiet",
+    "To count the number of letters"
+   ],
+   "a": 1,
+   "why": "Clapping is a technique used to practice the rhythm of stressed syllables.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "What does a 'stressed word' tell us about?",
+   "o": [
+    "The author's name",
+    "Time, kind, or choice",
+    "The library address",
+    "The color of the cover"
+   ],
+   "a": 1,
+   "why": "Stressed words specifically inform us about time, kind, choice, or when things happen.",
+   "p": 10,
+   "lv": 1
+  }
+ ],
+ "tf": [
+  [
+   "Rupa moved to the neighborhood recently.",
+   1
+  ],
+  [
+   "The voice goes down for yes/no questions.",
+   0
+  ],
+  [
+   "A stressed syllable is said quieter than other parts.",
+   0
+  ],
+  [
+   "Biographies are books about real people.",
+   1
+  ],
+  [
+   "We use clapping to help find the rhythm of words.",
+   1
+  ],
+  [
+   "The voice goes down for questions starting with 'Who'.",
+   1
+  ],
+  [
+   "Stressed words help listeners understand important details.",
+   1
+  ],
+  [
+   "The word 'today' has the stress on the last syllable.",
+   1
+  ],
+  [
+   "Rupa is at the library to read science fiction books.",
+   0
+  ]
+ ],
+ "pairs": [
+  [
+   "Stressed syllable",
+   "A part of a word said louder"
+  ],
+  [
+   "Stressed word",
+   "A word in a sentence said with emphasis"
+  ],
+  [
+   "Yes/No question",
+   "Voice goes up at the end"
+  ],
+  [
+   "Who/What question",
+   "Voice goes down at the end"
+  ],
+  [
+   "Biographies",
+   "Books about famous people"
+  ],
+  [
+   "Clapping",
+   "Method to practice syllable rhythm"
+  ]
+ ],
+ "written": [
+  {
+   "stem": "Explain the role of stress in communication.",
+   "parts": [
+    {
+     "q": "Define a stressed word and explain why it is used in a sentence.",
+     "m": 5,
+     "a": "A stressed word is a word in a sentence spoken with more emphasis. It is used to help the listener understand important details like time, kind, or choice."
+    }
+   ]
+  },
+  {
+   "stem": "Practice voice inflection rules.",
+   "parts": [
+    {
+     "q": "Describe how your voice should sound when you ask 'Where is the book?' versus 'Is this a book?'.",
+     "m": 5,
+     "a": "For 'Where is the book?', the voice should go down because it starts with 'Where'. For 'Is this a book?', the voice should go up because it is a yes/no question."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "by": "gemini-3.1-flash-lite",
+ "made": "2026-12-31",
+ "quiz": [
+  {
+   "q": "Which organization is responsible for producing the Class 1 English for Today book?",
+   "o": [
+    "The school headmaster",
+    "The NCTB",
+    "The local library",
+    "The government bank"
+   ],
+   "a": 1,
+   "why": "The text explicitly states the book is made by the NCTB.",
+   "p": 2,
+   "lv": 1
+  },
+  {
+   "q": "According to the text, for which year was this version of the book created?",
+   "o": [
+    "2020",
+    "2021",
+    "2023",
+    "2025"
+   ],
+   "a": 2,
+   "why": "Page 2 confirms the book is for the year 2023.",
+   "p": 2,
+   "lv": 1
+  },
+  {
+   "q": "What kind of distribution is the English for Today book meant for?",
+   "o": [
+    "Paid sales",
+    "Free distribution",
+    "Borrowed copies",
+    "Library rental"
+   ],
+   "a": 1,
+   "why": "Page 3 mentions the book is for free distribution.",
+   "p": 3,
+   "lv": 1
+  },
+  {
+   "q": "Why is it important to learn English in the 21st century?",
+   "o": [
+    "To read old books",
+    "It is important for the century",
+    "To pass a difficult test",
+    "To travel to other countries"
+   ],
+   "a": 1,
+   "why": "Page 4 states that learning English is important for the 21st century.",
+   "p": 4,
+   "lv": 2
+  },
+  {
+   "q": "What are the primary goals of the books designed by the NCTB?",
+   "o": [
+    "To make children happy and help them learn",
+    "To finish the school year quickly",
+    "To provide homework for parents",
+    "To test students daily"
+   ],
+   "a": 0,
+   "why": "The text states the NCTB makes books to help students learn and be happy.",
+   "p": 4,
+   "lv": 2
+  },
+  {
+   "q": "Where in the book should you look to find the list of lessons?",
+   "o": [
+    "The back cover",
+    "The last page",
+    "The table of contents",
+    "The middle pictures"
+   ],
+   "a": 2,
+   "why": "Page 5 advises looking at the table of contents to see the lessons.",
+   "p": 5,
+   "lv": 1
+  },
+  {
+   "q": "Which unit covers the topics of Alphabets and Numbers?",
+   "o": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4"
+   ],
+   "a": 1,
+   "why": "Page 5 states Unit 2 is for Alphabets and Numbers.",
+   "p": 5,
+   "lv": 1
+  },
+  {
+   "q": "What is the subject of Unit 3?",
+   "o": [
+    "Rhymes and Sounds",
+    "Greetings and Farewells",
+    "Classroom Instructions",
+    "Questions and Answers"
+   ],
+   "a": 2,
+   "why": "Page 5 indicates Unit 3 covers Classroom Instructions.",
+   "p": 5,
+   "lv": 1
+  },
+  {
+   "q": "What is taught in Unit 5?",
+   "o": [
+    "Rhymes and Sounds",
+    "Classroom Instructions",
+    "Numbers",
+    "Greetings"
+   ],
+   "a": 0,
+   "why": "Page 5 lists Rhymes and Sounds as the topic for Unit 5.",
+   "p": 5,
+   "lv": 1
+  },
+  {
+   "q": "What is the main theme of Unit 1?",
+   "o": [
+    "Learning Numbers",
+    "Classroom Rules",
+    "Greetings and Farewells",
+    "Rhymes and Sounds"
+   ],
+   "a": 2,
+   "why": "Page 6 defines the theme of Unit 1 as Greetings and Farewells.",
+   "p": 6,
+   "lv": 1
+  },
+  {
+   "q": "When engaging in class activities, what does the text suggest you do with pictures?",
+   "o": [
+    "Color them",
+    "Cut them out",
+    "Look at them and say what you see",
+    "Hide them from friends"
+   ],
+   "a": 2,
+   "why": "Page 7 suggests looking at the pictures and saying what you see.",
+   "p": 7,
+   "lv": 2
+  },
+  {
+   "q": "Who should you practice saying 'Good morning' with in the classroom?",
+   "o": [
+    "Only the teacher",
+    "Only the principal",
+    "Your friends in pairs",
+    "Your parents at home"
+   ],
+   "a": 2,
+   "why": "Page 7 and 8 emphasize practicing with friends in pairs.",
+   "p": 8,
+   "lv": 2
+  },
+  {
+   "q": "What should you do after your teacher says 'Good morning' to the class?",
+   "o": [
+    "Say nothing",
+    "Say Good morning, teacher",
+    "Ask how they are",
+    "Start reading the book"
+   ],
+   "a": 1,
+   "why": "Page 9 explains that students reply with Good morning, teacher.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "Besides just saying hello, what else does the text suggest you can do with friends?",
+   "o": [
+    "Ask How are you?",
+    "Ask for their lunch",
+    "Ask for their books",
+    "Run around the room"
+   ],
+   "a": 0,
+   "why": "Page 10 mentions asking How are you? to friends.",
+   "p": 10,
+   "lv": 2
+  },
+  {
+   "q": "How can you respond if a friend asks you 'How are you?'",
+   "o": [
+    "I am fine. Thank you.",
+    "Good morning.",
+    "See you later.",
+    "I am a student."
+   ],
+   "a": 0,
+   "why": "Page 10 provides I am fine. Thank you. as a response.",
+   "p": 10,
+   "lv": 2
+  },
+  {
+   "q": "If you want to be polite after answering a friend's question about your health, what should you ask?",
+   "o": [
+    "Who are you?",
+    "And you?",
+    "Where are you?",
+    "What is your name?"
+   ],
+   "a": 1,
+   "why": "Page 11 states we can ask And you? to be polite.",
+   "p": 11,
+   "lv": 3
+  },
+  {
+   "q": "Which phrase is used to acknowledge help or concern politely?",
+   "o": [
+    "Fine, thanks.",
+    "Hello.",
+    "Good morning.",
+    "Goodbye."
+   ],
+   "a": 0,
+   "why": "Page 11 introduces Fine, thanks as a way to talk to friends.",
+   "p": 11,
+   "lv": 3
+  },
+  {
+   "q": "Why is it useful to talk with two children in a dialogue?",
+   "o": [
+    "To finish the class faster",
+    "To practice different names and responses",
+    "To learn how to write",
+    "To count numbers"
+   ],
+   "a": 1,
+   "why": "Page 8 suggests using speech bubbles with two children to practice dialogues.",
+   "p": 8,
+   "lv": 3
+  },
+  {
+   "q": "What is the purpose of listening to the teacher in class?",
+   "o": [
+    "To repeat the dialogue",
+    "To fall asleep",
+    "To play games",
+    "To ignore the book"
+   ],
+   "a": 0,
+   "why": "Page 7 and 9 emphasize listening to the teacher and repeating.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "When should you use specific names like Tuly or Rafi?",
+   "o": [
+    "When you are angry",
+    "When you greet someone specifically",
+    "When you are writing numbers",
+    "When you are reading the curriculum"
+   ],
+   "a": 1,
+   "why": "Page 9 suggests saying Good morning to a specific name.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "How can you describe the lessons in Unit 1?",
+   "o": [
+    "They are only for numbers",
+    "They are about saying hello and goodbye",
+    "They focus on writing rhymes",
+    "They are only for teachers"
+   ],
+   "a": 1,
+   "why": "Unit 1 is titled Greetings and Farewells, which means saying hello and goodbye.",
+   "p": 6,
+   "lv": 3
+  },
+  {
+   "q": "If you are working with a partner, how should you practice?",
+   "o": [
+    "By looking, listening, repeating, and saying the dialogue",
+    "By reading the whole book alone",
+    "By drawing pictures only",
+    "By asking the teacher for answers"
+   ],
+   "a": 0,
+   "why": "Page 10 describes the practice method as look, listen, repeat, and say.",
+   "p": 10,
+   "lv": 3
+  },
+  {
+   "q": "What does 'interactive' mean in the context of your learning?",
+   "o": [
+    "Working alone quietly",
+    "Talking and working with others",
+    "Reading only the cover",
+    "Writing in the book"
+   ],
+   "a": 1,
+   "why": "Page 4 says the book is designed to be interactive, which implies participation.",
+   "p": 4,
+   "lv": 3
+  },
+  {
+   "q": "Which unit would you open to learn about classroom instructions?",
+   "o": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 5"
+   ],
+   "a": 2,
+   "why": "Page 5 identifies Unit 3 for Classroom Instructions.",
+   "p": 5,
+   "lv": 3
+  },
+  {
+   "q": "Why do we use speech bubbles in the book?",
+   "o": [
+    "To decorate the page",
+    "To show what people are saying",
+    "To hide the words",
+    "To count how many students are there"
+   ],
+   "a": 1,
+   "why": "Page 8 mentions using speech bubbles to talk in dialogues.",
+   "p": 8,
+   "lv": 3
+  }
+ ],
+ "tf": [
+  [
+   "The English for Today book is for Class One students.",
+   1
+  ],
+  [
+   "The book was published by a private bookstore.",
+   0
+  ],
+  [
+   "Learning English is considered important for the 21st century.",
+   1
+  ],
+  [
+   "Unit 2 covers Greetings and Farewells.",
+   0
+  ],
+  [
+   "Students are encouraged to talk with friends in pairs.",
+   1
+  ],
+  [
+   "The book is only for the year 2022.",
+   0
+  ],
+  [
+   "You can say Good morning to both boys and girls.",
+   1
+  ],
+  [
+   "The NCTB makes books to help you learn and be happy.",
+   1
+  ],
+  [
+   "We should never ask 'And you?' when talking to a friend.",
+   0
+  ],
+  [
+   "The book helps you learn to speak and listen.",
+   1
+  ]
+ ],
+ "pairs": [
+  [
+   "NCTB",
+   "Organization that makes the books"
+  ],
+  [
+   "Unit 1",
+   "Greetings and Farewells"
+  ],
+  [
+   "Unit 2",
+   "Alphabets and Numbers"
+  ],
+  [
+   "Unit 3",
+   "Classroom Instructions"
+  ],
+  [
+   "Unit 5",
+   "Rhymes and Sounds"
+  ],
+  [
+   "Interactive",
+   "Involving talking and working with others"
+  ]
+ ],
+ "written": [
+  {
+   "stem": "Answer the following questions about the book.",
+   "parts": [
+    {
+     "q": "What are two things you can do to practice English with your friends in class?",
+     "m": 2,
+     "a": "You can talk in pairs and practice dialogues using speech bubbles."
+    },
+    {
+     "q": "Why is it polite to say 'And you?' after someone asks how you are?",
+     "m": 2,
+     "a": "It shows that you care about your friend and want to know how they are feeling too."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "by": "gemini-3.1-flash-lite",
+ "made": "2026-12-31",
+ "quiz": [
+  {
+   "q": "Where is the school garden positioned relative to the playground?",
+   "o": [
+    "Behind the playground",
+    "In front of the playground",
+    "Beside the playground",
+    "Inside the playground"
+   ],
+   "a": 1,
+   "why": "The text explicitly states the garden is in front of a big playground.",
+   "p": 13,
+   "lv": 1
+  },
+  {
+   "q": "What action do butterflies perform on the garden flowers?",
+   "o": [
+    "They sleep",
+    "They fly away",
+    "They dance",
+    "They hide"
+   ],
+   "a": 2,
+   "why": "The text mentions that butterflies dance on the flowers.",
+   "p": 13,
+   "lv": 1
+  },
+  {
+   "q": "What is the primary reason students add compost to the garden?",
+   "o": [
+    "To remove weeds",
+    "To make soil fertile",
+    "To water plants",
+    "To keep animals away"
+   ],
+   "a": 1,
+   "why": "Adding compost is a method mentioned to increase the fertility of the soil.",
+   "p": 13,
+   "lv": 2
+  },
+  {
+   "q": "Which of these flowers is listed as growing in the school garden?",
+   "o": [
+    "Lotus",
+    "Marigold",
+    "Tulip",
+    "Orchid"
+   ],
+   "a": 1,
+   "why": "The text includes marigolds as one of the flowers found in the garden.",
+   "p": 13,
+   "lv": 1
+  },
+  {
+   "q": "What emotion does the school garden provide to the students?",
+   "o": [
+    "Fear",
+    "Sadness",
+    "Joy and happiness",
+    "Boredom"
+   ],
+   "a": 2,
+   "why": "The text describes the garden as a wonderful place that brings joy and happiness.",
+   "p": 13,
+   "lv": 2
+  },
+  {
+   "q": "How can we describe a group of birds using a special word?",
+   "o": [
+    "A swarm of birds",
+    "A flock of birds",
+    "A herd of birds",
+    "A bunch of birds"
+   ],
+   "a": 1,
+   "why": "The text provides 'a flock' as the specific collective noun for birds.",
+   "p": 14,
+   "lv": 1
+  },
+  {
+   "q": "Which of the following is a proper noun example given in the text?",
+   "o": [
+    "Student",
+    "Rayan",
+    "Teacher",
+    "Animal"
+   ],
+   "a": 1,
+   "why": "Rayan is a specific name for a person, whereas the others are common nouns.",
+   "p": 14,
+   "lv": 2
+  },
+  {
+   "q": "What is a collective noun?",
+   "o": [
+    "A name for a single person",
+    "A name for a general place",
+    "A name for a group of things",
+    "A name for a specific object"
+   ],
+   "a": 2,
+   "why": "Collective nouns specifically name groups of people, animals, or things.",
+   "p": 15,
+   "lv": 2
+  },
+  {
+   "q": "Which collective noun is used for deer?",
+   "o": [
+    "A pack",
+    "A herd",
+    "A flock",
+    "A fleet"
+   ],
+   "a": 1,
+   "why": "The text lists 'a herd of deer' as a valid collective noun example.",
+   "p": 15,
+   "lv": 1
+  },
+  {
+   "q": "What do we call a collection of ships?",
+   "o": [
+    "A fleet",
+    "A band",
+    "A board",
+    "A set"
+   ],
+   "a": 0,
+   "why": "The text identifies 'a fleet of ships' as a collective noun phrase.",
+   "p": 15,
+   "lv": 1
+  },
+  {
+   "q": "If you have many bees together, what do you call them?",
+   "o": [
+    "A herd of bees",
+    "A swarm of bees",
+    "A pack of bees",
+    "A fleet of bees"
+   ],
+   "a": 1,
+   "why": "The text specifies 'a swarm of bees' as the correct collective noun.",
+   "p": 16,
+   "lv": 2
+  },
+  {
+   "q": "How would you identify the collective noun in the sentence 'She bought a pair of shoes'?",
+   "o": [
+    "She",
+    "Bought",
+    "Pair",
+    "Shoes"
+   ],
+   "a": 2,
+   "why": "Pair is the collective noun referring to the group of two shoes.",
+   "p": 16,
+   "lv": 3
+  },
+  {
+   "q": "Which group word is appropriate for musicians?",
+   "o": [
+    "A set",
+    "A band",
+    "A herd",
+    "A flock"
+   ],
+   "a": 1,
+   "why": "The text explicitly names 'a band of musicians'.",
+   "p": 16,
+   "lv": 1
+  },
+  {
+   "q": "What is the collective noun for pencils mentioned in the text?",
+   "o": [
+    "A set of pencils",
+    "A box of pencils",
+    "A bunch of pencils",
+    "A pack of pencils"
+   ],
+   "a": 1,
+   "why": "The text specifically mentions 'a box of pencils'.",
+   "p": 16,
+   "lv": 1
+  },
+  {
+   "q": "Why do we organize words into categories like fruits or animals?",
+   "o": [
+    "To make them harder to read",
+    "To group things into types",
+    "To make them all proper nouns",
+    "To remove their meaning"
+   ],
+   "a": 1,
+   "why": "Grouping helps us understand the types of things being discussed.",
+   "p": 14,
+   "lv": 3
+  },
+  {
+   "q": "What is the correct collective noun for sheep?",
+   "o": [
+    "A swarm",
+    "A flock",
+    "A bunch",
+    "A band"
+   ],
+   "a": 1,
+   "why": "The text provides 'a flock of sheep' as an example.",
+   "p": 15,
+   "lv": 1
+  },
+  {
+   "q": "Which of these words is a collective noun?",
+   "o": [
+    "Mango",
+    "Board",
+    "Pen",
+    "Car"
+   ],
+   "a": 1,
+   "why": "Board is used here as a collective noun for directors.",
+   "p": 15,
+   "lv": 2
+  },
+  {
+   "q": "If you describe a group of people working in a field, what noun phrase do you use?",
+   "o": [
+    "A band of people",
+    "A group of people",
+    "A flock of people",
+    "A pack of people"
+   ],
+   "a": 1,
+   "why": "The text uses 'a group of people' as the example sentence.",
+   "p": 16,
+   "lv": 3
+  },
+  {
+   "q": "What is the collective noun used for wild dogs?",
+   "o": [
+    "A herd",
+    "A pack",
+    "A swarm",
+    "A set"
+   ],
+   "a": 1,
+   "why": "The text specifically identifies 'a pack of wild dogs'.",
+   "p": 15,
+   "lv": 1
+  },
+  {
+   "q": "Which of these is a common noun for a general object?",
+   "o": [
+    "Pen",
+    "Rayan",
+    "Jeba",
+    "Dhaka"
+   ],
+   "a": 0,
+   "why": "Pen is a general name for an object, whereas others are proper names.",
+   "p": 15,
+   "lv": 2
+  },
+  {
+   "q": "What is the most likely collective noun for a collection of flowers?",
+   "o": [
+    "A herd",
+    "A bunch",
+    "A flock",
+    "A pack"
+   ],
+   "a": 1,
+   "why": "The text uses 'a bunch of flowers' as a key example.",
+   "p": 14,
+   "lv": 1
+  },
+  {
+   "q": "If you need to express that someone owns two shoes, what phrase do you use?",
+   "o": [
+    "A set of shoes",
+    "A pair of shoes",
+    "A group of shoes",
+    "A pack of shoes"
+   ],
+   "a": 1,
+   "why": "The text uses 'a pair of shoes' to denote two items together.",
+   "p": 16,
+   "lv": 3
+  },
+  {
+   "q": "Why do we use collective nouns?",
+   "o": [
+    "To describe a single item",
+    "To name a group of people, animals, or things",
+    "To name a specific person",
+    "To replace all common nouns"
+   ],
+   "a": 1,
+   "why": "Collective nouns serve the specific purpose of naming groups.",
+   "p": 15,
+   "lv": 3
+  }
+ ],
+ "tf": [
+  [
+   "The garden is located behind the school building.",
+   0
+  ],
+  [
+   "Butterflies are often seen on the flowers in the garden.",
+   1
+  ],
+  [
+   "Frogs live in a pond inside the garden.",
+   0
+  ],
+  [
+   "Compost is used to make the soil fertile for plants.",
+   1
+  ],
+  [
+   "A flock of birds is a correct collective noun phrase.",
+   1
+  ],
+  [
+   "The word 'pen' is an example of a collective noun.",
+   0
+  ],
+  [
+   "A fleet is commonly used to describe a group of ships.",
+   1
+  ],
+  [
+   "We use a 'swarm' to describe a group of musicians.",
+   0
+  ],
+  [
+   "Common nouns represent general names for objects or places.",
+   1
+  ],
+  [
+   "A 'pack' is the correct collective noun for a group of deer.",
+   0
+  ]
+ ],
+ "pairs": [
+  [
+   "A group of musicians",
+   "A band"
+  ],
+  [
+   "A group of bees",
+   "A swarm"
+  ],
+  [
+   "A group of sheep",
+   "A flock"
+  ],
+  [
+   "A group of ships",
+   "A fleet"
+  ],
+  [
+   "A group of wild dogs",
+   "A pack"
+  ],
+  [
+   "A group of flowers",
+   "A bunch"
+  ]
+ ],
+ "written": [
+  {
+   "stem": "Answer the following questions based on the lesson.",
+   "parts": [
+    {
+     "q": "Why do students remove weeds from the garden?",
+     "m": 2,
+     "a": "Students remove weeds to help the garden plants grow better."
+    },
+    {
+     "q": "Explain the difference between a common noun and a collective noun with one example of each.",
+     "m": 3,
+     "a": "A common noun names a general person, place, or thing (e.g., student). A collective noun names a group of things (e.g., a flock of birds)."
+    }
+   ]
+  }
+ ]
+}
