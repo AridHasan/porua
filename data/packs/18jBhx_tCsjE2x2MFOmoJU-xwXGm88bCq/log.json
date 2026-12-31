@@ -1,0 +1,103 @@
+{
+ "1": {
+  "at": "2026-12-31T03:22:29.845Z",
+  "title": "Unit-1 Greetings and Farewells",
+  "from": 2,
+  "to": 11,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 2,
+    "to": 11,
+    "steps": 16,
+    "q": 15,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 16,
+  "q": 15,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 10,
+  "found": [
+   {
+    "p": 2,
+    "t": "It features a stylized illustration of two green plants with red flowers."
+   },
+   {
+    "p": 3,
+    "t": "The book is for free distribution by the Government of the People's Republic of Bangladesh."
+   },
+   {
+    "p": 4,
+    "t": "The revised textbook aims to address the growing need for English language proficiency in the 21st century, focusing on four basic language skills, proper pronunciation, and critical thinking."
+   },
+   {
+    "p": 5,
+    "t": "Unit-2 is 'Alphabet and Numbers', covering the alphabet song, letters aA-zZ, and numbers 1-10."
+   },
+   {
+    "p": 5,
+    "t": "Unit-3 is 'Classroom Instructions' with three lessons."
+   },
+   {
+    "p": 5,
+    "t": "Unit-4 is 'Questions and Answers' with lessons on self-introduction, village, city, and classroom."
+   },
+   {
+    "p": 5,
+    "t": "Unit-5 is 'Rhymes and Sounds' with lessons on animal sounds, where you live, and a family tree."
+   },
+   {
+    "p": 7,
+    "t": "Exercise B provides a short rhyme about saying 'Good morning' and asking 'How are you?' and responding 'I am fine. Thank you.'"
+   },
+   {
+    "p": 10,
+    "t": "Exercise B shows two students, Alam and Sheela, greeting each other, asking 'How are you, Alam?' and responding 'I am fine. Thank you. And you?' and 'Fine, thanks.'"
+   },
+   {
+    "p": 11,
+    "t": "Exercise D asks students to listen and say in pairs."
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 623,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "write": [
+    1,
+    16,
+    4
+   ],
+   "check": [
+    2,
+    13,
+    6
+   ],
+   "quiz": [
+    1,
+    81,
+    41
+   ],
+   "3d": [
+    2,
+    414,
+    121
+   ],
+   "add": [
+    1,
+    42,
+    0
+   ]
+  }
+ }
+}

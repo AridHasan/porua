@@ -781,7 +781,17 @@
  },
  "18jBhx_tCsjE2x2MFOmoJU-xwXGm88bCq": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings and Farewells",
+    "from": 2,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -814,7 +824,11 @@
     "from": 86,
     "to": 98
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1QgTfOFPGli-OlXPVrOMioKGNmcyFN-VW": {
   "class": 1,
@@ -1024,7 +1038,7 @@
     "no": 1,
     "title": "আমার পরিচয়",
     "from": 1,
-    "to": 3
+    "to": 5
    },
    {
     "no": 2,
@@ -1442,7 +1456,7 @@
     "no": 1,
     "title": "نَتَعَلَّمُ بِالصُّوَرِ",
     "from": 8,
-    "to": 10
+    "to": 13
    },
    {
     "no": 2,
@@ -6497,19 +6511,19 @@
     "no": 1,
     "title": "ঈমান",
     "from": 1,
-    "to": 4
+    "to": 5
    },
    {
     "no": 2,
     "title": "নবি-রাসুল, আসমানি কিতাব ও ফেরেশতা",
     "from": 6,
-    "to": 9
+    "to": 10
    },
    {
     "no": 3,
     "title": "তাহারাত ও অজু",
     "from": 11,
-    "to": 14
+    "to": 15
    },
    {
     "no": 4,
@@ -6521,7 +6535,7 @@
     "no": 5,
     "title": "সালাত",
     "from": 19,
-    "to": 21
+    "to": 22
    },
    {
     "no": 6,
