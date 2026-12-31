@@ -7685,8 +7685,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1wuzaKieUBLCip_XrQITyjc1GrldoujeQ": {
   "class": 6,
@@ -9018,7 +9021,19 @@
  },
  "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 11,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 113,
   "toc": [
    {
@@ -9057,7 +9072,11 @@
     "from": 94,
     "to": 113
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON": {
   "class": 6,
@@ -9229,7 +9248,21 @@
  },
  "1JkwvqcFXDAxHpQNOCdqK7N1c3B6P8-GB": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Agriculture in Our Life",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 20,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -9268,11 +9301,29 @@
     "from": 97,
     "to": 116
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1qh_BUX2LMauZZJKFawbsMELTbE7CtPmm": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 81,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -9354,7 +9405,11 @@
     "to": 109
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1LPo9Myph0-bOXDQOjmR7wdMGmFHTenu3": {
   "class": 6,
@@ -9475,6 +9530,247 @@
  "1EZHcarOGPxX8zotAh-zuNhXa9HH8XrYk": {
   "class": 6,
   "chapters": [],
-  "pages": 114
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কুরআন মাজিদের পরিচয় ও ইতিহাস",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "তাজভিদসহ পঠন এবং অর্থসহ মুখস্থকরণ",
+    "from": 17,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "কুরআন মাজিদ",
+    "from": 20,
+    "to": 102
+   },
+   {
+    "no": 4,
+    "title": "তাজভিদ শিক্ষা",
+    "from": 103,
+    "to": 114
+   }
+  ]
+ },
+ "18yK5lW2VdxGXsuBaeBQDChlkJXcLDPfo": {
+  "class": 6,
+  "chapters": [],
+  "pages": 69,
+  "toc": [
+   {
+    "no": 1,
+    "title": "চারু ও কারুকলার পরিচয়",
+    "from": 7,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের চারু ও কারুকলা শিক্ষার ইতিহাস",
+    "from": 13,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের লোকশিল্প ও কারুশিল্প",
+    "from": 18,
+    "to": 25
+   },
+   {
+    "no": 4,
+    "title": "ছবি আঁকার সাধারণ নিয়ম, উপকরণ ও মাধ্যম",
+    "from": 26,
+    "to": 40
+   },
+   {
+    "no": 5,
+    "title": "ছবি আঁকার অনুশীলন",
+    "from": 41,
+    "to": 49
+   },
+   {
+    "no": 6,
+    "title": "কাগজ ও ফেলনা জিনিস দিয়ে শিল্পকর্ম",
+    "from": 50,
+    "to": 60
+   },
+   {
+    "no": 7,
+    "title": "রঙ ও রঙের ব্যবহার",
+    "from": 61,
+    "to": 69
+   }
+  ]
+ },
+ "1yXWgJHUGfCU7Nw1BGT1iMBl8zeEqelS_": {
+  "class": 6,
+  "chapters": [],
+  "pages": 72,
+  "toc": [
+   {
+    "no": 1,
+    "title": "An Introduction to Arts and Crafts",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "The History of Arts and Crafts Education in Bangladesh",
+    "from": 13,
+    "to": 18
+   },
+   {
+    "no": 3,
+    "title": "Folk Arts and Crafts of Bangladesh",
+    "from": 19,
+    "to": 26
+   },
+   {
+    "no": 4,
+    "title": "Common Rules of Drawing, Tools and Media of Drawing Picture",
+    "from": 27,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "Practice of Drawing Picture",
+    "from": 43,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "Crafts with Paper and Waste Materials",
+    "from": 52,
+    "to": 63
+   },
+   {
+    "no": 7,
+    "title": "Color and Use of Color",
+    "from": 64,
+    "to": 71
+   }
+  ]
+ },
+ "1RexfMFVRKH4R8S3J44J2W9PMkX90Jdvx": {
+  "class": 6,
+  "chapters": [],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও দ্বীন",
+    "from": 1,
+    "to": 5
+   },
+   {
+    "no": 2,
+    "title": "দ্বীনের পরিচয় ও পরিসর",
+    "from": 2,
+    "to": 7
+   },
+   {
+    "no": 3,
+    "title": "আল্লাহর প্রতি ঈমান",
+    "from": 8,
+    "to": 17
+   },
+   {
+    "no": 4,
+    "title": "রাসুলগণের প্রতি ঈমান",
+    "from": 18,
+    "to": 24
+   },
+   {
+    "no": 5,
+    "title": "আসমানি কিতাবসমূহের প্রতি বিশ্বাস",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 6,
+    "title": "পরকাল",
+    "from": 31,
+    "to": 40
+   }
+  ]
+ },
+ "1ZKj_ig4py_GvUxRtsBhCLgJMhmShcrGX": {
+  "class": 6,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 6,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "ইবাদত",
+    "from": 24,
+    "to": 48
+   },
+   {
+    "no": 3,
+    "title": "কুরআন ও হাদিস শিক্ষা",
+    "from": 49,
+    "to": 83
+   },
+   {
+    "no": 4,
+    "title": "আখলাক",
+    "from": 84,
+    "to": 102
+   },
+   {
+    "no": 5,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 103,
+    "to": 118
+   }
+  ]
+ },
+ "1qQWF-tcdgXyO_F7N0kllv26S6On5aWxT": {
+  "class": 6,
+  "chapters": [],
+  "pages": 126,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid",
+    "from": 6,
+    "to": 24
+   },
+   {
+    "no": 2,
+    "title": "Ibadat",
+    "from": 25,
+    "to": 53
+   },
+   {
+    "no": 3,
+    "title": "The Learning of the Quran and the Hadith",
+    "from": 54,
+    "to": 88
+   },
+   {
+    "no": 4,
+    "title": "Akhlaq",
+    "from": 89,
+    "to": 108
+   },
+   {
+    "no": 5,
+    "title": "Ideal Biography",
+    "from": 109,
+    "to": 125
+   }
+  ]
  }
 }
