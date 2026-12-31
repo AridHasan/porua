@@ -4544,8 +4544,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1xmARvGHyEiEr7GQtnyrVqhXVDfb_Y7mc": {
   "class": 4,
@@ -4660,11 +4663,26 @@
     "from": 87,
     "to": 103
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1JxBSAPEYJ2sS3KqSQLB6MJo7wR3mNjQw": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের জীবন ও সূত্র পিটক",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -4700,6 +4718,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1rhuwqA0wqOkyyxj6OwV8qlyR6OHg848I": {
@@ -4828,7 +4850,10 @@
     "from": 18,
     "to": 18
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1TSukmeDPLFBuuQEf8GsEe77d4h7tVNrQ": {
   "class": 4,
@@ -4932,7 +4957,7 @@
     "no": 1,
     "title": "বৈচিত্র্যময় বাংলাদেশ",
     "from": 1,
-    "to": 1
+    "to": 5
    },
    {
     "no": 2,
@@ -7272,7 +7297,7 @@
     "no": 1,
     "title": "The Creator and the Creation: Worship and Prayers",
     "from": 1,
-    "to": 5
+    "to": 13
    },
    {
     "no": 2,
