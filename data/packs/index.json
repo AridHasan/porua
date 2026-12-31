@@ -4997,12 +4997,13 @@
    "1": 2,
    "2": 2,
    "3": 2,
-   "4": 1
+   "4": 2
   },
   "skip": [
    1,
    2,
-   3
+   3,
+   4
   ]
  },
  "1TSukmeDPLFBuuQEf8GsEe77d4h7tVNrQ": {
@@ -14137,7 +14138,19 @@
  },
  "1mQBZRkdIM-AduCQ_LOJS-iy9by3kj8B0": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "ঈশ্বরের সৃষ্টি উত্তম",
+    "from": 14,
+    "to": 20,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -14202,11 +14215,16 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1aVLchP9ZqRNGknsO0jh6G5GkNCa2Ao9t": {
   "class": 7,
@@ -14293,7 +14311,17 @@
  },
  "1GQTSwACAiwUv0C7Bq81Px-TILdT7wL_I": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের নৈতিক শিক্ষা",
+    "from": 11,
+    "to": 20,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -14308,7 +14336,11 @@
     "from": 21,
     "to": 23
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "11zamhKq0p62KVdCzAs13I6dX0NBRpi8b": {
   "class": 7,
@@ -14405,7 +14437,17 @@
  },
  "12cpR3_PtyNjDP8HxpP3tVvLSZHeWOx1s": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "পরিচ্ছেদ-দুই : রাসূল (সাঃ)-এর হাদিস",
+    "from": 14,
+    "to": 18,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -14428,12 +14470,29 @@
    }
   ],
   "tries": {
-   "1": 1
+   "1": 2
+  },
+  "skip": [
+   1
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1O7OxbpwIFNPXcMMjUYfiTnqkRmzBWDSD": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কৃষক-রাজহংসী-কথা",
+    "from": 10,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 69,
   "toc": [
    {
@@ -14475,11 +14534,28 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1iA5mUf4rtpJP9i7ysWwSc7YB2OszRsBG": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "অতিথির স্মৃতি",
+    "from": 10,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 6,
+    "again": 0,
+    "of": "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY"
+   }
+  ],
   "pages": 137,
   "toc": [
    {
@@ -14498,11 +14574,13 @@
   "tries": {
    "1": 2
   },
-  "skip": [
-   1
-  ],
+  "skip": [],
   "same": "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1PCL2hTvpzVzMFy1g2ApN_7edN5iuDNQv": {
   "class": 8,
@@ -14871,7 +14949,19 @@
  },
  "1CRDDFTH32XZoy78SrFQ3m8wUujbLeuFY": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "অতিথির স্মৃতি",
+    "from": 10,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -14886,7 +14976,11 @@
     "from": 16,
     "to": 22
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1g77qC2lEOdnFqMYxM8DpyYzhS3m0wgLK": {
   "class": 8,
@@ -15531,7 +15625,17 @@
  },
  "12ygatNBK0ilJdccpnpuoT1N2G4pcaCya": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্যাটার্ন",
+    "from": 11,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -15603,11 +15707,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1_1n5BHhXtccoSvh030AijjVwrJe9an6Z": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Patterns",
+    "from": 11,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 202,
   "toc": [
    {
@@ -15676,7 +15794,11 @@
     "from": 176,
     "to": 192
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1TKT4_Er5EtMU1IBtS5rjdlCHJ2z4byFH": {
   "class": 8,
@@ -15858,7 +15980,18 @@
  },
  "1_Mc0LUiozzd_9H8Kk9t1njbqkBAX4T87": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঔপনিবেশিক যুগ ও বাংলার স্বাধীনতা সংগ্রাম",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "of": "1aY3sFRDEQsAGUlUg3SvKgh5TI3lKJ1RB"
+   }
+  ],
   "pages": 148,
   "toc": [
    {
@@ -15875,11 +16008,27 @@
    }
   ],
   "same": "1aY3sFRDEQsAGUlUg3SvKgh5TI3lKJ1RB",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1iS0uz1Ug1-J8NuJTnhXefVhGXNinltfc": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Colonial Age and the Liberation War of Bengal",
+    "from": 6,
+    "to": 19,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -15960,11 +16109,25 @@
     "from": 156,
     "to": 161
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1aY3sFRDEQsAGUlUg3SvKgh5TI3lKJ1RB": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঔপনিবেশিক যুগ ও বাংলার স্বাধীনতা সংগ্রাম",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 149,
   "toc": [
    {
@@ -15979,11 +16142,27 @@
     "from": 18,
     "to": 23
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1fVvugTF2mdjo_65Mnmw52oE_yS-HjTe1": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব",
+    "from": 7,
+    "to": 25,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 85,
   "toc": [
    {
@@ -16017,7 +16196,11 @@
     "to": 84
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "13Ms7Jse6GAssepHFewohlp_ioc-UuyjH": {
   "class": 8,
@@ -16131,7 +16314,17 @@
  },
  "1Nr_XVz0fHd9V6AwqStfVwjT6rgMdCNAM": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Classification of Animal World",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -16221,11 +16414,28 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1OEPyJeg4GybJK7Hhcmmvx7mBoqQHXjca": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আমাদের কাজ : যেগুলো অন্যরা করে",
+    "from": 41,
+    "to": 54,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 19,
+    "again": 0,
+    "of": "1viLt9c64KAp3mC065pLOYCzcYFpF2536"
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -16248,7 +16458,11 @@
    }
   ],
   "same": "1viLt9c64KAp3mC065pLOYCzcYFpF2536",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1MdFW8NrS2VSJyP76cpPS2peedOjdVgxd": {
   "class": 8,
@@ -16339,7 +16553,19 @@
  },
  "1viLt9c64KAp3mC065pLOYCzcYFpF2536": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আমাদের কাজ : যেগুলো অন্যরা করে",
+    "from": 41,
+    "to": 54,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 19,
+    "again": 0
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -16367,7 +16593,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1lFT-G4HOD1NrV1Lx81nckAVG5lUpwWmo": {
   "class": 8,
@@ -16428,7 +16658,7 @@
     "no": 3,
     "title": "গৃহে রোগীর শুশ্রূষা",
     "from": 28,
-    "to": 35
+    "to": 36
    },
    {
     "no": 4,
@@ -16446,7 +16676,7 @@
     "no": 6,
     "title": "বিভিন্ন প্রতিকূল অবস্থা থেকে নিজেকে রক্ষা করা",
     "from": 57,
-    "to": 67
+    "to": 68
    },
    {
     "no": 7,
@@ -16470,7 +16700,7 @@
     "no": 10,
     "title": "খাদ্য রান্না",
     "from": 104,
-    "to": 112
+    "to": 113
    },
    {
     "no": 11,
@@ -16499,7 +16729,9 @@
   ],
   "tries": {
    "1": 1
-  }
+  },
+  "same": "1r0OGrM-rtV8HLRDy-fYBLh5rU9QSPwZd",
+  "by": 0
  },
  "1v0X0Ue9aG0TQrS_8eljyyE7iux9jvfh1": {
   "class": 8,
@@ -16579,7 +16811,8 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "same": 0
  },
  "1r0OGrM-rtV8HLRDy-fYBLh5rU9QSPwZd": {
   "class": 8,
@@ -16602,7 +16835,7 @@
     "no": 3,
     "title": "গৃহে রোগীর শুশ্রূষা",
     "from": 28,
-    "to": 35
+    "to": 36
    },
    {
     "no": 4,
@@ -16620,7 +16853,7 @@
     "no": 6,
     "title": "বিভিন্ন প্রতিকূল অবস্থা থেকে নিজেকে রক্ষা করা",
     "from": 57,
-    "to": 67
+    "to": 68
    },
    {
     "no": 7,
@@ -16644,7 +16877,7 @@
     "no": 10,
     "title": "খাদ্য রান্না",
     "from": 104,
-    "to": 112
+    "to": 113
    },
    {
     "no": 11,
@@ -16747,7 +16980,7 @@
     "no": 3,
     "title": "Nursing the Sick at Home",
     "from": 22,
-    "to": 27
+    "to": 28
    },
    {
     "no": 4,
@@ -16765,7 +16998,7 @@
     "no": 6,
     "title": "Self Defence in Different Unfavourable Situations",
     "from": 49,
-    "to": 58
+    "to": 59
    },
    {
     "no": 7,
@@ -16789,7 +17022,7 @@
     "no": 10,
     "title": "Cooking Food",
     "from": 94,
-    "to": 102
+    "to": 103
    },
    {
     "no": 11,
@@ -17063,7 +17296,7 @@
     "no": 1,
     "title": "Aqaid",
     "from": 6,
-    "to": 20
+    "to": 31
    },
    {
     "no": 2,

@@ -1,0 +1,784 @@
+{
+ "book": "1_1n5BHhXtccoSvh030AijjVwrJe9an6Z",
+ "no": 1,
+ "title": "Patterns",
+ "lang": "en",
+ "from": 11,
+ "to": 21,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T13:22:04.340Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Did you know that by just moving the digits of a number around, you can create a sum that is always divisible by 9 or 11?",
+ "goal": "Students will be able to construct magic squares, analyze geometric and number patterns, and solve complex profit and loss problems including simple interest.",
+ "summary": [
+  {
+   "h": "Magic Squares",
+   "t": "A magic square is a grid where every row, column, and diagonal adds up to the same number. For order 3, the magic number is 15. For order 4, the magic number is 34.",
+   "p": 11
+  },
+  {
+   "h": "The Center Grid Value",
+   "t": "In a center grid, the middle number is 5. This serves as the base for our pattern.",
+   "p": 11
+  },
+  {
+   "h": "Number Tricks",
+   "t": "Interchanging digits of two-digit numbers and adding them makes a sum divisible by 11. Subtracting them makes a result divisible by 9.",
+   "p": 12
+  },
+  {
+   "h": "Three-Digit Number Patterns",
+   "t": "The same logic used for smaller numbers also works for three-digit numbers when using 99. This helps in understanding larger number patterns.",
+   "p": 12
+  },
+  {
+   "h": "Arithmetic Sequences",
+   "t": "A sequence like 7, 12, 17, 22 follows a specific rule. We can write this rule as 5n+2.",
+   "p": 12
+  },
+  {
+   "h": "Geometric Patterns",
+   "t": "Patterns made of line segments follow algebraic expressions like 3n+1 or 5n+1. You can find the number of segments in any figure using these formulas.",
+   "p": 13
+  },
+  {
+   "h": "Algebraic Expressions for Terms",
+   "t": "The expression 2n+1 generates a specific set of terms. For example, it gives 3, 5, 7, 9, 11, 21, and 201.",
+   "p": 13
+  },
+  {
+   "h": "Summing Series",
+   "t": "To find the sum of a series of terms, use the formula (first term + last term) / 2 multiplied by the number of terms.",
+   "p": 14
+  },
+  {
+   "h": "Sum of Odd Integers",
+   "t": "To find the sum of the first three odd integers, add 1, 3, and 5 together. You can look for patterns in these sums to predict future totals. This helps in understanding how numbers grow.",
+   "p": 15
+  },
+  {
+   "h": "Sum of Two Squares",
+   "t": "We can look at counting numbers that can be written as the sum of two squares. This is a special property of certain numbers.",
+   "p": 15
+  },
+  {
+   "h": "Example of Sum of Two Squares",
+   "t": "We exactly how to express 130 as a sum of two squares. This demonstrates the concept of most effectively.",
+   "p": 16
+  },
+  {
+   "h": "Profit and Loss Basics",
+   "t": "Profit is selling price minus cost price. Loss is cost price minus selling price. These are often expressed as percentages of the cost price.",
+   "p": 17
+  },
+  {
+   "h": "Simple Profit Calculation",
+   "t": "Simple profit is calculated on the initial principal. The formula is Profit = Principal * rate * time.",
+   "p": 20
+  }
+ ],
+ "words": [
+  {
+   "w": "Magic square",
+   "m": "A grid of numbers where rows, columns, and diagonals sum to the same value."
+  },
+  {
+   "w": "Algebraic expression",
+   "m": "A mathematical phrase that can contain numbers and variables to represent a pattern."
+  },
+  {
+   "w": "Principal",
+   "m": "The original amount of money deposited or borrowed."
+  },
+  {
+   "w": "Rate of profit",
+   "m": "The percentage of profit earned on the principal per year."
+  },
+  {
+   "w": "Simple profit",
+   "m": "Profit calculated only on the original principal amount."
+  },
+  {
+   "w": "Profit-principal",
+   "m": "The total amount including both the original principal and the earned profit."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the magic number of a 3x3 magic square?",
+   "a": "15"
+  },
+  {
+   "q": "What is the magic number of a 4x4 magic square?",
+   "a": "34"
+  },
+  {
+   "q": "What is the formula for profit?",
+   "a": "Selling price - cost price"
+  },
+  {
+   "q": "What is the formula for simple profit?",
+   "a": "Principal * rate * time"
+  },
+  {
+   "q": "If you interchange digits of a 2-digit number and add to the original, what is the sum divisible by?",
+   "a": "11"
+  },
+  {
+   "q": "What is the formula for Profit-principal?",
+   "a": "Principal + Profit"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the magic number of a 3x3 magic square?",
+   "o": [
+    "10",
+    "15",
+    "20",
+    "34"
+   ],
+   "a": 1,
+   "why": "The text states the sum of rows, columns, and diagonals in a 3x3 magic square is 15.",
+   "p": 11,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is the magic number of a 4x4 magic square?",
+   "o": [
+    "15",
+    "25",
+    "34",
+    "40"
+   ],
+   "a": 2,
+   "why": "The text states the sum for a 4x4 magic square is 34.",
+   "p": 11,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Interchanging digits of a 2-digit number and adding to the original makes the sum divisible by:",
+   "o": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "a": 2,
+   "why": "The text states the sum is divisible by 11.",
+   "p": 12,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which algebraic expression represents the pattern 4, 7, 10, 13?",
+   "o": [
+    "2n+1",
+    "3n+1",
+    "4n+1",
+    "5n+1"
+   ],
+   "a": 1,
+   "why": "For n=1, 3(1)+1=4; for n=2, 3(2)+1=7.",
+   "p": 12,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "What is the formula for the sum of a series?",
+   "o": [
+    "(first+last)/2 * number",
+    "first+last * number",
+    "first*last / number",
+    "first+last / 2"
+   ],
+   "a": 0,
+   "why": "The text provides the formula as (first term + last term) / 2 * number of terms.",
+   "p": 14,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Profit is calculated as:",
+   "o": [
+    "Cost - Selling",
+    "Selling - Cost",
+    "Cost + Selling",
+    "Selling / Cost"
+   ],
+   "a": 1,
+   "why": "Profit is defined as selling price minus cost price.",
+   "p": 17,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "Loss is calculated as:",
+   "o": [
+    "Cost - Selling",
+    "Selling - Cost",
+    "Cost + Selling",
+    "Selling / Cost"
+   ],
+   "a": 0,
+   "why": "Loss is defined as cost price minus selling price.",
+   "p": 17,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "What is the formula for simple profit?",
+   "o": [
+    "P+r+n",
+    "P*r*n",
+    "P/r*n",
+    "P*r/n"
+   ],
+   "a": 1,
+   "why": "The text states Profit = Principal * Rate * Time.",
+   "p": 20,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "If P=5000, r=10%, n=6, what is the profit?",
+   "o": [
+    "Tk. 2000",
+    "Tk. 3000",
+    "Tk. 4000",
+    "Tk. 5000"
+   ],
+   "a": 1,
+   "why": "5000 * 0.10 * 6 = 3000.",
+   "p": 20,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "What is the Profit-principal if principal is 5000 and profit is 3000?",
+   "o": [
+    "Tk. 2000",
+    "Tk. 5000",
+    "Tk. 8000",
+    "Tk. 15000"
+   ],
+   "a": 2,
+   "why": "Profit-principal = Principal + Profit = 5000 + 3000 = 8000.",
+   "p": 20,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Which expression represents the pattern 6, 11, 16, 21?",
+   "o": [
+    "3n+1",
+    "4n+1",
+    "5n+1",
+    "6n+1"
+   ],
+   "a": 2,
+   "why": "For n=1, 5(1)+1=6; for n=2, 5(2)+1=11.",
+   "p": 12,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "If you subtract the smaller from the larger after reversing digits of a 2-digit number, it is divisible by:",
+   "o": [
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "a": 0,
+   "why": "The text states the remainder is 0 when divided by 9.",
+   "p": 12,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the rate of profit?",
+   "o": [
+    "Profit on Tk. 100 in 1 year",
+    "Profit on Tk. 1000 in 1 year",
+    "Profit on Tk. 100 in 10 years",
+    "Profit on Tk. 1000 in 10 years"
+   ],
+   "a": 0,
+   "why": "The text defines rate of profit as the profit of Tk. 100 in 1 year.",
+   "p": 19,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "If cost price equals selling price, what happens?",
+   "o": [
+    "Profit",
+    "Loss",
+    "No profit or loss",
+    "Double profit"
+   ],
+   "a": 2,
+   "why": "The text states if prices are equal, there is no profit or loss.",
+   "p": 17,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "What is the formula to find Principal (P) given I, r, and n?",
+   "o": [
+    "P = I * r * n",
+    "P = I / (r * n)",
+    "P = r * n / I",
+    "P = I + r + n"
+   ],
+   "a": 1,
+   "why": "From I = P * r * n, we get P = I / (r * n).",
+   "p": 21,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "If profit is Tk. 1500, principal is Tk. 3000, and time is 5 years, what is the rate?",
+   "o": [
+    "5%",
+    "10%",
+    "15%",
+    "20%"
+   ],
+   "a": 1,
+   "why": "r = I / (P * n) = 1500 / (3000 * 5) = 1500 / 15000 = 0.10 or 10%.",
+   "p": 21,
+   "lv": 3,
+   "s": 12
+  }
+ ],
+ "fill": [
+  {
+   "t": "The magic number for a 3x3 magic square is ___.",
+   "o": [
+    "15",
+    "34",
+    "10"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Subtracting a smaller number from a larger one after reversing digits of a 2-digit number results in a number divisible by ___.",
+   "o": [
+    "9",
+    "11",
+    "5"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "A pattern following 3, 6, 9, 12 is represented by the expression ___.",
+   "o": [
+    "3n",
+    "3n+1",
+    "2n+1"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "The sum of a series is found by multiplying the average of the first and last terms by the ___ of terms.",
+   "o": [
+    "number",
+    "sum",
+    "difference"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "If selling price is greater than cost price, there is a ___.",
+   "o": [
+    "profit",
+    "loss",
+    "discount"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "The formula for profit is Principal times rate times ___.",
+   "o": [
+    "time",
+    "principal",
+    "percentage"
+   ],
+   "a": 0,
+   "s": 12
+  }
+ ],
+ "match": [
+  [
+   "3x3 Magic Square sum",
+   "15"
+  ],
+  [
+   "4x4 Magic Square sum",
+   "34"
+  ],
+  [
+   "Profit formula",
+   "Selling price - Cost price"
+  ],
+  [
+   "Loss formula",
+   "Cost price - Selling price"
+  ],
+  [
+   "Simple Profit formula",
+   "Principal * rate * time"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Profit",
+   "Loss"
+  ],
+  "items": [
+   [
+    "Selling price > Cost price",
+    0
+   ],
+   [
+    "Cost price > Selling price",
+    1
+   ],
+   [
+    "Tk. 660 selling, Tk. 600 cost",
+    0
+   ],
+   [
+    "Tk. 552 selling, Tk. 600 cost",
+    1
+   ],
+   [
+    "Tk. 583 selling, Tk. 550 cost",
+    0
+   ],
+   [
+    "Tk. 749 selling, Tk. 856 cost",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to calculate simple profit",
+  "items": [
+   "Identify the principal amount",
+   "Determine the annual rate of profit",
+   "Note the time period in years",
+   "Multiply principal by rate and time",
+   "Add profit to principal to get total amount"
+  ]
+ },
+ "written": [
+  {
+   "stem": "A shopkeeper buys a toy for Tk. 200 and sells it for Tk. 250.",
+   "parts": [
+    {
+     "q": "What is the profit in Taka?",
+     "m": 1,
+     "a": "Tk. 50"
+    },
+    {
+     "q": "What is the profit percentage?",
+     "m": 2,
+     "a": "(50/200) * 100 = 25%"
+    },
+    {
+     "q": "If the shopkeeper wanted a 30% profit, what should the selling price be?",
+     "m": 3,
+     "a": "200 * 0.30 = 60 profit; Selling price = 200 + 60 = Tk. 260"
+    },
+    {
+     "q": "Explain why the shopkeeper makes a profit.",
+     "m": 4,
+     "a": "Profit is made because the selling price (Tk. 250) is greater than the cost price (Tk. 200)."
+    }
+   ]
+  },
+  {
+   "stem": "A student observes a pattern of sticks: 4, 7, 10, 13.",
+   "parts": [
+    {
+     "q": "What is the next number in the pattern?",
+     "m": 1,
+     "a": "16"
+    },
+    {
+     "q": "Write the algebraic expression for the pattern.",
+     "m": 2,
+     "a": "3n+1"
+    },
+    {
+     "q": "Find the 10th term of the pattern.",
+     "m": 3,
+     "a": "3(10)+1 = 31"
+    },
+    {
+     "q": "Calculate the sum of the first 10 terms.",
+     "m": 4,
+     "a": "First term = 4, 10th term = 31. Sum = (4+31)/2 * 10 = 35/2 * 10 = 175"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Can you find any patterns in the number of windows or doors in your house?",
+  "If you save money in a piggy bank, does it grow like the bank deposits mentioned in the chapter?"
+ ],
+ "scenes": [
+  {
+   "title": "Magic Square Model",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Cell 1",
+     "d": "First cell of the magic square.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 2",
+     "d": "Second cell of the magic square.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 3",
+     "d": "Third cell of the magic square.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 4",
+     "d": "Fourth cell of the magic square.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      1
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 5",
+     "d": "Fifth cell of the magic square.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      1
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 6",
+     "d": "Sixth cell of the magic square.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      1
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 7",
+     "d": "Seventh cell of the magic square.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      2
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 8",
+     "d": "Eighth cell of the magic square.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      2
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    },
+    {
+     "n": "Cell 9",
+     "d": "Ninth cell of the magic square.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      2
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#ffffff"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "The Magic Grid",
+   "text": "You find a grid where every row, column, and diagonal must add up to 15. You have the number 5 in the middle. What do you do to check if it is magic?",
+   "options": [
+    {
+     "t": "Add the numbers in the first row",
+     "ok": false,
+     "say": "That only checks one row. You need to check all of them!"
+    },
+    {
+     "t": "Check all rows, columns, and diagonals",
+     "ok": true,
+     "say": "Correct! If they all sum to 15, it is a magic square."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 8,
+   "title": "tap everything that is an odd integer",
+   "text": "Select the odd numbers to find their sum.",
+   "options": [
+    {
+     "t": "1",
+     "ok": true,
+     "say": "Yes, 1 is odd."
+    },
+    {
+     "t": "2",
+     "ok": false,
+     "say": "No, 2 is even."
+    },
+    {
+     "t": "3",
+     "ok": true,
+     "say": "Yes, 3 is odd."
+    },
+    {
+     "t": "4",
+     "ok": false,
+     "say": "No, 4 is even."
+    },
+    {
+     "t": "5",
+     "ok": true,
+     "say": "Yes, 5 is odd."
+    },
+    {
+     "t": "6",
+     "ok": false,
+     "say": "No, 6 is even."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.8,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 12,
+   "x": 0.3,
+   "y": 0.7,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.15,
+   "k": "q",
+   "i": 12
+  }
+ ]
+}
