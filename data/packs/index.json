@@ -15998,8 +15998,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1co10gjXyx81bj3kgwP3NxRBsgtgm2M8P": {
   "class": 9,
@@ -17201,7 +17204,10 @@
     "from": 292,
     "to": 310
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1AEDinOTW1vjqL2cRJC8pZBST9ABqO5RB": {
   "class": 9,
@@ -17505,7 +17511,10 @@
     "from": 310,
     "to": 325
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1z4jj_JyB3rbWyPXfWEsfkozFnlIlVv-I": {
   "class": 9,
@@ -17706,11 +17715,23 @@
     "from": 127,
     "to": 167
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "18osCGwa0nHp-q3XgkjEFcoBqteORdiXE": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সেট ও ফাংশন",
+    "from": 10,
+    "to": 41,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 342,
   "toc": [
    {
@@ -17800,6 +17821,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1-SER_5f6ePTJUSHUeyiU2-GkfRFFGtmJ": {
@@ -17992,7 +18017,16 @@
  },
  "1WuXXShFLGmaP7VLrRViwag3_WtzQdj6E": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ডিজিটাল সিস্টেম বেসিকস",
+    "from": 6,
+    "to": 79,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 194,
   "toc": [
    {
@@ -18019,7 +18053,11 @@
     "from": 168,
     "to": 194
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1IBxZA_tZ8Ayhcm0s7IAOXaju0iFt2Xsc": {
   "class": 9,
