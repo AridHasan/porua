@@ -1,0 +1,94 @@
+{
+ "1": {
+  "at": "2026-12-31T16:19:06.199Z",
+  "title": "Unit-1 Greetings and Farewells",
+  "from": 7,
+  "to": 16,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 16,
+    "steps": 20,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 20,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   8,
+   11,
+   12,
+   16
+  ],
+  "facts": 0,
+  "added": 6,
+  "found": [
+   {
+    "p": 7,
+    "t": "Part B provides a short choral greeting chant: Good morning, good morning, How are you? How are you? I am fine. Thank you."
+   },
+   {
+    "p": 9,
+    "t": "Part C shows pairs of students named Kaiser, Monika, Mala, and Arina greeting one another."
+   },
+   {
+    "p": 10,
+    "t": "Part B shows Alam asking How are you, Alam? and receiving Fine, thanks., while another boy replies I am fine. Thank you. And you?"
+   },
+   {
+    "p": 12,
+    "t": "Part B and Part C feature fill-in-the-blank dialogues where students practice missing words like .... are you? and Thank ...."
+   },
+   {
+    "p": 15,
+    "t": "Part C, a chain drill where groups recite lines of the rhyme in order."
+   },
+   {
+    "p": 15,
+    "t": "Part D presents a listening and responding exercise where the teacher and students practice greetings, asking how they are, and saying goodbye in a roleplay."
+   }
+  ],
+  "left": [],
+  "readIn": 53,
+  "writtenIn": 259,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-31b-it",
+  "clock": {
+   "read": [
+    1,
+    22,
+    31
+   ],
+   "3d": [
+    1,
+    145,
+    0
+   ],
+   "add": [
+    2,
+    56,
+    30
+   ],
+   "check": [
+    2,
+    29,
+    0
+   ]
+  },
+  "score": 90,
+  "before": 73,
+  "better": "gemini-4-hydrogen",
+  "pics": 16,
+  "ex": 20,
+  "v": 2,
+  "of": "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy"
+ }
+}

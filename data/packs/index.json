@@ -664,7 +664,19 @@
  },
  "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings and Farewells",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 90
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -697,11 +709,28 @@
     "from": 91,
     "to": 98
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "18jBhx_tCsjE2x2MFOmoJU-xwXGm88bCq": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings and Farewells",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "of": "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy"
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -736,17 +765,242 @@
    }
   ],
   "same": "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1V5eBwsQYrG-6qajVZUwwetml5Oezl10r": {
   "class": 1,
   "chapters": [],
-  "pages": 122
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তুলনা করি",
+    "from": 8,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "গণনা",
+    "from": 12,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "সংখ্যা (১ থেকে ১০)",
+    "from": 16,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "যোগের ধারণা",
+    "from": 36,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "বিয়োগের ধারণা",
+    "from": 50,
+    "to": 54
+   },
+   {
+    "no": 6,
+    "title": "সংখ্যা : ১১ থেকে ২০",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "যোগ (১১ থেকে ২০)",
+    "from": 65,
+    "to": 72
+   },
+   {
+    "no": 8,
+    "title": "বিয়োগ (১১ থেকে ২০)",
+    "from": 73,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "সংখ্যা (২১ থেকে ৪০)",
+    "from": 76,
+    "to": 80
+   },
+   {
+    "no": 10,
+    "title": "স্থানীয় মান",
+    "from": 81,
+    "to": 85
+   },
+   {
+    "no": 11,
+    "title": "নিজে করি",
+    "from": 86,
+    "to": 88
+   },
+   {
+    "no": 12,
+    "title": "জ্যামিতি",
+    "from": 89,
+    "to": 92
+   },
+   {
+    "no": 13,
+    "title": "প্যাটার্ন",
+    "from": 93,
+    "to": 98
+   },
+   {
+    "no": 14,
+    "title": "সংখ্যা (৪১ থেকে ১০০)",
+    "from": 99,
+    "to": 103
+   },
+   {
+    "no": 15,
+    "title": "যোগ",
+    "from": 104,
+    "to": 107
+   },
+   {
+    "no": 16,
+    "title": "বিয়োগ",
+    "from": 108,
+    "to": 111
+   },
+   {
+    "no": 17,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 112,
+    "to": 115
+   },
+   {
+    "no": 18,
+    "title": "নিজে করি",
+    "from": 116,
+    "to": 122
+   }
+  ]
  },
  "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5": {
   "class": 1,
   "chapters": [],
-  "pages": 122
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Comparison",
+    "from": 8,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "Counting",
+    "from": 12,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "Numbers (1 to 10)",
+    "from": 16,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "Concept of Addition",
+    "from": 36,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "Concept of Subtraction",
+    "from": 50,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "Numbers (11 to 20)",
+    "from": 61,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "Addition (11 to 20)",
+    "from": 65,
+    "to": 72
+   },
+   {
+    "no": 8,
+    "title": "Subtraction (11 to 20)",
+    "from": 73,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "Numbers (21 to 40)",
+    "from": 76,
+    "to": 80
+   },
+   {
+    "no": 10,
+    "title": "Place Value",
+    "from": 81,
+    "to": 85
+   },
+   {
+    "no": 11,
+    "title": "Let us do",
+    "from": 86,
+    "to": 88
+   },
+   {
+    "no": 12,
+    "title": "Geometry",
+    "from": 89,
+    "to": 92
+   },
+   {
+    "no": 13,
+    "title": "Pattern",
+    "from": 93,
+    "to": 98
+   },
+   {
+    "no": 14,
+    "title": "Numbers (41 to 100)",
+    "from": 99,
+    "to": 103
+   },
+   {
+    "no": 15,
+    "title": "Addition",
+    "from": 104,
+    "to": 107
+   },
+   {
+    "no": 16,
+    "title": "Subtraction",
+    "from": 108,
+    "to": 111
+   },
+   {
+    "no": 17,
+    "title": "Bangladeshi Currency",
+    "from": 112,
+    "to": 115
+   },
+   {
+    "no": 18,
+    "title": "Let us do",
+    "from": 116,
+    "to": 122
+   }
+  ],
+  "same": 0
  },
  "1QgTfOFPGli-OlXPVrOMioKGNmcyFN-VW": {
   "class": 1,
@@ -865,7 +1119,21 @@
  },
  "1cPWmd0GOITHffO2oQd0gPHGRVZcyttot": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আরবি হরফ পরিচিতি ও উচ্চারণ শিক্ষা",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 76,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 50,
   "toc": [
    {
@@ -892,7 +1160,11 @@
     "from": 46,
     "to": 50
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1hhab35eA0XHy8VqW6PYnJvgETgvZlAAE": {
   "class": 1,
@@ -1538,41 +1810,606 @@
  "11ocXh6iuZtju1iD2jaJzJ6kPFLELOeqq": {
   "class": 2,
   "chapters": [],
-  "pages": 106
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions, and Farewells",
+    "from": 7,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "The Alphabet, Words and Numbers",
+    "from": 12,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "Commands, Instructions, and Requests",
+    "from": 37,
+    "to": 41
+   },
+   {
+    "no": 4,
+    "title": "Asking and Answering Questions",
+    "from": 42,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "Days of The Week",
+    "from": 48,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "Let's Play with Sounds",
+    "from": 61,
+    "to": 68
+   },
+   {
+    "no": 7,
+    "title": "Colours, Shapes, and Signs",
+    "from": 69,
+    "to": 80
+   },
+   {
+    "no": 8,
+    "title": "My Family, friends and I",
+    "from": 81,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "Animals and Birds",
+    "from": 90,
+    "to": 98
+   },
+   {
+    "no": 10,
+    "title": "Story Time",
+    "from": 99,
+    "to": 106
+   }
+  ],
+  "same": "1timM9_-X87oqE-C5yCsV5kYf2JKydzEK",
+  "by": 0
  },
  "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq": {
   "class": 2,
   "chapters": [],
-  "pages": 137
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 17,
+    "to": 47
+   },
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 48,
+    "to": 80
+   },
+   {
+    "no": 3,
+    "title": "গুণ",
+    "from": 81,
+    "to": 109
+   },
+   {
+    "no": 4,
+    "title": "জ্যামিতিক আকৃতি ও প্যাটার্ন",
+    "from": 110,
+    "to": 116
+   },
+   {
+    "no": 5,
+    "title": "পরিমাপ",
+    "from": 117,
+    "to": 128
+   },
+   {
+    "no": 6,
+    "title": "মুদ্রা",
+    "from": 129,
+    "to": 132
+   },
+   {
+    "no": 7,
+    "title": "উপাত্ত",
+    "from": 133,
+    "to": 137
+   }
+  ]
  },
  "1yofkAU1FjyoYcx2nZGEqhlnH4xbE9YHJ": {
   "class": 2,
   "chapters": [],
-  "pages": 137
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Values",
+    "from": 10,
+    "to": 48
+   },
+   {
+    "no": 2,
+    "title": "Addition and Subtraction",
+    "from": 49,
+    "to": 81
+   },
+   {
+    "no": 3,
+    "title": "Multiplication",
+    "from": 82,
+    "to": 110
+   },
+   {
+    "no": 4,
+    "title": "Geometric Shapes and Patterns",
+    "from": 111,
+    "to": 115
+   },
+   {
+    "no": 5,
+    "title": "Measurement",
+    "from": 116,
+    "to": 129
+   },
+   {
+    "no": 6,
+    "title": "Currency",
+    "from": 130,
+    "to": 133
+   },
+   {
+    "no": 7,
+    "title": "Data",
+    "from": 134,
+    "to": 137
+   }
+  ],
+  "same": 0
  },
  "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC": {
   "class": 2,
   "chapters": [],
-  "pages": 137
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 10,
+    "to": 48
+   },
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 49,
+    "to": 81
+   },
+   {
+    "no": 3,
+    "title": "গুণ",
+    "from": 82,
+    "to": 110
+   },
+   {
+    "no": 4,
+    "title": "জ্যামিতিক আকৃতি ও প্যাটার্ন",
+    "from": 111,
+    "to": 117
+   },
+   {
+    "no": 5,
+    "title": "পরিমাপ",
+    "from": 118,
+    "to": 129
+   },
+   {
+    "no": 6,
+    "title": "মুদ্রা",
+    "from": 130,
+    "to": 133
+   },
+   {
+    "no": 7,
+    "title": "উপাত্ত",
+    "from": 134,
+    "to": 137
+   }
+  ]
  },
  "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ": {
   "class": 2,
   "chapters": [],
-  "pages": 50
+  "pages": 50,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 6,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায়: হিফজ ও লেখা",
+    "from": 29,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় অধ্যায়: তাজভিদ",
+    "from": 34,
+    "to": 50
+   }
+  ]
  },
  "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk": {
   "class": 2,
   "chapters": [],
-  "pages": 42
+  "pages": 42,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ইমান",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "নবি-রাসুল, আসমানি কিতাব ও ফেরেশতা",
+    "from": 11,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "তাহারাও ও অজু",
+    "from": 16,
+    "to": 42
+   }
+  ]
  },
  "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX": {
   "class": 2,
   "chapters": [],
-  "pages": 82
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "اَلْدَّرْسُ اَلْأَوَّلُ",
+    "from": 8,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "اَلْدَّرْسُ اَلثَّانِي",
+    "from": 14,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "اَلْدَّرْسُ اَلثَّالِثُ",
+    "from": 20,
+    "to": 21
+   }
+  ]
  },
  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz": {
   "class": 3,
   "chapters": [],
-  "pages": 110
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের কথা",
+    "from": 10,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "আমাদের পরিবার ও আমাদের প্রতিবেশী",
+    "from": 12,
+    "to": 14
+   },
+   {
+    "no": 3,
+    "title": "ময়লার বাক্সো",
+    "from": 15,
+    "to": 16
+   }
+  ]
+ },
+ "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG": {
+  "class": 3,
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের কথা",
+    "from": 10,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "আমাদের পরিবার ও আমাদের প্রতিবেশী",
+    "from": 12,
+    "to": 14
+   },
+   {
+    "no": 3,
+    "title": "ময়লার বাকসো",
+    "from": 15,
+    "to": 20
+   },
+   {
+    "no": 4,
+    "title": "আবার পড়ি কারচিহ্ন",
+    "from": 21,
+    "to": 23
+   },
+   {
+    "no": 5,
+    "title": "আবার পড়ি ফলাচিহ্ন",
+    "from": 24,
+    "to": 27
+   },
+   {
+    "no": 6,
+    "title": "দেখে বুঝে কাজ করি",
+    "from": 28,
+    "to": 28
+   },
+   {
+    "no": 7,
+    "title": "ঘাসফড়িং আর পিঁপড়ার গল্প",
+    "from": 29,
+    "to": 31
+   },
+   {
+    "no": 8,
+    "title": "আমি হব",
+    "from": 32,
+    "to": 34
+   },
+   {
+    "no": 9,
+    "title": "ব্যাঙের সাজা",
+    "from": 35,
+    "to": 39
+   },
+   {
+    "no": 10,
+    "title": "বাক্য পড়ি ও লিখি",
+    "from": 40,
+    "to": 40
+   },
+   {
+    "no": 11,
+    "title": "আনন্দের দিন",
+    "from": 41,
+    "to": 45
+   },
+   {
+    "no": 12,
+    "title": "বালুচরে একদিন",
+    "from": 46,
+    "to": 50
+   },
+   {
+    "no": 13,
+    "title": "আমাদের গ্রাম",
+    "from": 51,
+    "to": 53
+   },
+   {
+    "no": 14,
+    "title": "নদীর দেশ",
+    "from": 54,
+    "to": 57
+   },
+   {
+    "no": 15,
+    "title": "হারজিতের গল্প",
+    "from": 58,
+    "to": 63
+   },
+   {
+    "no": 16,
+    "title": "হাসি",
+    "from": 64,
+    "to": 66
+   },
+   {
+    "no": 17,
+    "title": "আমাদের উৎসব",
+    "from": 67,
+    "to": 70
+   },
+   {
+    "no": 18,
+    "title": "রাষ্ট্রভাষা বাংলা চাই",
+    "from": 71,
+    "to": 73
+   },
+   {
+    "no": 19,
+    "title": "আজিকার শিশু",
+    "from": 74,
+    "to": 77
+   },
+   {
+    "no": 20,
+    "title": "ঢাকাই মসলিন",
+    "from": 78,
+    "to": 80
+   },
+   {
+    "no": 21,
+    "title": "হজরত আবু বকর (রা)",
+    "from": 81,
+    "to": 84
+   },
+   {
+    "no": 22,
+    "title": "আমার পণ",
+    "from": 85,
+    "to": 88
+   },
+   {
+    "no": 23,
+    "title": "মানব জয়ের গল্প",
+    "from": 89,
+    "to": 91
+   },
+   {
+    "no": 24,
+    "title": "তালগাছ",
+    "from": 92,
+    "to": 94
+   },
+   {
+    "no": 25,
+    "title": "রবীন্দ্রনাথ ঠাকুরের ছেলেবেলা",
+    "from": 95,
+    "to": 97
+   },
+   {
+    "no": 26,
+    "title": "আদর্শ ছেলে",
+    "from": 98,
+    "to": 100
+   },
+   {
+    "no": 27,
+    "title": "মুক্তিযুদ্ধে রাজারবাগ",
+    "from": 101,
+    "to": 103
+   },
+   {
+    "no": 28,
+    "title": "নিজের মতো লিখি",
+    "from": 104,
+    "to": 105
+   },
+   {
+    "no": 29,
+    "title": "প্রতিযোগিতায় নাম লিখি",
+    "from": 106,
+    "to": 107
+   }
+  ],
+  "same": 0
+ },
+ "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif": {
+  "class": 3,
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Unit 1: Lesson 1: Hello",
+    "from": 7,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "Unit 1: Lesson 2: Talking about myself",
+    "from": 9,
+    "to": 11
+   },
+   {
+    "no": 3,
+    "title": "Unit 1: Lesson 3: Greetings",
+    "from": 12,
+    "to": 13
+   },
+   {
+    "no": 4,
+    "title": "Unit 1: Lesson 4: Goodbye 1",
+    "from": 14,
+    "to": 15
+   },
+   {
+    "no": 5,
+    "title": "Unit 1: Lesson 5: Goodbye 2",
+    "from": 16,
+    "to": 16
+   }
+  ]
+ },
+ "1knrgbdhFf5iZm2Z8LNs4olTva5pnvwG3": {
+  "class": 3,
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Greetings, Farewells, Introductions and Numbers",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "My Friends, Family and Numbers",
+    "from": 27,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "Commands, Instructions, Requests and Numbers",
+    "from": 40,
+    "to": 53
+   },
+   {
+    "no": 4,
+    "title": "Let's Play with Sounds, and Numbers",
+    "from": 54,
+    "to": 70
+   },
+   {
+    "no": 5,
+    "title": "Their Days",
+    "from": 71,
+    "to": 88
+   },
+   {
+    "no": 6,
+    "title": "Cleanliness",
+    "from": 89,
+    "to": 102
+   },
+   {
+    "no": 7,
+    "title": "Save Our Water",
+    "from": 103,
+    "to": 114
+   },
+   {
+    "no": 8,
+    "title": "Facts and Fables",
+    "from": 115,
+    "to": 130
+   }
+  ],
+  "same": 0
+ },
+ "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC": {
+  "class": 3,
+  "chapters": []
+ },
+ "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
+  "class": 3,
+  "chapters": []
+ },
+ "1UUENxZqFaumaueCb6ygHadr5Bv1Noi4w": {
+  "class": 3,
+  "chapters": [],
+  "pages": 162
  }
 }
