@@ -5090,7 +5090,10 @@
     "to": 21
    }
   ],
-  "same": 0
+  "same": 0,
+  "tries": {
+   "1": 1
+  }
  },
  "1cBpBK0mYNA-sNqOxwOPtaARld5taGTZ9": {
   "class": 4,
@@ -6866,7 +6869,21 @@
  },
  "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Climate Change and Its Socio-economic Impacts",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -6966,7 +6983,11 @@
     "to": 166
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1X-_EqoLXLB3y4Dn28Qjmq_lJ4ekNV9Cz": {
   "class": 5,
@@ -7010,7 +7031,19 @@
  },
  "1SS08MLyximWuSMTPOph_NflIIMFR2OkV": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 6,
+    "to": 40,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 95
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -7043,11 +7076,29 @@
     "from": 77,
     "to": 85
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1mCvL6jWupWQAWIMzEWAkrVYjP8e50UGj": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 40,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "miss": 8,
+    "again": 0
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -7081,7 +7132,11 @@
     "to": 85
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp": {
   "class": 5,
@@ -7116,7 +7171,19 @@
  },
  "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 95
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -7149,7 +7216,11 @@
     "from": 87,
     "to": 101
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-": {
   "class": 5,
@@ -7191,7 +7262,19 @@
  },
  "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদের পরিচয়",
+    "from": 11,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 93
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -7230,11 +7313,29 @@
     "from": 20,
     "to": 21
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1RypAhZAcSGOz88-2zhAMHVzbueMPbaiC": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের মহাজীবন ও শিক্ষা",
+    "from": 8,
+    "to": 36,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -7267,7 +7368,11 @@
     "from": 90,
     "to": 106
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1qsASAatkPTl0sRfKMhUTBmI71n6HcLhU": {
   "class": 5,
@@ -7309,7 +7414,21 @@
  },
  "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "اللهُ خَالِقٌ",
+    "from": 13,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 230,
   "toc": [
    {
@@ -7324,7 +7443,11 @@
     "from": 19,
     "to": 21
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1JZQ7ZkTHdfG9WdRKtT06E3BQrLOKg42a": {
   "class": 5,
@@ -7481,6 +7604,427 @@
     "title": "বিদ্যুতের হাতে-খড়ি",
     "from": 86,
     "to": 101
+   }
+  ]
+ },
+ "1tflfTwzd2s8maa45Vw7xjpShlQxQ3S0O": {
+  "class": 6,
+  "chapters": [],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সাত ভাই চম্পা",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "আলাউদ্দীনের চেরাগ",
+    "from": 11,
+    "to": 18
+   }
+  ]
+ },
+ "1fW4DrixN5T6D6tyaPH_ukwGtd0nUSsWW": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Going to a New Madrasah",
+    "from": 7,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "Congratulations! Well Done!",
+    "from": 10,
+    "to": 12
+   },
+   {
+    "no": 3,
+    "title": "At a Railway Station",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 4,
+    "title": "Where are You From?",
+    "from": 15,
+    "to": 17
+   }
+  ],
+  "same": 0
+ },
+ "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB": {
+  "class": 6,
+  "chapters": [],
+  "pages": 115,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Going to a New School",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "Congratulations! Well Done!",
+    "from": 9,
+    "to": 11
+   },
+   {
+    "no": 3,
+    "title": "At a Railway Station",
+    "from": 12,
+    "to": 13
+   },
+   {
+    "no": 4,
+    "title": "Where are You From?",
+    "from": 14,
+    "to": 16
+   }
+  ]
+ },
+ "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX": {
+  "class": 6,
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "ধ্বনিতত্ত্ব",
+    "from": 16,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "রূপতত্ত্ব",
+    "from": 41,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "বাক্যতত্ত্ব",
+    "from": 49,
+    "to": 51
+   },
+   {
+    "no": 5,
+    "title": "বাগর্থ",
+    "from": 52,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "বানান",
+    "from": 58,
+    "to": 60
+   },
+   {
+    "no": 7,
+    "title": "বিরামচিহ্ন",
+    "from": 61,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "অভিধান",
+    "from": 65,
+    "to": 68
+   },
+   {
+    "no": 9,
+    "title": "অনুধাবন",
+    "from": 69,
+    "to": 70
+   },
+   {
+    "no": 10,
+    "title": "সারাংশ ও সারমর্ম রচনা",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 11,
+    "title": "ভাবসম্প্রসারণ",
+    "from": 77,
+    "to": 81
+   },
+   {
+    "no": 12,
+    "title": "পত্র রচনা",
+    "from": 82,
+    "to": 86
+   },
+   {
+    "no": 13,
+    "title": "অনুচ্ছেদ রচনা",
+    "from": 87,
+    "to": 88
+   },
+   {
+    "no": 14,
+    "title": "প্রবন্ধ রচনা",
+    "from": 89,
+    "to": 109
+   }
+  ]
+ },
+ "1m6PqA8vqD-mUVVqzqlKdaDSQHsA0bfYb": {
+  "class": 6,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "The Tenses",
+    "from": 31,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "Articles: a, an, the",
+    "from": 45,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "Possessives",
+    "from": 51,
+    "to": 54
+   },
+   {
+    "no": 5,
+    "title": "The -ing form of Verb: Gerund and Participle",
+    "from": 55,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "Sentences",
+    "from": 62,
+    "to": 72
+   },
+   {
+    "no": 7,
+    "title": "Introductory 'There' and 'It'",
+    "from": 73,
+    "to": 76
+   },
+   {
+    "no": 8,
+    "title": "Punctuation and Capitalisation",
+    "from": 77,
+    "to": 87
+   },
+   {
+    "no": 9,
+    "title": "Letters and E-mails",
+    "from": 88,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Writing Paragraphs",
+    "from": 101,
+    "to": 122
+   }
+  ],
+  "same": "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe",
+  "by": 0
+ },
+ "1BgtvHGIKb9IstXkn_OziI0ECQ76s4W-b": {
+  "class": 6,
+  "chapters": [],
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 6,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "অনুপাত ও শতকরা",
+    "from": 43,
+    "to": 63
+   },
+   {
+    "no": 3,
+    "title": "পূর্ণসংখ্যা",
+    "from": 64,
+    "to": 80
+   },
+   {
+    "no": 4,
+    "title": "বীজগণিতীয় রাশি",
+    "from": 81,
+    "to": 99
+   },
+   {
+    "no": 5,
+    "title": "সরল সমীকরণ",
+    "from": 100,
+    "to": 110
+   },
+   {
+    "no": 6,
+    "title": "জ্যামিতির মৌলিক ধারণা",
+    "from": 111,
+    "to": 128
+   },
+   {
+    "no": 7,
+    "title": "ব্যবহারিক জ্যামিতি",
+    "from": 129,
+    "to": 141
+   },
+   {
+    "no": 8,
+    "title": "তথ্য ও উপাত্ত",
+    "from": 142,
+    "to": 154
+   }
+  ],
+  "same": "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm",
+  "by": 0
+ },
+ "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe": {
+  "class": 6,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "The Tenses",
+    "from": 31,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "Articles: a, an, the",
+    "from": 45,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "Possessives",
+    "from": 51,
+    "to": 54
+   },
+   {
+    "no": 5,
+    "title": "The -ing form of Verb: Gerund and Participle",
+    "from": 55,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "Sentences",
+    "from": 62,
+    "to": 72
+   },
+   {
+    "no": 7,
+    "title": "Introductory 'There' and 'It'",
+    "from": 73,
+    "to": 76
+   },
+   {
+    "no": 8,
+    "title": "Punctuation and Capitalisation",
+    "from": 77,
+    "to": 87
+   },
+   {
+    "no": 9,
+    "title": "Letters and E-mails",
+    "from": 88,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Writing Paragraphs",
+    "from": 101,
+    "to": 122
+   }
+  ]
+ },
+ "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm": {
+  "class": 6,
+  "chapters": [],
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 6,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "অনুপাত ও শতকরা",
+    "from": 43,
+    "to": 63
+   },
+   {
+    "no": 3,
+    "title": "পূর্ণসংখ্যা",
+    "from": 64,
+    "to": 80
+   },
+   {
+    "no": 4,
+    "title": "বীজগণিতীয় রাশি",
+    "from": 81,
+    "to": 99
+   },
+   {
+    "no": 5,
+    "title": "সরল সমীকরণ",
+    "from": 100,
+    "to": 110
+   },
+   {
+    "no": 6,
+    "title": "জ্যামিতির মৌলিক ধারণা",
+    "from": 111,
+    "to": 128
+   },
+   {
+    "no": 7,
+    "title": "ব্যবহারিক জ্যামিতি",
+    "from": 129,
+    "to": 141
+   },
+   {
+    "no": 8,
+    "title": "তথ্য ও উপাত্ত",
+    "from": 142,
+    "to": 161
    }
   ]
  }
