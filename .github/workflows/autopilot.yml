@@ -11,7 +11,7 @@ on:
       stream: { description: "Only bn, en, madrasa or vocational (empty = all)", default: "" }
       books: { description: "Only these book ids, separated by commas", default: "" }
       extra: { description: "Write another chapter even if today's is done", type: boolean, default: false }
-      only: { description: "What to do", type: choice, options: [everything, lessons, tests, books, videos, voices], default: everything }
+      only: { description: "What to do", type: choice, options: [everything, lessons, tests, books, videos, voices, reset], default: everything }
 permissions: { contents: write, issues: write, actions: write }
 env: { GH_TOKEN: "${{ github.token }}", LIVE: "1", ONLY: "${{ inputs.only || 'everything' }}" }
 jobs:
@@ -28,6 +28,7 @@ jobs:
         run: sh tools/clean-runs.sh
   find:
     name: Find new books
+    if: inputs.only != 'reset'
     concurrency: { group: find }
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -57,7 +58,7 @@ jobs:
     name: Copy books
     concurrency: { group: copy }
     needs: find
-    if: always()
+    if: always() && inputs.only != 'reset'
     runs-on: ubuntu-latest
     timeout-minutes: 95
     steps:
@@ -84,7 +85,7 @@ jobs:
   lessons:   # starts at once with the books already known, without waiting for the search or the copies
     name: Write lessons
     needs: tidy
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && inputs.only != 'reset' }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:
       group: "lessons-${{ (inputs.only || 'everything') != 'tests' && inputs.only != 'books' && inputs.only != 'videos' && inputs.only != 'voices' && 'one' || github.run_id }}"
@@ -105,7 +106,7 @@ jobs:
         run: node tools/build-catalog.mjs --offline
       - name: Bring back what was read before   # so no chapter is ever downloaded and read twice
         uses: actions/cache/restore@v4
-        with: { path: ~/porua-notes, key: "notes-${{ github.run_id }}-${{ github.run_attempt }}", restore-keys: notes- }
+        with: { path: ~/porua-notes, key: "notes2-${{ github.run_id }}-${{ github.run_attempt }}", restore-keys: notes2- }
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'lessons'
         name: Write lessons
@@ -116,7 +117,7 @@ jobs:
         if: always()
         continue-on-error: true
         uses: actions/cache/save@v4
-        with: { path: ~/porua-notes, key: "notes-${{ github.run_id }}-${{ github.run_attempt }}" }
+        with: { path: ~/porua-notes, key: "notes2-${{ github.run_id }}-${{ github.run_attempt }}" }
       - name: Save lessons
         if: always()   # also when another run takes over
         run: sh tools/save.sh "Add lessons" data/packs data/status.json && gh workflow run deploy.yml
@@ -126,7 +127,7 @@ jobs:
   tests:   # after the lessons, because both use Gemma and its free limit is small
     name: Write tests
     needs: lessons
-    if: ${{ !cancelled() && needs.lessons.result != 'cancelled' }}
+    if: ${{ !cancelled() && needs.lessons.result != 'cancelled' && inputs.only != 'reset' }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:
       group: "tests-${{ (inputs.only || 'everything') != 'lessons' && inputs.only != 'books' && inputs.only != 'videos' && inputs.only != 'voices' && 'one' || github.run_id }}"
@@ -158,7 +159,7 @@ jobs:
   videos:   # works next to the lesson writer: each finished lesson gets its natural voice, then its film, then goes to your YouTube channel. Uses only Google's speech model, which has a free share of its own, so it can work next to everything else.
     name: Make videos
     needs: tidy
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && inputs.only != 'reset' }}
     concurrency: { group: "videos-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'lessons' || inputs.only == 'videos' || inputs.only == 'voices') && 'one' || github.run_id }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 345
@@ -185,6 +186,21 @@ jobs:
       - if: steps.go.outcome == 'failure'
         name: Tell the owner videos stopped
         run: sh tools/alert.sh "videos"
+  reset:   # "Start from the beginning" in the admin panel. The run of the lesson writer that was open has been ended by "tidy".
+    name: Start from the beginning
+    needs: tidy
+    if: ${{ !cancelled() && inputs.only == 'reset' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Take away all lessons, questions and recordings
+        run: sh tools/reset.sh
+      - name: Begin again
+        run: gh workflow run deploy.yml; gh workflow run autopilot.yml -f only=lessons
   after:
     name: Carry on with the other books
     needs: [lessons, tests]

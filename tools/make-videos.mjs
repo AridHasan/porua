@@ -76,7 +76,7 @@ export async function robot(make = studio) {
         if (reel === 0 && V.locked !== false) { await new Promise(r => setTimeout(r, +(env.YT_LOOK || 60000))); const now = (await tube.look([u.id]))[u.id]; v[0].p = now; if (now === 'private') { V.locked = true; V.test = { id: u.id, k, at: new Date().toISOString() }; V.made[k].v = [...v]; delete V.made[k].part; stop('locked', 'The video arrived on your channel, but Google keeps it private until it has checked your project.'); return; } V.locked = false; delete V.test; }
         try { const L = V.lists[b.id] ||= await tube.playlist(`${classOf(b, false)}: ${b.title}`, site, 'bn'); keep(); await tube.addTo(L, u.id); } catch (e) { say(`  the playlist did not work: ${e.message}`); }
       }
-      if (!v.length) { if (!old) delete V.made[k]; continue; } V.made[k] = { s, d: today, at: new Date().toISOString(), v }; V.waiting--; keep(); live.done({ b: b.id, t: b.title, c: b.cls, ch: c.title, no: c.no, tube: v[0].id }, 'film'); push(); for (const x of old?.v || []) await tube.retire(x.id, kids).catch(e => say(`  the older film ${x.id} is still public: ${e.message}`));
+      if (!v.length) { if (!old) delete V.made[k]; continue; } V.made[k] = { s, d: today, at: new Date().toISOString(), v }; V.waiting--; keep(); live.done({ b: b.id, t: b.title, c: b.cls, ch: c.title, no: c.no, tube: v[0].id }, 'film'); push(); for (const x of [...(old?.v || []), ...(V.past?.[k] || []).map(id => ({ id }))]) await tube.retire(x.id, kids).catch(e => say(`  the older film ${x.id} is still public: ${e.message}`)); if (V.past?.[k]) { delete V.past[k]; keep(); }
     }
     return full ? stop('limit', `Today's ${most} videos are done.`) : stop('ok');
   }
