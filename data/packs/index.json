@@ -443,7 +443,19 @@
  },
  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "এসো রং করি ও আঁকি",
+    "from": 11,
+    "to": 11,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -777,7 +789,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "18jBhx_tCsjE2x2MFOmoJU-xwXGm88bCq": {
   "class": 1,
@@ -989,7 +1005,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -997,7 +1014,19 @@
  },
  "1hhab35eA0XHy8VqW6PYnJvgETgvZlAAE": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঈমান",
+    "from": 1,
+    "to": 4,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 34,
   "toc": [
    {
@@ -1027,11 +1056,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমার পরিচয়",
+    "from": 1,
+    "to": 5,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -1211,6 +1254,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1_7ZrKovn4gnFnnxt84e6XyzzyDbvOFQY": {
@@ -6314,8 +6361,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5": {
   "class": 1,
@@ -6504,7 +6554,17 @@
  },
  "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঈমান",
+    "from": 1,
+    "to": 5,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 42,
   "toc": [
    {
@@ -6552,6 +6612,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0": {
