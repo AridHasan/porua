@@ -1,0 +1,484 @@
+{
+ "book": "1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4",
+ "no": 2,
+ "title": "Have a Great Day",
+ "lang": "en",
+ "from": 4,
+ "to": 5,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T10:15:11.123Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Did you know your English textbook was specially made to help you learn, grow, and become a great citizen of our country?",
+ "goal": "By the end of this lesson, you will understand why we use the 'English for Today' book and how it helps you learn English skills.",
+ "summary": [
+  {
+   "h": "Why We Learn",
+   "t": "Primary education is very important for our country. It helps you grow strong in body and mind. It also helps you learn good values.",
+   "p": 4
+  },
+  {
+   "h": "About Your Book",
+   "t": "The 'English for Today' book for Class 4 follows the National Curriculum 2021. It was made by the NCTB to help you communicate well. It teaches you four basic language skills.",
+   "p": 4
+  },
+  {
+   "h": "Learning Goals",
+   "t": "Your book helps you think clearly and solve problems. It mixes our local culture with ideas from all over the world. It also teaches you to be creative and patriotic.",
+   "p": 4
+  },
+  {
+   "h": "National Education Policy",
+   "t": "The National Education Policy of 2010 focuses on including everyone. It has a broad scope for all students.",
+   "p": 4
+  },
+  {
+   "h": "NCTB Curriculum",
+   "t": "The NCTB uses an integrated curriculum. It blends international teaching methods with Bangladeshi values. It also cares about mental health.",
+   "p": 4
+  },
+  {
+   "h": "New Curriculum 2021",
+   "t": "The National Curriculum 2021 was updated in 2025. This includes new books for Classes One to Three and Class Four.",
+   "p": 4
+  },
+  {
+   "h": "Book Development",
+   "t": "Many specialists helped make this textbook. They worked together during the development process.",
+   "p": 4
+  },
+  {
+   "h": "Preface Details",
+   "t": "The preface is dated September 2025. It is signed by Professor Robiul Kabir Chowdhury, the Chairman of the NCTB.",
+   "p": 4
+  },
+  {
+   "h": "How Teachers Help",
+   "t": "Teachers use special plans to teach you. They follow the curriculum to make sure you learn everything you need. They check your progress to help you do your best.",
+   "p": 5
+  },
+  {
+   "h": "Class 4 Textbook",
+   "t": "This English for Today book for Class 4 is based on the National Curriculum 2021. It was revised in 2025.",
+   "p": 5
+  },
+  {
+   "h": "Instructions and Planning",
+   "t": "The instructions include annual lesson plans. They also consider term breaks and summative assessments.",
+   "p": 5
+  },
+  {
+   "h": "Four Pillars",
+   "t": "The textbook activities are organized into four main pillars. These pillars guide the learning.",
+   "p": 5
+  }
+ ],
+ "words": [
+  {
+   "w": "Curriculum",
+   "m": "The plan of what you learn in school."
+  },
+  {
+   "w": "NCTB",
+   "m": "The group that makes your textbooks."
+  },
+  {
+   "w": "Values",
+   "m": "Good qualities like being honest and kind."
+  },
+  {
+   "w": "Patriotic",
+   "m": "Loving and being proud of your country."
+  },
+  {
+   "w": "Skills",
+   "m": "Things you learn to do well, like reading or writing."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who makes your textbooks?",
+   "a": "The National Curriculum and Textbook Board (NCTB)."
+  },
+  {
+   "q": "What does primary education develop?",
+   "a": "Human values and physical and mental growth."
+  },
+  {
+   "q": "How many basic language skills does the book focus on?",
+   "a": "Four basic language skills."
+  },
+  {
+   "q": "What is the goal of the 'English for Today' book?",
+   "a": "To help you communicate effectively."
+  },
+  {
+   "q": "What year was the curriculum revised?",
+   "a": "It was revised in 2025."
+  },
+  {
+   "q": "Who signed the preface of your book?",
+   "a": "Professor Robiul Kabir Chowdhury."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the main goal of primary education?",
+   "o": [
+    "To play games all day",
+    "To develop human values and growth",
+    "To make money",
+    "To read only one book"
+   ],
+   "a": 1,
+   "why": "The notes state that primary education aims to develop human values and growth.",
+   "p": 4,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What does the 'English for Today' book help you do?",
+   "o": [
+    "Learn to cook",
+    "Communicate effectively",
+    "Build houses",
+    "Drive cars"
+   ],
+   "a": 1,
+   "why": "The book is designed to facilitate effective communication.",
+   "p": 4,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Why is the curriculum important?",
+   "o": [
+    "It tells teachers what to teach",
+    "It is just a piece of paper",
+    "It is only for teachers",
+    "It makes school shorter"
+   ],
+   "a": 0,
+   "why": "The curriculum provides the guidelines for subject matter and learning activities.",
+   "p": 5,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What values does your book encourage?",
+   "o": [
+    "Being selfish",
+    "Being lazy",
+    "Patriotism and moral values",
+    "Being rude"
+   ],
+   "a": 2,
+   "why": "The textbook is designed to support patriotism and moral values.",
+   "p": 4,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "How do teachers know if you are learning well?",
+   "o": [
+    "By guessing",
+    "By monitoring your progress",
+    "By ignoring you",
+    "By giving no homework"
+   ],
+   "a": 1,
+   "why": "Teachers ensure learning by monitoring student's following of the curriculum.",
+   "p": 5,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What does the NCTB stand for?",
+   "o": [
+    "National Curriculum and Textbook Board",
+    "New Class Teaching Book",
+    "National Children Teaching Body",
+    "Nice Country Textbook Board"
+   ],
+   "a": 0,
+   "why": "The notes identify NCTB as the National Curriculum and Textbook Board.",
+   "p": 4,
+   "lv": 1,
+   "s": 1
+  }
+ ],
+ "fill": [
+  {
+   "t": "Primary education is vital for ___ life.",
+   "o": [
+    "national",
+    "personal",
+    "school"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The book helps you learn four basic language ___.",
+   "o": [
+    "skills",
+    "games",
+    "subjects"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "The book helps you develop ___ values.",
+   "o": [
+    "moral",
+    "bad",
+    "simple"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Teachers use ___ plans to help you learn.",
+   "o": [
+    "lesson",
+    "travel",
+    "dinner"
+   ],
+   "a": 0,
+   "s": 8
+  }
+ ],
+ "match": [
+  [
+   "NCTB",
+   "Makes textbooks"
+  ],
+  [
+   "Primary Education",
+   "Vital for national life"
+  ],
+  [
+   "English for Today",
+   "Class 4 textbook"
+  ],
+  [
+   "Teacher",
+   "Monitors your learning"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Good Values",
+   "School Subjects"
+  ],
+  "items": [
+   [
+    "Honesty",
+    0
+   ],
+   [
+    "English",
+    1
+   ],
+   [
+    "Patriotism",
+    0
+   ],
+   [
+    "Mathematics",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in Textbook Development",
+  "items": [
+   "National Education Policy",
+   "Curriculum Revision",
+   "Textbook Development",
+   "Classroom Use"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer these questions about your book.",
+   "parts": [
+    {
+     "q": "Why is primary education important?",
+     "m": 2,
+     "a": "It is important for national life and helps children grow physically and mentally."
+    },
+    {
+     "q": "What are two things your book teaches you?",
+     "m": 2,
+     "a": "It teaches language skills and moral values."
+    },
+    {
+     "q": "Who helps you learn in school?",
+     "m": 1,
+     "a": "My teacher helps me learn by following the curriculum."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you show you are a patriotic student at your school?",
+  "What is one new skill you want to learn in your English class this year?"
+ ],
+ "scenes": [
+  {
+   "title": "My Classroom",
+   "at": 1,
+   "parts": [
+    {
+     "n": "Teacher's Podium",
+     "d": "Where the teacher stands to guide the class.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      -1
+     ],
+     "z": [
+      0.5,
+      1,
+      0.5
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Student Desk",
+     "d": "A place for students to write and read.",
+     "s": "box",
+     "p": [
+      0.5,
+      0,
+      0.5
+     ],
+     "z": [
+      0.6,
+      0.7,
+      0.4
+     ],
+     "c": "#D2B48C"
+    },
+    {
+     "n": "English Book",
+     "d": "The 'English for Today' book used for learning.",
+     "s": "box",
+     "p": [
+      0.5,
+      0.7,
+      0.5
+     ],
+     "z": [
+      0.3,
+      0.05,
+      0.2
+     ],
+     "c": "#FFFFFF"
+    },
+    {
+     "n": "Chair",
+     "d": "A seat for the student.",
+     "s": "box",
+     "p": [
+      0.5,
+      0,
+      0.8
+     ],
+     "z": [
+      0.3,
+      0.4,
+      0.3
+     ],
+     "c": "#A52A2A"
+    },
+    {
+     "n": "Floor",
+     "d": "The base of the classroom.",
+     "s": "box",
+     "p": [
+      0,
+      -0.5,
+      0
+     ],
+     "z": [
+      4,
+      0.1,
+      4
+     ],
+     "c": "#CCCCCC"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "Starting School",
+   "text": "You are starting Class 4. Why is it important to go to school every day?",
+   "options": [
+    {
+     "t": "To play with friends only",
+     "ok": false,
+     "say": "Playing is fun, but school is also for learning and growing!"
+    },
+    {
+     "t": "To grow strong in body and mind",
+     "ok": true,
+     "say": "Correct! Education helps you develop your mind and learn good values."
+    },
+    {
+     "t": "To just get a book",
+     "ok": false,
+     "say": "The book is a tool, but the real goal is learning to communicate and think."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 2,
+   "title": "Tap everything that helps you learn",
+   "text": "Which of these are part of your learning goals in Class 4?",
+   "options": [
+    {
+     "t": "Thinking clearly",
+     "ok": true,
+     "say": "Yes, thinking clearly helps you solve problems."
+    },
+    {
+     "t": "Solving problems",
+     "ok": true,
+     "say": "Yes, this is a key goal of the curriculum."
+    },
+    {
+     "t": "Being creative",
+     "ok": true,
+     "say": "Yes, creativity helps you express yourself."
+    },
+    {
+     "t": "Sleeping in class",
+     "ok": false,
+     "say": "No, you need to be awake to learn!"
+    },
+    {
+     "t": "Being patriotic",
+     "ok": true,
+     "say": "Yes, loving your country is part of your education."
+    },
+    {
+     "t": "Ignoring the teacher",
+     "ok": false,
+     "say": "No, teachers help you reach your goals."
+    }
+   ]
+  }
+ ],
+ "spots": []
+}

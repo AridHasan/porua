@@ -1,0 +1,92 @@
+{
+ "2": {
+  "at": "2026-12-31T10:15:11.124Z",
+  "title": "Have a Great Day",
+  "from": 4,
+  "to": 5,
+  "pages": 2,
+  "read": 2,
+  "again": [
+   5
+  ],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 4,
+    "to": 5,
+    "steps": 12,
+    "q": 6,
+    "asked": 6,
+    "d3": 1
+   }
+  ],
+  "steps": 12,
+  "q": 6,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 8,
+  "found": [
+   {
+    "p": 4,
+    "t": "The National Education Policy of 2010 emphasizes inclusivity and broad scope."
+   },
+   {
+    "p": 4,
+    "t": "The National Curriculum and Textbook Board (NCTB) uses an integrated curriculum that blends international pedagogy with traditional Bangladeshi values, focusing on mental health and stakeholder needs."
+   },
+   {
+    "p": 4,
+    "t": "The National Curriculum 2021 (Primary Level) was revised in 2025, including new textbooks for Classes One to Three and Class Four."
+   },
+   {
+    "p": 4,
+    "t": "The textbook was developed under the supervision of the textbook development process involving various specialists."
+   },
+   {
+    "p": 4,
+    "t": "The preface is dated September 2025 and signed by Professor Robiul Kabir Chowdhury, Chairman of the NCTB."
+   },
+   {
+    "p": 5,
+    "t": "The English for Today textbook for Class 4 has been developed based on the National Curriculum 2021 (revised 2025)."
+   },
+   {
+    "p": 5,
+    "t": "Annual lesson plans, term breaks, and summative assessment are considered in the instructions."
+   },
+   {
+    "p": 5,
+    "t": "The textbook's activities are organized into four main pillars."
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 124,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "write": [
+    1,
+    4,
+    9
+   ],
+   "check": [
+    2,
+    8,
+    23
+   ],
+   "3d": [
+    1,
+    55,
+    0
+   ],
+   "add": [
+    1,
+    22,
+    4
+   ]
+  }
+ }
+}

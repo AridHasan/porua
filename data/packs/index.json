@@ -3666,7 +3666,17 @@
  },
  "1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Have a Great Day",
+    "from": 4,
+    "to": 5,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -3687,7 +3697,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1jAYbdXXv3Ssj83C3aRvfMDjs16WfERKv": {
   "class": 4,
