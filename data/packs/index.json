@@ -5074,7 +5074,21 @@
  },
  "1vy3VXo5sKbdgsnsXBcJKIm3vOi0XpR5w": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Religious Harmony",
+    "from": 14,
+    "to": 21,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -5096,7 +5110,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1cBpBK0mYNA-sNqOxwOPtaARld5taGTZ9": {
   "class": 4,
@@ -8643,7 +8661,21 @@
  },
  "1e41toBjC48CRIeuN3CJ2B0e4lQzmzthM": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -8677,7 +8709,11 @@
     "to": 74
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI": {
   "class": 6,
@@ -9062,7 +9098,19 @@
  },
  "1LpdPp-hzhOOgYTuvOqM7qe4I9vHLMm1E": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy Life",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 77,
   "toc": [
    {
@@ -9071,7 +9119,11 @@
     "from": 6,
     "to": 21
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1K74HUUVPok1vpoUAFvtB9v70SsS4ULMn": {
   "class": 6,
@@ -9095,7 +9147,21 @@
  },
  "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Pleasure at Work",
+    "from": 6,
+    "to": 28,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 22,
+    "again": 0
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -9116,7 +9182,11 @@
     "from": 44,
     "to": 69
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1qOIvmKcAUEeK_hfqwMTLaJJJopbsjoHx": {
   "class": 6,
@@ -9401,5 +9471,10 @@
     "to": 142
    }
   ]
+ },
+ "1EZHcarOGPxX8zotAh-zuNhXa9HH8XrYk": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114
  }
 }
