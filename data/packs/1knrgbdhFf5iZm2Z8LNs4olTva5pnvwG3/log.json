@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2026-12-31T17:13:35.547Z",
+  "at": "2026-12-31T18:27:57.013Z",
   "title": "Greetings, Farewells, Introductions and Numbers",
   "from": 7,
   "to": 26,
@@ -13,8 +13,8 @@
    {
     "from": 7,
     "to": 16,
-    "steps": 12,
-    "q": 9,
+    "steps": 21,
+    "q": 10,
     "asked": 10,
     "d3": 1
    },
@@ -27,70 +27,82 @@
     "d3": 0
    }
   ],
-  "steps": 28,
-  "q": 19,
+  "steps": 37,
+  "q": 20,
   "d3": 1,
   "pagesAdded": [
    19
   ],
   "facts": 0,
-  "added": 29,
+  "added": 24,
   "found": [
    {
     "p": 7,
-    "t": "Unit 1 is about Greetings, Farewells, Introductions and Numbers."
+    "t": "Fatiha and Sanjoy meet by a tree near a school building with a Bangladeshi flag."
    },
    {
     "p": 7,
-    "t": "Lesson 1 is titled Hello."
-   },
-   {
-    "p": 7,
-    "t": "Fatiha asks how Sanjoy is, and Sanjoy says I'm good, thanks."
+    "t": "Fatiha asks how Sanjoy is, and Sanjoy says I'm good, thanks. Fatiha says I'm also good."
    },
    {
     "p": 8,
-    "t": "In Lesson 1 Activity B, Faria and Rahat greet each other."
+    "t": "In Lesson 1 Activity B, Faria and Rahat greet each other. Rahat says Hello, Rahat. How are you? and Faria replies Hi, Faria. I'm fine. Thank you."
+   },
+   {
+    "p": 8,
+    "t": "Activity C is a pairwork to act out the dialogue."
+   },
+   {
+    "p": 8,
+    "t": "Under Let's practise, activity 1 asks to write the correct word in the box for dialogue completions between Rana and Sima, and Sarah and Manik."
    },
    {
     "p": 9,
-    "t": "Lesson 2 is titled Talking about myself."
+    "t": "Activity A is a chain drill in a classroom where students clap and speak."
+   },
+   {
+    "p": 9,
+    "t": "Student 2 follows with (Name) is my name and blanks for game, colour and flower, and the drill continues."
    },
    {
     "p": 10,
-    "t": "Sakiba holds a football."
+    "t": "In Lesson 2 Activity B, Sakiba and Zahid talk near a tree by the school."
+   },
+   {
+    "p": 10,
+    "t": "Zahid has a cricket bat and ball, and Sakiba holds a football."
    },
    {
     "p": 11,
-    "t": "Activity 1 asks to tick the correct meaning for favourite and game."
+    "t": "Under Let's practise for Lesson 2, activity 1 asks to tick the correct meaning for game (sport vs reading book)."
    },
    {
     "p": 12,
-    "t": "Lesson 3 is titled Greetings."
+    "t": "Activity A shows a teacher greeting students in the morning, saying Good morning, students, and students reply Good morning, teacher."
    },
    {
     "p": 14,
-    "t": "Lesson 4 is titled Goodbye 1."
+    "t": "In Activity A, a teacher says Goodbye, students. It's time to go, and students say Goodbye, teacher."
+   },
+   {
+    "p": 14,
+    "t": "In Activity B, a teacher says Goodbye, Ripa, and Ripa says Goodbye, teacher."
    },
    {
     "p": 15,
-    "t": "Lesson 4 Activity C shows Rahat and Namira meet near a village shop."
+    "t": "Rahat asks how Namira is, and Namira says she is going to buy some medicines."
+   },
+   {
+    "p": 15,
+    "t": "Activity D asks to act out the dialogue."
    },
    {
     "p": 16,
-    "t": "Lesson 5 is titled Goodbye 2."
+    "t": "In Activity A, two boys say Good night, see you in the morning under a moon."
    },
    {
-    "p": 17,
-    "t": "Activity 1 asks to write the correct word in conversations between Roton, Salma, and Tanim, completing phrases like Good evening and Nice to meet you."
-   },
-   {
-    "p": 17,
-    "t": "Activity 2 asks to write correct words in a conversation between Asif and Rina, completing phrases like Hello Rina, how are you?, where are you going?, and goodbye."
-   },
-   {
-    "p": 18,
-    "t": "Lesson 6 covers numbers 1-30."
+    "p": 16,
+    "t": "In Activity B, a song about going home and saying goodbye is presented with children playing on a swing under a tree."
    },
    {
     "p": 18,
@@ -101,36 +113,16 @@
     "t": "Part B shows ten star-numbered boxes from 1 to 10 where students read and write numbers in words."
    },
    {
-    "p": 20,
-    "t": "Activity 1 matches cardinal numbers in column A (1 to 9) with numbers in words in column B (four, one, eight, five, seven, two, six, nine, three)."
+    "p": 21,
+    "t": "Part B has questions about Jerin."
    },
    {
-    "p": 20,
-    "t": "Activity 2 asks to write missing number words in blanks."
+    "p": 21,
+    "t": "Part C is a table to complete with Jerin's information: Name, Age, Class, School's name."
    },
    {
-    "p": 20,
-    "t": "Activity 3 asks to write previous numbers in boxes."
-   },
-   {
-    "p": 20,
-    "t": "Activity 4 asks to write next numbers in boxes."
-   },
-   {
-    "p": 22,
-    "t": "Activity 1 asks to fill blanks using words from the box: school, class, family, lives."
-   },
-   {
-    "p": 22,
-    "t": "Activity 2 asks to complete a table with the student's own information: Name, Age, Class, School's name."
-   },
-   {
-    "p": 24,
-    "t": "Activity 1 asks to write correct words in blanks for a conversation where Laila introduces Mamun to Sagor."
-   },
-   {
-    "p": 25,
-    "t": "Part A shows numbers 11 to 20 in coloured circles with words: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty."
+    "p": 23,
+    "t": "Part B asks to introduce a friend."
    },
    {
     "p": 25,
@@ -139,52 +131,35 @@
    {
     "p": 25,
     "t": "Part C describes a classroom game with number cards."
-   },
-   {
-    "p": 26,
-    "t": "Activity 1 matches numbers (11, 12, 15, 18, 20) with numbers in words (eighteen, fifteen, twelve, twenty, eleven)."
-   },
-   {
-    "p": 26,
-    "t": "Activity 2 asks to write numbers in words for 12, 13, 14, 15, 18, 20."
-   },
-   {
-    "p": 26,
-    "t": "Activity 3 asks to write missing number words in blanks."
    }
   ],
   "left": [],
-  "readIn": 436,
-  "writtenIn": 302,
+  "readIn": 0,
+  "writtenIn": 189,
   "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemma-4-26b-a4b-it, gemma-4-31b-it",
+  "checkedBy": "gemma-4-31b-it, gemma-4-26b-a4b-it",
   "clock": {
-   "read": [
-    2,
-    59,
-    711
-   ],
    "3d": [
     2,
-    49,
-    251
+    10,
+    63
    ],
    "add": [
     3,
-    26,
-    44
+    13,
+    6
    ],
    "check": [
     4,
-    100,
-    36
+    96,
+    132
    ]
   },
-  "score": 99,
+  "score": 98,
   "before": 89,
-  "better": "gemini-3.1-flash-lite, gemini-3.8-flash",
-  "pics": 26,
-  "ex": 28,
+  "better": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "pics": 33,
+  "ex": 37,
   "v": 2
  }
 }

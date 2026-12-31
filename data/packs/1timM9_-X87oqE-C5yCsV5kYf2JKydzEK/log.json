@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2026-12-31T17:01:22.040Z",
+  "at": "2026-12-31T18:26:27.253Z",
   "title": "Greetings, Introductions, and Farewells",
   "from": 7,
   "to": 11,
@@ -13,30 +13,34 @@
    {
     "from": 7,
     "to": 11,
-    "steps": 19,
+    "steps": 12,
     "q": 16,
     "asked": 16,
-    "d3": 1
+    "d3": 0
    }
   ],
-  "steps": 19,
+  "steps": 12,
   "q": 16,
-  "d3": 1,
+  "d3": 0,
   "pagesAdded": [],
   "facts": 0,
-  "added": 13,
+  "added": 17,
   "found": [
    {
     "p": 7,
-    "t": "This page introduces Unit 1, titled Greetings, Introductions and Farewells."
+    "t": "Fatiha greets Ashim and asks for his name."
    },
    {
     "p": 7,
-    "t": "Ashim notes that Ukilpara is quite far away."
+    "t": "Ashim responds by saying good morning and stating his name is Ashim."
    },
    {
-    "p": 8,
-    "t": "Section C asks students to listen and repeat a dialogue template, then use their own information to fill in the blanks."
+    "p": 7,
+    "t": "Ashim replies that he lives near the Town Hall."
+   },
+   {
+    "p": 7,
+    "t": "Fatiha mentions she lives in Ukilpara."
    },
    {
     "p": 8,
@@ -56,7 +60,23 @@
    },
    {
     "p": 9,
-    "t": "Section B asks students to complete a dialogue using their own names and ages in the blanks."
+    "t": "Fathia asks Ashim his age, and Ashim says he is eight."
+   },
+   {
+    "p": 9,
+    "t": "Fathia asks how old she is, and Ashim replies that she is seven."
+   },
+   {
+    "p": 10,
+    "t": "Section A is a listening and repeating exercise featuring a dialogue between Ahona and Hridi."
+   },
+   {
+    "p": 10,
+    "t": "Ahona greets Hridi and asks how she is."
+   },
+   {
+    "p": 10,
+    "t": "Hridi says she is good and asks back."
    },
    {
     "p": 10,
@@ -64,53 +84,70 @@
    },
    {
     "p": 10,
-    "t": "Hridi says Really!."
+    "t": "Hridi says 'See you again. Bye.'."
    },
    {
     "p": 10,
-    "t": "Ahona says she thinks she has to go now."
-   },
-   {
-    "p": 10,
-    "t": "Ahona says goodbye, and Ahona says goodbye back."
+    "t": "Section B asks students to complete and act out a dialogue in pairs using their real names."
    },
    {
     "p": 11,
-    "t": "It includes: saying bye bye to a butterfly, take care to a polar bear, after a while to a crocodile, got to go to a buffalo, see you later to an alligator, see you soon to a penguin, take a bow to a b"
+    "t": "The rhyme includes: saying bye bye to a butterfly, take care to a polar bear, after a while to a crocodile, got to go to a buffalo, see you later to an alligator, see you soon to a penguin, take a bow"
    }
   ],
-  "left": [],
+  "left": [
+   {
+    "p": 8,
+    "t": "Section D provides a task for students to work in pairs to complete a conversation."
+   },
+   {
+    "p": 10,
+    "t": "Section A is a listening and repeating exercise featuring a dialogue between Ahona and Hridi."
+   },
+   {
+    "p": 10,
+    "t": "Ahona greets Hridi and asks how she is."
+   },
+   {
+    "p": 10,
+    "t": "Hridi says she is good and asks back."
+   },
+   {
+    "p": 10,
+    "t": "Section B asks students to complete and act out a dialogue in pairs using their real names."
+   }
+  ],
   "readIn": 0,
-  "writtenIn": 160,
+  "writtenIn": 104,
   "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemini-3.1-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
   "clock": {
    "write": [
     1,
-    22,
-    18
+    11,
+    10
    ],
    "3d": [
     1,
-    9,
-    0
+    7,
+    5
    ],
    "check": [
     2,
-    4,
-    78
+    18,
+    51
    ],
    "add": [
     1,
-    13,
-    17
+    3,
+    0
    ]
   },
-  "score": 69,
-  "before": 58,
+  "score": 97,
+  "before": 53,
   "better": "gemini-3.5-flash-lite",
-  "pics": 5,
-  "ex": 19,
+  "pics": 9,
+  "ex": 12,
   "v": 2
  }
 }

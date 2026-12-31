@@ -6,9 +6,9 @@
  "from": 7,
  "to": 26,
  "by": "gemini-3.5-flash-lite",
- "checkedBy": "gemma-4-26b-a4b-it, gemma-4-31b-it",
- "made": "2026-12-31",
- "at": "2026-12-31T17:13:35.546Z",
+ "checkedBy": "gemma-4-31b-it, gemma-4-26b-a4b-it",
+ "made": "2027-01-01",
+ "at": "2026-12-31T18:27:57.012Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -44,35 +44,83 @@
    "p": 7
   },
   {
-   "h": "We use greetings to start a conversation",
-   "t": "Imagine meeting a friend on your way to school. You say hello to show you are happy to see them. Fatiha asks Sanjoy how he is, and he says he is good. This is how we start talking nicely.",
-   "ex": "When you see your teacher in the morning, say Hello to show respect.",
-   "slip": "Some think you only greet people you know well. You should greet everyone you meet.",
-   "key": "A friendly hello starts a good talk.",
+   "h": "Fatiha and Sanjoy meet by the school",
+   "t": "Stand near your school gate and see your friend walking by. Fatiha and Sanjoy meet by a big tree near the school. They look at the red and green flag of Bangladesh flying high. When friends see each other outside class, they stop and talk.",
+   "ex": "You see your friend Mina by the mango tree at your school. You stop to smile and say hello.",
+   "key": "Friends meet near the school tree.",
    "show": {
-    "k": "flow",
-    "title": "Starting a talk",
+    "k": "compare",
+    "title": "Fatiha and Sanjoy | Their School",
     "a": [
-     "See a friend",
-     "Say Hello",
-     "Ask how they are",
-     "Answer with thanks"
+     "Person 1",
+     "Person 2",
+     "Place"
     ],
     "b": [
-     "You meet someone",
-     "You start the talk",
-     "You show care",
-     "You show politeness"
+     "Fatiha",
+     "Sanjoy",
+     "Near the school tree"
+    ],
+    "c": [
+     "Waving hello",
+     "Holding a bag",
+     "Bangladesh flag"
     ]
    },
    "p": 7
   },
   {
-   "h": "We introduce ourselves to share who we are",
-   "t": "Think of a time you met a new friend at the park. You say your name so they know who you are. Faria and Rahat do this when they meet. It helps people become friends.",
-   "ex": "If a new student joins your class, say your name clearly to them.",
-   "slip": "Some feel shy to say their name. Everyone likes to know who they are talking to.",
-   "key": "Say your name to make a new friend.",
+   "h": "Asking how your friend is doing",
+   "t": "Listen to how Fatiha asks Sanjoy about his day. Sanjoy smiles and says he is good and thanks her. Fatiha says she is also good today. Sharing how we feel makes us feel happy together.",
+   "ex": "Your friend Rahim asks how you are on your way to class. You tell him you are fine.",
+   "slip": "Some think you do not need to reply. Always answer and say thank you.",
+   "key": "Ask how they are, then share back.",
+   "show": {
+    "k": "flow",
+    "title": "How Fatiha and Sanjoy talk",
+    "a": [
+     "Fatiha asks",
+     "Sanjoy answers",
+     "Fatiha replies"
+    ],
+    "b": [
+     "How are you?",
+     "I am good, thanks.",
+     "I am also good."
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Faria and Rahat greet each other",
+   "t": "Look at two children talking in the school yard. Rahat says hello and asks how Faria is doing. Faria says hi and tells him she is fine. She also says thank you for asking.",
+   "ex": "You say hello to your classmate Lima and ask how she is this morning.",
+   "key": "Greet with a name and say thank you.",
+   "show": {
+    "k": "parts",
+    "title": "Greeting dialogue pieces",
+    "a": [
+     "Hello, Rahat",
+     "How are you?",
+     "Hi, Faria",
+     "I'm fine",
+     "Thank you"
+    ],
+    "b": [
+     "Friendly start",
+     "Asking health",
+     "Friendly reply",
+     "Telling state",
+     "Showing thanks"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Completing dialogue words in a box",
+   "t": "Look at empty boxes in your workbook sentences. Rana and Sima are talking, and a word is missing. You pick the right word from your head to fill the gap. Writing the correct word helps you read better.",
+   "ex": "Sarah asks Manik how he is, and you write the word fine in the empty box.",
+   "key": "Put the right word in the box.",
    "p": 8
   },
   {
@@ -95,6 +143,52 @@
      "Football is my game",
      "Red is my colour",
      "Rose is my flower"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Clapping and speaking in a chain drill",
+   "t": "Stand in a big circle with all your classmates inside the room. You clap your hands together and speak out loud in turn. One by one, each child shares a personal detail. This game helps everyone practice speaking English together.",
+   "ex": "Your class stands in a row near the blackboard and claps while saying favourite things.",
+   "key": "Clap, speak your turn, pass it on.",
+   "show": {
+    "k": "flow",
+    "title": "The classroom chain drill",
+    "a": [
+     "Stand in circle",
+     "Clap hands",
+     "Speak in turn",
+     "Pass the turn"
+    ],
+    "b": [
+     "Make a ring",
+     "Make a beat",
+     "Say your name",
+     "Next friend speaks"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Telling your name, game, colour and flower",
+   "t": "Listen to the second student speak in the chain drill. They say their name and tell their favourite game. Then they name their best colour and sweet flower. Sharing what you love helps friends know you better.",
+   "ex": "You say Tumpa is my name, football is my game, blue is my colour.",
+   "key": "Name, game, colour, flower: share them all.",
+   "show": {
+    "k": "tree",
+    "title": "Things to share in the drill",
+    "a": [
+     "Name",
+     "Game",
+     "Colour",
+     "Flower"
+    ],
+    "b": [
+     "Rahat",
+     "Cricket",
+     "Red",
+     "Rose"
     ]
    },
    "p": 9
@@ -124,26 +218,57 @@
    "p": 10
   },
   {
-   "h": "Talking about yourself helps others know you",
-   "t": "Look at Sakiba holding her football. She can tell you she likes to play games. You can talk about what you love to do. This is how we share our own stories.",
-   "ex": "Tell your friend that your favourite game is cricket.",
-   "slip": "Some think you only talk about others. It is good to share your own interests too.",
-   "key": "Share what you love to do.",
+   "h": "Sakiba and Zahid talk near the school tree",
+   "t": "Look at Sakiba and Zahid standing under the green leaves. They hold their toys and talk happily near the school building. Talking outside class lets you share what you like to play.",
+   "ex": "You stand near the guava tree at school and talk with your friend about flying kites.",
+   "key": "Talk with friends under the school tree.",
    "show": {
-    "k": "parts",
-    "title": "Talking about me",
+    "k": "compare",
+    "title": "Sakiba | Zahid",
     "a": [
-     "Sakiba",
-     "holds",
-     "football"
+     "Where they stand",
+     "What they hold",
+     "What they do"
     ],
     "b": [
-     "The person",
-     "The action",
-     "The thing she likes"
+     "Near the tree",
+     "Football",
+     "Talk about games"
+    ],
+    "c": [
+     "Near the tree",
+     "Cricket bat and ball",
+     "Talk about games"
     ]
    },
    "p": 10
+  },
+  {
+   "h": "Ticking the correct meaning for game",
+   "t": "Read the word game in your English paper. A sport like cricket is a game, but reading a book is not. You look at both choices and put a tick on the right one. Knowing what a word means helps you answer well.",
+   "ex": "You tick football when asked to find a game.",
+   "slip": "Some think reading a storybook is a game. A game is a sport you play.",
+   "key": "A game is a sport, not a book.",
+   "show": {
+    "k": "compare",
+    "title": "Sport | Reading Book",
+    "a": [
+     "Is it a game?",
+     "Do you play it outside?",
+     "Is it reading?"
+    ],
+    "b": [
+     "Yes",
+     "Yes",
+     "No"
+    ],
+    "c": [
+     "No",
+     "No",
+     "Yes"
+    ]
+   },
+   "p": 11
   },
   {
    "h": "Using morning and afternoon greetings in class",
@@ -168,6 +293,29 @@
      "After lunch",
      "Good afternoon.",
      "Good afternoon, teacher."
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Teacher and students greet in the morning",
+   "t": "Walk into your bright classroom when the sun is rising. The teacher smiles at all the children and says good morning. All the students stand up and reply good morning to the teacher. Starting the day with kind words makes everyone happy.",
+   "ex": "You walk into class at eight o'clock and say good morning to Sir.",
+   "key": "Say good morning to your teacher.",
+   "show": {
+    "k": "flow",
+    "title": "Morning classroom greeting",
+    "a": [
+     "Enter room",
+     "Teacher speaks",
+     "Students stand",
+     "Students reply"
+    ],
+    "b": [
+     "Morning time",
+     "Good morning, students",
+     "Show respect",
+     "Good morning, teacher"
     ]
    },
    "p": 12
@@ -221,9 +369,32 @@
    "p": 14
   },
   {
+   "h": "Saying goodbye to the class at day end",
+   "t": "Look at the clock because school time is over for today. The teacher tells the students goodbye and says it is time to go home. The children wave their hands and say goodbye back to the teacher. Leaving school nicely brings joy to the afternoon.",
+   "ex": "The bell rings at two o'clock and you tell Madam goodbye as you leave.",
+   "key": "Say goodbye when school is over.",
+   "show": {
+    "k": "flow",
+    "title": "Leaving the classroom",
+    "a": [
+     "School ends",
+     "Teacher speaks",
+     "Children wave",
+     "Children reply"
+    ],
+    "b": [
+     "Time to go",
+     "Goodbye, students. It's time to go",
+     "Raise hands",
+     "Goodbye, teacher"
+    ]
+   },
+   "p": 14
+  },
+  {
    "h": "Saying goodbye before going on an errand",
-   "t": "When you meet a friend on the road, ask where they are going. This shows you care about their day. If they are going to buy medicine, listen to their answer. Then, wish them well and say see you later before leaving.",
-   "ex": "If your friend is going to the shop for milk, ask where they are going. Say see you later when they leave.",
+   "t": "When you meet a friend, you ask where they are going. This shows you care about them. After they tell you, wish them well. Say see you later to show you want to meet again.",
+   "ex": "If your friend walks to the market, say see you later. It is a kind way to end your talk.",
    "slip": "Some just walk away when talking is finished. It is polite to say see you later.",
    "key": "Ask where friends are going and say see you later.",
    "show": {
@@ -236,61 +407,108 @@
      "Parting"
     ],
     "b": [
-     "Hello Namira, how are you?",
+     "Hello, Namira.",
      "Where are you going?",
-     "I'm going to buy medicines",
-     "Okay, goodbye. See you later."
+     "I am going to buy medicine.",
+     "Okay, see you later."
     ]
    },
    "p": 15
   },
   {
-   "h": "We use special words to say goodbye",
-   "t": "When the sun sets, we leave our friends to go home. We say goodbye to show we will miss them. Rahat and Namira say this near the village shop. It is a kind way to end the day.",
-   "ex": "Wave your hand and say goodbye when you leave your friend's house.",
-   "slip": "Some walk away without a word. Always say goodbye to be polite.",
-   "key": "A kind goodbye leaves a good feeling.",
+   "h": "Rahat asks Namira about buying medicines",
+   "t": "See Rahat and Namira talking on the village path. Rahat asks Namira how she is doing today. Namira says she is going to the shop to buy some medicines. Helping our family when they are sick is a good thing.",
+   "ex": "Your mother asks you to go to the pharmacy for cough syrup.",
+   "key": "Tell your friend why you are walking out.",
    "show": {
-    "k": "compare",
-    "title": "Hello | Goodbye",
+    "k": "parts",
+    "title": "Namira's errand",
     "a": [
-     "When it happens",
-     "How it feels",
-     "What it does"
+     "Rahat's question",
+     "Namira's answer",
+     "Where she goes",
+     "What she gets"
     ],
     "b": [
-     "Meeting",
-     "Happy",
-     "Starts a talk"
-    ],
-    "c": [
-     "Leaving",
-     "Sad but kind",
-     "Ends a talk"
+     "How are you?",
+     "I am going out",
+     "To the local shop",
+     "Some medicines"
     ]
    },
    "p": 15
   },
   {
    "h": "Saying good night and singing goodbye songs",
-   "t": "When night comes and the moon shines, it is time to sleep. Say good night to your family to show it is time for rest. Singing a goodbye song with friends helps you end the day with joy.",
-   "ex": "Before you go to bed, tell your parents good night. This lets them know you are ready for sleep.",
+   "t": "When the moon is in the sky, it is time for sleep. Say good night to show the day is over. Singing a song helps you feel happy as you go home.",
+   "ex": "Before you sleep, tell your parents good night. It is a calm way to end your day.",
    "slip": "Some say good evening when going to bed. Use good night when parting for sleep.",
    "key": "Say good night when going to sleep and see you tomorrow.",
    "show": {
     "k": "compare",
-    "title": "Night Greeting 1 | Night Greeting 2",
+    "title": "Night Greeting | Goodbye Song",
     "a": [
-     "Speaker",
-     "Message"
+     "Action",
+     "When",
+     "What to say"
     ],
     "b": [
-     "Boy one",
+     "Good night",
+     "At bedtime",
      "Good night, see you tomorrow."
     ],
     "c": [
-     "Boy two",
-     "Good night, see you in the morning."
+     "Goodbye song",
+     "Leaving school",
+     "Goodbye, my friends."
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Saying good night under the moon",
+   "t": "Look up at the dark sky where the bright moon shines. Two boys wave at each other before sleeping in their beds. They say good night and promise to see each other in the morning sun. Rest helps our bodies grow strong for tomorrow.",
+   "ex": "You turn off the light at night and tell your brother good night.",
+   "slip": "Some say good evening when going to sleep. Use good night at bedtime.",
+   "key": "Say good night when going to sleep.",
+   "show": {
+    "k": "compare",
+    "title": "Night time | Morning time",
+    "a": [
+     "Sky",
+     "Action",
+     "What we say"
+    ],
+    "b": [
+     "Moon and stars",
+     "Going to sleep",
+     "Good night"
+    ],
+    "c": [
+     "Bright sun",
+     "Waking up",
+     "See you in the morning"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Singing a goodbye song on the swing",
+   "t": "Listen to children singing a sweet song under the tree. They swing high on ropes tied to strong branches. The song is about going home and saying goodbye to friends. Singing together makes parting joyful.",
+   "ex": "You sing a rhyme with your friends while playing on the school bench.",
+   "key": "Sing a goodbye song as you go home.",
+   "show": {
+    "k": "tree",
+    "title": "Goodbye song themes",
+    "a": [
+     "Where they play",
+     "What they do",
+     "What they sing"
+    ],
+    "b": [
+     "Under the tree",
+     "Play on swing",
+     "Going home song"
     ]
    },
    "p": 16
@@ -344,30 +562,6 @@
    "p": 17
   },
   {
-   "h": "Use polite words to greet and meet friends",
-   "t": "When you meet a friend, say hello or good morning. If you meet someone new, say nice to meet you. These words make people feel happy and welcome. Always use them to start a friendly talk.",
-   "ex": "Roton says good evening to Salma when they meet at dusk. Tanim says nice to meet you when he meets a new classmate.",
-   "slip": "Some think you only say hello. Always add a kind greeting based on the time of day.",
-   "key": "Kind words make new friends.",
-   "show": {
-    "k": "flow",
-    "title": "Steps to a friendly talk",
-    "a": [
-     "See a friend",
-     "Say hello",
-     "Ask how they are",
-     "Say nice to meet you"
-    ],
-    "b": [
-     "Look at them",
-     "Use a clear voice",
-     "Listen to them",
-     "Smile at them"
-    ]
-   },
-   "p": 17
-  },
-  {
    "h": "Read calendar numbers from 1 to 30",
    "t": "Look at the rows of days on a calendar page. The numbers go from 1 up to 30 in order. Each square has one number for each day of the month.",
    "ex": "September 2026 has thirty days on its calendar grid.",
@@ -414,49 +608,57 @@
    "p": 18
   },
   {
-   "h": "Numbers help us count things in our day",
-   "t": "Look at a calendar on your wall. It has numbers from one to thirty for the days. We use these numbers to know the date. Counting helps us keep track of time.",
-   "ex": "If today is the 5th, look at the calendar to see the date. Count the boxes to find the number.",
-   "slip": "Some think numbers are only for math class. Numbers are everywhere, like on calendars and clocks.",
-   "key": "Numbers help us count our days.",
+   "h": "Read days and dates on a calendar page",
+   "t": "Look at the large grid on the wall showing rows of days. Each box holds a number from one to thirty. We use this calendar page for September to find which day matches each date.",
+   "ex": "Find September 1 on the classroom calendar to see which day of the week it starts.",
+   "key": "Rows show days, and numbers show dates on the calendar.",
+   "p": 18
+  },
+  {
+   "h": "Read and write numbers from 1 to 10 in words inside star boxes",
+   "t": "Count the bright yellow stars inside the ten little boxes on your page. Under each star, read the letters that spell out the number name. Now use your pencil to write those exact words clearly.",
+   "ex": "Draw four stars in your notebook and write the word four underneath them.",
+   "key": "Every number has a special word like one, two, or three.",
    "show": {
-    "k": "bars",
-    "title": "Days in September",
+    "k": "parts",
+    "title": "Star boxes for counting numbers",
     "a": [
-     "Week one",
-     "Week two",
-     "Week three",
-     "Week four"
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
     ],
     "b": [
-     "7",
-     "14",
-     "21",
-     "28"
+     "one",
+     "two",
+     "three",
+     "four",
+     "five"
     ]
    },
    "p": 18
   },
   {
-   "h": "Fill in the blank days of June 2026 on a calendar page",
-   "t": "Look at a calendar page for June 2026. The number 1 is already sitting on Monday. You write the next numbers in order until the end of the month.",
-   "ex": "If June 1 is Monday, then June 2 must go in the box right next to it under Tuesday.",
-   "slip": "Many students start the month on Sunday by mistake. Always check where number 1 is placed first.",
-   "key": "Follow the numbers in order from day one.",
+   "h": "Fill the calendar days of June 2026 starting from Monday",
+   "t": "Look at the grid on page thirteen for June 2026. The number one is already on Monday. Write the next numbers in order until thirty. This is how we fill a calendar page.",
+   "ex": "In June 2026, the first day is a Monday and the month ends on Tuesday after thirty days.",
+   "slip": "Some students start writing the numbers from Sunday. Remember to start where the number one is already placed.",
+   "key": "Start at one on Monday and write each next number in order.",
    "show": {
     "k": "flow",
     "title": "Filling June 2026",
     "a": [
-     "Monday 1",
-     "Tuesday 2",
-     "Wednesday 3",
-     "Next days"
+     "Find number one",
+     "Go to Tuesday",
+     "Write two",
+     "Continue to thirty"
     ],
     "b": [
-     "First day",
-     "Second day",
-     "Third day",
-     "Keep counting"
+     "Already on Monday",
+     "Next box in the row",
+     "The next counting number",
+     "Fill every date of June"
     ]
    },
    "p": 19
@@ -484,19 +686,11 @@
    "p": 20
   },
   {
-   "h": "Match the number to its name",
-   "t": "Every number has a special name. The number 1 is called one. The number 9 is called nine. Write the name carefully so others can read it.",
-   "ex": "If you have 3 mangoes, write the word three in your notebook. Always check the spelling.",
-   "slip": "Mixing up the order of letters in words like five and nine. Practice writing them slowly.",
-   "key": "Every number has a written name.",
-   "p": 20
-  },
-  {
    "h": "Introduce yourself with name, age, class, and school",
-   "t": "You meet new classmates on your first day of school. They do not know who you are yet. Say your name, age, class, and your school clearly. Now your new classmates know you and smile happily.",
-   "ex": "Jerin says she lives with her family in Mohonpur. She studies in class 3.",
-   "slip": "Mixing up your age with your class number. Remember that your age is 8 and your class is 3.",
-   "key": "Say your name, age, class, and school to introduce yourself.",
+   "t": "When you meet new people, you tell them about yourself. Jerin says her name, that she is 8 years old, and that she studies in class 3. She also names her school so people know where she learns. This helps others get to know you quickly.",
+   "ex": "Write your own name and school name on a clean sheet of paper.",
+   "slip": "Thinking you only need to tell your name when someone asks about you.",
+   "key": "Introduce yourself by stating your name, age, class, and school.",
    "show": {
     "k": "tree",
     "title": "Jerin's Information",
@@ -516,28 +710,53 @@
    "p": 21
   },
   {
-   "h": "Tell others about yourself",
-   "t": "People want to know who you are. Tell them your name and your age. Say which class you are in at school. This helps you make new friends.",
-   "ex": "Fill in your name, age, and class in your notebook. This is your personal information card.",
-   "slip": "Thinking you should not share your name. It is good to share these facts to be friendly.",
-   "key": "Sharing facts helps us connect.",
+   "h": "Answer questions about a girl named Jerin",
+   "t": "Read the short story about Jerin on your page very carefully. Look at what she says about her age and her school. Then write short answers to the questions asked below her picture.",
+   "ex": "Answer who your best friend is by reading their details from your notebook.",
+   "key": "Read the text first to find the correct answers.",
    "show": {
-    "k": "tree",
-    "title": "My Information",
+    "k": "compare",
+    "title": "Question | Jerin's Answer",
     "a": [
-     "Name",
-     "Age",
-     "Class",
-     "School"
+     "What is your name?",
+     "How old are you?",
+     "Which class are you in?"
     ],
     "b": [
-     "Rahim",
-     "Nine",
-     "Three",
-     "City School"
+     "Name question",
+     "Age question",
+     "Class question"
+    ],
+    "c": [
+     "Jerin",
+     "Nine years",
+     "Class 3"
     ]
    },
-   "p": 22
+   "p": 21
+  },
+  {
+   "h": "Complete a table with personal information about Jerin",
+   "t": "Draw a neat grid with four blank rows in your exercise book. Fill each empty space using the facts you learned about Jerin. Write her name, age, class name, and school name in order.",
+   "ex": "Make a small information table for your own brother or sister.",
+   "key": "Put each fact into its correct row in the table.",
+   "show": {
+    "k": "flow",
+    "title": "Filling Jerin's table",
+    "a": [
+     "Name row",
+     "Age row",
+     "Class row",
+     "School row"
+    ],
+    "b": [
+     "Write Jerin",
+     "Write 9",
+     "Write Class 3",
+     "Write her school name"
+    ]
+   },
+   "p": 21
   },
   {
    "h": "Introduce a friend to someone else",
@@ -562,105 +781,69 @@
    "p": 23
   },
   {
-   "h": "Introduce one friend to another",
-   "t": "When you have two friends who do not know each other, help them. Say the name of your first friend to your second friend. This is called an introduction. Now they can talk together.",
-   "ex": "Laila says, Mamun, this is my friend Sagor. Now Mamun and Sagor are friends too.",
-   "slip": "Forgetting to say the names clearly. Always speak the names loudly and slowly.",
-   "key": "Introductions bring new friends together.",
-   "show": {
-    "k": "flow",
-    "title": "How to introduce friends",
-    "a": [
-     "Stand between them",
-     "Say the first name",
-     "Say the second name",
-     "They say hello"
-    ],
-    "b": [
-     "Face both friends",
-     "Look at Mamun",
-     "Look at Sagor",
-     "They shake hands"
-    ]
-   },
-   "p": 24
+   "h": "Introduce your friend to the class",
+   "t": "Stand near your desk and look at your friend sitting beside you. Tell everyone their name, how old they are, and where they live. Speaking clearly helps all your classmates hear your friendly introduction.",
+   "ex": "Introduce your friend Rahim to your teacher using two simple sentences.",
+   "key": "Smile and speak loudly when introducing a friend.",
+   "p": 23
   },
   {
    "h": "Read and write numbers from 11 to 20 in words",
-   "t": "Count twenty red marbles on your wooden desk. Every number after ten has a special word spelling. Write eleven for 11 and twelve for 12. Knowing these words helps you write correct number names.",
-   "ex": "Jerin counts fifteen flowers in the school garden. She writes fifteen on her pad.",
-   "slip": "Many write twelva or fiveteen. The correct spellings are twelve and fifteen.",
-   "key": "Learn the spellings of eleven, twelve, fifteen, and twenty.",
+   "t": "Counting past ten requires new words for bigger amounts. Number 11 is written as eleven, and 12 is twelve. These special words help you write numbers correctly in English sentences.",
+   "ex": "Count twenty mangoes in the basket and write the word twenty.",
+   "slip": "Writing twelve as twelva instead of twelve.",
+   "key": "Numbers 11 to 20 have specific English word spellings.",
    "show": {
     "k": "compare",
-    "title": "Digits | Words",
+    "title": "Number Digit | Number Word",
     "a": [
-     "Pair one",
-     "Pair two",
-     "Pair three"
+     "Digit",
+     "Word"
     ],
     "b": [
-     "11 and 12",
-     "13 and 14",
-     "15 and 20"
+     "11",
+     "eleven"
     ],
     "c": [
-     "eleven and twelve",
-     "thirteen and fourteen",
-     "fifteen and twenty"
+     "20",
+     "twenty"
     ]
    },
    "p": 25
   },
   {
-   "h": "Learn to write numbers up to twenty",
-   "t": "We count past ten to reach twenty. Eleven is 11 and twenty is 20. Practice writing these words on lines. The more you write, the better you get.",
-   "ex": "Play a game with cards. Pick a card with 15 and say fifteen aloud.",
-   "slip": "Writing twelve as twelth. Remember the correct spelling for each number word.",
-   "key": "Practice makes writing numbers easy.",
+   "h": "Practice writing number words on dotted lines",
+   "t": "Trace your pencil slowly over the light dotted lines forming number words. Keep your hand steady so each letter touches the top and bottom lines. Good handwriting makes every word easy to read.",
+   "ex": "Trace the word eleven five times on a clean page of your exercise book.",
+   "key": "Follow every dot carefully to write neat words.",
    "show": {
     "k": "parts",
-    "title": "Number twenty",
+    "title": "Tracing number words",
     "a": [
-     "t",
-     "w",
-     "e",
-     "n",
-     "t",
-     "y"
+     "Dot e",
+     "Dot l",
+     "Dot e",
+     "Dot v",
+     "Dot e",
+     "Dot n"
     ],
     "b": [
-     "letter",
-     "letter",
-     "letter",
-     "letter",
-     "letter",
-     "letter"
+     "Trace e",
+     "Trace l",
+     "Trace e",
+     "Trace v",
+     "Trace e",
+     "Trace n"
     ]
    },
    "p": 25
   },
   {
-   "h": "Check your number skills",
-   "t": "Match the number to the word again to be sure. Write the missing words in the blanks. If you see 18, write eighteen. You are now a master of numbers.",
-   "ex": "Look at the number 18. Write the word eighteen in your book.",
-   "slip": "Writing the wrong word for a number. Always count the items again to be sure.",
-   "key": "Check your work to be sure.",
-   "show": {
-    "k": "sum",
-    "title": "Number Match",
-    "a": [
-     "12 is twelve",
-     "15 is fifteen",
-     "20 is twenty"
-    ],
-    "b": [
-     "Correct match",
-     "Correct match",
-     "Correct match"
-    ]
-   },
-   "p": 26
+   "h": "Play a classroom game with number cards",
+   "t": "Hold a small paper card with a number word written on the front. Show it quickly to your classmate sitting next to you. They must say the correct number out loud before you count to three.",
+   "ex": "Pick a card with twenty written on it and ask your friend to read it.",
+   "key": "Quick reading in games helps you learn faster.",
+   "p": 25
   }
  ],
  "words": [
@@ -770,7 +953,7 @@
    "why": "Alex says Football is my game in the chain drill activity.",
    "p": 9,
    "lv": 1,
-   "s": 3
+   "s": 5
   },
   {
    "q": "What is Zahid's favourite game?",
@@ -784,7 +967,7 @@
    "why": "Zahid states that Cricket is my favourite game.",
    "p": 10,
    "lv": 1,
-   "s": 4
+   "s": 8
   },
   {
    "q": "What subject does Sakiba like best?",
@@ -798,7 +981,7 @@
    "why": "Sakiba says English is my favourite subject.",
    "p": 10,
    "lv": 1,
-   "s": 4
+   "s": 8
   },
   {
    "q": "What does 'favourite' mean?",
@@ -812,7 +995,7 @@
    "why": "Favourite means most liked, not disliked.",
    "p": 11,
    "lv": 1,
-   "s": 4
+   "s": 8
   },
   {
    "q": "What do students say to the teacher when entering class after lunch?",
@@ -826,7 +1009,7 @@
    "why": "After lunch is afternoon, so students say Good afternoon, teacher.",
    "p": 12,
    "lv": 2,
-   "s": 6
+   "s": 11
   },
   {
    "q": "How is Rita related to Faria?",
@@ -840,7 +1023,7 @@
    "why": "Faria introduces Rita by saying She is my cousin, Rita.",
    "p": 13,
    "lv": 1,
-   "s": 7
+   "s": 13
   },
   {
    "q": "Where is Namira going when Rahat meets her near the shop?",
@@ -854,7 +1037,21 @@
    "why": "Namira says I'm going to buy some medicines.",
    "p": 15,
    "lv": 1,
-   "s": 9
+   "s": 16
+  },
+  {
+   "q": "What do the boys say to each other under the moon at night?",
+   "o": [
+    "Good morning",
+    "Goodbye",
+    "Good night, see you tomorrow",
+    "Good afternoon"
+   ],
+   "a": 2,
+   "why": "Under the moon, they say Good night, see you tomorrow.",
+   "p": 16,
+   "lv": 2,
+   "s": 18
   },
   {
    "q": "If your friend says 'Nice to meet you', what is the best reply?",
@@ -868,7 +1065,7 @@
    "why": "The polite response to meeting someone is 'Nice meeting you, too'.",
    "p": 13,
    "lv": 3,
-   "s": 7
+   "s": 13
   },
   {
    "q": "What should Roton say to Salma in the evening?",
@@ -882,7 +1079,7 @@
    "why": "Roton greets Salma in the evening, so Good evening is correct.",
    "p": 17,
    "lv": 1,
-   "s": 12
+   "s": 21
   },
   {
    "q": "What is the correct reply to How are you?",
@@ -896,7 +1093,7 @@
    "why": "When someone asks how you are, you reply that you are fine.",
    "p": 17,
    "lv": 1,
-   "s": 13
+   "s": 22
   },
   {
    "q": "Which number comes right after 14 on the calendar?",
@@ -910,7 +1107,7 @@
    "why": "15 is the next number after 14.",
    "p": 18,
    "lv": 1,
-   "s": 15
+   "s": 23
   },
   {
    "q": "What is the word for the number 4?",
@@ -924,7 +1121,7 @@
    "why": "The digit 4 is spelled four.",
    "p": 20,
    "lv": 1,
-   "s": 16
+   "s": 24
   },
   {
    "q": "What is the previous number before 10?",
@@ -938,7 +1135,7 @@
    "why": "9 comes right before 10.",
    "p": 20,
    "lv": 2,
-   "s": 19
+   "s": 28
   },
   {
    "q": "What class is Jerin in?",
@@ -952,7 +1149,7 @@
    "why": "The text states Jerin is in class 3.",
    "p": 21,
    "lv": 1,
-   "s": 21
+   "s": 29
   },
   {
    "q": "How does Zabed introduce Mahmud to Sabiha?",
@@ -966,7 +1163,7 @@
    "why": "Zabed says meet my friend, Mahmud Hasan when introducing him.",
    "p": 23,
    "lv": 2,
-   "s": 23
+   "s": 32
   },
   {
    "q": "What is the correct spelling for the number 12?",
@@ -980,7 +1177,7 @@
    "why": "12 in words is spelled twelve.",
    "p": 25,
    "lv": 1,
-   "s": 25
+   "s": 34
   },
   {
    "q": "If today is the 18th, what was the previous date?",
@@ -994,7 +1191,7 @@
    "why": "The previous date before 18 is 17.",
    "p": 20,
    "lv": 3,
-   "s": 19
+   "s": 28
   },
   {
    "q": "Which school does Jerin go to?",
@@ -1008,7 +1205,7 @@
    "why": "Jerin studies at Mohonpur Government Primary School.",
    "p": 21,
    "lv": 1,
-   "s": 21
+   "s": 29
   }
  ],
  "fill": [
@@ -1030,7 +1227,7 @@
     "subject"
    ],
    "a": 0,
-   "s": 4
+   "s": 8
   },
   {
    "t": "Good afternoon, ___.",
@@ -1040,7 +1237,7 @@
     "friend"
    ],
    "a": 0,
-   "s": 6
+   "s": 11
   },
   {
    "t": "She is my ___ , Rita.",
@@ -1050,7 +1247,7 @@
     "brother"
    ],
    "a": 0,
-   "s": 7
+   "s": 13
   },
   {
    "t": "Good ___, Salma.",
@@ -1060,7 +1257,7 @@
     "night"
    ],
    "a": 0,
-   "s": 12
+   "s": 21
   },
   {
    "t": "I am ___ years old.",
@@ -1070,7 +1267,7 @@
     "10"
    ],
    "a": 0,
-   "s": 21
+   "s": 29
   },
   {
    "t": "The number before 15 is ___.",
@@ -1080,7 +1277,7 @@
     "13"
    ],
    "a": 0,
-   "s": 19
+   "s": 28
   },
   {
    "t": "The word for number 20 is ___.",
@@ -1090,7 +1287,7 @@
     "ten"
    ],
    "a": 0,
-   "s": 25
+   "s": 34
   }
  ],
  "match": [
@@ -1206,7 +1403,7 @@
   {
    "m": "house",
    "at": 0,
-   "say": "Look at the yard and trees where friends meet."
+   "say": "Look at the yard where friends meet to say hello."
   }
  ],
  "acts": [
@@ -1214,101 +1411,101 @@
    "k": "story",
    "at": 0,
    "title": "What do you do?",
-   "text": "You see a friend early in the morning near the school gate. What do you say?",
+   "text": "You meet your friend Rahim at school in the morning. What do you say?",
    "options": [
     {
-     "t": "Good morning.",
-     "ok": true,
-     "say": "Correct! It is the right time for this greeting."
+     "t": "Good night, Rahim.",
+     "ok": false,
+     "say": "It is morning, not night!"
     },
     {
-     "t": "Good afternoon.",
-     "ok": false,
-     "say": "Not yet, it is still early in the day."
+     "t": "Good morning, Rahim. How are you?",
+     "ok": true,
+     "say": "That is the right way to greet a friend."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 7,
-   "title": "tap everything that makes a new friend feel welcome",
-   "text": "When you meet someone new, which actions are kind?",
+   "at": 13,
+   "title": "tap everything that is a polite way to greet or part",
+   "text": "Choose the phrases that are kind to say to others.",
    "options": [
     {
-     "t": "Smile at them",
+     "t": "Good morning",
      "ok": true,
-     "say": "Yes, a smile is very friendly."
+     "say": "Correct, this is a polite greeting."
     },
     {
-     "t": "Say nice to meet you",
-     "ok": true,
-     "say": "Yes, this makes them feel happy."
-    },
-    {
-     "t": "Turn your back",
+     "t": "Go away",
      "ok": false,
-     "say": "No, that is not polite."
+     "say": "This is not polite."
     },
     {
-     "t": "Introduce them to others",
+     "t": "Nice to meet you",
      "ok": true,
-     "say": "Yes, this helps them join the group."
+     "say": "Correct, this makes people feel welcome."
     },
     {
-     "t": "Ignore them",
+     "t": "Goodbye",
+     "ok": true,
+     "say": "Correct, this is a polite way to leave."
+    },
+    {
+     "t": "I do not care",
      "ok": false,
-     "say": "No, always be kind to new people."
-    }
-   ]
-  },
-  {
-   "k": "pickall",
-   "at": 21,
-   "title": "Tap everything you share when introducing yourself",
-   "text": "Jerin introduces herself to the new class. Tap every correct piece of information she shares.",
-   "options": [
-    {
-     "t": "Her name",
-     "ok": true,
-     "say": "Jerin shares her name so people know her."
-    },
-    {
-     "t": "Her age",
-     "ok": true,
-     "say": "She says she is 8 years old."
-    },
-    {
-     "t": "Her class",
-     "ok": true,
-     "say": "She tells everyone she is in class 3."
-    },
-    {
-     "t": "Her school name",
-     "ok": true,
-     "say": "She names Mohonpur Government Primary School."
-    },
-    {
-     "t": "Her secret house key number",
-     "ok": false,
-     "say": "Secret private numbers should never be shared."
+     "say": "This is not kind."
     }
    ]
   },
   {
    "k": "story",
-   "at": 23,
-   "title": "Introduce your friend",
-   "text": "You are walking with your classmate Mahmud. You meet your friend Sabiha near the school gate. What do you say to introduce them?",
+   "at": 22,
+   "title": "What do you do?",
+   "text": "You meet your friend Asif on the road to school in the morning.",
    "options": [
     {
-     "t": "Say: Sabiha, meet my friend Mahmud. Mahmud, this is Sabiha.",
+     "t": "Say hello and ask how he is",
      "ok": true,
-     "say": "Both friends smile and say nice to meet you!"
+     "say": "Your friend replies that he is fine and asks about you."
     },
     {
-     "t": "Say: Mahmud, run away quickly before Sabiha says hello.",
+     "t": "Run away without speaking",
      "ok": false,
-     "say": "That is rude. Polite friends introduce each other."
+     "say": "That is not polite when meeting a friend."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 24,
+   "title": "tap everything that is a number word from one to five",
+   "text": "Select the correct words.",
+   "options": [
+    {
+     "t": "one",
+     "ok": true,
+     "say": "One is the word for digit 1."
+    },
+    {
+     "t": "apple",
+     "ok": false,
+     "say": "Apple is a fruit, not a number."
+    },
+    {
+     "t": "three",
+     "ok": true,
+     "say": "Three is the word for digit 3."
+    },
+    {
+     "t": "chair",
+     "ok": false,
+     "say": "Chair is a thing."
+    },
+    {
+     "t": "five",
+     "ok": true,
+     "say": "Five is the word for digit 5."
     }
    ]
   }
@@ -1357,46 +1554,53 @@
    "i": 7
   },
   {
+   "p": 16,
+   "x": 0.65,
+   "y": 0.65,
+   "k": "q",
+   "i": 8
+  },
+  {
    "p": 17,
    "x": 0.5,
    "y": 0.5,
    "k": "q",
-   "i": 9
+   "i": 10
   },
   {
    "p": 18,
    "x": 0.5,
    "y": 0.35,
    "k": "q",
-   "i": 11
+   "i": 12
   },
   {
    "p": 20,
    "x": 0.5,
    "y": 0.35,
    "k": "q",
-   "i": 12
+   "i": 13
   },
   {
    "p": 21,
    "x": 0.3,
    "y": 0.28,
    "k": "q",
-   "i": 14
+   "i": 15
   },
   {
    "p": 23,
    "x": 0.5,
    "y": 0.38,
    "k": "q",
-   "i": 15
+   "i": 16
   },
   {
    "p": 25,
    "x": 0.5,
    "y": 0.23,
    "k": "q",
-   "i": 16
+   "i": 17
   }
  ],
  "parts": [
@@ -1409,7 +1613,7 @@
    ]
   },
   {
-   "at": 12,
+   "at": 21,
    "h": "Greet people and say goodbye correctly at different times",
    "pages": [
     17,
