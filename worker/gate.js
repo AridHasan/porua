@@ -18,6 +18,11 @@ export class Gate {
   /** Wrong PINs are counted for each email. Five in a row: wait 15 minutes. Ten in a row: only an email code opens it again. */
   shut(h, now) { const r = this.q('SELECT * FROM tries WHERE h = ?', h)[0]; return !r ? '' : r.bad >= LAST ? 'pinoff' : r.till > now ? 'locked' : ''; }
   miss(h, now) { this.q('INSERT INTO tries VALUES (?,1,0,?) ON CONFLICT (h) DO UPDATE SET bad = bad + 1, t = excluded.t', h, now); const { bad } = this.q('SELECT bad FROM tries WHERE h = ?', h)[0]; if (bad % TRIES === 0) this.q('UPDATE tries SET till = ? WHERE h = ?', now + 9e5, h); this.q('DELETE FROM tries WHERE t < ? AND h NOT IN (SELECT h FROM people)', now - DAY); return bad >= LAST ? 'pinoff' : bad % TRIES === 0 ? 'locked' : 'pin'; }
+  /** The admin's door. Only addresses in ADMIN_EMAILS, and exactly six digits, because the panel shows students' details. */
+  listed(m, admins) { return !!m && (admins || []).map(tidyMail).includes(m); }
+  adminPin(p) { p = tidyPin(p); return p.length === 6 ? p : ''; }
+  /** An admin pass works for 12 hours, and only while the address is still on the list and the PIN is still the same. */
+  async adminOpen(t, admins) { const o = await this.open(t, 'admin'); if (!o || this.q('SELECT t FROM pins WHERE id = ?', 'admin:' + o.h)[0]?.t !== o.v) return null; for (const m of (admins || []).map(tidyMail)) if (m && o.h === await this.sign('mail:' + m)) return o; return null; }
   async put(id, pin, now) { this.q('INSERT OR REPLACE INTO pins VALUES (?,?,?)', id, await this.sign(`pin:${id}:${pin}`), now); }
   async fetch(req) {
     const b = await req.json(), now = Date.now(), J = (o, status = 200) => Response.json(o, { status }), q = this.q, h = b.email !== undefined && await this.sign('mail:' + tidyMail(b.email));
@@ -34,12 +39,25 @@ export class Gate {
       }
       case 'check': {
         const r = q('SELECT * FROM codes WHERE h = ? AND why = ?', h, b.why)[0]; if (!r || r.till < now) return J({ code: 'old' }, 401); if (r.code !== await this.sign(`code:${h}:${String(b.code || '').trim()}`)) { if (r.bad >= 4) q('DELETE FROM codes WHERE h = ? AND why = ?', h, b.why); else q('UPDATE codes SET bad = bad + 1 WHERE h = ? AND why = ?', h, b.why); return J({ code: 'wrong' }, 401); }
-        q('DELETE FROM codes WHERE h = ? AND why = ?', h, b.why); return J({ pass: await this.pass({ why: b.why, h }, b.why === 'admin' ? 12 * 36e5 : 18e5), ids: b.why === 'admin' ? undefined : q('SELECT id, cls FROM people WHERE h = ?', h) });
+        q('DELETE FROM codes WHERE h = ? AND why = ?', h, b.why); if (b.why === 'admin') return J({ pass: await this.pass({ why: 'adminset', h, n: hex(crypto.getRandomValues(new Uint8Array(8))) }, 9e5) }); // a code only lets an admin choose a PIN
+        return J({ pass: await this.pass({ why: b.why, h }, 18e5), ids: q('SELECT id, cls FROM people WHERE h = ?', h) });
       }
       // Everyday login. The pass opens only the students whose PIN this is, and cannot add anyone new.
       case 'pin': {
         const stop = this.shut(h, now); if (stop) return J({ code: stop }, 401); const pin = tidyPin(b.pin), ids = []; if (pin) for (const p of q('SELECT people.id, cls, p FROM people JOIN pins ON pins.id = people.id WHERE h = ?', h)) if (p.p === await this.sign(`pin:${p.id}:${pin}`)) ids.push({ id: p.id, cls: p.cls });
         if (!ids.length) return J({ code: this.miss(h, now) }, 401); q('DELETE FROM tries WHERE h = ?', h); return J({ pass: await this.pass({ why: 'in', h, ids: ids.map(x => x.id) }, 18e5), ids, by: 'pin' });
+      }
+      // Admin login. An address that is not on the list gets the same answer as a wrong PIN.
+      case 'adminpin': {
+        const k = 'admin:' + h, stop = this.shut(k, now); if (stop) return J({ code: stop }, 401); const pin = this.adminPin(b.pin), had = q('SELECT p, t FROM pins WHERE id = ?', k)[0];
+        if (!pin || !had || !this.listed(tidyMail(b.email), b.admins) || had.p !== await this.sign(`pin:${k}:${pin}`)) return J({ code: this.miss(k, now) }, 401); q('DELETE FROM tries WHERE h = ?', k); return J({ pass: await this.pass({ why: 'admin', h, v: had.t }, 12 * 36e5) });
+      }
+      // Choosing the admin PIN needs an emailed code, which works once, or the current PIN from inside the panel. Every other device is logged out.
+      case 'adminset': {
+        const pin = this.adminPin(b.pin), o = b.old === undefined ? await this.open(b.pass, 'adminset') : await this.adminOpen(b.pass, b.admins); if (!o) return J({ code: 'pass' }, 401); if (!pin) return J({ code: 'weak6' }, 400); const k = 'admin:' + o.h;
+        if (b.old === undefined) { let on = false; for (const m of (b.admins || []).map(tidyMail)) on ||= !!m && o.h === await this.sign('mail:' + m); if (!on || q('SELECT c FROM used WHERE c = ?', o.n).length) return J({ code: 'pass' }, 401); q('INSERT INTO used VALUES (?,?)', o.n, now); }
+        else { const stop = this.shut(k, now); if (stop) return J({ code: stop }, 401); if (q('SELECT p FROM pins WHERE id = ?', k)[0]?.p !== await this.sign(`pin:${k}:${tidyPin(b.old)}`)) return J({ code: this.miss(k, now) }, 401); }
+        const v = Math.max(now, (q('SELECT t FROM pins WHERE id = ?', k)[0]?.t || 0) + 1); await this.put(k, pin, v); q('DELETE FROM tries WHERE h = ?', k); return J({ pass: await this.pass({ why: 'admin', h: o.h, v }, 12 * 36e5) });
       }
       // A new PIN needs the old one, or a fresh email code. A student without a PIN can simply set one.
       case 'setpin': {
@@ -47,7 +65,7 @@ export class Gate {
         if (b.pass) { const o = await this.open(b.pass, 'in'); if (!o || o.ids || o.h !== who.h) return J({ code: 'pass' }, 401); } else if (had) { const stop = this.shut(who.h, now); if (stop) return J({ code: stop }, 401); if (had.p !== await this.sign(`pin:${b.id}:${tidyPin(b.old)}`)) return J({ code: this.miss(who.h, now) }, 401); }
         await this.put(b.id, pin, now); q('DELETE FROM tries WHERE h = ?', who.h); return J({ ok: 1 });
       }
-      case 'open': { const o = await this.open(b.pass, b.why); return o ? J(o) : J({ code: 'pass' }, 401); }
+      case 'open': { const o = b.why === 'admin' ? await this.adminOpen(b.pass, b.admins) : await this.open(b.pass, b.why); return o ? J(o) : J({ code: 'pass' }, 401); }
       case 'pass': return J({ pass: await this.pass(b.o, b.ms) });
       case 'join': { const o = await this.open(b.pass, 'in'); if (!o || o.ids) return J({ code: 'pass' }, 401); if (q('SELECT COUNT(*) AS c FROM people WHERE h = ?', o.h)[0].c >= KIDS) return J({ code: 'family' }, 403); return J({ h: o.h }); }
       case 'enter': { const p = b.p; q('INSERT OR REPLACE INTO people VALUES (?,?,?,?,?,?,?,?,?,?,?,0,0)', b.id, b.h, p.cls, p.ver, p.dist, p.upa, p.school, p.phone, now, now, now); if (b.pin) await this.put(b.id, tidyPin(b.pin), now); return J({ ok: 1 }); }

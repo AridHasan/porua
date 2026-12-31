@@ -95,7 +95,7 @@ jobs:
         if: env.ONLY == 'everything' || env.ONLY == 'lessons'
         name: Write lessons with Gemma 4
         continue-on-error: true
-        run: NOTES_DIR="$HOME/porua-notes" node tools/make-lessons.mjs
+        run: LITE_RPM=11 NOTES_DIR="$HOME/porua-notes" node tools/make-lessons.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
       - name: Keep what was read
         if: always()
@@ -135,7 +135,7 @@ jobs:
         if: env.ONLY == 'everything' || env.ONLY == 'tests'
         name: Write new test questions with Gemini
         continue-on-error: true
-        run: node tools/make-tests.mjs
+        run: LITE_RPM=3 LITE_MAX=30 node tools/make-tests.mjs   # most of Flash-Lite's daily share is for the lessons
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
       - name: Save tests
         if: always()
