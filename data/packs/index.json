@@ -5812,7 +5812,17 @@
  },
  "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+    "from": 17,
+    "to": 27,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -5899,7 +5909,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN": {
   "class": 5,
@@ -6215,7 +6229,19 @@
  },
  "1mCvL6jWupWQAWIMzEWAkrVYjP8e50UGj": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 40,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -6248,7 +6274,14 @@
     "from": 77,
     "to": 85
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp": {
   "class": 5,
@@ -6283,7 +6316,19 @@
  },
  "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and the Characteristics of Hindu Religion",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 29,
+    "again": 0
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -6319,6 +6364,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe": {
