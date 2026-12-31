@@ -5,436 +5,658 @@
  "lang": "en",
  "from": 7,
  "to": 11,
- "by": "gemma-4-31b-it",
- "checkedBy": "gemma-4-26b-a4b-it",
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-3.1-flash-lite",
  "made": "2026-12-31",
- "at": "2026-12-31T04:37:38.479Z",
+ "at": "2026-12-31T14:55:02.916Z",
  "checked": true,
  "reviewed": false,
  "full": true,
- "hook": "Do you know how to make new friends by saying hello and goodbye?",
- "goal": "Students will be able to greet people, introduce themselves, their age, and their location, and say goodbye politely.",
+ "v": 2,
+ "hook": "How do you say hello, tell your age, and say goodbye in English when you meet a friend?",
+ "goal": "You can greet friends, introduce yourself, share where you live and your age, and say goodbye politely.",
  "summary": [
   {
-   "h": "Greetings and Names",
-   "t": "We start with a fun game of 'Hello' in a circle. We listen to Fatiha and Ashim talk. Fatiha asks for a name and where someone lives.",
+   "h": "Say hello to start a game",
+   "t": "Hold hands in a big ring. Smile at your friend. Say hello to play together.",
+   "ex": "Raju smiles at Mina in the yard. He says hello to her.",
+   "slip": "Some kids stay quiet from fear. But saying hello makes friends quickly.",
+   "key": "Say hello to start a game.",
+   "show": {
+    "k": "flow",
+    "title": "The hello game",
+    "a": [
+     "Stand in circle",
+     "Hear the teacher",
+     "Say hello"
+    ],
+    "b": [
+     "Hold hands",
+     "Listen with care",
+     "Smile and speak"
+    ]
+   },
    "p": 7
   },
   {
-   "h": "Meeting New Friends",
-   "t": "Say hello and tell your name. Ask the other person their name. Then, ask and tell where you live.",
+   "h": "Ask for names and where someone lives",
+   "t": "Listen to Fatiha and Ashim talk. Fatiha asks Ashim for his name and where he lives. Ashim says he lives near the Town Hall and Fatiha lives in Ukilpara.",
+   "ex": "Ask your friend their name and where they live in your village.",
+   "key": "Ask 'What's your name?' and 'Where do you live?'",
    "p": 7
   },
   {
-   "h": "Sharing Information",
-   "t": "You can practice saying your own name and where you live. Use the pattern: 'I'm [name]. What's your name?' and 'I live in [place].'",
+   "h": "Tell who you are and where you live",
+   "t": "Speak your own name aloud. Tell where you sleep. Now others know you well.",
+   "ex": "Say I am Mina to your class. Say I live in Sylhet.",
+   "slip": "Some children copy the book name. You must say your own real name.",
+   "key": "Share your own name and home.",
+   "show": {
+    "k": "parts",
+    "title": "My introduction",
+    "a": [
+     "Hello!",
+     "I am Rupa.",
+     "Where do you live?",
+     "I live in Khulna."
+    ],
+    "b": [
+     "Greeting",
+     "My name",
+     "Question",
+     "My home"
+    ]
+   },
    "p": 8
   },
   {
-   "h": "Asking About Age",
-   "t": "We learn to ask 'How are you today?' and 'How old are you?'. Fatiha is seven and Ashim is eight.",
+   "h": "Ask how someone is and tell your age",
+   "t": "Look at your smiling friend. Ask how they feel today. Then tell your own age.",
+   "ex": "Rina is seven years old. Her brother Babu is eight years old.",
+   "slip": "Some kids say only their age. Always ask how your friend feels first.",
+   "key": "Ask how friends feel and their age.",
+   "show": {
+    "k": "compare",
+    "title": "Fatiha | Ashim",
+    "a": [
+     "Greeting",
+     "Feeling",
+     "Age"
+    ],
+    "b": [
+     "Hello Ashim",
+     "I am fine",
+     "Seven years old"
+    ],
+    "c": [
+     "Hi Fatiha",
+     "I am good",
+     "Eight years old"
+    ]
+   },
    "p": 9
   },
   {
-   "h": "Talking About Yourself",
-   "t": "Ask your friend how they are today. Tell them you are fine. You can also ask and tell your age.",
+   "h": "Practice talking in pairs with a friend",
+   "t": "Sit with one desk friend. Ask each other your age. Talk like two big actors.",
+   "ex": "Titu asks his friend how old he is. His partner answers right away.",
+   "slip": "Some children wait for the teacher. You can start talking with your partner.",
+   "key": "Take turns to ask and reply.",
+   "show": {
+    "k": "flow",
+    "title": "Pair talk steps",
+    "a": [
+     "Step 1",
+     "Step 2",
+     "Step 3"
+    ],
+    "b": [
+     "Say hello",
+     "Ask how are you",
+     "Ask how old you are"
+    ]
+   },
    "p": 9
   },
   {
-   "h": "Saying Goodbye",
-   "t": "We learn how to end a conversation politely. You can say 'I have a class now' and 'Goodbye'.",
+   "h": "Say goodbye when you have a class",
+   "t": "The bell rings for class. You must go inside now. Say goodbye before you walk away.",
+   "ex": "Ahona tells Hridi she must go to class. Both friends wave goodbye.",
+   "slip": "Some run away with no words. Always say goodbye before you leave.",
+   "key": "Say goodbye when you must leave.",
+   "show": {
+    "k": "flow",
+    "title": "Ending a talk",
+    "a": [
+     "Greet friend",
+     "Ask how they are",
+     "Say class starts",
+     "Say goodbye"
+    ],
+    "b": [
+     "Say hello",
+     "Ask how are you",
+     "Must go to room",
+     "Wave and walk"
+    ]
+   },
    "p": 10
   },
   {
-   "h": "Saying Goodbye",
-   "t": "Tell your friend you have to go to class. Say goodbye and see you again.",
-   "p": 10
-  },
-  {
-   "h": "Fun Farewell Rhymes",
-   "t": "We learn fun rhymes to say goodbye. We use animal names like butterfly, crocodile, and alligator.",
+   "h": "Say goodbye with sweet rhyming animal words",
+   "t": "Words can make sweet rhymes. Sing with animal names today. Saying goodbye becomes great fun.",
+   "ex": "Say see you soon, penguin, to your sister. She will laugh and wave back.",
+   "slip": "Children think goodbye has one word. Many fun rhyming phrases say goodbye.",
+   "key": "Rhymes make saying goodbye fun.",
+   "show": {
+    "k": "sum",
+    "title": "Rhyming farewells",
+    "a": [
+     "Bye bye, butterfly",
+     "Take care, polar bear",
+     "See you later, alligator"
+    ],
+    "b": [
+     "Rhymes with bye",
+     "Rhymes with care",
+     "Rhymes with later"
+    ]
+   },
    "p": 11
   },
   {
-   "h": "Fun Farewells",
-   "t": "Read the poem to say goodbye in a fun way. Use rhymes like 'See you later, alligator' or 'Bye bye, butterfly'.",
+   "h": "You can say goodbye in many fun ways.",
+   "t": "When you leave a friend, you say goodbye. You can use rhyming words to be funny. It makes your friend smile when you leave.",
+   "ex": "You can tell your friend 'After a while, crocodile' when you walk home from school.",
+   "slip": "Some think you must only say 'bye'. You can use many fun words to say it.",
+   "key": "Say a rhyme to say goodbye.",
+   "show": {
+    "k": "flow",
+    "title": "Ways to say goodbye",
+    "a": [
+     "See a friend",
+     "Play together",
+     "Time to leave",
+     "Say a rhyme"
+    ],
+    "b": [
+     "Wave your hand",
+     "Have fun",
+     "Say goodbye now",
+     "Say a funny rhyme"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Rhymes help us remember our goodbye words.",
+   "t": "Look at the words 'door' and 'dinosaur'. They sound the same at the end. We call this a rhyme. It makes saying goodbye feel like a game.",
+   "ex": "Try saying 'On the bus, octopus' when you get on your school bus.",
+   "slip": "Some think rhymes are only for songs. Rhymes are for talking to friends too.",
+   "key": "Rhymes make goodbye words fun.",
+   "show": {
+    "k": "parts",
+    "title": "Rhyming words",
+    "a": [
+     "Out the door",
+     "dinosaur"
+    ],
+    "b": [
+     "Where you go",
+     "The rhyming word"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Use actions with your goodbye rhymes.",
+   "t": "When you say 'Take a bow', you bend your back. When you say 'Give me a hug', you hold your friend. Actions show you are happy.",
+   "ex": "Stand up and 'Take a bow, brown cow' to your mother today.",
+   "slip": "Some think you must stand still. Moving makes your goodbye special.",
+   "key": "Move your body when you speak.",
    "p": 11
   }
  ],
  "words": [
   {
    "w": "Greetings",
-   "m": "Saying hello to someone."
+   "m": "Friendly words used when meeting someone"
   },
   {
    "w": "Introductions",
-   "m": "Telling someone your name or age."
+   "m": "Telling your name and age to someone"
   },
   {
    "w": "Farewells",
-   "m": "Saying goodbye to someone."
+   "m": "Saying goodbye when leaving"
   },
   {
-   "w": "Dialogue",
-   "m": "A conversation between two people."
+   "w": "Town Hall",
+   "m": "A place name where Ashim lives"
   },
   {
-   "w": "Rhyme",
-   "m": "Words that sound similar at the end."
+   "w": "Ukilpara",
+   "m": "A place name where Fatiha lives"
   }
  ],
  "cards": [
   {
-   "q": "What does Fatiha ask Ashim?",
-   "a": "She asks for his name and where he lives."
+   "q": "What is the title of Lesson 1?",
+   "a": "Greetings"
   },
   {
-   "q": "What is Ashim's answer about where he lives?",
-   "a": "He lives near the Town Hall."
+   "q": "Where does Fatiha live?",
+   "a": "Ukilpara"
   },
   {
-   "q": "How do you ask someone's name?",
-   "a": "What's your name?"
-  },
-  {
-   "q": "How do you ask someone where they live?",
-   "a": "Where do you live?"
+   "q": "Where does Ashim live?",
+   "a": "Near the Town Hall"
   },
   {
    "q": "How old is Fatiha?",
-   "a": "She is seven."
+   "a": "Seven"
   },
   {
    "q": "How old is Ashim?",
-   "a": "He is eight."
+   "a": "Eight"
   },
   {
-   "q": "How do you say you are good?",
-   "a": "I am good."
+   "q": "What is the title of Lesson 3?",
+   "a": "Farewells"
   },
   {
-   "q": "What is a fun way to say goodbye to a crocodile?",
-   "a": "After a while, crocodile."
+   "q": "What poem is on page 5?",
+   "a": "Bye Bye"
   }
  ],
  "quiz": [
   {
-   "q": "What does Fatiha ask about when she talks to someone?",
+   "q": "What game do students play at the start of Lesson 1?",
    "o": [
-    "Favorite color",
-    "Name and where they live",
-    "Favorite food",
-    "How many siblings they have"
+    "A hello game in a circle",
+    "A running race",
+    "A counting game",
+    "A singing game"
    ],
-   "a": 1,
-   "why": "Fatiha asks for a name and where someone lives.",
+   "a": 0,
+   "why": "Students stand in a circle and play a hello game following teacher instructions. Running is not mentioned.",
    "p": 7,
    "lv": 1,
    "s": 0
   },
   {
-   "q": "Which sentence can you use to tell someone your name?",
+   "q": "Who has a conversation with Ashim on page 1?",
    "o": [
-    "I live in Dhaka",
-    "How old are you?",
-    "I'm [name]",
-    "Goodbye"
+    "Fatiha",
+    "Ahona",
+    "Hridi",
+    "Tanvir"
    ],
-   "a": 2,
-   "why": "The pattern for saying your name is 'I'm [name]'.",
-   "p": 8,
-   "lv": 1,
-   "s": 2
-  },
-  {
-   "q": "If you want to know where a friend lives, what should you say?",
-   "o": [
-    "What's your name?",
-    "How are you today?",
-    "I live in [place]",
-    "Where do you live?"
-   ],
-   "a": 3,
-   "why": "Fatiha asks where someone lives to get that information.",
+   "a": 0,
+   "why": "Fatiha asks Ashim for his name and location. Ahona and Hridi are in Lesson 3.",
    "p": 7,
-   "lv": 3,
-   "s": 0
-  },
-  {
-   "q": "Which question is used to ask about someone's age?",
-   "o": [
-    "How are you today?",
-    "How old are you?",
-    "What's your name?",
-    "Where do you live?"
-   ],
-   "a": 1,
-   "why": "The phrase 'How old are you?' is used to ask about age.",
-   "p": 9,
    "lv": 1,
-   "s": 3
+   "s": 1
   },
   {
-   "q": "How old is Ashim?",
+   "q": "Where does Ashim live according to the dialogue?",
    "o": [
-    "Six",
-    "Seven",
-    "Eight",
-    "Nine"
+    "Near the Town Hall",
+    "In Ukilpara",
+    "At the school",
+    "Near the market"
    ],
-   "a": 2,
-   "why": "Ashim is eight years old.",
-   "p": 9,
-   "lv": 1,
-   "s": 3
-  },
-  {
-   "q": "How old is Fatiha?",
-   "o": [
-    "Six",
-    "Seven",
-    "Eight",
-    "Nine"
-   ],
-   "a": 1,
-   "why": "Fatiha is seven years old.",
-   "p": 9,
-   "lv": 1,
-   "s": 3
-  },
-  {
-   "q": "What is a polite way to end a conversation?",
-   "o": [
-    "How are you today?",
-    "I'm [name]",
-    "Goodbye",
-    "How old are you?"
-   ],
-   "a": 2,
-   "why": "Saying 'Goodbye' is a way to end a conversation politely.",
-   "p": 10,
-   "lv": 2,
-   "s": 5
-  },
-  {
-   "q": "If you have to go to a class, what can you say before leaving?",
-   "o": [
-    "Hello",
-    "I have a class now",
-    "How old are you?",
-    "What's your name?"
-   ],
-   "a": 1,
-   "why": "You can say 'I have a class now' to explain why you are leaving.",
-   "p": 10,
-   "lv": 3,
-   "s": 5
-  },
-  {
-   "q": "Which animals are used in the farewell rhymes?",
-   "o": [
-    "Cat, Dog, Bird",
-    "Lion, Tiger, Bear",
-    "Butterfly, Crocodile, Alligator",
-    "Monkey, Elephant, Zebra"
-   ],
-   "a": 2,
-   "why": "The rhymes use butterfly, crocodile, and alligator.",
-   "p": 11,
-   "lv": 1,
-   "s": 7
-  },
-  {
-   "q": "What is the purpose of the farewell rhymes?",
-   "o": [
-    "To learn animal names",
-    "To say goodbye in a fun way",
-    "To ask for a name",
-    "To learn where someone lives"
-   ],
-   "a": 1,
-   "why": "The rhymes are used to say goodbye.",
-   "p": 11,
-   "lv": 2,
-   "s": 7
-  },
-  {
-   "q": "If you meet a new friend, what is the first thing you should ask?",
-   "o": [
-    "Goodbye",
-    "How old are you?",
-    "What's your name?",
-    "I have a class now"
-   ],
-   "a": 2,
-   "why": "Asking 'What's your name?' is a standard way to start an introduction.",
-   "p": 8,
-   "lv": 3,
-   "s": 2
-  },
-  {
-   "q": "Which of these is a greeting?",
-   "o": [
-    "Goodbye",
-    "Hello",
-    "I live in [place]",
-    "I have a class now"
-   ],
-   "a": 1,
-   "why": " 'Hello' is used to start a conversation.",
+   "a": 0,
+   "why": "Ashim replies that he lives near the Town Hall, while Fatiha lives in Ukilpara.",
    "p": 7,
-   "lv": 2,
-   "s": 0
+   "lv": 1,
+   "s": 1
   },
   {
-   "q": "When you say 'I live in Dhaka', what information are you sharing?",
+   "q": "Where does Fatiha live?",
    "o": [
-    "Your age",
-    "Your name",
-    "Where you live",
-    "Your school"
+    "Ukilpara",
+    "Near the Town Hall",
+    "Inside the school",
+    "By the river"
    ],
-   "a": 2,
-   "why": " 'I live in [place]' is used to share where you live.",
-   "p": 8,
-   "lv": 2,
-   "s": 2
+   "a": 0,
+   "why": "Fatiha shares that she lives in Ukilpara.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
   },
   {
-   "q": "Which question is NOT about getting to know someone?",
+   "q": "What question does Fatiha ask after learning Ashim's name?",
    "o": [
-    "What's your name?",
-    "How old are you?",
     "Where do you live?",
-    "Goodbye"
+    "How old are you?",
+    "What is your school?",
+    "Do you have a pen?"
    ],
-   "a": 3,
-   "why": " 'Goodbye' is used to end a conversation, not to get to know someone.",
+   "a": 0,
+   "why": "Fatiha asks where he lives after asking his name.",
+   "p": 7,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What should students fill in during Activity C on page 2?",
+   "o": [
+    "Their own name and where they live",
+    "Their math scores",
+    "Their favorite food",
+    "Their father's job"
+   ],
+   "a": 0,
+   "why": "Students fill in blanks with personal information like name and location.",
+   "p": 8,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "How do students practice conversations in Activity D on page 2?",
+   "o": [
+    "Working in pairs",
+    "Working alone",
+    "Writing an essay",
+    "Singing a song"
+   ],
+   "a": 0,
+   "why": "Students work in pairs to complete conversations with their own details.",
+   "p": 8,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the title of Lesson 2?",
+   "o": [
+    "Introductions",
+    "Greetings",
+    "Farewells",
+    "My Family"
+   ],
+   "a": 0,
+   "why": "Lesson 2 is titled Introductions, covering age and feelings.",
+   "p": 9,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "How old is Fatiha in Lesson 2?",
+   "o": [
+    "Seven",
+    "Eight",
+    "Six",
+    "Nine"
+   ],
+   "a": 0,
+   "why": "The text states Fatiha is seven and Ashim is eight.",
+   "p": 9,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "How old is Ashim in Lesson 2?",
+   "o": [
+    "Eight",
+    "Seven",
+    "Ten",
+    "Five"
+   ],
+   "a": 0,
+   "why": "Ashim is eight years old in the dialogue.",
+   "p": 9,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What do students do in Lesson 2 Activity C?",
+   "o": [
+    "Act out the dialogue in pairs",
+    "Read a story alone",
+    "Draw a picture",
+    "Count numbers"
+   ],
+   "a": 0,
+   "why": "Students act out the dialogue in pairs to practice introductions.",
+   "p": 9,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What is the title of Lesson 3?",
+   "o": [
+    "Farewells",
+    "Greetings",
+    "Introductions",
+    "School Days"
+   ],
+   "a": 0,
+   "why": "Lesson 3 is titled Farewells.",
+   "p": 10,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Who talks to Hridi in Lesson 3?",
+   "o": [
+    "Ahona",
+    "Fatiha",
+    "Ashim",
+    "Tanvir"
+   ],
+   "a": 0,
+   "why": "Ahona greets Hridi and says she must go to class.",
+   "p": 10,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Why does Ahona have to leave Hridi?",
+   "o": [
+    "She has a class",
+    "She is going home to eat",
+    "It is raining",
+    "She lost her book"
+   ],
+   "a": 0,
+   "why": "Ahona explains she has a class now and must go.",
    "p": 10,
    "lv": 2,
    "s": 5
   },
   {
-   "q": "If you want to be polite when leaving, you should say:",
+   "q": "What do Ahona and Hridi say at the end of their talk?",
    "o": [
-    "How are you today?",
-    "Goodbye",
-    "What's your name?",
-    "Hello"
+    "Goodbye and see you again",
+    "Good morning",
+    "Hello",
+    "How are you"
    ],
-   "a": 1,
-   "why": "Saying 'Goodbye' is a polite way to end a conversation.",
+   "a": 0,
+   "why": "They say goodbye and see you again politely.",
    "p": 10,
-   "lv": 3,
+   "lv": 1,
    "s": 5
   },
   {
-   "q": "Which animal is NOT mentioned in the farewell rhymes?",
+   "q": "What is the title of the rhyming poem on page 5?",
    "o": [
+    "Bye Bye",
+    "Hello Hello",
+    "Animal Friends",
+    "Good Day"
+   ],
+   "a": 0,
+   "why": "The poem on page 5 is titled 'Bye Bye'.",
+   "p": 11,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which animal is paired with 'Take care' in the poem?",
+   "o": [
+    "Polar bear",
     "Butterfly",
     "Crocodile",
-    "Alligator",
-    "Elephant"
+    "Penguin"
    ],
-   "a": 3,
-   "why": "Elephant is not mentioned; butterfly, crocodile, and alligator are.",
+   "a": 0,
+   "why": "The poem includes 'Take care, polar bear'. Butterfly goes with 'Bye bye'.",
+   "p": 11,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which animal is paired with 'See you later' in the poem?",
+   "o": [
+    "Alligator",
+    "Buffalo",
+    "King Kong",
+    "Brown cow"
+   ],
+   "a": 0,
+   "why": "The poem says 'See you later, alligator'.",
    "p": 11,
    "lv": 1,
-   "s": 7
+   "s": 6
+  },
+  {
+   "q": "What do the animal rhymes on page 5 help students practice?",
+   "o": [
+    "Different ways to say goodbye",
+    "How to count animals",
+    "Animal sounds",
+    "Where animals live"
+   ],
+   "a": 0,
+   "why": "Rhyming animal phrases help students memorize English farewell expressions.",
+   "p": 11,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "If your friend says 'See you soon, penguin', what are they doing?",
+   "o": [
+    "Saying goodbye",
+    "Asking your name",
+    "Asking your age",
+    "Saying hello"
+   ],
+   "a": 0,
+   "why": "Penguin rhymes with soon as part of the farewell poem.",
+   "p": 11,
+   "lv": 3,
+   "s": 6
   }
  ],
  "fill": [
   {
-   "t": "Fatiha asks Ashim for his ___.",
+   "t": "Stand with your friends in a circle and play the ___ game.",
    "o": [
-    "name",
-    "age",
-    "place"
+    "hello",
+    "bye",
+    "class"
    ],
    "a": 0,
    "s": 0
   },
   {
-   "t": "Ashim lives near the ___.",
+   "t": "Fatiha asks Ashim for his name and where he ___.",
    "o": [
-    "Town Hall",
-    "School",
-    "Park"
+    "lives",
+    "goes",
+    "runs"
    ],
    "a": 0,
-   "s": 0
+   "s": 1
   },
   {
-   "t": "I live in ___.",
+   "t": "Fill in blanks with your own name and ___.",
    "o": [
-    "[place]",
-    "[name]",
-    "[age]"
+    "place",
+    "book",
+    "pen"
    ],
    "a": 0,
    "s": 2
   },
   {
-   "t": "How ___ are you?",
+   "t": "Fatiha is seven and Ashim is ___ years old.",
    "o": [
-    "old",
-    "many",
-    "big"
+    "eight",
+    "nine",
+    "six"
    ],
    "a": 0,
    "s": 3
   },
   {
-   "t": "I have a ___ now.",
+   "t": "Work in ___ to complete the dialogue.",
    "o": [
-    "class",
-    "toy",
-    "book"
+    "pairs",
+    "groups",
+    "lines"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Ahona explains she has a class and must ___.",
+   "o": [
+    "go",
+    "stay",
+    "sit"
    ],
    "a": 0,
    "s": 5
   },
   {
-   "t": "See you ___ alligator.",
+   "t": "The rhyming poem on page five is titled Bye ___.",
    "o": [
-    "later",
-    "soon",
-    "now"
+    "Bye",
+    "Hello",
+    "Good"
    ],
    "a": 0,
-   "s": 7
+   "s": 6
   }
  ],
  "match": [
   [
    "Fatiha",
-   "Seven years old"
+   "Lives in Ukilpara"
   ],
   [
    "Ashim",
-   "Eight years old"
+   "Lives near Town Hall"
   ],
   [
-   "Hello",
-   "Greeting"
+   "Ahona",
+   "Has a class and must go"
   ],
   [
-   "Goodbye",
-   "Farewell"
+   "Polar bear",
+   "Take care"
   ],
   [
-   "Butterfly",
-   "Rhyme animal"
+   "Alligator",
+   "See you later"
   ]
  ],
  "sort": {
   "bins": [
-   "Greetings/Introductions",
+   "Greetings and Names",
    "Farewells"
   ],
   "items": [
    [
-    "What's your name?",
+    "Hello!",
+    0
+   ],
+   [
+    "What is your name?",
     0
    ],
    [
@@ -442,341 +664,136 @@
     0
    ],
    [
-    "How old are you?",
-    0
-   ],
-   [
-    "I have a class now",
-    1
-   ],
-   [
     "Goodbye",
     1
    ],
    [
-    "Crocodile rhyme",
+    "See you again",
+    1
+   ],
+   [
+    "Take care, polar bear",
     1
    ]
   ]
  },
  "order": {
-  "title": "Steps of a Conversation",
+  "title": "Order of conversation steps",
   "items": [
-   "Hello",
-   "What's your name?",
-   "How are you today?",
-   "Goodbye"
+   "Say hello to your friend",
+   "Ask for their name",
+   "Ask where they live",
+   "Ask their age",
+   "Say goodbye"
   ]
  },
  "written": [
   {
-   "stem": "Answer the questions about Fatiha and Ashim.",
+   "stem": "Write about introductions from Lesson 1 and Lesson 2.",
    "parts": [
     {
-     "q": "How old is Fatiha?",
-     "m": 1,
-     "a": "Fatiha is seven."
+     "q": "What question does Fatiha ask Ashim about his home?",
+     "m": 5,
+     "a": "Where do you live?"
     },
     {
-     "q": "How old is Ashim?",
-     "m": 1,
-     "a": "Ashim is eight."
+     "q": "How old is Fatiha in Lesson 2?",
+     "m": 5,
+     "a": "She is seven years old."
     }
    ]
   },
   {
-   "stem": "Complete the sentence to introduce yourself.",
+   "stem": "Write about farewells from Lesson 3.",
    "parts": [
     {
-     "q": "I'm ______. I live in ______.",
-     "m": 2,
-     "a": "I'm [name]. I live in [place]."
+     "q": "Why does Ahona have to leave Hridi?",
+     "m": 5,
+     "a": "She has a class now."
+    },
+    {
+     "q": "Complete the rhyme: Bye bye, ___.",
+     "m": 5,
+     "a": "butterfly"
     }
    ]
   },
   {
-   "stem": "Ending a conversation.",
+   "stem": "Write down two farewell phrases from the poem.",
    "parts": [
     {
-     "q": "What can you say if you have to go to class?",
-     "m": 1,
-     "a": "I have a class now."
+     "q": "Write the phrase that rhymes with polar bear.",
+     "m": 5,
+     "a": "Take care, polar bear"
+    },
+    {
+     "q": "Write the phrase that rhymes with alligator.",
+     "m": 5,
+     "a": "See you later, alligator"
     }
    ]
   }
  ],
  "think": [
-  "How do you greet your friends at school?",
-  "How do you say goodbye to your mother at home?"
+  "What do you say to your teacher when you enter the classroom in the morning?",
+  "How do you say goodbye to your friends after school?"
  ],
  "scenes": [
   {
-   "title": "Greeting Friends",
-   "at": 0,
-   "parts": [
-    {
-     "n": "Floor",
-     "d": "The ground where the students stand.",
-     "s": "box",
-     "p": [
-      0,
-      -0.1,
-      0
-     ],
-     "z": [
-      4,
-      0.1,
-      4
-     ],
-     "c": "#d2b48c"
-    },
-    {
-     "n": "Fatiha",
-     "d": "A girl student greeting her friend.",
-     "s": "capsule",
-     "p": [
-      -0.5,
-      0.8,
-      0
-     ],
-     "z": [
-      0.3,
-      1.6
-     ],
-     "c": "#ffc0cb"
-    },
-    {
-     "n": "Ashim",
-     "d": "A boy student replying to Fatiha.",
-     "s": "capsule",
-     "p": [
-      0.5,
-      0.8,
-      0
-     ],
-     "z": [
-      0.3,
-      1.6
-     ],
-     "c": "#add8e6"
-    },
-    {
-     "n": "Fatiha's Head",
-     "d": "The head of Fatiha.",
-     "s": "sphere",
-     "p": [
-      -0.5,
-      1.7,
-      0
-     ],
-     "z": [
-      0.2
-     ],
-     "c": "#ffc0cb"
-    },
-    {
-     "n": "Ashim's Head",
-     "d": "The head of Ashim.",
-     "s": "sphere",
-     "p": [
-      0.5,
-      1.7,
-      0
-     ],
-     "z": [
-      0.2
-     ],
-     "c": "#add8e6"
-    }
-   ]
-  },
-  {
-   "title": "Asking Age",
-   "at": 3,
-   "parts": [
-    {
-     "n": "Floor",
-     "d": "The ground where they stand.",
-     "s": "box",
-     "p": [
-      0,
-      -0.1,
-      0
-     ],
-     "z": [
-      4,
-      0.1,
-      4
-     ],
-     "c": "#d2b48c"
-    },
-    {
-     "n": "Girl",
-     "d": "A girl asking about age.",
-     "s": "capsule",
-     "p": [
-      -0.5,
-      0.8,
-      0
-     ],
-     "z": [
-      0.3,
-      1.6
-     ],
-     "c": "#ffc0cb"
-    },
-    {
-     "n": "Boy",
-     "d": "A boy answering the question.",
-     "s": "capsule",
-     "p": [
-      0.5,
-      0.8,
-      0
-     ],
-     "z": [
-      0.3,
-      1.6
-     ],
-     "c": "#add8e6"
-    },
-    {
-     "n": "Crutch Left",
-     "d": "Support for the boy's leg.",
-     "s": "cylinder",
-     "p": [
-      0.7,
-      0.8,
-      0
-     ],
-     "z": [
-      0.05,
-      0.05,
-      1.6
-     ],
-     "c": "#8b4513"
-    },
-    {
-     "n": "Crutch Right",
-     "d": "Support for the boy's leg.",
-     "s": "cylinder",
-     "p": [
-      0.3,
-      0.8,
-      0
-     ],
-     "z": [
-      0.05,
-      0.05,
-      1.6
-     ],
-     "c": "#8b4513"
-    }
-   ]
-  },
-  {
-   "title": "Farewell Animals",
-   "at": 7,
-   "parts": [
-    {
-     "n": "Polar Bear",
-     "d": "A white bear for the rhyme.",
-     "s": "ellipsoid",
-     "p": [
-      -1,
-      0,
-      0
-     ],
-     "z": [
-      0.5,
-      0.4,
-      0.7
-     ],
-     "c": "#ffffff"
-    },
-    {
-     "n": "Crocodile",
-     "d": "A green crocodile for the rhyme.",
-     "s": "box",
-     "p": [
-      0,
-      0,
-      0
-     ],
-     "z": [
-      1.5,
-      0.3,
-      0.5
-     ],
-     "c": "#228b22"
-    },
-    {
-     "n": "Penguin",
-     "d": "A small penguin for the rhyme.",
-     "s": "capsule",
-     "p": [
-      1,
-      0,
-      0
-     ],
-     "z": [
-      0.2,
-      0.6
-     ],
-     "c": "#000000"
-    }
-   ]
+   "m": "house",
+   "at": 2,
+   "say": "Look at the village home where you live and tell your name."
   }
  ],
  "acts": [
   {
    "k": "story",
-   "at": 0,
-   "title": "Meeting a New Friend",
-   "text": "You see a new student in your class. What do you say first?",
+   "at": 1,
+   "title": "What do you say?",
+   "text": "You meet a new student near your school gate in Ukilpara. What do you ask first?",
    "options": [
     {
      "t": "Hello! What is your name?",
      "ok": true,
-     "say": "The new student smiles and tells you their name!"
+     "say": "Great job! The new friend smiles and tells you their name."
     },
     {
-     "t": "Go away!",
+     "t": "Give me your bag now.",
      "ok": false,
-     "say": "The new student feels sad. That is not a friendly greeting."
+     "say": "That is not polite! Start with a warm greeting."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 5,
-   "title": "Tap everything you can say when leaving",
-   "text": "Which of these are polite ways to say goodbye?",
+   "at": 6,
+   "title": "Tap everything that means goodbye",
+   "text": "Pick all the fun phrases people use to say goodbye.",
    "options": [
     {
-     "t": "Goodbye!",
+     "t": "Bye bye, butterfly",
      "ok": true,
-     "say": "Yes, this is a standard way to say goodbye."
+     "say": "Yes, this is a fun way to say goodbye!"
     },
     {
-     "t": "I have a class now.",
+     "t": "See you later, alligator",
      "ok": true,
-     "say": "Yes, this explains why you must leave."
+     "say": "Yes, this rhyming phrase means goodbye!"
     },
     {
-     "t": "Hello!",
+     "t": "Where do you live?",
      "ok": false,
-     "say": "No, 'Hello' is for starting a conversation."
+     "say": "No, this asks about where someone stays."
     },
     {
-     "t": "See you later!",
+     "t": "Take care, polar bear",
      "ok": true,
-     "say": "Yes, this is a friendly way to leave."
+     "say": "Yes, this means stay safe and goodbye!"
     },
     {
-     "t": "What is your name?",
+     "t": "How old are you?",
      "ok": false,
-     "say": "No, this is for introductions."
+     "say": "No, this asks for someone's age."
     }
    ]
   }
@@ -793,43 +810,43 @@
    "p": 7,
    "x": 0.73,
    "y": 0.86,
-   "k": "3d",
-   "i": 0
+   "k": "q",
+   "i": 1
   },
   {
    "p": 8,
    "x": 0.7,
    "y": 0.42,
    "k": "q",
-   "i": 1
+   "i": 5
   },
   {
    "p": 9,
    "x": 0.72,
    "y": 0.72,
-   "k": "3d",
-   "i": 1
+   "k": "q",
+   "i": 7
   },
   {
    "p": 11,
    "x": 0.19,
    "y": 0.31,
    "k": "q",
-   "i": 8
+   "i": 15
   },
   {
    "p": 11,
    "x": 0.77,
    "y": 0.38,
-   "k": "3d",
-   "i": 2
+   "k": "q",
+   "i": 16
   },
   {
    "p": 11,
    "x": 0.19,
    "y": 0.58,
    "k": "q",
-   "i": 9
+   "i": 17
   }
  ]
 }

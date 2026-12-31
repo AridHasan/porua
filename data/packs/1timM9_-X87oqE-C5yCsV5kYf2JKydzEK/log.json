@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2026-12-31T04:29:13.714Z",
+  "at": "2026-12-31T14:57:24.498Z",
   "title": "Greetings, Introductions, and Farewells",
   "from": 7,
   "to": 11,
@@ -13,87 +13,97 @@
    {
     "from": 7,
     "to": 11,
-    "steps": 11,
-    "q": 19,
-    "asked": 21,
-    "d3": 2
+    "steps": 15,
+    "q": 15,
+    "asked": 16,
+    "d3": 1
    }
   ],
-  "steps": 11,
-  "q": 19,
-  "d3": 2,
+  "steps": 15,
+  "q": 15,
+  "d3": 1,
   "pagesAdded": [],
   "facts": 0,
-  "added": 9,
+  "added": 10,
   "found": [
    {
     "p": 7,
-    "t": "Ashim replies that he lives near the Town Hall."
+    "t": "students stand in a circle and play a game called 'Hello' following their teacher's instructions"
    },
    {
     "p": 7,
-    "t": "Fatiha mentions she lives in Ukilpara."
+    "t": "Ashim responds by saying good morning and stating his name is Ashim"
    },
    {
     "p": 7,
-    "t": "Ashim notes that Ukilpara is quite far away."
+    "t": "Ashim notes that Ukilpara is quite far away"
    },
    {
     "p": 8,
-    "t": "Section D provides a task for students to work in pairs to complete a conversation."
+    "t": "Section C asks students to listen and repeat a dialogue template, then use their own information to fill in the blanks"
+   },
+   {
+    "p": 8,
+    "t": "Section D provides a task for students to work in pairs to complete a conversation"
    },
    {
     "p": 9,
-    "t": "Ashim says he is eight."
+    "t": "Ashim says he is good and asks back"
    },
    {
     "p": 9,
-    "t": "Fathia asks how old she is, and Ashim replies that she is seven."
+    "t": "Ashim says that's great"
    },
    {
     "p": 10,
-    "t": "Ahona greets Hridi and asks how she is."
+    "t": "Ahona says she is okay but has to go to class now"
    },
    {
     "p": 10,
-    "t": "Ahona says she is okay but has to go to class now."
+    "t": "Hridi says 'Really!'"
    },
    {
     "p": 11,
-    "t": "saying bye bye to a butterfly, take care to a polar bear, after a while to a crocodile, got to go to a buffalo, see you later to an alligator, see you soon to a penguin, take a bow to a brown cow, giv"
+    "t": "The rhyme uses various animals to say goodbye in different ways: saying bye bye to a butterfly, take care to a polar bear, after a while to a crocodile, got to go to a buffalo, see you later to an all"
    }
   ],
   "left": [],
   "readIn": 0,
-  "writtenIn": 672,
-  "by": "gemma-4-26b-a4b-it",
+  "writtenIn": 384,
+  "by": "gemini-3.1-flash-lite",
   "checkedBy": "gemma-4-31b-it",
   "clock": {
    "write": [
-    1,
-    38,
-    32
-   ],
-   "check": [
     2,
-    33,
-    38
+    73,
+    16
    ],
    "3d": [
     1,
-    67,
-    1
+    127,
+    9
+   ],
+   "check": [
+    2,
+    66,
+    74
    ],
    "quiz": [
-    2,
-    436,
-    46
+    1,
+    7,
+    7
    ],
    "add": [
     1,
-    26,
+    6,
     0
    ]
-  }
+  },
+  "score": 93,
+  "before": 71,
+  "better": "gemini-3.6-flash",
+  "pics": 12,
+  "ex": 15,
+  "v": 2
  }
 }

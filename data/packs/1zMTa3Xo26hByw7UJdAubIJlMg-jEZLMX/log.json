@@ -1,6 +1,6 @@
 {
  "2": {
-  "at": "2026-12-31T08:49:47.895Z",
+  "at": "2026-12-31T14:57:52.894Z",
   "title": "Our School Garden",
   "from": 13,
   "to": 17,
@@ -13,26 +13,30 @@
    {
     "from": 13,
     "to": 17,
-    "steps": 19,
-    "q": 11,
-    "asked": 17,
-    "d3": 2
+    "steps": 11,
+    "q": 17,
+    "asked": 18,
+    "d3": 0
    }
   ],
-  "steps": 19,
-  "q": 11,
-  "d3": 2,
+  "steps": 11,
+  "q": 17,
+  "d3": 0,
   "pagesAdded": [],
   "facts": 0,
-  "added": 14,
+  "added": 17,
   "found": [
    {
     "p": 13,
-    "t": "The text mentions beautiful flowers like roses, sunflowers, jasmines, and marigolds."
+    "t": "The text describes a lovely garden in front of a big playground, enclosed by a fence."
    },
    {
     "p": 13,
-    "t": "The garden brings joy and happiness."
+    "t": "It mentions beautiful flowers like roses, sunflowers, jasmines, and marigolds."
+   },
+   {
+    "p": 13,
+    "t": "There is a ditch near the corner where frogs live."
    },
    {
     "p": 14,
@@ -40,85 +44,89 @@
    },
    {
     "p": 14,
-    "t": "cow, goat, sheep, buffalo are animals."
+    "t": "Cow, goat, sheep, buffalo are animals."
    },
    {
     "p": 14,
-    "t": "magpie, pigeon, crow, parrot are birds."
+    "t": "Magpie, pigeon, crow, parrot are birds."
    },
    {
     "p": 14,
-    "t": "mango, jackfruit, litchi, banana are fruits."
+    "t": "Mango, jackfruit, litchi, banana are fruits."
    },
    {
     "p": 14,
-    "t": "A group of - frogs; a set of - gardening tools; a bunch of - flowers."
+    "t": "A group of frogs is a collective noun phrase."
+   },
+   {
+    "p": 14,
+    "t": "A set of gardening tools is a collective noun phrase."
+   },
+   {
+    "p": 14,
+    "t": "A bunch of flowers is a collective noun phrase."
    },
    {
     "p": 15,
-    "t": "Examples of common nouns include: pen (object), school (place), students (group), and car (item)."
+    "t": "A common noun is a general name for an object, place, group, or item."
    },
    {
     "p": 15,
-    "t": "Examples of collective nouns for people include a board of directors, and a team of actors."
+    "t": "A board of directors is a collective noun for people."
    },
    {
     "p": 15,
-    "t": "Examples of collective nouns for animals include a herd of deer, and a pack of wild dogs."
+    "t": "A flock of sheep is a collective noun for animals."
    },
    {
     "p": 15,
-    "t": "Examples of collective nouns for things include a pair of shoes, a fleet of ships, and a bunch of flowers."
+    "t": "A fleet of ships is a collective noun for things."
+   },
+   {
+    "p": 15,
+    "t": "A bunch of flowers is a collective noun for things."
    },
    {
     "p": 16,
-    "t": "A group of people is working in the field; She bought a pair of shoes."
+    "t": "A group of people is a collective noun phrase."
    },
    {
     "p": 16,
-    "t": "a flock of hens, a box of pencils, a band of musicians, and a swarm of bees."
-   },
-   {
-    "p": 17,
-    "t": "is raining / it / outside; the / sets / sun / behind / the mountains; in the night / twinkle / the stars / brightly; in the garden / beautiful / flowers / bloom; she / banana / eating / breakfast / is"
+    "t": "A box of pencils is a collective noun phrase."
    }
   ],
   "left": [],
-  "readIn": 32,
-  "writtenIn": 1166,
-  "by": "gemma-4-26b-a4b-it",
-  "checkedBy": "gemma-4-31b-it",
+  "readIn": 0,
+  "writtenIn": 124,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
   "clock": {
-   "read": [
-    1,
-    27,
-    0
-   ],
    "write": [
     1,
-    31,
+    15,
+    0
+   ],
+   "3d": [
+    1,
+    80,
     0
    ],
    "check": [
     2,
-    83,
-    50
-   ],
-   "quiz": [
-    1,
-    59,
-    0
-   ],
-   "3d": [
-    4,
-    965,
-    6
+    20,
+    3
    ],
    "add": [
     1,
-    31,
+    6,
     0
    ]
-  }
+  },
+  "score": 100,
+  "before": 80,
+  "better": "gemini-3.6-flash",
+  "pics": 10,
+  "ex": 11,
+  "v": 2
  }
 }

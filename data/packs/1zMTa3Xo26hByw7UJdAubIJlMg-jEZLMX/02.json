@@ -5,371 +5,633 @@
  "lang": "en",
  "from": 13,
  "to": 17,
- "by": "gemma-4-26b-a4b-it",
- "checkedBy": "gemma-4-31b-it",
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
  "made": "2026-12-31",
- "at": "2026-12-31T08:49:47.895Z",
+ "at": "2026-12-31T14:57:52.894Z",
  "checked": true,
  "reviewed": false,
  "full": true,
- "hook": "Have you ever wondered what many beautiful things look like when they are all together in one group?",
- "goal": "Students will be able to identify common nouns and collective nouns and use them to describe a garden and other groups.",
+ "v": 2,
+ "hook": "Can you name a group of birds in a single word like 'flock', and do you know what a common noun is?",
+ "goal": "You can describe a school garden, use common and collective nouns correctly, and rearrange jumbled words into meaningful sentences.",
  "summary": [
   {
-   "h": "The School Garden",
-   "t": "The garden is in front of a big playground. It has a fence around it. Many flowers like roses and sunflowers grow there.",
+   "h": "A school garden has flowers, trees, and animals",
+   "t": "Look at the green grass in your school yard. Red roses and yellow marigolds bloom near the fence. Butterflies dance while birds sing in the green trees. This lovely school garden brings joy to everyone.",
+   "ex": "At a primary school in Sylhet, children grow marigolds by the fence.",
+   "slip": "Many think a garden only has grass. In fact, it also has flowers and trees.",
+   "key": "A school garden has flowers, trees, and singing birds.",
+   "show": {
+    "k": "tree",
+    "title": "Parts of the School Garden",
+    "a": [
+     "Flowers",
+     "Animals",
+     "Tools"
+    ],
+    "b": [
+     "Roses and marigolds",
+     "Butterflies and birds",
+     "Spades and rakes"
+    ]
+   },
    "p": 13
   },
   {
-   "h": "Garden Life",
-   "t": "Butterflies dance on the flowers. Frogs live in a ditch. Birds sing in the trees.",
+   "h": "Students take care of the garden with tools",
+   "t": "Pick up a small spade in your yard. Students water plants to keep them fresh and healthy. They use rakes and sickles to pull out weeds. Adding rich compost makes the garden soil fertile.",
+   "ex": "Students in Dhaka use a sharp sickle to cut bad weeds.",
+   "slip": "Some think plants grow well without care. In fact, weeding and compost are needed.",
+   "key": "Tools and compost help garden plants grow well.",
+   "show": {
+    "k": "flow",
+    "title": "How to care for a garden",
+    "a": [
+     "Clean area",
+     "Use tools",
+     "Water plants",
+     "Add compost"
+    ],
+    "b": [
+     "Remove weeds",
+     "Use spades",
+     "Keep soil wet",
+     "Make soil rich"
+    ]
+   },
    "p": 13
   },
   {
-   "h": "Taking Care of the Garden",
-   "t": "Students use tools like spades, rakes, and sickles. They water plants and remove weeds. They add compost to make soil fertile.",
+   "h": "A garden is a place for plants and animals",
+   "t": "Imagine a green space with a fence around it. Inside, you see bright roses and tall sunflowers growing tall. A small ditch in the corner gives frogs a home. This is a garden where many living things stay together.",
+   "ex": "Look at the school garden in your village. Do you see flowers or small animals hiding near the water?",
+   "key": "A garden is a home for plants and animals.",
+   "show": {
+    "k": "tree",
+    "title": "Life in our garden",
+    "a": [
+     "Flowers",
+     "Animals",
+     "Water home"
+    ],
+    "b": [
+     "Roses and jasmines",
+     "Frogs in the ditch",
+     "A wet corner"
+    ]
+   },
    "p": 13
   },
   {
-   "h": "Beautiful Flowers",
-   "t": "Our garden has many beautiful flowers. We can see roses, sunflowers, jasmines, and marigolds.",
-   "p": 13
-  },
-  {
-   "h": "Joy of Gardening",
-   "t": "The school garden is a wonderful place. It brings us much joy and happiness.",
-   "p": 13
-  },
-  {
-   "h": "Grouping Things",
-   "t": "We can group things into types. Flowers, tools, names, animals, birds, and fruits are different categories.",
+   "h": "Words can be put into groups like fruits or tools",
+   "t": "Look at a mango and a banana together. We can put names into groups by what they are. Rose and jasmine are flowers in one neat group. Spade and rake are tools in another group.",
+   "ex": "In a market in Chattogram, workers group apples and bananas as fruits.",
+   "slip": "Many mix up fruits and vegetables. In fact, mango and jackfruit are fruits.",
+   "key": "We can sort words into groups like fruits or tools.",
+   "show": {
+    "k": "tree",
+    "title": "Groups of Names",
+    "a": [
+     "Fruits",
+     "Birds",
+     "Tools"
+    ],
+    "b": [
+     "Mango and banana",
+     "Pigeon and parrot",
+     "Spade and rake"
+    ]
+   },
    "p": 14
   },
   {
-   "h": "Matching Groups",
-   "t": "We use special words to describe groups. We say a swarm of butterflies or a flock of birds.",
+   "h": "Specific phrases name groups of living things",
+   "t": "Watch a line of ants crawling on the floor. Special words name a group of living things together. We say a swarm of bees for buzzing insects. We say a flock of birds for flying birds.",
+   "ex": "You can see a swarm of bees over yellow flowers.",
+   "slip": "Some use flock for insects. In fact, we say a swarm of bees or butterflies.",
+   "key": "Use flock for birds and swarm for bees.",
+   "show": {
+    "k": "compare",
+    "title": "Insects | Birds",
+    "a": [
+     "Group phrase",
+     "Example item"
+    ],
+    "b": [
+     "A swarm of",
+     "Bees and butterflies"
+    ],
+    "c": [
+     "A flock of",
+     "Birds in trees"
+    ]
+   },
    "p": 14
   },
   {
-   "h": "Naming Words",
-   "t": "We use names for people, animals, birds, and fruits. Examples are Rayan and Jeba for people, cows and goats for animals, magpies and crows for birds, and mangoes and bananas for fruits.",
+   "h": "Common nouns are names for things we see",
+   "t": "Look at the world around you. We call a mango a fruit and a crow a bird. These general names for people, places, or things are common nouns.",
+   "ex": "Is 'Dhaka' a common noun? No, it is a special name for one city. 'City' is the common noun.",
+   "slip": "Some think all names are common nouns. Only general names are common nouns.",
+   "key": "Common nouns are general names for things.",
+   "show": {
+    "k": "tree",
+    "title": "Common nouns",
+    "a": [
+     "People",
+     "Animals",
+     "Fruits"
+    ],
+    "b": [
+     "Rayan or Jeba",
+     "Goat or parrot",
+     "Litchi or banana"
+    ]
+   },
    "p": 14
   },
   {
-   "h": "Groups of Things",
-   "t": "Some words describe groups. We say a group of frogs, a set of gardening tools, or a bunch of flowers.",
+   "h": "Collective nouns name a group as one",
+   "t": "Sometimes we see many things gathered in one place. Instead of saying many frogs, we say a group of frogs. A name for a whole collection is a collective noun.",
+   "ex": "You have five pencils in a box. You can call them a box of pencils.",
+   "slip": "People often forget to use a group name. We use collective nouns to talk about the whole set.",
+   "key": "A collective noun names a whole group.",
+   "show": {
+    "k": "parts",
+    "title": "A bunch of flowers",
+    "a": [
+     "A",
+     "bunch",
+     "of",
+     "flowers"
+    ],
+    "b": [
+     "One",
+     "The group name",
+     "Link",
+     "The items"
+    ]
+   },
    "p": 14
   },
   {
-   "h": "Common and Collective Nouns",
-   "t": "A common noun is a general name for an object, place, or person. A collective noun names a group of people, animals, or things.",
+   "h": "A common noun names a general object or place",
+   "t": "Hold a pen in your small hand right now. A common noun is a general name for anything. Words like pen, school, and student are common nouns. They name general items, places, and people.",
+   "ex": "Your wooden desk and chair are common nouns in school.",
+   "slip": "Many think proper names are common nouns. In fact, common nouns are general names.",
+   "key": "A common noun is a general name for a thing.",
+   "show": {
+    "k": "parts",
+    "title": "Common Nouns",
+    "a": [
+     "Pen",
+     "School",
+     "Student"
+    ],
+    "b": [
+     "General object",
+     "General place",
+     "General person"
+    ]
+   },
    "p": 15
   },
   {
-   "h": "Examples of Collective Nouns",
-   "t": "There are different collective nouns for people, animals, and things. For example, a band of musicians or a flock of sheep.",
+   "h": "A collective noun names a group of things",
+   "t": "Think of a music band playing songs together. A collective noun names a whole group of things. We call many actors a team of actors. We call many deer a herd of deer.",
+   "ex": "A fleet of wooden boats sails down the river together.",
+   "slip": "Some think collective nouns name one item. In fact, they name a whole group.",
+   "key": "A collective noun names a whole group together.",
+   "show": {
+    "k": "tree",
+    "title": "Collective Nouns",
+    "a": [
+     "People",
+     "Animals",
+     "Things"
+    ],
+    "b": [
+     "Band of musicians",
+     "Herd of deer",
+     "Pair of shoes"
+    ]
+   },
    "p": 15
   },
   {
-   "h": "Common Nouns",
-   "t": "Common nouns name general things, places, or people. Examples include a pen, a school, students, and a car.",
+   "h": "Different groups have different names",
+   "t": "We use special collective nouns for different types of things. We say a flock of sheep, but a fleet of ships. Each group has a name that fits it best.",
+   "ex": "Would you say a fleet of sheep? No, that sounds wrong. Use flock for sheep.",
+   "slip": "Using one group name for everything. Each group has its own special name.",
+   "key": "Learn the right group name for each set.",
    "p": 15
   },
   {
-   "h": "Collective Nouns",
-   "t": "Collective nouns name groups of people, animals, or things. Examples are a board of directors, a herd of deer, a pack of wild dogs, a pair of shoes, a fleet of ships, and a bunch of flowers.",
-   "p": 15
-  },
-  {
-   "h": "Practicing Collective Nouns",
-   "t": "We can practice using words like swarm, flock, group, pair, and set in sentences.",
-   "p": 16
-  },
-  {
-   "h": "Finding Nouns",
-   "t": "We can find common nouns and collective nouns in sentences. We can put them in a table.",
-   "p": 16
-  },
-  {
-   "h": "Using Collective Nouns",
-   "t": "We use collective nouns in sentences. For example, a group of people is working in the field. She bought a pair of shoes.",
-   "p": 16
-  },
-  {
-   "h": "More Group Words",
-   "t": "Here are more examples of group words. We use a flock of hens, a box of pencils, a band of musicians, and a swarm of bees.",
-   "p": 16
-  },
-  {
-   "h": "Making Sentences",
-   "t": "We can rearrange jumbled words to make correct sentences. We can also write our own sentences about a farm or a zoo.",
-   "p": 17
-  },
-  {
-   "h": "Making Sentences",
-   "t": "Let us arrange words to make correct sentences. For example, it is raining outside. The sun sets behind the mountains. Beautiful flowers bloom in the garden.",
+   "h": "Jumbled words make a sentence when ordered correctly",
+   "t": "Look at mixed word cards on your table. Put the subject word first in your sentence. Put the action word right after the subject. The words now form a clear, proper sentence.",
+   "ex": "Rearranging 'is raining / it / outside' gives 'It is raining outside.'",
+   "slip": "Many put action words first by mistake. In fact, the subject comes first.",
+   "key": "Put the subject first and the action second.",
+   "show": {
+    "k": "flow",
+    "title": "Unscrambling Words",
+    "a": [
+     "Find subject",
+     "Find action",
+     "Join together"
+    ],
+    "b": [
+     "Who or what",
+     "What they do",
+     "Clear sentence"
+    ]
+   },
    "p": 17
   }
  ],
  "words": [
   {
-   "w": "common noun",
-   "m": "a general name for an object, place, or person"
-  },
-  {
-   "w": "collective noun",
-   "m": "a word that names a group"
-  },
-  {
-   "w": "spade",
-   "m": "a tool used for digging"
-  },
-  {
-   "w": "wweed",
-   "m": "a wild plant that grows where it is not wanted"
+   "w": "garden",
+   "m": "a piece of ground used for growing flowers and vegetables"
   },
   {
    "w": "compost",
-   "m": "decayed organic matter used to make soil fertile"
+   "m": "rotted organic material used to fertilize soil"
+  },
+  {
+   "w": "common noun",
+   "m": "a general name for an object, place, or group"
+  },
+  {
+   "w": "collective noun",
+   "m": "a word naming a group of people, animals, or things"
   },
   {
    "w": "swarm",
-   "m": "a large group of flying insects"
+   "m": "a large or dense group of flying insects"
   }
  ],
  "cards": [
   {
-   "q": "What is a common noun?",
-   "a": "A general name for an object, place, or person."
+   "q": "What flowers grow in the school garden?",
+   "a": "Roses, sunflowers, jasmines, and marigolds."
   },
   {
-   "q": "What is a collective noun?",
-   "a": "A word that names a group of people, animals, or things."
-  },
-  {
-   "q": "What do students use to clean the garden?",
+   "q": "What tools do students use in the garden?",
    "a": "Spades, rakes, and sickles."
   },
   {
-   "q": "What do we call a group of birds?",
+   "q": "What is a common noun?",
+   "a": "A general name for an object, place, group, or item."
+  },
+  {
+   "q": "What is a collective noun?",
+   "a": "A naming word indicating a group of animals, people, or objects."
+  },
+  {
+   "q": "What collective noun is used for butterflies?",
+   "a": "A swarm of butterflies."
+  },
+  {
+   "q": "What collective noun is used for birds?",
    "a": "A flock of birds."
-  },
-  {
-   "q": "What is an example of a collective noun for animals?",
-   "a": "A flock of sheep or a herd of deer."
-  },
-  {
-   "q": "What is an example of a collective noun for things?",
-   "a": "A pair of shoes or a fleet of ships."
-  },
-  {
-   "q": "What do students add to the soil to make it fertile?",
-   "a": "Compost."
-  },
-  {
-   "q": "What is a swarm of butterflies?",
-   "a": "A large group of butterflies."
   }
  ],
  "quiz": [
   {
-   "q": "Where is the school garden located?",
+   "q": "What is located in front of the big playground in the text?",
    "o": [
-    "In front of a playground",
-    "Behind a playground",
-    "Inside a playground",
-    "Between two trees"
+    "A lovely school garden",
+    "A tall brick building",
+    "A deep muddy pond",
+    "A wide paddy field"
    ],
    "a": 0,
-   "why": "The garden is in front of a big playground.",
+   "why": "The text states there is a lovely garden in front of a big playground. A tall brick building is incorrect.",
    "p": 13,
    "lv": 1,
    "s": 0
   },
   {
-   "q": "What is around the garden?",
+   "q": "Where do frogs live in the school garden area?",
    "o": [
-    "A fence",
-    "A wall",
-    "A gate",
-    "الرجل"
+    "In a ditch near the corner",
+    "On top of the roof",
+    "Inside the classroom",
+    "Underneath the fence"
    ],
    "a": 0,
-   "why": "It has a fence around it.",
+   "why": "The text notes a ditch near the corner where frogs live. On top of the roof is wrong.",
    "p": 13,
    "lv": 1,
    "s": 0
   },
   {
-   "q": "Which flowers grow in the garden?",
+   "q": "Why do students add compost to the garden soil?",
    "o": [
-    "Roses and sunflowers",
-    "Lilies and tulips",
-    "Daisies and roses",
-    "Sunflowers and jasmine"
+    "To make the soil fertile",
+    "To make the soil wet",
+    "To hide the weeds",
+    "To attract more frogs"
    ],
    "a": 0,
-   "why": "The text says roses and sunflowers grow there.",
+   "why": "Compost is added to make the soil fertile so plants grow well. It is not to attract frogs.",
    "p": 13,
    "lv": 2,
-   "s": 0
+   "s": 1
   },
   {
-   "q": "Bridges or ditch? Where do frogs live?",
+   "q": "Which tool is mentioned for removing weeds in the garden?",
    "o": [
-    "In a ditch",
-    "In a tree",
-    "text-based",
-    "In a hole"
+    "Sickle",
+    "Hammer",
+    "Saw",
+    "Pliers"
    ],
    "a": 0,
-   "why": "Frogs live in a ditch.",
+   "why": "Spades, rakes, and sickles are gardening tools mentioned in the text. A hammer is a carpenter tool.",
    "p": 13,
    "lv": 1,
    "s": 1
   },
   {
-   "q": "What tools are used to take care of the            |'s garden?",
+   "q": "Rose, sunflower, jasmine, and marigold belong to which category?",
    "o": [
-    "Spades, rakes, and sickles",
-    "Hammers, saws, and nails",
-    "Pens, pencils, tools",
-    "Shovels, rakes, and picks"
+    "Flowers",
+    "Tools",
+    "Fruits",
+    "Birds"
    ],
    "a": 0,
-   "why": "Students use tools like spades, rakes, and sickles.",
-   "p": 13,
+   "why": "They are all flowers. Tools would include spades and rakes.",
+   "p": 14,
    "lv": 1,
-   "s": 0
+   "s": 3
   },
   {
-   "q": "sIf we want to make soil fertile, If we want to make soil fertile, If we want-",
+   "q": "Spade, rake, and sickle belong to which category?",
    "o": [
-    "We must add compost",
-    "We must water the plants",
-    "//'s text-based",
-    "We must remove weeds"
+    "Tools",
+    "Fruits",
+    "Animals",
+    "Flowers"
    ],
    "a": 0,
-   "why": "Adding compost makes the enough soil fertile.",
-   "p": 13,
-   "lv": 3,
-   "s": 0
-  },
-  {
-   "q": "What is a common noun?",
-   "o": [
-    "A general name for an object, place, or person",
-    "A name for a- group of people, animals, or things",
-    "A name for a single person'0's name",
-    "A name for a single object's name"
-   ],
-   "a": 0,
-   "why": "A common noun is a general name for an0's object, l0's place, or person.",
-   "p": 13,
+   "why": "Spade, rake, and sickle are gardening tools. Fruits would be mango or jackfruit.",
+   "p": 14,
    "lv": 1,
-   "s": 9
+   "s": 3
   },
   {
-   "q": "How do garden tools are used?",
+   "q": "Which of these is grouped as an animal?",
    "o": [
-    "To water plants and remove weeds",
-    "To plant seeds and seeds",
-    "To make the soil fertile",
-    "To plant flowers and flowers"
+    "Goat",
+    "Parrot",
+    "Mango",
+    "Jasmine"
    ],
    "a": 0,
-   "why": "Tools are used to taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste waters and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and taste water plants and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and-",
-   "p": 13,
+   "why": "A goat is an animal, while a parrot is a bird and mango is a fruit.",
+   "p": 14,
    "lv": 2,
-   "s": 2
+   "s": 3
   },
   {
-   "q": "If you see many birds together, what word do you use?",
+   "q": "What phrase is used for a group of butterflies?",
    "o": [
-    "A flock of birds",
-    "A swarm of birds",
-    "A group of birds",
-    "A pair of birds"
+    "A swarm of butterflies",
+    "A flock of butterflies",
+    "A herd of butterflies",
+    "A pack of butterflies"
    ],
    "a": 0,
-   "why": "We say a flock of birds.",
-   "p": 13,
-   "lv": 3,
-   "s": 6
+   "why": "We say a swarm of butterflies. A flock is used for birds.",
+   "p": 14,
+   "lv": 1,
+   "s": 4
   },
   {
-   "q": "Which of these is a common noun?",
+   "q": "What collective noun matches with 'birds'?",
    "o": [
-    "Rose",
-    "Swarm",
     "Flock",
-    "Band"
+    "Swarm",
+    "Band",
+    "Herd"
    ],
    "a": 0,
-   "why": "Rose is a general name for a flower.",
-   "p": 13,
-   "lv": 2,
-   "s": 9
+   "why": "A flock of birds is correct. Band is used for musicians.",
+   "p": 14,
+   "lv": 1,
+   "s": 4
   },
   {
-   "q": "Rearrange: 'garden / the / is / big / a'",
+   "q": "Which of the following is a common noun representing an object?",
    "o": [
-    "The garden is a big.",
-    "A big garden is the.",
-    "The garden is big.",
-    "Big the garden is a."
+    "Pen",
+    "School",
+    "Students",
+    "Dhaka"
    ],
-   "a": 2,
-   "why": "The correct sentence structure is 'The garden is big.'",
-   "p": 13,
+   "a": 0,
+   "why": "Pen is an object common noun. School is a place common noun.",
+   "p": 15,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Which word is a common noun representing a place?",
+   "o": [
+    "School",
+    "Pen",
+    "Car",
+    "Students"
+   ],
+   "a": 0,
+   "why": "School is a place. Pen and car are objects.",
+   "p": 15,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which collective noun describes a group of musicians?",
+   "o": [
+    "A band",
+    "A herd",
+    "A flock",
+    "A swarm"
+   ],
+   "a": 0,
+   "why": "A band of musicians is correct. A herd is for animals like deer.",
+   "p": 15,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What collective noun is used for wild dogs?",
+   "o": [
+    "A pack",
+    "A fleet",
+    "A board",
+    "A pair"
+   ],
+   "a": 0,
+   "why": "A pack of wild dogs is correct. A fleet is for ships.",
+   "p": 15,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Identify the common noun in the sentence 'A group of students visited the museum.'",
+   "o": [
+    "Museum",
+    "Group",
+    "A",
+    "Visited"
+   ],
+   "a": 0,
+   "why": "Museum and students are common nouns, while group is a collective noun.",
+   "p": 16,
    "lv": 3,
-   "s": 17
+   "s": 8
+  },
+  {
+   "q": "What is the correct order for the jumbled words: 'is raining / it / outside'?",
+   "o": [
+    "It is raining outside",
+    "Outside raining is it",
+    "Raining is it outside",
+    "It outside is raining"
+   ],
+   "a": 0,
+   "why": "Subject 'It' comes first, then action 'is raining', then 'outside'.",
+   "p": 17,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "Rearrange these jumbled words: 'in the garden / beautiful / flowers / bloom'.",
+   "o": [
+    "Beautiful flowers bloom in the garden",
+    "Garden bloom beautiful in flowers",
+    "Flowers in the garden bloom beautiful",
+    "Bloom beautiful flowers in the garden"
+   ],
+   "a": 0,
+   "why": "Beautiful flowers are the subject, bloom is the action, followed by the place.",
+   "p": 17,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "Which sentence is correctly formed from jumbled words?",
+   "o": [
+    "The sun sets behind the mountains",
+    "Sets sun behind the mountains the",
+    "Behind mountains the sets sun the",
+    "The mountains sets behind sun the"
+   ],
+   "a": 0,
+   "why": "The sun is the subject, sets is the action, behind the mountains tells where.",
+   "p": 17,
+   "lv": 3,
+   "s": 10
   }
  ],
  "fill": [
   {
-   "t": "The garden is in front of a big ___.",
+   "t": "A lovely school garden sits in front of a big ___.",
    "o": [
     "playground",
-    "house",
-    "school"
+    "river",
+    "market"
    ],
    "a": 0,
    "s": 0
   },
   {
-   "t": "A ___ of butterflies is dancing on the flowers.",
+   "t": "Students add compost to make the soil ___.",
    "o": [
-    "swarm",
-    "flock",
-    "set"
+    "fertile",
+    "dry",
+    "hard"
    ],
    "a": 0,
-   "s": 6
+   "s": 1
   },
   {
-   "t": "A ___ of birds sits on the trees.",
+   "t": "Mango, jackfruit, and banana are kinds of ___.",
    "o": [
-    "flock",
-    "swarm",
-    "pair"
+    "fruits",
+    "tools",
+    "birds"
    ],
    "a": 0,
-   "s": 6
+   "s": 3
   },
   {
-   "t": "we use a ___ of gardening tools.",
+   "t": "We saw a ___ of butterflies flying over flowers.",
    "o": [
-    "set",
-    "group",
-    "pair"
+    "swarm",
+    "herd",
+    "fleet"
    ],
    "a": 0,
-   "s": 9
+   "s": 4
+  },
+  {
+   "t": "A general name for an object or place is a ___ noun.",
+   "o": [
+    "common",
+    "proper",
+    "collective"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "A band of ___ plays music together.",
+   "o": [
+    "musicians",
+    "teachers",
+    "doctors"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "To make a sentence, put the ___ first.",
+   "o": [
+    "subject",
+    "ending",
+    "number"
+   ],
+   "a": 0,
+   "s": 10
   }
  ],
- "match": [],
+ "match": [
+  [
+   "A swarm of",
+   "butterflies"
+  ],
+  [
+   "A flock of",
+   "birds"
+  ],
+  [
+   "A group of",
+   "frogs"
+  ],
+  [
+   "A set of",
+   "gardening tools"
+  ],
+  [
+   "A bunch of",
+   "flowers"
+  ]
+ ],
  "sort": {
   "bins": [
    "Common Nouns",
@@ -377,19 +639,19 @@
   ],
   "items": [
    [
-    "Rose",
+    "Pen",
     0
    ],
    [
-    "Butterfly",
+    "School",
     0
    ],
    [
-    "Frog",
+    "Museum",
     0
    ],
    [
-    "Swarm",
+    "Band",
     1
    ],
    [
@@ -397,341 +659,129 @@
     1
    ],
    [
-    "Band",
-    1
-   ],
-   [
-    "Musician",
-    0
-   ],
-   [
-    "Sheep",
+    "Herd",
     1
    ]
   ]
  },
  "order": {
-  "title": "Steps to take care of a garden",
+  "title": "Steps of Garden Care",
   "items": [
-   "Remove weeds",
-   "Water plants",
-   "Add compost"
+   "Clean the garden area",
+   "Use tools to remove weeds",
+   "Add compost for fertile soil",
+   "Water the plants regularly"
   ]
  },
  "written": [
   {
-   "stem": "Name two things found in the school garden.",
+   "stem": "Answer about the school garden.",
    "parts": [
     {
-     "q": "What is one flower?",
-     "m": 1,
-     "a": "A rose or a sunflower."
-    },
-    {
-     "q": "What is one animal?",
-     "m": 1,
-     "a": "A butterfly or a frog."
+     "q": "Name two flowers found in the school garden.",
+     "m": 5,
+     "a": "Roses and sunflowers."
     }
    ]
   },
   {
-   "stem": "Identify the nouns in these sentences.",
+   "stem": "Identify nouns.",
    "parts": [
     {
-     "q": "The birds sing in the trees.",
-     "m": 2,
-     "a": "Birds and trees are common nouns."
+     "q": "Give an example of a collective noun for birds.",
+     "m": 5,
+     "a": "A flock of birds."
     }
    ]
   },
   {
+   "stem": "Unscramble sentences.",
    "parts": [
     {
-     "q": "Write a sentence about a farm.",
-     "m": 2,
-     "a": "The farm has many animals."
+     "q": "Rearrange into a correct sentence: 'twinkle / in the night / the stars / brightly'",
+     "m": 5,
+     "a": "The stars twinkle brightly in the night."
     }
    ]
   }
  ],
  "think": [
-  "Does your school have a garden? What do you see there?",
-  "If you went to a zoo, what group of animals would you like to see?"
+  "What kind of flowers or plants do you see near your home in Bangladesh?",
+  "Can you name a group of cows grazing in your village field using a collective noun?"
  ],
- "scenes": [
-  {
-   "title": "The School Garden",
-   "at": 0,
-   "parts": [
-    {
-     "n": "Garden Fence",
-     "d": "The fence keeps the garden safe from animals.",
-     "s": "box",
-     "p": [
-      0,
-      0,
-      0
-     ],
-     "z": [
-      6,
-      0.5,
-      0.1
-     ],
-     "c": "#8B4513"
-    },
-    {
-     "n": "Flower Bed",
-     "d": "This is where the roses and sunflowers grow.",
-     "s": "box",
-     "p": [
-      0,
-      0,
-      1
-     ],
-     "z": [
-      4,
-      0.2,
-      2
-     ],
-     "c": "#556B2F"
-    },
-    {
-     "n": "Sunflower",
-     "d": "A tall yellow flower in the garden.",
-     "s": "cylinder",
-     "p": [
-      -1,
-      0.5,
-      1
-     ],
-     "z": [
-      0.1,
-      0.1,
-      1
-     ],
-     "c": "#FFFF00"
-    },
-    {
-     "n": "Rose",
-     "d": "A beautiful red flower.",
-     "s": "sphere",
-     "p": [
-      0.5,
-      0.3,
-      1.2
-     ],
-     "z": [
-      0.2,
-      0.2,
-      0.2
-     ],
-     "c": "#FF0000"
-    },
-    {
-     "n": "Garden Ditch",
-     "d": "A small channel of water where frogs live.",
-     "s": "box",
-     "p": [
-      2,
-      0,
-      -1
-     ],
-     "z": [
-      1,
-      0.1,
-      3
-     ],
-     "c": "#4682B4"
-    },
-    {
-     "n": "Tree",
-     "d": "Birds sing in these trees.",
-     "s": "cylinder",
-     "p": [
-      -2,
-      1,
-      -2
-     ],
-     "z": [
-      0.2,
-      0.2,
-      2
-     ],
-     "c": "#8B4513"
-    },
-    {
-     "n": "Tree Canopy",
-     "d": "The leaves of the tree where birds sit.",
-     "s": "sphere",
-     "p": [
-      -2,
-      2,
-      -2
-     ],
-     "z": [
-      1,
-      1,
-      1
-     ],
-     "c": "#228B22"
-    }
-   ]
-  },
-  {
-   "title": "Gardening Tools",
-   "at": 2,
-   "parts": [
-    {
-     "n": "Spade",
-     "d": "Used for digging the soil.",
-     "s": "box",
-     "p": [
-      0,
-      0.1,
-      0
-     ],
-     "r": [
-      0,
-      90,
-      0
-     ],
-     "z": [
-      0.1,
-      1.5,
-      0.3
-     ],
-     "c": "#C0C0C0"
-    },
-    {
-     "n": "Rake",
-     "d": "Used for smoothing the soil.",
-     "s": "box",
-     "p": [
-      1,
-      0.1,
-      0
-     ],
-     "r": [
-      0,
-      90,
-      0
-     ],
-     "z": [
-      0.1,
-      1.5,
-      0.5
-     ],
-     "c": "#C0C0C0"
-    },
-    {
-     "n": "Sickle",
-     "d": "Used for cutting grass and weeds.",
-     "s": "ring",
-     "p": [
-      -1,
-      0.1,
-      0
-     ],
-     "z": [
-      0.3,
-      0.05
-     ],
-     "c": "#708090"
-    },
-    {
-     "n": "Watering Can",
-     "d": "Used to water the plants.",
-     "s": "cylinder",
-     "p": [
-      0,
-      0.5,
-      1
-     ],
-     "z": [
-      0.4,
-      0.4,
-      0.8
-     ],
-     "c": "#0000FF"
-    },
-    {
-     "n": "Compost Pile",
-     "d": "Organic matter used to make soil fertile.",
-     "s": "rock",
-     "p": [
-      0,
-      0.2,
-      -1
-     ],
-     "z": [
-      0.5,
-      0.5,
-      0.5
-     ],
-     "c": "#3B2F2F"
-    }
-   ]
-  }
- ],
+ "scenes": [],
  "acts": [
   {
-   "k": "story",
-   "at": 0,
-   "title": "What do you do?",
-   "text": "You are in the school garden. You see some weeds growing among the roses. What do you do?",
-   "options": [
-    {
-     "t": "Leave them alone",
-     "ok": false,
-     "say": "The weeds will take the water and food from the roses!"
-    },
-    {
-     "t": "Pull them out with your hands",
-     "ok": true,
-     "say": "Great! Now the roses have more space to grow."
-    },
-    {
-     "t": "tread on them",
-     "ok": false,
-     "say": "You might crush the roses too!"
-    }
-   ]
-  },
-  {
    "k": "pickall",
-   "at": 5,
-   "title": "Tap everything that is a tool",
-   "text": "Which of these are used for gardening?",
+   "at": 1,
+   "title": "Tap all the tools used in a garden",
+   "text": "Which of these items are tools used for gardening?",
    "options": [
     {
      "t": "Spade",
      "ok": true,
-     "say": "Yes, a spade is used for digging."
-    },
-    {
-     "t": "Butterfly",
-     "ok": false,
-     "say": "Butterflies are insects, not tools."
+     "say": "Yes, a spade is used to dig soil."
     },
     {
      "t": "Rake",
      "ok": true,
-     "say": "Yes, a rake is used for smoothing soil."
+     "say": "Yes, a rake cleans the ground."
     },
     {
      "t": "Sickle",
      "ok": true,
-     "say": "SICKLE is a tool for cutting."
+     "say": "Yes, a sickle cuts weeds."
     },
     {
-     "t": "Flower",
+     "t": "Parrot",
      "ok": false,
-     "say": "Lflowers are plants, not tools."
+     "say": "No, a parrot is a bird."
     },
     {
-     "t": "trowel",
+     "t": "Banana",
+     "ok": false,
+     "say": "No, a banana is a fruit."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 4,
+   "title": "Choose the right phrase",
+   "text": "You see many birds sitting together on a tree in your school garden. Which phrase describes them correctly?",
+   "options": [
+    {
+     "t": "A flock of birds",
      "ok": true,
-     "say": "Yes, a trowel is used for digging small holes."
+     "say": "Correct! We use flock for birds."
+    },
+    {
+     "t": "A swarm of birds",
+     "ok": false,
+     "say": "We use swarm for insects like bees or butterflies."
+    },
+    {
+     "t": "A set of birds",
+     "ok": false,
+     "say": "We use set for objects like tools."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 10,
+   "title": "Arrange the sentence",
+   "text": "Your friend wrote: 'outside / it / raining / is'. How should it be arranged into a correct sentence?",
+   "options": [
+    {
+     "t": "It is raining outside.",
+     "ok": true,
+     "say": "Great! The subject 'It' comes first."
+    },
+    {
+     "t": "Raining outside it is.",
+     "ok": false,
+     "say": "The action word should not come first here."
     }
    ]
   }
@@ -741,7 +791,7 @@
    "p": 13,
    "x": 0.5,
    "y": 0.33,
-   "k": "3d",
+   "k": "q",
    "i": 0
   }
  ]

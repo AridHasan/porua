@@ -5,621 +5,770 @@
  "lang": "en",
  "from": 2,
  "to": 11,
- "by": "gemma-4-31b-it",
- "checkedBy": "gemma-4-26b-a4b-it",
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemini-3.5-flash-lite",
  "made": "2026-12-31",
- "at": "2026-12-31T03:22:29.845Z",
+ "at": "2026-12-31T14:55:32.865Z",
  "checked": true,
  "reviewed": false,
  "full": true,
- "hook": "How do we say hello to our friends and teachers?",
- "goal": "The student will be able to greet people and ask how they are doing.",
+ "v": 2,
+ "hook": "When you meet a friend in the morning, what is the first thing you say to be polite?",
+ "goal": "You can greet your teacher and friends and ask how they are feeling.",
  "summary": [
   {
-   "h": "Meet the Book",
-   "t": "This is your English book. It has pretty flowers on the cover.",
+   "h": "This book is your friend for learning.",
+   "t": "Look at the green plants on the cover. This book helps you learn English at home. It is a gift for you from Bangladesh.",
+   "ex": "Open your book and look at the pretty flowers on the front page.",
+   "key": "This book helps me learn.",
    "p": 2
   },
   {
-   "h": "Cover Page",
-   "t": "Look at the cover. It has two green plants with red flowers.",
+   "h": "The Class One English book cover has plants with red flowers",
+   "t": "Open your book to the very first page. You see two green plants with red flowers painted on it. This is the cover page of your Class One English book.",
+   "ex": "Your book is titled 'English For Today' for the year 2023 in Bangladesh.",
+   "key": "The cover page has plants with red flowers.",
    "p": 2
   },
   {
-   "h": "Who Made the Book?",
-   "t": "The NCTB made this book for you. It is free from the government.",
+   "h": "Many people worked to make this book.",
+   "t": "Teachers and artists wrote and drew this. They want you to read well. The government gives it to you for free.",
+   "ex": "Your teacher gives you this book because the government wants you to study.",
+   "key": "Many people made this book for me.",
+   "show": {
+    "k": "tree",
+    "title": "Who made this book",
+    "a": [
+     "Writers",
+     "Artists",
+     "Government"
+    ],
+    "b": [
+     "Hoque and friends",
+     "Hashem Khan",
+     "Bangladesh"
+    ]
+   },
    "p": 3
   },
   {
-   "h": "The Goal of Learning",
-   "t": "This book helps you learn English. It helps you think and speak well.",
+   "h": "Book publication details are on page two",
+   "t": "Turn the page to see where the book comes from. It is printed in Dhaka by the National Curriculum and Textbook Board. Many writers and artists made it for you.",
+   "ex": "The book was updated in November 2024 to help you learn better.",
+   "key": "NCTB publishes the book in Dhaka.",
+   "show": {
+    "k": "flow",
+    "title": "Making the Book",
+    "a": [
+     "Writers write",
+     "Artists paint",
+     "Board prints"
+    ],
+    "b": [
+     "They write the lessons",
+     "They draw pictures",
+     "They make the final book in Dhaka"
+    ]
+   },
+   "p": 3
+  },
+  {
+   "h": "This book helps you grow and think.",
+   "t": "You will learn to speak English well. It is fun and good for your mind. You will learn new words every day.",
+   "ex": "When you read this book, you learn how to talk to your friends in English.",
+   "slip": "Some think reading is just looking at pictures; reading is also thinking about words.",
+   "key": "I learn to speak and think.",
+   "show": {
+    "k": "flow",
+    "title": "Why we learn",
+    "a": [
+     "Read",
+     "Think",
+     "Speak"
+    ],
+    "b": [
+     "Look at words",
+     "Use your brain",
+     "Say English words"
+    ]
+   },
    "p": 4
   },
   {
-   "h": "About the Book",
-   "t": "This book is free from the Government of Bangladesh. It helps you learn English, speak well, and think clearly.",
+   "h": "The preface explains why we learn English",
+   "t": "Read page three to see what the Chairman says. He tells us this book helps your mind grow and prepares you for the world. Professor Robiul Kabir Chowdhury signed it in September 2025.",
+   "ex": "Learning English helps you talk to people from all over Bangladesh and the world.",
+   "key": "The preface helps you learn and grow.",
    "p": 4
   },
   {
-   "h": "What is Inside?",
-   "t": "We will learn greetings, letters, and numbers. We will also learn about animals and rhymes.",
+   "h": "The book has many parts to learn.",
+   "t": "Look at the list of pages. It shows what you will learn. We start with saying hello.",
+   "ex": "Find the page for Unit 1 in your book.",
+   "key": "The list shows me the way.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of the book",
+    "a": [
+     "Unit 1",
+     "Unit 2",
+     "Unit 3"
+    ],
+    "b": [
+     "Greetings",
+     "Alphabet",
+     "Instructions"
+    ]
+   },
    "p": 5
   },
   {
-   "h": "What We Will Learn",
-   "t": "Unit-2 is about letters and numbers 1-10. Unit-3 is about classroom rules. Unit-4 is about questions and answers. Unit-5 is about rhymes and animal sounds.",
+   "h": "The table of contents shows us the units",
+   "t": "Look at page four to find out what is inside. It lists all the units and lessons with their page numbers. Unit-1 is first, and Unit-5 is last.",
+   "ex": "You can look at page four whenever you want to find Unit-1.",
+   "key": "Page four is the table of contents.",
+   "show": {
+    "k": "bars",
+    "title": "Units in the Book",
+    "a": [
+     "Unit 1",
+     "Unit 2",
+     "Unit 3",
+     "Unit 4",
+     "Unit 5"
+    ],
+    "b": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   },
    "p": 5
   },
   {
-   "h": "Unit 1 Starts",
-   "t": "We are starting Unit 1. It is called Greetings and Farewells.",
+   "h": "Unit 1 is about saying hello.",
+   "t": "See the flowers on the page. This is where we start. We learn to greet people now.",
+   "ex": "Say 'Good morning' to your mother today.",
+   "slip": "Some think greetings are only for school; you can greet people everywhere.",
+   "key": "Unit 1 is for greetings.",
    "p": 6
   },
   {
-   "h": "Good Morning (1)",
-   "t": "We can say Good Morning to our teacher and friends. We can also say I am fine. Thank you.",
+   "h": "Unit-1 is about greetings and farewells",
+   "t": "Turn to page five to see a yellow page with green plants. This is the start of Unit-1. It is called Greetings and Farewells.",
+   "ex": "A greeting is what you say when you meet someone in the morning.",
+   "key": "Unit-1 is Greetings and Farewells.",
+   "p": 6
+  },
+  {
+   "h": "Saying hello when the sun rises",
+   "t": "When you wake up, the sun is bright. We say Good morning to start our day nicely. It shows we are happy to see others.",
+   "ex": "Say Good morning to your mother when she wakes you up.",
+   "slip": "Some think you only say hello at school, but you can say it at home too.",
+   "key": "Say Good morning when the sun rises.",
+   "show": {
+    "k": "flow",
+    "title": "Starting your morning nicely",
+    "a": [
+     "Sun rises",
+     "Meet someone",
+     "Say Good morning"
+    ],
+    "b": [
+     "A new day begins",
+     "You see a friend or elder",
+     "You speak polite words"
+    ]
+   },
    "p": 7
   },
   {
-   "h": "Morning Greetings",
-   "t": "Read the rhyme. Say 'Good morning!' Ask 'How are you?' and answer 'I am fine. Thank you.'",
+   "h": "We say Good morning when we meet early in the day",
+   "t": "Look at page six and see the teacher and students. When you see your teacher in the morning, you say Good morning. They greet each other with happy smiles.",
+   "ex": "You say Good morning to your mother when you wake up in your house.",
+   "slip": "Some think you can say Good morning at night, but we only say it when the sun comes up.",
+   "key": "Say Good morning in the morning.",
+   "show": {
+    "k": "compare",
+    "title": "Morning | Night",
+    "a": [
+     "Time to say",
+     "Sun in sky"
+    ],
+    "b": [
+     "Good morning",
+     "Bright sun"
+    ],
+    "c": [
+     "Good night",
+     "Dark sky"
+    ]
+   },
    "p": 7
   },
   {
-   "h": "Saying Good Morning in Pairs",
-   "t": "You can say Good Morning to a boy or a girl. You can do this with a partner.",
+   "h": "We practice saying Good morning in pairs",
+   "t": "Look at page seven. A boy and a girl talk to each other in class. You can turn to your friend and say Good morning too.",
+   "ex": "You and your sister can practice saying Good morning at home.",
+   "key": "Speak to your friend in pairs.",
+   "show": {
+    "k": "flow",
+    "title": "Saying Hello",
+    "a": [
+     "Look at friend",
+     "Smile",
+     "Say Good morning"
+    ],
+    "b": [
+     "Face your friend",
+     "Be happy",
+     "Speak clearly"
+    ]
+   },
    "p": 8
   },
   {
-   "h": "Good Morning (2)",
-   "t": "A teacher can say Good Morning, students. Students can say Good Morning, teacher.",
+   "h": "Greeting your teacher in class",
+   "t": "When you walk into your classroom, look at your teacher. Say Good morning, teacher to be kind. They will say it back to you.",
+   "ex": "If you see your teacher near the school gate, smile and say Good morning, teacher.",
+   "slip": "Some think you only greet friends, but we greet teachers and elders too.",
+   "key": "Always greet your teacher first.",
+   "show": {
+    "k": "compare",
+    "title": "Teacher | Student",
+    "a": [
+     "Greeting spoken",
+     "When to say"
+    ],
+    "b": [
+     "Good morning, students",
+     "When entering class"
+    ],
+    "c": [
+     "Good morning, teacher",
+     "When answering teacher"
+    ]
+   },
    "p": 9
   },
   {
-   "h": "How Are You? (1)",
-   "t": "We can say Hello to our friends. We can ask How are you? and answer I am fine. Thank you.",
+   "h": "The teacher greets the whole class and individuals",
+   "t": "Open to page eight for Lesson 2. The teacher says Good morning, students to everyone. Then she says Good morning to Tuly and Rafi by name.",
+   "ex": "Your teacher at school calls your name just like the teacher on page eight.",
+   "key": "Teachers greet groups and single students.",
+   "show": {
+    "k": "tree",
+    "title": "Teacher Greetings",
+    "a": [
+     "To group",
+     "To single student"
+    ],
+    "b": [
+     "Good morning, students",
+     "Good morning, Tuly"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Asking a friend how they are",
+   "t": "When you see a friend, you can ask how they feel. Say How are you? to show you care. It is a nice way to talk.",
+   "ex": "Ask your brother or sister how they are today.",
+   "slip": "You do not need to say how you are if you do not want to, but it is polite to answer.",
+   "key": "Ask How are you? to show care.",
+   "show": {
+    "k": "flow",
+    "title": "Asking and answering",
+    "a": [
+     "Ask",
+     "Answer",
+     "Ask back"
+    ],
+    "b": [
+     "How are you?",
+     "I am fine.",
+     "And you?"
+    ]
+   },
    "p": 10
   },
   {
-   "h": "Talking with Friends",
-   "t": "Alam and Sheela greet each other. They ask 'How are you?' and say 'Fine, thanks.'",
+   "h": "We say Hello and ask how someone is",
+   "t": "Look at page nine for Lesson 3. Raju and Sheela say Hello to each other. Then Alam asks Sheela How are you, Alam? and Sheela says I am fine. Thank you.",
+   "ex": "When your uncle comes to your house, you can ask him how he is.",
+   "key": "Ask How are you after saying Hello.",
+   "show": {
+    "k": "flow",
+    "title": "Asking How You Are",
+    "a": [
+     "Say Hello",
+     "Ask How are you",
+     "Say I am fine"
+    ],
+    "b": [
+     "Greet first",
+     "Ask about health",
+     "Answer politely"
+    ]
+   },
    "p": 10
   },
   {
-   "h": "How Are You? (2)",
-   "t": "You can say Hello, Sakib! You can say Fine, thanks.",
+   "h": "Answering when someone asks you",
+   "t": "When a friend asks how you are, you should answer. Say I am fine. Thank you. This tells them you are doing well.",
+   "ex": "If a friend asks you, say I am fine, thank you.",
+   "slip": "Some forget to say thank you, but saying thank you shows good manners.",
+   "key": "Always say thank you after answering.",
+   "show": {
+    "k": "parts",
+    "title": "The polite answer",
+    "a": [
+     "I am fine",
+     "Thank you"
+    ],
+    "b": [
+     "How I feel",
+     "Being polite"
+    ]
+   },
    "p": 11
   },
   {
-   "h": "Practice Time",
-   "t": "Listen to your teacher. Now, practice saying these words with a partner.",
+   "h": "We practice greetings with our classmates",
+   "t": "Turn to page ten. Sakib and Sara talk to each other in a big picture. Listen to them and say the words with your partner in class.",
+   "ex": "Practice with your friend sitting next to you on the bench.",
+   "key": "Listen and say in pairs.",
+   "show": {
+    "k": "compare",
+    "title": "First person | Second person",
+    "a": [
+     "Greeting",
+     "Question"
+    ],
+    "b": [
+     "Hello, Sara",
+     "How are you?"
+    ],
+    "c": [
+     "Hello, Sakib",
+     "Fine, thanks"
+    ]
+   },
    "p": 11
   }
  ],
  "words": [
   {
-   "w": "Greetings",
-   "m": "Saying hello to someone."
+   "w": "Morning",
+   "m": "The time when the sun rises."
   },
   {
-   "w": "Teacher",
-   "m": "A person who helps you learn in school."
-  },
-  {
-   "w": "Students",
-   "m": "Children who learn in school."
+   "w": "Greet",
+   "m": "To say hello to someone."
   },
   {
    "w": "Fine",
-   "m": "A way to say you are doing well."
+   "m": "Feeling happy and healthy."
   },
   {
-   "w": "Hello",
-   "m": "A friendly way to start a talk."
+   "w": "Teacher",
+   "m": "The person who helps you learn."
   }
  ],
  "cards": [
   {
-   "q": "What is the name of Unit 1?",
-   "a": "Greetings and Farewells."
+   "q": "What do you say in the morning?",
+   "a": "Good morning."
   },
   {
-   "q": "What do students say to the teacher?",
-   "a": "Good morning, teacher."
+   "q": "How do you ask about someone's day?",
+   "a": "How are you?"
   },
   {
-   "q": "qHow do you respond to 'How are you?'",
-   "a": "I am fine. Thank you."
-  },
-  {
-   "q": "What can you say to a friend?",
-   "a": "Hello!"
-  },
-  {
-   "q": "What do students say to a teacher in a group?",
-   "a": "Good morning, students."
-  },
-  {
-   "q": "How can you answer if you are feeling good?",
-   "a": "Fine, thanks."
+   "q": "What is a polite answer?",
+   "a": "I am fine, thank you."
   }
  ],
  "quiz": [
   {
-   "q": "What is on the cover of your English book?",
+   "q": "What is the main purpose of your English book?",
    "o": [
-    "Animals",
-    "Flowers",
-    "Numbers",
-    "Letters"
+    "To draw pretty flowers",
+    "To help you learn English",
+    "To look at green plants",
+    "To keep at home only"
    ],
    "a": 1,
-   "why": "The book has pretty flowers on the cover.",
+   "why": "The book is for learning English. While it has flowers on the cover, that is not its purpose.",
    "p": 2,
    "lv": 1,
    "s": 0
   },
   {
-   "q": "Who made the English book for the students?",
+   "q": "Who paid for your book so you can have it for free?",
    "o": [
-    "The Teacher",
-    "The Students",
-    "The NCTB",
-    "The Government"
+    "Your teacher",
+    "The artists",
+    "The government",
+    "Your friends"
    ],
    "a": 2,
-   "why": "The NCTB made this book.",
+   "why": "The government provides the book for free. Teachers and artists helped make it, but they do not pay for it.",
    "p": 3,
    "lv": 1,
    "s": 2
   },
   {
-   "q": "What does the book help you to do?",
+   "q": "Why do we use our brain when reading this book?",
    "o": [
-    "Draw pictures",
-    "Think and speak well",
-    "Sing songs",
-    "Read stories"
+    "To look at pictures",
+    "To think about words",
+    "To draw new words",
+    "To speak to teachers"
    ],
    "a": 1,
-   "why": "The book helps you learn English, think and speak well.",
+   "why": "Reading involves thinking about words, not just looking at pictures.",
    "p": 4,
    "lv": 2,
-   "s": 3
+   "s": 4
   },
   {
-   "q": "Which of these will we learn in this book?",
+   "q": "If you want to find where Unit 1 starts, where do you look?",
    "o": [
-    "Cooking",
-    "Dancing",
-    "Rhymes",
-    "Painting"
+    "At the list of pages",
+    "At the end of the book",
+    "At the teacher's book",
+    "At the alphabet unit"
    ],
-   "a": 2,
-   "why": "The book includes learning rhymes, letters, and numbers.",
+   "a": 0,
+   "why": "The list of pages shows you what you will learn and where to find it.",
    "p": 5,
-   "lv": 1,
-   "s": 5
+   "lv": 2,
+   "s": 6
   },
   {
-   "q": "What is the name of Unit 1?",
+   "q": "Where is it appropriate to greet people?",
    "o": [
-    "My Book",
-    "Greetings and Farewells",
-    "Hello Friends",
-    "The English Class"
-   ],
-   "a": 1,
-   "why": "Unit 1 is called Greetings and Farewells.",
-   "p": 6,
-   "lv": 1,
-   "s": 7
-  },
-  {
-   "q": "What can you say to your teacher in the morning?",
-   "o": [
-    "Good Night",
-    "Good Morning",
-    "Goodbye",
-    "Hello"
-   ],
-   "a": 1,
-   "why": "We can say Good Morning to our teacher.",
-   "p": 7,
-   "lv": 3,
-   "s": 8
-  },
-  {
-   "q": "When someone asks how you are, what can you say?",
-   "o": [
-    "I am a student",
-    "I am fine. Thank you.",
-    "Good Morning",
-    "Hello"
-   ],
-   "a": 1,
-   "why": "We can answer I am fine. Thank you.",
-   "p": 7,
-   "lv": 3,
-   "s": 8
-  },
-  {
-   "q": "Who can you say Good Morning to in pairs?",
-   "o": [
-    "Only boys",
-    "Only girls",
-    "A boy or a girl",
-    "Only teachers"
+    "Only at school",
+    "Only at home",
+    "Everywhere",
+    "Only in the morning"
    ],
    "a": 2,
-   "why": "You can say Good Morning to a boy or a girl with a partner.",
-   "p": 8,
+   "why": "Greetings are for everywhere, not just school or home.",
+   "p": 6,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Why do we say 'Good morning' when the sun rises?",
+   "o": [
+    "To show we are happy",
+    "To tell the sun to rise",
+    "Because it is school time",
+    "To be quiet"
+   ],
+   "a": 0,
+   "why": "It shows we are happy to see others and start the day nicely.",
+   "p": 7,
    "lv": 2,
    "s": 10
   },
   {
-   "q": "If a teacher says 'Good Morning, students', what should students say?",
+   "q": "What should you do when you enter your classroom?",
    "o": [
-    "Hello teacher",
-    "I am fine",
-    "Good Morning, teacher",
-    "Thank you"
+    "Sit down quickly",
+    "Greet your teacher",
+    "Ask a friend how they are",
+    "Look for your book"
    ],
-   "a": 2,
-   "why": "Students can say Good Morning, teacher.",
+   "a": 1,
+   "why": "It is polite to greet your teacher first when entering the class.",
    "p": 9,
    "lv": 3,
-   "s": 11
+   "s": 13
   },
   {
-   "q": "What is a friendly way to start a conversation with a friend?",
+   "q": "Why do we ask 'How are you?' to a friend?",
    "o": [
-    "Goodbye",
-    "Hello",
+    "To show we care",
+    "To start a game",
+    "To hear them talk",
+    "To be loud"
+   ],
+   "a": 0,
+   "why": "Asking shows you care about how your friend feels.",
+   "p": 10,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "If a friend asks how you are, what is the most polite answer?",
+   "o": [
+    "I am fine.",
+    "I am fine, thank you.",
+    "Thank you.",
+    "How are you?"
+   ],
+   "a": 1,
+   "why": "Saying thank you shows good manners after answering.",
+   "p": 11,
+   "lv": 3,
+   "s": 17
+  },
+  {
+   "q": "You see your teacher at the store. What should you say?",
+   "o": [
+    "Good morning, teacher",
+    "How are you?",
+    "I am fine",
+    "Thank you"
+   ],
+   "a": 0,
+   "why": "You should greet your teacher whenever you see them, not just in class.",
+   "p": 9,
+   "lv": 3,
+   "s": 13
+  },
+  {
+   "q": "Your friend says 'How are you?'. You are happy. What do you say?",
+   "o": [
+    "I am fine, thank you.",
+    "I am happy.",
+    "Good morning.",
+    "Thank you."
+   ],
+   "a": 0,
+   "why": "This is the standard polite response to the question 'How are you?'.",
+   "p": 11,
+   "lv": 3,
+   "s": 17
+  },
+  {
+   "q": "What is the total number of people mentioned who helped make the book: Writers, Artists, and Government?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "a": 2,
+   "why": "There are three groups: Writers, Artists, and Government.",
+   "p": 3,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "If you wake up and see your mother, what should you say?",
+   "o": [
+    "How are you?",
+    "Good morning",
     "Thank you",
     "I am fine"
    ],
    "a": 1,
-   "why": "We can say Hello to our friends.",
-   "p": 10,
+   "why": "Saying 'Good morning' is the correct way to start the day with someone.",
+   "p": 7,
    "lv": 3,
-   "s": 12
+   "s": 10
   },
   {
-   "q": "What question do we ask to know how a friend is doing?",
+   "q": "What is the first thing you learn in the book?",
    "o": [
-    "Who are you?",
-    "How are you?",
-    "Where are you?",
-    "What is this?"
-   ],
-   "a": 1,
-   "why": "We can ask How are you?",
-   "p": 10,
-   "lv": 2,
-   "s": 12
-  },
-  {
-   "q": "If you say 'Hello, Sakib!', and he says 'Fine, thanks', what did he answer?",
-   "o": [
-    "His name",
-    "His age",
-    "How he is",
-    "Where he is"
+    "Alphabet",
+    "Instructions",
+    "Greetings",
+    "Thinking"
    ],
    "a": 2,
-   "why": "Fine, thanks is an answer to how someone is.",
-   "p": 11,
-   "lv": 2,
-   "s": 14
-  },
-  {
-   "q": "What can you learn besides letters and numbers in the book?",
-   "o": [
-    "Cooking",
-    "Animals",
-    "Sports",
-    "Driving"
-   ],
-   "a": 1,
-   "why": "We will also learn about animals and rhymes.",
+   "why": "Unit 1 is about greetings, which is where the book starts.",
    "p": 5,
    "lv": 1,
-   "s": 5
+   "s": 6
   },
   {
-   "q": "What is a short way to say 'I am fine, thank you'?",
+   "q": "Why do we say 'Thank you' after saying 'I am fine'?",
    "o": [
-    "Hello",
-    "Fine, thanks",
-    "Good Morning",
-    "Goodbye"
+    "To be polite",
+    "To ask a question",
+    "To finish the day",
+    "To greet the teacher"
    ],
-   "a": 1,
-   "why": "You can say Fine, thanks.",
+   "a": 0,
+   "why": "Saying thank you is part of being polite when someone asks about you.",
    "p": 11,
    "lv": 2,
-   "s": 14
+   "s": 17
   },
   {
-   "q": "What is the main purpose of the English book?",
+   "q": "If you have 2 friends and you greet both, how many people did you greet?",
    "o": [
-    "To draw flowers",
-    "To learn English",
-    "To count animals",
-    "To read rhymes"
+    "One",
+    "Two",
+    "Three",
+    "Zero"
    ],
    "a": 1,
-   "why": "This book helps you learn English.",
-   "p": 4,
-   "lv": 2,
-   "s": 3
+   "why": "Greeting 2 friends means you greeted 2 people.",
+   "p": 6,
+   "lv": 3,
+   "s": 8
   }
  ],
  "fill": [
   {
-   "t": "We say ___ to our teacher in the morning.",
+   "t": "In the morning, we say ___.",
    "o": [
     "Good morning",
-    "Hello",
+    "Good night",
     "Goodbye"
    ],
    "a": 0,
-   "s": 8
+   "s": 10
   },
   {
-   "t": "When someone asks how you are, you can say I am ___ .",
+   "t": "When someone asks how you are, say I am ___.",
    "o": [
     "fine",
     "sad",
     "angry"
    ],
    "a": 0,
-   "s": 12
-  },
-  {
-   "t": "A student can say ___ to a friend.",
-   "o": [
-    "Hello",
-    "Goodbye",
-    "Stop"
-   ],
-   "a": 0,
-   "s": 12
+   "s": 17
   }
  ],
  "match": [
   [
-   "NCTB",
-   "Made the book"
+   "Sun rises",
+   "Say Good morning"
   ],
   [
-   "Unit 1",
-   "Greetings and Farewells"
+   "Enter classroom",
+   "Greet teacher"
   ],
   [
-   "Hello",
-   "Say to friends"
+   "See a friend",
+   "Ask How are you"
   ],
   [
-   "Good Morning",
-   "Say to teacher"
-  ],
-  [
-   "Flowers",
-   "On the cover"
+   "Someone asks you",
+   "Say I am fine"
   ]
  ],
  "sort": {
   "bins": [
-   "Things to Learn",
-   "People to Greet"
+   "People who made the book",
+   "Things we do in Unit 1"
   ],
   "items": [
    [
-    "Letters",
+    "Writers",
     0
    ],
    [
-    "Numbers",
+    "Artists",
     0
    ],
    [
-    "Animals",
+    "Government",
     0
    ],
    [
-    "Rhymes",
-    0
-   ],
-   [
-    "Teacher",
+    "Saying hello",
     1
    ],
    [
-    "Friends",
+    "Asking how are you",
     1
    ],
    [
-    "Sakib",
+    "Saying thank you",
     1
    ]
   ]
  },
  "order": {
-  "title": "Book Pages Order",
+  "title": "Steps to greet a friend",
   "items": [
-   "Cover",
-   "NCTB Info",
-   "Learning Goals",
-   "Contents",
-   "Unit 1"
+   "See a friend",
+   "Ask How are you",
+   "Listen to answer",
+   "Say Thank you"
   ]
  },
  "written": [
   {
-   "stem": "Answer the questions based on the book.",
+   "stem": "Answer these questions about greetings.",
    "parts": [
     {
-     "q": "Who made your English book?",
+     "q": "What do you say to your teacher when you enter the classroom?",
      "m": 1,
-     "a": "The NCTB made the book."
+     "a": "Good morning, teacher."
     },
     {
-     "q": "What is the name of Unit 1?",
+     "q": "What do you say when a friend asks how you are?",
      "m": 1,
-     "a": "Unit 1 is called Greetings and Farewells."
+     "a": "I am fine, thank you."
     },
     {
-     "q": "What do you say when you are fine?",
+     "q": "Why do we say Good morning?",
      "m": 1,
-     "a": "I say I am fine. Thank you."
+     "a": "To start the day nicely and show we are happy."
     }
    ]
   }
  ],
  "think": [
-  "How do you greet your teacher at your school?",
-  "How do you say hello to your neighbors in your village?"
+  "Who is the first person you see when you wake up?",
+  "Can you say Good morning to your teacher tomorrow?"
  ],
- "scenes": [
-  {
-   "title": "Classroom Stage",
-   "at": 8,
-   "parts": [
-    {
-     "n": "Teacher",
-     "d": "The teacher greets the students.",
-     "s": "capsule",
-     "p": [
-      0,
-      1,
-      0
-     ],
-     "z": [
-      0.5,
-      2
-     ],
-     "c": "#ffccaa"
-    },
-    {
-     "n": "Student 1",
-     "d": "A student listening to the teacher.",
-     "s": "capsule",
-     "p": [
-      -1,
-      0,
-      0
-     ],
-     "z": [
-      0.4,
-      1.2
-     ],
-     "c": "#aaccff"
-    },
-    {
-     "n": "Student 2",
-     "d": "A student listening to the teacher.",
-     "s": "capsule",
-     "p": [
-      1,
-      0,
-      0
-     ],
-     "z": [
-      0.4,
-      1.2
-     ],
-     "c": "#ffccaa"
-    },
-    {
-     "n": "Chair 1",
-     "d": "Where the student sits.",
-     "s": "box",
-     "p": [
-      -1,
-      0.5,
-      0
-     ],
-     "z": [
-      0.5,
-      0.5,
-      0.5
-     ],
-     "c": "#8b4513"
-    },
-    {
-     "n": "Chair 2",
-     "d": "Where the student sits.",
-     "s": "box",
-     "p": [
-      1,
-      0.5,
-      0
-     ],
-     "z": [
-      0.5,
-      0.5,
-      0.5
-     ],
-     "c": "#8b4513"
-    },
-    {
-     "n": "Table",
-     "d": "The teacher's desk.",
-     "s": "box",
-     "p": [
-      0,
-      0.5,
-      -1
-     ],
-     "z": [
-      1,
-      1,
-      1
-     ],
-     "c": "#deb887"
-    },
-    {
-     "n": "Floor",
-     "d": "The ground in the classroom.",
-     "s": "cylinder",
-     "p": [
-      0,
-      0,
-      0
-     ],
-     "z": [
-      3,
-      3,
-      0.1
-     ],
-     "c": "#eeeeee"
-    }
-   ]
-  }
- ],
+ "scenes": [],
  "acts": [
   {
    "k": "story",
-   "at": 8,
-   "title": "What do you do?",
-   "text": "You walk into the classroom in the morning. Your teacher is there. What do you say?",
+   "at": 13,
+   "title": "Greeting your teacher",
+   "text": "You walk into your Class 1 classroom in the morning and see your teacher at the desk. What do you say?",
    "options": [
     {
-     "t": "Say 'Good Morning, teacher!'",
+     "t": "Say Good morning, teacher!",
      "ok": true,
-     "say": "The teacher smiles and says 'Good Morning!' back to you."
+     "say": "Your teacher smiles and says Good morning! back."
     },
     {
-     "t": "Say nothing and walk past.",
+     "t": "Sit down quietly without saying anything.",
      "ok": false,
-     "say": "The teacher looks a bit sad. Try saying hello next time!"
+     "say": "It is always polite to greet your teacher when you enter."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 15,
+   "title": "Tap everything that is a polite morning greeting or response",
+   "text": "Select all the polite phrases you can use when meeting someone in the morning.",
+   "options": [
+    {
+     "t": "Good morning",
+     "ok": true,
+     "say": "Good morning is used to greet someone in the early part of the day."
     },
     {
-     "t": "Say 'Goodbye, teacher!'",
+     "t": "How are you?",
+     "ok": true,
+     "say": "Asking How are you? shows that you care about your friend."
+    },
+    {
+     "t": "Thank you",
+     "ok": true,
+     "say": "Thank you is a polite word to say when answering."
+    },
+    {
+     "t": "Good night",
      "ok": false,
-     "say": "The teacher looks confused. It is morning, not time to go home yet!"
+     "say": "Good night is used before going to sleep at night."
     }
    ]
   }
@@ -644,7 +793,7 @@
    "x": 0.7,
    "y": 0.8,
    "k": "q",
-   "i": 12
+   "i": 13
   },
   {
    "p": 6,
@@ -664,43 +813,36 @@
    "p": 7,
    "x": 0.518,
    "y": 0.775,
-   "k": "3d",
-   "i": 0
-  },
-  {
-   "p": 8,
-   "x": 0.511,
-   "y": 0.385,
    "k": "q",
-   "i": 7
+   "i": 12
   },
   {
    "p": 9,
    "x": 0.667,
    "y": 0.265,
    "k": "q",
-   "i": 8
+   "i": 6
+  },
+  {
+   "p": 9,
+   "x": 0.672,
+   "y": 0.485,
+   "k": "q",
+   "i": 9
   },
   {
    "p": 10,
    "x": 0.7,
    "y": 0.265,
    "k": "q",
-   "i": 9
-  },
-  {
-   "p": 10,
-   "x": 0.375,
-   "y": 0.515,
-   "k": "q",
-   "i": 10
+   "i": 7
   },
   {
    "p": 11,
    "x": 0.511,
    "y": 0.575,
    "k": "q",
-   "i": 11
+   "i": 8
   }
  ]
 }

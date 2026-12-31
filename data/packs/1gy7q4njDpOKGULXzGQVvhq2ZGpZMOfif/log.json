@@ -1,0 +1,190 @@
+{
+ "1": {
+  "at": "2026-12-31T14:56:58.405Z",
+  "title": "Greetings, Farewells, Introductions and Numbers",
+  "from": 6,
+  "to": 25,
+  "pages": 20,
+  "read": 20,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 15,
+    "steps": 13,
+    "q": 10,
+    "asked": 10,
+    "d3": 0
+   },
+   {
+    "from": 16,
+    "to": 25,
+    "steps": 14,
+    "q": 5,
+    "asked": 5,
+    "d3": 1
+   }
+  ],
+  "steps": 27,
+  "q": 15,
+  "d3": 1,
+  "pagesAdded": [
+   6
+  ],
+  "facts": 0,
+  "added": 29,
+  "found": [
+   {
+    "p": 6,
+    "t": "Unit 1 is about greetings and numbers."
+   },
+   {
+    "p": 6,
+    "t": "Unit 2 is about friends and family."
+   },
+   {
+    "p": 6,
+    "t": "Unit 3 is about commands and instructions."
+   },
+   {
+    "p": 6,
+    "t": "Unit 4 is about sounds and numbers."
+   },
+   {
+    "p": 6,
+    "t": "Unit 7 is about saving water."
+   },
+   {
+    "p": 6,
+    "t": "Unit 8 is about facts and fables."
+   },
+   {
+    "p": 7,
+    "t": "Fatiha asks Sanjoy for his name."
+   },
+   {
+    "p": 7,
+    "t": "Sanjoy says he is good and asks how she is."
+   },
+   {
+    "p": 7,
+    "t": "Fatiha says she is also good."
+   },
+   {
+    "p": 9,
+    "t": "A student says their name, game, colour, and flower."
+   },
+   {
+    "p": 10,
+    "t": "Sakiba likes football."
+   },
+   {
+    "p": 10,
+    "t": "Zahid likes cricket."
+   },
+   {
+    "p": 10,
+    "t": "Both like English."
+   },
+   {
+    "p": 13,
+    "t": "Rita is Faria's cousin."
+   },
+   {
+    "p": 13,
+    "t": "Rahat replies nicely to 'Nice to meet you'."
+   },
+   {
+    "p": 15,
+    "t": "Namira says she is going to buy medicines."
+   },
+   {
+    "p": 16,
+    "t": "This page teaches how to say goodbye and sing a goodbye song."
+   },
+   {
+    "p": 16,
+    "t": "It shows two boys saying good night and see you tomorrow or in the morning."
+   },
+   {
+    "p": 17,
+    "t": "It asks to fill in blanks for conversations: saying good evening, introducing a friend, and saying nice to meet you."
+   },
+   {
+    "p": 17,
+    "t": "It also practices asking how someone is and saying goodbye."
+   },
+   {
+    "p": 18,
+    "t": "It lists numbers 1 to 30."
+   },
+   {
+    "p": 19,
+    "t": "This page shows a blank calendar for June 2026. It asks the student to fill in the numbers 1 to 30 in the correct boxes."
+   },
+   {
+    "p": 20,
+    "t": "It asks to match cardinal numbers 1-9 with their names in words."
+   },
+   {
+    "p": 20,
+    "t": "It asks to fill in missing numbers in words, find the previous number in a box, and find the next number in a box."
+   },
+   {
+    "p": 21,
+    "t": "Jerin lives with her family."
+   },
+   {
+    "p": 22,
+    "t": "This page practices filling in blanks with words like school, class, family, and lives."
+   },
+   {
+    "p": 22,
+    "t": "It also asks the student to complete a table with their own personal information."
+   },
+   {
+    "p": 24,
+    "t": "It asks to fill in blanks in a conversation where Laila introduces her friend Mamun to Sagor."
+   },
+   {
+    "p": 25,
+    "t": "It describes a game where students make a line in order from 11 to 20."
+   }
+  ],
+  "left": [],
+  "readIn": 47,
+  "writtenIn": 339,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it, gemma-4-31b-it",
+  "clock": {
+   "read": [
+    2,
+    42,
+    15
+   ],
+   "3d": [
+    2,
+    409,
+    0
+   ],
+   "check": [
+    4,
+    61,
+    71
+   ],
+   "add": [
+    3,
+    20,
+    0
+   ]
+  },
+  "score": 99,
+  "before": 61,
+  "better": "gemini-3.8-flash, gemini-3.6-flash",
+  "pics": 24,
+  "ex": 27,
+  "v": 2
+ }
+}

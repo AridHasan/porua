@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2026-12-31T03:22:29.845Z",
+  "at": "2026-12-31T14:55:32.866Z",
   "title": "Unit-1 Greetings and Farewells",
   "from": 2,
   "to": 11,
@@ -13,30 +13,80 @@
    {
     "from": 2,
     "to": 11,
-    "steps": 16,
-    "q": 15,
+    "steps": 19,
+    "q": 16,
     "asked": 16,
-    "d3": 1
+    "d3": 0
    }
   ],
-  "steps": 16,
-  "q": 15,
-  "d3": 1,
-  "pagesAdded": [],
+  "steps": 19,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
   "facts": 0,
-  "added": 10,
+  "added": 39,
   "found": [
+   {
+    "p": 2,
+    "t": "This is the cover page of the 'English For Today' textbook for Class One, prescribed by the National Curriculum and Textbook Board, Bangladesh for the academic year 2023."
+   },
    {
     "p": 2,
     "t": "It features a stylized illustration of two green plants with red flowers."
    },
    {
     "p": 3,
-    "t": "The book is for free distribution by the Government of the People's Republic of Bangladesh."
+    "t": "This page contains publication details."
+   },
+   {
+    "p": 3,
+    "t": "It is published by the National Curriculum and Textbook Board, Bangladesh, located in Motijheel Commercial Area, Dhaka-1000."
+   },
+   {
+    "p": 3,
+    "t": "The first edition was published in October 2022, the revised edition in November 2024, and a reprint in September 2025."
+   },
+   {
+    "p": 3,
+    "t": "It lists the writers and compilers: M S Hoque, Dr. Md. Zulfeqar Haider, Sofiqul Islam, Md. Babul Akhter, Naina Shahzadi, and Mohd. Golam Mostafa."
+   },
+   {
+    "p": 3,
+    "t": "Art direction was by Hashem Khan, and illustrators were Mamun Hossain and Nargis Akter Punom."
+   },
+   {
+    "p": 4,
+    "t": "The preface explains that the Ibtedaie level of Madrasah education provides the foundation for primary education."
+   },
+   {
+    "p": 4,
+    "t": "The National Curriculum and Textbook Board (NCTB) has implemented an integrated curriculum to update primary education, making it more life-oriented and productive, while considering children's mental"
+   },
+   {
+    "p": 4,
+    "t": "The textbook is a key component of this curriculum, designed to be interactive and enjoyable to support the balanced psycho-physical development of children."
    },
    {
     "p": 4,
     "t": "The revised textbook aims to address the growing need for English language proficiency in the 21st century, focusing on four basic language skills, proper pronunciation, and critical thinking."
+   },
+   {
+    "p": 4,
+    "t": "The preface is signed by Professor Robiul Kabir Chowdhury, Chairman of the NCTB, in September 2025."
+   },
+   {
+    "p": 5,
+    "t": "This is the table of contents."
+   },
+   {
+    "p": 5,
+    "t": "Unit-1 is 'Greetings and Farewells' and includes lessons on 'Good Morning' and 'How Are You?'."
    },
    {
     "p": 5,
@@ -55,49 +105,127 @@
     "t": "Unit-5 is 'Rhymes and Sounds' with lessons on animal sounds, where you live, and a family tree."
    },
    {
+    "p": 5,
+    "t": "Page numbers for each lesson are listed."
+   },
+   {
+    "p": 6,
+    "t": "This page introduces Unit-1: 'Greetings and Farewells'."
+   },
+   {
+    "p": 6,
+    "t": "It serves as a title page for the unit, featuring a stylized illustration of two green plants with red flowers on a light yellow background."
+   },
+   {
+    "p": 7,
+    "t": "This page begins Lesson 1: 'Good Morning (1)'."
+   },
+   {
+    "p": 7,
+    "t": "Exercise A asks students to look at a picture of a teacher and students greeting each other and identify who they are."
+   },
+   {
     "p": 7,
     "t": "Exercise B provides a short rhyme about saying 'Good morning' and asking 'How are you?' and responding 'I am fine. Thank you.'"
+   },
+   {
+    "p": 7,
+    "t": "Exercise C shows a teacher and students in a classroom, with speech bubbles showing them saying 'Good morning' to each other."
+   },
+   {
+    "p": 8,
+    "t": "This page continues Lesson 1: 'Good Morning (1)'."
+   },
+   {
+    "p": 8,
+    "t": "Exercise D shows a teacher and students in a classroom, with speech bubbles showing them saying 'Good morning' to each other in pairs."
+   },
+   {
+    "p": 8,
+    "t": "Exercise E shows two students, a girl and a boy, greeting each other with 'Good morning'."
+   },
+   {
+    "p": 9,
+    "t": "This page is Lesson 2: 'Good Morning (2)'."
+   },
+   {
+    "p": 9,
+    "t": "Exercise A shows a teacher greeting her students as a group with 'Good morning, students' and the students responding 'Good morning, teacher'."
+   },
+   {
+    "p": 9,
+    "t": "Exercise B shows the teacher greeting individual students, Tuly and Rafi, and they respond 'Good morning, teacher'."
+   },
+   {
+    "p": 9,
+    "t": "Exercise C shows students greeting each other in pairs: Kaiser and Monika, and Mala and Arina."
+   },
+   {
+    "p": 10,
+    "t": "This page is Lesson 3: 'How Are You? (1)'."
+   },
+   {
+    "p": 10,
+    "t": "Exercise A shows two students, Raju and Sheela, greeting each other with 'Hello'."
    },
    {
     "p": 10,
     "t": "Exercise B shows two students, Alam and Sheela, greeting each other, asking 'How are you, Alam?' and responding 'I am fine. Thank you. And you?' and 'Fine, thanks.'"
    },
    {
+    "p": 10,
+    "t": "Exercise C shows a teacher greeting a student, Shihab, and the student responding 'I am fine. Thank you. How are you, teacher?'"
+   },
+   {
+    "p": 11,
+    "t": "This page continues Lesson 3: 'How Are You? (1)'."
+   },
+   {
     "p": 11,
     "t": "Exercise D asks students to listen and say in pairs."
+   },
+   {
+    "p": 11,
+    "t": "It features a large illustration of two students, a girl and a girl, greeting each other with 'Hello, Sakib' and 'Hello, Sara', asking 'How are you?' and responding 'I am fine. Thank you. And you?' an"
    }
   ],
   "left": [],
   "readIn": 0,
-  "writtenIn": 623,
-  "by": "gemma-4-31b-it",
-  "checkedBy": "gemma-4-26b-a4b-it",
+  "writtenIn": 287,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemini-3.5-flash-lite",
   "clock": {
    "write": [
+    2,
+    9,
+    12
+   ],
+   "3d": [
     1,
-    16,
-    4
+    84,
+    0
+   ],
+   "add": [
+    2,
+    9,
+    0
    ],
    "check": [
     2,
-    13,
-    6
+    7,
+    26
    ],
    "quiz": [
     1,
-    81,
-    41
-   ],
-   "3d": [
-    2,
-    414,
-    121
-   ],
-   "add": [
-    1,
-    42,
-    0
+    8,
+    134
    ]
-  }
+  },
+  "score": 91,
+  "before": 84,
+  "better": "gemini-3.6-flash",
+  "pics": 14,
+  "ex": 19,
+  "v": 2
  }
 }

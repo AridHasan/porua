@@ -5,513 +5,652 @@
  "lang": "en",
  "from": 7,
  "to": 11,
- "by": "gemma-4-26b-a4b-it",
+ "by": "gemini-3.1-flash-lite",
  "checkedBy": "gemma-4-31b-it",
  "made": "2026-12-31",
- "at": "2026-12-31T04:29:13.714Z",
+ "at": "2026-12-31T14:57:24.498Z",
  "checked": true,
  "reviewed": false,
  "full": true,
- "hook": "How do you say hello and goodbye to your new friends?",
- "goal": "The student will be able to greet others, introduce themselves, ask about names, locations, and ages, and say goodbye politely.",
+ "v": 2,
+ "hook": "You see a new friend at school. You want to talk to them, but you do not know what to say first. How do you start?",
+ "goal": "you can greet people, tell them your name, where you live, how old you are, and say goodbye politely.",
  "summary": [
   {
-   "h": "Warm-up and Greetings",
-   "t": "We start by playing a game called Hello in a circle. Then we listen to Fatiha and Ashim greet each other. They learn to say good morning and ask for names.",
+   "h": "Say hello to start a talk",
+   "t": "When you see someone, you smile and say a word to let them know you are friendly. This is how we start a conversation. We call this a greeting.",
+   "ex": "You see your teacher at the market. You say, \"Hello, Teacher!\"",
+   "key": "A greeting is the first word we say to be friendly.",
+   "show": {
+    "k": "flow",
+    "title": "Starting a talk",
+    "a": [
+     "See a friend",
+     "Smile",
+     "Say Hello"
+    ],
+    "b": [
+     "You see someone you know",
+     "You show you are happy",
+     "The other person knows you want to talk"
+    ]
+   },
    "p": 7
   },
   {
-   "h": "Where do they live?",
-   "t": "Fatiha says she lives in Ukilpara. Ashim says he lives near the Town Hall. Ashim thinks Ukilpara is far away.",
+   "h": "Tell someone your name and ask for theirs",
+   "t": "After saying hello, you tell the person who you are. Then you ask them who they are. This helps you make new friends. This is called an introduction.",
+   "ex": "You meet a girl in the park. You say, \"Hello! I am Sumon. What is your name?\"",
+   "key": "Tell your name and ask for theirs to make a friend.",
+   "show": {
+    "k": "flow",
+    "title": "Making a friend",
+    "a": [
+     "Say Hello",
+     "Tell your name",
+     "Ask their name"
+    ],
+    "b": [
+     "Greeting first",
+     "I am Ashim",
+     "What is your name?"
+    ]
+   },
    "p": 7
   },
   {
-   "h": "Asking for Information",
-   "t": "You can learn to ask where someone lives. You can also use a dialogue template to share your own name and home.",
+   "h": "Tell someone where you live",
+   "t": "You can tell a friend where your house is. You can say the name of the area or a place nearby. This lets your friend know where you come from.",
+   "ex": "You tell your friend, \"I live near the Town Hall.\" or \"I live in Ukilpara.\"",
+   "key": "Use \"I live in...\" or \"I live near...\" to tell your home place.",
+   "p": 7
+  },
+  {
+   "h": "We say hello to start a talk.",
+   "t": "Stand in a circle with friends. Say hello to the person next. This starts our happy talk today.",
+   "ex": "When you meet your friend at school, say hello first.",
+   "key": "Say hello to start a talk.",
+   "show": {
+    "k": "flow",
+    "title": "Starting a talk",
+    "a": [
+     "Stand in circle",
+     "Look at friend",
+     "Say hello"
+    ],
+    "b": [
+     "Be with friends",
+     "Show you see them",
+     "Start the game"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "We tell our name to others.",
+   "t": "When someone asks, say your name. Ashim says, My name is Ashim. This helps us know friends.",
+   "ex": "If your name is Rahim, say, My name is Rahim.",
+   "slip": "Some think you only say your name. You must say the whole sentence.",
+   "key": "My name is [your name].",
+   "show": {
+    "k": "parts",
+    "title": "Telling your name",
+    "a": [
+     "My name",
+     "is",
+     "Ashim"
+    ],
+    "b": [
+     "Who I am",
+     "The link word",
+     "My own name"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "We talk about where we live.",
+   "t": "Some homes are near, some are far. Ashim says his home is far. We share where we live.",
+   "ex": "If your home is near the school, say my home is near.",
+   "key": "I live in [place name].",
+   "p": 7
+  },
+  {
+   "h": "We fill in our own words.",
+   "t": "Listen to the teacher's words. Repeat them back to learn. Then use your own name.",
+   "ex": "The teacher says Hello, I am Teacher. You say Hello, I am [your name].",
+   "key": "Listen, repeat, and fill in.",
+   "show": {
+    "k": "flow",
+    "title": "Learning a dialogue",
+    "a": [
+     "Listen",
+     "Repeat",
+     "Fill in"
+    ],
+    "b": [
+     "Hear the sounds",
+     "Say it aloud",
+     "Use your name"
+    ]
+   },
    "p": 8
   },
   {
-   "h": "Pair Work",
-   "t": "Look at Section D. Work with a partner. Complete the conversation together.",
+   "h": "We talk in pairs.",
+   "t": "Turn to your friend now. One asks, one answers back. This is how we practice.",
+   "ex": "Ask your friend, What is your name? Then listen to them.",
+   "slip": "Some talk to the teacher only. You must talk to your friend.",
+   "key": "Talk to your friend.",
    "p": 8
   },
   {
-   "h": "Asking how someone is",
-   "t": "It is good to ask how a person is doing. You can say you are fine or good. You can also thank the person for asking.",
+   "h": "Ask how someone is doing.",
+   "t": "Ask how your friend is doing. They answer that they are fine. This shows that you care.",
+   "ex": "You see cousin Raju. You ask how he is.",
+   "slip": "Some think How are you is only for sick people. It is for anyone you meet.",
+   "key": "Ask How are you to show care.",
+   "show": {
+    "k": "flow",
+    "title": "Checking on a friend",
+    "a": [
+     "Ask question",
+     "Get answer",
+     "Say thanks"
+    ],
+    "b": [
+     "How are you?",
+     "I am fine.",
+     "Thank you!"
+    ]
+   },
    "p": 9
   },
   {
-   "h": "Talking about Age",
-   "t": "We learn to ask how old someone is. You can say your age, like being seven or eight years old.",
+   "h": "Tell someone your age.",
+   "t": "Use numbers to say your age. Say how old you are. This shows your age in years.",
+   "ex": "Fatiha is seven years old. Ashim is eight years old.",
+   "key": "Say I am seven years old.",
+   "show": {
+    "k": "bars",
+    "title": "Ages in years",
+    "a": [
+     "Fatiha",
+     "Ashim"
+    ],
+    "b": [
+     "7",
+     "8"
+    ]
+   },
    "p": 9
   },
   {
-   "h": "How old are they?",
-   "t": "Ashim is eight years old. Fathia is seven years old.",
+   "h": "We ask how friends are.",
+   "t": "When you feel good, say so. Then ask your friend back. This shows you care.",
+   "ex": "Say I am happy, how are you to your friend.",
+   "key": "I am good, how are you?",
+   "show": {
+    "k": "parts",
+    "title": "Asking back",
+    "a": [
+     "I am good",
+     "How are you?"
+    ],
+    "b": [
+     "My feeling",
+     "Your turn to talk"
+    ]
+   },
    "p": 9
   },
   {
-   "h": "Saying Goodbye",
-   "t": "We learn to say goodbye when we have to go to class. You can say goodbye or see you again.",
+   "h": "Say goodbye politely",
+   "t": "When it is time to leave, you do not just walk away. You say a word to tell the person you are leaving. This is a kind way to end a talk. This is called a farewell.",
+   "ex": "You see a friend at the school gate. You say, \"Goodbye! See you tomorrow!\"",
+   "key": "A farewell is a kind way to say goodbye.",
+   "show": {
+    "k": "flow",
+    "title": "Ending a talk",
+    "a": [
+     "Need to go",
+     "Say why",
+     "Say goodbye"
+    ],
+    "b": [
+     "The bell rings for class",
+     "I have to go to class now",
+     "Goodbye! See you again."
+    ]
+   },
    "p": 10
   },
   {
-   "h": "Greeting a Friend",
-   "t": "Ahona greets Hridi. She asks how Hridi is. Ahona says she is okay but must go to class.",
+   "h": "We say goodbye when we leave.",
+   "t": "When it is time to go, say bye. You can say you are okay. This is a polite way.",
+   "ex": "When you leave the playground, say I am okay, goodbye!",
+   "key": "I have to go, goodbye!",
+   "show": {
+    "k": "flow",
+    "title": "Saying goodbye",
+    "a": [
+     "State feeling",
+     "Say goodbye",
+     "Leave"
+    ],
+    "b": [
+     "I am okay",
+     "Time to go",
+     "Walk to class"
+    ]
+   },
    "p": 10
   },
   {
-   "h": "Fun Animal Farewells",
-   "t": "We can use a rhyme to say goodbye to animals. Each animal has a special way to say goodbye.",
+   "h": "Use different ways to say goodbye",
+   "t": "You can say goodbye in many ways. Some are short, like \"Bye bye\". Some tell the person to be safe, like \"Take care\". Some say you will see them soon.",
+   "ex": "You say to your mother, \"Bye bye!\" before you go to school.",
+   "key": "There are many kind ways to say goodbye.",
+   "show": {
+    "k": "tree",
+    "title": "Ways to say goodbye",
+    "a": [
+     "Short",
+     "Care",
+     "Future"
+    ],
+    "b": [
+     "Bye bye",
+     "Take care",
+     "See you later"
+    ]
+   },
    "p": 11
   },
   {
-   "h": "Fun Farewells",
-   "t": "Learn fun ways to say goodbye. Say bye bye to a butterfly and see you later to an alligator. Say so long to King Kong and take a bow to a brown cow.",
+   "h": "We use rhymes to say bye.",
+   "t": "Rhymes make saying goodbye fun. We match names to words. See you later, alligator!",
+   "ex": "Try saying Bye bye to a butterfly!",
+   "slip": "Rhymes do not have to be true. They are just for fun.",
+   "key": "Rhyme to say goodbye.",
+   "show": {
+    "k": "tree",
+    "title": "Goodbye rhymes",
+    "a": [
+     "Animal",
+     "Rhyme"
+    ],
+    "b": [
+     "Penguin",
+     "See you soon"
+    ]
+   },
    "p": 11
   }
  ],
  "words": [
   {
-   "w": "Greetings",
-   "m": "Saying hello to someone."
+   "w": "Greeting",
+   "m": "The first word we say to start a talk."
   },
   {
-   "w": "Introductions",
-   "m": "Telling someone your name or information."
+   "w": "Introduction",
+   "m": "telling someone your name and asking for theirs."
   },
   {
-   "w": "Farewells",
-   "m": "Saying goodbye to someone."
+   "w": "Farewell",
+   "m": "Saying goodbye when you leave."
   },
   {
-   "w": "Dialogue",
-   "m": "A conversation between two people."
-  },
-  {
-   "w": "Age",
-   "m": "How old someone is."
+   "w": "Conversation",
+   "m": "Talking with another person."
   },
   {
    "w": "Location",
-   "m": "Where someone lives."
+   "m": "The name of the place where you live."
+  },
+  {
+   "w": "Age",
+   "m": "How many years old you are."
   }
  ],
  "cards": [
   {
-   "q": "How does Ashim respond to a greeting?",
-   "a": "He says good morning."
+   "q": "What is a greeting?",
+   "a": "A friendly word like 'Hello' to start a talk."
   },
   {
-   "q": "What does Fatiha ask Ashim?",
-   "a": "She asks for his name and where he lives."
+   "q": "What do you say to ask for a name?",
+   "a": "'What is your name?'"
   },
   {
-   "q": "Where does Ashim live?",
-   "a": "He lives near the Town Hall."
+   "q": "cards: What do you say to tell someone where you live?",
+   "a": "'I live in [place name].'"
   },
   {
-   "q": "What does Fatiha say she lives in?",
-   "a": "She lives in Ukilpara."
+   "q": "How do you ask how someone is doing?",
+   "a": "'How are you?'"
   },
   {
-   "q": "How do you ask someone's age?",
-   "a": "You ask how old they are."
+   "q": "How do you tell someone your age?",
+   "a": "'I am [number] years old.'"
   },
   {
-   "q": "What does Ashim say when Fatiha asks how he is?",
-   "a": "He says he is good."
-  },
-  {
-   "q": "What does Ahona say when she has to go to class?",
-   "a": "She says she has to go to class now."
-  },
-  {
-   "q": "What does Hridi say to Ahona?",
-   "a": "She says goodbye and see you again."
+   "q": "What is a farewell?",
+   "a": "'A friendly way to say goodbye when you leave.'"
   }
  ],
  "quiz": [
   {
-   "q": "What is the first thing we do in the lesson? ",
+   "q": "You see your friend in the morning. What is the first thing you should do to be friendly?",
    "o": [
-    "Hello in a circle",
-    "Playing a game",
-    "Listening to Fatiha and Ashim",
-    "All of the above"
+    "Ask their age",
+    "Smile and say hello",
+    "Tell them your name",
+    "Say goodbye"
    ],
-   "a": 0,
-   "why": "The lesson starts with a game called Hello in a circle.",
+   "a": 1,
+   "why": "Smiling and saying hello is the correct greeting to start a talk. Asking their age is too personal for the first word.",
    "p": 7,
-   "lv": 1,
+   "lv": 2,
    "s": 0
   },
   {
-   "q": "What can you ask someone to find out where they live?",
+   "q": "You meet a new boy at school. What should you say to make a friend?",
    "o": [
-    "Their name",
-    "Their age",
-    "Where they live",
-    "How they are"
+    "I am fine.",
+    "I live in Dhaka.",
+    "I am Rahim. What is your name?",
+    "Goodbye, see you later."
    ],
    "a": 2,
-   "why": "Step 1 teaches us how to ask where someone lives.",
-   "p": 8,
+   "why": "Telling your name and asking for theirs is the correct way to introduce yourself. Saying you are fine is an answer to a question, not an introduction.",
+   "p": 7,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "Your friend asks, 'Where do you live?' Which is the right way to answer?",
+   "o": [
+    "I am seven.",
+    "I live near the park.",
+    "I am fine.",
+    "Goodbye."
+   ],
+   "a": 1,
+   "why": "Using 'I live near' is the correct way to describe your home place. 'I am seven' tells your age, not your location.",
+   "p": 7,
    "lv": 2,
    "s": 2
   },
   {
-   "q": "If someone asks 'How are you?', what is a good answer?",
+   "q": "You see your friend at the shop. You ask, 'How are you?' Why do you ask this?",
    "o": [
-    "I am fine",
-    "I am seven",
-    "Goodbye",
-    "Hello"
-   ],
-   "a": 0,
-   "why": "You can say you are fine or good when asked how you are.",
-   "p": 9,
-   "lv": 2,
-   "s": 4
-  },
-  {
-   "q": "How do you say thank you in a conversation?",
-   "o": [
-    "I am fine",
-    "Thank you",
-    "Goodbye",
-    "Hello"
+    "Because they look sick",
+    "To show you care",
+    "To ask their name",
+    "To say goodbye"
    ],
    "a": 1,
-   "why": "It is good to thank the person for asking how you are.",
+   "why": "Asking 'How are you' shows care for anyone you meet. It is not only for people who are sick.",
    "p": 9,
-   "lv": 1,
-   "s": 4
+   "lv": 2,
+   "s": 8
   },
   {
-   "q": "How do you ask a friend's age?",
+   "q": "Fatiha is 7 years old. How will she say her age?",
    "o": [
-    "How old are you?",
-    "Where do you live?",
-    "How are you?",
-    "What is your name?"
+    "I am seven years old.",
+    "I live seven years.",
+    "I am fine seven.",
+    "My name is seven."
    ],
    "a": 0,
-   "why": "Step 3 is about learning to ask how old someone is.",
-   "p": 9,
-   "lv": 1,
-   "s": 5
-  },
-  {
-   "q": "If you are 8 years old, how do you say it?",
-   "o": [
-    "I am eight years old",
-    "I live in Dhaka",
-    "I am fine",
-    "Hello"
-   ],
-   "a": 0,
-   "why": "You can say your age, like being seven or eight years old.",
+   "why": "Using 'I am' with the number and 'years old' is the correct way to state age. Saying 'I live' is for location.",
    "p": 9,
    "lv": 3,
-   "s": 5
-  },
-  {
-   "q": "What do you say when you go to class?",
-   "o": [
-    "Good morning",
-    "Goodbye",
-    "How are you?",
-    "Hello"
-   ],
-   "a": 1,
-   "why": "We learn to say goodbye when we have to go to class.",
-   "p": 10,
-   "lv": 1,
-   "s": 7
-  },
-  {
-   "q": "What is another way to say goodbye?",
-   "o": [
-    "See you again",
-    "Good morning",
-    "Thank you",
-    "Hello"
-   ],
-   "a": 0,
-   "why": "You can also say see you again when saying goodbye.",
-   "p": 10,
-   "lv": 2,
-   "s": 7
-  },
-  {
-   "q": "What can we use to say goodbye to animals?",
-   "o": [
-    "A rhyme",
-    "A game",
-    "A song",
-    "A circle"
-   ],
-   "a": 0,
-   "why": "We can use a rhyme to say goodbye to animals.",
-   "p": 11,
-   "lv": 1,
    "s": 9
   },
   {
-   "q": "If you meet someone in the morning, what do you say?",
+   "q": "It is time to go home. What is a polite way to end your talk?",
    "o": [
-    "Good morning",
-    "Goodbye",
-    "Thank you",
-    "See you again"
+    "I am fine.",
+    "What is your name?",
+    "Goodbye! See you tomorrow!",
+    "I live near the school."
+   ],
+   "a": 2,
+   "why": "A farewell like 'Goodbye' is the kind way to end a talk. 'What is your name' is for starting a talk.",
+   "p": 10,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Your friend is going away. What can you say to tell them to be safe?",
+   "o": [
+    "Take care.",
+    "I am eight.",
+    "Hello.",
+    "I live here."
    ],
    "a": 0,
-   "why": "Step 0 teaches us to say good morning.",
+   "why": "'Take care' is a kind way to say goodbye and wish safety. 'Hello' is for starting a conversation.",
+   "p": 11,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "You meet a teacher. You say 'Hello'. What should you add to be polite?",
+   "o": [
+    "Teacher",
+    "Friend",
+    "Bye bye",
+    "How are you"
+   ],
+   "a": 0,
+   "why": "Adding 'Teacher' shows respect when greeting. 'Friend' is not usually used for a teacher.",
    "p": 7,
    "lv": 3,
    "s": 0
   },
   {
-   "q": "What do you say after someone asks how you are?",
+   "q": "Which of these is an example of a farewell?",
    "o": [
-    "I am fine, thank you",
-    "I am eight",
-    "I live in Dhaka",
-    "Goodbye"
+    "What is your name?",
+    "I live in the village.",
+    "See you later.",
+    "How are you?"
    ],
-   "a": 0,
-   "why": "It is good to say you are fine and thank them.",
-   "p": 9,
-   "lv": 3,
-   "s": 4
+   "a": 2,
+   "why": "'See you later' is used to end a talk. 'How are you' is used to start or continue a talk.",
+   "p": 11,
+   "lv": 1,
+   "s": 13
   },
   {
-   "q": "Which of these is an age?",
+   "q": "You want to tell a friend where you live. Which sentence is correct?",
    "o": [
-    "Seven years old",
-    "Fine",
-    "Goodbye",
-    "Hello"
+    "I am live in the city.",
+    "I live in the city.",
+    "I live name the city.",
+    "I am city."
    ],
-   "a": 0,
-   "why": "Seven years old is a way to say your age.",
-   "p": 9,
+   "a": 1,
+   "why": "'I live in' is the correct phrase. 'I am live' is grammatically incorrect.",
+   "p": 7,
    "lv": 2,
-   "s": 5
-  },
-  {
-   "q": "When do we say goodbye?",
-   "o": [
-    "When we go to class",
-    "When we meet",
-    "When we ask names",
-    "When we play"
-   ],
-   "a": 0,
-   "why": "We learn to say goodbye when we have to go to class.",
-   "p": 10,
-   "lv": 2,
-   "s": 7
-  },
-  {
-   "q": "Complete: 'How ___ are you?'",
-   "o": [
-    "old",
-    "where",
-    "how",
-    "what"
-   ],
-   "a": 0,
-   "why": "The question to ask age is 'How old are you?'",
-   "p": 9,
-   "lv": 3,
-   "s": 5
-  },
-  {
-   "q": "Complete: 'Where ___ you live?'",
-   "o": [
-    "do",
-    "are",
-    "is",
-    "am"
-   ],
-   "a": 0,
-   "why": "To ask where someone lives, we use 'Where do you live?'",
-   "p": 8,
-   "lv": 3,
    "s": 2
   },
   {
-   "q": "What do animals do in the rhyme?",
+   "q": "If you meet someone and say 'Goodbye' first, what mistake did you make?",
    "o": [
-    "Say goodbye",
-    "Play a game",
-    "Ask names",
-    "Sleep"
+    "You did not say hello first.",
+    "You did not ask their age.",
+    "You did not say where you live.",
+    "You did not say you are fine."
    ],
    "a": 0,
-   "why": "The rhyme is used to say goodbye to animals.",
-   "p": 11,
+   "why": "You must greet someone before you say goodbye. Saying goodbye first ends the talk before it starts.",
+   "p": 7,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Your friend says 'How are you?' What is the best way to answer?",
+   "o": [
+    "I am fine, thank you.",
+    "I am eight years old.",
+    "I live near the school.",
+    "Goodbye."
+   ],
+   "a": 0,
+   "why": "Answering 'I am fine' is the correct response to the question. 'I am eight' answers a question about age.",
+   "p": 9,
    "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "You have 2 friends. One is 7 and one is 8. How many years old are they together?",
+   "o": [
+    "9",
+    "14",
+    "15",
+    "16"
+   ],
+   "a": 2,
+   "why": "7 plus 8 equals 15. 14 is a mistake from adding 7 plus 7.",
+   "p": 9,
+   "lv": 3,
    "s": 9
   },
   {
-   "q": "Which phrase is a farewell?",
+   "q": "Why do we say 'See you later'?",
    "o": [
-    "See you again",
-    "Good morning",
-    "How are you?",
-    "What is your name?"
+    "To start a talk",
+    "To say we will meet again",
+    "To tell our age",
+    "To ask where someone lives"
    ],
-   "a": 0,
-   "why": "See you again is a way to say goodbye.",
-   "p": 10,
+   "a": 1,
+   "why": "It is a way to say you will see the person again. It is not used to start a talk.",
+   "p": 11,
    "lv": 2,
-   "s": 7
+   "s": 13
   },
   {
-   "q": "Is 'I am fine' a greeting or an answer?",
+   "q": "Which is the correct order to make a new friend?",
    "o": [
-    "An answer",
-    "A greeting",
-    "A question",
-    "A farewell"
+    "Goodbye, then Hello",
+    "Hello, then ask their name",
+    "Ask their age, then Hello",
+    "Ask where they live, then Hello"
    ],
-   "a": 0,
-   "why": "It is an answer to 'How are you?'",
-   "p": 9,
-   "lv": 2,
-   "s": 4
-  },
-  {
-   "q": "What do we do first in the lesson?",
-   "o": [
-    "Play Hello in a circle",
-    "Say goodbye",
-    "Ask age",
-    "Say rhymes"
-   ],
-   "a": 0,
-   "why": "The lesson starts with the Hello in a circle game.",
+   "a": 1,
+   "why": "You must say Hello to start, then ask their name. Saying goodbye first is wrong.",
    "p": 7,
-   "lv": 1,
-   "s": 0
+   "lv": 3,
+   "s": 1
   }
  ],
  "fill": [
   {
-   "t": "Fatiha greets Ashim and asks for his ___.",
+   "t": "To start a talk, you say a ___.",
    "o": [
-    "name",
-    "age",
-    "location"
+    "greeting",
+    "word",
+    "name"
    ],
    "a": 0,
    "s": 0
   },
   {
-   "t": "Ashim lives near the ___ Hall.",
+   "t": "When you tell someone your name, it is an ___.",
    "o": [
-    "Town",
-    "School",
-    "Market"
+    "introduction",
+    "farewell",
+    "greeting"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "To tell someone where you live, you say \"I ___ in...\"",
+   "o": [
+    "live",
+    "stay",
+    "am"
    ],
    "a": 0,
    "s": 2
   },
   {
-   "t": "When someone asks how you are, you can say you are ___.",
+   "t": "To show you care, you ask \"How ___ you?\"",
    "o": [
-    "fine",
-    "sad",
-    "angry"
+    "are",
+    "is",
+    "do"
    ],
    "a": 0,
-   "s": 4
+   "s": 8
   },
   {
-   "t": "You can tell someone your ___ is seven.",
+   "t": "To say your age, you say \"I ___ eight years old.\"",
    "o": [
-    "age",
-    "name",
-    "home"
-   ],
-   "a": 0,
-   "s": 5
-  },
-  {
-   "t": "We say ___ when we are leaving.",
-   "o": [
-    "goodbye",
-    "hello",
-    "morning"
-   ],
-   "a": 0,
-   "s": 7
-  },
-  {
-   "t": "We say bye bye to a ___.",
-   "o": [
-    "butterfly",
-    "lion",
-    "tiger"
+    "am",
+    "is",
+    "are"
    ],
    "a": 0,
    "s": 9
+  },
+  {
+   "t": "A ___ is a kind way to say goodbye.",
+   "o": [
+    "farewell",
+    "greeting",
+    "introduction"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "\"Take care\" is a way to say ___.",
+   "o": [
+    "goodbye",
+    "hello",
+    "welcome"
+   ],
+   "a": 0,
+   "s": 13
   }
  ],
  "match": [
   [
-   "Good morning",
-   "Greeting"
+   "Greeting",
+   "Hello"
   ],
   [
-   "Goodbye",
-   "Farewell"
+   "Farewell",
+   "Goodbye"
   ],
   [
-   "How old are you?",
-   "Asking age"
+   "Age",
+   "Seven years old"
   ],
   [
-   "Where do you live?",
-   "Asking home"
-  ],
-  [
-   "Thank you",
-   "Being polite"
-  ],
-  [
-   "I am fine",
-   "Answering how you are"
+   "Location",
+   "Near the park"
   ]
  ],
  "sort": {
   "bins": [
-   "Greetings",
-   "Farewells"
+   "Starting a talk",
+   "Ending a talk"
   ],
   "items": [
    [
     "Hello",
     0
-   ],
-   [
-    "Good morning",
-    0
-   ],
-   [
-    "Goodbye",
-    1
-   ],
-   [
-    "See you again",
-    1
-   ],
-   [
-    "Animal rhyme goodbye",
-    1
    ],
    [
     "What is your name?",
@@ -522,243 +661,109 @@
     0
    ],
    [
-    "Thank you",
+    "Goodbye",
+    1
+   ],
+   [
+    "See you later",
+    1
+   ],
+   [
+    "Take care",
     1
    ]
   ]
  },
  "order": {
-  "title": "Steps of the Lesson",
+  "title": "Steps to introduce yourself",
   "items": [
-   "Warm-up",
-   "Asking Information",
-   "Saying Goodbye"
+   "Say Hello",
+   "Tell your name",
+   "Ask their name"
   ]
  },
  "written": [
   {
+   "stem": "Write the correct response.",
    "parts": [
     {
-     "q": "What is the name of the game we play first?",
-     "m": 2,
-     "a": "The game is called Hello in a circle."
+     "q": "Your friend says: 'Hello! I am Ashim. What is your name?'",
+     "m": 5,
+     "a": "Hello! I am [Your Name]."
     },
     {
-     "q": "How do you ask someone their age?",
-     "m": 2,
-     "a": "You ask, 'How old are you?'"
+     "q": "Your friend asks: 'How are you?'",
+     "m": 5,
+     "a": "I am fine, thank you."
     },
     {
-     "q": "Write two ways to say goodbye.",
-     "m": 3,
-     "a": "You can say 'Goodbye' or 'See you again'."
+     "q": "You need to leave. What do you say?",
+     "m": 5,
+     "a": "Goodbye! See you later."
     }
    ]
   }
  ],
  "think": [
-  "How do you greet your teacher in the morning?",
-  "How do you say goodbye to your friends at school?"
+  "If you meet a new student in your class, what will you say first?",
+  "What are the different ways you say goodbye to your parents before you leave for school?"
  ],
  "scenes": [
   {
-   "title": "Greeting Friends",
-   "at": 0,
-   "parts": [
-    {
-     "n": "Floor",
-     "d": "The ground where the students stand.",
-     "s": "box",
-     "p": [
-      0,
-      -0.1,
-      0
-     ],
-     "z": [
-      6,
-      0.1,
-      6
-     ],
-     "c": "#cccccc"
-    },
-    {
-     "n": "Fatiha",
-     "d": "A student greeting her friend.",
-     "s": "capsule",
-     "p": [
-      -1,
-      1,
-      0
-     ],
-     "z": [
-      0.3,
-      2
-     ],
-     "c": "#ffccaa"
-    },
-    {
-     "n": "Ashim",
-     "d": "A student responding to the greeting.",
-     "s": "capsule",
-     "p": [
-      1,
-      1,
-      0
-     ],
-     "z": [
-      0.3,
-      2
-     ],
-     "c": "#ffccaa"
-    },
-    {
-     "n": "Fatiha's Head",
-     "d": "Fatiha's head.",
-     "s": "sphere",
-     "p": [
-      -1,
-      2.2,
-      0
-     ],
-     "z": [
-      0.2
-     ],
-     "c": "#ffccaa"
-    },
-    {
-     "n": "Ashim's Head",
-     "d": "Ashim's head.",
-     "s": "sphere",
-     "p": [
-      1,
-      2.2,
-      0
-     ],
-     "z": [
-      0.2
-     ],
-     "c": "#ffccaa"
-    }
-   ]
-  },
-  {
-   "title": "Animal Farewells",
-   "at": 9,
-   "parts": [
-    {
-     "n": "Grass",
-     "d": "The green ground for the animals.",
-     "s": "box",
-     "p": [
-      0,
-      -0.1,
-      0
-     ],
-     "z": [
-      6,
-      0.1,
-      6
-     ],
-     "c": "#228b22"
-    },
-    {
-     "n": "Butterfly",
-     "d": "A small flying insect.",
-     "s": "sphere",
-     "p": [
-      -1,
-      1,
-      0
-     ],
-     "z": [
-      0.1
-     ],
-     "c": "#ff69b4"
-    },
-    {
-     "n": "Polar Bear",
-     "d": "A big white bear from the cold.",
-     "s": "box",
-     "p": [
-      0,
-      0.5,
-      0
-     ],
-     "z": [
-      1,
-      1,
-      1.5
-     ],
-     "c": "#ffffff"
-    },
-    {
-     "n": "Crocodile",
-     "d": "A long green reptile.",
-     "s": "box",
-     "p": [
-      1,
-      0.2,
-      0
-     ],
-     "z": [
-      0.3,
-      0.3,
-      2
-     ],
-     "c": "#006400"
-    }
-   ]
+   "m": "house",
+   "at": 2,
+   "say": "Explore a home to talk about where you live."
   }
  ],
  "acts": [
   {
    "k": "story",
-   "at": 0,
-   "title": "What do you do?",
-   "text": "You meet your friend Ashim in the morning. What do you say?",
+   "at": 1,
+   "title": "Meeting a new student",
+   "text": "A new student sits next to you in class. What do you say first?",
    "options": [
     {
-     "t": "Good morning, Ashim!",
+     "t": "Say hello and tell your name.",
      "ok": true,
-     "say": "Ashim smiles and says, 'Good morning! How are you?'"
+     "say": "Great! Now you can be friends."
     },
     {
-     "t": "Goodbye, Ashim!",
+     "t": "Look away and stay quiet.",
      "ok": false,
-     "say": "Ashim looks confused. You just arrived, why are you leaving?"
+     "say": "They will not know who you are."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 4,
-   "title": "Tap everything that is a polite greeting",
-   "text": "Which of these are nice things to say when you meet someone?",
+   "at": 13,
+   "title": "Tap everything that is a farewell word",
+   "text": "Select all the polite ways to say goodbye.",
    "options": [
     {
-     "t": "Hello!",
+     "t": "Goodbye",
      "ok": true,
-     "say": "Yes, that is a friendly way to start!"
+     "say": "Yes, this is a standard farewell."
     },
     {
-     "t": "Good morning!",
-     "ok": true,
-     "say": "Yes, this is perfect for the morning!"
-    },
-    {
-     "t": "Go away!",
+     "t": "Hello",
      "ok": false,
-     "say": "No, that is not polite."
+     "say": "Hello is a greeting, not a farewell."
     },
     {
-     "t": "How are you?",
+     "t": "See you later",
      "ok": true,
-     "say": "Yes, asking about someone is very kind!"
+     "say": "Yes, this says goodbye for now."
     },
     {
-     "t": "I am seven.",
+     "t": "Take care",
+     "ok": true,
+     "say": "Yes, this is a caring farewell."
+    },
+    {
+     "t": "Good morning",
      "ok": false,
-     "say": "That tells your age, but it is not a greeting."
+     "say": "This is a greeting when you meet in the morning."
     }
    ]
   }
@@ -775,22 +780,22 @@
    "p": 7,
    "x": 0.789,
    "y": 0.865,
-   "k": "3d",
-   "i": 0
+   "k": "q",
+   "i": 1
   },
   {
    "p": 9,
    "x": 0.71,
    "y": 0.703,
    "k": "q",
-   "i": 2
+   "i": 3
   },
   {
    "p": 11,
    "x": 0.704,
    "y": 0.256,
-   "k": "3d",
-   "i": 1
+   "k": "q",
+   "i": 6
   },
   {
    "p": 11,
@@ -804,7 +809,7 @@
    "x": 0.77,
    "y": 0.384,
    "k": "q",
-   "i": 15
+   "i": 13
   }
  ]
 }
