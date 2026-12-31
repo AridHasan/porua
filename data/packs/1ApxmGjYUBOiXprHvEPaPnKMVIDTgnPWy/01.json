@@ -1,0 +1,1197 @@
+{
+ "book": "1ApxmGjYUBOiXprHvEPaPnKMVIDTgnPWy",
+ "no": 1,
+ "title": "Rational and Irrational Numbers",
+ "lang": "en",
+ "from": 6,
+ "to": 24,
+ "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-31b-it, gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T12:47:09.259Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Have you ever wondered how to find the side of a square field if you only know its total area?",
+ "goal": "Students will be able to identify perfect squares, calculate square roots using prime factorization and division, and solve real-life problems involving square numbers.",
+ "summary": [
+  {
+   "h": "Understanding Squares",
+   "t": "A square is a shape with equal sides. The area is the side length multiplied by itself. This is called squaring a number.",
+   "p": 6
+  },
+  {
+   "h": "What is a Rational Number?",
+   "t": "Rational numbers are numbers that can be expressed as a ratio of two integers. This includes natural numbers, integers, and fractions.",
+   "p": 6
+  },
+  {
+   "h": "Perfect Squares",
+   "t": "A perfect square is the result of squaring an integer. They never end in 2, 3, 7, or 8. They always end in 0, 1, 4, 5, 6, or 9.",
+   "p": 7
+  },
+  {
+   "h": "Prime Factorization",
+   "t": "To find a square root, break the number into prime factors. Group them into pairs. Multiply one factor from each pair to get the root.",
+   "p": 9
+  },
+  {
+   "h": "Division Method",
+   "t": "For large numbers, use the division method. Pair digits from the right and solve step-by-step. This helps find roots of any size.",
+   "p": 11
+  },
+  {
+   "h": "Solving Problems",
+   "t": "You can find the smallest number to add or subtract to make a number a perfect square. Use the remainder from the division method.",
+   "p": 13
+  },
+  {
+   "h": "Decimal Roots",
+   "t": "Find roots of decimals by pairing digits from the decimal point. Add zeros if needed to complete pairs.",
+   "p": 14
+  },
+  {
+   "h": "Decimal Square Roots",
+   "t": "For each pair of zeros in a decimal number, one zero is put after the decimal point in the square root. To find approximate square roots up to three decimal places, take at least 6 digits after the decimal. Round up if the next digit is 5 or more.",
+   "p": 15
+  },
+  {
+   "h": "Decimal Square Roots",
+   "t": "When finding a square root of a decimal, for every pair of zeros after the decimal point, place one zero after the decimal point in the answer.",
+   "p": 15
+  },
+  {
+   "h": "Approximate Value Rules",
+   "t": "To find a square root up to two decimal places, first determine it up to three decimal places. If the next digit is 0 to 4, do not add 1. If it is 5 to 9, add 1 to the previous digit.",
+   "p": 16
+  },
+  {
+   "h": "Fraction Square Roots",
+   "t": "A fraction is a perfect square fraction when both its numerator and denominator are perfect squares. The square root of a fraction is found by dividing the square root of the numerator by the square root of the denominator. Non-perfect denominators can be made into perfect squares by multiplication.",
+   "p": 16
+  },
+  {
+   "h": "Rounding in Square Roots",
+   "t": "If the next digit after the decimal place is 0, 1, 2, 3, or 4, do not add 1 to the previous digit.",
+   "p": 16
+  },
+  {
+   "h": "Perfect Square Fractions",
+   "t": "A fraction is a perfect square if both the numerator and denominator of its simplest form are perfect squares.",
+   "p": 16
+  },
+  {
+   "h": "Rational Numbers",
+   "t": "Natural numbers and fractions can be expressed as ratios of two natural numbers. Decimal numbers like 0.1 and 1.5 can be written in fractional forms like 1 over 10 and 15 over 10. Zero is also a fractional number, making all natural numbers and fractions rational numbers.",
+   "p": 17
+  },
+  {
+   "h": "Mixed Fractions and Non-Squares",
+   "t": "You can find the square root of a mixed fraction. If the denominator is not a perfect square, multiply it to make it one.",
+   "p": 17
+  },
+  {
+   "h": "Irrational Numbers",
+   "t": "Irrational numbers have decimal digits that never end and never repeat in a regular pattern. Numbers that cannot be written as a ratio of two integers are irrational. The square root of any number that is not a perfect square is an irrational number.",
+   "p": 18
+  },
+  {
+   "h": "Irrational Numbers",
+   "t": "Irrational numbers cannot be written as a ratio of two integers. Their decimals never end and never repeat in a pattern, like √2, √3, √5, and √6.",
+   "p": 18
+  },
+  {
+   "h": "Number Line Representation",
+   "t": "Rational and irrational numbers can be represented on a number line. Fractions like 3 over 4 and approximate values of irrational numbers like square root of 3 can be marked by dividing segments into equal parts.",
+   "p": 19
+  },
+  {
+   "h": "Word Problems on Trees and Scouts",
+   "t": "Problems involving planting trees in square gardens or arranging scout teams in square forms require finding square roots or least common multiples. To make a number a perfect square, multiply or divide by the prime factors that lack pairs.",
+   "p": 19
+  },
+  {
+   "h": "Representing √3",
+   "t": "To mark √3 on a number line, divide the space between 1 and 2 into 10 equal parts and mark the 7th part for an approximate value.",
+   "p": 19
+  },
+  {
+   "h": "Practical Application",
+   "t": "A scout team can be arranged in a square by finding the LCM of rows and multiplying by 5 to create a perfect square.",
+   "p": 20
+  },
+  {
+   "h": "Division and Addition for Squares",
+   "t": "If a number is not a perfect square, you can find the least number to divide to make it a perfect square using prime factorization. By using long division, you can find the remainder and determine the least number to add to make the total sum a perfect square.",
+   "p": 21
+  },
+  {
+   "h": "Rational Square Roots",
+   "t": "The square root of 12/27 is 2/3. Since this can be written as a fraction, it is a rational number.",
+   "p": 21
+  },
+  {
+   "h": "Exercises and Sample Questions",
+   "t": "Practice exercises test skills on finding square roots of complex decimals, fractions, and solving real-life word problems involving money, wages, and troop formations.",
+   "p": 22
+  },
+  {
+   "h": "Unit Digits of Squares",
+   "t": "If a number ends in the digit 2 or 8, the last digit of its square will always be 4.",
+   "p": 22
+  }
+ ],
+ "words": [
+  {
+   "w": "Perfect square",
+   "m": "A number that is the square of an integer."
+  },
+  {
+   "w": "Square root",
+   "m": "A value that, when multiplied by itself, gives the original number."
+  },
+  {
+   "w": "Prime factorization",
+   "m": "Breaking a number into its prime factors."
+  },
+  {
+   "w": "Division method",
+   "m": "A systematic way to calculate square roots for large numbers."
+  },
+  {
+   "w": "Rational number",
+   "m": "A number that can be expressed as a fraction of two integers."
+  },
+  {
+   "w": "Approximate value",
+   "m": "A value close to the exact amount, found by rounding to a given decimal place."
+  },
+  {
+   "w": "Perfect square fraction",
+   "m": "A fraction where both numerator and denominator are perfect squares."
+  },
+  {
+   "w": "Irrational number",
+   "m": "A number that cannot be expressed as a simple fraction, with non-terminating decimals."
+  },
+  {
+   "w": "Number line",
+   "m": "A line with numbers placed at corresponding points along its length."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the square of 5?",
+   "a": "25"
+  },
+  {
+   "q": "What is the square root of 16?",
+   "a": "4"
+  },
+  {
+   "q": "Can a perfect square end in 3?",
+   "a": "No"
+  },
+  {
+   "q": "What is the symbol for square root?",
+   "a": "√"
+  },
+  {
+   "q": "How many zeros must a perfect square have at the end?",
+   "a": "An even number"
+  },
+  {
+   "q": "How many digits after the decimal are needed to find a square root up to three decimal places?",
+   "a": "At least 6 digits after the decimal."
+  },
+  {
+   "q": "What is the rule when the next digit after the decimal place is 6?",
+   "a": "1 is to be added to the previous digit."
+  },
+  {
+   "q": "What is the square root of 64 over 81?",
+   "a": "8 over 9."
+  },
+  {
+   "q": "Are all natural numbers and fractions considered rational numbers?",
+   "a": "Yes, zero, natural numbers, and fractions are rational numbers."
+  },
+  {
+   "q": "What is the square root of a number that is not a perfect square?",
+   "a": "An irrational number."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a perfect square?",
+   "o": [
+    "12",
+    "25",
+    "20",
+    "15"
+   ],
+   "a": 1,
+   "why": "25 is 5 squared.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the square root of 36?",
+   "o": [
+    "6",
+    "9",
+    "4",
+    "18"
+   ],
+   "a": 0,
+   "why": "6 times 6 is 36.",
+   "p": 10,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which digit can a perfect square end with?",
+   "o": [
+    "2",
+    "3",
+    "6",
+    "7"
+   ],
+   "a": 2,
+   "why": "Perfect squares end in 0, 1, 4, 5, 6, or 9.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "How do you find the square root of a large number using the division method?",
+   "o": [
+    "Add the digits",
+    "Pair digits from the right",
+    "Divide by 2",
+    "Subtract 1"
+   ],
+   "a": 1,
+   "why": "The division method requires pairing digits from the right.",
+   "p": 11,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "If a number ends in an odd number of zeros, is it a perfect square?",
+   "o": [
+    "Yes",
+    "No",
+    "Sometimes",
+    "Only if it ends in 5"
+   ],
+   "a": 1,
+   "why": "Perfect squares must have an even number of zeros.",
+   "p": 8,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What is the first step in finding the square root by prime factorization?",
+   "o": [
+    "Divide by 10",
+    "Resolve into prime factors",
+    "Square the number",
+    "Add the digits"
+   ],
+   "a": 1,
+   "why": "Prime factorization starts by breaking the number into prime factors.",
+   "p": 9,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "What do you do if you have a remainder when finding a square root?",
+   "o": [
+    "Ignore it",
+    "Subtract it to make a perfect square",
+    "Add it to the quotient",
+    "Multiply by 2"
+   ],
+   "a": 1,
+   "why": "Subtracting the remainder leaves a perfect square.",
+   "p": 13,
+   "lv": 3,
+   "s": 5
+  },
+  {
+   "q": "How many digits are in the square root of 47089?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "why": "The dots indicate 3 digits.",
+   "p": 12,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "When finding the square root of a decimal, how do you pair the decimal part?",
+   "o": [
+    "From the right",
+    "From the decimal point to the right",
+    "From the left",
+    "Ignore the decimal"
+   ],
+   "a": 1,
+   "why": "Decimal parts are paired from the decimal point to the right.",
+   "p": 14,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is the square of 7?",
+   "o": [
+    "14",
+    "49",
+    "77",
+    "47"
+   ],
+   "a": 1,
+   "why": "7 times 7 is 49.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How many digits after the decimal are needed to find a square root up to three decimal places?",
+   "o": [
+    "At least 4 digits",
+    "At least 6 digits",
+    "At least 2 digits",
+    "Exactly 3 digits"
+   ],
+   "a": 1,
+   "why": "To find three decimal places accurately, at least 6 digits after the decimal are required.",
+   "p": 15,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "What should be done to the previous digit if the next digit after the decimal is 2?",
+   "o": [
+    "Add 1",
+    "Subtract 1",
+    "Should not be added",
+    "Multiply by 2"
+   ],
+   "a": 2,
+   "why": "Digits 0, 1, 2, 3, or 4 should not be added with the previous digit.",
+   "p": 16,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "What is the square root of 64 over 81?",
+   "o": [
+    "7 over 9",
+    "8 over 9",
+    "8 over 8",
+    "6 over 9"
+   ],
+   "a": 1,
+   "why": "The square root of 64 is 8 and the square root of 81 is 9.",
+   "p": 16,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Which of the following is expressed as 203 over 100 in fractional form?",
+   "o": [
+    "0.1",
+    "1.5",
+    "2.03",
+    "0.01"
+   ],
+   "a": 2,
+   "why": "2.03 has two decimal places, so it equals 203 over 100.",
+   "p": 17,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "Which of the following numbers is an irrational number?",
+   "o": [
+    "Square root of 25",
+    "0.12",
+    "Square root of 49 over 7",
+    "Square root of 72"
+   ],
+   "a": 3,
+   "why": "Square root of 72 is equal to 6 times square root of 2, which cannot be written as a fraction.",
+   "p": 18,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "If there are 1,296 mango trees in a garden with equal rows, how many trees are in each row?",
+   "o": [
+    "26",
+    "34",
+    "36",
+    "46"
+   ],
+   "a": 2,
+   "why": "The square root of 1296 is 36.",
+   "p": 19,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "What is the least number by which 21952 must be divided to get a perfect square?",
+   "o": [
+    "2",
+    "5",
+    "7",
+    "11"
+   ],
+   "a": 2,
+   "why": "Prime factorization of 21952 leaves a single 7 without a pair, so dividing by 7 makes it a perfect square.",
+   "p": 21,
+   "lv": 3,
+   "s": 21
+  },
+  {
+   "q": "What is the least number to add to 5605 so that the sum is a perfect square?",
+   "o": [
+    "10",
+    "20",
+    "25",
+    "30"
+   ],
+   "a": 1,
+   "why": "The next square after 74 squared is 75 squared (5625), and 5625 - 5605 = 20.",
+   "p": 21,
+   "lv": 3,
+   "s": 21
+  },
+  {
+   "q": "Which of the following is equal to the square root of 289 over 361?",
+   "o": [
+    "13 over 19",
+    "17 over 19",
+    "19 over 13",
+    "19 over 17"
+   ],
+   "a": 1,
+   "why": "Square root of 289 is 17 and square root of 361 is 19.",
+   "p": 22,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "If a number ends in digit 2 or 8, what will be the unit digit of its square?",
+   "o": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 1,
+   "why": "2 squared is 4 and 8 squared is 64, so the unit digit is always 4.",
+   "p": 22,
+   "lv": 3,
+   "s": 23
+  },
+  {
+   "q": "What is the least perfect square number divisible by 9, 15, and 25?",
+   "o": [
+    "225",
+    "450",
+    "900",
+    "2250"
+   ],
+   "a": 0,
+   "why": "The LCM of 9, 15, and 25 is 225, which is already a perfect square.",
+   "p": 23,
+   "lv": 3,
+   "s": 23
+  }
+ ],
+ "fill": [
+  {
+   "t": "The area of a square with side 4 is ___.",
+   "o": [
+    "16",
+    "8",
+    "4"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A perfect square never ends in the digit ___.",
+   "o": [
+    "2",
+    "1",
+    "9"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "The prime factors of 9 are 3 x ___.",
+   "o": [
+    "3",
+    "2",
+    "9"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "In the division method, we pair digits from the ___.",
+   "o": [
+    "right",
+    "left",
+    "middle"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "To find a square root correct to three decimal places, at least 6 digits after the decimal are to be ___.",
+   "o": [
+    "taken",
+    "removed",
+    "doubled"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "If the next digit after the decimal place is 5, 6, 7, 8 or 9, 1 is to be ___ to the previous digit.",
+   "o": [
+    "added",
+    "subtracted",
+    "multiplied"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "The square root of a fraction is determined by dividing the square root of the numerator by the square root of the ___.",
+   "o": [
+    "denominator",
+    "divisor",
+    "factor"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "Zero can be written as 0 over 1, which is a ___ number.",
+   "o": [
+    "fractional",
+    "prime",
+    "negative"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Irrational numbers have digits after the decimal that never end and never ___.",
+   "o": [
+    "repeat",
+    "start",
+    "terminate"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "Irrational numbers like square root of 3 can be approximately located on a number ___.",
+   "o": [
+    "line",
+    "grid",
+    "chart"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "To arrange a scout team in a square form, we find the LCM of the row counts and make it a ___ square.",
+   "o": [
+    "perfect",
+    "decimal",
+    "fractional"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "If a number is not a perfect square, we can divide by the unpaired prime factor to get a ___ square number.",
+   "o": [
+    "perfect",
+    "prime",
+    "fraction"
+   ],
+   "a": 0,
+   "s": 21
+  },
+  {
+   "t": "Exercise 1.2 includes questions on finding square roots of decimals, fractions, and solving word problems about plants and ___.",
+   "o": [
+    "soldiers",
+    "animals",
+    "vehicles"
+   ],
+   "a": 0,
+   "s": 23
+  }
+ ],
+ "match": [
+  [
+   "Square of 3",
+   "9"
+  ],
+  [
+   "Square of 4",
+   "16"
+  ],
+  [
+   "Square root of 25",
+   "5"
+  ],
+  [
+   "Square root of 100",
+   "10"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Perfect Square",
+   "Not a Perfect Square"
+  ],
+  "items": [
+   [
+    "16",
+    0
+   ],
+   [
+    "25",
+    0
+   ],
+   [
+    "81",
+    0
+   ],
+   [
+    "2",
+    1
+   ],
+   [
+    "7",
+    1
+   ],
+   [
+    "10",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to find square root by division",
+  "items": [
+   "Pair digits from the right",
+   "Find the largest square less than the first pair",
+   "Subtract and bring down the next pair",
+   "Double the quotient and find the next digit"
+  ]
+ },
+ "written": [
+  {
+   "stem": "A farmer has 100 square meters of land. He wants to know the length of one side.",
+   "parts": [
+    {
+     "q": "What is the square root of 100?",
+     "m": 1,
+     "a": "10"
+    },
+    {
+     "q": "Explain why 10 is the side length.",
+     "m": 2,
+     "a": "Because 10 times 10 equals 100."
+    },
+    {
+     "q": "If he adds 21 square meters, is the new area a perfect square?",
+     "m": 3,
+     "a": "100 + 21 = 121. Yes, 121 is 11 squared."
+    },
+    {
+     "q": "What is the side length of the new area?",
+     "m": 4,
+     "a": "The side length is 11 meters."
+    }
+   ]
+  },
+  {
+   "stem": "You have the number 50.",
+   "parts": [
+    {
+     "q": "Is 50 a perfect square?",
+     "m": 1,
+     "a": "No."
+    },
+    {
+     "q": "What is the nearest perfect square smaller than 50?",
+     "m": 2,
+     "a": "49 (which is 7 squared)."
+    },
+    {
+     "q": "How much must be subtracted from 50 to make it a perfect square?",
+     "m": 3,
+     "a": "50 - 49 = 1. So, 1 must be subtracted."
+    },
+    {
+     "q": "What is the nearest perfect square larger than 50?",
+     "m": 4,
+     "a": "64 (which is 8 squared)."
+    }
+   ]
+  },
+  {
+   "stem": "A school garden has 2,704 students arranged in a square for a physical display.",
+   "parts": [
+    {
+     "q": "What does the number of students in each row represent?",
+     "m": 1,
+     "a": "The square root of the total number of students."
+    },
+    {
+     "q": "Find the number of students in each row using prime factorization or division.",
+     "m": 2,
+     "a": "The square root of 2704 is 52."
+    },
+    {
+     "q": "If 39 saplings are brought to be planted in rows, determine how many rows can be formed as a square.",
+     "m": 3,
+     "a": "The largest square less than 39 is 36, which gives 6 rows."
+    },
+    {
+     "q": "How many saplings must be added to 39 to form a complete square of 7 rows?",
+     "m": 4,
+     "a": "7 squared is 49. So 49 - 39 = 10 saplings must be added."
+    }
+   ]
+  },
+  {
+   "stem": "A scout team can be arranged in 9, 10, and 12 rows, and also in a square form.",
+   "parts": [
+    {
+     "q": "What is the least number that is divisible by 9, 10, and 12?",
+     "m": 1,
+     "a": "The LCM of 9, 10, and 12 is 180."
+    },
+    {
+     "q": "Write the prime factorization of the LCM 180.",
+     "m": 2,
+     "a": "180 = 2 x 2 x 3 x 3 x 5."
+    },
+    {
+     "q": "Find the least number by which 180 must be multiplied to make it a perfect square.",
+     "m": 3,
+     "a": "Since 5 lacks a pair, it must be multiplied by 5."
+    },
+    {
+     "q": "Determine the minimum number of scouts in that scout team.",
+     "m": 4,
+     "a": "180 x 5 = 900 scouts."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "If you have a square garden, how could you use the division method to find the length of its side if you know the total area?",
+  "Look at the numbers on your house or school gate. Are any of them perfect squares?",
+  "If you have a square garden with 144 flowering plants, how many plants are in each row?",
+  "How would you represent a fraction like 1 whole 1 over 2 on a number line drawn in your notebook?"
+ ],
+ "lab": "fraction",
+ "scenes": [
+  {
+   "title": "Visualizing Square Numbers",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Base Plate",
+     "d": "The surface that holds the marbles in a square arrangement.",
+     "s": "box",
+     "p": [
+      0,
+      -0.1,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      3
+     ],
+     "c": "#cccccc"
+    },
+    {
+     "n": "Marble 1",
+     "d": "A marble at position (0,0).",
+     "s": "sphere",
+     "p": [
+      -1,
+      0,
+      -1
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 2",
+     "d": "A marble at position (0,1).",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      -1
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 3",
+     "d": "A marble at position (0,2).",
+     "s": "sphere",
+     "p": [
+      1,
+      0,
+      -1
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 4",
+     "d": "A marble at position (0,0).",
+     "s": "sphere",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 5",
+     "d": "A marble at position (0,1).",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 6",
+     "d": "A marble at position (0,2).",
+     "s": "sphere",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 7",
+     "d": "A marble at position (0,0).",
+     "s": "sphere",
+     "p": [
+      -1,
+      0,
+      1
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 8",
+     "d": "A marble at position (0,1).",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      1
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    },
+    {
+     "n": "Marble 9",
+     "d": "A marble at position (0,2).",
+     "s": "sphere",
+     "p": [
+      1,
+      0,
+      1
+     ],
+     "z": [
+      0.4
+     ],
+     "c": "#ff0000"
+    }
+   ]
+  },
+  {
+   "title": "Prime Factorization Pairs",
+   "at": 3,
+   "parts": [
+    {
+     "n": "Factor Block 1",
+     "d": "A prime factor block.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#4a90e2"
+    },
+    {
+     "n": "Factor Block 2",
+     "d": "A matching prime factor block to form a pair.",
+     "s": "box",
+     "p": [
+      -0.5,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#4a90e2"
+    },
+    {
+     "n": "Factor Block 3",
+     "d": "Another prime factor block.",
+     "s": "box",
+     "p": [
+      0.5,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#f5a623"
+    },
+    {
+     "n": "Factor Block 4",
+     "d": "A matching prime factor block to form a pair.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#f5a623"
+    },
+    {
+     "n": "Base Platform",
+     "d": "The surface where prime factors are grouped.",
+     "s": "box",
+     "p": [
+      0,
+      -0.3,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      2
+     ],
+     "c": "#eeeeee"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "pickall",
+   "at": 2,
+   "title": "Tap everything that is a perfect square",
+   "text": "Which of these numbers can be formed into a perfect square grid of marbles?",
+   "options": [
+    {
+     "t": "16",
+     "ok": true,
+     "say": "Yes, 4x4 is 16."
+    },
+    {
+     "t": "20",
+     "ok": false,
+     "say": "No, you cannot make a square grid with 20 marbles."
+    },
+    {
+     "t": "25",
+     "ok": true,
+     "say": "Yes, 5x5 is 25."
+    },
+    {
+     "t": " turnovers 7",
+     "ok": false,
+     "say": "No, 7 is not a perfect square."
+    },
+    {
+     "t": "36",
+     "ok": true,
+     "say": "Yes, 6x6 is 36."
+    },
+    {
+     "t": "42",
+     "ok": false,
+     "say": "No, 42 is not a perfect square."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 7,
+   "title": "The Garden Project",
+   "text": "Rina is planning a square garden. She has enough seeds to plant 150 trees. She wants to trees to be arranged in a square form. How many trees should she plant to make a perfect square?",
+   "options": [
+    {
+     "t": "Plant 144 trees",
+     "ok": true,
+     "say": "Great! 144 is a perfect square (12x12). The garden will look perfect!"
+    },
+    {
+     "t": "Plant 150 trees",
+     "ok": false,
+     "say": "Oh no, 150 is not a perfect square. You will have some leftover seeds or empty spots in the garden."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.75,
+   "y": 0.65,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 15,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 17,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.2,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 21,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 16
+  },
+  {
+   "p": 22,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 18
+  },
+  {
+   "p": 23,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 20
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Understanding Squares",
+   "pages": [
+    6,
+    14
+   ]
+  },
+  {
+   "at": 7,
+   "h": "Decimal Square Roots",
+   "pages": [
+    15,
+    24
+   ]
+  }
+ ]
+}

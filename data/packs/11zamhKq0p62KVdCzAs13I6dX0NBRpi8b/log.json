@@ -1,0 +1,86 @@
+{
+ "2": {
+  "at": "2026-12-31T12:57:16.776Z",
+  "title": "Bandana (worship)",
+  "from": 18,
+  "to": 25,
+  "pages": 8,
+  "read": 8,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 18,
+    "to": 25,
+    "steps": 10,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 10,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 7,
+  "found": [
+   {
+    "p": 18,
+    "t": "Worship can be done in small or large stanzas."
+   },
+   {
+    "p": 19,
+    "t": "Buddha fulfilled ten parmis over many lifetimes and became Buddha after six years of meditation."
+   },
+   {
+    "p": 19,
+    "t": "Sangha lead a moral, sacred life without greed, envy, or illusion."
+   },
+   {
+    "p": 20,
+    "t": "One must take panca sila including trisaran."
+   },
+   {
+    "p": 21,
+    "t": "The Buddha possesses endless knowledge and defeated the Maras."
+   },
+   {
+    "p": 21,
+    "t": "The Dharma is characterized by the Eight Fold Path leading to nirvana."
+   },
+   {
+    "p": 22,
+    "t": "The Sangha is quiet in mind and a destroyer of sin."
+   }
+  ],
+  "left": [],
+  "readIn": 142,
+  "writtenIn": 152,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    1,
+    17,
+    0
+   ],
+   "check": [
+    2,
+    11,
+    0
+   ],
+   "3d": [
+    1,
+    58,
+    40
+   ],
+   "add": [
+    1,
+    43,
+    0
+   ]
+  }
+ }
+}
