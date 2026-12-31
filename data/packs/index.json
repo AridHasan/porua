@@ -20536,7 +20536,16 @@
  },
  "1PokQSmkOEnaTPc4Y5Nn2zn5J2_5lrGxI": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 3,
+    "title": "ডাইং সম্পর্কে প্রাথমিক ধারণা",
+    "from": 6,
+    "to": 6,
+    "file": "03.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 154,
   "toc": [
    {
@@ -20572,11 +20581,16 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2
   },
   "skip": [
-   1
-  ]
+   1,
+   2
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "16414iujNW-t1KgfPQ-6DP_JD96jmMNFy": {
   "class": 9,
@@ -21165,11 +21179,23 @@
     "from": 185,
     "to": 200
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1vfgAb9Zu5LKTbv2PNN8ZzW-NU8Pdv0Ob": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "শিল্পকলা",
+    "from": 1,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 126,
   "toc": [
    {
@@ -21220,7 +21246,14 @@
     "from": 113,
     "to": 120
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1kkfoPs8oZkm1T58iYFr5HGH2AeZngHd_": {
   "class": 9,
@@ -21324,7 +21357,87 @@
  "1fIva2037ZxRmu3kZRgRevoWt18yBo_22": {
   "class": 9,
   "chapters": [],
-  "pages": 194
+  "pages": 194,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ইতিহাস পরিচিতি",
+    "from": 1,
+    "to": 7
+   },
+   {
+    "no": 2,
+    "title": "বিশ্বসভ্যতা",
+    "from": 8,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "প্রাচীন বাংলার জনপদ",
+    "from": 33,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "প্রাচীন বাংলার রাজনৈতিক ইতিহাস (খ্রিস্টপূর্ব ৩২৬-১২০৪ খ্রিস্টাব্দ)",
+    "from": 37,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "প্রাচীন বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+    "from": 49,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "মধ্যযুগের বাংলার রাজনৈতিক ইতিহাস (১২০৪-১৭৫৭ খ্রিস্টাব্দ)",
+    "from": 58,
+    "to": 81
+   },
+   {
+    "no": 7,
+    "title": "মধ্যযুগের বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+    "from": 82,
+    "to": 95
+   },
+   {
+    "no": 8,
+    "title": "বাংলায় ইংরেজ শাসনের সূচনাপর্ব",
+    "from": 96,
+    "to": 108
+   },
+   {
+    "no": 9,
+    "title": "ইংরেজ শাসন আমলে বাংলায় প্রতিরোধ, নবজাগরণ ও সংস্কার আন্দোলন",
+    "from": 109,
+    "to": 121
+   },
+   {
+    "no": 10,
+    "title": "ইংরেজ শাসন আমলে বাংলার অধিকার আন্দোলন",
+    "from": 122,
+    "to": 142
+   },
+   {
+    "no": 11,
+    "title": "ভাষা আন্দোলন ও পরবর্তী রাজনৈতিক ঘটনাপ্রবাহ",
+    "from": 143,
+    "to": 152
+   },
+   {
+    "no": 12,
+    "title": "সামরিক শাসন ও স্বাধিকার আন্দোলন (১৯৫৮-১৯৬৯ খ্রিস্টাব্দ)",
+    "from": 153,
+    "to": 164
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশের মুক্তিযুদ্ধ ও গণআন্দোলন",
+    "from": 165,
+    "to": 188
+   }
+  ]
  },
  "15lRcV4P7xzQ7c1Ypm7rn5XCpuST5j59z": {
   "class": 9,
@@ -21646,7 +21759,34 @@
  },
  "1F6dVVhNwBnC7KUU90D2PvdjOaCp-SBcP": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 346,
+  "toc": [
+   {
+    "no": 1,
+    "title": "قِسْمُ النَّثْرِ",
+    "from": 4,
+    "to": 38
+   },
+   {
+    "no": 2,
+    "title": "قِسْمُ النَّظْمِ",
+    "from": 39,
+    "to": 49
+   },
+   {
+    "no": 3,
+    "title": "قِسْمُ الْقَوَاعِدِ (قِسْمُ الصَّرْفِ)",
+    "from": 50,
+    "to": 89
+   },
+   {
+    "no": 4,
+    "title": "قِسْمُ النَّحْوِ",
+    "from": 90,
+    "to": 346
+   }
+  ]
  },
  "1R5FWYOS1NiZcQUmnTkQVpzJ0JjwZ_2hT": {
   "class": 9,
@@ -22446,11 +22586,522 @@
  "1qT-5d2cuSiMoHyfPa6wN6r0ljaFH9oih": {
   "class": 9,
   "chapters": [],
-  "pages": 261
+  "pages": 261,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Political Movement in East Bengal and the Rise of Nationalism (1947-1970)",
+    "from": 5,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "The Independence of Bangladesh",
+    "from": 18,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "The Solar System and the Earth",
+    "from": 34,
+    "to": 57
+   },
+   {
+    "no": 4,
+    "title": "The Topography and the Climate of Bangladesh",
+    "from": 58,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "The Rivers of Bangladesh and the Natural Resources",
+    "from": 79,
+    "to": 93
+   },
+   {
+    "no": 6,
+    "title": "The State, Citizenship and Law",
+    "from": 94,
+    "to": 106
+   },
+   {
+    "no": 7,
+    "title": "The Organs of Bangladesh Government and the Administrative Systems",
+    "from": 107,
+    "to": 124
+   },
+   {
+    "no": 8,
+    "title": "The Democracy of Bangladesh and the Election System",
+    "from": 125,
+    "to": 136
+   },
+   {
+    "no": 9,
+    "title": "The United Nations and Bangladesh",
+    "from": 137,
+    "to": 148
+   },
+   {
+    "no": 10,
+    "title": "The National Resources and the Economic Systems",
+    "from": 149,
+    "to": 163
+   },
+   {
+    "no": 11,
+    "title": "The Economic Indicators and the Nature of the Economy of Bangladesh",
+    "from": 164,
+    "to": 194
+   },
+   {
+    "no": 12,
+    "title": "The Financial and Banking Systems of the Government of Bangladesh",
+    "from": 195,
+    "to": 207
+   },
+   {
+    "no": 13,
+    "title": "The Family Structure of Bangladesh and Socialisation",
+    "from": 208,
+    "to": 226
+   },
+   {
+    "no": 14,
+    "title": "The Social Change of Bangladesh",
+    "from": 227,
+    "to": 235
+   },
+   {
+    "no": 15,
+    "title": "Social Problems of Bangladesh and Remedies",
+    "from": 236,
+    "to": 255
+   }
+  ]
  },
  "1hvBGJvyv1Q76G7YASy7kMNix1_0qRqBo": {
   "class": 9,
   "chapters": [],
-  "pages": 184
+  "pages": 184,
+  "toc": [
+   {
+    "no": 1,
+    "title": "হেলথ এন্ড সেফটি ফর ফার্ম মেশিনারি",
+    "from": 1,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "এগ্রিকালচারাল মেশিনারি ফান্ডামেন্টালস",
+    "from": 27,
+    "to": 71
+   },
+   {
+    "no": 3,
+    "title": "টিলেজ ইমপ্লিমেন্টস পরিচালনা",
+    "from": 72,
+    "to": 103
+   },
+   {
+    "no": 4,
+    "title": "প্রি-হারভেস্ট যন্ত্রপাতি পরিচালনা",
+    "from": 104,
+    "to": 145
+   },
+   {
+    "no": 5,
+    "title": "পোস্ট- হারভেস্ট যন্ত্রপাতি পরিচালনা",
+    "from": 146,
+    "to": 178
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1cSuXq6Rb7jznSTKFfBz1itT5W_GHs0NZ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথমঃ পাঠঃ তৈতরীযোপনিষৎ",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয়ঃ পাঠঃ মহাভারততম",
+    "from": 3,
+    "to": 4
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয়ঃ পাঠঃ বিষ্ণুপুরাণম্",
+    "from": 5,
+    "to": 6
+   },
+   {
+    "no": 4,
+    "title": "চতুর্থঃ পাঠঃ পঞ্চতন্ত্রম্",
+    "from": 7,
+    "to": 8
+   },
+   {
+    "no": 5,
+    "title": "পঞ্চমঃ পাঠঃ পঞ্চতন্ত্রম্",
+    "from": 9,
+    "to": 10
+   },
+   {
+    "no": 6,
+    "title": "ষষ্ঠঃ পাঠঃ হিতোপদেশ",
+    "from": 11,
+    "to": 12
+   },
+   {
+    "no": 7,
+    "title": "সপ্তমঃ পাঠঃ পঞ্চতন্ত্রম্",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 8,
+    "title": "অষ্টমঃ পাঠঃ হিতোপদেশ",
+    "from": 15,
+    "to": 16
+   },
+   {
+    "no": 9,
+    "title": "নবমঃ পাঠঃ মহাভারততম",
+    "from": 17,
+    "to": 18
+   },
+   {
+    "no": 10,
+    "title": "দশমঃ পাঠঃ হিতোপদেশ",
+    "from": 19,
+    "to": 20
+   },
+   {
+    "no": 11,
+    "title": "একাদশঃ পাঠঃ দ্বাত্রিংশপুতলিকা",
+    "from": 21,
+    "to": 22
+   },
+   {
+    "no": 12,
+    "title": "দ্বাদশঃ পাঠঃ মধ্যমব্যয়োগ",
+    "from": 23,
+    "to": 24
+   },
+   {
+    "no": 13,
+    "title": "ত্রয়োদশঃ পাঠঃ প্রতিমানাটকম",
+    "from": 25,
+    "to": 26
+   },
+   {
+    "no": 14,
+    "title": "চতুর্দশঃ পাঠঃ অভিজ্ঞানশকুন্তলম্",
+    "from": 27,
+    "to": 28
+   },
+   {
+    "no": 15,
+    "title": "পঞ্চদশঃ পাঠঃ",
+    "from": 29,
+    "to": 30
+   },
+   {
+    "no": 16,
+    "title": "প্রথমঃ পাঠঃ রামায়ণম্",
+    "from": 45,
+    "to": 46
+   },
+   {
+    "no": 17,
+    "title": "দ্বিতীয়ঃ পাঠঃ রামায়ণম্",
+    "from": 47,
+    "to": 48
+   },
+   {
+    "no": 18,
+    "title": "তৃতীয়ঃ পাঠঃ মহাভারততম",
+    "from": 49,
+    "to": 50
+   },
+   {
+    "no": 19,
+    "title": "চতুর্থঃ পাঠঃ শ্রীমদ্ভগবদ্গীতা",
+    "from": 51,
+    "to": 52
+   },
+   {
+    "no": 20,
+    "title": "পঞ্চমঃ পাঠঃ শ্রীশ্রীচণ্ডী",
+    "from": 53,
+    "to": 54
+   },
+   {
+    "no": 21,
+    "title": "ষষ্ঠঃ পাঠঃ মনুসংহিতা",
+    "from": 55,
+    "to": 56
+   },
+   {
+    "no": 22,
+    "title": "সপ্তমঃ পাঠঃ তবমালা",
+    "from": 57,
+    "to": 58
+   },
+   {
+    "no": 23,
+    "title": "অষ্টমঃ পাঠঃ সুক্তি রত্ন সংগ্রহ",
+    "from": 59,
+    "to": 60
+   },
+   {
+    "no": 24,
+    "title": "প্রথমঃ পাঠঃ সংজ্ঞা প্রকরণস্",
+    "from": 73,
+    "to": 74
+   },
+   {
+    "no": 25,
+    "title": "দ্বিতীয়ঃ পাঠঃ শব্দরূপঃ",
+    "from": 75,
+    "to": 76
+   },
+   {
+    "no": 26,
+    "title": "তৃতীয়ঃ পাঠঃ ধাতুরূপঃ",
+    "from": 77,
+    "to": 78
+   },
+   {
+    "no": 27,
+    "title": "চতুর্থঃ পাঠঃ সন্ধি প্রকরণস্",
+    "from": 79,
+    "to": 80
+   },
+   {
+    "no": 28,
+    "title": "পঞ্চমঃ পাঠঃ সমাস প্রকরণস্",
+    "from": 81,
+    "to": 82
+   },
+   {
+    "no": 29,
+    "title": "ষষ্ঠঃ পাঠঃ নত্ব ও স্বত্ব বিধানঃ",
+    "from": 83,
+    "to": 84
+   },
+   {
+    "no": 30,
+    "title": "সপ্তমঃ পাঠঃ কৃৎ ও তদ্ধিত প্রত্যয়ঃ",
+    "from": 85,
+    "to": 86
+   },
+   {
+    "no": 31,
+    "title": "অষ্টমঃ পাঠঃ পরষ্মপদ ও আত্নোপেদ বিধান",
+    "from": 87,
+    "to": 88
+   },
+   {
+    "no": 32,
+    "title": "নবমঃ পাঠঃ নিজন্ত প্রকরণস্",
+    "from": 89,
+    "to": 90
+   },
+   {
+    "no": 33,
+    "title": "দশমঃ পাঠঃ নাম ধাতুঃ",
+    "from": 91,
+    "to": 92
+   },
+   {
+    "no": 34,
+    "title": "একাদশঃ পাঠঃ স্ত্রী প্রত্যয়ঃ",
+    "from": 93,
+    "to": 94
+   },
+   {
+    "no": 35,
+    "title": "দ্বাদশঃ পাঠঃ উপসর্গঃ",
+    "from": 95,
+    "to": 96
+   },
+   {
+    "no": 36,
+    "title": "ত্রয়োদশঃ পাঠঃ বাচ্য প্রকরণস্",
+    "from": 97,
+    "to": 98
+   },
+   {
+    "no": 37,
+    "title": "চতুর্দশঃ পাঠঃ বিশেষণের অতিশয়ণ",
+    "from": 99,
+    "to": 100
+   },
+   {
+    "no": 38,
+    "title": "পঞ্চদশঃ পাঠঃ কারক ও বিভক্তিঃ",
+    "from": 101,
+    "to": 102
+   },
+   {
+    "no": 39,
+    "title": "চতুর্থঃ ভাগঃ সংস্কৃত অনুবাদ",
+    "from": 161,
+    "to": 162
+   },
+   {
+    "no": 40,
+    "title": "অভিধানিকা",
+    "from": 163,
+    "to": 174
+   }
+  ],
+  "tries": {
+   "1": 1
+  }
+ },
+ "1tCjLZUpzv3wKJPP8KCQlvgLOeKhJpcLQ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 183,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জাতক",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "no": 2,
+    "title": "মহাবগ্গ",
+    "from": 29,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "অট্ঠকথা",
+    "from": 42,
+    "to": 54
+   },
+   {
+    "no": 4,
+    "title": "খুদদক পাঠ",
+    "from": 55,
+    "to": 69
+   },
+   {
+    "no": 5,
+    "title": "ধম্মপদ",
+    "from": 70,
+    "to": 86
+   },
+   {
+    "no": 6,
+    "title": "বুদ্ধ বংশ",
+    "from": 87,
+    "to": 97
+   },
+   {
+    "no": 7,
+    "title": "বিসুদ্ধিMagg্গ",
+    "from": 98,
+    "to": 102
+   },
+   {
+    "no": 8,
+    "title": "ব্যাকরণ",
+    "from": 103,
+    "to": 109
+   },
+   {
+    "no": 9,
+    "title": "শব্দরূপ",
+    "from": 110,
+    "to": 125
+   },
+   {
+    "no": 10,
+    "title": "ধাতুরূপ",
+    "from": 126,
+    "to": 147
+   },
+   {
+    "no": 11,
+    "title": "কারক ও বিভক্তি",
+    "from": 148,
+    "to": 156
+   },
+   {
+    "no": 12,
+    "title": "অব্যয়",
+    "from": 157,
+    "to": 160
+   },
+   {
+    "no": 13,
+    "title": "সমাস",
+    "from": 161,
+    "to": 166
+   },
+   {
+    "no": 14,
+    "title": "নিজন্ত ক্রিয়া",
+    "from": 167,
+    "to": 172
+   },
+   {
+    "no": 15,
+    "title": "অনুবাদ",
+    "from": 173,
+    "to": 183
+   }
+  ]
+ },
+ "1Fo8XY-5YQHbDFyIzcZsP0LKqJzgLzIK0": {
+  "class": 9,
+  "chapters": [],
+  "pages": 152,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মেকানিক্যাল ওয়ার্কশপে নিরাপদ কার্যাভাস ও নিরাপত্তা",
+    "from": 1,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "মেকানিক্স কাজে টুলস ও ইম্প্রুমেন্টস-এর ব্যবহার",
+    "from": 27,
+    "to": 53
+   },
+   {
+    "no": 3,
+    "title": "জব লে-আউট ও পরিমাপকরণ",
+    "from": 54,
+    "to": 77
+   },
+   {
+    "no": 4,
+    "title": "রিভেট ও স্ক্রু ফিটিং",
+    "from": 78,
+    "to": 108
+   },
+   {
+    "no": 5,
+    "title": "বেঞ্চ ওয়ার্কিং",
+    "from": 109,
+    "to": 146
+   }
+  ]
  }
 }

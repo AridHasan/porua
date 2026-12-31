@@ -1,9 +1,9 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T01:51:25.975Z",
+ "at": "2026-12-31T02:11:43.965Z",
  "running": true,
  "books": 450,
- "done": 28,
+ "done": 30,
  "whole": 8,
  "waiting": [
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy",
@@ -328,7 +328,6 @@
   "1_ASqZJZq6TXOEVYd1qATbZcH25S2AtfT",
   "1hoqjWrhNdcWEcOmzX5x9-g9Zeav85RTl",
   "1sewXn9WEXs7IbyXS1xwg3q4IqUlqJR_R",
-  "1PokQSmkOEnaTPc4Y5Nn2zn5J2_5lrGxI",
   "1hlFhJuybfBf8HCaI9uOx9SehaMRCza2a",
   "16414iujNW-t1KgfPQ-6DP_JD96jmMNFy",
   "1MLmMuLmZgbYHrtqEFdqVXftoT5AFODL1",
@@ -346,7 +345,6 @@
   "1qT-5d2cuSiMoHyfPa6wN6r0ljaFH9oih",
   "1hvBGJvyv1Q76G7YASy7kMNix1_0qRqBo",
   "1lPZppNwjYmFioZHvy-SkSTgNN688FT1n",
-  "1vfgAb9Zu5LKTbv2PNN8ZzW-NU8Pdv0Ob",
   "1kkfoPs8oZkm1T58iYFr5HGH2AeZngHd_",
   "1rygwD4-sYde45ct0Qe_FxLCgzdNhJRd1",
   "1fIva2037ZxRmu3kZRgRevoWt18yBo_22",
@@ -422,8 +420,8 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 28,
- "problems": 407,
+ "chapters": 30,
+ "problems": 426,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 0,
@@ -434,12 +432,12 @@
    "tokens": 4519
   },
   "gemma-4-31b-it": {
-   "calls": 311,
-   "tokens": 444677
+   "calls": 319,
+   "tokens": 453518
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1271,
-   "tokens": 1739670
+   "calls": 1334,
+   "tokens": 1836754
   }
  },
  "log": [
@@ -457,13 +455,13 @@
   },
   {
    "d": "2026-12-31",
-   "books": 28,
+   "books": 30,
    "of": 442,
-   "chapters": 28
+   "chapters": 30
   }
  ],
  "pace": {
-  "each": 697,
-  "took": 826
+  "each": 691,
+  "took": 824
  }
 }
