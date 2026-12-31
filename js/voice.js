@@ -71,12 +71,14 @@ async function start(sentences, mark, from) {
   const me = now, r = await own(sentences, mark, from); if (r === true || me !== now) return true; if (r === 'net') { refused = false; return 'net'; }
   const all = await voices(); if (!best(all, 'bn') && (all.length || !y)) return false; phone(sentences.slice(from), 'bn', i => mark(i < 0 ? i : i + from), me); return true;
 }
-/** Plays pieces of a recording that lie one after another. load(ctx) brings the sound, cuts = [[from, seconds], …], mark(i) as below. False when it cannot be played. Must be called in the tap itself. */
+/** Plays pieces of a recording. load(ctx) brings the sound, cuts = [[from, seconds], …] in order, mark(i) as below. False when it cannot be played. Must be called in the tap itself. */
 export async function playTrack(load, cuts, { mark = () => {}, silent = false } = {}) {
   quiet(); told = mark; const me = now; try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (navigator.audioSession) navigator.audioSession.type = 'playback'; if (ctx.state !== 'running') ctx.resume().catch(() => {}); } catch { return false; }
   if (!silent) show(L('একটু দাঁড়াও', 'One moment'), undefined, true); let buf; try { buf = await load(ctx); } catch { if (me === now) { told = null; hide(); } return me !== now; } if (me !== now) return true; if (!silent) show(L('পড়ে শোনাচ্ছি', 'Reading aloud'), undefined, true);
-  const from = cuts[0][0], [z, len] = cuts.at(-1), s = ctx.createBufferSource(), t0 = ctx.currentTime + .05; s.buffer = buf; s.connect(ctx.destination); s.start(t0, Math.max(0, from - .03), z + len - from + .2); playing.push(s); let i = -1;
-  const tick = () => { if (me !== now) return; const t = ctx.currentTime - t0 + from; while (i + 1 < cuts.length && t >= cuts[i + 1][0] - .05) mark(++i); if (t >= z + len + .12) { playing = playing.filter(p => p !== s); told = null; hide(); return mark(-1); } setTimeout(tick, 40); }; tick(); return true;
+  // Pieces that follow each other are played in one go. What lies between two pieces but was not asked for is left out.
+  const runs = []; cuts.forEach(([a, d], n) => { const r = runs.at(-1); if (r && a - r.to < .7 && a >= r.to - .05) { r.to = a + d; r.n.push([n, a]); } else runs.push({ from: a, to: a + d, n: [[n, a]] }); });
+  const marks = [], t0 = ctx.currentTime + .05; let t = 0; for (const r of runs) { const s = ctx.createBufferSource(); s.buffer = buf; s.connect(ctx.destination); s.start(t0 + t, Math.max(0, r.from - .03), r.to - r.from + .15); playing.push(s); for (const [n, a] of r.n) marks.push([n, t + a - r.from]); t += r.to - r.from + .4; } let i = -1;
+  const tick = () => { if (me !== now) return; const at = ctx.currentTime - t0; while (i + 1 < marks.length && at >= marks[i + 1][1] - .05) mark(marks[++i][0]); if (at >= t - .2) { playing = []; told = null; hide(); return mark(-1); } setTimeout(tick, 40); }; tick(); return true;
 }
 /** Reads sentences one after another. mark(i) says which one is being read, -1 when finished. Resolves false when nothing here can read the language. */
 export async function readAloud(sentences, { lang = 'bn', mark = () => {} } = {}) {

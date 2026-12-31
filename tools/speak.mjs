@@ -1,7 +1,8 @@
 // The natural voice of the videos: Google's Gemini speech models, with the same free key that writes the lessons. Used only by the robot, never on a student's phone.
 // The free share is small (people report 10 requests a day for each of the two models, 3 a minute), so a whole video is spoken in ONE request and then cut into its sentences.
 const env = process.env, BASE = () => env.GEMINI_BASE || 'https://generativelanguage.googleapis.com/v1beta', MODELS = (env.VOICE_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(','), RATE = 24000, SPACE = +(env.VOICE_WAIT || 21000), sleep = ms => new Promise(k => setTimeout(k, ms)), odd = (m, k) => Object.assign(new Error(m), { k });
-const STYLE = { bn: 'a warm, friendly school teacher in Dhaka explaining something to children, clear and lively, at a calm natural pace', en: 'a warm, friendly school teacher explaining something to children, clear and lively, at a calm natural pace' };
+/** How the teacher speaks, by class: playful with the little ones, calm and exact with the big ones. */
+const style = (lang, cls) => `${cls <= 3 ? 'a gentle, cheerful primary school teacher talking to small children, playful and encouraging, slowly and very clearly' : cls <= 5 ? 'a warm, cheerful school teacher talking to children, lively and encouraging, clearly and at a calm pace' : cls <= 8 ? 'a friendly, lively school teacher talking to her or his class, curious and clear, at a natural pace' : 'a respected, friendly teacher of older students, calm, clear and confident, at a natural pace'}, really teaching and not reading aloud, stressing the important words, with the voice rising at questions${lang === 'en' ? '' : ', in the standard Bangla spoken in Dhaka'}`;
 export const canSpeak = () => !!env.GEMINI_API_KEY;
 /** Google counts a day from midnight in California. */
 export const googleDay = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles' }).format(new Date());
@@ -13,16 +14,16 @@ export async function library(n = 6) { try { const r = await ask('voices?languag
 /** Ordinary Gemini voices that suit a teacher (Google calls them friendly, warm, informative, gentle, clear, knowledgeable). They speak every language. */
 export const PLAIN = ['Achird', 'Sulafat', 'Charon', 'Vindemiatrix', 'Iapetus', 'Sadaltager'].map(id => ({ id, name: id }));
 /** The voices to use, one book after another: yours, else Google's from Bangladesh, else two ordinary ones. */
-export async function voices(chosen = [], lang = 'bn') { if (chosen.length) return chosen; const own = lang === 'en' ? [] : await library(2); return (own.length ? own : PLAIN.slice(0, 2)).map(v => v.id); }
+export async function voices(chosen = [], lang = 'bn', best = []) { if (chosen.length) return chosen; if (best.length && lang !== 'en') return best; const own = lang === 'en' ? [] : await library(2); return (own.length ? own : PLAIN.slice(0, 2)).map(v => v.id); }
 /** Sound out of the answer, as numbers between -1 and 1. */
 function sound(j) { const parts = (j.steps || []).filter(s => s.type === 'model_output').flatMap(s => s.content || []).filter(c => c.type === 'audio' && c.data); if (!parts.length) throw odd('Google sent no sound', 'empty'); const b = Buffer.concat(parts.map(p => { const x = Buffer.from(p.data, 'base64'); return x.toString('latin1', 0, 4) !== 'RIFF' ? x : x.subarray(x.indexOf('data', 12, 'latin1') + 8); })), a = new Float32Array(b.length >> 1); for (let i = 0; i < a.length; i++) a[i] = b.readInt16LE(i * 2) / 32768; return a; }
 let last = 0;
 /** One request, counted in `share` = { d, n: { model: requests today }, out: { model: 1 } }. The better model first, then the smaller one. */
-async function say(text, voice, lang, share) {
+async function say(text, voice, lang, share, cls) {
   if (share.d !== googleDay()) Object.assign(share, { d: googleDay(), n: {}, out: {} }); let why;
   for (const model of MODELS) for (let go = 1; go <= 2 && !share.out[model]; go++) {
     const wait = last + SPACE - Date.now(); if (wait > 0) await sleep(wait); last = Date.now(); share.n[model] = (share.n[model] || 0) + 1; let r, t;
-    try { r = await ask('interactions', { model, input: [{ type: 'user_input', content: [{ type: 'text', text, annotations: [{ type: 'speech_metadata', style: STYLE[lang] || STYLE.bn }] }] }], response_format: { type: 'audio' }, generation_config: { speech_config: [{ voice }] } }); if (r.ok) return sound(await r.json()); t = await r.text(); }
+    try { r = await ask('interactions', { model, input: [{ type: 'user_input', content: [{ type: 'text', text, annotations: [{ type: 'speech_metadata', style: style(lang, cls) }] }] }], response_format: { type: 'audio' }, generation_config: { speech_config: [{ voice }] } }); if (r.ok) return sound(await r.json()); t = await r.text(); }
     catch (e) { why = e.k ? e : odd(`Google's voice did not answer: ${e.message}`, 'busy'); if (!e.k && share.n[model] > 10) share.out[model] = 1; continue; } // past its free share this model is known to stay silent instead of saying so
     if (r.status === 429) { why = odd('the free share of Google’s voice is used up', 'voice'); if (/PerDay/i.test(t) || go === 2) share.out[model] = 1; else await sleep(SPACE * 2); continue; }
     if (r.status >= 500) { why = odd(`Google's voice is overloaded (${r.status})`, 'busy'); continue; }
@@ -41,12 +42,19 @@ export function cut(a, texts) {
   return texts.map((_, i) => { let x = ends[i], y = ends[i + 1]; while (x < y && e[x] < low) x++; while (y > x && e[y - 1] < low) y--; return a.slice(Math.max(0, (x - 5) * H), Math.min(a.length, (y + 8) * H)); });
 }
 /** Says all texts in one go so that it sounds like one lesson and one request is enough. Empty texts stay null. */
-export async function speak(texts, { voice, lang = 'bn', most = 5200, share = {} }) {
+export async function speak(texts, { voice, lang = 'bn', most = 6800, share = {}, cls = 6 }) {
   const out = texts.map(() => null), groups = []; let g = [], size = 0; texts.forEach((t, i) => { if (!t) return; if (size + t.length > most && g.length) { groups.push(g); g = []; size = 0; } g.push(i); size += t.length; }); if (g.length) groups.push(g);
   for (const ids of groups) {
     const T = ids.map(i => texts[i].replace(/[<>]/g, ' ')), chars = T.reduce((s, t) => s + t.length, 0); let ok = false; for (let go = 0; go < 2 && !ok; go++) {
-      const parts = cut(await say(T.join('\n<long pause>\n'), voice, lang, share), T), sec = parts.reduce((s, p) => s + p.length, 0) / RATE, pace = chars / sec, off = parts.filter((p, n) => { const x = p.length / RATE / ((T[n].length + 4) / pace); return x < .35 || x > 3; }).length; ok = pace > 5 && pace < 30 && off <= Math.max(1, T.length * .08); if (ok) ids.forEach((i, n) => out[i] = parts[n]); } if (!ok) throw odd('Google’s voice left something out twice', 'unclear');
+      const parts = cut(await say(T.join('\n<long pause>\n'), voice, lang, share, cls), T), sec = parts.reduce((s, p) => s + p.length, 0) / RATE, pace = chars / sec, off = parts.filter((p, n) => { const x = p.length / RATE / ((T[n].length + 4) / pace); return x < .35 || x > 3; }).length; ok = pace > 5 && pace < 30 && off <= Math.max(1, T.length * .08); if (ok) ids.forEach((i, n) => out[i] = parts[n]); } if (!ok) throw odd('Google’s voice left something out twice', 'unclear');
   }
   // The same loudness from beginning to end.
   let s = 0, n = 0; for (const p of out) if (p) for (const v of p) if (Math.abs(v) > .01) { s += v * v; n++; } const gain = Math.min(4, .11 / Math.sqrt(s / Math.max(1, n))); for (const p of out) if (p) for (let i = 0; i < p.length; i++) { const v = p[i] * gain; p[i] = Math.abs(v) < .8 ? v : Math.sign(v) * (.8 + .18 * Math.tanh((Math.abs(v) - .8) / .18)); } return out;
+}
+/** Sound as a WAV file. */
+const wav = a => { const b = Buffer.alloc(44 + a.length * 2); b.write('RIFF'); b.writeUInt32LE(36 + a.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(RATE, 24); b.writeUInt32LE(RATE * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(a.length * 2, 40); for (let i = 0; i < a.length; i++) b.writeInt16LE(Math.max(-1, Math.min(1, a[i])) * 32767 | 0, 44 + i * 2); return b; };
+/** One model listens to all candidates side by side and gives marks. Returns [{ no, natural, accent, clear, teacher, all }] with the marks out of 10, or null. */
+export async function listen(sounds, text, models) {
+  const I = { type: 'INTEGER' }, parts = sounds.flatMap((a, i) => [{ text: `Recording ${i}` }, { inline_data: { mime_type: 'audio/wav', data: wav(a).toString('base64') } }]), prompt = `These ${sounds.length} recordings are candidates for the voice of a teacher in lesson videos for school children in Bangladesh. All read the same text:\n${text}\nListen to each and give strict marks from 0 to 10, using the whole range so that the best stands out. natural: does it sound like a living person talking, not a machine or a flat reading? accent: 10 = standard Bangla as spoken in Bangladesh (Dhaka), low marks for a Kolkata / West Bengal or a foreign accent. clear: is every word pronounced correctly and easy to follow for a child? teacher: warm, lively, holds attention, stresses the right words. no = the number of the recording.`;
+  for (const model of models.filter(m => m.startsWith('gemini') && !/decision/.test(m))) try { const r = await ask(`models/${model}:generateContent`, { contents: [{ parts: [...parts, { text: prompt }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: { type: 'ARRAY', items: { type: 'OBJECT', properties: { no: I, natural: I, accent: I, clear: I, teacher: I }, required: ['no', 'natural', 'accent', 'clear', 'teacher'] } } } }); if (!r.ok) continue; const j = await r.json(), l = JSON.parse(j.candidates[0].content.parts.filter(p => !p.thought).map(p => p.text || '').join('')).filter(x => sounds[x.no]); if (new Set(l.map(x => x.no)).size < sounds.length) continue; return l.map(x => ({ ...x, all: Math.round((x.natural * 3 + x.accent * 3 + x.clear * 2 + x.teacher * 2) * 1) })); } catch {} return null;
 }

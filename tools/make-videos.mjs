@@ -2,7 +2,7 @@
 //   node tools/make-videos.mjs                          what the robot does on GitHub
 //   node tools/make-videos.mjs --file BOOK:CHAPTER out/ only make the films, as MP4 files on this computer. A Gemini voice may follow (needs GEMINI_API_KEY)
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import http from 'node:http'; import { createHash } from 'node:crypto'; import { spawnSync } from 'node:child_process'; import { pathToFileURL } from 'node:url';
-import { read, write, settings, allBooks, dhakaDay } from './lib.mjs'; import * as tube from './tube.mjs'; import { speak } from './speak.mjs'; import { narrate, samples, saidList, unpack, fits } from './narrate.mjs'; import { readyScenes } from '../js/scenes.js'; import { reels } from '../js/film.js';
+import { read, write, settings, allBooks, dhakaDay } from './lib.mjs'; import * as tube from './tube.mjs'; import { speak } from './speak.mjs'; import { narrate, audition, saidList, unpack, fits } from './narrate.mjs'; import { readyScenes } from '../js/scenes.js'; import { reels } from '../js/film.js';
 const env = process.env, HERE = path.join(import.meta.dirname, '..'), LOOK = 1, BEST = 85, say = s => console.log(s);
 export const keyOf = (id, no) => `${id}:${no}`;
 /** Changes when the lesson was written again, so its film is made again too. */
@@ -20,7 +20,7 @@ export function words(b, p, reel, n, info, site) {
 export function choose(books, idx, set, list, pack, said = null) {
   const fresh = [], again = [], skipped = { en: 0, weak: 0, hidden: 0, voice: 0 }; for (const b of books) { let have = idx[b.id]?.chapters.filter(c => list[keyOf(b.id, c.no)]).length || 0; for (const c of idx[b.id]?.chapters || []) {
     const k = keyOf(b.id, c.no); if (set.hide?.includes(k)) { skipped.hidden++; continue; } if (set.video?.[k]) continue; if ((c.score ?? 0) < BEST) { skipped.weak++; continue; } let p; try { p = pack(b.id, c.file); } catch { continue; } const m = said?.[k]; if (said && !(m && fits(m, p))) { skipped.voice++; continue; } if (p.lang === 'en' && !said) { skipped.en++; continue; } // our own voice reads Bangla only, Google's reads both
-    const s = stamp(p) + (m ? ':' + m.v : ''), old = list[k]; if (old?.s === s) continue; (old ? again : fresh).push({ b, c, p, k, s, turn: have++ }); } }
+    const s = stamp(p) + (m ? `:${m.v}${m.w || ''}` : ''), old = list[k]; if (old?.s === s) continue; (old ? again : fresh).push({ b, c, p, k, s, turn: have++ }); } }
   return { jobs: [...fresh.sort((x, y) => x.turn - y.turn), ...again], skipped };
 }
 /** The browser that draws and speaks. Chrome is on every GitHub machine already. */
@@ -42,7 +42,7 @@ export async function studio() {
 }
 export async function robot(make = studio) {
   const set = settings(), T = set.tube || {}, V = read('videos.json', {}), today = dhakaDay(), end = Date.now() + +(env.VIDEO_MINUTES || 100) * 60000, force = env.FORCE === '1'; V.made ||= {}; V.lists ||= {}; if (V.day?.d !== today) V.day = { d: today, n: 0 }; const keep = () => { V.at = new Date().toISOString(); write('videos.json', V); }, stop = (state, m) => { V.state = state; if (m) V.say = m.slice(0, 260); else delete V.say; keep(); say(`Videos: ${state}${m ? `. ${m}` : ''}`); };
-  if (env.ONLY === 'voices') { await samples(say); return; } if (set.paused) return stop('off');
+  if (env.ONLY === 'voices') { const N = saidList(); N.tries = 0; await audition(N, set, say); return; } if (set.paused) return stop('off');
   // First the voices, because the app uses them too, with or without YouTube. They get at most an hour.
   const N = await narrate(set, { end: Math.min(end, Date.now() + 3600000), best: BEST, say }), google = !['own', 'nokey'].includes(N.state);
   if (T.on === false) return stop('off'); if (!tube.ready()) return stop('nokey', 'The three YouTube secrets are not set, so nothing is uploaded. The app still plays every lesson as a film.');
