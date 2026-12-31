@@ -1,0 +1,190 @@
+{
+ "1": {
+  "at": "2026-12-31T17:13:35.547Z",
+  "title": "Greetings, Farewells, Introductions and Numbers",
+  "from": 7,
+  "to": 26,
+  "pages": 20,
+  "read": 20,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 16,
+    "steps": 12,
+    "q": 9,
+    "asked": 10,
+    "d3": 1
+   },
+   {
+    "from": 17,
+    "to": 26,
+    "steps": 16,
+    "q": 10,
+    "asked": 10,
+    "d3": 0
+   }
+  ],
+  "steps": 28,
+  "q": 19,
+  "d3": 1,
+  "pagesAdded": [
+   19
+  ],
+  "facts": 0,
+  "added": 29,
+  "found": [
+   {
+    "p": 7,
+    "t": "Unit 1 is about Greetings, Farewells, Introductions and Numbers."
+   },
+   {
+    "p": 7,
+    "t": "Lesson 1 is titled Hello."
+   },
+   {
+    "p": 7,
+    "t": "Fatiha asks how Sanjoy is, and Sanjoy says I'm good, thanks."
+   },
+   {
+    "p": 8,
+    "t": "In Lesson 1 Activity B, Faria and Rahat greet each other."
+   },
+   {
+    "p": 9,
+    "t": "Lesson 2 is titled Talking about myself."
+   },
+   {
+    "p": 10,
+    "t": "Sakiba holds a football."
+   },
+   {
+    "p": 11,
+    "t": "Activity 1 asks to tick the correct meaning for favourite and game."
+   },
+   {
+    "p": 12,
+    "t": "Lesson 3 is titled Greetings."
+   },
+   {
+    "p": 14,
+    "t": "Lesson 4 is titled Goodbye 1."
+   },
+   {
+    "p": 15,
+    "t": "Lesson 4 Activity C shows Rahat and Namira meet near a village shop."
+   },
+   {
+    "p": 16,
+    "t": "Lesson 5 is titled Goodbye 2."
+   },
+   {
+    "p": 17,
+    "t": "Activity 1 asks to write the correct word in conversations between Roton, Salma, and Tanim, completing phrases like Good evening and Nice to meet you."
+   },
+   {
+    "p": 17,
+    "t": "Activity 2 asks to write correct words in a conversation between Asif and Rina, completing phrases like Hello Rina, how are you?, where are you going?, and goodbye."
+   },
+   {
+    "p": 18,
+    "t": "Lesson 6 covers numbers 1-30."
+   },
+   {
+    "p": 18,
+    "t": "Part A shows a calendar page for September 2026 with numbers from 1 to 30 arranged in rows by days of the week."
+   },
+   {
+    "p": 18,
+    "t": "Part B shows ten star-numbered boxes from 1 to 10 where students read and write numbers in words."
+   },
+   {
+    "p": 20,
+    "t": "Activity 1 matches cardinal numbers in column A (1 to 9) with numbers in words in column B (four, one, eight, five, seven, two, six, nine, three)."
+   },
+   {
+    "p": 20,
+    "t": "Activity 2 asks to write missing number words in blanks."
+   },
+   {
+    "p": 20,
+    "t": "Activity 3 asks to write previous numbers in boxes."
+   },
+   {
+    "p": 20,
+    "t": "Activity 4 asks to write next numbers in boxes."
+   },
+   {
+    "p": 22,
+    "t": "Activity 1 asks to fill blanks using words from the box: school, class, family, lives."
+   },
+   {
+    "p": 22,
+    "t": "Activity 2 asks to complete a table with the student's own information: Name, Age, Class, School's name."
+   },
+   {
+    "p": 24,
+    "t": "Activity 1 asks to write correct words in blanks for a conversation where Laila introduces Mamun to Sagor."
+   },
+   {
+    "p": 25,
+    "t": "Part A shows numbers 11 to 20 in coloured circles with words: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty."
+   },
+   {
+    "p": 25,
+    "t": "Part B provides dotted handwriting practice lines for these number words."
+   },
+   {
+    "p": 25,
+    "t": "Part C describes a classroom game with number cards."
+   },
+   {
+    "p": 26,
+    "t": "Activity 1 matches numbers (11, 12, 15, 18, 20) with numbers in words (eighteen, fifteen, twelve, twenty, eleven)."
+   },
+   {
+    "p": 26,
+    "t": "Activity 2 asks to write numbers in words for 12, 13, 14, 15, 18, 20."
+   },
+   {
+    "p": 26,
+    "t": "Activity 3 asks to write missing number words in blanks."
+   }
+  ],
+  "left": [],
+  "readIn": 436,
+  "writtenIn": 302,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it, gemma-4-31b-it",
+  "clock": {
+   "read": [
+    2,
+    59,
+    711
+   ],
+   "3d": [
+    2,
+    49,
+    251
+   ],
+   "add": [
+    3,
+    26,
+    44
+   ],
+   "check": [
+    4,
+    100,
+    36
+   ]
+  },
+  "score": 99,
+  "before": 89,
+  "better": "gemini-3.1-flash-lite, gemini-3.8-flash",
+  "pics": 26,
+  "ex": 28,
+  "v": 2
+ }
+}

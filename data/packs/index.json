@@ -789,7 +789,20 @@
  },
  "1V5eBwsQYrG-6qajVZUwwetml5Oezl10r": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তুলনা করি",
+    "from": 8,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 73,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -900,11 +913,27 @@
     "from": 116,
     "to": 122
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Comparison",
+    "from": 8,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 89
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -1016,11 +1045,27 @@
     "to": 122
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1QgTfOFPGli-OlXPVrOMioKGNmcyFN-VW": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তুলনা করি",
+    "from": 8,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -1131,7 +1176,11 @@
     "from": 116,
     "to": 122
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1cPWmd0GOITHffO2oQd0gPHGRVZcyttot": {
   "class": 1,
@@ -1145,9 +1194,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 76,
-    "miss": 5,
-    "again": 0
+    "score": 94,
+    "miss": 16,
+    "again": 1
    }
   ],
   "pages": 50,
@@ -1194,7 +1243,7 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 77
+    "score": 87
    }
   ],
   "pages": 34,
@@ -1225,7 +1274,19 @@
  },
  "112Zt1Me1BUmvToLaRL-E3JFYiYQnkocJ": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "اَلدَّرْسُ الْأَوَّلُ",
+    "from": 8,
+    "to": 8,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 83
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -1390,11 +1451,27 @@
     "from": 55,
     "to": 74
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমার পরিচয়",
+    "from": 10,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 93
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -1571,11 +1648,28 @@
     "from": 71,
     "to": 74
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1_7ZrKovn4gnFnnxt84e6XyzzyDbvOFQY": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমার পরিচয়",
+    "from": 10,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "of": "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3"
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -1754,11 +1848,28 @@
    }
   ],
   "same": "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1timM9_-X87oqE-C5yCsV5kYf2JKydzEK": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions, and Farewells",
+    "from": 7,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 69,
+    "again": 0
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -1821,11 +1932,29 @@
     "from": 99,
     "to": 104
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "11ocXh6iuZtju1iD2jaJzJ6kPFLELOeqq": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions, and Farewells",
+    "from": 7,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 69,
+    "again": 0,
+    "of": "1timM9_-X87oqE-C5yCsV5kYf2JKydzEK"
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -1890,7 +2019,11 @@
    }
   ],
   "same": "1timM9_-X87oqE-C5yCsV5kYf2JKydzEK",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq": {
   "class": 2,
@@ -1993,7 +2126,19 @@
  },
  "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 10,
+    "to": 48,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 85
+   }
+  ],
   "pages": 137,
   "toc": [
    {
@@ -2038,11 +2183,29 @@
     "from": 134,
     "to": 137
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 6,
+    "to": 28,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 85,
+    "miss": 16,
+    "again": 0
+   }
+  ],
   "pages": 50,
   "toc": [
    {
@@ -2063,7 +2226,11 @@
     "from": 34,
     "to": 50
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk": {
   "class": 2,
@@ -2092,7 +2259,19 @@
  },
  "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "اَلْدَّرْسُ اَلْأَوَّلُ",
+    "from": 8,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 87
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -2113,7 +2292,11 @@
     "from": 20,
     "to": 21
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz": {
   "class": 3,
@@ -2142,7 +2325,19 @@
  },
  "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের কথা",
+    "from": 10,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 94
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -2320,11 +2515,29 @@
     "to": 107
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit 1: Lesson 1: Hello",
+    "from": 7,
+    "to": 8,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -2357,11 +2570,27 @@
     "from": 16,
     "to": 16
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1knrgbdhFf5iZm2Z8LNs4olTva5pnvwG3": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Farewells, Introductions and Numbers",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 99
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -2413,20 +2642,1132 @@
     "to": 130
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC": {
   "class": 3,
   "chapters": [],
-  "pages": 162
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "যোগ",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "বিয়োগ",
+    "from": 37,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "যোগ ও বিয়োগের সম্পর্ক",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "গুণ",
+    "from": 48,
+    "to": 68
+   },
+   {
+    "no": 6,
+    "title": "ভাগ",
+    "from": 69,
+    "to": 83
+   },
+   {
+    "no": 7,
+    "title": "গুণ ও ভাগের সম্পর্ক",
+    "from": 84,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "যোগ, বিয়োগ, গুণ ও ভাগসংক্রান্ত সমস্যা",
+    "from": 90,
+    "to": 96
+   },
+   {
+    "no": 9,
+    "title": "ভগ্নাংশ",
+    "from": 97,
+    "to": 114
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 115,
+    "to": 123
+   },
+   {
+    "no": 11,
+    "title": "পরিমাপ",
+    "from": 124,
+    "to": 138
+   },
+   {
+    "no": 12,
+    "title": "জ্যামিতি",
+    "from": 139,
+    "to": 154
+   },
+   {
+    "no": 13,
+    "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
+    "from": 155,
+    "to": 162
+   }
+  ]
  },
  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
   "class": 3,
-  "chapters": []
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Numbers",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "miss": 13,
+    "again": 0
+   }
+  ],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Numbers",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "Addition",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "Subtraction",
+    "from": 37,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "Relation between addition and subtraction",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "Multiplication",
+    "from": 48,
+    "to": 68
+   },
+   {
+    "no": 6,
+    "title": "Division",
+    "from": 69,
+    "to": 83
+   },
+   {
+    "no": 7,
+    "title": "Relation between multiplication and division",
+    "from": 84,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "Problems related to addition, subtraction, multiplication and division",
+    "from": 90,
+    "to": 96
+   },
+   {
+    "no": 9,
+    "title": "Fractions",
+    "from": 97,
+    "to": 112
+   },
+   {
+    "no": 10,
+    "title": "Bangladeshi currency",
+    "from": 113,
+    "to": 123
+   },
+   {
+    "no": 11,
+    "title": "Measurement",
+    "from": 124,
+    "to": 138
+   },
+   {
+    "no": 12,
+    "title": "Geometry",
+    "from": 139,
+    "to": 154
+   },
+   {
+    "no": 13,
+    "title": "Data collection and arrangement",
+    "from": 155,
+    "to": 162
+   }
+  ],
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1UUENxZqFaumaueCb6ygHadr5Bv1Noi4w": {
   "class": 3,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "miss": 16,
+    "again": 0
+   }
+  ],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "যোগ",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "বিয়োগ",
+    "from": 37,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "যোগ ও বিয়োগের সম্পর্ক",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "গুণ",
+    "from": 48,
+    "to": 68
+   },
+   {
+    "no": 6,
+    "title": "ভাগ",
+    "from": 69,
+    "to": 83
+   },
+   {
+    "no": 7,
+    "title": "গুণ ও ভাগের সম্পর্ক",
+    "from": 84,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "যোগ, বিয়োগ, গুণ ও ভাগসংক্রান্ত সমস্যা",
+    "from": 90,
+    "to": 96
+   },
+   {
+    "no": 9,
+    "title": "ভগ্নাংশ",
+    "from": 97,
+    "to": 112
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 113,
+    "to": 123
+   },
+   {
+    "no": 11,
+    "title": "পরিমাপ",
+    "from": 124,
+    "to": 138
+   },
+   {
+    "no": 12,
+    "title": "জ্যামিতি",
+    "from": 139,
+    "to": 154
+   },
+   {
+    "no": 13,
+    "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
+    "from": 155,
+    "to": 162
+   }
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
+ },
+ "1jn-X5lOgECnoypp29eYtYAw_DHZ9qhm6": {
+  "class": 3,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 85
+   }
+  ],
+  "pages": 154,
+  "toc": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "প্রাণী পরিচিতি",
+    "from": 17,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "সুস্বাস্থ্যের জন্য খাদ্য",
+    "from": 29,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 45,
+    "to": 64
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 65,
+    "to": 74
+   },
+   {
+    "no": 6,
+    "title": "বস্তুর উপর বলের প্রভাব",
+    "from": 75,
+    "to": 85
+   },
+   {
+    "no": 7,
+    "title": "পানি",
+    "from": 86,
+    "to": 100
+   },
+   {
+    "no": 8,
+    "title": "মাটি",
+    "from": 101,
+    "to": 116
+   },
+   {
+    "no": 9,
+    "title": "জীবনের জন্য সূর্য",
+    "from": 117,
+    "to": 127
+   },
+   {
+    "no": 10,
+    "title": "প্রযুক্তির সঙ্গে পরিচয়",
+    "from": 128,
+    "to": 138
+   },
+   {
+    "no": 11,
+    "title": "তথ্য ও যোগাযোগ",
+    "from": 139,
+    "to": 150
+   }
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
+ },
+ "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk": {
+  "class": 3,
   "chapters": [],
-  "pages": 162
+  "pages": 170,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Plants",
+    "from": 7,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Introduction to Animals",
+    "from": 18,
+    "to": 30
+   },
+   {
+    "no": 3,
+    "title": "Food for Good Health",
+    "from": 31,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "Matter",
+    "from": 49,
+    "to": 70
+   },
+   {
+    "no": 5,
+    "title": "Energy",
+    "from": 71,
+    "to": 80
+   },
+   {
+    "no": 6,
+    "title": "Effects of Force on Objects",
+    "from": 81,
+    "to": 92
+   },
+   {
+    "no": 7,
+    "title": "Water",
+    "from": 93,
+    "to": 109
+   },
+   {
+    "no": 8,
+    "title": "Soil",
+    "from": 110,
+    "to": 126
+   },
+   {
+    "no": 9,
+    "title": "The Sun for Life",
+    "from": 127,
+    "to": 139
+   },
+   {
+    "no": 10,
+    "title": "Introduction to Technology",
+    "from": 140,
+    "to": 151
+   },
+   {
+    "no": 11,
+    "title": "Information and Communication",
+    "from": 152,
+    "to": 165
+   }
+  ],
+  "same": 0
+ },
+ "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0": {
+  "class": 3,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্বিদ পরিচিতি",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 85,
+    "miss": 4,
+    "again": 0
+   }
+  ],
+  "pages": 154,
+  "toc": [
+   {
+    "no": 1,
+    "title": "উদ্বিদ পরিচিতি",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "প্রাণী পরিচিতি",
+    "from": 17,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "সুস্বাস্থ্যের জন্য খাদ্য",
+    "from": 29,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 45,
+    "to": 64
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 65,
+    "to": 74
+   },
+   {
+    "no": 6,
+    "title": "বস্তুর উপর বলের প্রভাব",
+    "from": 75,
+    "to": 85
+   },
+   {
+    "no": 7,
+    "title": "পানি",
+    "from": 86,
+    "to": 100
+   },
+   {
+    "no": 8,
+    "title": "মাটি",
+    "from": 101,
+    "to": 116
+   },
+   {
+    "no": 9,
+    "title": "জীবনের জন্য সূর্য",
+    "from": 117,
+    "to": 127
+   },
+   {
+    "no": 10,
+    "title": "প্রযুক্তির সঙ্গে পরিচয়",
+    "from": 128,
+    "to": 138
+   },
+   {
+    "no": 11,
+    "title": "তথ্য ও যোগাযোগ",
+    "from": 139,
+    "to": 150
+   }
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
+ },
+ "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw": {
+  "class": 3,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের পরিবেশ",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "আমরা সবাই মানুষ",
+    "from": 17,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "আমাদের ইতিহাস",
+    "from": 26,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "আমাদের সংস্কৃতি",
+    "from": 40,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "মহাদেশ ও মহাসাগর",
+    "from": 47,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "পরিবার ও বিদ্যালয়ে শিশুর ভূমিকা",
+    "from": 58,
+    "to": 66
+   },
+   {
+    "no": 7,
+    "title": "শিশু অধিকার ও নিরাপত্তা",
+    "from": 67,
+    "to": 76
+   },
+   {
+    "no": 8,
+    "title": "নৈতিক ও মানবিক গুণ",
+    "from": 77,
+    "to": 82
+   },
+   {
+    "no": 9,
+    "title": "আমাদের দেশ",
+    "from": 83,
+    "to": 94
+   },
+   {
+    "no": 10,
+    "title": "বিভিন্ন পেশা",
+    "from": 95,
+    "to": 104
+   },
+   {
+    "no": 11,
+    "title": "টাকার ব্যবহার",
+    "from": 105,
+    "to": 109
+   },
+   {
+    "no": 12,
+    "title": "জরুরি পরিস্থিতি মোকাবিলা",
+    "from": 110,
+    "to": 118
+   }
+  ]
+ },
+ "1WWn8zYXo56hGUYzl20_TJokOgr05ltig": {
+  "class": 3,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Our Environment",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "We all are Human",
+    "from": 17,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "Our History",
+    "from": 26,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "Our Culture",
+    "from": 40,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Continents and Oceans",
+    "from": 47,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "Child's Role at Family and School",
+    "from": 58,
+    "to": 66
+   },
+   {
+    "no": 7,
+    "title": "Child Rights and Safety",
+    "from": 67,
+    "to": 76
+   },
+   {
+    "no": 8,
+    "title": "Moral and Human Qualities",
+    "from": 77,
+    "to": 82
+   },
+   {
+    "no": 9,
+    "title": "Our Country",
+    "from": 83,
+    "to": 94
+   },
+   {
+    "no": 10,
+    "title": "Different Occupations",
+    "from": 95,
+    "to": 104
+   },
+   {
+    "no": 11,
+    "title": "Use of Money",
+    "from": 105,
+    "to": 108
+   },
+   {
+    "no": 12,
+    "title": "Addressing Emergency Situations",
+    "from": 109,
+    "to": 118
+   }
+  ],
+  "same": 0
+ },
+ "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB": {
+  "class": 3,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের পরিবেশ",
+    "from": 6,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "আমরা সবাই মানুষ",
+    "from": 17,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "আমাদের ইতিহাস",
+    "from": 26,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "আমাদের সংস্কৃতি",
+    "from": 40,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "মহাদেশ ও মহাসাগর",
+    "from": 47,
+    "to": 57
+   },
+   {
+    "no": 6,
+    "title": "পরিবার ও বিদ্যালয়ে শিশুর ভূমিকা",
+    "from": 58,
+    "to": 66
+   },
+   {
+    "no": 7,
+    "title": "শিশু অধিকার ও নিরাপত্তা",
+    "from": 67,
+    "to": 76
+   },
+   {
+    "no": 8,
+    "title": "নৈতিক ও মানবিক গুণ",
+    "from": 77,
+    "to": 82
+   },
+   {
+    "no": 9,
+    "title": "আমাদের দেশ",
+    "from": 83,
+    "to": 94
+   },
+   {
+    "no": 10,
+    "title": "বিভিন্ন পেশা",
+    "from": 95,
+    "to": 104
+   },
+   {
+    "no": 11,
+    "title": "টাকার ব্যবহার",
+    "from": 105,
+    "to": 109
+   },
+   {
+    "no": 12,
+    "title": "জরুরি পরিস্থিতি মোকাবিলা",
+    "from": 110,
+    "to": 118
+   }
+  ],
+  "same": "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw",
+  "by": 0
+ },
+ "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y": {
+  "class": 3,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি",
+    "from": 6,
+    "to": 34
+   },
+   {
+    "no": 2,
+    "title": "রাসুল (স.) ও তাঁর সাহাবিগণের জীবনচরিত অনুসরণ",
+    "from": 35,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 45,
+    "to": 54
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 5,
+    "title": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 65,
+    "to": 73
+   }
+  ]
+ },
+ "1_guOxSH27DQo8TWnoe5d0oeoF69jROfT": {
+  "class": 3,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and Creations",
+    "from": 6,
+    "to": 34
+   },
+   {
+    "no": 2,
+    "title": "To Follow the Ideal Lives of Rasul (S.) and his Companions",
+    "from": 35,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "To Acquire Moral and Humane Qualities",
+    "from": 45,
+    "to": 54
+   },
+   {
+    "no": 4,
+    "title": "Religious Harmony",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 5,
+    "title": "Love for Animate World and Nature",
+    "from": 65,
+    "to": 77
+   }
+  ],
+  "same": 0
+ },
+ "1ycWL_c8SKX08xtPd8t1kzCKTaMlRBY_X": {
+  "class": 3,
+  "chapters": [],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 5,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায়: হিফজ ও লেখা",
+    "from": 14,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় অধ্যায়: তাজবিদ",
+    "from": 45,
+    "to": 52
+   }
+  ]
+ },
+ "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি এবং উপাসনা ও প্রার্থনা",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 22,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 35,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "ধর্মগ্রন্থ, পূজা-পার্বণ ও ধর্মীয় উৎসব এবং শান্তিপূর্ণ সহাবস্থান",
+    "from": 49,
+    "to": 75
+   },
+   {
+    "no": 5,
+    "title": "প্রকৃতি ও পরিবেশ এবং দেশপ্রেম",
+    "from": 76,
+    "to": 94
+   }
+  ]
+ },
+ "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation, Worship and Prayer",
+    "from": 6,
+    "to": 21
+   }
+  ],
+  "same": 0
+ },
+ "10wclR9enVOkYcDZ_ZCj0wUSVNrh4V8rM": {
+  "class": 3,
+  "chapters": [],
+  "pages": 42,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ, তাওহিদ, ইমান ও আল-আসমাউল হুসনা",
+    "from": 5,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "নবি-রাসুল, আসমানি কিতাব, ফেরেশতা, আখিরাত ও তাকদির",
+    "from": 12,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "তাহারাত",
+    "from": 17,
+    "to": 21
+   },
+   {
+    "no": 4,
+    "title": "সালাত",
+    "from": 22,
+    "to": 29
+   },
+   {
+    "no": 5,
+    "title": "আখলাক",
+    "from": 30,
+    "to": 34
+   },
+   {
+    "no": 6,
+    "title": "দোআ",
+    "from": 35,
+    "to": 38
+   }
+  ]
+ },
+ "1hStfhnRzkyVi-LIJ65Z2XNn-Ul-2wfC2": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সিদ্ধার্থ গৌতমের গৃহত্যাগ ও বুদ্ধত্ব লাভ",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "ত্রিপিটক পরিচয়",
+    "from": 17,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "বন্দনা",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 4,
+    "title": "পঞ্চশীল",
+    "from": 31,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "সংঘদান",
+    "from": 39,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 47,
+    "to": 54
+   },
+   {
+    "no": 7,
+    "title": "পূজা ও উৎসব",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "তীর্থস্থান",
+    "from": 65,
+    "to": 76
+   },
+   {
+    "no": 9,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 77,
+    "to": 93
+   }
+  ]
+ },
+ "1hPTTEmTG2XqcwYNAkEOq6PG13ulQC6in": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Great Renunciation of Siddhartha Gautama and Attaining Buddhahood",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "Introduction to the Tipitaka",
+    "from": 16,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "Vandana",
+    "from": 24,
+    "to": 29
+   },
+   {
+    "no": 4,
+    "title": "Five Precepts (Pancasila)",
+    "from": 30,
+    "to": 37
+   },
+   {
+    "no": 5,
+    "title": "Sanghadana",
+    "from": 38,
+    "to": 45
+   },
+   {
+    "no": 6,
+    "title": "The Stories of Ideal Life",
+    "from": 46,
+    "to": 53
+   },
+   {
+    "no": 7,
+    "title": "Worships and Festivals",
+    "from": 54,
+    "to": 63
+   },
+   {
+    "no": 8,
+    "title": "Holy Places of Pilgrimage",
+    "from": 64,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "Life and Nature in Jataka",
+    "from": 76,
+    "to": 92
+   }
+  ],
+  "same": 0
+ },
+ "1sXdcipJWYDAyZOlPUgR2k8INLEnLExXj": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "هَذَا وَ ذَلِكَ",
+    "from": 8,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "بَيْتِي",
+    "from": 14,
+    "to": 16
+   }
+  ]
  }
 }

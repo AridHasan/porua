@@ -1,0 +1,58 @@
+{
+ "1": {
+  "at": "2026-12-31T17:00:53.973Z",
+  "title": "اَلدَّرْسُ الْأَوَّلُ",
+  "from": 8,
+  "to": 8,
+  "pages": 1,
+  "read": 1,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 8,
+    "to": 8,
+    "steps": 4,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 4,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 7,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 136,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+  "clock": {
+   "write": [
+    1,
+    14,
+    18
+   ],
+   "3d": [
+    1,
+    28,
+    10
+   ],
+   "check": [
+    3,
+    10,
+    57
+   ]
+  },
+  "score": 83,
+  "before": 67,
+  "better": "gemini-3.6-flash",
+  "pics": 4,
+  "ex": 4,
+  "v": 2
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "1": {
+  "at": "2026-12-31T17:00:47.604Z",
+  "title": "তুলনা করি",
+  "from": 8,
+  "to": 11,
+  "pages": 4,
+  "read": 4,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 8,
+    "to": 11,
+    "steps": 5,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 5,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 1,
+  "found": [
+   {
+    "p": 8,
+    "t": "তুমি ছবির জিনিসগুলো দেখে কম বা বেশি বুঝে টিক চিহ্ন দিতে পারো।"
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 132,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-3.1-flash-lite",
+  "clock": {
+   "write": [
+    1,
+    16,
+    10
+   ],
+   "3d": [
+    1,
+    22,
+    47
+   ],
+   "check": [
+    2,
+    5,
+    23
+   ],
+   "add": [
+    1,
+    5,
+    3
+   ]
+  },
+  "score": 100,
+  "before": 33,
+  "better": "gemini-3.6-flash",
+  "pics": 5,
+  "ex": 5,
+  "v": 2
+ }
+}

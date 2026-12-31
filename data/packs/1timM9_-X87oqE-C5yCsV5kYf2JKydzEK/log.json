@@ -1,0 +1,116 @@
+{
+ "1": {
+  "at": "2026-12-31T17:01:22.040Z",
+  "title": "Greetings, Introductions, and Farewells",
+  "from": 7,
+  "to": 11,
+  "pages": 5,
+  "read": 5,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 11,
+    "steps": 19,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 19,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 13,
+  "found": [
+   {
+    "p": 7,
+    "t": "This page introduces Unit 1, titled Greetings, Introductions and Farewells."
+   },
+   {
+    "p": 7,
+    "t": "Ashim notes that Ukilpara is quite far away."
+   },
+   {
+    "p": 8,
+    "t": "Section C asks students to listen and repeat a dialogue template, then use their own information to fill in the blanks."
+   },
+   {
+    "p": 8,
+    "t": "Section D provides a task for students to work in pairs to complete a conversation."
+   },
+   {
+    "p": 9,
+    "t": "Fatiha asks how Ashim is, and Ashim says he is good and asks back."
+   },
+   {
+    "p": 9,
+    "t": "Fatiha says she is fine and thanks him."
+   },
+   {
+    "p": 9,
+    "t": "Ashim says that's great."
+   },
+   {
+    "p": 9,
+    "t": "Section B asks students to complete a dialogue using their own names and ages in the blanks."
+   },
+   {
+    "p": 10,
+    "t": "Ahona says she is okay but has to go to class now."
+   },
+   {
+    "p": 10,
+    "t": "Hridi says Really!."
+   },
+   {
+    "p": 10,
+    "t": "Ahona says she thinks she has to go now."
+   },
+   {
+    "p": 10,
+    "t": "Ahona says goodbye, and Ahona says goodbye back."
+   },
+   {
+    "p": 11,
+    "t": "It includes: saying bye bye to a butterfly, take care to a polar bear, after a while to a crocodile, got to go to a buffalo, see you later to an alligator, see you soon to a penguin, take a bow to a b"
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 160,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-3.1-flash-lite",
+  "clock": {
+   "write": [
+    1,
+    22,
+    18
+   ],
+   "3d": [
+    1,
+    9,
+    0
+   ],
+   "check": [
+    2,
+    4,
+    78
+   ],
+   "add": [
+    1,
+    13,
+    17
+   ]
+  },
+  "score": 69,
+  "before": 58,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 5,
+  "ex": 19,
+  "v": 2
+ }
+}
