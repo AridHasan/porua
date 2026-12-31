@@ -12376,7 +12376,19 @@
  },
  "1-Bh4zciohlzPkTm_TZ_AMUgOCipWCIZp": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশের মুক্তিসংগ্রাম ও গণআন্দোলন",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -12445,7 +12457,11 @@
     "from": 107,
     "to": 117
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1dEMvAZFn1Oq3sB9noqRfJNrYcbis8okK": {
   "class": 7,
@@ -12579,7 +12595,19 @@
  },
  "1qBff8MLDQdilreUecN2cElXRoJnlQMW_": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "নিম্নশ্রেণির জীব",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -12669,6 +12697,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1uCJ-MtviXJSAg3q6IZC8hPnhueT7gua_": {
@@ -12780,7 +12812,19 @@
  },
  "1-2RuyQoTUZEwDlllxireViHHPhF8_Z88": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কর্ম ও মানবিকতা",
+    "from": 7,
+    "to": 27,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 9,
+    "again": 0
+   }
+  ],
   "pages": 58,
   "toc": [
    {
@@ -12801,7 +12845,11 @@
     "from": 43,
     "to": 58
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1V6qpPzg5el7NpjDtMyeC_CweCHy3_o8g": {
   "class": 7,
@@ -12895,7 +12943,17 @@
  },
  "1NxplpBpLOZ9TxDXYRp1ck9GRsRXnM46K": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি",
+    "from": 21,
+    "to": 41,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -12940,7 +12998,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1n3GnqJbtWEO4BygD8hAXZP_OS4YGu-yo": {
   "class": 7,
