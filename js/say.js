@@ -60,7 +60,7 @@ export function words(text, fixes = {}) {
 // ---------- Bangla sounds ----------
 const C = { ক: 'k', খ: 'kʰ', গ: 'ɡ', ঘ: 'ɡʰ', ঙ: 'ŋ', চ: 'tʃ', ছ: 'tʃʰ', জ: 'ɟ', ঝ: 'ɟʰ', ঞ: 'n', ট: 'ʈ', ঠ: 'ʈʰ', ড: 'ɖ', ঢ: 'ɖʰ', ণ: 'n', ত: 't', থ: 'tʰ', দ: 'd', ধ: 'dʰ', ন: 'n', প: 'p', ফ: 'f', ব: 'b', ভ: 'bʰ', ম: 'm', য: 'dʒ', র: 'ɾ', ল: 'l', শ: 'ʃ', ষ: 'ʃ', স: 'ʃ', হ: 'h', 'ড়': 'r.', 'ঢ়': 'r.', 'য়': 'j', 'ৎ': 't', 'ং': 'ŋ' };
 const V = { অ: 'ɔ', আ: 'a', ই: 'i', ঈ: 'i', উ: 'u', ঊ: 'u', ঋ: 'ɾi', এ: 'e', ঐ: 'oi', ও: 'o', ঔ: 'ou', 'া': 'a', 'ি': 'i', 'ী': 'i', 'ু': 'u', 'ূ': 'u', 'ৃ': 'ɾi', 'ে': 'e', 'ৈ': 'oi', 'ো': 'o', 'ৌ': 'ou' };
-const HI = new Set('ইঈউঊ' + 'িীুূ'), NAS = { a: 'ã', e: 'ẽ', i: 'ĩ', o: 'õ', u: 'ũ', ɔ: 'õ', æ: 'æ' };
+const HI = new Set('ইঈউঊ' + 'িীুূ');
 const set = s => new Set(whole(s).split(/\s+/));
 // Verb roots whose final letter closes when an ending follows: করতে = kor-te, not koro-te.
 const ROOT = 'কর বল চল পড় ধর মর সর নড় লড় ভর ঝর গড় চড় কম জম নাম থাক রাখ মার পার ছাড় বাড় জান আন টান মান হাস ভাস কাট ফাট হাঁট ঢাক ডাক আঁক দেখ লেখ লিখ শেখ শিখ খেল ফেল মেল ওঠ উঠ শোন শুন বোঝ বুঝ খোঁজ খুঁজ ঘোর ঘুর ফের ফির মিল মেশ মিশ জ্বল গল টল ডুব ডোব ভাঙ রাঁধ বাঁধ কাঁদ নাচ বাঁচ আস বস হট ছুট ফুট ফোট পাঠ পুড় পোড় তুল তোল ভুল ভোল খুল খোল জিত হার লাগ জাগ ভাব নাড় ঘট রট কিন কেন গুন গোন ধুক রচ লড় সাজ বাজ ভিজ ভেজ শুক চেন চিন ছিঁড় নেভ নিভ টিপ চাপ মাপ কাঁপ ঝুল ঝোল দুল দোল ঠেল হেল বেড় বের ঘষ চাষ পোষ পুষ বদল';
@@ -69,6 +69,8 @@ const VERB = new RegExp('^(' + whole(ROOT).split(' ').sort((a, b) => b.length - 
 const JOIN = new RegExp('^(?:' + whole('রা দের দেরকে কে টা টার টাকে টাই টি টির টিকে টিতে টিই টু টুকু টুকুর টে গুলো গুলোর গুলোকে গুলোতে গুলি গুলির গুলিকে খানা খানি খানে খানেক খানকার কার কারি কারী কারীর কারীরা পাশ পাশে পাশের চেয়ে দিক দিকে দিকের দিন দিনের দিনে বার ভাবে ভাগ ভাগে কাল কালে কালের কালীন বেলা বেলায় বাড়ি বাড়িতে মতো মাত্র ছাড়া জন জনের জনকে রকম রকমের সাথে সঙ্গে গাছ গাছে গাছের পাতা ঘর ঘরে ঘরের পথ পথে পথের পত্র পাখি তলা তলায় তালি দার দারি ওয়ালা লা লার লাকে নি ড়ি ড়ির মা জা জার জায় শো শত ই ও').split(' ').join('|') + ')$');
 const OPEN = new RegExp('^(?:' + whole('উপ|অপ|অব|পর|প্রতি|পরি|অতি|অধি|অভি|অনু|জন|জল|জীব|বন|সম|মন|নব|বহু|মহা|স্ব|সহ|গণ|শত|নর|পদ|রাজ|লোক|দেশ|ঘন|বায়ু|ভূ') + ')$');
 // Said differently from what the rules give. ~ marks a word that keeps this sound when endings are added.
+// Words that follow Google's Bangladeshi dictionary, not this list (they were said in a Kolkata way before).
+const BD = new Set(whole('একক আদালত নিরাপদ অদ্ভুত বিদ্যালয় বিশ্ববিদ্যালয় বিষয় হৃদয় অক্সিজেন তির্যক ইসলাম ফসফরাস গেছে ঝরে গড়ে জনে হয়ে হয়েছে হয়েছিল হয়েছেন আবহাওয়া সরকার সবুজ সেলসিয়াস সোডিয়াম সৌরজগৎ সময় ধরন একতা').split(' '));
 const LEX = Object.fromEntries(whole(`অংশ ɔŋʃo|ক্ষয়ে kʰɔje|ক্ষয় kʰɔj|গ্রহণ ɡɾohon|তিনজনে tinɟone|এক æk|একা æka|একই eki|একটি ekʈi|একটু ekʈu|একটা ækʈa|একক ækok|একতা ekota|একুশ ekuʃ|একাত্তর ækattoɾ|এখন ækʰon|এখনো ækʰono|এখনও ækʰono|এমন æmon|যেমন dʒæmon|তেমন tæmon|কেমন kæmon|কেন kæno|যেন dʒæno|হেন hæno|এত æto|এতো æto|দেখা dækʰa|দেখায় dækʰaj|দেখাও dækʰao|দেখান dækʰan|দেখানো dækʰano|খেলা kʰæla|মেলা mæla|বেলা bæla|ফেলা fæla|হেলানো hælano|হেলা hæla|ঠেলা ʈʰæla|পেঁচা pætʃa|ফেনা fæna|গেল ɡælo|গেছে ɡætʃʰe|ব্যক্তি bekti|ব্যতীত betito|ব্যতিক্রম betikɾom|
 বন bon|মন mon|জন ɟon|ধন dʰon|ক্ষণ kʰon|মনে mone|বনে bone|জনে ɟone|করে koɾe|ধরে dʰoɾe|বলে bole|চলে tʃole|পড়ে por.e|সরে ʃoɾe|ঝরে ɟʰoɾe|গলে ɡole|জমে ɟome|বসে boʃe|গড়ে ɡor.e|হলে hole|হতে hote|হবে hɔbe|হবেন hɔben|হলো holo|হল holo|হত hoto|হয়ে hoje|হয়েছে hojetʃʰe|হয়েছিল hojetʃʰilo|হয়েছেন hojetʃʰen|হচ্ছে hotʃtʃʰe|হয়নি hɔjni|নয়তো nɔjto|নইলে noile|
 ভাল bʰalo|বড় bɔr.o|বড়দের bɔr.odeɾ|ছোট tʃʰoʈo|মত mɔto|মতো mɔto|কত kɔto|যত dʒɔto|তত tɔto|শত ʃɔto|গত ɡɔto|নত nɔto|ক্ষত kʰɔto|দ্রুত dɾuto|ঘন ɡʰɔno|সম ʃɔmo|নব nɔbo|শুভ ʃubʰo|কোন kon|তব tɔbo|যুব dʒubo|ছিল tʃʰilo|দিল dilo|নিল nilo|পেল pelo|এল elo|যাব dʒabo|খাব kʰabo|পাব pabo|চাব tʃabo|দেব debo|নেব nebo|হব hɔbo|আছ atʃʰo|কর kɔɾo|বল bɔl|দশক dɔʃok|দশকে dɔʃoke|
@@ -115,11 +117,11 @@ export const learn = d => { D = d; };
 /** How the dictionary says a word. Words it does not list are said like the listed words that look most like them. */
 export function listed(w, plain) {
   if (!D) return null; const g = [...w], y = []; for (let i = 0; i < g.length; i++) { let n = D.tree[g[i]] ?? D.table.indexOf(''); for (const f of FEATS) { if (!Array.isArray(n)) break; const s = n[1][f === 'p' ? y[i - 1] ?? -1 : f === 'q' ? y[i - 2] ?? -1 : g[i + f] ?? '#']; if (s === undefined) { n = n[0]; break; } n = s; } y.push(Array.isArray(n) ? n[0] : n); }
-  const o = y.map(k => D.table[k]); if (plain) return o.join(''); g.forEach((c, i) => { if (c === 'ঁ') for (let k = i - 1; k >= 0; k--) if (/[aeiouɔæ]/.test(o[k])) { o[k] = o[k].replace(/[aeiouɔæ]/, v => NAS[v]); break; } }); return o.join('').replace(/kkʰ/g, 'kʰkʰ');
+  const o = y.map(k => D.table[k]); if (plain) return o.join(''); return o.join('').replace(/kkʰ/g, 'kʰkʰ');
 }
 /** One Bangla word as sounds. */
 export function sound(word) {
-  const w = whole(word).replace(/[^\u0980-\u09ff]/g, ''); if (!w) return ''; if (LEX[w]) return LEX[w];
+  const w = whole(word).replace(/[^\u0980-\u09ff]/g, ''); if (!w) return ''; if (D && BD.has(w)) { const s = listed(w); if (s) return s; } if (LEX[w]) return LEX[w];
   if (ONE.test(w)) return 'æk' + sound(w.slice(2)); if (/^এক(?:া|ে)/.test(w)) return 'æ' + sound(w.slice(1));
   if (NOTV.has(w) || !VERB.test(w)) for (const [e, s] of ENDS) if (w.endsWith(e) && w.length > e.length + 1) { const b = LEX[w.slice(0, -e.length)]; if (b && (!/^[ɾeju]/.test(s) || (/[aeiouɔæ]$/.test(b) ? /^[ɾju]/.test(s) : /^e/.test(s)))) return b + s; }
   const verb = NOTV.has(w) ? null : VERB.exec(w); if (!verb && w.length > 1) { const s = listed(w); if (s) return s; } const u = split(w), last = u.length - 1, out = [], keep = []; if (last < 0) return '';
@@ -162,7 +164,6 @@ export function sound(word) {
     if (g.y && x.v === 'া' && !first && i === last) v = 'a';
     if (x.c[0] === 'স' && x.c.length === 1 && x.v === 'ৃ') g = { s: 's' };
     if (x.c[0] === 'য়' && x.c.length === 1 && i && u[i - 1].v && /[ওো]/.test(u[i - 1].v) && x.v === 'া') g = { s: '' };
-    if (x.n && v) v = NAS[v] || v;
     let s = g.s; if (i && u[i - 1].h && s) s = s.replace(/ʰ$/, '') + s;
     out.push(s + (v || ''));
   });

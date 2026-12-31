@@ -1,9 +1,10 @@
 // Reads aloud. Bangla: Porua's own voice (voice/), made on the phone itself, kept after one download, the same on every phone. English: the voice built into the phone.
 import { L, num, site } from './core.js'; import { words, sounds, ids, phrases, learn, whole } from './say.js'; import { spoken } from './tongue.js';
 const y = window.speechSynthesis, KEY = 'porua.voice', OWN = typeof WebAssembly === 'object' && typeof Worker === 'function' && !!(window.AudioContext || window.webkitAudioContext); let now = 0;
-const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, opt = { who: 0, slow: 0, ...read() }, keep = () => { try { localStorage.setItem(KEY, JSON.stringify(opt)); } catch {} };
-/** The voices a student can choose from: number in the voice file, and what it is called. */
-export const WHO = [[0, 'আপা', 'Woman'], [12, 'ভাইয়া', 'Man']], SPEED = [[1.12, 'স্বাভাবিক', 'Normal'], [1.42, 'ধীরে', 'Slow']];
+const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, opt = { slow: 0, ...read() }, keep = () => { try { localStorage.setItem(KEY, JSON.stringify(opt)); } catch {} };
+/** The six voices a student can choose from, all from Bangladesh. The last number is each speaker's natural pace. */
+export const WHO = [.92, .76, .86, .81, .84, .8].map((pace, i) => [i, 'কণ্ঠ ' + '১২৩৪৫৬'[i], 'Voice ' + (i + 1), pace]), SLOW = 1.35;
+if (opt.set !== 3 || !WHO[opt.who]) Object.assign(opt, { who: 0, set: 3 }); // the speakers changed
 let W = null, ctx = null, state = '', broken = false, later = null, waiting = new Map(), no = 0, idle = 0, playing = [], bar = null, again = null, refused = false, told = null;
 
 // ---------- the bar at the bottom while it reads ----------
@@ -16,14 +17,14 @@ function show(text, pct) {
 const hide = () => { if (bar) bar.hidden = true; };
 /** Asks once before the voice is fetched, because it costs data. */
 function askFirst() {
-  return new Promise(k => { const d = document.createElement('dialog'); d.className = 'vask'; d.innerHTML = `<h2>${L('পড়ুয়ার বাংলা কণ্ঠ', 'Porua’s Bangla voice')}</h2><p>${L(`একবার নামাতে হবে, প্রায় ${num(24)} MB। এরপর ইন্টারনেট ছাড়াই পড়ে শোনাবে।`, 'It has to be downloaded once, about 24 MB. After that it reads without internet.')}</p><div class="row wrap"><button class="btn" data-y>${L('নামাও', 'Download')}</button><button class="btn quiet" data-n>${L('এখন না', 'Not now')}</button></div>`;
+  return new Promise(k => { const d = document.createElement('dialog'); d.className = 'vask'; d.innerHTML = `<h2>${L('পড়ুয়ার বাংলা কণ্ঠ', 'Porua’s Bangla voice')}</h2><p>${L(`একবার নামাতে হবে, প্রায় ${num(33)} MB। এরপর ইন্টারনেট ছাড়াই পড়ে শোনাবে।`, 'It has to be downloaded once, about 33 MB. After that it reads without internet.')}</p><div class="row wrap"><button class="btn" data-y>${L('নামাও', 'Download')}</button><button class="btn quiet" data-n>${L('এখন না', 'Not now')}</button></div>`;
     document.body.append(d); const end = v => { d.close(); d.remove(); k(v); }; d.querySelector('[data-y]').onclick = () => end(true); d.querySelector('[data-n]').onclick = () => end(false); d.oncancel = e => { e.preventDefault(); end(false); }; d.showModal(); });
 }
 
 // ---------- our own voice ----------
 function wake() {
   if (W) return later.p; let ok, bad; later = { p: new Promise((a, b) => { ok = a; bad = b; }) }; later.p.catch(() => {}); state = 'load';
-  const book = fetch(new URL('../voice/words.json?v=1', import.meta.url)).then(r => r.json()).then(learn);
+  const book = fetch(new URL('../voice/words.json?v=3', import.meta.url)).then(r => r.json()).then(learn);
   W = new Worker(new URL('./talker.js', import.meta.url), { type: 'module' }); const lost = why => { W?.terminate(); W = null; state = ''; for (const f of waiting.values()) f(null); waiting.clear(); bad(new Error(why)); };
   W.onerror = e => { e.preventDefault?.(); if (state !== 'on') broken = navigator.onLine; lost(e.message || 'worker'); };
   W.onmessage = ({ data: d }) => { if (d.load !== undefined) { later.seen = d.load; later.tell?.(d.load); } else if (d.ready) book.then(() => { state = 'on'; opt.got = 1; keep(); navigator.storage?.persist?.().catch(() => {}); ok(); }, e => lost(String(e))); else if (d.fail) { if (navigator.onLine && !/fetch|network|\b(4|5)\d\d\b|load/i.test(d.fail)) broken = true; lost(d.fail); } else { const f = waiting.get(d.id); waiting.delete(d.id); f?.(d.a || null); } };
@@ -32,7 +33,7 @@ function wake() {
 /** Gets the voice ready in advance when the student already has it, so a lesson can be heard at once. */
 export function warm() { if (OWN && opt.got && !broken && !W && (navigator.deviceMemory || 4) >= 3) wake().catch(() => {}); rest(); }
 const rest = () => { clearTimeout(idle); idle = setTimeout(() => { if (playing.length || state === 'load') return rest(); W?.terminate(); W = null; state = ''; }, 300000); }; // gives the memory back after five quiet minutes
-const make = (list, key) => new Promise(k => { const id = ++no; waiting.set(id, k); W.postMessage({ id, key, ids: list, who: WHO[opt.who][0], slow: SPEED[opt.slow][0] }); });
+const make = (list, key) => new Promise(k => { const id = ++no; waiting.set(id, k); W.postMessage({ id, key, ids: list, who: WHO[opt.who][0], slow: WHO[opt.who][3] * (opt.slow ? SLOW : 1) }); });
 export function quiet(silent) { const t = told; told = null; if (silent !== true) t?.(-1); now++; y?.cancel(); W?.postMessage({ stop: now }); for (const s of playing) try { s.onended = null; s.stop(); } catch {} playing = []; again = null; if (later) later.tell = null; hide(); }
 
 async function own(sentences, mark, from) {
@@ -45,7 +46,7 @@ async function own(sentences, mark, from) {
     for (let n = 0; n < items.length; n++) {
       const x = items[n]; want(n); if (x.en) { const wait = end - ctx.currentTime; if (wait > 0) await new Promise(k => setTimeout(k, wait * 1000)); if (me !== now) return; mark(x.i); own.at = x.i; await phone([x.en], 'en', () => {}, me); if (me !== now) return; end = 0; continue; }
       const a = await made[n]; made[n] = null; if (me !== now) return; if (!a) continue; if (!heard) { heard = true; show(text()); }
-      const b = ctx.createBuffer(1, a.length, 22050); b.copyToChannel(a, 0); const s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); const t = Math.max(end + (x.k ? .05 : .22), ctx.currentTime + .03); s.start(t); end = t + b.duration; playing.push(s); s.onended = () => { playing = playing.filter(p => p !== s); };
+      const b = ctx.createBuffer(1, a.length, 22050); b.copyToChannel(a, 0); const s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); const t = Math.max(end + (x.k ? .16 : .34) * (opt.slow ? 1.4 : 1), ctx.currentTime + .03); s.start(t); end = t + b.duration; playing.push(s); s.onended = () => { playing = playing.filter(p => p !== s); };
       if (!x.k) setTimeout(() => { if (me === now) { mark(x.i); own.at = x.i; } }, Math.max(0, t - ctx.currentTime) * 1000);
       while (me === now && end - ctx.currentTime > 14) await new Promise(k => setTimeout(k, 400)); // never far ahead, so nothing is made for no one
     }
