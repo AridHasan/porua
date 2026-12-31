@@ -1539,7 +1539,17 @@
  },
  "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 3,
+    "title": "তাজবিদ",
+    "from": 29,
+    "to": 36,
+    "file": "03.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 50,
   "toc": [
    {
@@ -1568,7 +1578,11 @@
   "skip": [
    1,
    2
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX": {
   "class": 2,
@@ -2220,7 +2234,19 @@
  },
  "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 12,
+    "again": 0
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -2301,7 +2327,11 @@
     "from": 155,
     "to": 162
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
   "class": 3,
@@ -3151,7 +3181,19 @@
  },
  "1hPTTEmTG2XqcwYNAkEOq6PG13ulQC6in": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Great Renunciation of Siddhartha Gautama and Attaining Buddhahood",
+    "from": 1,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -3211,6 +3253,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1sXdcipJWYDAyZOlPUgR2k8INLEnLExXj": {
@@ -3287,7 +3333,19 @@
  },
  "1FoJO18h0TmwupjFBoLjAJlJW1gwYdoRn": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Ten commandments of Lord God on mount Sinai",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 84,
+    "again": 0
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -3320,11 +3378,27 @@
     "from": 95,
     "to": 112
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1X5GZzzBUU7bPZU6k9cdY3FyPf7wkZgOI": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "রূপময় বাংলাদেশ",
+    "from": 8,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -3426,6 +3500,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1DwA4VyeXq8zQwyb1yzTBs7kcZJ2gfFzL": {
@@ -3613,7 +3691,17 @@
  },
  "1jAYbdXXv3Ssj83C3aRvfMDjs16WfERKv": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Have a Great Day",
+    "from": 4,
+    "to": 5,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -3731,7 +3819,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1ACMCZw6qi8cC-K8n7Q7Na7jiFEKHzmiY": {
   "class": 4,

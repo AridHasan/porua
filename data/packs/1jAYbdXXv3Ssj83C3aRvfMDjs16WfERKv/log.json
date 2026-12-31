@@ -1,0 +1,99 @@
+{
+ "2": {
+  "at": "2026-12-31T07:25:58.181Z",
+  "title": "Have a Great Day",
+  "from": 4,
+  "to": 5,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 4,
+    "to": 5,
+    "steps": 13,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 13,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 9,
+  "found": [
+   {
+    "p": 4,
+    "t": "The Preface explains the role of Ibtediae education in national life, aiming to develop human values and ensure physical and mental development."
+   },
+   {
+    "p": 4,
+    "t": "The National Curriculum 2021 (Primary Level) was revised in 2025, affecting textbooks from Class One to Class Three, and Class Four textbooks were developed based on this revision."
+   },
+   {
+    "p": 4,
+    "t": "The textbook was developed under the supervision of the NCTB's Primary Wing, with contributions from various specialists and educators."
+   },
+   {
+    "p": 4,
+    "t": "The document is dated September 2025 and signed by Professor Robiul Kabir Chowdhury, Chairman (Additional Charge) of the NCTB, Bangladesh."
+   },
+   {
+    "p": 5,
+    "t": "Activities are organized into four main types: 1.1-a activities focus on discussion, accuracy, and comprehension through reading."
+   },
+   {
+    "p": 5,
+    "t": "2.1-a activities involve checking prior knowledge through experience and can be teacher-supported or student-supported."
+   },
+   {
+    "p": 5,
+    "t": "3.1-a Language Focus activities introduce language and sentence structures using an inductive approach to help students understand grammar."
+   },
+   {
+    "p": 5,
+    "t": "4.1-a activities cover process writing, guided writing, free writing, or project work, which are students mostly do individually or in groups."
+   },
+   {
+    "p": 5,
+    "t": "section 5.1 provides extra activities based on learning outcomes, which include teacher-supported guidance to ensure students can interact and complete tasks effectively."
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 2051,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "write": [
+    4,
+    1052,
+    655
+   ],
+   "check": [
+    2,
+    14,
+    20
+   ],
+   "3d": [
+    1,
+    57,
+    56
+   ],
+   "quiz": [
+    1,
+    101,
+    76
+   ],
+   "add": [
+    1,
+    7,
+    121
+   ]
+  }
+ }
+}
