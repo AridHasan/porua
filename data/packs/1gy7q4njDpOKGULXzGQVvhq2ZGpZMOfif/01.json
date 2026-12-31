@@ -5,462 +5,365 @@
  "lang": "en",
  "from": 7,
  "to": 8,
- "by": "gemma-4-31b-it",
+ "by": "gemini-3.5-flash-lite",
  "checkedBy": "gemini-decision-2",
- "made": "2026-12-31",
- "at": "2026-12-31T17:14:12.614Z",
+ "made": "2027-01-01",
+ "at": "2026-12-31T18:25:04.525Z",
  "checked": true,
  "reviewed": false,
  "full": true,
  "v": 2,
- "hook": "When you meet your friend at school in Dhaka, what do you say to start talking?",
- "goal": "you can greet people, ask their names, and say how you are in English.",
+ "hook": "When you meet your friend at school in the morning, what do you say to start talking?",
+ "goal": "you can greet people, ask their names, and talk about how you feel in English.",
  "summary": [
   {
-   "h": "Saying good morning when you meet someone",
-   "t": "Walk outside into the bright morning sun. You see your classmate near the school gate. Wave your hand with a smile. Say good morning to greet your friend warmly.",
-   "ex": "Sanjoy meets Fatiha by the gate and says Good morning.",
-   "slip": "Some think good morning is only for teachers. You can greet your classmates with it too.",
-   "key": "Say Good morning when you meet before noon.",
+   "h": "Saying good morning to greet someone",
+   "t": "Meet your friend in the bright morning sunlight. Say 'Good morning' to be polite and friendly. Fatiha and Sanjoy do this when they meet.",
+   "ex": "Say 'Good morning' to your teacher when you enter the classroom.",
+   "slip": "Many think you can say good morning at any time of day. In fact, we only say it when the sun is coming up in the morning.",
+   "key": "Say 'Good morning' in the morning.",
    "show": {
     "k": "flow",
-    "title": "Meeting in the morning",
-    "a": [
-     "See a friend",
-     "Say good morning",
-     "Friend smiles back"
-    ],
-    "b": [
-     "Look and wave",
-     "Polite greeting",
-     "Happy day begins"
-    ]
-   },
-   "p": 7
-  },
-  {
-   "h": "Asking someone their name",
-   "t": "A new boy sits beside you on the bench. You want to know who he is. Ask him, What's your name? He says his name to be your friend.",
-   "ex": "Sanjoy asks What's your name, and Fatiha replies My name's Fatiha.",
-   "slip": "Many write 'My names' without an apostrophe. Write 'My name's' with an apostrophe for 'name is'.",
-   "key": "Ask What's your name and answer My name's.",
-   "show": {
-    "k": "parts",
-    "title": "What's your name?",
-    "a": [
-     "What's",
-     "your",
-     "name?"
-    ],
-    "b": [
-     "What is",
-     "belonging to you",
-     "word you are called"
-    ]
-   },
-   "p": 7
-  },
-  {
-   "h": "Asking how a friend feels",
-   "t": "Look at your friend after a long walk. You want to know if they feel well. Ask them with a smile, How are you? This shows love and care for your friend.",
-   "ex": "Rahat sees Faria carrying her bag and asks How are you?",
-   "slip": "Some think How are you means what are you doing. It really asks about your health and feelings.",
-   "key": "Ask How are you to show you care.",
-   "show": {
-    "k": "flow",
-    "title": "Caring for a friend",
+    "title": "Morning greeting between friends",
     "a": [
      "Meet friend",
-     "Ask How are you?",
-     "Listen closely"
+     "Smile",
+     "Say Good morning"
     ],
     "b": [
-     "See them smile",
-     "Show you care",
-     "Hear how they feel"
+     "See someone in morning",
+     "Show a happy face",
+     "Greet with good morning"
     ]
    },
    "p": 7
   },
   {
-   "h": "Answering when someone asks about you",
-   "t": "Your friend asks how you feel today. You feel cheerful and ready for class. Answer them warmly, I'm good. You can also say, I'm also good.",
-   "ex": "Sanjoy says I'm good, and Fatiha smiles and says I'm also good.",
-   "slip": "Some say 'I am good too' incorrectly. In your textbook, reply 'I'm also good'.",
-   "key": "Say I'm good or I'm also good.",
+   "h": "Asking and telling names",
+   "t": "Look at a new friend in your class. Ask 'What's your name?' to know who they are. Answer by saying 'My name's' and your own name.",
+   "ex": "Ask your brother 'What's your name?' and he will say 'My name's Rahim'.",
+   "slip": "Some students forget to say 'My name's' and just shout their name. In fact, using the full short phrase is much more polite.",
+   "key": "Ask 'What's your name?' and answer 'My name's...'",
    "show": {
     "k": "compare",
-    "title": "First reply | Second reply",
+    "title": "Asking | Answering",
     "a": [
-     "What you say",
-     "When to use",
-     "What it means"
+     "Action",
+     "Words to use"
     ],
     "b": [
-     "I'm good.",
-     "When asked first",
-     "I feel happy and healthy."
+     "Ask name",
+     "What's your name?"
     ],
     "c": [
-     "I'm also good.",
-     "When both feel well",
-     "I feel healthy too."
+     "Tell name",
+     "My name's Fatiha"
     ]
    },
    "p": 7
   },
   {
-   "h": "We say hello when we meet someone new",
-   "t": "When you walk into the school yard and see your friend, you smile and speak first. You say hello to show you are happy to see them. This friendly first word is called a greeting.",
-   "ex": "You see Lima at the village shop and say hello before buying your sweet.",
-   "slip": "Some think you only greet elders. In fact, you greet all friends.",
-   "key": "Say hello with a smile when you meet someone.",
+   "h": "Asking how someone is feeling",
+   "t": "After names, check how your friend feels today. Ask 'How are you?' with a smile. They can answer 'I'm good' or 'I'm also good'.",
+   "ex": "Sanjoy says 'I'm good' when Fatiha asks how he is.",
+   "key": "Ask 'How are you?' and answer 'I'm good.'",
    "show": {
     "k": "flow",
-    "title": "Meeting a friend",
+    "title": "Checking on friends",
     "a": [
-     "See your friend",
-     "Smile brightly",
-     "Say hello"
+     "First question",
+     "Your answer",
+     "Friend reply"
     ],
     "b": [
-     "You spot them near the gate",
-     "Your face shows joy",
-     "You speak the greeting word"
+     "How are you?",
+     "I'm good",
+     "I'm also good"
     ]
    },
    "p": 7
   },
   {
-   "h": "Saying hello and hi with thank you",
-   "t": "Run into the classroom before the morning bell. Wave to a classmate and say hello. Your classmate can answer back with hi. They say, I'm fine, thank you.",
-   "ex": "Faria says, I'm fine, thank you, after Rahat asks how she is doing.",
-   "slip": "Some forget to say thank you. Adding thank you shows polite manners.",
-   "key": "Greet with Hello or Hi and add Thank you.",
-   "show": {
-    "k": "flow",
-    "title": "Friendly conversation",
-    "a": [
-     "Rahat says Hello",
-     "Faria says Hi",
-     "Rahat asks How are you",
-     "Faria answers"
-    ],
-    "b": [
-     "Greets friend first",
-     "Greets warmly back",
-     "Checks her health",
-     "I'm fine. Thank you."
-    ]
-   },
+   "h": "Saying hello and hi",
+   "t": "Walk into the school yard and see Rahat and Faria. Wave your hand and say 'Hello' or 'Hi'. It is an easy way to start a fun talk.",
+   "ex": "Say 'Hi' to your neighbour when you pass their house.",
+   "key": "Say 'Hello' or 'Hi' to start talking.",
    "p": 8
   },
   {
-   "h": "Completing dialogue blanks in your book",
-   "t": "Look at two friends talking in your book. Some lines have empty blank spaces to fill. Put in missing greetings or names carefully. Now the conversation sounds natural and complete.",
-   "ex": "Write Faria in the blank after Hello to complete Rahat's greeting.",
-   "slip": "Some write any random word in a blank. Read the whole sentence first so it makes sense.",
-   "key": "Read the dialogue before filling in the blanks.",
+   "h": "Saying I'm fine and thank you",
+   "t": "When someone asks how you are, you can also say 'I'm fine'. Add 'Thank you' to show good manners for their kind question so they feel happy too.",
+   "ex": "Faria says 'I'm fine. Thank you.' when Rahat asks how she is doing.",
+   "key": "Say 'I'm fine. Thank you.'",
    "show": {
     "k": "parts",
-    "title": "Filling conversation blanks",
+    "title": "Polite reply",
     "a": [
-     "Hello, [_____]!",
-     "I'm [_____].",
-     "Thank [_____]."
+     "I'm fine",
+     "Thank you"
     ],
     "b": [
-     "Missing name",
-     "Missing feeling",
-     "Missing polite word"
+     "How you feel",
+     "Being polite"
     ]
    },
-   "p": 8
-  },
-  {
-   "h": "We use hi for quick friendly chats",
-   "t": "When you run past your cousin on the road, you do not stop long. You call out hi as you wave your hand. This short friendly word is another greeting.",
-   "ex": "You shout hi to Rahim as he rides his bicycle past your house.",
-   "key": "Say hi for a quick hello.",
    "p": 8
   }
  ],
  "words": [
   {
    "w": "Good morning",
-   "m": "A friendly greeting used when you meet someone early in the day."
-  },
-  {
-   "w": "Name",
-   "m": "The word that people call you by."
+   "m": "Greeting used in the early part of the day"
   },
   {
    "w": "Hello",
-   "m": "A common word used to start a conversation."
+   "m": "Word used to greet someone"
   },
   {
    "w": "Hi",
-   "m": "A short and friendly greeting."
+   "m": "Short friendly greeting"
   },
   {
-   "w": "Fine",
-   "m": "Feeling well and healthy."
-  },
-  {
-   "w": "Thank you",
-   "m": "Words said to show you are grateful."
+   "w": "Name",
+   "m": "What a person is called"
   }
  ],
  "cards": [
   {
-   "q": "What do you say when you meet a friend in the morning?",
-   "a": "Good morning."
+   "q": "What do you say in the morning?",
+   "a": "Good morning"
   },
   {
-   "q": "How do you ask someone their name?",
+   "q": "How do you ask someone's name?",
    "a": "What's your name?"
   },
   {
-   "q": "How do you answer when someone asks your name?",
-   "a": "My name's [Name]."
+   "q": "How do you answer your name?",
+   "a": "My name's [Name]"
   },
   {
-   "q": "What question do you ask to check how your friend is feeling?",
+   "q": "How do you ask how someone is?",
    "a": "How are you?"
   },
   {
-   "q": "What can you say when someone asks how you are?",
-   "a": "I'm good."
+   "q": "What is an answer to how are you?",
+   "a": "I'm good"
   },
   {
-   "q": "What does Faria say after saying she is fine?",
-   "a": "Thank you."
+   "q": "What else can you say when well?",
+   "a": "I'm fine. Thank you."
   }
  ],
  "quiz": [
   {
-   "q": "You see your teacher at 10:00 AM. Which greeting is the most polite to use?",
+   "q": "What do Fatiha and Sanjoy say when they meet in the morning?",
    "o": [
-    "Good night",
+    "Good afternoon",
     "Good morning",
-    "Hi",
-    "Hello"
+    "Good night",
+    "Goodbye"
    ],
    "a": 1,
-   "why": "Good morning is used when meeting before noon. Good night is for bedtime.",
+   "why": "They greet each other with Good morning.",
    "p": 7,
-   "lv": 3,
+   "lv": 1,
    "s": 0
   },
   {
-   "q": "A new student joins your class. You want to know their name. What do you ask?",
+   "q": "Which question asks for a person's name?",
    "o": [
     "How are you?",
-    "Who are you?",
     "What's your name?",
-    "What is your name's?"
-   ],
-   "a": 2,
-   "why": "The correct phrase to ask for a name is 'What's your name?'. 'What is your name's' is grammatically wrong.",
-   "p": 7,
-   "lv": 3,
-   "s": 1
-  },
-  {
-   "q": "Which sentence uses the apostrophe correctly to mean 'name is'?",
-   "o": [
-    "My names Fatiha",
-    "My name's Fatiha",
-    "My name is' Fatiha",
-    "My names' Fatiha"
+    "Where do you live?",
+    "Who are you?"
    ],
    "a": 1,
-   "why": "The apostrophe goes before the 's' in 'name's' to shorten 'name is'. 'My names' means more than one name.",
+   "why": "What's your name asks for identity.",
    "p": 7,
-   "lv": 2,
+   "lv": 1,
    "s": 1
   },
   {
-   "q": "Your friend looks tired after walking to school. You ask 'How are you?'. What are you actually checking?",
+   "q": "If someone asks 'What's your name?', how do you start your answer?",
    "o": [
-    "What they are doing",
-    "Where they are going",
-    "Their health and feelings",
-    "Their name"
+    "My name's",
+    "I am fine",
+    "Good morning",
+    "Thank you"
    ],
-   "a": 2,
-   "why": "'How are you?' asks about health and feelings. It does not ask about activities.",
+   "a": 0,
+   "why": "You start with My name's followed by your name.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What is a good response to 'How are you?'",
+   "o": [
+    "My name's Fatiha",
+    "I'm good",
+    "Good morning",
+    "What's your name?"
+   ],
+   "a": 1,
+   "why": "I'm good tells how you feel.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Sanjoy says 'I'm also good'. What does 'also' mean here?",
+   "o": [
+    "Too",
+    "Sad",
+    "No",
+    "Not well"
+   ],
+   "a": 0,
+   "why": "Also means too, matching the other person's good feeling.",
    "p": 7,
    "lv": 2,
    "s": 2
   },
   {
-   "q": "Sanjoy says 'I'm good.' Fatiha feels the same way. What should she say to be correct according to the book?",
+   "q": "Rahat and Faria greet each other with which word?",
    "o": [
-    "I'm good too",
-    "I'm also good",
-    "I am good",
-    "I'm fine"
+    "Hello",
+    "Sleep",
+    "Eat",
+    "Run"
    ],
-   "a": 1,
-   "why": "The textbook specifically teaches 'I'm also good' as the second reply. 'I'm good too' is listed as a common mistake.",
-   "p": 7,
-   "lv": 3,
+   "a": 0,
+   "why": "They use Hello and Hi.",
+   "p": 8,
+   "lv": 1,
    "s": 3
   },
   {
-   "q": "You see your friend Lima at a shop. You want to show you are happy to see her. What do you say first?",
-   "o": [
-    "Thank you",
-    "I'm good",
-    "Hello",
-    "How are you"
-   ],
-   "a": 2,
-   "why": "Hello is a friendly first word used to show you are happy to see someone. Thank you is a response.",
-   "p": 7,
-   "lv": 3,
-   "s": 4
-  },
-  {
-   "q": "Rahat asks Faria 'How are you?'. Faria says 'I'm fine, thank you.' Why did she add 'thank you'?",
-   "o": [
-    "Because she is tired",
-    "To show polite manners",
-    "Because she is new",
-    "To ask a question"
-   ],
-   "a": 1,
-   "why": "Adding 'thank you' shows polite manners. Forgetting it is a mistake.",
-   "p": 8,
-   "lv": 2,
-   "s": 5
-  },
-  {
-   "q": "You are filling a blank in a dialogue: 'Hello, [_____]!'. What should you put in the blank to make it natural?",
-   "o": [
-    "a feeling",
-    "a polite word",
-    "a name",
-    "a greeting"
-   ],
-   "a": 2,
-   "why": "After 'Hello', a person's name is usually used to greet them personally. A feeling like 'good' would not fit here.",
-   "p": 8,
-   "lv": 3,
-   "s": 6
-  },
-  {
-   "q": "You see your cousin riding a bike past your house. You only have one second to greet them. What is the best word?",
+   "q": "What does Faria say after 'I'm fine'?",
    "o": [
     "Good morning",
-    "Hi",
-    "How are you",
-    "What's your name"
-   ],
-   "a": 1,
-   "why": "Hi is used for quick, friendly chats when you cannot stop long. 'Good morning' is longer and more formal.",
-   "p": 8,
-   "lv": 3,
-   "s": 7
-  },
-  {
-   "q": "If you meet a classmate for the first time at 9:00 AM, which two things should you do to be friendly?",
-   "o": [
-    "Say hi and walk away",
-    "Wave and say good morning",
-    "Ask for their name and leave",
-    "Say thank you and smile"
-   ],
-   "a": 1,
-   "why": "Meeting a classmate in the morning involves waving and saying 'Good morning' to greet them warmly.",
-   "p": 7,
-   "lv": 3,
-   "s": 0
-  },
-  {
-   "q": "Someone asks 'What's your name?'. You answer 'My name's Sanjoy.' What does the 's in 'name's' stand for?",
-   "o": [
-    "is",
-    "has",
-    "am",
-    "are"
-   ],
-   "a": 0,
-   "why": "'Name's' is a short way of saying 'name is'.",
-   "p": 7,
-   "lv": 2,
-   "s": 1
-  },
-  {
-   "q": "You want to show love and care for a friend who looks tired. What is the best question to ask?",
-   "o": [
-    "What's your name?",
-    "Hello, how are you?",
-    "Hi, where are you?",
-    "Good morning, who are you?"
-   ],
-   "a": 1,
-   "why": "'How are you?' is used to show care for a friend's health and feelings.",
-   "p": 7,
-   "lv": 3,
-   "s": 2
-  },
-  {
-   "q": "Which of these is a 'greeting' according to the lesson?",
-   "o": [
-    "I'm fine",
     "Thank you",
-    "Hello",
-    "I'm also good"
+    "What's your name?",
+    "Goodbye"
    ],
-   "a": 2,
-   "why": "Hello is specifically called a 'friendly first word' or a 'greeting'. The others are replies.",
-   "p": 7,
+   "a": 1,
+   "why": "She says Thank you to be polite.",
+   "p": 8,
    "lv": 1,
    "s": 4
   },
   {
-   "q": "In a dialogue, if the first person says 'I'm good', and the second person also feels good, what is the correct response?",
+   "q": "You meet a new student at school. What is the best order to talk?",
    "o": [
-    "I'm good",
-    "I'm also good",
-    "I'm fine",
-    "I'm thank you"
+    "Ask name then greet",
+    "Greet then ask name",
+    "Say goodbye then greet",
+    "Say thank you then name"
    ],
    "a": 1,
-   "why": "When both people feel well, the second person says 'I'm also good'.",
+   "why": "You greet first, then ask their name.",
    "p": 7,
-   "lv": 2,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Which greeting is short and friendly like 'Hello'?",
+   "o": [
+    "Hi",
+    "Bye",
+    "No",
+    "Stop"
+   ],
+   "a": 0,
+   "why": "Hi is a short friendly greeting.",
+   "p": 8,
+   "lv": 1,
    "s": 3
   },
   {
-   "q": "What is the mistake in the sentence: 'I am good too' (based on the textbook)?",
+   "q": "Why do we say 'Thank you' when someone asks how we are?",
    "o": [
-    "It is too long",
-    "It uses 'am' instead of 'I'm'",
-    "It should be 'I'm also good'",
-    "It is not a greeting"
+    "To be polite",
+    "To ask their name",
+    "To say goodbye",
+    "To get food"
    ],
-   "a": 2,
-   "why": "The textbook teaches 'I'm also good' as the correct reply instead of 'I am good too'.",
-   "p": 7,
-   "lv": 2,
-   "s": 3
-  },
-  {
-   "q": "When filling in blanks in a textbook dialogue, what should you do first?",
-   "o": [
-    "Write any word",
-    "Read the whole sentence",
-    "Close the book",
-    "Ask a friend for the answer"
-   ],
-   "a": 1,
-   "why": "You must read the whole sentence first so the conversation makes sense.",
+   "a": 0,
+   "why": "Thank you shows good manners.",
    "p": 8,
    "lv": 2,
-   "s": 6
+   "s": 4
+  },
+  {
+   "q": "If Fatiha says 'I'm fine', how is she feeling?",
+   "o": [
+    "Sick",
+    "Well",
+    "Angry",
+    "Sleepy"
+   ],
+   "a": 1,
+   "why": "Fine means feeling well.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which phrase is used to ask about health or feelings?",
+   "o": [
+    "How are you?",
+    "What's your name?",
+    "Good morning",
+    "Hello"
+   ],
+   "a": 0,
+   "why": "How are you asks about feelings.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Complete the dialogue: A: 'Hello.' B: '___.'",
+   "o": [
+    "Hi",
+    "My name's",
+    "Good night",
+    "Bye"
+   ],
+   "a": 0,
+   "why": "Hi is a matching greeting.",
+   "p": 8,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Which word is a greeting?",
+   "o": [
+    "Hello",
+    "Table",
+    "Book",
+    "Pen"
+   ],
+   "a": 0,
+   "why": "Hello is used to greet.",
+   "p": 8,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Who meets and says 'Good morning' on page 1?",
+   "o": [
+    "Fatiha and Sanjoy",
+    "Rahat and Faria",
+    "Teacher and students",
+    "Mother and child"
+   ],
+   "a": 0,
+   "why": "Fatiha and Sanjoy meet on page 1.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
   }
  ],
  "fill": [
@@ -475,31 +378,31 @@
    "s": 0
   },
   {
-   "t": "When asked your name, you can say My ___ [Name].",
+   "t": "Ask for names by saying What's ___ name?",
    "o": [
-    "name's",
-    "house is",
-    "dog is"
+    "your",
+    "my",
+    "his"
    ],
    "a": 0,
    "s": 1
   },
   {
-   "t": "Rahat asks Faria ___ are you?",
+   "t": "Respond to how are you with I'm ___.",
    "o": [
-    "How",
-    "Who",
-    "Where"
+    "good",
+    "sad",
+    "tall"
    ],
    "a": 0,
    "s": 2
   },
   {
-   "t": "You can reply to how are you by saying I'm ___.",
+   "t": "Wave your hand and say ___.",
    "o": [
-    "good",
-    "sad",
-    "tall"
+    "Hello",
+    "Goodbye",
+    "Sleep"
    ],
    "a": 0,
    "s": 3
@@ -509,58 +412,36 @@
    "o": [
     "you",
     "me",
-    "him"
+    "them"
    ],
    "a": 0,
-   "s": 5
-  },
-  {
-   "t": "You practice dialogues by filling in ___ in sentences.",
-   "o": [
-    "blanks",
-    "pots",
-    "wells"
-   ],
-   "a": 0,
-   "s": 6
+   "s": 4
   }
  ],
  "match": [
   [
    "Good morning",
-   "Meeting before noon"
+   "Morning greeting"
   ],
   [
    "What's your name?",
-   "Asking who someone is"
+   "Ask name"
   ],
   [
    "How are you?",
-   "Showing care for feelings"
+   "Ask feelings"
   ],
   [
-   "Hi",
-   "Quick friendly chat"
-  ],
-  [
-   "Thank you",
-   "Showing polite manners"
+   "Hello",
+   "Friendly wave"
   ]
  ],
  "sort": {
   "bins": [
    "Greetings",
-   "Replies"
+   "Answers"
   ],
   "items": [
-   [
-    "Hello",
-    0
-   ],
-   [
-    "Hi",
-    0
-   ],
    [
     "Good morning",
     0
@@ -570,124 +451,113 @@
     1
    ],
    [
-    "I'm also good",
+    "Hello",
+    0
+   ],
+   [
+    "My name's Rahim",
     1
    ],
    [
-    "I'm fine, thank you",
+    "Hi",
+    0
+   ],
+   [
+    "I'm fine",
     1
    ]
   ]
  },
  "order": {
-  "title": "Steps to greet a friend in the morning",
+  "title": "Steps to greet a friend",
   "items": [
-   "See your friend",
-   "Smile brightly",
-   "Say good morning"
+   "Say Good morning",
+   "Ask What's your name?",
+   "Ask How are you?",
+   "Say Thank you"
   ]
  },
  "written": [
   {
-   "stem": "A new student sits next to you.",
+   "stem": "Write a greeting for the morning.",
    "parts": [
     {
-     "q": "What question do you ask to know their name?",
-     "m": 1,
+     "q": "What do you say?",
+     "m": 5,
+     "a": "Good morning"
+    }
+   ]
+  },
+  {
+   "stem": "Write how to ask a name.",
+   "parts": [
+    {
+     "q": "Ask someone's name.",
+     "m": 5,
      "a": "What's your name?"
-    },
-    {
-     "q": "How should the student reply?",
-     "m": 1,
-     "a": "My name's [Name]."
     }
    ]
   },
   {
-   "stem": "You are talking to a friend.",
+   "stem": "Write a polite reply when someone asks how you are.",
    "parts": [
     {
-     "q": "What do you ask to show you care about how they feel?",
-     "m": 1,
-     "a": "How are you?"
-    },
-    {
-     "q": "What is a polite way to answer this if you feel well?",
-     "m": 1,
-     "a": "I'm fine, thank you."
-    }
-   ]
-  },
-  {
-   "parts": [
-    {
-     "q": "When is the correct time to say 'Good morning'?",
-     "m": 1,
-     "a": "You say it when you meet someone before noon."
+     "q": "Say you are fine with thanks.",
+     "m": 5,
+     "a": "I'm fine. Thank you."
     }
    ]
   }
  ],
  "think": [
-  "Who is the first person you greet when you walk into your school classroom in the morning?",
-  "What do you say to your mother or father when you wake up in your village home?"
+  ",What do you say to your mother when you wake up?",
+  ",How do you greet your friend when you arrive at school?"
  ],
- "lab": "trace",
  "scenes": [],
  "acts": [
   {
    "k": "story",
    "at": 1,
-   "title": "What do you say first?",
-   "text": "A new classmate sits next to you and smiles politely. What do you do?",
+   "title": "What do you do?",
+   "text": "You meet a new student at the school gate in Dhaka.",
    "options": [
     {
-     "t": "Say, Hello! What's your name?",
+     "t": "Ask What's your name?",
      "ok": true,
-     "say": "Wonderful! They smile and tell you their name, and you become friends."
+     "say": "Great job! You made a new friend."
     },
     {
-     "t": "Look away quietly without saying anything.",
+     "t": "Run away",
      "ok": false,
-     "say": "That does not help you make friends. A cheerful greeting breaks the ice."
+     "say": "That is not very friendly."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 5,
-   "title": "tap everything that is a polite greeting or reply",
-   "text": "Select the polite phrases you use when meeting friends at school:",
+   "at": 4,
+   "title": "tap everything that shows good manners",
+   "text": "Choose the polite things to say.",
    "options": [
     {
-     "t": "Good morning",
+     "t": "Thank you",
      "ok": true,
-     "say": "Good morning is a warm greeting for the morning."
+     "say": "Yes, this shows good manners."
     },
     {
-     "t": "How are you?",
+     "t": "I'm fine",
      "ok": true,
-     "say": "How are you asks politely about your friend's health."
+     "say": "Yes, this answers how you are."
     },
     {
      "t": "Go away",
      "ok": false,
-     "say": "This is rude and unfriendly."
+     "say": "No, that is rude."
     },
     {
-     "t": "I'm fine. Thank you.",
+     "t": "Good morning",
      "ok": true,
-     "say": "This is a polite and pleasant answer."
-    },
-    {
-     "t": "Give me your bag",
-     "ok": false,
-     "say": "This is a demand, not a friendly greeting."
-    },
-    {
-     "t": "Hello",
-     "ok": true,
-     "say": "Hello is a classic friendly greeting."
+     "say": "Yes, a great way to greet."
     }
    ]
   }
@@ -705,7 +575,7 @@
    "x": 0.5,
    "y": 0.35,
    "k": "q",
-   "i": 6
+   "i": 5
   }
  ]
 }

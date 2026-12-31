@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2026-12-31T17:14:12.615Z",
+  "at": "2026-12-31T18:25:04.525Z",
   "title": "Unit 1: Lesson 1: Hello",
   "from": 7,
   "to": 8,
@@ -13,79 +13,46 @@
    {
     "from": 7,
     "to": 8,
-    "steps": 8,
-    "q": 16,
+    "steps": 5,
+    "q": 15,
     "asked": 16,
     "d3": 0
    }
   ],
-  "steps": 8,
-  "q": 16,
+  "steps": 5,
+  "q": 15,
   "d3": 0,
   "pagesAdded": [],
-  "facts": 8,
-  "added": 2,
-  "found": [
-   {
-    "p": 7,
-    "t": "This page introduces basic greetings and introductions."
-   },
-   {
-    "p": 8,
-    "t": "This page continues greetings with 'Hello' and 'Hi'."
-   }
-  ],
-  "left": [
-   {
-    "p": 7,
-    "t": "This page introduces basic greetings and introductions."
-   },
-   {
-    "p": 8,
-    "t": "This page continues greetings with 'Hello' and 'Hi'."
-   }
-  ],
-  "readIn": 277,
-  "writtenIn": 341,
-  "by": "gemma-4-31b-it",
+  "facts": 3,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 19,
+  "by": "gemini-3.5-flash-lite",
   "checkedBy": "gemini-decision-2",
   "clock": {
-   "read": [
-    1,
-    8,
-    269
-   ],
    "write": [
-    2,
-    25,
-    35
+    1,
+    9,
+    3
    ],
    "3d": [
     1,
-    162,
+    7,
     0
    ],
    "check": [
-    3,
-    1,
+    2,
+    0,
     0
-   ],
-   "add": [
-    1,
-    5,
-    4
-   ],
-   "quiz": [
-    1,
-    98,
-    12
    ]
   },
-  "score": 100,
-  "before": 100,
-  "better": "gemini-3.8-flash",
-  "pics": 7,
-  "ex": 8,
+  "score": 93,
+  "before": 86,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 4,
+  "ex": 5,
   "v": 2
  }
 }
