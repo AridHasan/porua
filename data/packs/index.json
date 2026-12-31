@@ -115,7 +115,17 @@
  },
  "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমার পরিচয়",
+    "from": 1,
+    "to": 1,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -439,6 +449,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA": {
