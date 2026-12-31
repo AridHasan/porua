@@ -5,13 +5,15 @@
  "perRun": 5,
  "payDay": 0,
  "renew": {
-  "all": "2026-12-31T16:53:17.360Z"
+  "all": "2026-12-31T18:18:53.245Z"
  },
  "video": {},
  "tube": {
   "on": true,
-  "day": 20,
-  "voices": []
+  "max": 80,
+  "voices": [
+   "Sulafat"
+  ]
  },
  "more": false,
  "hours": 5,
