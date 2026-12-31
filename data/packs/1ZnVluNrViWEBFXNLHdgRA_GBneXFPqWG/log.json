@@ -1,0 +1,58 @@
+{
+ "1": {
+  "at": "2026-12-31T19:15:24.460Z",
+  "title": "আমাদের কথা",
+  "from": 10,
+  "to": 11,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 10,
+    "to": 11,
+    "steps": 4,
+    "q": 14,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 4,
+  "q": 14,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 8,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 23,
+  "writtenIn": 3,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    7,
+    16
+   ],
+   "3d": [
+    1,
+    2,
+    0
+   ],
+   "check": [
+    1,
+    0,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 76,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 3,
+  "ex": 4,
+  "v": 2
+ }
+}

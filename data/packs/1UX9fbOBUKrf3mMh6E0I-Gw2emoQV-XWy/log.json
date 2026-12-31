@@ -1,0 +1,103 @@
+{
+ "1": {
+  "at": "2026-12-31T19:11:15.727Z",
+  "title": "Unit-1 Greetings and Farewells",
+  "from": 7,
+  "to": 16,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 16,
+    "steps": 18,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 18,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   15,
+   16
+  ],
+  "facts": 0,
+  "added": 9,
+  "found": [
+   {
+    "p": 7,
+    "t": "Students in red uniforms sit at wooden desks in a classroom"
+   },
+   {
+    "p": 8,
+    "t": "A teacher in a white sari greets the class"
+   },
+   {
+    "p": 8,
+    "t": "Children named Kaiser, Monika, Mala, and Arina greet each other in pairs"
+   },
+   {
+    "p": 9,
+    "t": "A girl named Alam asks How are you, Alam?"
+   },
+   {
+    "p": 11,
+    "t": "A teacher in a white sari talks to Rita"
+   },
+   {
+    "p": 11,
+    "t": "Students fill in missing words in conversation dialogues"
+   },
+   {
+    "p": 12,
+    "t": "A teacher wearing a pink headscarf and pink sari says Goodbye, students"
+   },
+   {
+    "p": 13,
+    "t": "Students in the classroom repeat the lines Two little blackbirds and Sitting on a wall after their teacher"
+   },
+   {
+    "p": 14,
+    "t": "The teacher and students do a listening and responding exercise"
+   }
+  ],
+  "left": [],
+  "readIn": 39,
+  "writtenIn": 269,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-31b-it",
+  "clock": {
+   "read": [
+    2,
+    15,
+    24
+   ],
+   "3d": [
+    1,
+    228,
+    0
+   ],
+   "add": [
+    2,
+    5,
+    0
+   ],
+   "check": [
+    2,
+    28,
+    8
+   ]
+  },
+  "score": 100,
+  "before": 64,
+  "better": "gemini-4-hydrogen",
+  "pics": 11,
+  "ex": 18,
+  "v": 2
+ }
+}
