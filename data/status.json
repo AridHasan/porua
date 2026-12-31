@@ -1,9 +1,9 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T05:08:22.773Z",
+ "at": "2026-12-31T05:25:06.402Z",
  "running": true,
  "books": 450,
- "done": 49,
+ "done": 54,
  "whole": 8,
  "waiting": [
   "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz",
@@ -40,7 +40,6 @@
   "1Ki0Oegy6qb7S2JKbKnFfUT3lS_StpPVk",
   "1axtwge6cdp9yvdnM2jNEBhlRsOFojs1a",
   "12Ny1SzQIDpFXLS7InkPfuJUZHbIZyHrY",
-  "1D8QeLW7SZ2d7oPJM3TmQei9_bOEet2i5",
   "1QgTfOFPGli-OlXPVrOMioKGNmcyFN-VW",
   "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq",
   "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC",
@@ -62,7 +61,6 @@
   "1Y_RjYybrW9YzXgsF517SFUlxshu2jOYb",
   "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ",
   "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk",
-  "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0",
   "1c4IxTVZLnNXnI1t2aCWSKWuHCxT988NL",
   "1ZZW1CKVkRWykvMTDeaVa5BP_PXbbOoHf",
   "1MYZZ6TnSVjxUoIeKpqaWNjix9iupW9BF",
@@ -97,7 +95,6 @@
   "1co10gjXyx81bj3kgwP3NxRBsgtgm2M8P",
   "197xJmkFGCh9OE4B6IF0HzqMWIfwUeCZ6",
   "1Xw1SWXPHLK92h_i8Fr6P2Bnv08SeT7uT",
-  "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y",
   "1ycWL_c8SKX08xtPd8t1kzCKTaMlRBY_X",
   "1sZupwNI7-P5rWtUlA0CYy28TxmHJXpZ2",
   "1xmARvGHyEiEr7GQtnyrVqhXVDfb_Y7mc",
@@ -117,8 +114,6 @@
   "14sGflcjHDD85wgFnSjvczwyCaHAPyLRa",
   "1rufpJclPRaSOS36jD0Cd3UTEdbSfhDZJ",
   "1Fl3xks4-8U25MPPjgc37L-Aqh3wTuMJ_",
-  "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0",
-  "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm",
   "10wclR9enVOkYcDZ_ZCj0wUSVNrh4V8rM",
   "1YWpeZDJccxTUQ2li1w-VgWOVIrH_xYVo",
   "1L_SsS_xzhGjTHedEJyB1oQCWXJrMkwS7",
@@ -401,8 +396,8 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 51,
- "problems": 2,
+ "chapters": 56,
+ "problems": 3,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 1,
@@ -413,16 +408,16 @@
    "tokens": 5842
   },
   "gemma-4-31b-it": {
-   "calls": 461,
-   "tokens": 648005
+   "calls": 470,
+   "tokens": 661599
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1478,
-   "tokens": 2046365
+   "calls": 1524,
+   "tokens": 2111660
   },
   "gemini-decision-2": {
-   "calls": 58,
-   "tokens": 215552
+   "calls": 70,
+   "tokens": 269280
   }
  },
  "log": [
@@ -440,13 +435,13 @@
   },
   {
    "d": "2026-12-31",
-   "books": 49,
+   "books": 54,
    "of": 442,
-   "chapters": 51
+   "chapters": 56
   }
  ],
  "pace": {
-  "each": 275,
-  "took": 1036
+  "each": 252,
+  "took": 1095
  }
 }
