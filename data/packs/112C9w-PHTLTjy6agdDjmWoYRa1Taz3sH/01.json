@@ -1,0 +1,638 @@
+{
+ "book": "112C9w-PHTLTjy6agdDjmWoYRa1Taz3sH",
+ "no": 1,
+ "title": "At the Library",
+ "lang": "en",
+ "from": 7,
+ "to": 12,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-01",
+ "at": "2026-12-31T21:00:25.485Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "When you greet a friend or ask a question like 'Are you new here?', does your voice go up or down at the end?",
+ "goal": "You can talk about library visits, stress syllables in words, put stress on key sentence words, and raise or lower your voice correctly for questions and statements.",
+ "summary": [
+  {
+   "h": "Rina, Omar, and Rupa meet at the public library.",
+   "t": "People go to the library to read and borrow books. Rina and Omar meet a new girl named Rupa there. Rupa is new in the neighbourhood and loves reading books.",
+   "ex": "Rupa looks at the many bookshelves to find a storybook to read.",
+   "slip": "Some think you can borrow books without a card, but you need a library card first.",
+   "key": "Libraries are places to find and borrow books.",
+   "show": {
+    "k": "flow",
+    "title": "Library meeting",
+    "a": [
+     "Arrival",
+     "Meeting",
+     "Sharing"
+    ],
+    "b": [
+     "They go to library",
+     "Rina meets Rupa",
+     "They talk about books"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Rina and Omar meet a new friend at the library",
+   "t": "Imagine walking through the library doors with your friends. You see a girl looking at the tall shelves of books. Rina and Omar walk over to talk to her. They meet Rupa, who just moved to our neighbourhood.",
+   "ex": "Think of a time you met a new student at your school in Dhaka. You say your name first to start the friendship.",
+   "key": "A friendly hello starts a new friendship.",
+   "show": {
+    "k": "flow",
+    "title": "Meeting a new friend",
+    "a": [
+     "Enter library",
+     "See the girl",
+     "Walk over",
+     "Say hello"
+    ],
+    "b": [
+     "Rina and Omar arrive",
+     "Rupa looks for books",
+     "They approach the girl",
+     "They start a conversation"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Different people enjoy reading different types of books",
+   "t": "We all like different stories. Rupa loves reading about make-believe adventures in storybooks. Omar likes reading about real people in biographies. Rina and Rupa both think science fiction is very exciting.",
+   "ex": "Do you like reading about animals or space? Everyone has a favorite kind of book.",
+   "key": "We enjoy reading what interests us most.",
+   "p": 8
+  },
+  {
+   "h": "Stressing syllables in multisyllable words",
+   "t": "When you say long words, one part is spoken louder and with more force than the other parts. This louder part is called the stressed syllable. For example, in the word enjoy, the second part is stressed as en-JOY.",
+   "ex": "In the word potato, the middle syllable TA is stressed as po-TA-too.",
+   "slip": "Many say all syllables with the same volume, but one syllable is always stronger.",
+   "key": "Every multisyllable word has a stressed syllable.",
+   "show": {
+    "k": "parts",
+    "title": "Stressed syllable parts",
+    "a": [
+     "en",
+     "JOY"
+    ],
+    "b": [
+     "unstressed syllable",
+     "stressed syllable"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "You need a library card to borrow books",
+   "t": "You want to take a book home to read. You must show your library card to the librarian first. Rupa cannot borrow books today because she is still waiting for hers.",
+   "ex": "Just like showing your ID card to enter a park, the library card proves you are a member.",
+   "slip": "Some think you can just walk out with any book. You must always register and get your card first.",
+   "key": "No card, no borrowing.",
+   "p": 9
+  },
+  {
+   "h": "Some parts of a word are said louder than others",
+   "t": "Say the word 'apple' out loud. You hear APP-le, not app-LE. That louder part is the stressed syllable. Every word has a special beat we emphasize.",
+   "ex": "Try saying 'banana'. You say ba-NA-na. The middle part is the loudest.",
+   "slip": "Some say all parts of a word equally. Always listen for the beat.",
+   "key": "One part of the word is always louder.",
+   "show": {
+    "k": "parts",
+    "title": "Stressing word parts",
+    "a": [
+     "APP-le",
+     "TEA-cher",
+     "BIRTH-day",
+     "PIC-nic",
+     "to-DAY",
+     "de-CIDE"
+    ],
+    "b": [
+     "Stressed first",
+     "Stressed first",
+     "Stressed first",
+     "Stressed first",
+     "Stressed last",
+     "Stressed last"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Important words in a sentence are spoken louder.",
+   "t": "We stress words to show what is most important. If you say 'I love storybooks', you say 'storybooks' louder. This tells the listener the kind of book you like.",
+   "ex": "In 'She has a red bicycle', we say 'red' louder to describe the bike.",
+   "slip": "Some stress every word equally, but we only stress key words.",
+   "key": "Stressed words highlight the main meaning.",
+   "show": {
+    "k": "compare",
+    "title": "Stressed word | Sentence purpose",
+    "a": [
+     "just",
+     "storybooks",
+     "kind",
+     "science fictions",
+     "tomorrow"
+    ],
+    "b": [
+     "tells time",
+     "tells book type",
+     "asks about choice",
+     "tells favourite book",
+     "asks about when"
+    ],
+    "c": [
+     "neighbourhood move",
+     "reading preference",
+     "book selection",
+     "reading interest",
+     "library visit date"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "We stress words in a sentence to show meaning",
+   "t": "Sometimes we make a whole word louder to show what matters. If you say 'I love storybooks', you make 'storybooks' loud. This tells the listener exactly what you love.",
+   "ex": "Say 'I want a red pen'. Make 'red' very loud to show it is not a blue one.",
+   "key": "Loud words carry the most important meaning.",
+   "show": {
+    "k": "sum",
+    "title": "Emphasis in sentences",
+    "a": [
+     "My family just moved",
+     "I love reading storybooks"
+    ],
+    "b": [
+     "Just shows the time",
+     "Storybooks shows the kind"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Our voice goes up or down to show meaning.",
+   "t": "Ask 'Can you swim?' and your voice goes up at the end. Ask 'What is your name?' and your voice goes down. This helps others know if you are asking or telling.",
+   "ex": "When you say 'I live in Dhaka', your voice goes down at the end.",
+   "slip": "Some lower their voice on yes-no questions, but it must go up.",
+   "key": "Yes-no questions go up, statements go down.",
+   "show": {
+    "k": "compare",
+    "title": "Question type | Voice direction",
+    "a": [
+     "Yes-No question",
+     "Wh- question"
+    ],
+    "b": [
+     "Can you swim?",
+     "What is your name?"
+    ],
+    "c": [
+     "Goes up",
+     "Goes down"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Our voice goes up or down to show the type of sentence",
+   "t": "Your voice acts like a musical note. For yes-or-no questions, your voice goes up at the end. For statements or questions starting with 'What', your voice goes down.",
+   "ex": "Ask a friend 'Are you hungry?' with a high voice. Then say 'I am hungry' with a low voice.",
+   "slip": "Some keep their voice flat. Let your voice move to help people understand you.",
+   "key": "Up for yes-no, down for everything else.",
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "neighbourhood",
+   "m": "the local area where people live"
+  },
+  {
+   "w": "biography",
+   "m": "the story of a real person's life written by someone else"
+  },
+  {
+   "w": "fiction",
+   "m": "stories about imaginary people and events"
+  },
+  {
+   "w": "syllable",
+   "m": "a single sound part of a word"
+  },
+  {
+   "w": "stress",
+   "m": "extra force given to a syllable or word when speaking"
+  },
+  {
+   "w": "library card",
+   "m": "a card used to borrow books from a library"
+  }
+ ],
+ "cards": [
+  {
+   "q": "Where do Rina and Omar meet Rupa?",
+   "a": "At the public library."
+  },
+  {
+   "q": "What kind of books does Omar enjoy reading?",
+   "a": "Biographies of famous people."
+  },
+  {
+   "q": "Why couldn't Rupa borrow books today?",
+   "a": "She is waiting for her library card."
+  },
+  {
+   "q": "What is the stressed syllable in the word enjoy?",
+   "a": "JOY"
+  },
+  {
+   "q": "Does your voice go up or down for a yes-no question?",
+   "a": "Up"
+  },
+  {
+   "q": "What kind of books does Rina like?",
+   "a": "Science fiction"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where do Rina and Omar meet Rupa?",
+   "o": [
+    "At school",
+    "At the public library",
+    "At a park",
+    "At a playground"
+   ],
+   "a": 1,
+   "why": "Rina and Omar meet Rupa at the public library where they go to read books.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What genre of books does Omar enjoy reading?",
+   "o": [
+    "Science fiction",
+    "Storybooks",
+    "Biographies of famous people",
+    "Comic books"
+   ],
+   "a": 2,
+   "why": "Omar states in the conversation that he enjoys reading biographies of famous people.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Why could Rupa not borrow any books on her first visit?",
+   "o": [
+    "She forgot her bag",
+    "The library was closed",
+    "She is waiting for the library card",
+    "All books were finished"
+   ],
+   "a": 2,
+   "why": "Rupa explains to Rina that she could not borrow books because she is still waiting for her library card.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which syllable is stressed in the word banana?",
+   "o": [
+    "ba",
+    "NA",
+    "na",
+    "ban"
+   ],
+   "a": 1,
+   "why": "In ba-NA-na, the middle syllable NA is stressed.",
+   "p": 9,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "In the sentence 'I love to read storybooks', why is the word storybooks stressed?",
+   "o": [
+    "To tell what time it is",
+    "To tell what kind of books",
+    "To ask about a choice",
+    "To tell where she lives"
+   ],
+   "a": 1,
+   "why": "Stressing storybooks tells what kind of books someone loves to read.",
+   "p": 10,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "When you say a greeting like 'Hello!', does your voice go up or down?",
+   "o": [
+    "Up",
+    "Down",
+    "Stays flat",
+    "Whispers"
+   ],
+   "a": 0,
+   "why": "Our voices go up for greetings and yes-no questions.",
+   "p": 11,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What happens to your voice at the end of a statement like 'My name is Rina'?",
+   "o": [
+    "It goes up",
+    "It goes down",
+    "It stops completely",
+    "It echoes"
+   ],
+   "a": 1,
+   "why": "Our voices go down for statements and Wh- questions.",
+   "p": 11,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "Which word has the first syllable stressed?",
+   "o": [
+    "en-JOY",
+    "to-DAY",
+    "APP-le",
+    "com-PU-ter"
+   ],
+   "a": 2,
+   "why": "APP-le has the stress on the first syllable APP.",
+   "p": 9,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "What book genre do both Rina and Rupa find interesting?",
+   "o": [
+    "Biographies",
+    "Science fiction",
+    "History books",
+    "Poetry"
+   ],
+   "a": 1,
+   "why": "Both Rina and Rupa mention they find science fiction very interesting.",
+   "p": 8,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which question makes your voice go up at the end?",
+   "o": [
+    "What is your name?",
+    "Where do you live?",
+    "Are you new here?",
+    "How old are you?"
+   ],
+   "a": 2,
+   "why": "Questions answered with yes or no make our voices go up.",
+   "p": 11,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What does Rupa say about her family?",
+   "o": [
+    "They have just moved to this neighbourhood",
+    "They are visiting from another country",
+    "They work at the library",
+    "They own a bookstore"
+   ],
+   "a": 0,
+   "why": "Rupa explains that her family has just moved to this neighbourhood.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which word has its second syllable stressed?",
+   "o": [
+    "BIRTH-day",
+    "PIC-nic",
+    "ba-NA-na",
+    "APP-le"
+   ],
+   "a": 2,
+   "why": "In ba-NA-na, the second syllable NA is stressed.",
+   "p": 9,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "In the sentence 'What kind of books do you like?', what does stressing 'kind' do?",
+   "o": [
+    "Tells the time",
+    "Asks about your choice",
+    "Asks about the place",
+    "Tells where books are"
+   ],
+   "a": 1,
+   "why": "Stressing 'kind' in that sentence asks about your book choice.",
+   "p": 10,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Where does your voice go at the end of a Wh- question like 'What about you?'",
+   "o": [
+    "Up",
+    "Down",
+    "Sideways",
+    "Nowhere"
+   ],
+   "a": 1,
+   "why": "Our voices go down for questions beginning with Who, What, When, Where, Why, and How.",
+   "p": 11,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Which of these words is a three-syllable word listed with stress on the middle syllable?",
+   "o": [
+    "WON-der-ful",
+    "bi-o-GRAPH-ies",
+    "HOPE-ful-ly",
+    "FA-mous"
+   ],
+   "a": 1,
+   "why": "bi-o-GRAPH-ies has its stress marked on the fourth syllable GRAPH.",
+   "p": 9,
+   "lv": 2,
+   "s": 3
+  }
+ ],
+ "fill": [
+  {
+   "t": "Rupa could not borrow books because she was waiting for her library ___.",
+   "o": [
+    "card",
+    "bag",
+    "pen"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "In the word computer, the stressed syllable is ___.",
+   "o": [
+    "PU",
+    "com",
+    "ter"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Stressed words in a sentence help us understand the part of the sentence ___.",
+   "o": [
+    "emphasised",
+    "hidden",
+    "forgotten"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "When we ask a question beginning with What, our voice usually goes ___.",
+   "o": [
+    "down",
+    "up",
+    "sideways"
+   ],
+   "a": 0,
+   "s": 8
+  }
+ ],
+ "match": [
+  [
+   "Rina",
+   "Finds science fiction interesting"
+  ],
+  [
+   "Omar",
+   "Enjoys reading biographies"
+  ],
+  [
+   "Rupa",
+   "Loves reading storybooks"
+  ],
+  [
+   "Yes-no question",
+   "Voice goes up"
+  ],
+  [
+   "Statement",
+   "Voice goes down"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Goes Up",
+   "Goes Down"
+  ],
+  "items": [
+   [
+    "Greetings",
+    0
+   ],
+   [
+    "Yes-no questions",
+    0
+   ],
+   [
+    "Statements",
+    1
+   ],
+   [
+    "Wh- questions",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Conversation flow between Rina, Omar, and Rupa",
+  "items": [
+   "Meeting at the public library",
+   "Walking back home and introducing names",
+   "Sharing favourite book genres",
+   "Discussing library cards and tomorrow's visit"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer the following questions about the library story.",
+   "parts": [
+    {
+     "q": "Why could Rupa not borrow books on her first day?",
+     "m": 5,
+     "a": "Rupa could not borrow books because she was still waiting for her library card."
+    },
+    {
+     "q": "What kinds of books do Rina, Omar, and Rupa like to read?",
+     "m": 5,
+     "a": "Rina likes science fiction, Omar enjoys biographies of famous people, and Rupa loves reading storybooks and science fiction."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What kind of books do you like to read when you visit your school library?",
+  "When you ask your teacher a question beginning with Why, does your voice go up or down?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You are at the library and want a book. What do you do first?",
+   "options": [
+    {
+     "t": "Ask for a library card",
+     "ok": true,
+     "say": "Correct, you need a card to borrow books."
+    },
+    {
+     "t": "Take a book home",
+     "ok": false,
+     "say": "You cannot borrow books without a card."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.3,
+   "y": 0.3,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.7,
+   "y": 0.3,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 1
+  }
+ ]
+}
