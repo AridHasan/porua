@@ -1,0 +1,631 @@
+{
+ "book": "1ZGVzHw8KHYDxWTU_2m5JEDrhhW_bkyNF",
+ "no": 1,
+ "title": "Parts of Speech",
+ "lang": "en",
+ "from": 5,
+ "to": 15,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T11:59:53.108Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Have you ever wondered why we use words like 'he', 'she', or 'it' instead of repeating names over and over?",
+ "goal": "By the end of this lesson, you will be able to identify and correctly use nouns, pronouns, adjectives, adverbs, and prepositions in your writing.",
+ "summary": [
+  {
+   "h": "Table of Contents",
+   "t": "This page shows the list of all units in the book. Part A focuses on Grammar, while Part B covers Composition. It helps you find specific topics easily.",
+   "p": 5
+  },
+  {
+   "h": "Introduction to Grammar and Composition",
+   "t": "Grammar includes topics like Parts of Speech, Tenses, and Verbs. Composition involves writing paragraphs and letters.",
+   "p": 5
+  },
+  {
+   "h": "Nouns",
+   "t": "Nouns name people, places, or things. They can be countable or uncountable. Countable nouns have singular and plural forms.",
+   "p": 6
+  },
+  {
+   "h": "What is a Noun?",
+   "t": "A noun is a word for people, animals, or objects. It also refers to states, events, ideas, and feelings.",
+   "p": 6
+  },
+  {
+   "h": "Plural Rules",
+   "t": "Most nouns add 's' for plural. Nouns ending in 'ss', 'ch', 's', 'sh', or 'x' add 'es'. Consonant plus 'y' becomes 'ies'.",
+   "p": 7
+  },
+  {
+   "h": "Plural Nouns",
+   "t": "If a noun ends in a vowel plus 'y', just add 's'. Some nouns have irregular plurals like child to children or mouse to mice.",
+   "p": 7
+  },
+  {
+   "h": "Pronouns",
+   "t": "Pronouns replace nouns. They have subjective, objective, and possessive forms. Use them to make sentences smoother.",
+   "p": 9
+  },
+  {
+   "h": "Personal Pronouns",
+   "t": "Personal pronouns include words like I, you, she, and they. They have three forms: subjective, objective, and possessive.",
+   "p": 9
+  },
+  {
+   "h": "Using He and She",
+   "t": "'He' and 'she' usually refer to people. However, they can also refer to animals.",
+   "p": 10
+  },
+  {
+   "h": "Possessive Pronouns",
+   "t": "Words like 'yours', 'hers', 'his', and 'ours' are possessive pronouns. They are used to show ownership.",
+   "p": 10
+  },
+  {
+   "h": "Adjectives",
+   "t": "Adjectives describe nouns. They can end in 'ing' or be past participles to show feelings. They add detail to your writing.",
+   "p": 11
+  },
+  {
+   "h": "Adjectives",
+   "t": "Adjectives describe or modify nouns. You can use words ending in 'ing' to describe feelings.",
+   "p": 11
+  },
+  {
+   "h": "Using Participles as Adjectives",
+   "t": "Past participle forms of verbs can also be used as adjectives. These describe feelings.",
+   "p": 12
+  },
+  {
+   "h": "Adverbs",
+   "t": "Adverbs modify verbs, adjectives, or sentences. They tell us how, where, or when something happens. They often end in 'ly'.",
+   "p": 13
+  },
+  {
+   "h": "What are Adverbs?",
+   "t": "Adverbs modify verbs, adjectives, or other adverbs. They can also modify whole sentences or noun phrases.",
+   "p": 13
+  },
+  {
+   "h": "Adverbial Phrases and Types",
+   "t": "Adverbs often come after a verb. A group of words modifying a verb is an adverbial phrase. Adverbials can describe manner, place, or time.",
+   "p": 14
+  },
+  {
+   "h": "Prepositions",
+   "t": "Prepositions show relationships between words. They are followed by a noun. They help place actions in time and space.",
+   "p": 15
+  }
+ ],
+ "words": [
+  {
+   "w": "Noun",
+   "m": "A word naming a person, place, or thing."
+  },
+  {
+   "w": "Pronoun",
+   "m": "A word used instead of a noun."
+  },
+  {
+   "w": "Adjective",
+   "m": "A word that describes a noun."
+  },
+  {
+   "w": "Adverb",
+   "m": "A word that modifies a verb or adjective."
+  },
+  {
+   "w": "Preposition",
+   "m": "A word showing relationship between nouns."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a noun?",
+   "a": "A word used to refer to people, animals, objects, or ideas."
+  },
+  {
+   "q": "How do you make most nouns plural?",
+   "a": "By adding 's' to the singular form."
+  },
+  {
+   "q": "What is a pronoun?",
+   "a": "A word used instead of a noun."
+  },
+  {
+   "q": "What do adjectives do?",
+   "a": "They describe or modify nouns."
+  },
+  {
+   "q": "What do adverbs modify?",
+   "a": "Verbs, adjectives, other adverbs, or whole sentences."
+  },
+  {
+   "q": "Give an example of a preposition.",
+   "a": "In, on, at, with, or for."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a noun?",
+   "o": [
+    "Quickly",
+    "Book",
+    "Beautiful",
+    "In"
+   ],
+   "a": 1,
+   "why": "A book is an object, which is a noun.",
+   "p": 6,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the plural of 'watch'?",
+   "o": [
+    "Watchs",
+    "Watchies",
+    "Watches",
+    "Watch"
+   ],
+   "a": 2,
+   "why": "Nouns ending in 'ch' take 'es' to form the plural.",
+   "p": 7,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Which word is a pronoun?",
+   "o": [
+    "Table",
+    "They",
+    "Run",
+    "Happy"
+   ],
+   "a": 1,
+   "why": "They is a word used to replace a noun.",
+   "p": 9,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which sentence uses an adjective correctly?",
+   "o": [
+    "She is a skilled teacher.",
+    "She is a quickly teacher.",
+    "She is a in teacher.",
+    "She is a they teacher."
+   ],
+   "a": 0,
+   "why": "Skilled describes the noun teacher.",
+   "p": 11,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "What does an adverb modify?",
+   "o": [
+    "Only nouns",
+    "Only verbs",
+    "Verbs, adjectives, or sentences",
+    "Only prepositions"
+   ],
+   "a": 2,
+   "why": "Adverbs have a broad role in modifying verbs, adjectives, and whole sentences.",
+   "p": 13,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "Which is a preposition?",
+   "o": [
+    "Fast",
+    "With",
+    "Jump",
+    "Student"
+   ],
+   "a": 1,
+   "why": "With is a preposition showing relationship.",
+   "p": 15,
+   "lv": 1,
+   "s": 16
+  }
+ ],
+ "fill": [
+  {
+   "t": "The ___ are playing in the field. (child/children)",
+   "o": [
+    "children",
+    "child",
+    "childs"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "The plural of class is ___.",
+   "o": [
+    "classes",
+    "classs",
+    "classies"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "___ is reading a book. (He/Him)",
+   "o": [
+    "He",
+    "Him",
+    "His"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "The film was very ___ (bored/boring).",
+   "o": [
+    "boring",
+    "bored",
+    "bores"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "He opened the door ___ (quietly/quiet).",
+   "o": [
+    "quietly",
+    "quiet",
+    "quietness"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "My auntie lives ___ Moghbazar.",
+   "o": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": 0,
+   "s": 16
+  }
+ ],
+ "match": [
+  [
+   "Noun",
+   "Names a person or thing"
+  ],
+  [
+   "Pronoun",
+   "Replaces a noun"
+  ],
+  [
+   "Adjective",
+   "Describes a noun"
+  ],
+  [
+   "Adverb",
+   "Modifies a verb"
+  ],
+  [
+   "Preposition",
+   "Shows relationship"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Countable",
+   "Uncountable"
+  ],
+  "items": [
+   [
+    "Book",
+    0
+   ],
+   [
+    "Water",
+    1
+   ],
+   [
+    "Friend",
+    0
+   ],
+   [
+    "News",
+    1
+   ],
+   [
+    "Teacher",
+    0
+   ],
+   [
+    "Bread",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to form plurals",
+  "items": [
+   "Identify the noun",
+   "Check the ending letter",
+   "Apply the rule (s, es, ies)",
+   "Write the plural form"
+  ]
+ },
+ "written": [
+  {
+   "stem": "You are writing a short story about your best friend.",
+   "parts": [
+    {
+     "q": "Write one sentence using a noun.",
+     "m": 1,
+     "a": "My friend has a blue pen."
+    },
+    {
+     "q": "Write one sentence using a pronoun.",
+     "m": 2,
+     "a": "He is very kind to everyone."
+    },
+    {
+     "q": "Write one sentence using an adjective.",
+     "m": 3,
+     "a": "He is a very intelligent student."
+    },
+    {
+     "q": "Write one sentence using an adverb.",
+     "m": 4,
+     "a": "He speaks to his teachers politely."
+    }
+   ]
+  },
+  {
+   "stem": "Describe your school day.",
+   "parts": [
+    {
+     "q": "Use a noun for a place.",
+     "m": 1,
+     "a": "I go to school every day."
+    },
+    {
+     "q": "Use a pronoun for yourself.",
+     "m": 2,
+     "a": "I study hard in my class."
+    },
+    {
+     "q": "Use an adjective to describe a subject.",
+     "m": 3,
+     "a": "English is a very interesting subject."
+    },
+    {
+     "q": "Use a preposition to describe where you sit.",
+     "m": 4,
+     "a": "I sit on the bench in the classroom."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Can you name five countable nouns you see in your classroom right now?",
+  "Can you describe your favorite teacher using three different adjectives?"
+ ],
+ "scenes": [
+  {
+   "title": "The Grammar Room",
+   "at": 2,
+   "parts": [
+    {
+     "n": "Table",
+     "d": "A common noun representing a thing.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0.5,
+      1
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Book",
+     "d": "A countable noun sitting on the table.",
+     "s": "box",
+     "p": [
+      0,
+      0.3,
+      0
+     ],
+     "z": [
+      0.2,
+      0.1,
+      0.3
+     ],
+     "c": "#FF0000"
+    },
+    {
+     "n": "Person",
+     "d": "A noun representing a person.",
+     "s": "capsule",
+     "p": [
+      0.8,
+      0.5,
+      0
+     ],
+     "z": [
+      0.2,
+      1
+     ],
+     "c": "#FFDAB9"
+    },
+    {
+     "n": "Floor",
+     "d": "The base of the scene.",
+     "s": "box",
+     "p": [
+      0,
+      -0.25,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      3
+     ],
+     "c": "#CCCCCC"
+    }
+   ]
+  },
+  {
+   "title": "Sentence Builder",
+   "at": 6,
+   "parts": [
+    {
+     "n": "Subject Block",
+     "d": "The noun or pronoun performing the action.",
+     "s": "box",
+     "p": [
+      -1,
+      0,
+      0
+     ],
+     "z": [
+      0.6,
+      0.3,
+      0.3
+     ],
+     "c": "#4169E1"
+    },
+    {
+     "n": "Verb Block",
+     "d": "The action word.",
+     "s": "box",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.6,
+      0.3,
+      0.3
+     ],
+     "c": "#32CD32"
+    },
+    {
+     "n": "Object Block",
+     "d": "The noun receiving the action.",
+     "s": "box",
+     "p": [
+      1,
+      0,
+      0
+     ],
+     "z": [
+      0.6,
+      0.3,
+      0.3
+     ],
+     "c": "#FF4500"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What do you do?",
+   "text": "You want to tell your friend about a beautiful garden you saw. Which word helps you describe it best?",
+   "options": [
+    {
+     "t": "Garden",
+     "ok": false,
+     "say": "That is just the name of the place. Use a word to describe it!"
+    },
+    {
+     "t": "Beautiful",
+     "ok": true,
+     "say": "Correct! 'Beautiful' is an adjective that describes the garden."
+    },
+    {
+     "t": "Saw",
+     "ok": false,
+     "say": "That is the action (verb), not a description."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 13,
+   "title": "tap everything that is an Adverb",
+   "text": "Adverbs often tell us how, where, or when something happens. Find them!",
+   "options": [
+    {
+     "t": "Quickly",
+     "ok": true,
+     "say": "Yes! It tells us how someone moves."
+    },
+    {
+     "t": "Happy",
+     "ok": false,
+     "say": "No, 'happy' is an adjective describing a person."
+    },
+    {
+     "t": "Yesterday",
+     "ok": true,
+     "say": "Yes! It tells us when something happened."
+    },
+    {
+     "t": "Slowly",
+     "ok": true,
+     "say": "Yes! It tells us the manner of action."
+    },
+    {
+     "t": "Apple",
+     "ok": false,
+     "say": "No, 'apple' is a noun."
+    },
+    {
+     "t": "Here",
+     "ok": true,
+     "say": "Yes! It tells us where."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 16,
+   "title": "Where is the cat?",
+   "text": "The cat is hiding. You want to tell your brother exactly where it is. Which word shows the relationship?",
+   "options": [
+    {
+     "t": "Under",
+     "ok": true,
+     "say": "Perfect! 'Under' is a preposition showing the cat's position relative to the table."
+    },
+    {
+     "t": "Cat",
+     "ok": false,
+     "say": "That is the noun, not the position."
+    },
+    {
+     "t": "Sleeping",
+     "ok": false,
+     "say": "That is the action, not the position."
+    }
+   ]
+  }
+ ],
+ "spots": []
+}

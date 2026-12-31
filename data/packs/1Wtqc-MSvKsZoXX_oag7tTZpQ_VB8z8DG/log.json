@@ -1,0 +1,92 @@
+{
+ "2": {
+  "at": "2026-12-31T12:07:56.377Z",
+  "title": "My Study Guide",
+  "from": 16,
+  "to": 21,
+  "pages": 6,
+  "read": 6,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 16,
+    "to": 21,
+    "steps": 10,
+    "q": 6,
+    "asked": 6,
+    "d3": 2
+   }
+  ],
+  "steps": 10,
+  "q": 6,
+  "d3": 2,
+  "pagesAdded": [
+   21
+  ],
+  "facts": 0,
+  "added": 8,
+  "found": [
+   {
+    "p": 16,
+    "t": "This lesson introduces how to use a dictionary."
+   },
+   {
+    "p": 17,
+    "t": "Each entry provides the word, its pronunciation, part of speech, and definitions."
+   },
+   {
+    "p": 17,
+    "t": "Some entries include abbreviations like '(BrE)' for British English or '(AmE)' for American English."
+   },
+   {
+    "p": 17,
+    "t": "It also shows grammatical information such as plural forms and usage examples."
+   },
+   {
+    "p": 18,
+    "t": "Students must analyze the dictionary page to answer questions about its layout, such as what is in the top left corner."
+   },
+   {
+    "p": 19,
+    "t": "A Table of Contents helps readers understand how a book is organized."
+   },
+   {
+    "p": 20,
+    "t": "The numbers on the right indicate the starting page for each topic."
+   },
+   {
+    "p": 20,
+    "t": "Names listed after titles are the writers of those specific essays."
+   }
+  ],
+  "left": [],
+  "readIn": 133,
+  "writtenIn": 919,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    1,
+    8,
+    0
+   ],
+   "add": [
+    2,
+    7,
+    1
+   ],
+   "check": [
+    2,
+    7,
+    17
+   ],
+   "3d": [
+    4,
+    752,
+    135
+   ]
+  }
+ }
+}

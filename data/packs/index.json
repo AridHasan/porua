@@ -8559,7 +8559,17 @@
  },
  "1xhYuwb3edu8bLBxsfCn1foloMUArOYva": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 3,
+    "title": "বাংলাদেশের সংস্কৃতি ও সমাজ",
+    "from": 24,
+    "to": 28,
+    "file": "03.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 68,
   "toc": [
    {
@@ -8618,7 +8628,11 @@
   "skip": [
    1,
    2
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-": {
   "class": 6,
@@ -10864,7 +10878,19 @@
  },
  "13nH3rG-AWqTmjPBv83ohdRW1l3nDotvd": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের জীবপ্রেম",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -10936,6 +10962,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1p51gqVQmeORUlxs1ZuwchkxYaHqZSs3H": {
@@ -11155,7 +11185,19 @@
  },
  "17-VmdNBgsDKqK4VhDW1fOaG9CE7GUbZA": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাইস দিয়ে যত কাজ",
+    "from": 6,
+    "to": 26,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 31,
+    "again": 0
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -11197,11 +11239,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1cs-JEcmvNSslABAxvrnIrZEpujtYWkHE": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "গদ্য (রতনত্তয়ং)",
+    "from": 10,
+    "to": 15,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 62,
   "toc": [
    {
@@ -11228,11 +11284,25 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1bLOjQjU4bYHp-v0RX7K1XbWMlOcXw0II": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "ব্যাকরণ",
+    "from": 15,
+    "to": 16,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -11259,11 +11329,27 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1OowiYOekdylcl3G5b26JNdbgq1izy9PU": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংগীতের নীতি",
+    "from": 5,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 31,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -11293,6 +11379,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1Lny99FCqRPj0B1OkNE6TmuBVmlyIdht0": {
@@ -11332,7 +11422,19 @@
  },
  "1ckEB1y0SGO10-pfmplYFbxEUlOAWZ6tx": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কাবুলিওয়ালা",
+    "from": 10,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 22,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -11350,11 +11452,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1sjIDgfX268s2YwuFzVN9xD1-59V8el_L": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -11423,11 +11539,25 @@
     "from": 97,
     "to": 133
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1AbN87zg7ipqFJhtySGK3JEvHL5Uv4zak": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Attention, Please",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -11487,11 +11617,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1VObRqdZYh7TJo37QBRV8mqCWaO5tV-1n": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 4,
+    "title": "Forms of Verbs",
+    "from": 35,
+    "to": 53,
+    "file": "04.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 209,
   "toc": [
    {
@@ -11619,7 +11763,11 @@
    1,
    2,
    3
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1RxFvF4Fnq2O6zcnsDDQUafz8CA5RwUxz": {
   "class": 7,
@@ -11636,7 +11784,17 @@
  },
  "1Wtqc-MSvKsZoXX_oag7tTZpQ_VB8z8DG": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "My Study Guide",
+    "from": 16,
+    "to": 21,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -11699,11 +11857,25 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1ZGVzHw8KHYDxWTU_2m5JEDrhhW_bkyNF": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 5,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 210,
   "toc": [
    {
@@ -11823,6 +11995,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1B2DG6YjA2umNgtR1XKBPB1JtaIAshvLs": {
@@ -11918,7 +12094,19 @@
  },
  "1kMlc6PdjKBo7zNw_8wFg7-zMpTe__JTQ": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "মূলদ ও অমূলদ সংখ্যা",
+    "from": 6,
+    "to": 22,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 181,
   "toc": [
    {
@@ -11987,7 +12175,11 @@
     "from": 167,
     "to": 174
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1BKM_6BwzDo_bbk9ADX9Kf-zNFpKDTI1y": {
   "class": 7,
@@ -12133,7 +12325,17 @@
  },
  "1apkdtwiTShAEUw8uyPQgXMNsnSZLSH-F": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Information and Communication Technology in daily life",
+    "from": 7,
+    "to": 23,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -12166,7 +12368,11 @@
     "from": 68,
     "to": 78
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1-Bh4zciohlzPkTm_TZ_AMUgOCipWCIZp": {
   "class": 7,
@@ -12243,7 +12449,17 @@
  },
  "1dEMvAZFn1Oq3sB9noqRfJNrYcbis8okK": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Struggle for Liberation and Mass Movements of Bangladesh",
+    "from": 11,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -12315,6 +12531,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1cBWEpfSmjrE4_2J3uHFkotGAbXgfEcHA": {
