@@ -14502,8 +14502,12 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2,
+   "2": 1
+  },
+  "skip": [
+   1
+  ]
  },
  "1WB9eMmy0dqoSwFKjKwkB7g0Vg4xKe25S": {
   "class": 8,
@@ -15075,7 +15079,16 @@
  },
  "12bk5JXQjh_PR70tYmjn9ANlQVJSkcThK": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "মহাবগগ",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 157,
   "toc": [
    {
@@ -15093,6 +15106,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1mIWFC38ESkruWIozwTKp4muHM5BU0o2k": {
@@ -15175,8 +15192,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1yjdxHcyFeQLBKLD8tykuqGABh_CaCXIn": {
   "class": 9,
@@ -15240,8 +15260,12 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2,
+   "2": 1
+  },
+  "skip": [
+   1
+  ]
  },
  "195L44HYMRbQAHT-ThH2ENCnlLWjRP-OS": {
   "class": 9,
@@ -15268,8 +15292,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1NqVcm3tt4olBGRPqi_tVksF__yknMNL8": {
   "class": 9,
@@ -15359,10 +15386,11 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2
   },
   "skip": [
-   1
+   1,
+   2
   ]
  },
  "1yqoG73PYj6F8xlB-WTNfGSUk9Yf1z_tR": {
@@ -15402,8 +15430,12 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2,
+   "2": 1
+  },
+  "skip": [
+   1
+  ]
  },
  "1vMY2vf-EomoFQsozJtWg5hRUTCuPOrCx": {
   "class": 9,
