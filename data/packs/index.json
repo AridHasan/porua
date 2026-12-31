@@ -4873,7 +4873,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -4974,7 +4975,19 @@
  },
  "1tl5r94UF_9NeFC9poSv5Fdv3pTF_Qr_g": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "তিতুমীর",
+    "from": 6,
+    "to": 18,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -5121,7 +5134,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG": {
   "class": 5,
@@ -5878,8 +5895,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN": {
   "class": 5,
@@ -6142,7 +6162,19 @@
  },
  "1SS08MLyximWuSMTPOph_NflIIMFR2OkV": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 5,
+    "to": 35,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 34,
+    "again": 0
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -6175,7 +6207,11 @@
     "from": 72,
     "to": 80
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1mCvL6jWupWQAWIMzEWAkrVYjP8e50UGj": {
   "class": 5,
@@ -7526,7 +7562,7 @@
     "no": 1,
     "title": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
     "from": 5,
-    "to": 5
+    "to": 20
    },
    {
     "no": 2,
