@@ -1,13 +1,12 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T17:14:12.620Z",
+ "at": "2026-12-31T17:52:41.335Z",
  "running": true,
  "books": 450,
- "done": 23,
+ "done": 28,
  "whole": 0,
  "waiting": [
   "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA",
-  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz",
   "1X5GZzzBUU7bPZU6k9cdY3FyPf7wkZgOI",
   "1DwA4VyeXq8zQwyb1yzTBs7kcZJ2gfFzL",
   "1tl5r94UF_9NeFC9poSv5Fdv3pTF_Qr_g",
@@ -43,7 +42,6 @@
   "12Ny1SzQIDpFXLS7InkPfuJUZHbIZyHrY",
   "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq",
   "1yofkAU1FjyoYcx2nZGEqhlnH4xbE9YHJ",
-  "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC",
   "1xF9mIw5rJce8_5D-lC6kepBms-ZwLxp6",
   "1ACMCZw6qi8cC-K8n7Q7Na7jiFEKHzmiY",
   "1vnX9wkO0qjom7DAbsOFAZMuHgq9WYNCP",
@@ -80,9 +78,7 @@
   "1JREgHyx6ItBsTbD2QwuaNe1Snih4EgC2",
   "1MKVd6iyIwt9-4frohPbmw9aodZ2FEDkj",
   "1M41ItDU7oGZwVjkHo_wX8xKznfCUa5U4",
-  "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk",
   "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw",
-  "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
   "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB",
   "1WwAgcX-CxgYEZv9kmjDDW5M-qzSJFxa3",
   "1vy3VXo5sKbdgsnsXBcJKIm3vOi0XpR5w",
@@ -125,7 +121,6 @@
   "1Fl3xks4-8U25MPPjgc37L-Aqh3wTuMJ_",
   "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0",
   "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm",
-  "10wclR9enVOkYcDZ_ZCj0wUSVNrh4V8rM",
   "1YWpeZDJccxTUQ2li1w-VgWOVIrH_xYVo",
   "1L_SsS_xzhGjTHedEJyB1oQCWXJrMkwS7",
   "1hEwEXqeE9omSCGc_uQqkKqcOKcKav5-L",
@@ -434,32 +429,32 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 23,
+ "chapters": 28,
  "problems": 0,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 394,
-   "tokens": 1768794
+   "calls": 398,
+   "tokens": 1781348
   },
   "gemini-3.5-flash-lite": {
-   "calls": 212,
-   "tokens": 990109
+   "calls": 218,
+   "tokens": 1011132
   },
   "gemma-4-31b-it": {
-   "calls": 917,
-   "tokens": 1320168
+   "calls": 918,
+   "tokens": 1321590
   },
   "gemma-4-26b-a4b-it": {
    "calls": 2842,
    "tokens": 3847652
   },
   "gemini-decision-2": {
-   "calls": 532,
-   "tokens": 2257063
+   "calls": 538,
+   "tokens": 2284390
   },
   "gemini-decision-1": {
-   "calls": 53,
-   "tokens": 233468
+   "calls": 54,
+   "tokens": 237555
   },
   "gemini-4-hydrogen": {
    "calls": 6,
