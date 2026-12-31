@@ -2693,7 +2693,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -4596,7 +4597,17 @@
  },
  "1xmARvGHyEiEr7GQtnyrVqhXVDfb_Y7mc": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 32,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -4629,7 +4640,11 @@
     "from": 74,
     "to": 81
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1_BoWlbnyPjiiR7VBbhJSsYbG9YCIdhSy": {
   "class": 4,
@@ -8096,7 +8111,7 @@
     "no": 1,
     "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
     "from": 1,
-    "to": 4
+    "to": 10
    },
    {
     "no": 2,
@@ -9098,7 +9113,17 @@
  },
  "1hStfhnRzkyVi-LIJ65Z2XNn-Ul-2wfC2": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "ত্রিপিটক পরিচয়",
+    "from": 17,
+    "to": 24,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -9162,7 +9187,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1vnX9wkO0qjom7DAbsOFAZMuHgq9WYNCP": {
   "class": 4,
