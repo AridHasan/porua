@@ -1,0 +1,752 @@
+{
+ "book": "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o",
+ "no": 2,
+ "title": "History of Bangladesh",
+ "lang": "en",
+ "from": 20,
+ "to": 23,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T11:28:38.088Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Did you know that the land we call home today has seen everything from powerful Sultans and Nawabs to a brave struggle for freedom?",
+ "goal": "Students will be able to describe the key historical periods of Bangladesh from the Sultanate era to the 2024 July Mass Uprising.",
+ "summary": [
+  {
+   "h": "Sultanate and Mughal Rule",
+   "t": "The Sultanate period brought unity and growth to Bengal. Sultan Ghiyasuddin Azam Shah encouraged art and architecture like the Sixty Dome Mosque. Later, the Mughal Empire made Bengal a vital province. Islam Khan Chishti established Dhaka as the capital.",
+   "p": 20
+  },
+  {
+   "h": "The Sultanate Period",
+   "t": "The Sultanate period brought stability, unity, and economic growth to Bengal. Sultan Ghiyasuddin Azam Shah promoted literature. The region was famous for muslin and silk trade. Architecture featured a blend of Islamic styles, terracotta, and domed structures.",
+   "p": 20
+  },
+  {
+   "h": "The Mughal Empire",
+   "t": "In 1526, the Mughal Empire began, and Bengal was a very important province. Subahdars governed the area and collected taxes. Islam Khan Chishti defeated the Baro-Bhuyans and made Dhaka the capital. Shaista Khan supported Islamic education.",
+   "p": 20
+  },
+  {
+   "h": "ের Nawaib Rule and the British Arrival",
+   "t": "In 1717, Nawabi rule began under Murshid Quli Khan. Siraj ud-Daulah was the last independent Nawab. He fought the British in the 1757 Battle of Plassey but lost due to conspiracies, which ended Muslim rule.",
+   "p": 20
+  },
+  {
+   "h": "Colonial Rule and Resistance",
+   "t": "The British East India Company took control after the 1757 Battle of Plassey. People resisted through movements like the Sepoy Mutiny and the Indigo Rebellion. Eventually, the 'Quit India' movement forced the British to leave in 1947.",
+   "p": 21
+  },
+  {
+   "h": "British Rule and Resistance",
+   "t": "After the Battle of Plassey, the British installed puppet Nawabs like Mir Jafar and Mir Qasim. In 1857, the Sepoy Mutiny occurred, leading to direct rule by the British Queen. People protested against British rule through movements like the Fakir Sannyasi Rebellion, Titumir's Rebellion, and Faraiji Movement.",
+   "p": 21
+  },
+  {
+   "h": "Independence and the Birth of Pakistan",
+   "t": "The 'Quit India' movement eventually forced the                'British to leave, resulting in the creation of India and Pakistan in 1947. Pakistan consisted of West Pakistan and two parts: East Pakistan.",
+   "p": 21
+  },
+  {
+   "h": "Independence and Democracy",
+   "t": "East Pakistan struggled for rights against West Pakistan. On March 26, 1971, independence was declared. After a nine-month war, Bangladesh became free on December 16, 1971. Later, the country faced periods of autocratic rule and democratic movements.",
+   "p": 22
+  },
+  {
+   "h": "The Liberation War of 1971",
+   "t": "//Note: The user provided two points 15 and 16 both mention declaration of independence. I will group them.",
+   "p": 22
+  },
+  {
+   "h": "The Post-Independence Era",
+   "t": "Initially, Bangladesh had a democratic system, but later a one-party system called Bakshal was introduced. In 2009, the Awami League came to power. The abolition of the ability to state a caretaker government led to a period of restricted rights, corruption, and weakening of state institutions.",
+   "p": 22
+  },
+  {
+   "h": "The July Mass Uprising",
+   "t": "In 2024, students led a movement demanding quota reform. This grew into a demand for the resignation of the Prime Minister. On August 5, the government fell, marking the July Mass Uprising.",
+   "p": 23
+  },
+  {
+   "h": "Modern Day Movements and Change",
+   "t": "In June 2024, students started a movement demanding quota system reform. The government used force, which led to the deaths of protesters like Abu Sayeed and Wasim Akram. The movement grew into a demand for the resignation of Prime Minister Sheikh Hasina. On August 5, her government fell, 2024, and she fled to India. Photos show Shaheed Nur Hossain in the Anti-Autocracy Movement and Shaheed Abu Sayeed in the July Movement.",
+   "p": 23
+  },
+  {
+   "h": "Victory Day",
+   "t": "The page includes a sample question about Victory Day, which is celebrated on 16 December.",
+   "p": 23
+  }
+ ],
+ "words": [
+  {
+   "w": "Sultanate",
+   "m": "A period ruled by a Sultan."
+  },
+  {
+   "w": "Subahdar",
+   "m": "A governor of a province during the Mughal era."
+  },
+  {
+   "w": "Colonial",
+   "m": "Relating to the period when a foreign power controls a country."
+  },
+  {
+   "w": "Autocratic",
+   "m": "A system where one person has absolute power."
+  },
+  {
+   "w": "Uprising",
+   "m": "A rebellion or revolt against those in power."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who made Dhaka the capital?",
+   "a": "Islam Khan Chishti."
+  },
+  {
+   "q": "When was the Battle of Plassey?",
+   "a": "1757."
+  },
+  {
+   "q": "When is Victory Day celebrated?",
+   "a": "December 16."
+  },
+  {
+   "q": "Who declared independence on March 26, 1971?",
+   "a": "Major Ziaur Rahman."
+  },
+  {
+   "q": "What was the 2024 movement called?",
+   "a": "The July Mass Uprising."
+  },
+  {
+   "q": "Which mosque is a famous example of Sultanate architecture?",
+   "a": "The Sixty Dome Mosque."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who promoted architecture like the Sixty Dome Mosque?",
+   "o": [
+    "Siraj ud-Daulah",
+    "Ghiyasuddin Azam Shah",
+    "Murshid Quli Khan",
+    "Islam Khan Chishti"
+   ],
+   "a": 1,
+   "why": "Sultan Ghiyasuddin Azam Shah is noted for promoting architecture.",
+   "p": 20,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What happened in 1757?",
+   "o": [
+    "Independence of Bangladesh",
+    "Battle of Plassey",
+    "Sepoy Mutiny",
+    "July Mass Uprising"
+   ],
+   "a": 1,
+   "why": "The Battle of Plassey took place in 1757.",
+   "p": 20,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which movement forced the British to leave in 1947?",
+   "o": [
+    "Quit India",
+    "Faraiji Movement",
+    "Indigo Rebellion",
+    "Sepoy Mutiny"
+   ],
+   "a": 0,
+   "why": "The Quit India movement was the final push for British departure.",
+   "p": 21,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "What was the result of the 1971 war?",
+   "o": [
+    "Partition of India",
+    "Independence of Bangladesh",
+    "Mughal rule",
+    "British control"
+   ],
+   "a": 1,
+   "why": "Bangladesh became a free country on December 16, 1971.",
+   "p": 22,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Who took power in 1982 through autocratic rule?",
+   "o": [
+    "Sheikh Hasina",
+    "Hussain Muhammad Ershad",
+    "Major Ziaur Rahman",
+    "Sheikh Mujibur Rahman"
+   ],
+   "a": 1,
+   "why": "Hussain Muhammad Ershad took power in 1982.",
+   "p": 22,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "What was the primary demand of the 2024 student movement?",
+   "o": [
+    "Independence",
+    "Quota system reform",
+    "New capital",
+    "Tax reduction"
+   ],
+   "a": 1,
+   "why": "Students started the movement demanding quota system reform.",
+   "p": 23,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Why was the Battle of Plassey a turning point?",
+   "o": [
+    "It started the Mughal Empire",
+    "It ended Muslim rule in Bengal",
+    "It created the Sixty Dome Mosque",
+    "It established the caretaker government"
+   ],
+   "a": 1,
+   "why": "The defeat of Siraj ud-Daulah ended Muslim rule and started British control.",
+   "p": 20,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "How did the British rule change after 1857?",
+   "o": [
+    "The Company left",
+    "The Queen took direct rule",
+    "Nawabs took over",
+    "Pakistan was created"
+   ],
+   "a": 1,
+   "why": "The Sepoy Mutiny led to direct rule by the British Queen.",
+   "p": 21,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What does the July Mass Uprising represent?",
+   "o": [
+    "Autocratic rule",
+    "Democratic aspirations",
+    "The Mughal Empire",
+    "The Sultanate period"
+   ],
+   "a": 1,
+   "why": "It represents the democratic aspirations and courage of the people.",
+   "p": 23,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "Why did the people of East Pakistan struggle?",
+   "o": [
+    "They wanted to join India",
+    "They were exploited by West Pakistan",
+    "They wanted to restore the Sultanate",
+    "They wanted to be ruled by the British"
+   ],
+   "a": 1,
+   "why": "The people of East Pakistan were exploited by West Pakistanis.",
+   "p": 21,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "What happened to the caretaker government in 2011?",
+   "o": [
+    "It was strengthened",
+    "It was abolished",
+    "It became a monarchy",
+    "It was renamed"
+   ],
+   "a": 1,
+   "why": "The caretaker government system was abolished in 2011.",
+   "p": 22,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "What is the significance of August 5, 2024?",
+   "o": [
+    "Independence Day",
+    "Victory Day",
+    "Fall of the government",
+    "Start of the movement"
+   ],
+   "a": 2,
+   "why": "On August 5, the government fell and the Prime Minister fled.",
+   "p": 23,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "If a leader rules without listening to the people, what kind of rule is it?",
+   "o": [
+    "Democratic",
+    "Autocratic",
+    "Sultanate",
+    "Colonial"
+   ],
+   "a": 1,
+   "why": "Autocratic rule is characterized by absolute power without public input.",
+   "p": 22,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "How did the 1990 movement change Bangladesh?",
+   "o": [
+    "It started a war",
+    "It restored parliamentary democracy",
+    "It abolished the constitution",
+    "It brought back the British"
+   ],
+   "a": 1,
+   "why": "The mass movement in 1990 ended autocratic rule and restored democracy.",
+   "p": 22,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "Why is the July Mass Uprising called a 'democratic aspiration'?",
+   "o": [
+    "Because it was led by the military",
+    "Because it was a fight for rights and change",
+    "Because it was supported by the British",
+    "Because it happened in the Sultanate period"
+   ],
+   "a": 1,
+   "why": "It shows the people's desire for a fair and democratic government.",
+   "p": 23,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "What is the main lesson from the history of resistance in Bangladesh?",
+   "o": [
+    "People always accept the government",
+    "Unity and courage can change history",
+    "The British are always in power",
+    "Architecture is the only history"
+   ],
+   "a": 1,
+   "why": "History shows that people have repeatedly fought for their rights.",
+   "p": 21,
+   "lv": 3,
+   "s": 4
+  }
+ ],
+ "fill": [
+  {
+   "t": "The ___ made Dhaka the capital of Bengal.",
+   "o": [
+    "Islam Khan Chishti",
+    "Murshid Quli Khan",
+    "Siraj ud-Daulah"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The ___ Rebellion was one of the movements against British rule.",
+   "o": [
+    "Sepoy Mutiny",
+    "July Mass Uprising",
+    "Bakshal"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Bangladesh became a free country on December 16, ___.",
+   "o": [
+    "1971",
+    "1947",
+    "1990"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "The July Mass Uprising led to the resignation of Prime Minister ___.",
+   "o": [
+    "Sheikh Hasina",
+    "Hussain Muhammad Ershad",
+    "Sheikh Mujibur Rahman"
+   ],
+   "a": 0,
+   "s": 10
+  }
+ ],
+ "match": [
+  [
+   "Sixty Dome Mosque",
+   "Sultanate architecture"
+  ],
+  [
+   "Battle of Plassey",
+   "Start of British control"
+  ],
+  [
+   "1971",
+   "Independence of Bangladesh"
+  ],
+  [
+   "August 5, 2024",
+   "July Mass Uprising"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Periods of History",
+   "Key Events"
+  ],
+  "items": [
+   [
+    "Sultanate Period",
+    0
+   ],
+   [
+    "Mughal Empire",
+    0
+   ],
+   [
+    "Colonial Period",
+    0
+   ],
+   [
+    "Battle of Plassey",
+    1
+   ],
+   [
+    "Sepoy Mutiny",
+    1
+   ],
+   [
+    "July Mass Uprising",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Chronological Order of Historical Eras",
+  "items": [
+   "Sultanate Period",
+   "Mughal Empire",
+   "Colonial Period",
+   "Independence of Bangladesh",
+   "July Mass Uprising"
+  ]
+ },
+ "written": [
+  {
+   "stem": "History is a long story of our land. Think about the different people who ruled or fought for this country.",
+   "parts": [
+    {
+     "q": "Name one Sultan mentioned in the text.",
+     "m": 1,
+     "a": "Sultan Ghiyasuddin Azam Shah."
+    },
+    {
+     "q": "Describe the role of the British East India Company after 1757.",
+     "m": 2,
+     "a": "They took control of Bengal and installed puppet Nawabs to rule the region."
+    },
+    {
+     "q": "Explain why the people of East Pakistan struggled for their rights.",
+     "m": 3,
+     "a": "They were exploited by West Pakistanis, which led to a struggle for their own rights and eventually independence."
+    },
+    {
+     "q": "Discuss the significance of the July Mass Uprising in 2024.",
+     "m": 4,
+     "a": "It began as a student movement for quota reform and grew into a national demand for the Prime Minister's resignation, resulting in the fall of the government and representing democratic aspirations."
+    }
+   ]
+  },
+  {
+   "stem": "Many movements have shaped Bangladesh. Let's reflect on these changes.",
+   "parts": [
+    {
+     "q": "Who made Dhaka the capital?",
+     "m": 1,
+     "a": "Islam Khan Chishti."
+    },
+    {
+     "q": "List two movements against British rule.",
+     "m": 2,
+     "a": "Sepoy Mutiny and Indigo Rebellion."
+    },
+    {
+     "q": "What happened to the democratic system after independence?",
+     "m": 3,
+     "a": "It initially started as a democratic system, but later a one-party Bakshal system was introduced, followed by periods of autocratic rule."
+    },
+    {
+     "q": "How did the 1990 mass movement affect the country?",
+     "m": 4,
+     "a": "The mass movement ended the autocratic rule of Hussain Muhammad Ershad and successfully restored parliamentary democracy to the country."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Can you find any old buildings in your village or city that look like they might be from the past?",
+  "Why do you think it is important for students to speak up for their rights in a democracy?"
+ ],
+ "scenes": [
+  {
+   "title": "Sixty Dome Mosque",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Main Hall",
+     "d": "The large prayer area where people gathered.",
+     "s": "box",
+     "p": [
+      0,
+      0.5,
+      0
+     ],
+     "z": [
+      3,
+      1,
+      2
+     ],
+     "c": "#c2b280"
+    },
+    {
+     "n": "Dome 1",
+     "d": "One of the many domes that provide light and air.",
+     "s": "dome",
+     "p": [
+      -1,
+      1,
+      0.5
+     ],
+     "z": [
+      0.3,
+      0.3
+     ],
+     "c": "#d2b48c"
+    },
+    {
+     "n": "Dome 2",
+     "d": "Another dome helping the structure stay cool.",
+     "s": "dome",
+     "p": [
+      0,
+      1,
+      0.5
+     ],
+     "z": [
+      0.3,
+      0.3
+     ],
+     "c": "#d2b48c"
+    },
+    {
+     "n": "Dome 3",
+     "d": "A dome reflecting the architectural style of the Sultanate.",
+     "s": "dome",
+     "p": [
+      1,
+      1,
+      0.5
+     ],
+     "z": [
+      0.3,
+      0.3
+     ],
+     "c": "#d2b48c"
+    },
+    {
+     "n": "Entrance Arch",
+     "d": "The main gateway into the mosque.",
+     "s": "box",
+     "p": [
+      0,
+      0.5,
+      1.2
+     ],
+     "z": [
+      0.5,
+      1,
+      0.2
+     ],
+     "c": "#a89a7d"
+    }
+   ]
+  },
+  {
+   "title": "Indigo Rebellion",
+   "at": 4,
+   "parts": [
+    {
+     "n": "Indigo Plant",
+     "d": "The crop farmers were forced to grow instead of rice.",
+     "s": "cylinder",
+     "p": [
+      0,
+      0.2,
+      0
+     ],
+     "z": [
+      0.1,
+      0.1,
+      0.4
+     ],
+     "c": "#00008b"
+    },
+    {
+     "n": "Indigo Plant 2",
+     "d": "Indigo was highly valued in Europe for blue dye.",
+     "s": "cylinder",
+     "p": [
+      0.2,
+      0.2,
+      0
+     ],
+     "z": [
+      0.1,
+      0.1,
+      0.4
+     ],
+     "c": "#00008b"
+    },
+    {
+     "n": "Farmer's Tool",
+     "d": "Used by farmers to work the land during the rebellion.",
+     "s": "box",
+     "p": [
+      -0.5,
+      0.1,
+      0
+     ],
+     "r": [
+      0,
+      45,
+      0
+     ],
+     "z": [
+      0.1,
+      0.8,
+      0.1
+     ],
+     "c": "#8b4513"
+    },
+    {
+     "n": "Soil",
+     "d": "The fertile land of Bengal contested by the British.",
+     "s": "box",
+     "p": [
+      0,
+      -0.1,
+      0
+     ],
+     "z": [
+      3,
+      0.1,
+      3
+     ],
+     "c": "#5c4033"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 4,
+   "title": "The Indigo Struggle",
+   "text": "You are a farmer in the 1800s. The British East India Company forces you to grow indigo instead of rice for your family. What do you do?",
+   "options": [
+    {
+     "t": "Grow the indigo quietly to avoid trouble.",
+     "ok": false,
+     "say": "Your family goes hungry because there is no rice to eat."
+    },
+    {
+     "t": "Join the Indigo Rebellion and refuse to plant it.",
+     "ok": true,
+     "say": "You join other farmers to fight for your rights and the freedom to grow food!"
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 7,
+   "title": "Tap everything that led to Bangladesh's Independence",
+   "text": "Which of these events helped Bangladesh become a free country?",
+   "options": [
+    {
+     "t": "The 1971 Liberation War",
+     "ok": true,
+     "say": "Correct! The nine-month war led to victory on December 16."
+    },
+    {
+     "t": "The Declaration of Independence on March 26",
+     "ok": true,
+     "say": "Correct! This was the start of the struggle for freedom."
+    },
+    {
+     "t": "The Battle of Plassey",
+     "ok": false,
+     "say": "No, that was when the British first took control in 1757."
+    },
+    {
+     "t": "The struggle for rights against West Pakistan",
+     "ok": true,
+     "say": "Correct! Inequality led to the demand for independence."
+    },
+    {
+     "t": "The Sixty Dome Mosque construction",
+     "ok": false,
+     "say": "No, that happened during the Sultanate period."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 22,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 23,
+   "x": 0.25,
+   "y": 0.6,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 23,
+   "x": 0.65,
+   "y": 0.6,
+   "k": "q",
+   "i": 8
+  }
+ ]
+}

@@ -5676,7 +5676,19 @@
  },
  "1HjEGQQLJdkehaeSol_0P83KhhelWlWZm": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Mathematical Sentences",
+    "from": 17,
+    "to": 30,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 20,
+    "again": 0
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -5741,11 +5753,16 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1": {
   "class": 5,
@@ -6667,7 +6684,17 @@
  },
  "1NAv4_y4ymUfQDLurRBDrmPSXEixOWavX": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creed and the Life of a Faithful",
+    "from": 9,
+    "to": 34,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -6703,6 +6730,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9": {
@@ -8384,7 +8415,17 @@
  },
  "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 6,
+    "to": 42,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 161,
   "toc": [
    {
@@ -8438,6 +8479,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3": {
@@ -8493,7 +8538,10 @@
     "from": 163,
     "to": 176
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1xhYuwb3edu8bLBxsfCn1foloMUArOYva": {
   "class": 6,
@@ -8777,7 +8825,17 @@
  },
  "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "History of Bangladesh",
+    "from": 20,
+    "to": 23,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -8798,7 +8856,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "112Zt1Me1BUmvToLaRL-E3JFYiYQnkocJ": {
   "class": 1,
@@ -8939,7 +9001,19 @@
  },
  "1lHtDGleEErb82E6A1dy2W4tO9iduVfXz": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কর্মই আনন্দ",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 15,
+    "again": 0
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -8960,7 +9034,11 @@
     "from": 46,
     "to": 65
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "10DVauOWIN6gPmKKjd-rxRPVLLyolBcJD": {
   "class": 6,
@@ -8997,7 +9075,19 @@
  },
  "1PNOAPkCFrhcmUrPe-5btT7W1fVzJnghv": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Scientific Process and Measurement",
+    "from": 11,
+    "to": 22,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 158,
   "toc": [
    {
@@ -9087,6 +9177,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1hE5MPU8Zx2YvdAhBlUpksTekrky6-Gd3": {
@@ -9207,7 +9301,19 @@
  },
  "1K74HUUVPok1vpoUAFvtB9v70SsS4ULMn": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 13,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -9225,11 +9331,27 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1A8dGvGV4jvuNN932k_ITsFkFk_MPQyXa": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কর্মেই আনন্দ",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 9,
+    "again": 0
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -9253,6 +9375,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9": {
@@ -9544,7 +9670,17 @@
  },
  "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 113,
   "toc": [
    {
@@ -9586,6 +9722,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1JkwvqcFXDAxHpQNOCdqK7N1c3B6P8-GB": {
@@ -9633,7 +9773,17 @@
  },
  "1qh_BUX2LMauZZJKFawbsMELTbE7CtPmm": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -9720,11 +9870,27 @@
     "from": 89,
     "to": 109
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1LPo9Myph0-bOXDQOjmR7wdMGmFHTenu3": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 13,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -9742,6 +9908,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "133GxFnlHd-eIheS4PvDtyEVSCwf2rRia": {
@@ -9843,7 +10013,17 @@
  },
  "1EZHcarOGPxX8zotAh-zuNhXa9HH8XrYk": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কুরআন মাজিদের পরিচয় ও ইতিহাস",
+    "from": 10,
+    "to": 15,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -9861,11 +10041,27 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "18yK5lW2VdxGXsuBaeBQDChlkJXcLDPfo": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "চারু ও কারুকলার পরিচয়",
+    "from": 6,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 69,
   "toc": [
    {
@@ -9910,7 +10106,11 @@
     "from": 60,
     "to": 68
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1yXWgJHUGfCU7Nw1BGT1iMBl8zeEqelS_": {
   "class": 6,
@@ -10042,7 +10242,19 @@
  },
  "10DmphJ7IFpiwtiiN1zccRmJsdNg2YTVl": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "مَعْرِفَةُ اللهِ بِالْخَلْقِ",
+    "from": 7,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -10168,6 +10380,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1lyza8ziLMuotkD-jK18uhxVYbs7Bl3SW": {

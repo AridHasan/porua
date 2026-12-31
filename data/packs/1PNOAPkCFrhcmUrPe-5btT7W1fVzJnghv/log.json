@@ -1,0 +1,167 @@
+{
+ "1": {
+  "at": "2026-12-31T11:22:53.632Z",
+  "title": "Scientific Process and Measurement",
+  "from": 11,
+  "to": 22,
+  "pages": 12,
+  "read": 12,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 11,
+    "to": 22,
+    "steps": 35,
+    "q": 21,
+    "asked": 21,
+    "d3": 1
+   }
+  ],
+  "steps": 35,
+  "q": 21,
+  "d3": 1,
+  "pagesAdded": [
+   17
+  ],
+  "facts": 70,
+  "added": 21,
+  "found": [
+   {
+    "p": 11,
+    "t": "The meter was fixed in 1875 based on a metal rod."
+   },
+   {
+    "p": 14,
+    "t": "1 cubic-meter is 1 meter x 1 meter x 1 meter."
+   },
+   {
+    "p": 15,
+    "t": "A line-marked measuring flask is used to find the volume of liquids."
+   },
+   {
+    "p": 15,
+    "t": "The scale ranges from 94 to 108 degrees Fahrenheit or 35 to 42 degrees Celsius."
+   },
+   {
+    "p": 16,
+    "t": "Measurement is essential in daily life."
+   },
+   {
+    "p": 16,
+    "t": "A unit is a known fractional amount of a standard."
+   },
+   {
+    "p": 16,
+    "t": "Derived units are formed by combining fundamental units."
+   },
+   {
+    "p": 16,
+    "t": "The page includes multiple-choice questions about units of mass, derived units, volume calculation using displacement, and the formula for the volume of a rectangular object."
+   },
+   {
+    "p": 17,
+    "t": "Short answer questions ask about the importance of accurate measurement, the unit of area, and why we need multiples of units."
+   },
+   {
+    "p": 18,
+    "t": "This chapter covers the characteristics of life, classification of organisms, flowering vs non-flowering plants, and vertebrates vs invertebrates."
+   },
+   {
+    "p": 19,
+    "t": "Nutrient Acquisition (obtaining food), 2."
+   },
+   {
+    "p": 19,
+    "t": "Growth and Development (increasing cell numbers), 3."
+   },
+   {
+    "p": 19,
+    "t": "Energy Conversion (using energy), 4."
+   },
+   {
+    "p": 19,
+    "t": "Reproduction (producing offspring), 5."
+   },
+   {
+    "p": 19,
+    "t": "Adaptation (adjusting to survive over time, like plants in deserts)."
+   },
+   {
+    "p": 20,
+    "t": "Scientists classify organisms based on characteristics."
+   },
+   {
+    "p": 20,
+    "t": "Monera organisms are unicellular, lack a well-defined nucleus, and are very small."
+   },
+   {
+    "p": 21,
+    "t": "Plantae can produce their own food using chlorophyll."
+   },
+   {
+    "p": 21,
+    "t": "Non-flowering plants include Thallophyta (algae and fungi), Bryophyta, and Pteridophyta."
+   },
+   {
+    "p": 22,
+    "t": "Ferns have roots, stems, and leaves, and transport tissue."
+   },
+   {
+    "p": 22,
+    "t": "Flowering plants reproduce through flowers and seeds."
+   }
+  ],
+  "left": [
+   {
+    "p": 16,
+    "t": "The page includes multiple-choice questions about units of mass, derived units, volume calculation using displacement, and the formula for the volume of a rectangular object."
+   },
+   {
+    "p": 18,
+    "t": "This chapter covers the characteristics of life, classification of organisms, flowering vs non-flowering plants, and vertebrates vs invertebrates."
+   },
+   {
+    "p": 21,
+    "t": "Non-flowering plants include Thallophyta (algae and fungi), Bryophyta, and Pteridophyta."
+   }
+  ],
+  "readIn": 154,
+  "writtenIn": 462,
+  "by": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    11,
+    0
+   ],
+   "add": [
+    4,
+    100,
+    118
+   ],
+   "check": [
+    5,
+    3,
+    0
+   ],
+   "3d": [
+    2,
+    15,
+    4
+   ],
+   "write": [
+    1,
+    46,
+    136
+   ],
+   "quiz": [
+    1,
+    53,
+    1
+   ]
+  }
+ }
+}
