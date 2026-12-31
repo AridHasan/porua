@@ -1,9 +1,9 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T06:46:47.308Z",
+ "at": "2026-12-31T07:11:29.275Z",
  "running": true,
  "books": 450,
- "done": 55,
+ "done": 56,
  "whole": 8,
  "waiting": [
   "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz",
@@ -154,7 +154,6 @@
   "1flDqNcAUBDAdLbLBfFJFi_vj1gDe_QKG",
   "1CNR3yF--GkZzZtSD-7POKcUQLIQsKp_X",
   "1o8bF68oMsz8AIIPmEQxRsNweJKp9RFfQ",
-  "1g5celNzNGe0pLzfT28PWxCIEg1pmOg_Y",
   "1FoJO18h0TmwupjFBoLjAJlJW1gwYdoRn",
   "1TSukmeDPLFBuuQEf8GsEe77d4h7tVNrQ",
   "1xAk2RlKFAsk9BBfqDBzqJhA8c3GxMCFn",
@@ -395,28 +394,28 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 57,
- "problems": 24,
+ "chapters": 58,
+ "problems": 1,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 1,
-   "tokens": 1823
+   "calls": 3,
+   "tokens": 10706
   },
   "gemini-3.5-flash-lite": {
-   "calls": 3,
-   "tokens": 5842
+   "calls": 4,
+   "tokens": 7512
   },
   "gemma-4-31b-it": {
-   "calls": 491,
-   "tokens": 696644
+   "calls": 496,
+   "tokens": 704441
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1695,
-   "tokens": 2331480
+   "calls": 1744,
+   "tokens": 2404464
   },
   "gemini-decision-2": {
-   "calls": 90,
-   "tokens": 369630
+   "calls": 97,
+   "tokens": 417479
   }
  },
  "log": [
@@ -434,9 +433,9 @@
   },
   {
    "d": "2026-12-31",
-   "books": 55,
+   "books": 56,
    "of": 442,
-   "chapters": 57
+   "chapters": 58
   }
  ],
  "pace": {
