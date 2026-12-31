@@ -1,6 +1,6 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T06:09:50.653Z",
+ "at": "2026-12-31T06:28:28.127Z",
  "running": true,
  "books": 450,
  "done": 55,
@@ -396,7 +396,7 @@
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
  "chapters": 57,
- "problems": 14,
+ "problems": 17,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 1,
@@ -407,16 +407,16 @@
    "tokens": 5842
   },
   "gemma-4-31b-it": {
-   "calls": 472,
-   "tokens": 664404
+   "calls": 473,
+   "tokens": 669592
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1627,
-   "tokens": 2235550
+   "calls": 1668,
+   "tokens": 2293011
   },
   "gemini-decision-2": {
-   "calls": 79,
-   "tokens": 305571
+   "calls": 83,
+   "tokens": 332560
   }
  },
  "log": [
@@ -440,7 +440,7 @@
   }
  ],
  "pace": {
-  "each": 395,
+  "each": 460,
   "took": 1091
  }
 }
