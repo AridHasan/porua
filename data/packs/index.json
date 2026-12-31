@@ -3319,7 +3319,21 @@
  },
  "1ycWL_c8SKX08xtPd8t1kzCKTaMlRBY_X": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "২য় পরিচ্ছেদ: নাজেরা পঠন",
+    "from": 14,
+    "to": 34,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 22,
+    "again": 0
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -3358,7 +3372,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0": {
   "class": 3,
@@ -3417,7 +3435,21 @@
  },
  "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Ideal Biography",
+    "from": 22,
+    "to": 34,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -3457,7 +3489,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "10wclR9enVOkYcDZ_ZCj0wUSVNrh4V8rM": {
   "class": 3,
@@ -5944,7 +5980,19 @@
  },
  "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -6086,11 +6134,29 @@
     "to": 142
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1zMTa3Xo26hByw7UJdAubIJlMg-jEZLMX": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "At the Library",
+    "from": 7,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 12,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -6105,7 +6171,11 @@
     "from": 13,
     "to": 16
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "112C9w-PHTLTjy6agdDjmWoYRa1Taz3sH": {
   "class": 5,
@@ -6388,7 +6458,19 @@
  },
  "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 8,
+    "to": 23,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -6451,11 +6533,27 @@
     "from": 178,
     "to": 190
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "14ejrQyTTMfy5JDPDcnPOcekBAn1b9Kdf": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -6536,7 +6634,11 @@
     "from": 135,
     "to": 161
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh": {
   "class": 5,
@@ -6626,7 +6728,19 @@
  },
  "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -6707,11 +6821,29 @@
     "from": 135,
     "to": 161
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 11,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "miss": 8,
+    "again": 0
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -6726,30 +6858,630 @@
     "from": 19,
     "to": 21
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Climate Change and Its Socio-economic Impacts",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "We are Human Beings",
+    "from": 14,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "The Ethnic Communities of Bangladesh",
+    "from": 24,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Our Memorable Leaders",
+    "from": 37,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "Our Liberation War",
+    "from": 46,
+    "to": 65
+   },
+   {
+    "no": 6,
+    "title": "Historical Sites and Monuments of Bangladesh",
+    "from": 66,
+    "to": 81
+   },
+   {
+    "no": 7,
+    "title": "Cultural Diversity of South Asia",
+    "from": 82,
+    "to": 91
+   },
+   {
+    "no": 8,
+    "title": "Regional and International Associations",
+    "from": 92,
+    "to": 98
+   },
+   {
+    "no": 9,
+    "title": "My Rights and Duties in the State and the Society",
+    "from": 99,
+    "to": 114
+   },
+   {
+    "no": 10,
+    "title": "Moral and Social Behaviour",
+    "from": 115,
+    "to": 119
+   },
+   {
+    "no": 11,
+    "title": "Communication Map of Bangladesh",
+    "from": 120,
+    "to": 130
+   },
+   {
+    "no": 12,
+    "title": "Forests and Natural Tourism Sites in Bangladesh",
+    "from": 131,
+    "to": 137
+   },
+   {
+    "no": 13,
+    "title": "Natural Resources of Bangladesh",
+    "from": 138,
+    "to": 145
+   },
+   {
+    "no": 14,
+    "title": "Population and Human Resources of Bangladesh",
+    "from": 146,
+    "to": 152
+   },
+   {
+    "no": 15,
+    "title": "Personal Budget and Bank",
+    "from": 153,
+    "to": 158
+   },
+   {
+    "no": 16,
+    "title": "Emergency Situations",
+    "from": 159,
+    "to": 166
+   }
+  ],
+  "same": 0
  },
  "1X-_EqoLXLB3y4Dn28Qjmq_lJ4ekNV9Cz": {
   "class": 5,
-  "chapters": []
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 11,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "miss": 8,
+    "again": 0,
+    "of": "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN"
+   }
+  ],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 11,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "আমরা মানুষ",
+    "from": 19,
+    "to": 21
+   }
+  ],
+  "same": "1GHzZDKLvGcS6M-13XtcPZu2nOsnfkVwN",
+  "by": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1SS08MLyximWuSMTPOph_NflIIMFR2OkV": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 6,
+    "to": 40
+   },
+   {
+    "no": 2,
+    "title": "নবি, রাসুল ও মহানবি (সা.)-এর সাহাবিগণের জীবনচরিত",
+    "from": 41,
+    "to": 58
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 59,
+    "to": 70
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 5,
+    "title": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 77,
+    "to": 85
+   }
+  ]
  },
  "1mCvL6jWupWQAWIMzEWAkrVYjP8e50UGj": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 40
+   },
+   {
+    "no": 2,
+    "title": "The Lives of Nabi, Rasul and Companions of the Great Prophet (S.)",
+    "from": 41,
+    "to": 58
+   },
+   {
+    "no": 3,
+    "title": "Achieving Moral and Humane Qualities",
+    "from": 59,
+    "to": 70
+   },
+   {
+    "no": 4,
+    "title": "Religious Harmony",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 5,
+    "title": "Love for Animate World and Nature",
+    "from": 77,
+    "to": 85
+   }
+  ],
+  "same": 0
  },
  "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "১ম অধ্যায় নাজেরা পঠন",
+    "from": 5,
+    "to": 59
+   },
+   {
+    "no": 2,
+    "title": "২য় অধ্যায় হিফজ ও লেখা",
+    "from": 60,
+    "to": 70
+   },
+   {
+    "no": 3,
+    "title": "৩য় অধ্যায় অর্থ শেখা",
+    "from": 71,
+    "to": 79
+   },
+   {
+    "no": 4,
+    "title": "৪র্থ অধ্যায় তাজভিদ",
+    "from": 80,
+    "to": 98
+   }
+  ]
  },
  "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
+    "from": 6,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 26,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 46,
+    "to": 60
+   },
+   {
+    "no": 4,
+    "title": "ধর্মগ্রন্থ, দেব-দেবী ও পুজা, মন্দির ও তীর্থক্ষেত্র",
+    "from": 61,
+    "to": 86
+   },
+   {
+    "no": 5,
+    "title": "জীবসেবা ও দেশপ্রেম",
+    "from": 87,
+    "to": 101
+   }
+  ]
+ },
+ "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-": {
+  "class": 5,
+  "chapters": [],
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Characteristics of Hindu Religion",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Incarnation and Ideal Biography",
+    "from": 21,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "Moral and Human Values",
+    "from": 42,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "Scriptures, Deities and Puja, Temples and Pilgrimage Sites",
+    "from": 57,
+    "to": 84
+   },
+   {
+    "no": 5,
+    "title": "Service to Living Beings and Patriotism",
+    "from": 85,
+    "to": 100
+   }
+  ],
+  "same": 0
+ },
+ "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe": {
+  "class": 5,
+  "chapters": [],
+  "pages": 90,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদের পরিচয়",
+    "from": 11,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "আল্লাহ তাআলার পরিচয় ও আল-আসমাউল হুসনা",
+    "from": 12,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "ইমানের পরিচয়",
+    "from": 16,
+    "to": 16
+   },
+   {
+    "no": 4,
+    "title": "ইসলামের পরিচয়",
+    "from": 17,
+    "to": 17
+   },
+   {
+    "no": 5,
+    "title": "শিরক, কুফর ও নিফাক",
+    "from": 18,
+    "to": 19
+   },
+   {
+    "no": 6,
+    "title": "সুন্নাত ও বিদআত",
+    "from": 20,
+    "to": 21
+   }
+  ]
+ },
+ "1RypAhZAcSGOz88-2zhAMHVzbueMPbaiC": {
+  "class": 5,
+  "chapters": [],
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের মহাজীবন ও শিক্ষা",
+    "from": 8,
+    "to": 36
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 37,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "দশশীল, দান ও কর্মফল",
+    "from": 48,
+    "to": 71
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় আচার-অনুষ্ঠান ও মহাতীর্থ",
+    "from": 72,
+    "to": 89
+   },
+   {
+    "no": 5,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 90,
+    "to": 106
+   }
+  ]
+ },
+ "1qsASAatkPTl0sRfKMhUTBmI71n6HcLhU": {
+  "class": 5,
+  "chapters": [],
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Great Life and Teachings of Gautama Buddha",
+    "from": 8,
+    "to": 36
+   },
+   {
+    "no": 2,
+    "title": "Ideal Biography",
+    "from": 37,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "Dasasīla, Dāna and Consequence of Kamma",
+    "from": 48,
+    "to": 71
+   },
+   {
+    "no": 4,
+    "title": "Rituals and the Great Pilgrimages",
+    "from": 72,
+    "to": 89
+   },
+   {
+    "no": 5,
+    "title": "Living Beings and Nature in the Jātaka",
+    "from": 90,
+    "to": 105
+   }
+  ],
+  "same": 0
+ },
+ "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg": {
+  "class": 5,
+  "chapters": [],
+  "pages": 230,
+  "toc": [
+   {
+    "no": 1,
+    "title": "اللهُ خَالِقٌ",
+    "from": 13,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ",
+    "from": 19,
+    "to": 21
+   }
+  ]
+ },
+ "1JZQ7ZkTHdfG9WdRKtT06E3BQrLOKg42a": {
+  "class": 5,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বিশ্বাসমন্ত্র ও খ্রীষ্ট বিশ্বাসের জীবন",
+    "from": 8,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "যীশু খ্রীষ্টের ক্রুশীয় মৃত্যু ও পুনরুত্থান",
+    "from": 28,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "পরমতসহিষ্ণুতা ও সম্প্রীতি",
+    "from": 46,
+    "to": 63
+   },
+   {
+    "no": 4,
+    "title": "সাক্রামেন্ট ও ধর্মীয় মূল্যবোধ",
+    "from": 64,
+    "to": 87
+   },
+   {
+    "no": 5,
+    "title": "ঈশ্বরসৃষ্ট পৃথিবী আমাদের আবাসভূমি",
+    "from": 88,
+    "to": 150
+   }
+  ]
+ },
+ "1NAv4_y4ymUfQDLurRBDrmPSXEixOWavX": {
+  "class": 5,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creed and the Life of a Faithful",
+    "from": 8,
+    "to": 35
+   },
+   {
+    "no": 2,
+    "title": "The Crucifixion and Resurrection of Jesus",
+    "from": 36,
+    "to": 63
+   },
+   {
+    "no": 3,
+    "title": "Tolerance and Unity",
+    "from": 64,
+    "to": 91
+   },
+   {
+    "no": 4,
+    "title": "Sacraments and Religious Values",
+    "from": 92,
+    "to": 119
+   },
+   {
+    "no": 5,
+    "title": "God's Earth: Our Home",
+    "from": 120,
+    "to": 150
+   }
+  ],
+  "same": 0
+ },
+ "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9": {
+  "class": 6,
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সততার পুরস্কার",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "মিনু",
+    "from": 16,
+    "to": 20
+   }
+  ]
+ },
+ "1wuzaKieUBLCip_XrQITyjc1GrldoujeQ": {
+  "class": 6,
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সততার পুরস্কার",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "মিনু",
+    "from": 16,
+    "to": 20
+   }
+  ],
+  "same": "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9",
+  "by": 0
+ },
+ "1NPpobeFqF6MvaDoFGU-R7QlgTE7BoRSX": {
+  "class": 6,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "হ্যান্ড টুল্স এর যত কথা",
+    "from": 6,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "দুর্ঘটনা এড়াতে চাই সতর্কতা",
+    "from": 23,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "ইমারত নির্মাণ সামগ্রী",
+    "from": 32,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "ইটের নানা ধরন",
+    "from": 49,
+    "to": 63
+   },
+   {
+    "no": 5,
+    "title": "বৈদ্যুতিক সরঞ্জামাদির সাথে বসবাস",
+    "from": 64,
+    "to": 85
+   },
+   {
+    "no": 6,
+    "title": "বিদ্যুতের হাতে-খড়ি",
+    "from": 86,
+    "to": 101
+   }
+  ]
  }
 }

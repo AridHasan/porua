@@ -1,0 +1,73 @@
+{
+ "1": {
+  "at": "2026-12-31T21:09:22.535Z",
+  "title": "জীবের আবাসস্থল",
+  "from": 7,
+  "to": 16,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 16,
+    "steps": 11,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 11,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 30,
+  "added": 1,
+  "found": [
+   {
+    "p": 9,
+    "t": "ব্যাঙ উভচর প্রাণী, যা পানিতে ও ডাঙ্গায় উভয় স্থানে বাস করে।"
+   }
+  ],
+  "left": [],
+  "readIn": 13,
+  "writtenIn": 120,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    11,
+    2
+   ],
+   "write": [
+    1,
+    24,
+    59
+   ],
+   "3d": [
+    1,
+    5,
+    24
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "add": [
+    1,
+    2,
+    4
+   ]
+  },
+  "score": 97,
+  "before": 93,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 7,
+  "ex": 11,
+  "v": 2
+ }
+}
