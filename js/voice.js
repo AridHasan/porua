@@ -79,3 +79,8 @@ export async function readAloud(sentences, { lang = 'bn', mark = () => {} } = {}
   const all = await voices(); if (me !== now) return true; if (!y || !best(all, code) && all.length) return false; phone(sentences, code, mark, me); return true;
 }
 export const noVoice = L => { if (noVoice.net) { noVoice.net = false; return L('কণ্ঠ নামানো গেল না। ইন্টারনেট দেখে আবার চাপো।', 'The voice could not be downloaded. Check the internet and tap again.'); } return L('এই ফোনে পড়ে শোনানোর কণ্ঠ নেই। ব্রাউজারটা হালনাগাদ করে দেখো।', 'This phone cannot read this aloud. Try updating the browser.'); };
+
+/** The same voice as sound data, for recording a film: one Float32Array (22,050 Hz) for each text, null when it is not Bangla or cannot be read. */
+export async function voiced(texts, who = 0, tell = () => {}) {
+  opt.who = who; await wake(); const key = ++now, out = []; for (const [n, t] of texts.entries()) { clearTimeout(idle); tell(n); const ps = t && spoken(t) !== 'en' ? phrases(words(t, site.say)).map(p => ids(sounds(p))).filter(x => x.length > 6) : [], made = []; for (const p of ps) { const a = await make(p, key); if (a) made.push(a); } if (!made.length) { out.push(null); continue; } const gap = 3500, a = new Float32Array(made.reduce((s, x) => s + x.length + gap, -gap)); let at = 0; for (const x of made) { a.set(x, at); at += x.length + gap; } out.push(a); } return out;
+}

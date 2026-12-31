@@ -1,5 +1,5 @@
 // Adaptive quiz, flip cards, matching, sorting, ordering and fill-in. All run on lesson data.
-import { L, num, esc, $, $$, log, shuffle, state, save, addCard, cardId, dueCards, gradeCard } from './core.js';
+import { ui, L, num, esc, $, $$, log, shuffle, state, save, addCard, cardId, dueCards, gradeCard } from './core.js';
 import { next, answered, ladder, lvName } from './bank.js';
 import { gen } from './gen.js';
 import { sound } from './sound.js';
@@ -11,7 +11,7 @@ import { config } from './config.js';
 export function question(el, it, { after, openPage, last, head = '', retry, ask } = {}) {
   const order = shuffle(it.o.map((_, k) => k)); let first = true;
   el.innerHTML = `${head}<div class="qrow"><p class="q">${esc(it.q)}</p><button class="ib" data-say aria-label="${L('প্রশ্নটা শোনাও', 'Read the question aloud')}">${icon('sound')}</button></div><div class="opts">${order.map(k => `<button data-k="${k}">${esc(it.o[k])}</button>`).join('')}</div><div class="after" aria-live="polite"></div>`;
-  $('[data-say]', el).onclick = async () => { if (!await readAloud([it.q, ...order.map(k => it.o[k] + '।')], { lang: /[\u0980-\u09ff]/.test(it.q) ? 'bn' : state.lang })) import('./core.js').then(c => c.toast(noVoice(L))); };
+  $('[data-say]', el).onclick = async () => { if (!await readAloud([it.q, ...order.map(k => it.o[k] + '।')], { lang: /[\u0980-\u09ff]/.test(it.q) ? 'bn' : ui() })) import('./core.js').then(c => c.toast(noVoice(L))); };
   $$('[data-k]', el).forEach(b => b.onclick = () => {
     const ok = +b.dataset.k === it.a; sound(ok ? 'yes' : 'no'); if (first) answered(it, ok); const was = first; first = false; if (was) el.dataset.ok = ok ? 1 : 0;
     if (!ok && retry) { b.disabled = true; b.classList.add('wrong'); $('.after', el).innerHTML = `<p>${L('এটা নয়। আরেকবার ভাবো।', 'Not that one. Think again.')}</p>${ask ? `<button class="link" data-ask>${L('টিউটরের কাছে ইঙ্গিত নাও', 'Ask the tutor for a hint')}</button>` : ''}`; if (ask) $('[data-ask]', el).onclick = () => ask('hint', it, it.o[+b.dataset.k]); return; }

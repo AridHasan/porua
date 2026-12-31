@@ -14,7 +14,7 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 - **Class ranking:** the top 10 and the student's own place, with a button for the top 100. This week, this year, own district, and optional courses. Students see only their own class, under made-up names.
 - **Nine optional courses that never run out:** drawing, handwriting, tunes and beats, code art, robot puzzles, sudoku, hidden patterns, abacus, and listen and spell. The phone makes each level from its number, so level 200 is as ready as level 1. Difficulty follows the class. Open to everyone; a guardian's permission can be required from the admin panel.
 - **Daily challenge, badges and animal avatars.**
-- **Reading aloud:** Bangla by Porua's own voice, made on the phone itself, so it sounds the same everywhere. The student downloads it once (about 33 MB), then it works without internet. Six men's voices from Bangladesh, normal and slow. Numbers, dates, units, formulas and English words are read as Bangla words, and 60,000 words follow Google's Bangla pronunciation dictionary. A word that is still said wrongly can be corrected in the admin panel under “Site”. English is read by the phone's own English voice. What the voice is made of: [voice/README.md](voice/README.md).
+- **Reading aloud:** lessons are silent until the student taps **Listen**. Bangla by Porua's own voice, made on the phone itself, so it sounds the same everywhere. The student downloads it once (about 33 MB), then it works without internet. Six men's voices from Bangladesh, normal and slow. Numbers, dates, units, formulas and English words are read as Bangla words, and 60,000 words follow Google's Bangla pronunciation dictionary. A word that is still said wrongly can be corrected in the admin panel under “Site”. English is read by the phone's own English voice. What the voice is made of: [voice/README.md](voice/README.md).
 - **A record of the whole year:** login with a guardian's email and the student's own PIN, progress on any phone, several students on one phone, a yearly report, a kantha quilt that grows by a patch a day.
 - **Lesson news:** the Learn page shows whether lessons are being written, and `#/status` shows everything: what is being written, time left, problems and how to fix them, and every book in every class. Students can ask to be told when a subject's first lesson arrives.
 - **My Books:** add any PDF, or write a book with text, pictures and questions.
@@ -55,6 +55,29 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 
 Your admin panel is at `https://YOURNAME.github.io/porua/#/admin`. Log in with your admin email and a 6-digit PIN. The first time, choose **First time here, or forgot PIN**: a code goes to that email, and then you choose the PIN. Only addresses in `ADMIN_EMAILS` can do this. You can change the PIN at the bottom of the panel, which logs out every other device.
 
+### 4. Videos on YouTube (free, optional)
+
+Every lesson can already be watched as a video inside the app, with voice, pictures and 3D. That needs no setup. With the steps below the robot also records those videos and uploads them to your channel, four times a day, without any work from you.
+
+1. At https://console.cloud.google.com make a project, open **APIs & Services > Library**, find **YouTube Data API v3** and press **Enable**.
+2. Open **Google Auth Platform** (the consent screen). Choose **External**, give the app a name and your email, and then under **Audience** press **Publish app** so that it says **In production**. If it stays on "Testing", the key below stops working after 7 days.
+3. Under **Clients** create one of the type **Web application**. As **Authorised redirect URI** add exactly `https://developers.google.com/oauthplayground`. Keep the client ID and the client secret open.
+4. Open https://developers.google.com/oauthplayground. Press the gear, tick **Use your own OAuth credentials** and paste the ID and secret. In the box on the left write `https://www.googleapis.com/auth/youtube`, press **Authorise APIs**, and choose the account and channel. Google warns that the app is not verified. It is your own app, so choose **Advanced** and go on. Then press **Exchange authorisation code for tokens** and copy the **Refresh token**.
+5. In your GitHub repository, under **Settings > Secrets and variables > Actions**, add three secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN`. Never put them in a file or send them to anybody: whoever has them can manage your channel. You can take the permission back at https://myaccount.google.com/permissions.
+6. In the admin panel press **Make and upload videos**. The first video arrives on your channel as **private**: Google does that with every new project until it has checked it. Ask for the check with the form at https://support.google.com/youtube/contact/yt_api_form and describe it as "uploads my own educational videos to my own channel". Until then the robot tries one video a week. As soon as one stays public, it uploads all the others by itself.
+
+What it uploads: lessons with 85 marks or more, up to 20 a day (you can choose 5 to 80), one playlist for each book. Every description says that AI made the video and the voice. Videos for Class 1 to 7 are marked as made for children, which YouTube requires; that switches off comments there. When a lesson is written again, its video is made again and the older one becomes private.
+
+**The voice in the videos** is made by Google's Gemini speech models, which are free with the `GEMINI_API_KEY` you already have and speak both Bangla and English. Google does not publish how much is free per day; you see it at aistudio.google.com/rate-limit. A video needs about three requests. When the share is used up, the remaining videos follow in later runs. The robot first looks for Google's voices from Bangladesh, a man and a woman, and otherwise takes Charon and Kore. Each book keeps one voice.
+
+To choose voices yourself, listen to them at https://aistudio.google.com (Generate speech), let them read a Bangla sentence, and write the names you like under **Lesson plan > YouTube videos** in the admin panel. Write `own` for the app's own voice.
+
+**A real person's voice** needs that person's agreement. Google asks for two recordings by the same adult: 10 to 30 seconds of clean speech, and the consent sentence in one of its languages (English, and Bangla in its Indian form). Make the voice in Google AI Studio (Voice Replication), then write its number, which starts with `voice_`, in the same field. Do not put the recordings into this repository, because it is public.
+
+To make the files on your own computer (Chrome and ffmpeg needed): `npm install --prefix tools --no-save puppeteer-core@26`, then `node tools/make-videos.mjs --file BOOK:CHAPTER films`. With `GEMINI_API_KEY` set, a voice may follow: `... films Kore`.
+
+**Why not NotebookLM or Google Vids?** Neither can make videos for a program. Google's NotebookLM API creates notebooks and adds sources but not Video Overviews, and Google Vids has no API for making videos (checked in December 2026). The unofficial tools need the login cookies of your whole Google account, so they are not used here. If Google opens an official way, it can be added.
+
 ## Keep your computer and GitHub in step
 
 The robot saves new lessons on GitHub several times a day, so your folder is always a little behind. `sync.sh` (Windows: `sync.cmd`) handles that: it takes in what the robot wrote, then sends your changes. For lessons, tests, book lists and admin panel settings, GitHub's copy always wins, so nothing the robot made is lost.
@@ -82,7 +105,9 @@ Do not drag a new version over the folder in Finder: a Mac replaces whole folder
 
 ## Which language is used
 
-One rule, in `js/tongue.js`, for lessons, page quizzes and the tutor: English for English-version books and for English as a subject, Bangla for everything else. The language of the app's buttons does not matter. A question asked in English about a Bangla book is still answered in Bangla. In an English course, a student may ask in Bangla and gets a Bangla explanation with the English examples kept. If the model answers in the wrong language, the Worker has it rewritten before the student sees it. Lessons written earlier in the wrong language are written again, up to 12 in each run.
+**The app itself** follows the student's version: English version in English, every other version (Bangla, Madrasa, Vocational) in Bangla, with no switch. That includes the names of the parts in 3D models. Your own admin panel has a switch at the top.
+
+**Lessons follow the book, not the version.** One rule, in `js/tongue.js`, for lessons, page quizzes and the tutor: English for English-version books and for English as a subject, Bangla for everything else. An English book is taught in English in every version, a Bangla book always in Bangla, and the 3D models inside a lesson speak the language of that lesson. A step written in the wrong language counts as a mistake and is written again before the lesson goes online. A question asked in English about a Bangla book is still answered in Bangla. In an English course, a student may ask in Bangla and gets a Bangla explanation with the English examples kept. If the model answers in the wrong language, the Worker has it rewritten before the student sees it. Lessons written earlier in the wrong language are written again, up to 12 in each run.
 
 The tutor is in the book reader and inside every lesson, where it knows which step the student is on. After a wrong answer the student can ask for a hint or the reason.
 
@@ -96,7 +121,8 @@ The tutor is in the book reader and inside every lesson, where it knows which st
 
 - **Today:** how many books got a chapter, what is running, and buttons to make lessons, make tests or look for new books right now.
 - **Lesson plan:** which school year, classes and versions get lessons, new chapters per book in one run (5 unless you change it), AI models, pause. **Write every lesson again now** rewrites all lessons; students keep the old one until the new one is ready.
-- **Books:** progress of every book and the quality mark of every lesson; hide a chapter, have it or the whole book written again, mark it as checked by a teacher, copy its text for making a video, or add the YouTube link of a video, which then shows on the lesson page.
+- **YouTube videos** (Lesson plan): on or off, how many a day, and how it is going.
+- **Books:** progress of every book and the quality mark of every lesson; hide a chapter, have it or the whole book written again, mark it as checked by a teacher, or add the YouTube link of a video of your own, which is then shown instead of the robot's.
 - **Students:** search by class, district, school or phone; download the list; take someone out of the ranking; delete an account. **Test users** can look at every class and version and stay out of the ranking: add their email here and let them create an account with it in the usual way. Like every address it is kept only as a fingerprint.
 - **Reports:** questions students say are wrong.
 - **Site:** size of the ranking, what sign-up asks for, optional courses, a notice for everyone.

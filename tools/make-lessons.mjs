@@ -1,7 +1,7 @@
 // Writes interactive lessons: story steps, questions, games, 3D models, activities and buttons for the book pages. How they are taught is in teach.mjs.
 // Every book gets up to five new chapters in every run until it is finished, whether or not anybody opened the app.
 // Runs in GitHub Actions or on your computer, never in a student's browser.
-import { PDFDocument } from 'pdf-lib'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { getPdf, hosts, limits, read, write, settings, chosenBooks, dhakaDay, sleep } from './lib.mjs'; import { ai, guess, isGemma, Quota, goLive, S, I, N, B, A, O, E } from './ai.mjs'; import { tracker, kindOf, until } from './live.mjs'; import { mates, alike, shift, band } from './twin.mjs'; import { cleanActs } from '../js/expr.js'; import { KIT, kitFor } from '../js/kit.js'; import { words as spoken } from '../js/step.js'; import { TEACH, PASS, STEP, SCENES, teaching, models3d, quizRules, askPolish, inspect, extras } from './teach.mjs'; import { pickAnswers } from './check.mjs';
+import { PDFDocument } from 'pdf-lib'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { getPdf, hosts, limits, read, write, settings, chosenBooks, dhakaDay, sleep } from './lib.mjs'; import { ai, guess, isGemma, Quota, goLive, S, I, N, B, A, O, E } from './ai.mjs'; import { tracker, kindOf, until } from './live.mjs'; import { mates, alike, shift, band } from './twin.mjs'; import { cleanActs } from '../js/expr.js'; import { KIT, kitFor } from '../js/kit.js'; import { words as spoken } from '../js/step.js'; import { TEACH, PASS, STEP, SCENES, teaching, models3d, quizRules, askPolish, inspect, extras, tongueRule, stray } from './teach.mjs'; import { spoken as letters } from '../js/tongue.js'; import { pickAnswers } from './check.mjs';
 const env = process.env, set = settings(), CLASS = +env.CLASS || 0, STREAM = env.STREAM || '', BOOKS = (env.BOOKS || '').split(',').map(s => s.trim()).filter(Boolean), EXTRA = env.EXTRA === 'true' || BOOKS.length > 0, STOP = Date.now() + (+(env.MAX_MINUTES || set.hours * 60)) * 60000, MAX = +(env.MAX_CHAPTERS || 1000), HANDS = +(env.HANDS || 12), LIVE_MS = +(env.LIVE_MINUTES || 15) * 60000;
 let now = () => ({}); const T = tracker('lessons', () => now());
 if (!env.GEMINI_API_KEY) { console.log('No GEMINI_API_KEY secret, so no lessons were written.'); await T.end('error', 'nokey'); process.exit(0); } if (set.paused && !EXTRA) { console.log('Lesson writing is paused in the admin panel.'); await T.end('paused'); process.exit(0); }
@@ -19,18 +19,18 @@ const CHECK = O({ answers: A(O({ no: I, calc: S, pick: I })), missed: A(O({ p: I
 const MORE = O({ steps: A(O({ ...STEP, p: I, of: A(I) })) });
 
 /** Keeps a chosen 3D model only when it exists, suits the class and belongs to what the lesson is about. */
-export function models(list, summary, cls = 0) {
-  const text = summary.map(s => `${s.h} ${s.t} ${s.ex || ''}`).join(' ').normalize('NFC').toLowerCase(), out = []; for (const x of list || []) { const k = KIT[x?.m]; if (!k || cls && (cls < k.cls[0] - 1 || cls > k.cls[1] + 1) || !k.words.test(text) || out.some(y => y.m === x.m && String(y.of ?? '') === String(x.of ?? ''))) continue; out.push({ m: x.m, ...(k.of && x.of ? { of: String(x.of).slice(0, 20) } : {}), ...(x.at >= 0 && x.at < summary.length ? { at: x.at } : {}), ...(typeof x.say === 'string' && x.say.trim() ? { say: x.say.trim().slice(0, 260) } : {}) }); } return out.slice(0, 4);
+export function models(list, summary, cls = 0, lang = '') {
+  const text = summary.map(s => `${s.h} ${s.t} ${s.ex || ''}`).join(' ').normalize('NFC').toLowerCase(), out = []; for (const x of list || []) { const k = KIT[x?.m]; if (!k || cls && (cls < k.cls[0] - 1 || cls > k.cls[1] + 1) || !k.words.test(text) || out.some(y => y.m === x.m && String(y.of ?? '') === String(x.of ?? ''))) continue; out.push({ m: x.m, ...(k.of && x.of ? { of: String(x.of).slice(0, 20) } : {}), ...(x.at >= 0 && x.at < summary.length ? { at: x.at } : {}), ...(typeof x.say === 'string' && x.say.trim() && !(lang && letters(x.say) && letters(x.say) !== lang) ? { say: x.say.trim().slice(0, 260) } : {}) }); } return out.slice(0, 4);
 }
 /** Keeps only what is complete and safe to show. Throws when too little is left. */
 export function tidy(r, c, agree) {
   const str = s => typeof s === 'string' && s.trim().length > 0, page = p => Number.isInteger(p) && p >= 1 && p <= c.to - c.from + 1 ? c.from + p - 1 : undefined;
   const summary = (r.summary || []).filter(s => str(s.h) && str(s.t)).map(s => ({ h: s.h, t: s.t, ...extras(s), p: page(s.p) })), cards = (r.cards || []).filter(x => str(x.q) && str(x.a)).map(x => ({ q: x.q, a: x.a })), words = (r.words || []).filter(w => str(w.w) && str(w.m)), map = {}, texts = new Set();
   const quiz = []; (r.quiz || []).forEach((q, i) => { if (!str(q.q) || !str(q.why) || texts.has(q.q.trim()) || q.o?.length !== 4 || !q.o.every(str) || new Set(q.o.map(x => x.trim())).size !== 4 || !(q.a >= 0 && q.a < 4) || (agree && agree[i] !== q.a)) return; texts.add(q.q.trim()); map[i] = quiz.length; quiz.push({ q: q.q, o: q.o, a: q.a, why: q.why, p: page(q.p), lv: Math.max(1, Math.min(3, q.lv | 0 || 2)), s: q.s >= 0 && q.s < summary.length ? q.s : 0 }); });
-  if (quiz.length < 5 || summary.length < 2 || cards.length < 2) throw new Error(`too little usable content (${quiz.length} questions)`);
+  if (c.lang && summary.filter(s => stray(s, c.lang)).length > summary.length / 3) throw new Error('too little in the right language'); if (quiz.length < 5 || summary.length < 2 || cards.length < 2) throw new Error(`too little usable content (${quiz.length} questions)`);
   const fill = (r.fill || []).filter(f => str(f.t) && f.t.split('___').length === 2 && str(f.right) && f.wrong?.filter(str).length >= 2 && !f.wrong.includes(f.right)).map(f => ({ t: f.t, o: [f.right, ...f.wrong.filter(str).slice(0, 2)], a: 0, s: f.s >= 0 && f.s < summary.length ? f.s : 0 }));
   const match = (r.match || []).filter(m => str(m.left) && str(m.right)).map(m => [m.left, m.right]), uniq = k => new Set(match.map(m => m[k])).size === match.length, items = (r.items || []).filter(i => str(i.t) && (i.bin === 0 || i.bin === 1)).map(i => [i.t, i.bin]), order = (r.order || []).filter(str);
-  const scenes = models(r.scenes, summary, c.cls), lab = r.lab && r.lab !== 'none' && LABS.includes(r.lab) ? r.lab : undefined;
+  const scenes = models(r.scenes, summary, c.cls, c.lang), lab = r.lab && r.lab !== 'none' && LABS.includes(r.lab) ? r.lab : undefined;
   // Buttons sit on the pictures that were found while reading the pages: a 3D model where one shows the same thing, otherwise a question about that page.
   const spots = [], usedQ = new Set(), usedS = new Set(); for (const x of r.pics || []) { const p = page(x.p), X = x.x / 1000, Y = x.y / 1000; if (!p || !(X > .03 && X < .97 && Y > .03 && Y < .97) || spots.filter(t => t.p === p).length >= 3 || spots.some(t => t.p === p && Math.hypot(t.x - X, t.y - Y) < .09)) continue; const kit = kitFor(x.what)?.[0], s = scenes.findIndex((z, n) => z.m === kit && !usedS.has(n)), q = quiz.findIndex((z, n) => z.p === p && !usedQ.has(n)); if (s >= 0) usedS.add(s); else if (q >= 0) usedQ.add(q); else continue; spots.push({ p, x: +X.toFixed(3), y: +Y.toFixed(3), k: s >= 0 ? '3d' : 'q', i: s >= 0 ? s : q }); } const acts = cleanActs(r.acts, summary.length);
   const written = (r.written || []).map(w => ({ ...(str(w.stem) ? { stem: w.stem } : {}), parts: (w.parts || []).filter(p => str(p.q) && str(p.a) && p.m > 0 && p.m <= 10).map(p => ({ q: p.q, m: p.m, a: p.a })) })).filter(w => w.parts.length);
@@ -67,12 +67,14 @@ think: 2 open questions linked to the student's own home, school or village.
 lab: "states" for states of matter, "molecule" for atoms and molecules, "friction" for friction, "fraction", "line" for straight-line graphs, "namta" for multiplication, "trace" for learning letters, else "none".`;
 const askCore = (job, c, L, notes) => `Below are notes from ${about(job, c)}. Turn them into an interactive lesson for a Class ${job.cls} student. Write in ${L}. Use only facts from the notes. p = the page number shown in the notes. Indexes count from 0.
 ${coreRules(job, c)}
+${tongueRule(job)}
 Maths as plain text with Unicode signs, no LaTeX.${extra}
 NOTES
 ${notes}`;
 const steps = (r, max = 1e4) => (r.summary || []).map((s, i) => `${i}. [page ${s.p}] ${s.h}: ${spoken({ ...s, ...extras(s), show: extras(s).show }).slice(0, max)}`).join('\n');
 const askQuiz = (job, c, L, r) => `Below are the steps of a lesson that teaches everything in ${about(job, c)}. Write in ${L}, for a Class ${job.cls} student, using only what the steps say. Indexes count from 0.
 ${quizRules(job, c)}
+${tongueRule(job)}
 Maths as plain text with Unicode signs, no LaTeX.${extra}
 STEPS
 ${steps(r)}`;
@@ -82,6 +84,7 @@ ${notes ? '' : `FIRST pages, the notes on what each page teaches. ${readRules(L)
 ${coreRules(job, c)}
 LAST, QUESTIONS on the steps you wrote.
 ${quizRules(job, c)}
+${tongueRule(job)}
 Maths as plain text with Unicode signs, no LaTeX.${extra}${notes ? `\nNOTES\n${notes}` : ''}`;
 const askCheck = (qs, notes, r) => `Answer these multiple-choice questions using the ${notes ? 'notes' : 'steps'}. For every question in order return no (its number), calc = how you get the answer, in at most 15 words (the working for sums), and then pick = the index of the correct option (0 to 3), or -1 if none or more than one is correct.
 ${notes ? 'Then compare the STEPS with the NOTES. ' : 'missed = empty list. '}${!notes ? '' : `missed = every fact, definition, rule, example or kind of exercise in the notes that no step teaches: p = its page, fact = the whole fact in one sentence, in the language of the notes. Ignore decoration, page headings and anything the steps say in other words. Empty when nothing is missing.`}
@@ -90,6 +93,7 @@ STEPS
 ${steps(r, notes ? 1e4 : 260)}${notes ? '\nNOTES\n' + notes : ''}`;
 const askMore = (job, c, L, list) => `These points from ${about(job, c)} are not in its lesson yet. Write the missing steps for a Class ${job.cls} student. Write in ${L}. Use only these points and teach every one of them; points that belong together share a step. p = page number, of = the numbers of the points this step teaches.
 ${teaching(job, c, Math.max(1, Math.ceil(list.length / 3)))}
+${tongueRule(job)}
 Maths as plain text with Unicode signs, no LaTeX.
 POINTS
 ${list.map((x, i) => `${i}. [page ${x.p}] ${x.t}`).join('\n')}`;
@@ -170,7 +174,7 @@ async function piece(job, c, L, P, step) {
       if (!P.facts) { P.found = [...new Map((v.data.missed || []).filter(x => String(x.fact || '').trim().length > 8).map(x => [x.fact.trim(), { p: x.p, t: x.fact.trim() }])).values()].slice(0, 40); if (P.found.length) { const a = await add(r, P.found); r = a.r; P.left.push(...a.left); } } }
     P.said = said; P.full = r; }
   r = P.full; const said = P.said;
-  try { P.done = tidy(r, { ...c, cls: job.cls }, said); } catch (x) { P.core = P.whole = P.quick = P.quiz = P.said = null; P.plain = true; throw x; } P.log = { asked: qs.length, before: P.before, by: P.better }; return P.done;
+  try { P.done = tidy(r, { ...c, cls: job.cls, lang: job.lang }, said); } catch (x) { P.core = P.whole = P.quick = P.quiz = P.said = null; P.plain = true; throw x; } P.log = { asked: qs.length, before: P.before, by: P.better }; return P.done;
 }
 async function chapter(job, e, c) {
   const key = job.id + ':' + c.no, D = draft(job, c), L = tongue(job), t0 = Date.now(); let i = 0, n = 5; const step = st => say(job, { ch: c.title, no: c.no, from: c.from, to: c.to, of: job.lang, st, i: Math.min(i++, n - 1), n, ...(D.parts?.length > 1 ? { parts: D.parts.length, ready: D.parts.filter(P => P.done).length } : {}) });
@@ -235,7 +239,7 @@ const publish = (running, force) => { if (!force && (!made || Date.now() - live 
 // Chapters you asked to have written again come first, then every book without a chapter today, the emptiest books before the rest.
 const again = Object.entries(set.redo || {}).flatMap(([k, at]) => { const [id, no] = k.split(':'), job = chosenBooks(set, { ids: [id] })[0], e = index[id], c = e?.toc?.find(c => c.no === +no) || e?.chapters.find(c => c.no === +no), old = c && read(`packs/${id}/${String(c.no).padStart(2, '0')}.json`, {}); return job && c && !(old.at >= at) ? [Object.assign(() => chapter(job, e, c), { id, no: +no })] : []; });
 // Lessons written in the wrong language for their book (before the rule in js/tongue.js) are written again, a few in each run.
-if (!CLASS && !BOOKS.length) for (const job of jobs) { if (again.length >= 12) break; for (const c of index[job.id]?.chapters || []) { const old = read(`packs/${job.id}/${c.file}`, {}); if (old.lang && old.lang !== job.lang && again.length < 12) again.push(Object.assign(() => chapter(job, index[job.id], index[job.id].toc?.find(x => x.no === c.no) || c), { id: job.id, no: c.no })); } }
+if (!CLASS && !BOOKS.length) for (const job of jobs) { if (again.length >= 12) break; for (const c of index[job.id]?.chapters || []) { const old = read(`packs/${job.id}/${c.file}`, {}); if (old.lang && (old.lang !== job.lang || (old.summary || []).filter(s => stray(s, job.lang)).length > old.summary.length / 3) && again.length < 12) again.push(Object.assign(() => chapter(job, index[job.id], index[job.id].toc?.find(x => x.no === c.no) || c), { id: job.id, no: c.no })); } }
 // "Write all lessons again" in the admin panel: { all: time } or { bookId: time }. Every lesson older than that time is written again, before anything new.
 const RENEW = set.renew || {}; for (const job of jobs) { const at = [RENEW.all, RENEW[job.id]].filter(Boolean).sort().at(-1); if (!at) continue; for (const c of index[job.id]?.chapters || []) { if (c.of || again.some(f => f.id === job.id && f.no === c.no) || (read(`packs/${job.id}/${c.file}`, {}).at || '') >= at) continue; const e = index[job.id]; again.push(Object.assign(() => chapter(job, e, e.toc?.find(x => x.no === c.no) || c), { id: job.id, no: c.no })); } }
 // Lessons from before the teaching got better, and lessons with a low mark, are written again by themselves, longest chapters first, once this run's new chapters are done.

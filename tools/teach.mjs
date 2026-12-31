@@ -1,6 +1,6 @@
 // How a lesson is taught: the instructions the AI writers follow, an example of a good step, and the marks a finished lesson gets.
 // Change the teaching here. Everything about files, limits and models is in make-lessons.mjs.
-import { S, I, N, B, A, O, E } from './ai.mjs'; import { SHOWS, TEACH, PASS, extras, cleanShow } from '../js/step.js'; import { KIT, kitList } from '../js/kit.js';
+import { S, I, N, B, A, O, E } from './ai.mjs'; import { SHOWS, TEACH, PASS, extras, cleanShow } from '../js/step.js'; import { KIT, kitList } from '../js/kit.js'; import { spoken } from '../js/tongue.js';
 export const STEP = { h: S, t: S, show: O({ k: E('none', ...Object.keys(SHOWS)), title: S, a: A(S), b: A(S), c: A(S) }), ex: S, slip: S, key: S };
 export const SCENES = A(O({ m: E(...Object.keys(KIT)), of: S, at: I, say: S }));
 const SUBJECTS = [
@@ -52,6 +52,8 @@ ${kitList(job.cls)}`;
 export const quizRules = (job, c) => `quiz: ${c.part ? '10 to 14' : '16 to 20'} questions covering all the steps. Every question makes the student think: a new situation, a prediction, a cause, a mistake to find, a small sum. Not more than a third may be plain recall. 4 different options of about the same length, exactly one correct. Each wrong option is what a student gets by one real mistake, never a joke. a = index of the correct option. why = one or two sentences: why it is right, and what is wrong with the most tempting other one. p = page number of that step. lv: 1 recall, 2 understand, 3 apply to a new situation. s = index of the step it belongs to. No "all of the above", no "which is correct?" without saying about what, no two questions the same. Work out every answer before writing it.
 match: 4 to 6 pairs, each left fits one right only. bins and items: two categories and 6 to 8 things. orderTitle and order: 3 to 6 things in their one correct order (time, size, steps). Leave any of these empty when the chapter does not suit it.
 written: ${job.cls > 5 ? '2 creative questions in the Bangladeshi style: a short original stem from daily life, then four parts worth 1, 2, 3 and 4 marks' : '3 short written questions, stem may be empty'}, each part with marks m and a model answer a that would get full marks.`;
+/** Said last, because models forget the language in long instructions. */
+export const tongueRule = job => job.lang === 'en' ? 'LANGUAGE: this is an English book. Every text a student reads, headings, pictures, options and names included, is in English only.' : 'LANGUAGE: every text a student reads, headings, pictures, options and names included, is in Bangla (বাংলা) only, in Bengali script with Bangla digits. English letters only for symbols, formulas, units and a term the book itself gives in English.';
 const ACTS = `acts: 2 to 4 activities, different kinds, each at = index of its step:
 "story": text = a short everyday situation that needs this lesson, title = what do you do?, options = 2 or 3 choices, ok = true for the good one, say = what happens next for each choice.
 "pickall": title = "tap everything that ...", options = 5 to 7 things, ok = true for 2 to 5 of them, say = why.
@@ -64,19 +66,22 @@ HOW A GOOD STEP IS WRITTEN
 ${teaching(job, c, list.length)}
 ${models3d(job, c)}
 ${ACTS}
+${tongueRule(job)}
 Maths as plain text with Unicode signs, no LaTeX.
 PROBLEMS
 ${bad.map(x => `${x.i === undefined ? 'whole lesson' : 'step ' + x.i}: ${x.why}`).join('\n') || '(none found by the computer)'}
 STEPS
 ${list.map((s, i) => `${i}. ${JSON.stringify({ h: s.h, t: s.t, ...extras(s) })}`).join('\n')}${notes ? `\nNOTES FROM THE BOOK, for facts only\n${notes}` : ''}`;
 const DULL = (r => new RegExp(r.source.normalize('NFC'), 'i'))(/(এই|এ) (অধ্যায়|পাঠ|অধ্যায়ে|পাঠে)|বইয়ে বলা|পাঠ্যবইয়ে|খুবই? গুরুত্বপূর্ণ|বিভিন্ন কারণে|ইত্যাদি ইত্যাদি|in this (chapter|lesson)|the (text)?book says|very important|various (reasons|factors)/i), sent = t => String(t).match(/[^।.?!]+(?:[।.?!](?!\s|$)[^।.?!]*)*[।.?!]*/g)?.map(x => x.trim()).filter(Boolean) || [];
+/** English books are taught in English and every other book of the Bangla, Madrasa and vocational versions in Bangla. True when a step is in the wrong language. */
+export const stray = (s, lang) => !!lang && [s.h, s.t, s.ex, s.slip, s.key].some(t => t && t.length > 24 && spoken(t) && spoken(t) !== lang);
 /** What is wrong with a lesson, step by step, as far as a computer can see it, and its mark out of 100. */
 export function inspect(list, job) {
   const bad = [], n = list.length, long = job.cls <= 2 ? 11 : job.cls <= 5 ? 16 : job.cls <= 8 ? 20 : 26, x = list.map(extras), say = (i, why) => bad.push({ i, why }); let clear = 0;
-  list.forEach((s, i) => { const t = sent(s.t), w = t.map(y => y.split(/\s+/).length), before = bad.length; if (t.length < (job.cls <= 2 ? 2 : 3)) say(i, 'too short to understand, explain it with a beginning, a reason and a result'); if (w.some(k => k > long)) say(i, `a sentence is too long (${Math.max(...w)} words), split it`); if (DULL.test(s.t.normalize('NFC'))) say(i, 'uses an empty phrase'); if (s.h.trim().split(/\s+/).length < 2) say(i, 'the heading is only a name, make it say the idea'); if (list.some((y, j) => j < i && y.h.trim() === s.h.trim())) say(i, 'same heading as an earlier step'); if (s.show?.k && s.show.k !== 'none' && !x[i].show) say(i, 'its picture is incomplete: lists of the same length, and "first | second" as the title of compare'); if (bad.length === before) clear++; });
+  list.forEach((s, i) => { const t = sent(s.t), w = t.map(y => y.split(/\s+/).length), before = bad.length; if (t.length < (job.cls <= 2 ? 2 : 3)) say(i, 'too short to understand, explain it with a beginning, a reason and a result'); if (w.some(k => k > long)) say(i, `a sentence is too long (${Math.max(...w)} words), split it`); if (stray(s, job.lang)) say(i, `not written in ${job.lang === 'en' ? 'English' : 'Bangla'}, write all of it in ${job.lang === 'en' ? 'English' : 'Bangla'}`); if (DULL.test(s.t.normalize('NFC'))) say(i, 'uses an empty phrase'); if (s.h.trim().split(/\s+/).length < 2) say(i, 'the heading is only a name, make it say the idea'); if (list.some((y, j) => j < i && y.h.trim() === s.h.trim())) say(i, 'same heading as an earlier step'); if (s.show?.k && s.show.k !== 'none' && !x[i].show) say(i, 'its picture is incomplete: lists of the same length, and "first | second" as the title of compare'); if (bad.length === before) clear++; });
   const lack = (k, share, why) => { const none = x.map((y, i) => y[k] ? -1 : i).filter(i => i >= 0), need = Math.ceil(n * share) - (n - none.length); if (need > 0) none.sort((a, b) => list[b].t.length - list[a].t.length).slice(0, need).forEach(i => say(i, why)); return Math.min(1, (n - none.length) / Math.max(1, Math.ceil(n * share))); };
   const shows = lack('show', .6, 'has no picture (show)'), exs = lack('ex', .6, 'has no example from daily life'), keys = lack('key', .7, 'has no line to remember'), slips = lack('slip', .25, 'say what students often get wrong here'), kinds = new Set(x.map(y => y.show?.k).filter(Boolean)).size, want = Math.min(3, Math.ceil(n / 3)), sums = x.filter(y => y.show?.k === 'sum').length;
   if (kinds < want) bad.push({ why: `only ${kinds} kind(s) of picture, use at least ${want}` }); const math = subject(job.title) === 'maths' ? Math.min(1, sums / Math.max(1, Math.ceil(n * .35))) : 1; if (math < 1) bad.push({ why: 'too few problems are solved line by line ("sum" pictures)' });
-  return { bad: bad.slice(0, 60), score: Math.round((n ? clear / n : 0) * 35 + shows * 22 + exs * 18 + keys * 8 + slips * 7 + Math.min(1, kinds / want) * 5 + math * 5) };
+  const alien = list.filter(s => stray(s, job.lang)).length / Math.max(1, n); return { bad: bad.slice(0, 60), alien, score: Math.round((1 - Math.min(1, alien * 2)) * ((n ? clear / n : 0) * 35 + shows * 22 + exs * 18 + keys * 8 + slips * 7 + Math.min(1, kinds / want) * 5 + math * 5)) };
 }
 export { cleanShow, extras, TEACH, PASS };

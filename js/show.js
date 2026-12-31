@@ -22,4 +22,5 @@ export function wire(el, x, { done } = {}) {
   const l = $('[data-line]', el); if (l) l.onclick = () => { const h = $$('.s-sum li[hidden]', el); if (h[0]) { h[0].hidden = false; h[0].classList.add('new'); } if (h.length < 2) { l.remove(); done?.(); } };
 }
 /** The three boxes under an explanation. */
-export const box = (k, t) => t ? `<div class="bx ${k}"><b>${k === 'ex' ? L('যেমন', 'For example') : k === 'slip' ? L('এখানে অনেকে ভুল করে', 'Many go wrong here') : L('মনে রেখো', 'Remember')}</b><p>${E(t)}</p></div>` : '';
+export const NAMES = { ex: ['যেমন', 'For example'], slip: ['এখানে অনেকে ভুল করে', 'Many go wrong here'], key: ['মনে রেখো', 'Remember'] };
+export const box = (k, t, lang = 'bn') => t ? `<div class="bx ${k}"><b>${NAMES[k][+(lang === 'en')]}</b><p>${E(t)}</p></div>` : '';

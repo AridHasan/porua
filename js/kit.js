@@ -44,6 +44,8 @@ export function build(T, id, opt) {
   k.make(h, add, o, T); const order = Object.keys(k.parts); return { id, dark: !!k.dark, spin: !!k.spin, turn: k.turn, parts: [...parts.values()].sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key)), title: k.name ? k.name(o) : k.t };
 }
 export const kitTitle = (id, opt) => { const k = KIT[id]; return k.name ? k.name(k.fix ? k.fix(opt) : opt) : k.t; };
+/** The parts a model really has with this choice, without building it: [{ key, n: [bn, en], d: [bn, en] }]. */
+export const partsOf = (id, opt) => { const k = KIT[id], o = k.fix ? k.fix(opt) : opt; return Object.entries(k.parts).filter(([key]) => !k.has || k.has(o, key)).map(([key, t]) => { const [a, b, c, d] = two(typeof t === 'function' ? t(o) : t); return { key, n: [a, b], d: [c, d] }; }); };
 /** Which ready model belongs to a text? Used for older lessons and to double-check the robot's choice. Returns [id, option] or null. */
 export function kitFor(text, cls = 0) {
   const t = String(text || '').normalize('NFC').toLowerCase(); let best = null; for (const [id, k] of Object.entries(KIT)) { if (cls && k.cls && (cls < k.cls[0] - 1 || cls > k.cls[1] + 1)) continue; const m = t.match(k.words); if (m && (!best || m[0].length > best[2])) best = [id, k.guess?.(t), m[0].length]; } return best && best.slice(0, 2);

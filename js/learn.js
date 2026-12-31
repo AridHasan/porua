@@ -6,7 +6,7 @@ import { LABS, run } from './labs.js';
 import { show3d } from './scene3d.js';
 import { bird, icon } from './icons.js';
 import { act } from './acts.js';
-import { sound } from './sound.js';
+import { sound, calm } from './sound.js';
 import { readAloud, quiet, noVoice, warm } from './voice.js';
 import { tutor, tutorOn, tutorTitle } from './tutor.js';
 import { langOf } from './tongue.js';
@@ -51,7 +51,7 @@ export function learn(root, p, { part, exit, openPage, title, child, book }) {
     if (s.k === 'part') { const N = p.parts.length, x = p.parts[s.n]; box.innerHTML = `${talk(`<p class="big">${L(`${num(N)} ভাগের ${num(s.n)} ভাগ শেষ!`, `Part ${s.n} of ${N} done!`)}</p>`, 'happy')}<p>${L('এরপর:', 'Next:')} <b>${esc(x.h)}</b></p><p class="dim">${L('এখন থামলেও ক্ষতি নেই, এখান থেকেই আবার শুরু হবে।', 'You can stop here. You will start again from this point.')}</p>${nextBtn(L('পরের ভাগে যাই', 'On to the next part'))}<button class="btn quiet wide" data-stop>${L('আজ এ পর্যন্ত', 'That is enough for today')}</button>`; bind(); $('[data-stop]', box).onclick = exit; }
     if (s.k === 'say') {
       // One step comes in small beats: two sentences at a time, then the picture, the example, and the mistake with the line to remember.
-      shown = new Set(); const x = p.summary[s.i], sent = x.t.match(/[^।.?!]+(?:[।.?!](?!\s|$)[^।.?!]*)*[।.?!]*/g)?.map(t => t.trim()).filter(Boolean) || [x.t], beats = []; for (let k = 0; k < sent.length; k += 2) beats.push(sent.length - k === 3 ? sent.slice(k, k += 3) : sent.slice(k, k + 2)); const more = [x.show && [picture(x.show, true), L('ছবিতে দেখাও', 'Show me')], x.ex && [note('ex', x.ex), L('একটা উদাহরণ দাও', 'Give me an example')], (x.slip || x.key) && [note('slip', x.slip) + note('key', x.key), x.slip ? L('ভুল হয় কোথায়?', 'Where do people go wrong?') : L('এক কথায়?', 'In one line?')]].filter(Boolean), total = beats.length + more.length; let n = 1;
+      shown = new Set(); const x = p.summary[s.i], sent = x.t.match(/[^।.?!]+(?:[।.?!](?!\s|$)[^।.?!]*)*[।.?!]*/g)?.map(t => t.trim()).filter(Boolean) || [x.t], beats = []; for (let k = 0; k < sent.length; k += 2) beats.push(sent.length - k === 3 ? sent.slice(k, k += 3) : sent.slice(k, k + 2)); const more = [x.show && [picture(x.show, true), L('ছবিতে দেখাও', 'Show me')], x.ex && [note('ex', x.ex, p.lang), L('একটা উদাহরণ দাও', 'Give me an example')], (x.slip || x.key) && [note('slip', x.slip, p.lang) + note('key', x.key, p.lang), x.slip ? L('ভুল হয় কোথায়?', 'Where do people go wrong?') : L('এক কথায়?', 'In one line?')]].filter(Boolean), total = beats.length + more.length; let n = 1;
       box.innerHTML = `<h2>${esc(x.h)}</h2>${talk('<div class="lines"></div>')}<div class="more"></div><p class="mean" aria-live="polite"></p><div class="row wrap"><button class="btn quiet" data-hear>${icon('sound')} ${L('শোনাও', 'Listen')}</button>${x.p && openPage ? `<button class="btn quiet" data-p>${L('বইয়ের পাতা', 'Book page')}</button>` : ''}</div>${nextBtn()}`;
       const lines = $('.lines', box), rest = $('.more', box), add = (el, html) => { const d = document.createElement('div'); d.className = 'beat new'; d.innerHTML = html; el.append(d); $$('.gl', d).forEach(b => b.onclick = () => { $('.mean', box).innerHTML = `<b>${esc(b.dataset.n)}</b>: ${esc(b.dataset.w)}`; sound('tap'); }); return d; };
       const label = () => { $('[data-next]', box).textContent = n >= total ? L('বুঝেছি', 'Got it') : n < beats.length ? L('তারপর?', 'And then?') : more[n - beats.length][1]; };
@@ -67,7 +67,7 @@ export function learn(root, p, { part, exit, openPage, title, child, book }) {
     if (s.k === 'act') act(box, p.acts[s.j], ok => { mark(ok); go(); });
     if (s.k === '3d' || s.k === 'lab') {
       box.innerHTML = `<h2>${s.k === '3d' ? esc(scenesOf(p)[s.j].title) : L(...LABS[p.lab].t)}</h2>${s.k === '3d' && scenesOf(p)[s.j].say ? talk(`<p>${esc(scenesOf(p)[s.j].say)}</p>`) : ''}<div class="lab"></div>${nextBtn(L('দেখা হলো, এগোই', 'Seen it, continue'))}`; bind();
-      if (s.k === 'lab') stopStep = run[p.lab]($('.lab', box)); else { let off, dead; stopStep = () => { dead = true; off?.(); }; show3d($('.lab', box), { ...scenesOf(p)[s.j], say: '' }).then(f => dead ? f() : off = f); }
+      if (s.k === 'lab') stopStep = run[p.lab]($('.lab', box)); else { let off, dead; stopStep = () => { dead = true; off?.(); }; show3d($('.lab', box), { ...scenesOf(p)[s.j], say: '', lang: p.lang }).then(f => dead ? f() : off = f); }
     }
     if (s.k === 'final') {
       const lad = ladder(key), used = new Set(); let n = 0, right = 0; const size = Math.min(3, qs.length);
@@ -81,5 +81,5 @@ export function learn(root, p, { part, exit, openPage, title, child, book }) {
       <p>${esc(p.hook || '')}</p><p class="dim">${L('এবার উত্তরটা কাউকে নিজের ভাষায় বুঝিয়ে বলো। বোঝাতে পারলেই শেখা হয়।', 'Now explain the answer to someone in your own words. If you can teach it, you know it.')}</p>${firstTime ? `<p class="dim">${L(`${num(p.cards.length)}টি কার্ড তোমার তালিকায় যোগ হলো।`, `${p.cards.length} cards were added to your deck.`)}</p>` : ''}<button class="btn wide" id="ln-end">${L('শেষ', 'Done')}</button></div>`;
     $('#ln-end').onclick = exit;
   }
-  if (p.lang !== 'en') warm(); show(); return () => { alive = false; shut(); stopStep?.(); quiet(); };
+  if (p.lang !== 'en') warm(); calm(!state.auto); show(); return () => { calm(false); alive = false; shut(); stopStep?.(); quiet(); };
 }

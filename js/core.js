@@ -1,5 +1,5 @@
 // Language, storage and small helpers shared by every screen.
-const fresh = () => ({ me: null, lang: 'bn', sound: true, books: {}, days: {}, cards: {}, gone: {}, quiz: {}, learn: {}, q: {}, lv: {}, mocks: [], draft: null, wseen: {}, large: false, my: {}, made: {}, last: null, best: {}, zone: {}, daily: {}, found: {}, course: {}, want: {}, ok: 0, ava: 0, nick: null, auto: null, t: 0 });
+const fresh = () => ({ me: null, lang: 'bn', sound: true, books: {}, days: {}, cards: {}, gone: {}, quiz: {}, learn: {}, q: {}, lv: {}, mocks: [], draft: null, wseen: {}, large: false, my: {}, made: {}, last: null, best: {}, zone: {}, daily: {}, found: {}, course: {}, want: {}, ok: 0, ava: 0, nick: null, auto: false, hush: 0, t: 0 });
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }, del: k => { try { localStorage.removeItem(k); } catch {} } };
 
 // ---- Students on this phone. Each has a separate record. ----
@@ -11,7 +11,9 @@ if (!users.length) { // first run, or a phone that used the earlier version
 }
 if (!users.some(u => u.uid === uid)) uid = users[0].uid;
 export const user = () => users.find(u => u.uid === uid);
-const S = { ...fresh(), ...LS.get('porua.s.' + uid) };
+/** Lessons are silent until the student taps Listen. Records from before that rule had reading aloud switched on for Class 1 and 2. */
+const quieter = o => o && !o.hush ? { ...o, auto: false, hush: 1 } : o;
+const S = { ...fresh(), hush: 1, ...quieter(LS.get('porua.s.' + uid)) };
 export const state = S;
 export const saveUsers = () => LS.set('porua.users', users);
 let full = false;
@@ -21,7 +23,7 @@ export function save(quiet) {
   const u = user(); if (u && S.me && (u.name !== S.me.name || u.cls !== S.me.cls)) { u.name = S.me.name; u.cls = S.me.cls; saveUsers(); }
   if (!quiet) dispatchEvent(new Event('saved'));
 }
-function load(o) { for (const k of Object.keys(S)) delete S[k]; Object.assign(S, fresh(), o); }
+function load(o) { for (const k of Object.keys(S)) delete S[k]; Object.assign(S, fresh(), { hush: 1 }, quieter(o)); }
 export function switchUser(id) { save(true); uid = id; LS.set('porua.uid', id); load(LS.get('porua.s.' + id) || { lang: S.lang }); }
 export function addUser() { const id = 'u' + Date.now().toString(36); users.push({ uid: id, name: '', cls: 0 }); saveUsers(); switchUser(id); return id; }
 export function removeUser(id) { users = users.filter(u => u.uid !== id); LS.del('porua.s.' + id); if (!users.length) users = [{ uid: 'u1', name: '', cls: 0 }]; saveUsers(); if (uid === id) { uid = users[0].uid; LS.set('porua.uid', uid); load(LS.get('porua.s.' + uid) || {}); } }
@@ -45,8 +47,11 @@ export function mergeStates(a, b) {
   out.mocks = [...new Map([...(a.mocks || []), ...(b.mocks || [])].map(m => [m.d, m])).values()].sort((x, y) => x.d - y.d).slice(-200);
   return out;
 }
-export const L = (bn, en) => (S.lang === 'en' ? en : bn);
-export const num = n => (S.lang === 'en' ? String(n) : String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]));
+/** The version decides the language: the English version is in English, every other one in Bangla. Before a version is chosen the door may be switched, and the owner's panel has a switch of its own. */
+let desk = null; export const speakAt = l => { desk = l; };
+export const ui = () => desk || (S.me ? S.me.stream === 'en' ? 'en' : 'bn' : S.lang === 'en' ? 'en' : 'bn');
+export const L = (bn, en) => (ui() === 'en' ? en : bn);
+export const num = n => (ui() === 'en' ? String(n) : String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]));
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const $ = (q, r = document) => r.querySelector(q);
 export const $$ = (q, r = document) => [...r.querySelectorAll(q)];
@@ -107,6 +112,8 @@ export function editCard(id, q, a) { Object.assign(S.cards[id], { q, a, u: Date.
 const cache = {};
 export const getJSON = url => cache[url] ||= fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete cache[url]; throw e; });
 export const catalog = () => Promise.all([getJSON('data/catalog.json'), getJSON('data/extra.json').catch(() => ({ shelves: [] }))]).then(([c, x]) => ({ ...c, shelves: [...c.shelves, ...x.shelves] }));
+/** The robot's own films of a chapter on YouTube, one for each part, as soon as everybody may see them. */
+export const tubeOf = async keys => { const m = (await getJSON('data/videos.json').catch(() => ({}))).made || {}, v = keys.map(k => m[k]).find(Boolean)?.v || []; return v.length && v.every(x => x.p === 'public') ? v.map(x => x.id) : []; };
 export const siteBooks = () => getJSON('data/books.json').catch(() => ({}));
 /** The list of lessons is looked up again every ten minutes, so new ones appear without closing the app. */
 let idxAt = 0; export const packIndex = () => { if (Date.now() - idxAt > 6e5) { idxAt = Date.now(); const old = cache['data/packs/index.json']; delete cache['data/packs/index.json']; if (old) getJSON('data/packs/index.json').catch(() => cache['data/packs/index.json'] = old); } return getJSON('data/packs/index.json').catch(() => ({})); };

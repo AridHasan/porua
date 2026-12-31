@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>Porua film recorder</title><link rel="stylesheet" href="../css/app.css"><canvas id="c"></canvas>
+<script type="module">
+// Records a lesson film. Opened only by tools/make-videos.mjs, never by a student. The page draws and speaks, the robot stores what it sends.
+import { Film, length } from '../js/film.js'; import { voiced, shape, WHO } from '../js/voice.js'; import { readyScenes } from '../js/scenes.js'; import { site } from '../js/core.js';
+const FPS = 15, RATE = 44100, cv = document.getElementById('c'); let film;
+const send = (path, body) => fetch(path, { method: 'POST', body }).then(r => { if (!r.ok) throw new Error(path + ' ' + r.status); });
+window.openFilm = async (file, opt) => { const p = await readyScenes(await fetch(file).then(r => r.json())); site.say = opt.say || {}; film?.free(); film = new Film(cv, p, { ratio: 1, ...opt }); await film.ready(); return film.beats.map((b, i) => [i, b.k, b.say, length(b)]); };
+window.still = async (i, t = 3) => { await film.load(i); film.dt = 1; film.draw(i, t, 4); };
+/** Speaks first, because the voice decides how long every picture stays. */
+window.record = async (who = 0, given = false) => {
+  const B = film.beats, SR = given ? 24000 : 22050, voice = given ? await Promise.all(B.map((b, i) => b.say ? fetch('/said/' + i).then(r => r.ok ? r.arrayBuffer() : null).then(a => a && new Float32Array(a)) : null)) : await voiced(B.map(b => b.say), who, n => window.said = n), T = B.map((b, i) => b.wait || (voice[i] ? voice[i].length / SR : b.say ? length(b) : 1) + ({ cover: .9, hook: 1.1, head: .5, ans: 1, end: 3.5 }[b.k] ?? .42)), all = T.reduce((a, x) => a + x, 0);
+  const off = new OfflineAudioContext(1, Math.ceil(all * RATE), RATE), into = given ? off.destination : shape(off, who); let at = 0; voice.forEach((a, i) => { if (a) { const b = off.createBuffer(1, a.length, SR); b.copyToChannel(a, 0); const s = off.createBufferSource(); s.buffer = b; s.connect(into); s.start(at + .12); } at += T[i]; });
+  const x = (await off.startRendering()).getChannelData(0), wav = new Int16Array(x.length); for (let i = 0; i < x.length; i++) wav[i] = Math.max(-1, Math.min(1, x[i])) * 32767; await send('/sound', wav);
+  let bad, sent = Promise.resolve(), kind = null; for (const c of ['avc1.4d0028', 'avc1.42001f', 'vp09.00.31.08']) { const s = await VideoEncoder.isConfigSupported({ codec: c, width: cv.width, height: cv.height, bitrate: 1.6e6, framerate: FPS, ...(c[0] === 'a' ? { avc: { format: 'annexb' } } : {}) }).catch(() => null); if (s?.supported) { kind = s.config; break; } } if (!kind) throw new Error('this browser cannot encode video');
+  // H.264 is sent as it is. VP9 needs the small IVF wrapping around it, so ffmpeg knows where a picture ends.
+  const ivf = kind.codec[0] === 'v'; let parts = [], n = 0; if (ivf) { const h = new DataView(new ArrayBuffer(32)); 'DKIF'.split('').forEach((c, i) => h.setUint8(i, c.charCodeAt())); h.setUint16(6, 32, true); 'VP90'.split('').forEach((c, i) => h.setUint8(8 + i, c.charCodeAt())); h.setUint16(12, cv.width, true); h.setUint16(14, cv.height, true); h.setUint32(16, FPS, true); h.setUint32(20, 1, true); parts.push(h.buffer); }
+  const flush = () => { const b = new Blob(parts); parts = []; sent = sent.then(() => send('/picture?' + (ivf ? 'ivf' : 'h264'), b)); };
+  const enc = new VideoEncoder({ output: c => { const b = new Uint8Array(c.byteLength); c.copyTo(b); if (ivf) { const h = new DataView(new ArrayBuffer(12)); h.setUint32(0, b.length, true); h.setUint32(4, n, true); parts.push(h.buffer); } parts.push(b); if (++n % 300 === 0) flush(); }, error: e => bad = e }); enc.configure(kind);
+  const total = Math.floor(all * FPS); let i = 0, from = 0, last = ''; film.dt = 1 / FPS;
+  for (let f = 0; f < total; f++) { const t = f / FPS; while (i < B.length - 1 && t >= from + T[i]) from += T[i++]; const b = B[i]; await film.load(i); if (bad) throw bad;
+    // 3D moves all the time. Everything else stands still soon after it appeared, and a picture that did not change is not drawn again.
+    const u = t - from, moving = b.m !== undefined && !b.show || b.k === 'wait' || u < 3.2 || b.k === 'say', key = `${i}:${moving ? f : 's' + Math.floor(u * 3)}`; if (key !== last) { film.draw(i, u, T[i]); last = key; }
+    const v = new VideoFrame(cv, { timestamp: Math.round(f * 1e6 / FPS), duration: Math.round(1e6 / FPS) }); enc.encode(v, { keyFrame: f % (FPS * 5) === 0 }); v.close(); window.drawn = f / total; while (enc.encodeQueueSize > 20) await new Promise(k => setTimeout(k, 4)); if (f % 60 === 0) await new Promise(k => setTimeout(k)); }
+  await enc.flush(); if (bad) throw bad; flush(); await sent; enc.close(); return { seconds: all, fps: FPS, rate: RATE, codec: kind.codec, silent: voice.filter((a, i) => !a && B[i].say).length, chapters: B.map((b, i) => [b.k, b.h, T.slice(0, i).reduce((a, x) => a + x, 0)]).filter(x => x[0] === 'head').map(x => [Math.round(x[2]), x[1]]) };
+};
+window.ready = 1;
+</script>
