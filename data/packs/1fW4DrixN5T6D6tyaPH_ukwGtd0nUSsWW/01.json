@@ -1,0 +1,799 @@
+{
+ "book": "1fW4DrixN5T6D6tyaPH_ukwGtd0nUSsWW",
+ "no": 1,
+ "title": "Going to a New Madrasah",
+ "lang": "en",
+ "from": 7,
+ "to": 9,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-01",
+ "at": "2026-12-31T21:37:41.606Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "When you join a new school or madrasah, how do you feel inside, and how can you share your feelings and exam results in English?",
+ "goal": "You can write about yourself, describe a first day at madrasah, match synonyms, and make telephone conversations about good news like exam results.",
+ "summary": [
+  {
+   "h": "You can introduce yourself by sharing simple facts about your life.",
+   "t": "Think about your own name, age, and hobbies. Write these down in short, clear sentences. This is called a self-introduction. It helps new friends know who you are.",
+   "ex": "Write: My name is Sumaiya. I am eleven years old and I like reading books.",
+   "slip": "Many students mix up age and height numbers. Remember your age counts years lived while height describes how tall you are.",
+   "key": "Share clear facts about yourself when introducing who you are.",
+   "show": {
+    "k": "parts",
+    "title": "My name is Tamim",
+    "a": [
+     "My name is",
+     "I am",
+     "I like to"
+    ],
+    "b": [
+     "Name detail",
+     "Age detail",
+     "Interest detail"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Tamim's first day at madrasah was an interesting experience",
+   "t": "Imagine riding in a rickshaw with your father to a new place. Tamim went to Jagatipur Madrasah, reached in fifteen minutes, entered the gate, found his classroom, and met friendly students and a warm teacher. This narrative describes a new school experience.",
+   "ex": "On my first day at Dhaka primary school, my mother held my hand until we reached the classroom door.",
+   "slip": "Some think Tamim went to school alone. In truth, he went with his father in a rickshaw.",
+   "key": "A new school journey starts with excitement and friendly faces.",
+   "show": {
+    "k": "flow",
+    "title": "Tamim's first day journey",
+    "a": [
+     "Rickshaw ride",
+     "Madrasah gate",
+     "Classroom seat",
+     "Teacher arrives"
+    ],
+    "b": [
+     "Went with father",
+     "Father said goodbye",
+     "Found a seat inside",
+     "Greeted everyone warmly"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "You can share facts about yourself to introduce who you are",
+   "t": "Think about your own life like a story you tell others. You can share your name, age, height, and the color of your hair. Tell people what you enjoy doing and what you are good at. Also, mention what you truly dislike to show your own personality.",
+   "ex": "I am Rahim, I am twelve, I have black hair, and I love playing cricket in the field.",
+   "slip": "Some think you must talk about everything, but just choosing a few facts is enough.",
+   "key": "Share simple facts to help others know you better.",
+   "show": {
+    "k": "parts",
+    "title": "My Personal Profile",
+    "a": [
+     "Name and Age",
+     "Appearance",
+     "Hobbies",
+     "Likes",
+     "Dislikes"
+    ],
+    "b": [
+     "Who I am",
+     "Hair and height",
+     "Things I do",
+     "Things I enjoy",
+     "Things I avoid"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Tamim entered his classroom after the lesson had already begun",
+   "t": "Imagine arriving late and seeing the room is already full of students. Tamim walked into the madrasah and found everyone was already in their class. He quietly walked inside and chose an empty seat to sit down.",
+   "ex": "Like Tamim, you might feel nervous when you walk into a room full of people.",
+   "slip": "Students think arriving late means you are a bad student, but it is just a moment in time.",
+   "key": "Be brave and find your place even if you are late.",
+   "show": {
+    "k": "flow",
+    "title": "Tamim's Arrival",
+    "a": [
+     "Walking in",
+     "Seeing the room",
+     "Finding a seat"
+    ],
+    "b": [
+     "Tamim enters the madrasah",
+     "Everyone is already in class",
+     "He sits at a desk"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Understanding why we share our feelings",
+   "t": "Think about your first day at a new school. You might feel nervous or excited because everything is new. Tamim felt this way too when he started at his madrasah. We share these feelings to help others understand our experiences.",
+   "ex": "Write three sentences about how you felt on your first day at your current school.",
+   "slip": "Some think feelings are private. It is good to share them to connect with friends.",
+   "key": "Sharing feelings helps us connect with others.",
+   "p": 7
+  },
+  {
+   "h": "Matching words with similar meanings builds your vocabulary",
+   "t": "Look at words like interesting, frightened, happy, excited, and warmly. Each word has a similar meaning or synonym in another column, such as thrilling, afraid, glad, amused, and lovingly. Finding these pairs is called matching synonyms.",
+   "ex": "The word sad matches with unhappy.",
+   "slip": "Students sometimes match opposite words instead of synonyms. Check that both words mean nearly the same thing.",
+   "key": "Synonyms are different words that share a similar meaning.",
+   "show": {
+    "k": "compare",
+    "title": "Column A | Column B",
+    "a": [
+     "interesting",
+     "frightened",
+     "happy",
+     "excited",
+     "warmly"
+    ],
+    "b": [
+     "interesting",
+     "frightened",
+     "happy",
+     "excited",
+     "warmly"
+    ],
+    "c": [
+     "thrilling",
+     "afraid",
+     "glad",
+     "amused",
+     "lovingly"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Punctuation marks give poems emotion and clear pauses",
+   "t": "Read the poem Let's Play by Kate Greenaway where school is over and play has begun. Notice the marks used at the end of lines and sentences. These are punctuation marks like exclamation marks for excitement, question marks for asking, and full stops for stopping.",
+   "ex": "When you ask a question in a poem, always put a question mark at the end.",
+   "slip": "Some think any punctuation mark can go anywhere. In fact, exclamation marks show strong emotion while question marks ask things.",
+   "key": "Use exclamation marks, question marks, and full stops correctly to show feeling and meaning.",
+   "show": {
+    "k": "parts",
+    "title": "Oh what fun!",
+    "a": [
+     "Oh what fun!",
+     "Who'll run fastest?",
+     "Let us try."
+    ],
+    "b": [
+     "Exclamation mark for strong feeling",
+     "Question mark for asking a question",
+     "Full stop for ending a sentence"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Your feelings on the first day are part of your story",
+   "t": "Think about your first day at a new school or madrasah. You might have felt happy, frightened, thrilled, or even very shy. Writing down why you felt this way helps you understand your own experiences better.",
+   "ex": "Write a short paragraph about your first day at school in your village.",
+   "slip": "Do not think you must only write happy things; it is okay to feel shy or scared.",
+   "key": "Your feelings are important parts of your personal story.",
+   "p": 8
+  },
+  {
+   "h": "Telephone conversations let us share good news with family",
+   "t": "Listen to Lily talking to her father over the telephone from Dhaka to Tangail. She says she got an A in her English test, and her father congratulates her. Sharing exam results over a call is a routine telephone conversation.",
+   "ex": "Ring the phone and tell your mother you won the running race at school.",
+   "slip": "Some forget to greet at the start of a phone call. Always greet politely before sharing news.",
+   "key": "Telephone conversations connect family members to share important news and success.",
+   "show": {
+    "k": "flow",
+    "title": "Lily's phone call",
+    "a": [
+     "Greeting",
+     "Good news",
+     "Congratulations",
+     "Farewell"
+    ],
+    "b": [
+     "Assalamu alaikum Baba",
+     "Got an A in English",
+     "Well done daughter",
+     "Bye take care"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Congratulations and praise help us feel proud of our hard work",
+   "t": "When you do something well, hearing 'well done' makes you feel very happy. Lily lives in Dhaka while her parents stay in Tangail. When she succeeds, her father tells her he is proud of her.",
+   "ex": "If you get a high mark on your math test, your teacher might say well done.",
+   "slip": "Some think praise is only for big prizes, but small daily successes deserve it too.",
+   "key": "Praise encourages us to keep doing our best work.",
+   "show": {
+    "k": "tree",
+    "title": "Success and Praise",
+    "a": [
+     "The Achievement",
+     "The Praise",
+     "The Feeling"
+    ],
+    "b": [
+     "Lily does well in madrasah",
+     "Father says well done",
+     "Lily feels proud"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Learning to communicate involves asking and answering questions",
+   "t": "To talk to others, you must learn to ask questions and give clear answers. You can practice this by having short dialogues about things you know well. For example, talk about a singer like Rahul who sings folk songs.",
+   "ex": "Ask your friend what their favorite song is and listen to their answer.",
+   "slip": "Do not just wait for your turn to speak; you must listen to the other person.",
+   "key": "Good conversation is about listening and sharing together.",
+   "show": {
+    "k": "flow",
+    "title": "The Conversation Cycle",
+    "a": [
+     "Ask a question",
+     "Listen carefully",
+     "Give an answer",
+     "Keep talking"
+    ],
+    "b": [
+     "Start the talk",
+     "Understand the topic",
+     "Share your thoughts",
+     "Continue the chat"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Learning about Lily and Rahul",
+   "t": "Lily studies in Dhaka but her parents live in Tangail. This shows she lives away from home for her education. Rahul is a popular singer who loves folk songs. His new music album is now available for everyone to hear.",
+   "ex": "If you met Lily, what would you ask her about living in Dhaka?",
+   "slip": "People think folk songs are old. They are actually very popular today.",
+   "key": "Everyone has a unique story and talent.",
+   "show": {
+    "k": "parts",
+    "title": "Facts about two people",
+    "a": [
+     "Lily",
+     "Lily's home",
+     "Rahul",
+     "Rahul's talent"
+    ],
+    "b": [
+     "A student in Dhaka",
+     "Small town in Tangail",
+     "A popular singer",
+     "Sings folk songs"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Goals for our English lessons",
+   "t": "In this lesson, we learn to talk and listen. We will ask questions to learn facts. We will read instructions to do tasks. We will also talk with others about things we know well.",
+   "ex": "Ask your friend one question about their favorite food to practice.",
+   "slip": "Some think learning English is just reading. It is mostly about talking to people.",
+   "key": "We learn English to communicate with others.",
+   "show": {
+    "k": "tree",
+    "title": "What we will learn",
+    "a": [
+     "Asking questions",
+     "Reading",
+     "Talking"
+    ],
+    "b": [
+     "Finding out new facts",
+     "Understanding written instructions",
+     "Short daily conversations"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Lesson two is titled Congratulations Well Done",
+   "t": "Look at the top of your fresh page in the book. You see the title of the second lesson printed clearly there. It tells us we will learn to praise friends. This heading is called Congratulations Well Done.",
+   "ex": "When you open page three in your English book, you will find this exact lesson title waiting for you.",
+   "key": "Lesson two is named Congratulations Well Done.",
+   "p": 9
+  }
+ ],
+ "words": [
+  {
+   "w": "Madrasah",
+   "m": "An educational institution or school."
+  },
+  {
+   "w": "Rickshaw",
+   "m": "A small wheeled vehicle pulled or ridden for transport."
+  },
+  {
+   "w": "Synonym",
+   "m": "A word with the same or similar meaning as another word."
+  },
+  {
+   "w": "Punctuation",
+   "m": "Marks used in writing to separate sentences and their elements."
+  },
+  {
+   "w": "Telephone",
+   "m": "A system for talking to someone over a long distance."
+  },
+  {
+   "w": "Congratulate",
+   "m": "To express praise for an achievement or good news."
+  }
+ ],
+ "cards": [
+  {
+   "q": "How did Tamim go to the madrasah?",
+   "a": "With his father in a rickshaw."
+  },
+  {
+   "q": "How long did it take Tamim to reach madrasah?",
+   "a": "Fifteen minutes."
+  },
+  {
+   "q": "What is the synonym of interesting?",
+   "a": "Thrilling."
+  },
+  {
+   "q": "What is the synonym of frightened?",
+   "a": "Afraid."
+  },
+  {
+   "q": "Who wrote the poem Let's Play?",
+   "a": "Kate Greenaway."
+  },
+  {
+   "q": "Where does Lily go to madrasah?",
+   "a": "In Dhaka."
+  },
+  {
+   "q": "Where do Lily's parents live?",
+   "a": "In a small town in Tangail district."
+  },
+  {
+   "q": "What grade did Lily get in her English test?",
+   "a": "An A."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did Tamim travel to Jagatipur Madrasah?",
+   "o": [
+    "By bus",
+    "In a rickshaw with his father",
+    "Walking alone",
+    "On a bicycle"
+   ],
+   "a": 1,
+   "why": "Tamim went to madrasah with his father in a rickshaw.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "How long did Tamim's journey take to reach the madrasah?",
+   "o": [
+    "Five minutes",
+    "Fifteen minutes",
+    "Half an hour",
+    "One hour"
+   ],
+   "a": 1,
+   "why": "The text states they reached madrasah after fifteen minutes.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What did Tamim find when he entered his new classroom?",
+   "o": [
+    "The room was locked",
+    "Everyone had gone home",
+    "Students were very friendly",
+    "No teacher ever came"
+   ],
+   "a": 2,
+   "why": "Tamim found the students very friendly in his new class.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which word is a synonym for frightened as matched in the lesson?",
+   "o": [
+    "Glad",
+    "Afraid",
+    "Thrilled",
+    "Amused"
+   ],
+   "a": 1,
+   "why": "Frightened matches with afraid in Column B.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What does the word excited match with in the vocabulary exercise?",
+   "o": [
+    "Amused",
+    "Lovingly",
+    "Afraid",
+    "Glad"
+   ],
+   "a": 0,
+   "why": "Excited matches with amused in the matching table.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Who is the author of the poem Let's Play?",
+   "o": [
+    "Tamim",
+    "Kate Greenaway",
+    "Lily",
+    "Rahul"
+   ],
+   "a": 1,
+   "why": "Kate Greenaway is named below the poem title.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which punctuation mark is used to ask a question in the poem?",
+   "o": [
+    "Full stop",
+    "Exclamation mark",
+    "Question mark",
+    "Comma"
+   ],
+   "a": 2,
+   "why": "A question mark (?) is used for asking questions like Who'll run fastest?",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Where does Lily go to madrasah?",
+   "o": [
+    "Tangail",
+    "Dhaka",
+    "Sylhet",
+    "Jagatipur"
+   ],
+   "a": 1,
+   "why": "Lily goes to a madrasah in Dhaka while her parents live in Tangail.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "Where do Lily's parents live?",
+   "o": [
+    "In Dhaka city",
+    "In a small town in Tangail district",
+    "In Chittagong",
+    "In Rajshahi"
+   ],
+   "a": 1,
+   "why": "Her parents live in a small town in Tangail district.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What good news did Lily share with her father over the phone?",
+   "o": [
+    "She won a football match",
+    "She got an A in her English test",
+    "She became a singer",
+    "She bought a new rickshaw"
+   ],
+   "a": 1,
+   "why": "Lily told her father she got an A in her English test.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What is Rahul known as in lesson two?",
+   "o": [
+    "A good singer of folk songs",
+    "A fast runner",
+    "An English teacher",
+    "A rickshaw puller"
+   ],
+   "a": 0,
+   "why": "Rahul is introduced as a good singer who loves to sing folk songs.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "How did Tamim's father greet him when leaving at the gate?",
+   "o": [
+    "He said good bye",
+    "He gave him a book",
+    "He stayed in class",
+    "He sang a song"
+   ],
+   "a": 0,
+   "why": "His father said good bye and left him at the madrasah gate.",
+   "p": 7,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What punctuation mark is used at the end of Oh what fun in the poem?",
+   "o": [
+    "Question mark",
+    "Full stop",
+    "Exclamation mark",
+    "Comma"
+   ],
+   "a": 2,
+   "why": "Oh what fun! ends with an exclamation mark to show excitement.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Why did Lily call her father on the telephone?",
+   "o": [
+    "To ask for money",
+    "To share her exam result",
+    "To ask for a rickshaw ride",
+    "To invite him to Dhaka"
+   ],
+   "a": 1,
+   "why": "Lily called her father to tell him she got an A in English.",
+   "p": 9,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What did Tamim notice about everyone when he entered the madrasah?",
+   "o": [
+    "Everyone had gone to class",
+    "Everyone was playing outside",
+    "Everyone was crying",
+    "Everyone was sleeping"
+   ],
+   "a": 0,
+   "why": "Tamim found that everyone had gone to class when he went in.",
+   "p": 7,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Which of these pairs from Column A and B is correct?",
+   "o": [
+    "interesting - afraid",
+    "happy - glad",
+    "warmly - thrilling",
+    "frightened - amused"
+   ],
+   "a": 1,
+   "why": "Happy matches with glad in the vocabulary matching table.",
+   "p": 8,
+   "lv": 2,
+   "s": 5
+  }
+ ],
+ "fill": [
+  {
+   "t": "Tamim went to madrasah with his father in a ___.",
+   "o": [
+    "rickshaw",
+    "car",
+    "bus"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "The word interesting has a similar meaning to ___.",
+   "o": [
+    "thrilling",
+    "boring",
+    "sad"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "An exclamation mark (!) shows strong ___.",
+   "o": [
+    "feeling",
+    "question",
+    "stop"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Lily got an A in her ___ test.",
+   "o": [
+    "English",
+    "Math",
+    "Science"
+   ],
+   "a": 0,
+   "s": 8
+  }
+ ],
+ "match": [
+  [
+   "interesting",
+   "thrilling"
+  ],
+  [
+   "frightened",
+   "afraid"
+  ],
+  [
+   "happy",
+   "glad"
+  ],
+  [
+   "excited",
+   "amused"
+  ],
+  [
+   "warmly",
+   "lovingly"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Feelings",
+   "People"
+  ],
+  "items": [
+   [
+    "Happy",
+    0
+   ],
+   [
+    "Frightened",
+    0
+   ],
+   [
+    "Excited",
+    0
+   ],
+   [
+    "Tamim",
+    1
+   ],
+   [
+    "Lily",
+    1
+   ],
+   [
+    "Rahul",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Tamim's First Day Steps",
+  "items": [
+   "Riding in a rickshaw with father",
+   "Reaching Jagatipur Madrasah in fifteen minutes",
+   "Father saying goodbye at the gate",
+   "Entering the classroom and finding a seat",
+   "Meeting the friendly teacher and students"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Read about Tamim's first day at madrasah and answer questions about school journeys.",
+   "parts": [
+    {
+     "q": "Who went with Tamim to the madrasah?",
+     "m": 1,
+     "a": "Tamim's father went with him."
+    },
+    {
+     "q": "How long did the journey take?",
+     "m": 2,
+     "a": "The journey took fifteen minutes in a rickshaw."
+    },
+    {
+     "q": "Where did Tamim's father leave him?",
+     "m": 3,
+     "a": "His father left him at the madrasah gate after saying goodbye."
+    },
+    {
+     "q": "Describe how Tamim felt about the students in his new class.",
+     "m": 4,
+     "a": "Tamim found the students very friendly and the experience interesting."
+    }
+   ]
+  },
+  {
+   "stem": "Consider Lily's telephone conversation with her father about her exam results.",
+   "parts": [
+    {
+     "q": "Where does Lily live and study?",
+     "m": 1,
+     "a": "Lily studies in a madrasah in Dhaka."
+    },
+    {
+     "q": "Where do Lily's parents live?",
+     "m": 2,
+     "a": "Her parents live in a small town in Tangail district."
+    },
+    {
+     "q": "What good news did Lily share on the phone?",
+     "m": 3,
+     "a": "Lily shared that she got an A in her English test."
+    },
+    {
+     "q": "How did her father respond to her success?",
+     "m": 4,
+     "a": "Her father said well done, daughter, and expressed that he was proud of her."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How did you feel on your very first day at your school or madrasah?",
+  "What good news would you like to share with your parents over the telephone?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 0,
+   "say": "Imagine you are meeting a new friend at your home and need to tell them about yourself."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "A new student sits next to you in class. What do you say to introduce yourself?",
+   "options": [
+    {
+     "t": "My name is Rahim, I am twelve, and I like football.",
+     "ok": true,
+     "say": "That is a great way to start a new friendship."
+    },
+    {
+     "t": "I am tall and I have a blue bag.",
+     "ok": false,
+     "say": "That tells them about your things, but not really about you."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.7,
+   "y": 0.6,
+   "k": "q",
+   "i": 3
+  }
+ ]
+}

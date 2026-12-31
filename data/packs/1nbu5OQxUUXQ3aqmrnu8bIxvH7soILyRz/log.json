@@ -1,0 +1,191 @@
+{
+ "1": {
+  "at": "2026-12-31T21:45:53.704Z",
+  "title": "Introducing Information and Communication Technology",
+  "from": 6,
+  "to": 24,
+  "pages": 19,
+  "read": 19,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 14,
+    "steps": 24,
+    "q": 10,
+    "asked": 10,
+    "d3": 1
+   },
+   {
+    "from": 15,
+    "to": 24,
+    "steps": 20,
+    "q": 10,
+    "asked": 10,
+    "d3": 0
+   }
+  ],
+  "steps": 44,
+  "q": 20,
+  "d3": 1,
+  "pagesAdded": [
+   23,
+   24
+  ],
+  "facts": 57,
+  "added": 29,
+  "found": [
+   {
+    "p": 6,
+    "t": "Information and Communication Technology (ICT) includes tools like computers, mobile phones, routers, radios, and telephones. These tools help us describe, use, and understand information."
+   },
+   {
+    "p": 6,
+    "t": "We can use ICT to design posters and share information in our school."
+   },
+   {
+    "p": 7,
+    "t": "ICT is a special concept involving technology we use daily."
+   },
+   {
+    "p": 7,
+    "t": "Incident 3: Shraboni used a mobile phone to get her exam results via SMS."
+   },
+   {
+    "p": 8,
+    "t": "Incident 4: Rashed used the internet on a computer to research for an essay competition."
+   },
+   {
+    "p": 8,
+    "t": "Incident 5: Riya and Antu watched a cricket match on a big TV screen at Dhaka University."
+   },
+   {
+    "p": 8,
+    "t": "All these incidents show that ICT connects people and helps them share information."
+   },
+   {
+    "p": 8,
+    "t": "Information can be accessed from websites or transmitted via TV, radio, mobile phones, and the internet."
+   },
+   {
+    "p": 9,
+    "t": "Information Technology is the technology used for sending, receiving, and storing information."
+   },
+   {
+    "p": 10,
+    "t": "Technology makes life comfortable, but some technologies can damage the environment or be unnecessary."
+   },
+   {
+    "p": 10,
+    "t": "Early computers were huge and required entire buildings, but today they are small and powerful."
+   },
+   {
+    "p": 11,
+    "t": "Computers are now in every home."
+   },
+   {
+    "p": 11,
+    "t": "New equipment like optical fibres and satellites help transfer information across the world."
+   },
+   {
+    "p": 11,
+    "t": "An 'Information Super Highway' makes sharing information easy for everyone."
+   },
+   {
+    "p": 11,
+    "t": "ICT involves transferring, preserving, and analyzing information to use in daily life."
+   },
+   {
+    "p": 12,
+    "t": "Knowledge is gained by analyzing information."
+   },
+   {
+    "p": 12,
+    "t": "The Knowledge Pyramid shows Data at the base, followed by Information, Knowledge, and Wisdom at the top."
+   },
+   {
+    "p": 13,
+    "t": "Data becomes information when we add an event or background. For example, a list of names and 'Yes/No' answers about brushing teeth is data that becomes information when we know what the question was."
+   },
+   {
+    "p": 13,
+    "t": "Useful information must be clear, concise, relevant, and necessary."
+   },
+   {
+    "p": 15,
+    "t": "Information and communication technology relies on human creativity to process and transfer information using computers."
+   },
+   {
+    "p": 15,
+    "t": "Personal and social communication has changed greatly because people use mobile phones for SMS, email, chatting, and social media."
+   },
+   {
+    "p": 15,
+    "t": "Spending too much time on communication can make some people unsocial."
+   },
+   {
+    "p": 16,
+    "t": "New learning terms introduced are Laptop, Notebook, Smartphone, Email, and Chatting."
+   },
+   {
+    "p": 17,
+    "t": "In education, information and communication technology makes learning interesting so students do not have to only memorize without understanding."
+   },
+   {
+    "p": 19,
+    "t": "New learning terms introduced are E-book, Telemedicine, Genome, and Research."
+   },
+   {
+    "p": 21,
+    "t": "In daily life, e-commerce allows shopping on the internet, e-governance speeds up official work, police use ICT to arrest offenders, and mills, factories, and transport rely on ICT."
+   },
+   {
+    "p": 22,
+    "t": "The significance of information and communication technology is that it can completely change any sector where it is used, making tasks finish in the twinkling of an eye to save time for joyful work."
+   },
+   {
+    "p": 23,
+    "t": "New learning terms introduced are GPS, Microwave, and Washing Machine."
+   },
+   {
+    "p": 24,
+    "t": "Sample questions cover inventions, global village connections, ATM card uses, passage comprehension about a commercial bank scholarship for Farjana, and short answer questions explaining global villag"
+   }
+  ],
+  "left": [],
+  "readIn": 37,
+  "writtenIn": 201,
+  "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    2,
+    29,
+    34
+   ],
+   "3d": [
+    2,
+    9,
+    180
+   ],
+   "check": [
+    7,
+    1,
+    0
+   ],
+   "add": [
+    7,
+    35,
+    105
+   ]
+  },
+  "score": 94,
+  "before": 76,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 36,
+  "ex": 44,
+  "v": 2
+ }
+}

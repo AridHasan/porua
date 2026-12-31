@@ -1,0 +1,86 @@
+{
+ "1": {
+  "at": "2026-12-31T21:42:31.855Z",
+  "title": "Going to a New School",
+  "from": 6,
+  "to": 8,
+  "pages": 3,
+  "read": 3,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 8,
+    "steps": 9,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 9,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 11,
+  "added": 3,
+  "found": [
+   {
+    "p": 6,
+    "t": "Tarun Chowdhury is an 11-year-old boy who moved to a new city. He has brown eyes, brown hair, and is 4 feet, 3 inches tall."
+   },
+   {
+    "p": 6,
+    "t": "His hobbies are collecting stamps and reading. He enjoys playing football, drawing, reading comic books, and eating peanuts. He does not like any kind of soft drinks."
+   },
+   {
+    "p": 7,
+    "t": "Students can practice writing their own personal information using the same categories as Tarun."
+   }
+  ],
+  "left": [],
+  "readIn": 73,
+  "writtenIn": 274,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+  "clock": {
+   "read": [
+    1,
+    6,
+    67
+   ],
+   "write": [
+    2,
+    11,
+    181
+   ],
+   "3d": [
+    1,
+    4,
+    3
+   ],
+   "check": [
+    4,
+    1,
+    64
+   ],
+   "add": [
+    1,
+    2,
+    1
+   ],
+   "quiz": [
+    1,
+    6,
+    2
+   ]
+  },
+  "score": 100,
+  "before": 94,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 7,
+  "ex": 9,
+  "v": 2
+ }
+}

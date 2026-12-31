@@ -5092,8 +5092,11 @@
   ],
   "same": 0,
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1cBpBK0mYNA-sNqOxwOPtaARld5taGTZ9": {
   "class": 4,
@@ -6457,7 +6460,10 @@
     "to": 190
    }
   ],
-  "same": 0
+  "same": 0,
+  "tries": {
+   "1": 1
+  }
  },
  "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1": {
   "class": 5,
@@ -6645,7 +6651,19 @@
  },
  "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Habitat of Organisms",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 174,
   "toc": [
    {
@@ -6727,7 +6745,11 @@
     "to": 170
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG": {
   "class": 5,
@@ -7140,7 +7162,19 @@
  },
  "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "১ম অধ্যায় নাজেরা পঠন",
+    "from": 5,
+    "to": 59,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 91
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -7167,7 +7201,11 @@
     "from": 80,
     "to": 98
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp": {
   "class": 5,
@@ -7224,7 +7262,19 @@
  },
  "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and the Characteristics of Hindu Religion",
+    "from": 6,
+    "to": 20,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 87
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -7258,7 +7308,11 @@
     "to": 100
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe": {
   "class": 5,
@@ -7376,7 +7430,19 @@
  },
  "1qsASAatkPTl0sRfKMhUTBmI71n6HcLhU": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Great Life and Teachings of Gautama Buddha",
+    "from": 8,
+    "to": 36,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 92
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -7410,7 +7476,11 @@
     "to": 105
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg": {
   "class": 5,
@@ -7451,7 +7521,21 @@
  },
  "1JZQ7ZkTHdfG9WdRKtT06E3BQrLOKg42a": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বিশ্বাসমন্ত্র ও খ্রীষ্ট বিশ্বাসের জীবন",
+    "from": 8,
+    "to": 27,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -7484,11 +7568,29 @@
     "from": 88,
     "to": 150
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1NAv4_y4ymUfQDLurRBDrmPSXEixOWavX": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creed and the Life of a Faithful",
+    "from": 8,
+    "to": 35,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 87,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -7522,7 +7624,11 @@
     "to": 150
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9": {
   "class": 6,
@@ -7566,7 +7672,19 @@
  },
  "1NPpobeFqF6MvaDoFGU-R7QlgTE7BoRSX": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "হ্যান্ড টুল্স এর যত কথা",
+    "from": 6,
+    "to": 22,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 99
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -7605,11 +7723,27 @@
     "from": 86,
     "to": 101
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1tflfTwzd2s8maa45Vw7xjpShlQxQ3S0O": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সাত ভাই চম্পা",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -7624,11 +7758,27 @@
     "from": 11,
     "to": 18
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1fW4DrixN5T6D6tyaPH_ukwGtd0nUSsWW": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Going to a New Madrasah",
+    "from": 7,
+    "to": 9,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 95
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -7656,11 +7806,27 @@
     "to": 17
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Going to a New School",
+    "from": 6,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 115,
   "toc": [
    {
@@ -7687,11 +7853,27 @@
     "from": 14,
     "to": 16
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -7778,11 +7960,30 @@
     "from": 89,
     "to": 109
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1m6PqA8vqD-mUVVqzqlKdaDSQHsA0bfYb": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "miss": 1,
+    "again": 0,
+    "of": "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe"
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -7847,7 +8048,11 @@
    }
   ],
   "same": "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1BgtvHGIKb9IstXkn_OziI0ECQ76s4W-b": {
   "class": 6,
@@ -7908,7 +8113,21 @@
  },
  "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -7971,7 +8190,11 @@
     "from": 101,
     "to": 122
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm": {
   "class": 6,
@@ -8027,5 +8250,684 @@
     "to": 161
    }
   ]
+ },
+ "1kwlR7XZyuhKBv1vuYREIYkTPPFETtM_e": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97
+   }
+  ],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "জীবজগৎ",
+    "from": 16,
+    "to": 21
+   }
+  ],
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
+ },
+ "10DVauOWIN6gPmKKjd-rxRPVLLyolBcJD": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 11,
+    "to": 20,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98
+   }
+  ],
+  "pages": 139,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "জীবজগৎ",
+    "from": 21,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন",
+    "from": 26,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য",
+    "from": 33,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "সালোকসংশ্লেষণ",
+    "from": 43,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "সংবেদী অঙ্গ",
+    "from": 47,
+    "to": 54
+   },
+   {
+    "no": 7,
+    "title": "পদার্থের বৈশিষ্ট্য এবং বাহ্যিক প্রভাব",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "মিশ্রণ",
+    "from": 65,
+    "to": 77
+   },
+   {
+    "no": 9,
+    "title": "আলোর ঘটনা",
+    "from": 78,
+    "to": 86
+   },
+   {
+    "no": 10,
+    "title": "গতি",
+    "from": 87,
+    "to": 97
+   },
+   {
+    "no": 11,
+    "title": "বল এবং সরল যন্ত্র",
+    "from": 98,
+    "to": 107
+   },
+   {
+    "no": 12,
+    "title": "পৃথিবীর উৎপত্তি ও গঠন",
+    "from": 108,
+    "to": 117
+   },
+   {
+    "no": 13,
+    "title": "খাদ্য ও পুষ্টি",
+    "from": 118,
+    "to": 128
+   },
+   {
+    "no": 14,
+    "title": "পরিবেশের ভারসাম্য এবং আমাদের জীবন",
+    "from": 129,
+    "to": 139
+   }
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
+ },
+ "1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3": {
+  "class": 6,
+  "chapters": [],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Natural Numbers and Fractions",
+    "from": 6,
+    "to": 49
+   },
+   {
+    "no": 2,
+    "title": "Ratios and Percentages",
+    "from": 50,
+    "to": 73
+   },
+   {
+    "no": 3,
+    "title": "Integers",
+    "from": 74,
+    "to": 92
+   },
+   {
+    "no": 4,
+    "title": "Algebraic Expressions",
+    "from": 93,
+    "to": 114
+   },
+   {
+    "no": 5,
+    "title": "Simple Equations",
+    "from": 115,
+    "to": 127
+   },
+   {
+    "no": 6,
+    "title": "Basic Concepts of Geometry",
+    "from": 128,
+    "to": 147
+   },
+   {
+    "no": 7,
+    "title": "Practical Geometry",
+    "from": 148,
+    "to": 162
+   },
+   {
+    "no": 8,
+    "title": "Information and Data",
+    "from": 163,
+    "to": 182
+   }
+  ]
+ },
+ "1xhYuwb3edu8bLBxsfCn1foloMUArOYva": {
+  "class": 6,
+  "chapters": [],
+  "pages": 68,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সমাজ বিবর্তনের ইতিহাস",
+    "from": 11,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের ইতিহাস",
+    "from": 20,
+    "to": 21
+   }
+  ],
+  "same": 0
+ },
+ "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 11,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97
+   }
+  ],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 11,
+    "to": 21
+   }
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
+ },
+ "1nbu5OQxUUXQ3aqmrnu8bIxvH7soILyRz": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introducing Information and Communication Technology",
+    "from": 6,
+    "to": 24,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 94
+   }
+  ],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introducing Information and Communication Technology",
+    "from": 6,
+    "to": 24
+   },
+   {
+    "no": 2,
+    "title": "Instruments Related to Information and Communication Technology",
+    "from": 25,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "Safe Use of Information and Communication Technology",
+    "from": 48,
+    "to": 58
+   },
+   {
+    "no": 4,
+    "title": "Word Processing",
+    "from": 59,
+    "to": 68
+   },
+   {
+    "no": 5,
+    "title": "Introducing Internet",
+    "from": 69,
+    "to": 82
+   }
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
+ },
+ "1e41toBjC48CRIeuN3CJ2B0e4lQzmzthM": {
+  "class": 6,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি সংশ্লিষ্ট যন্ত্রপাতি",
+    "from": 22,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+    "from": 42,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "ওয়ার্ড প্রসেসিং",
+    "from": 52,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "ইন্টারনেট পরিচিতি",
+    "from": 62,
+    "to": 74
+   }
+  ],
+  "same": 0
+ },
+ "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI": {
+  "class": 6,
+  "chapters": [],
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সমাজ বিবর্তনের ইতিহাস",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের ইতিহাস",
+    "from": 15,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের সংস্কৃতি ও সমাজ",
+    "from": 24,
+    "to": 28
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের অর্থনীতি",
+    "from": 29,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক",
+    "from": 39,
+    "to": 47
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের পরিবেশ",
+    "from": 48,
+    "to": 53
+   },
+   {
+    "no": 7,
+    "title": "শিশুর বেড়ে ওঠা ও প্রতিবন্ধকতা: সামাজিকীকরণ",
+    "from": 54,
+    "to": 60
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশ ও আঞ্চলিক সহযোগিতা",
+    "from": 61,
+    "to": 69
+   }
+  ]
+ },
+ "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "History of social Evolution",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "History of social Evolution",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "History of Bangladesh",
+    "from": 15,
+    "to": 16
+   }
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
+ },
+ "1lHtDGleEErb82E6A1dy2W4tO9iduVfXz": {
+  "class": 6,
+  "chapters": [],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কর্মই আনন্দ",
+    "from": 6,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "আমাদের প্রয়োজনীয় কাজ",
+    "from": 31,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "শিক্ষায় সাফল্য",
+    "from": 46,
+    "to": 65
+   }
+  ],
+  "same": "1A8dGvGV4jvuNN932k_ITsFkFk_MPQyXa",
+  "by": -1
+ },
+ "1PNOAPkCFrhcmUrPe-5btT7W1fVzJnghv": {
+  "class": 6,
+  "chapters": [],
+  "pages": 158,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Scientific Process and Measurement",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Living World",
+    "from": 18,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "Cellular Organization of Plants and Animals",
+    "from": 28,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Morphology of Plants",
+    "from": 37,
+    "to": 48
+   },
+   {
+    "no": 5,
+    "title": "Photosynthesis",
+    "from": 49,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "Sensory Organs",
+    "from": 54,
+    "to": 62
+   },
+   {
+    "no": 7,
+    "title": "Properties of Matter and External Effect",
+    "from": 63,
+    "to": 74
+   },
+   {
+    "no": 8,
+    "title": "Mixture",
+    "from": 75,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "Phenomenon of Light",
+    "from": 90,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Motion",
+    "from": 101,
+    "to": 113
+   },
+   {
+    "no": 11,
+    "title": "Force and Simple Machines",
+    "from": 114,
+    "to": 124
+   },
+   {
+    "no": 12,
+    "title": "Origin and Formation of the Earth",
+    "from": 125,
+    "to": 135
+   },
+   {
+    "no": 13,
+    "title": "Food and Nutrition",
+    "from": 136,
+    "to": 147
+   },
+   {
+    "no": 14,
+    "title": "Environmental Balance and Our Life",
+    "from": 148,
+    "to": 158
+   }
+  ]
+ },
+ "1hE5MPU8Zx2YvdAhBlUpksTekrky6-Gd3": {
+  "class": 6,
+  "chapters": [],
+  "pages": 113,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 11,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
+    "from": 19,
+    "to": 21
+   }
+  ],
+  "same": 0
+ },
+ "1A8dGvGV4jvuNN932k_ITsFkFk_MPQyXa": {
+  "class": 6,
+  "chapters": [],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কর্মই আনন্দ",
+    "from": 7,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "আমাদের প্রয়োজনীয় কাজ",
+    "from": 32,
+    "to": 46
+   },
+   {
+    "no": 3,
+    "title": "শিক্ষায় সাফল্য",
+    "from": 47,
+    "to": 66
+   }
+  ]
+ },
+ "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD": {
+  "class": 6,
+  "chapters": [],
+  "pages": 113,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 11,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
+    "from": 19,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "কৃষি উপকরণ",
+    "from": 33,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 51,
+    "to": 62
+   },
+   {
+    "no": 5,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 63,
+    "to": 93
+   },
+   {
+    "no": 6,
+    "title": "বনায়ন",
+    "from": 94,
+    "to": 113
+   }
+  ]
+ },
+ "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON": {
+  "class": 6,
+  "chapters": [],
+  "pages": 74
+ },
+ "1LpdPp-hzhOOgYTuvOqM7qe4I9vHLMm1E": {
+  "class": 6,
+  "chapters": [],
+  "pages": 77
+ },
+ "1K74HUUVPok1vpoUAFvtB9v70SsS4ULMn": {
+  "class": 6,
+  "chapters": [],
+  "pages": 138
+ },
+ "1msxAg8yif_rYYfCEHmmP1lXIHRHTLvK9": {
+  "class": 6,
+  "chapters": [],
+  "pages": 70
+ },
+ "1qOIvmKcAUEeK_hfqwMTLaJJJopbsjoHx": {
+  "class": 6,
+  "chapters": [],
+  "pages": 74
+ },
+ "1JkwvqcFXDAxHpQNOCdqK7N1c3B6P8-GB": {
+  "class": 6,
+  "chapters": [],
+  "pages": 118
+ },
+ "1qh_BUX2LMauZZJKFawbsMELTbE7CtPmm": {
+  "class": 6,
+  "chapters": [],
+  "pages": 110
+ },
+ "1LPo9Myph0-bOXDQOjmR7wdMGmFHTenu3": {
+  "class": 6,
+  "chapters": [],
+  "pages": 138
+ },
+ "133GxFnlHd-eIheS4PvDtyEVSCwf2rRia": {
+  "class": 6,
+  "chapters": [],
+  "pages": 142
  }
 }

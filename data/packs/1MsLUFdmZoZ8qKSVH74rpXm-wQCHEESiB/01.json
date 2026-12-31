@@ -1,0 +1,762 @@
+{
+ "book": "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB",
+ "no": 1,
+ "title": "Going to a New School",
+ "lang": "en",
+ "from": 6,
+ "to": 8,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+ "made": "2027-01-01",
+ "at": "2026-12-31T21:42:31.855Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "How can an 11-year-old boy named Tarun describe himself and his first day at a new school using personal details and new words?",
+ "goal": "You can describe personal information, talk about a school journey, match similar words, understand a poem about playtime, and use punctuation correctly.",
+ "summary": [
+  {
+   "h": "Tarun shares his personal details like hobbies and likes",
+   "t": "Think about how you tell people who you are by sharing your age and your height. Tarun Chowdhury is an 11-year-old boy who moved to a new city. He also loves collecting stamps, reading, playing football, and eating peanuts while disliking soft drinks. This collection of facts about someone is called personal information.",
+   "ex": "You can list your own age, favorite foods like bhapa pitha, and games like kabadi.",
+   "slip": "Some think hobbies are only subjects studied at school, but they are fun activities done in free time.",
+   "key": "Personal information tells who you are and what you enjoy.",
+   "show": {
+    "k": "flow",
+    "title": "Tarun's Profile",
+    "a": [
+     "Age",
+     "Height",
+     "Hobbies",
+     "Dislikes"
+    ],
+    "b": [
+     "11 years old",
+     "4 feet 3 inches",
+     "Stamps and football",
+     "Soft drinks"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tarun Chowdhury is an eleven-year-old boy who moved to a new city",
+   "t": "Imagine leaving your familiar home and walking down a busy street in Dhaka. This is Tarun, an eleven-year-old boy starting fresh in a bustling new city. He has friendly brown eyes, neat brown hair, and stands four feet and three inches tall.",
+   "ex": "Your friend Rina is twelve years old and lives in Sylhet with her family. She is four feet and five inches tall with black hair.",
+   "slip": "Some think you only grow taller by sleeping, but eating healthy food and playing outside also help your body grow.",
+   "key": "Tarun is an eleven-year-old boy who moved to a new city.",
+   "show": {
+    "k": "compare",
+    "title": "Tarun's Details | Personal Profile",
+    "a": [
+     "Age",
+     "Height",
+     "Hair",
+     "Eyes"
+    ],
+    "b": [
+     "Eleven years old",
+     "Four feet, three inches",
+     "Brown hair",
+     "Brown eyes"
+    ],
+    "c": [
+     "A young student",
+     "Growing taller",
+     "Neat and tidy",
+     "Looking around"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tarun enjoys collecting stamps and reading comic books",
+   "t": "Think about the fun things you do when you finish your homework on a Friday afternoon. Tarun loves collecting old stamps and reading exciting comic books. He also enjoys playing football on the field, drawing pictures, and eating crunchy peanuts. But he dislikes soft drinks completely.",
+   "ex": "Mitu loves playing badminton and sketching flowers, but she dislikes drinking milk.",
+   "slip": "Some think hobbies must cost a lot of money, but collecting paper bookmarks or drawing costs almost nothing.",
+   "key": "Tarun loves stamps and comic books, but dislikes soft drinks.",
+   "show": {
+    "k": "tree",
+    "title": "Tarun's Likes and Dislikes",
+    "a": [
+     "Hobbies",
+     "Sports and Art",
+     "Snacks",
+     "Dislikes"
+    ],
+    "b": [
+     "Collecting stamps",
+     "Playing football",
+     "Crunchy peanuts",
+     "Soft drinks"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tarun travels to his new school in a rickshaw",
+   "t": "Imagine sitting behind your father on a ride through busy streets to reach a large building for learning. Tarun went to Jagati High School in a rickshaw with his father, taking fifteen minutes for the journey. His father left him at the gate so he could find his classroom and seat alone. This travel to an educational place is called a school journey.",
+   "ex": "You might take a bus or walk to your school in Dhaka or Sylhet every morning.",
+   "slip": "Some think a journey must take many hours, but short trips like going to school also count as journeys.",
+   "key": "A school journey is the trip from home to your classroom.",
+   "show": {
+    "k": "flow",
+    "title": "Journey to School",
+    "a": [
+     "Departure",
+     "Travel",
+     "Arrival",
+     "Entry"
+    ],
+    "b": [
+     "Left with father",
+     "Rode in rickshaw",
+     "Reached school gate",
+     "Found classroom"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The teacher greets the students warmly at school",
+   "t": "Feel the kindness when someone smiles and says hello to you in a brand new place. The teacher greeted the students warmly, meaning she welcomed them lovingly, and Tarun found all his new classmates friendly. When people show deep affection and care during a greeting, we call it a warm welcome.",
+   "ex": "Your headmaster at a village school might smile and greet you happily on your first day.",
+   "slip": "Some confuse warm greetings with physical heat, but here it means friendly and loving.",
+   "key": "A warm greeting makes a new place feel friendly.",
+   "p": 7
+  },
+  {
+   "h": "You can write your own personal information using Tarun's categories",
+   "t": "Look at your own notebook and think about what makes you special. You can write down your name, age, height, and favorite hobbies just like Tarun did. Using these clear categories helps new friends get to know you quickly.",
+   "ex": "Sakib wrote his name, stated he is twelve years old, and listed cricket as his favorite hobby.",
+   "slip": "Some forget to include their hobbies when writing about themselves, but what you love doing is an important part of who you are.",
+   "key": "Use clear categories to write your own personal information.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to Write Personal Information",
+    "a": [
+     "Write your name",
+     "State your age",
+     "List your height",
+     "Share your hobbies"
+    ],
+    "b": [
+     "Who you are",
+     "How old you are",
+     "How tall you are",
+     "What you enjoy doing"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Words with similar meanings help improve vocabulary",
+   "t": "Look at two different words that point to the exact same feeling in your heart. Interesting means amusing, frightened means afraid, and excited means thrilled. Matching these expressions to build your word power is called vocabulary building.",
+   "ex": "Instead of saying you are happy, you can say you are glad.",
+   "slip": "Some think similar words mean exact opposites, but they actually share very close meanings.",
+   "key": "Similar words let you say the same thing in new ways.",
+   "show": {
+    "k": "compare",
+    "title": "Word | Similar Meaning",
+    "a": [
+     "Interesting",
+     "Frightened",
+     "Happy",
+     "Excited",
+     "Warmly"
+    ],
+    "b": [
+     "Amusing",
+     "Afraid",
+     "Glad",
+     "Thrilled",
+     "Lovingly"
+    ],
+    "c": [
+     "Boring",
+     "Brave",
+     "Sad",
+     "Calm",
+     "Cold"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The poem Let's Play describes the joy of school ending",
+   "t": "Listen to the cheerful sound of books closing and children running out to play in the yard. The poem Let's Play by Kate Greenaway describes the pure joy of school ending and playtime beginning. This literary piece about daily children's activities is called a verse poem.",
+   "ex": "You feel the same joy when the school bell rings for the final time each afternoon.",
+   "slip": "Some think poems must always tell a sad story, but they can celebrate happy daily moments.",
+   "key": "Poems capture the happiness of everyday life.",
+   "p": 8
+  },
+  {
+   "h": "Punctuation marks convey emotion and structure in writing",
+   "t": "Look at a sentence and notice the tiny dots and tails that tell you when to pause or shout. Exclamation marks, question marks, and full stops help convey emotion and structure in writing. These visual signs that organize sentences are called punctuation marks.",
+   "ex": "You use an exclamation mark when you shout out loud: Hurrah!",
+   "slip": "Some forget to put any punctuation at the end, making sentences run together.",
+   "key": "Punctuation marks guide how we read and feel sentences.",
+   "show": {
+    "k": "parts",
+    "title": "What a sentence uses",
+    "a": [
+     "Full stop .",
+     "Question mark ?",
+     "Exclamation mark !"
+    ],
+    "b": [
+     "Ends a statement",
+     "Asks a question",
+     "Shows strong emotion"
+    ]
+   },
+   "p": 8
+  }
+ ],
+ "words": [
+  {
+   "w": "personal information",
+   "m": "Details about a person like age, height, and hobbies"
+  },
+  {
+   "w": "school journey",
+   "m": "The trip from home to school"
+  },
+  {
+   "w": "warmly",
+   "m": "In a loving and friendly way"
+  },
+  {
+   "w": "vocabulary",
+   "m": "The body of words known to a person"
+  },
+  {
+   "w": "punctuation marks",
+   "m": "Symbols used in writing to organize structure and emotion"
+  }
+ ],
+ "cards": [
+  {
+   "q": "How old is Tarun Chowdhury?",
+   "a": "He is 11 years old."
+  },
+  {
+   "q": "What soft drink does Tarun like?",
+   "a": "He does not like any kind of soft drinks."
+  },
+  {
+   "q": "How did Tarun go to Jagati High School?",
+   "a": "In a rickshaw with his father."
+  },
+  {
+   "q": "How long did Tarun's journey to school take?",
+   "a": "Fifteen minutes."
+  },
+  {
+   "q": "What does interesting mean?",
+   "a": "Amusing."
+  },
+  {
+   "q": "Who wrote the poem 'Let's Play'?",
+   "a": "Kate Greenaway."
+  },
+  {
+   "q": "What mark shows strong emotion in writing?",
+   "a": "Exclamation mark."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Tarun is an 11-year-old boy. If his friend Rina is 2 years older than him, what is Rina's age?",
+   "o": [
+    "13 years old",
+    "11 years old",
+    "9 years old",
+    "15 years old"
+   ],
+   "a": 0,
+   "why": "Rina is 2 years older than Tarun, so 11 + 2 = 13 years old. The tempting option 11 confuses Rina's age with Tarun's age.",
+   "p": 6,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "What is Tarun's height as mentioned in his profile?",
+   "o": [
+    "4 feet 3 inches",
+    "4 feet 5 inches",
+    "5 feet 3 inches",
+    "3 feet 4 inches"
+   ],
+   "a": 0,
+   "why": "Tarun stands 4 feet and 3 inches tall. The option 4 feet 5 inches belongs to Rina from the example, not Tarun.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of the following is listed as one of Tarun's dislikes?",
+   "o": [
+    "Soft drinks",
+    "Crunchy peanuts",
+    "Comic books",
+    "Playing football"
+   ],
+   "a": 0,
+   "why": "Tarun dislikes soft drinks completely. Crunchy peanuts are one of his favourite snacks, not a dislike.",
+   "p": 6,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "How long did Tarun's journey to Jagati High School take?",
+   "o": [
+    "15 minutes",
+    "10 minutes",
+    "20 minutes",
+    "30 minutes"
+   ],
+   "a": 0,
+   "why": "Tarun took fifteen minutes for the journey to school in a rickshaw. The option 10 minutes is a random wrong guess.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Who left Tarun at the school gate so he could find his classroom alone?",
+   "o": [
+    "His father",
+    "His teacher",
+    "His friend Rina",
+    "His mother"
+   ],
+   "a": 0,
+   "why": "Tarun went with his father, and his father left him at the gate. The tempting option teacher is incorrect because the teacher greeted him inside.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What does a warm welcome from a teacher mean?",
+   "o": [
+    "Friendly and loving greeting",
+    "A room with high temperature",
+    "Standing under the hot sun",
+    "Wearing heavy winter clothes"
+   ],
+   "a": 0,
+   "why": "A warm welcome means showing deep affection and care during a greeting. The tempting option about high temperature confuses emotional warmth with physical heat.",
+   "p": 7,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which word has a similar meaning to 'interesting'?",
+   "o": [
+    "Amusing",
+    "Boring",
+    "Frightened",
+    "Sad"
+   ],
+   "a": 0,
+   "why": "Interesting means amusing according to the vocabulary list. Boring is an opposite, not a similar word.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What is the name of the poem that describes the joy of school ending?",
+   "o": [
+    "Let's Play",
+    "School Journey",
+    "New City",
+    "My Hobby"
+   ],
+   "a": 0,
+   "why": "The poem Let's Play describes the pure joy of school ending. School Journey is a topic from prose, not the poem's name.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which punctuation mark is used to ask a question?",
+   "o": [
+    "Question mark ?",
+    "Full stop .",
+    "Exclamation mark !",
+    "Comma ,"
+   ],
+   "a": 0,
+   "why": "A question mark (?) is used to ask a question. A full stop ends a statement, so choosing it is a mix-up of punctuation roles.",
+   "p": 8,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "If Sakib writes his personal information and lists cricket as his hobby, but forgets to write his age, what important category did he miss?",
+   "o": [
+    "His age",
+    "His shoe size",
+    "His school name",
+    "His pet's name"
+   ],
+   "a": 0,
+   "why": "Sakib stated his name and hobby but forgot his age. The other options are not part of Tarun's core personal information categories.",
+   "p": 7,
+   "lv": 3,
+   "s": 5
+  },
+  {
+   "q": "Tarun moved to a new city and has brown eyes and brown hair. What colour is his hair?",
+   "o": [
+    "Brown",
+    "Black",
+    "Blonde",
+    "Red"
+   ],
+   "a": 0,
+   "why": "Tarun has neat brown hair. Black hair belongs to Rina from the example, which is a tempting distractor.",
+   "p": 6,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What vehicle did Tarun and his father use to travel to Jagati High School?",
+   "o": [
+    "A rickshaw",
+    "A bus",
+    "A car",
+    "A bicycle"
+   ],
+   "a": 0,
+   "why": "Tarun went to school in a rickshaw with his father. A bus is mentioned as a general example for other students, not Tarun's ride.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which of these activities is considered a hobby rather than a school subject?",
+   "o": [
+    "Collecting stamps",
+    "Mathematics",
+    "English grammar",
+    "Science study"
+   ],
+   "a": 0,
+   "why": "Collecting stamps is a fun free-time hobby. Mathematics and English are school subjects, which some students mistakenly think are hobbies.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Which punctuation mark is used to show strong emotion like shouting 'Hurrah!'?",
+   "o": [
+    "Exclamation mark !",
+    "Full stop .",
+    "Question mark ?",
+    "Apostrophe '"
+   ],
+   "a": 0,
+   "why": "An exclamation mark (!) shows strong emotion. A full stop only ends a regular statement.",
+   "p": 8,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Who wrote the poem 'Let's Play' mentioned in the lesson?",
+   "o": [
+    "Kate Greenaway",
+    "Tarun Chowdhury",
+    "Rina Rahman",
+    "Sakib Khan"
+   ],
+   "a": 0,
+   "why": "Kate Greenaway is the author of the poem Let's Play. Tarun Chowdhury is the main character of the prose chapters, which is a common mix-up.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "If Rina is 4 feet 5 inches tall and Tarun is 4 feet 3 inches tall, how much taller is Rina than Tarun?",
+   "o": [
+    "2 inches",
+    "1 inch",
+    "3 inches",
+    "4 inches"
+   ],
+   "a": 0,
+   "why": "Rina is 4 feet 5 inches and Tarun is 4 feet 3 inches. 5 inches - 3 inches = 2 inches. 1 inch is a careless subtraction error.",
+   "p": 6,
+   "lv": 3,
+   "s": 1
+  }
+ ],
+ "fill": [
+  {
+   "t": "Tarun's collection of facts about himself is his ___ information.",
+   "o": [
+    "personal",
+    "public",
+    "hidden"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Tarun took a ___ with his father to reach school.",
+   "o": [
+    "rickshaw",
+    "train",
+    "plane"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "The teacher greeted the new students very ___.",
+   "o": [
+    "warmly",
+    "angrily",
+    "coldly"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "The word frightened has a similar meaning to ___.",
+   "o": [
+    "afraid",
+    "happy",
+    "fast"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Kate Greenaway wrote the poem titled ___.",
+   "o": [
+    "Let's Play",
+    "School Days",
+    "My Village"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "A question mark is a type of ___ mark.",
+   "o": [
+    "punctuation",
+    "math",
+    "fashion"
+   ],
+   "a": 0,
+   "s": 8
+  }
+ ],
+ "match": [
+  [
+   "Tarun Chowdhury",
+   "11-year-old boy"
+  ],
+  [
+   "Jagati High School",
+   "Tarun's new school"
+  ],
+  [
+   "Kate Greenaway",
+   "Author of Let's Play"
+  ],
+  [
+   "Rickshaw",
+   "Transport to school"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Hobbies and Likes",
+   "Dislikes and Punctuation"
+  ],
+  "items": [
+   [
+    "Collecting stamps",
+    0
+   ],
+   [
+    "Playing football",
+    0
+   ],
+   [
+    "Reading comic books",
+    0
+   ],
+   [
+    "Soft drinks",
+    1
+   ],
+   [
+    "Full stop",
+    1
+   ],
+   [
+    "Exclamation mark",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Tarun's School Journey",
+  "items": [
+   "Leaving home with father",
+   "Riding in a rickshaw for 15 minutes",
+   "Reaching the school gate",
+   "Finding the classroom and seat alone"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Read about Tarun's morning routine and answer the following questions based on your understanding of personal details and school journeys.",
+   "parts": [
+    {
+     "q": "What is the name of the eleven-year-old boy who moved to a new city?",
+     "m": 1,
+     "a": "Tarun Chowdhury."
+    },
+    {
+     "q": "State two hobbies of Tarun mentioned in the text.",
+     "m": 2,
+     "a": "Collecting stamps and playing football."
+    },
+    {
+     "q": "Explain why Tarun's trip to Jagati High School is called a school journey.",
+     "m": 3,
+     "a": "It is called a school journey because it is the trip from his home to his classroom, taking fifteen minutes in a rickshaw with his father."
+    },
+    {
+     "q": "Describe how Tarun's personal information helps his new classmates, and mention why soft drinks are excluded from his likes.",
+     "m": 4,
+     "a": "Tarun's personal information like his age, height, and hobbies helps new friends get to know him quickly using clear categories. Soft drinks are excluded because dislikes are things he does not enjoy, and he specifically dislikes soft drinks completely."
+    }
+   ]
+  },
+  {
+   "stem": "Consider the language skills, punctuation, and poetry mentioned in the chapter to answer the questions below.",
+   "parts": [
+    {
+     "q": "What punctuation mark is used at the end of a question?",
+     "m": 1,
+     "a": "Question mark ?"
+    },
+    {
+     "q": "Write down two similar words (vocabulary) for 'interesting' and 'frightened' as given in the text.",
+     "m": 2,
+     "a": "Interesting means amusing, and frightened means afraid."
+    },
+    {
+     "q": "What does the poem 'Let's Play' by Kate Greenaway describe?",
+     "m": 3,
+     "a": "It describes the pure joy of school ending and playtime beginning."
+    },
+    {
+     "q": "Explain the importance of punctuation marks in writing and give an example of how an exclamation mark is used.",
+     "m": 4,
+     "a": "Punctuation marks convey emotion and structure in writing by helping us know when to pause or show feelings. An exclamation mark (!) shows strong emotion, such as when shouting out loud: Hurrah!"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you feel on your very first day in a new classroom?",
+  "What kind of transport do you use for your journey to school?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 3,
+   "say": "Look at the home where Tarun starts his journey to school."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "A new student joins your class and asks you who you are.",
+   "options": [
+    {
+     "t": "Tell your age, height, and favorite hobbies.",
+     "ok": true,
+     "say": "The new student gets to know you well and becomes your friend."
+    },
+    {
+     "t": "Say nothing and walk away.",
+     "ok": false,
+     "say": "The student remains confused and does not know who you are."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 6,
+   "title": "tap everything that shows similar meanings",
+   "text": "Find the words that mean nearly the same thing.",
+   "options": [
+    {
+     "t": "Interesting and amusing",
+     "ok": true,
+     "say": "Both words describe something that holds your attention."
+    },
+    {
+     "t": "Frightened and afraid",
+     "ok": true,
+     "say": "Both words mean feeling scared."
+    },
+    {
+     "t": "Happy and sad",
+     "ok": false,
+     "say": "These are opposites, not similar meanings."
+    },
+    {
+     "t": "Excited and thrilled",
+     "ok": true,
+     "say": "Both words mean feeling very happy and eager."
+    },
+    {
+     "t": "Hot and cold",
+     "ok": false,
+     "say": "These are opposites."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 6,
+   "x": 0.73,
+   "y": 0.76,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.55,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 8,
+   "x": 0.7,
+   "y": 0.7,
+   "k": "q",
+   "i": 6
+  }
+ ]
+}
