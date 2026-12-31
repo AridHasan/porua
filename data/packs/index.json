@@ -799,8 +799,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 73,
-    "again": 0
+    "score": 79,
+    "miss": 2,
+    "again": 1
    }
   ],
   "pages": 122,
@@ -2027,7 +2028,21 @@
  },
  "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 17,
+    "to": 47,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 80,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 137,
   "toc": [
    {
@@ -2072,7 +2087,11 @@
     "from": 133,
     "to": 137
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1yofkAU1FjyoYcx2nZGEqhlnH4xbE9YHJ": {
   "class": 2,
@@ -2201,9 +2220,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 85,
-    "miss": 16,
-    "again": 0
+    "score": 88,
+    "miss": 1,
+    "again": 1
    }
   ],
   "pages": 50,
@@ -2244,9 +2263,7 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 95,
-    "miss": 1,
-    "again": 0
+    "score": 88
    }
   ],
   "pages": 42,
@@ -2328,9 +2345,7 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 100,
-    "miss": 1,
-    "again": 0
+    "score": 87
    }
   ],
   "pages": 110,
@@ -2797,9 +2812,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 90,
-    "miss": 13,
-    "again": 0
+    "score": 94,
+    "miss": 4,
+    "again": 1
    }
   ],
   "pages": 162,
@@ -2901,9 +2916,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 99,
-    "miss": 16,
-    "again": 0
+    "score": 96,
+    "miss": 3,
+    "again": 1
    }
   ],
   "pages": 162,
@@ -3083,7 +3098,21 @@
  },
  "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introduction to Plants",
+    "from": 7,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "miss": 12,
+    "again": 0
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -3153,7 +3182,11 @@
     "to": 165
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0": {
   "class": 3,
@@ -3167,9 +3200,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 85,
-    "miss": 4,
-    "again": 0
+    "score": 95,
+    "miss": 9,
+    "again": 1
    }
   ],
   "pages": 154,
@@ -3248,7 +3281,19 @@
  },
  "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের পরিবেশ",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -3323,7 +3368,11 @@
     "from": 110,
     "to": 118
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1WWn8zYXo56hGUYzl20_TJokOgr05ltig": {
   "class": 3,
@@ -3423,7 +3472,20 @@
  },
  "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের পরিবেশ",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "of": "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw"
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -3500,11 +3562,29 @@
    }
   ],
   "same": "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "miss": 33,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -3537,7 +3617,11 @@
     "from": 65,
     "to": 73
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1_guOxSH27DQo8TWnoe5d0oeoF69jROfT": {
   "class": 3,
@@ -3579,7 +3663,19 @@
  },
  "1ycWL_c8SKX08xtPd8t1kzCKTaMlRBY_X": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 5,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 93
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -3600,11 +3696,29 @@
     "from": 45,
     "to": 52
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি এবং উপাসনা ও প্রার্থনা",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "v": 2,
+    "score": 88,
+    "miss": 40,
+    "again": 0
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -3637,7 +3751,11 @@
     "from": 76,
     "to": 94
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm": {
   "class": 3,
@@ -3665,9 +3783,9 @@
     "d": "2026-12-31",
     "full": 1,
     "v": 2,
-    "score": 94,
-    "miss": 14,
-    "again": 0
+    "score": 89,
+    "miss": 16,
+    "again": 1
    }
   ],
   "pages": 42,
@@ -4587,6 +4705,226 @@
     "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
     "from": 176,
     "to": 182
+   }
+  ]
+ },
+ "1c4IxTVZLnNXnI1t2aCWSKWuHCxT988NL": {
+  "class": 4,
+  "chapters": [],
+  "pages": 158,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 7,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "স্বাস্থ্য সুরক্ষা",
+    "from": 18,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "দুর্ঘটনা ও প্রাথমিক চিকিৎসা",
+    "from": 32,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 43,
+    "to": 58
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 59,
+    "to": 72
+   },
+   {
+    "no": 6,
+    "title": "গতি ও বল",
+    "from": 73,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "প্রাকৃতিক সম্পদ",
+    "from": 78,
+    "to": 95
+   },
+   {
+    "no": 8,
+    "title": "মহাবিশ্ব",
+    "from": 96,
+    "to": 114
+   },
+   {
+    "no": 9,
+    "title": "আবহাওয়া",
+    "from": 115,
+    "to": 131
+   },
+   {
+    "no": 10,
+    "title": "তথ্য ও প্রযুক্তি",
+    "from": 132,
+    "to": 144
+   },
+   {
+    "no": 11,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 145,
+    "to": 154
+   }
+  ]
+ },
+ "1ZZW1CKVkRWykvMTDeaVa5BP_PXbbOoHf": {
+  "class": 4,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Growth and Reproduction of Living Things",
+    "from": 7,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Health Protection",
+    "from": 19,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "Accidents and First Aid",
+    "from": 33,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "Matters",
+    "from": 44,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "Energy",
+    "from": 60,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "Motion and Force",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 7,
+    "title": "Natural Resources",
+    "from": 79,
+    "to": 97
+   },
+   {
+    "no": 8,
+    "title": "The Universe",
+    "from": 98,
+    "to": 116
+   },
+   {
+    "no": 9,
+    "title": "Weather",
+    "from": 117,
+    "to": 134
+   },
+   {
+    "no": 10,
+    "title": "Information and Technology",
+    "from": 135,
+    "to": 148
+   },
+   {
+    "no": 11,
+    "title": "Information and Communication Technology in Problem Solving",
+    "from": 149,
+    "to": 159
+   }
+  ],
+  "same": 0
+ },
+ "1MYZZ6TnSVjxUoIeKpqaWNjix9iupW9BF": {
+  "class": 4,
+  "chapters": [],
+  "pages": 158,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 7,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "স্বাস্থ্য সুরক্ষা",
+    "from": 18,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "দুর্ঘটনা ও প্রাথমিক চিকিৎসা",
+    "from": 32,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 43,
+    "to": 58
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 59,
+    "to": 72
+   },
+   {
+    "no": 6,
+    "title": "গতি ও বল",
+    "from": 73,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "প্রাকৃতিক সম্পদ",
+    "from": 78,
+    "to": 95
+   },
+   {
+    "no": 8,
+    "title": "মহাবিশ্ব",
+    "from": 96,
+    "to": 114
+   },
+   {
+    "no": 9,
+    "title": "আবহাওয়া",
+    "from": 115,
+    "to": 131
+   },
+   {
+    "no": 10,
+    "title": "তথ্য ও প্রযুক্তি",
+    "from": 132,
+    "to": 144
+   },
+   {
+    "no": 11,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 145,
+    "to": 154
    }
   ]
  }
