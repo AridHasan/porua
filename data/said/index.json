@@ -1,1 +1,81 @@
-{}
+{
+ "made": {},
+ "cast": {},
+ "share": {
+  "d": "2026-12-31",
+  "n": {
+   "gemini-3.8-flash-tts": 6
+  },
+  "out": {}
+ },
+ "tries": 1,
+ "samples": [
+  {
+   "id": "Achird",
+   "name": "Achird",
+   "f": "try/Achird.m4a",
+   "t": [
+    [
+     0,
+     14.24
+    ]
+   ]
+  },
+  {
+   "id": "Sulafat",
+   "name": "Sulafat",
+   "f": "try/Sulafat.m4a",
+   "t": [
+    [
+     0,
+     14.38
+    ]
+   ]
+  },
+  {
+   "id": "Charon",
+   "name": "Charon",
+   "f": "try/Charon.m4a",
+   "t": [
+    [
+     0,
+     13.52
+    ]
+   ]
+  },
+  {
+   "id": "Vindemiatrix",
+   "name": "Vindemiatrix",
+   "f": "try/Vindemiatrix.m4a",
+   "t": [
+    [
+     0,
+     15.9
+    ]
+   ]
+  },
+  {
+   "id": "Iapetus",
+   "name": "Iapetus",
+   "f": "try/Iapetus.m4a",
+   "t": [
+    [
+     0,
+     14.09
+    ]
+   ]
+  },
+  {
+   "id": "Sadaltager",
+   "name": "Sadaltager",
+   "f": "try/Sadaltager.m4a",
+   "t": [
+    [
+     0,
+     13.93
+    ]
+   ]
+  }
+ ],
+ "at": "2026-12-31T17:53:17.792Z"
+}
