@@ -1,0 +1,15 @@
+// What a chapter teaches, point by point, for the check that nothing is left out.
+const nfc = s => String(s || '').normalize('NFC'), re = (s, f = '') => new RegExp(nfc(s), f), digits = t => nfc(t).replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
+/** Sentences that describe the page or tell the teacher what to do. They hold nothing a student could learn. */
+const META = [re('(এই|এ) (পৃষ্ঠা|পাতা|পাঠ|অধ্যায়)(টি|য়|র|য়ে|ে)?.{0,120}(আছে|হয়েছে|রয়েছে|বিষয়|বলা|শেখা|দেখা)'), re('(পাতায়|পৃষ্ঠায়|পাতাটি|পৃষ্ঠাটি|বইয়ে|বইটিতে|ছবিতে|এখানে).{0,120}(দেওয়া (আছে|হয়েছে)|দেখানো (আছে|হয়েছে)|বলা হয়েছে|বোঝানো হয়েছে|শেখানো হয়েছে|কাজ আছে|প্রশ্ন.{0,40}আছে)'), re('অনুশীলনী|শূন্যস্থান পূরণ|বহুনির্বাচনী|সূচিপত্র|খালি ঘর পূরণ'), re('(অধ্যায়ে|পরিচ্ছেদে|ইউনিটে).{0,120}(আছে|হয়েছে|রয়েছে|আলোচনা)'), re('(শিখাবেন|শেখাবেন|করাবেন|করবেন|দেবেন|দিবেন|বলবেন|লেখাবেন|পড়াবেন)[।.]?$'), re('তালিকা দেওয়া|প্র্যাকটিস করবে'), re('^এভাবে আমরা .{0,60}(পারি|শিখি)[।.]?$'),
+  /\b(this|these|the) (page|pages|chapter|unit|lesson|section|book|exercise|exercises|picture|pictures)\b.{0,80}\b(introduc|continu|contain|show|cover|includ|ask|has|have|gives?|teach|lists?|present|focus|starts?|is about)/i, /^(exercise|activity|page|unit|lesson) ?\d/i, /\bstudents? (are|is) (asked|told)\b|\bfill in the blanks?\b|\bteachers? (will|should|can)\b/i];
+/** "… was practised here" says nothing, unless it also says what: an example or a number. */
+const DONE = re('(শেখানো|দেখানো|বলা|বোঝানো|অভ্যাস করা|তুলনা করা|আলোচনা করা) (হয়েছে|আছে)[।.]?$'), HOLDS = re('যেমন|[0-9০-৯]|:');
+export const teachable = t => { const s = nfc(t); return s.replace(/[^\p{L}\p{N}]/gu, '').length > 9 && !META.some(r => r.test(s)) && !(DONE.test(s) && !HOLDS.test(s)); };
+/** These words point back at the sentence before, so the two stay together. */
+const BACK = re('^(একে|এটি|এটা|এগুলো|এরা|এদের|এর|এতে|এভাবে|তাই|তারা|তাদের|তিনি|তাঁর|সেটি|যেমন|সংখ্যাটি|এই|It|Its|This|These|They|Their|He|She|For example)(?=[\\s:,])');
+/** Cuts notes into points. "১. … ২. …" is one list and stays together. */
+export const points = t => (nfc(t).replace(/(^|[\s(])([0-9০-৯]{1,2})\.(?=\s)/g, '$1$2)').match(/[^।.?!]+(?:[।.?!](?!\s|$)[^।.?!]*)*[।.?!]*/g) || [nfc(t)]).map(x => x.trim()).filter(Boolean).reduce((a, x) => { const b = a.at(-1); if (b && BACK.test(x) && b.length + x.length < 330) a[a.length - 1] = `${b} ${x}`; else a.push(x); return a; }, []);
+const words = t => digits(t).toLowerCase().match(/[\p{L}\p{M}]{3,}|\d+/gu) || [];
+/** True when one step says nearly every word of this point, so no judge is needed. Word endings may differ. */
+export function covered(point, steps) { const W = [...new Set(words(point))]; if (W.length < 3) return false; const need = W.length > 14 ? .92 : .8; return steps.some(s => { const all = words(s), nums = new Set(all.filter(w => /^\d/.test(w))), roots = new Set(all.flatMap(w => [w.slice(0, 3), w.slice(0, 4), w.slice(0, 5), w])); let hit = 0; for (const w of W) { if (/^\d/.test(w)) { if (!nums.has(w)) return false; hit++; } else if (roots.has(w) || w.length > 4 && roots.has(w.slice(0, Math.max(4, Math.min(5, w.length - 2))))) hit++; } return hit / W.length >= need; }); }

@@ -14,9 +14,9 @@ const ask = async (path, body) => { const r = await send(path, body); if ([400, 
 /** Google's own voices from Bangladesh, men and women in turn. Empty when it has none. Costs nothing of the daily share. */
 export async function library(n = 6) { try { const r = await ask('voices?language_code=bn-BD&type=prebuilt&page_size=200'); if (!r.ok) return []; const all = (await r.json()).voices || [], of = g => all.filter(v => v.gender === g), m = of('male'), w = of('female'), out = []; for (let i = 0; out.length < n && (m[i] || w[i]); i++) out.push(...[m[i], w[i]].filter(Boolean)); return out.slice(0, n).map(v => ({ id: v.id, name: v.display_name || v.id })); } catch { return []; } }
 /** Ordinary Gemini voices that suit a teacher (Google calls them friendly, warm, informative, gentle, clear, knowledgeable). They speak every language. */
-export const PLAIN = ['Achird', 'Sulafat', 'Charon', 'Vindemiatrix', 'Iapetus', 'Sadaltager'].map(id => ({ id, name: id }));
-/** The voices to use, one book after another: yours, else Google's from Bangladesh, else two ordinary ones. */
-export async function voices(chosen = [], lang = 'bn', best = []) { if (chosen.length) return chosen; if (best.length && lang !== 'en') return best; const own = lang === 'en' ? [] : await library(2); return (own.length ? own : PLAIN.slice(0, 2)).map(v => v.id); }
+export const PLAIN = ['Sulafat', 'Achird', 'Charon', 'Vindemiatrix', 'Iapetus', 'Sadaltager'].map(id => ({ id, name: id }));
+/** The voices to use, one book after another: yours, else the one that got the best marks, else Sulafat. */
+export async function voices(chosen = [], lang = 'bn', best = []) { if (chosen.length) return chosen; return [best[0] || PLAIN[0].id]; }
 /** Sound out of the answer, as numbers between -1 and 1. */
 function sound(j) { const parts = (j.steps || []).filter(s => s.type === 'model_output').flatMap(s => s.content || []).filter(c => c.type === 'audio' && c.data); if (!parts.length) throw odd('Google sent no sound', 'empty'); const b = Buffer.concat(parts.map(p => { const x = Buffer.from(p.data, 'base64'); return x.toString('latin1', 0, 4) !== 'RIFF' ? x : x.subarray(x.indexOf('data', 12, 'latin1') + 8); })), a = new Float32Array(b.length >> 1); for (let i = 0; i < a.length; i++) a[i] = b.readInt16LE(i * 2) / 32768; return a; }
 let last = 0;
