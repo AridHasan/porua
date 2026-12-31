@@ -2911,7 +2911,19 @@
  },
  "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 5,
+    "title": "মহাদেশ ও মহাসাগর",
+    "from": 42,
+    "to": 52,
+    "file": "05.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -2999,7 +3011,11 @@
    3,
    4
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y": {
   "class": 3,
@@ -6458,7 +6474,19 @@
  },
  "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "নাজেরা পাঠন",
+    "from": 5,
+    "to": 59,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 32,
+    "again": 0
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -6485,7 +6513,11 @@
     "from": 80,
     "to": 93
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-": {
   "class": 5,
@@ -7867,7 +7899,19 @@
  },
  "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
+    "from": 5,
+    "to": 20,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 7,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -7900,7 +7944,11 @@
     "from": 82,
     "to": 96
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg": {
   "class": 5,
@@ -8808,7 +8856,17 @@
  },
  "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "বাংলাদেশের ইতিহাস",
+    "from": 10,
+    "to": 18,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -8865,7 +8923,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o": {
   "class": 6,
@@ -12019,7 +12081,20 @@
  },
  "1B2DG6YjA2umNgtR1XKBPB1JtaIAshvLs": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "নিম্নশ্রেণির জীব",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0,
+    "of": "1qBff8MLDQdilreUecN2cElXRoJnlQMW_"
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -12108,7 +12183,11 @@
    }
   ],
   "same": "1qBff8MLDQdilreUecN2cElXRoJnlQMW_",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1kMlc6PdjKBo7zNw_8wFg7-zMpTe__JTQ": {
   "class": 7,
@@ -13094,7 +13173,9 @@
     "from": 23,
     "to": 24
    }
-  ]
+  ],
+  "same": "1WY2zUdc0i35ENeGj-FA5xJ9OrGW2TcoQ",
+  "by": 0
  },
  "1Owrh1Whx-dLdhL89UAApvk0xj1JalkTw": {
   "class": 7,
@@ -13233,7 +13314,9 @@
   ],
   "tries": {
    "1": 1
-  }
+  },
+  "same": "1V6qpPzg5el7NpjDtMyeC_CweCHy3_o8g",
+  "by": 0
  },
  "1WY2zUdc0i35ENeGj-FA5xJ9OrGW2TcoQ": {
   "class": 7,
