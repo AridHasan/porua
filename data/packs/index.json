@@ -328,6 +328,12 @@
     "from": 89,
     "to": 90
    }
+  ],
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
   ]
  },
  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA": {
@@ -778,7 +784,21 @@
  },
  "1QgTfOFPGli-OlXPVrOMioKGNmcyFN-VW": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তুলনা করি",
+    "from": 8,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -889,7 +909,14 @@
     "from": 116,
     "to": 122
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1cPWmd0GOITHffO2oQd0gPHGRVZcyttot": {
   "class": 1,
@@ -1930,7 +1957,19 @@
  },
  "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "نَتَعَلَّمُ بِالصُّوَرِ",
+    "from": 13,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 96
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -1951,7 +1990,11 @@
     "from": 20,
     "to": 21
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz": {
   "class": 3,
@@ -2271,7 +2314,19 @@
  },
  "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -2352,7 +2407,11 @@
     "from": 155,
     "to": 162
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n": {
   "class": 3,
@@ -2527,7 +2586,19 @@
  },
  "1jn-X5lOgECnoypp29eYtYAw_DHZ9qhm6": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98
+   }
+  ],
   "pages": 154,
   "toc": [
    {
@@ -2596,11 +2667,27 @@
     "from": 139,
     "to": 150
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introduction to Plants",
+    "from": 7,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 93
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -2670,11 +2757,27 @@
     "to": 165
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1NS8dghx-5RCyDEy4QKw3iXFq8t1Nh7a0": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 93
+   }
+  ],
   "pages": 154,
   "toc": [
    {
@@ -2743,7 +2846,11 @@
     "from": 139,
     "to": 150
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw": {
   "class": 3,
@@ -2826,7 +2933,19 @@
  },
  "1WWn8zYXo56hGUYzl20_TJokOgr05ltig": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Our Environment",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -2902,7 +3021,11 @@
     "to": 118
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB": {
   "class": 3,
@@ -3131,6 +3254,711 @@
     "title": "প্রকৃতি ও পরিবেশ এবং দেশপ্রেম",
     "from": 76,
     "to": 94
+   }
+  ]
+ },
+ "1xSpVBi0VNZEqb1N1prIjqC945StT8Jvm": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation, Worship and Prayer",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "Ideal Biography",
+    "from": 22,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "Moral and Humane Virtues",
+    "from": 35,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "Religious Books, Puja-Parvana, Festivals and Peaceful Co-existence",
+    "from": 49,
+    "to": 75
+   },
+   {
+    "no": 5,
+    "title": "Nature, Environment and Patriotism",
+    "from": 76,
+    "to": 94
+   }
+  ],
+  "same": 0
+ },
+ "10wclR9enVOkYcDZ_ZCj0wUSVNrh4V8rM": {
+  "class": 3,
+  "chapters": [],
+  "pages": 42,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ, তাওহিদ, ইমান ও আল-আসমাউল হুসনা",
+    "from": 5,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "নবি-রাসুল, আসমানি কিতাব, ফেরেশতা, আখিরাত ও তাকদির",
+    "from": 12,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "তাহারাত",
+    "from": 17,
+    "to": 21
+   },
+   {
+    "no": 4,
+    "title": "সালাত",
+    "from": 22,
+    "to": 29
+   },
+   {
+    "no": 5,
+    "title": "আখলাক",
+    "from": 30,
+    "to": 34
+   },
+   {
+    "no": 6,
+    "title": "দোআ",
+    "from": 35,
+    "to": 38
+   }
+  ]
+ },
+ "1hStfhnRzkyVi-LIJ65Z2XNn-Ul-2wfC2": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সিদ্ধার্থ গৌতমের গৃহত্যাগ ও বুদ্ধত্ব লাভ",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "ত্রিপিটক পরিচয়",
+    "from": 17,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "বন্দনা",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 4,
+    "title": "পঞ্চশীল",
+    "from": 31,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "সংঘদান",
+    "from": 39,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 47,
+    "to": 54
+   },
+   {
+    "no": 7,
+    "title": "পূজা ও উৎসব",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "তীর্থস্থান",
+    "from": 65,
+    "to": 76
+   },
+   {
+    "no": 9,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 77,
+    "to": 93
+   }
+  ]
+ },
+ "1hPTTEmTG2XqcwYNAkEOq6PG13ulQC6in": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Great Renunciation of Siddhartha Gautama and Attaining Buddhahood",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "Introduction to the Tipitaka",
+    "from": 16,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "Vandana",
+    "from": 24,
+    "to": 29
+   },
+   {
+    "no": 4,
+    "title": "Five Precepts (Pancasila)",
+    "from": 30,
+    "to": 37
+   },
+   {
+    "no": 5,
+    "title": "Sanghadana",
+    "from": 38,
+    "to": 45
+   },
+   {
+    "no": 6,
+    "title": "The Stories of Ideal Life",
+    "from": 46,
+    "to": 53
+   },
+   {
+    "no": 7,
+    "title": "Worships and Festivals",
+    "from": 54,
+    "to": 63
+   },
+   {
+    "no": 8,
+    "title": "Holy Places of Pilgrimage",
+    "from": 64,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "Life and Nature in Jataka",
+    "from": 76,
+    "to": 92
+   }
+  ],
+  "same": 0
+ },
+ "1sXdcipJWYDAyZOlPUgR2k8INLEnLExXj": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "هَذَا وَ ذَلِكَ",
+    "from": 13,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "بَيْتِي",
+    "from": 19,
+    "to": 21
+   }
+  ]
+ },
+ "1g5celNzNGe0pLzfT28PWxCIEg1pmOg_Y": {
+  "class": 3,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সিনাই পর্বতে ঈশ্বরের দশ আজ্ঞা",
+    "from": 10,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "যীশুর কর্মজীবন",
+    "from": 28,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "পরোপকার ও শ্রদ্ধাবোধ",
+    "from": 48,
+    "to": 75
+   },
+   {
+    "no": 4,
+    "title": "প্রার্থনা ও বিশ্বশান্তি",
+    "from": 76,
+    "to": 95
+   },
+   {
+    "no": 5,
+    "title": "মানুষ, প্রকৃতি ও জীবজগৎ",
+    "from": 96,
+    "to": 113
+   }
+  ]
+ },
+ "1FoJO18h0TmwupjFBoLjAJlJW1gwYdoRn": {
+  "class": 3,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Ten commandments of Lord God on mount Sinai",
+    "from": 8,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "The Apostolic Life of Jesus Christ",
+    "from": 28,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "Benevolence and Respect",
+    "from": 48,
+    "to": 75
+   },
+   {
+    "no": 4,
+    "title": "Prayer and World Peace",
+    "from": 76,
+    "to": 95
+   },
+   {
+    "no": 5,
+    "title": "Man, Nature and Living World",
+    "from": 96,
+    "to": 113
+   }
+  ],
+  "same": 0
+ },
+ "1X5GZzzBUU7bPZU6k9cdY3FyPf7wkZgOI": {
+  "class": 4,
+  "chapters": [],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "রূপময় বাংলাদেশ",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "কেমন বড়াই",
+    "from": 16,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "শুভেচ্ছা জানাই",
+    "from": 20,
+    "to": 24
+   },
+   {
+    "no": 4,
+    "title": "ভাষার খেলা",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 5,
+    "title": "জন্মেছি এই দেশে",
+    "from": 31,
+    "to": 35
+   },
+   {
+    "no": 6,
+    "title": "দোয়েল পাখি",
+    "from": 36,
+    "to": 42
+   },
+   {
+    "no": 7,
+    "title": "একুশের কবিতা",
+    "from": 43,
+    "to": 46
+   },
+   {
+    "no": 8,
+    "title": "চিল ও বিড়াল",
+    "from": 47,
+    "to": 52
+   },
+   {
+    "no": 9,
+    "title": "বৃষ্টি ছড়া",
+    "from": 53,
+    "to": 56
+   },
+   {
+    "no": 10,
+    "title": "ময়নামতি",
+    "from": 57,
+    "to": 64
+   },
+   {
+    "no": 11,
+    "title": "বাঘখেকো শিয়ালের ছানা",
+    "from": 65,
+    "to": 71
+   },
+   {
+    "no": 12,
+    "title": "কাজলা দিদি",
+    "from": 72,
+    "to": 76
+   },
+   {
+    "no": 13,
+    "title": "দানবীর মুহসিন",
+    "from": 77,
+    "to": 81
+   },
+   {
+    "no": 14,
+    "title": "অমল ও দইওয়ালা",
+    "from": 82,
+    "to": 87
+   },
+   {
+    "no": 15,
+    "title": "প্রিয় স্বাধীনতা",
+    "from": 88,
+    "to": 91
+   },
+   {
+    "no": 16,
+    "title": "সোনার থালা",
+    "from": 92,
+    "to": 97
+   },
+   {
+    "no": 17,
+    "title": "লিচু-চোর",
+    "from": 98,
+    "to": 102
+   },
+   {
+    "no": 18,
+    "title": "মহীয়সী নারী",
+    "from": 103,
+    "to": 107
+   },
+   {
+    "no": 19,
+    "title": "লাল জামা",
+    "from": 108,
+    "to": 112
+   },
+   {
+    "no": 20,
+    "title": "চারদিকে দেখি",
+    "from": 113,
+    "to": 117
+   },
+   {
+    "no": 21,
+    "title": "ভয় পেয়ো না",
+    "from": 118,
+    "to": 121
+   },
+   {
+    "no": 22,
+    "title": "খলিফা উমর (রা)",
+    "from": 122,
+    "to": 128
+   },
+   {
+    "no": 23,
+    "title": "পাঠাগারের সদস্য হই",
+    "from": 129,
+    "to": 134
+   }
+  ]
+ },
+ "1DwA4VyeXq8zQwyb1yzTBs7kcZJ2gfFzL": {
+  "class": 4,
+  "chapters": [],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "রূপময় বাংলাদেশ",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "কেমন বড়াই",
+    "from": 16,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "শুভেচ্ছা জানাই",
+    "from": 20,
+    "to": 24
+   },
+   {
+    "no": 4,
+    "title": "ভাষার খেলা",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 5,
+    "title": "জন্মেছি এই দেশে",
+    "from": 31,
+    "to": 35
+   },
+   {
+    "no": 6,
+    "title": "দোয়েল পাখি",
+    "from": 36,
+    "to": 42
+   },
+   {
+    "no": 7,
+    "title": "একুশের কবিতা",
+    "from": 43,
+    "to": 46
+   },
+   {
+    "no": 8,
+    "title": "চিল ও বিড়াল",
+    "from": 47,
+    "to": 52
+   },
+   {
+    "no": 9,
+    "title": "বৃষ্টির ছড়া",
+    "from": 53,
+    "to": 56
+   },
+   {
+    "no": 10,
+    "title": "ময়নামতি",
+    "from": 57,
+    "to": 64
+   },
+   {
+    "no": 11,
+    "title": "বাঘখেকো শিয়ালের ছানা",
+    "from": 65,
+    "to": 71
+   },
+   {
+    "no": 12,
+    "title": "কাজলা দিদি",
+    "from": 72,
+    "to": 76
+   },
+   {
+    "no": 13,
+    "title": "দানবীর মুহসিন",
+    "from": 77,
+    "to": 81
+   },
+   {
+    "no": 14,
+    "title": "অমল ও দইওয়ালা",
+    "from": 82,
+    "to": 87
+   },
+   {
+    "no": 15,
+    "title": "প্রিয় স্বাধীনতা",
+    "from": 88,
+    "to": 91
+   },
+   {
+    "no": 16,
+    "title": "সোনার থালা",
+    "from": 92,
+    "to": 97
+   },
+   {
+    "no": 17,
+    "title": "লিচু-চোর",
+    "from": 98,
+    "to": 102
+   },
+   {
+    "no": 18,
+    "title": "মহীয়সী নারী",
+    "from": 103,
+    "to": 107
+   },
+   {
+    "no": 19,
+    "title": "লাল জামা",
+    "from": 108,
+    "to": 112
+   },
+   {
+    "no": 20,
+    "title": "চারদিকে দেখি",
+    "from": 113,
+    "to": 117
+   },
+   {
+    "no": 21,
+    "title": "ভয় পেয়ো না",
+    "from": 118,
+    "to": 121
+   },
+   {
+    "no": 22,
+    "title": "খলিফা উমর (রা)",
+    "from": 122,
+    "to": 128
+   },
+   {
+    "no": 23,
+    "title": "পাঠাগারের সদস্য হই",
+    "from": 129,
+    "to": 134
+   }
+  ],
+  "same": "1X5GZzzBUU7bPZU6k9cdY3FyPf7wkZgOI",
+  "by": 0
+ },
+ "1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4": {
+  "class": 4,
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introducing One Another",
+    "from": 7,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "Have a Great Day",
+    "from": 10,
+    "to": 11
+   },
+   {
+    "no": 3,
+    "title": "My School Assembly",
+    "from": 12,
+    "to": 14
+   },
+   {
+    "no": 4,
+    "title": "Enjoying Annual Sports",
+    "from": 15,
+    "to": 17
+   },
+   {
+    "no": 5,
+    "title": "The Little Doctor",
+    "from": 18,
+    "to": 23
+   },
+   {
+    "no": 6,
+    "title": "Sounds and Numbers",
+    "from": 24,
+    "to": 27
+   },
+   {
+    "no": 7,
+    "title": "Telling the Time",
+    "from": 28,
+    "to": 32
+   },
+   {
+    "no": 8,
+    "title": "My Family",
+    "from": 33,
+    "to": 39
+   },
+   {
+    "no": 9,
+    "title": "Gardening",
+    "from": 40,
+    "to": 46
+   },
+   {
+    "no": 10,
+    "title": "A Letter to a Friend",
+    "from": 47,
+    "to": 51
+   },
+   {
+    "no": 11,
+    "title": "A Holiday Trip",
+    "from": 52,
+    "to": 56
+   },
+   {
+    "no": 12,
+    "title": "Making Friends",
+    "from": 57,
+    "to": 62
+   },
+   {
+    "no": 13,
+    "title": "Planning to Visit the Book Fair",
+    "from": 63,
+    "to": 69
+   },
+   {
+    "no": 14,
+    "title": "Poem: Tears of the Earth",
+    "from": 70,
+    "to": 72
+   },
+   {
+    "no": 15,
+    "title": "Environment Pollution",
+    "from": 73,
+    "to": 76
+   },
+   {
+    "no": 16,
+    "title": "Talking with a Nepalese Boy",
+    "from": 77,
+    "to": 82
+   },
+   {
+    "no": 17,
+    "title": "The Land of Mountains",
+    "from": 83,
+    "to": 87
+   },
+   {
+    "no": 18,
+    "title": "Caring for Others",
+    "from": 88,
+    "to": 98
    }
   ]
  }
