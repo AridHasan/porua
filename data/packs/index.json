@@ -17129,7 +17129,16 @@
  },
  "1lbgge3uWpQmuHOBvlxJ4AuPP2Na1RYQ8": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "রসায়নের ধারণা",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31"
+   }
+  ],
   "pages": 310,
   "toc": [
    {
@@ -17207,6 +17216,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1AEDinOTW1vjqL2cRJC8pZBST9ABqO5RB": {
@@ -18528,7 +18541,10 @@
     "from": 160,
     "to": 177
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1Zrb5hq0RLv-1PEMGVsn7-X0LDDIw-uyo": {
   "class": 9,
@@ -18595,7 +18611,10 @@
     "from": 118,
     "to": 132
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1EKgUG2jJMZUsG0Z-pQvXpyNs9X2dnEq3": {
   "class": 9,
@@ -18932,7 +18951,10 @@
     "from": 203,
     "to": 222
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1Ymtfu-xqPqaX9GwAeNo5q8yqEcJ4Rb7h": {
   "class": 9,
