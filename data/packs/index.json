@@ -1562,8 +1562,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX": {
   "class": 2,
@@ -2656,7 +2659,10 @@
     "from": 151,
     "to": 164
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw": {
   "class": 3,
@@ -3099,7 +3105,19 @@
  },
  "10wclR9enVOkYcDZ_ZCj0wUSVNrh4V8rM": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ, তাওহিদ, ইমান ও আল-আসমাউল হুসনা",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 8,
+    "again": 0
+   }
+  ],
   "pages": 42,
   "toc": [
    {
@@ -3120,7 +3138,11 @@
     "from": 18,
     "to": 18
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1hPTTEmTG2XqcwYNAkEOq6PG13ulQC6in": {
   "class": 3,
@@ -6983,8 +7005,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1xF9mIw5rJce8_5D-lC6kepBms-ZwLxp6": {
   "class": 4,
