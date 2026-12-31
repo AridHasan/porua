@@ -2,19 +2,24 @@
 import { L, num, site } from './core.js'; import { words, sounds, ids, phrases, learn, whole } from './say.js'; import { spoken } from './tongue.js';
 const y = window.speechSynthesis, KEY = 'porua.voice', OWN = typeof WebAssembly === 'object' && typeof Worker === 'function' && !!(window.AudioContext || window.webkitAudioContext); let now = 0;
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, opt = { slow: 0, ...read() }, keep = () => { try { localStorage.setItem(KEY, JSON.stringify(opt)); } catch {} };
-/** The six voices a student can choose from, all from Bangladesh. The last number is each speaker's natural pace. */
-export const WHO = [.92, .76, .86, .81, .84, .8].map((pace, i) => [i, 'কণ্ঠ ' + '১২৩৪৫৬'[i], 'Voice ' + (i + 1), pace]), SLOW = 1.35;
-if (opt.set !== 3 || !WHO[opt.who]) Object.assign(opt, { who: 0, set: 3 }); // the speakers changed
-let W = null, ctx = null, state = '', broken = false, later = null, waiting = new Map(), no = 0, idle = 0, playing = [], bar = null, again = null, refused = false, told = null;
+/** The voices a student can choose from, all men from Bangladesh, the clearest first: number in the voice file (see voice/README.md), natural pace, and how much bass, middle and brightness (dB) bring the voice to the tone of real speech. */
+export const WHO = [[2, .86, -3, 0, 5], [1, .76, 0, 0, 4.5], [3, .81, -1.5, 2.5, 6], [5, .8, -3, 3, 6], [4, .84, -1.5, 2.5, 6], [0, .92, -3.5, 2.5, 2.5]], SLOW = 1.35;
+if (opt.set !== 6 || !WHO[opt.who]) Object.assign(opt, { who: 0, set: 6 }); // the speakers changed
+let W = null, ctx = null, state = '', broken = false, later = null, waiting = new Map(), no = 0, idle = 0, playing = [], bar = null, again = null, refused = false, told = null, pick = false, tone = null;
 
 // ---------- the bar at the bottom while it reads ----------
 const stop = () => { quiet(); };
 function show(text, pct) {
   if (!bar) { bar = document.createElement('div'); bar.id = 'vbar'; bar.setAttribute('role', 'status'); document.body.append(bar); }
-  bar.innerHTML = `<div class="vt"><span>${text}</span>${pct === undefined ? '' : `<i style="--p:${pct}%"></i>`}</div><button data-w>${L(...WHO[opt.who].slice(1))}</button><button data-s aria-pressed="${!!opt.slow}">${L('ধীরে', 'Slow')}</button><button data-x aria-label="${L('থামাও', 'Stop')}">✕</button>`; bar.hidden = false;
-  bar.querySelector('[data-x]').onclick = stop; bar.querySelector('[data-w]').onclick = () => { opt.who = (opt.who + 1) % WHO.length; keep(); again?.(); }; bar.querySelector('[data-s]').onclick = () => { opt.slow = opt.slow ? 0 : 1; keep(); again?.(); };
+  bar.innerHTML = `<div class="vt"><span>${text}</span>${pct === undefined ? '' : `<i style="--p:${pct}%"></i>`}</div><button data-w aria-expanded="${pick}">${L('কণ্ঠ', 'Voice')} ${num(opt.who + 1)}</button><button data-s aria-pressed="${!!opt.slow}">${L('ধীরে', 'Slow')}</button><button data-x aria-label="${L('থামাও', 'Stop')}">✕</button>${pick ? `<div class="vp" role="group" aria-label="${L('কণ্ঠ বাছো', 'Choose a voice')}">${WHO.map((_, i) => `<button data-v="${i}" aria-pressed="${i === opt.who}">${num(i + 1)}</button>`).join('')}</div>` : ''}`; bar.hidden = false;
+  bar.querySelector('[data-x]').onclick = stop; bar.querySelector('[data-w]').onclick = () => { pick = !pick; show(text, pct); }; bar.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { opt.who = +b.dataset.v; keep(); again?.(); }); bar.querySelector('[data-s]').onclick = () => { opt.slow = opt.slow ? 0 : 1; keep(); again?.(); };
 }
 const hide = () => { if (bar) bar.hidden = true; };
+/** The voice comes out dull and a little boomy. This brings it to the tone of a person speaking, and evens out loud and soft. */
+export function shape(ctx, who, out = ctx.destination) {
+  const f = (type, frequency, gain, Q) => { const b = ctx.createBiquadFilter(); b.type = type; b.frequency.value = frequency; if (gain !== null) b.gain.value = gain; if (Q) b.Q.value = Q; return b; }, [, , low, mid, high] = WHO[who], c = ctx.createDynamicsCompressor(), g = ctx.createGain();
+  Object.entries({ threshold: -20, knee: 12, ratio: 2.5, attack: .004, release: .16 }).forEach(([k, v]) => { c[k].value = v; }); g.gain.value = .8; const all = [f('highpass', 70, null, .7), f('lowshelf', 190, low), f('peaking', 3300, mid, .8), f('highshelf', 4300, high), c, g]; all.reduce((a, b) => (a.connect(b), b)); g.connect(out); return all[0];
+}
 /** Asks once before the voice is fetched, because it costs data. */
 function askFirst() {
   return new Promise(k => { const d = document.createElement('dialog'); d.className = 'vask'; d.innerHTML = `<h2>${L('পড়ুয়ার বাংলা কণ্ঠ', 'Porua’s Bangla voice')}</h2><p>${L(`একবার নামাতে হবে, প্রায় ${num(33)} MB। এরপর ইন্টারনেট ছাড়াই পড়ে শোনাবে।`, 'It has to be downloaded once, about 33 MB. After that it reads without internet.')}</p><div class="row wrap"><button class="btn" data-y>${L('নামাও', 'Download')}</button><button class="btn quiet" data-n>${L('এখন না', 'Not now')}</button></div>`;
@@ -24,7 +29,7 @@ function askFirst() {
 // ---------- our own voice ----------
 function wake() {
   if (W) return later.p; let ok, bad; later = { p: new Promise((a, b) => { ok = a; bad = b; }) }; later.p.catch(() => {}); state = 'load';
-  const book = fetch(new URL('../voice/words.json?v=3', import.meta.url)).then(r => r.json()).then(learn);
+  const book = fetch(new URL('../voice/words.json?v=5', import.meta.url)).then(r => r.json()).then(learn);
   W = new Worker(new URL('./talker.js', import.meta.url), { type: 'module' }); const lost = why => { W?.terminate(); W = null; state = ''; for (const f of waiting.values()) f(null); waiting.clear(); bad(new Error(why)); };
   W.onerror = e => { e.preventDefault?.(); if (state !== 'on') broken = navigator.onLine; lost(e.message || 'worker'); };
   W.onmessage = ({ data: d }) => { if (d.load !== undefined) { later.seen = d.load; later.tell?.(d.load); } else if (d.ready) book.then(() => { state = 'on'; opt.got = 1; keep(); navigator.storage?.persist?.().catch(() => {}); ok(); }, e => lost(String(e))); else if (d.fail) { if (navigator.onLine && !/fetch|network|\b(4|5)\d\d\b|load/i.test(d.fail)) broken = true; lost(d.fail); } else { const f = waiting.get(d.id); waiting.delete(d.id); f?.(d.a || null); } };
@@ -33,20 +38,20 @@ function wake() {
 /** Gets the voice ready in advance when the student already has it, so a lesson can be heard at once. */
 export function warm() { if (OWN && opt.got && !broken && !W && (navigator.deviceMemory || 4) >= 3) wake().catch(() => {}); rest(); }
 const rest = () => { clearTimeout(idle); idle = setTimeout(() => { if (playing.length || state === 'load') return rest(); W?.terminate(); W = null; state = ''; }, 300000); }; // gives the memory back after five quiet minutes
-const make = (list, key) => new Promise(k => { const id = ++no; waiting.set(id, k); W.postMessage({ id, key, ids: list, who: WHO[opt.who][0], slow: WHO[opt.who][3] * (opt.slow ? SLOW : 1) }); });
+const make = (list, key) => new Promise(k => { const id = ++no; waiting.set(id, k); W.postMessage({ id, key, ids: list, who: WHO[opt.who][0], slow: WHO[opt.who][1] * (opt.slow ? SLOW : 1) }); });
 export function quiet(silent) { const t = told; told = null; if (silent !== true) t?.(-1); now++; y?.cancel(); W?.postMessage({ stop: now }); for (const s of playing) try { s.onended = null; s.stop(); } catch {} playing = []; again = null; if (later) later.tell = null; hide(); }
 
 async function own(sentences, mark, from) {
   const me = now; if (!opt.got && !(await askFirst())) { refused = true; return null; } if (me !== now) return true;
   if (state !== 'on') { const tell = p => { if (me === now) show(opt.got ? L('কণ্ঠ তৈরি হচ্ছে', 'Getting the voice ready') : p > 98 ? L('প্রায় হয়ে গেছে', 'Nearly there') : L(`কণ্ঠ নামছে ${num(p || 0)}%`, `Downloading the voice ${p || 0}%`), opt.got ? undefined : p); }; const p = wake(); tell(later.seen); later.tell = tell; try { await p; } catch { if (me === now) hide(); return broken ? null : 'net'; } if (me !== now) return true; }
-  rest(); const items = sentences.flatMap((s, i) => i < from ? [] : spoken(s) === 'en' ? [{ i, en: s }] : phrases(words(s, site.say)).map((p, k) => ({ i, k, ids: ids(sounds(p)) })).filter(x => x.ids.length > 6));
+  rest(); if (tone?.who !== opt.who || tone.ctx !== ctx) tone = { who: opt.who, ctx, at: shape(ctx, opt.who) }; const items = sentences.flatMap((s, i) => i < from ? [] : spoken(s) === 'en' ? [{ i, en: s }] : phrases(words(s, site.say)).map((p, k) => ({ i, k, ids: ids(sounds(p)) })).filter(x => x.ids.length > 6));
   again = () => { const at = own.at ?? from; quiet(true); told = mark; start(sentences, mark, at); }; own.at = from; const text = () => L('পড়ে শোনাচ্ছি', 'Reading aloud'); let end = 0, heard = false;
   show(L('একটু দাঁড়াও', 'One moment')); const made = items.map(() => null), want = n => { for (let j = n; j < Math.min(items.length, n + 3); j++) if (!items[j].en) made[j] ||= make(items[j].ids, me); };
   (async () => {
     for (let n = 0; n < items.length; n++) {
       const x = items[n]; want(n); if (x.en) { const wait = end - ctx.currentTime; if (wait > 0) await new Promise(k => setTimeout(k, wait * 1000)); if (me !== now) return; mark(x.i); own.at = x.i; await phone([x.en], 'en', () => {}, me); if (me !== now) return; end = 0; continue; }
       const a = await made[n]; made[n] = null; if (me !== now) return; if (!a) continue; if (!heard) { heard = true; show(text()); }
-      const b = ctx.createBuffer(1, a.length, 22050); b.copyToChannel(a, 0); const s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); const t = Math.max(end + (x.k ? .16 : .34) * (opt.slow ? 1.4 : 1), ctx.currentTime + .03); s.start(t); end = t + b.duration; playing.push(s); s.onended = () => { playing = playing.filter(p => p !== s); };
+      const b = ctx.createBuffer(1, a.length, 22050); b.copyToChannel(a, 0); const s = ctx.createBufferSource(); s.buffer = b; s.connect(tone.at); const t = Math.max(end + (x.k ? .16 : .34) * (opt.slow ? 1.4 : 1), ctx.currentTime + .03); s.start(t); end = t + b.duration; playing.push(s); s.onended = () => { playing = playing.filter(p => p !== s); };
       if (!x.k) setTimeout(() => { if (me === now) { mark(x.i); own.at = x.i; } }, Math.max(0, t - ctx.currentTime) * 1000);
       while (me === now && end - ctx.currentTime > 14) await new Promise(k => setTimeout(k, 400)); // never far ahead, so nothing is made for no one
     }

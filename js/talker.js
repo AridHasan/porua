@@ -1,5 +1,5 @@
 // Runs the Bangla voice in the background, so the page stays quick. Everything happens on the phone itself.
-let S = null, ort = null; const V = new URL('../voice/', import.meta.url), Q = '?v=3';
+let S = null, ort = null; const V = new URL('../voice/', import.meta.url), Q = '?v=5';
 /** Reads a file with a report of how much has arrived. */
 async function get(name, seen) {
   const r = await fetch(new URL(name + Q, V)); if (!r.ok) throw new Error(name + ' ' + r.status); if (!r.body) { const b = await r.arrayBuffer(); seen(b.byteLength); return b; }
@@ -20,7 +20,7 @@ let ready = null, job = 0; const line = [];
 async function work() {
   if (work.on) return; work.on = true;
   while (line.length) { const { id, key, ids, who, slow } = line.shift(); if (key !== job) continue;
-    try { const t = performance.now(), big = a => new ort.Tensor('int64', BigInt64Array.from(a.map(BigInt)), [1, a.length]), r = await S.run({ input: big(ids), input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(ids.length)]), [1]), scales: new ort.Tensor('float32', Float32Array.from([.667, slow, .8]), [3]), sid: new ort.Tensor('int64', BigInt64Array.from([BigInt(who)]), [1]) });
+    try { const t = performance.now(), big = a => new ort.Tensor('int64', BigInt64Array.from(a.map(BigInt)), [1, a.length]), r = await S.run({ input: big(ids), input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(ids.length)]), [1]), scales: new ort.Tensor('float32', Float32Array.from([.333, slow, .6]), [3]), sid: new ort.Tensor('int64', BigInt64Array.from([BigInt(who)]), [1]) });
       const a = trim(r.output.data); r.output.dispose?.(); let top = 0; for (const x of a) if (x > top) top = x; else if (-x > top) top = -x; if (top > .01) { const k = .85 / top; for (let i = 0; i < a.length; i++) a[i] *= k; } postMessage({ id, key, a, ms: performance.now() - t }, [a.buffer]); }
     catch (e) { postMessage({ id, key, bad: String(e?.message || e) }); }
     await new Promise(k => setTimeout(k)); }
