@@ -1,0 +1,688 @@
+{
+ "book": "1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4",
+ "no": 1,
+ "title": "Introducing One Another",
+ "lang": "en",
+ "from": 7,
+ "to": 9,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-01",
+ "at": "2026-12-31T20:10:06.679Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "How do you greet your teacher in the afternoon, and how do you introduce your best friend to the class?",
+ "goal": "You will be able to greet people at different times of the day, introduce yourself with your name, hobby, and place, and present your friend to others.",
+ "summary": [
+  {
+   "h": "Greet people properly depending on the time of day",
+   "t": "Sun comes up and you say Good morning. After two in the afternoon say Good afternoon. Sun goes down and you say Good evening. Greeting changes as the sun moves across sky.",
+   "ex": "Meet your teacher at 4 p.m. in the schoolyard. Say Good afternoon to her.",
+   "slip": "Many people say good morning all day long. Change your greeting with the time of day.",
+   "key": "Morning, afternoon, evening: each gets its own greeting.",
+   "show": {
+    "k": "flow",
+    "title": "Greetings by time",
+    "a": [
+     "In the morning",
+     "After 2 p.m.",
+     "After sunset"
+    ],
+    "b": [
+     "Good morning",
+     "Good afternoon",
+     "Good evening"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Introduce yourself by sharing your name, hobby, and place",
+   "t": "Stand before your new class on day one. Everyone wants to know who you are. Speak your name, your hobby, and your home. Now your new classmates know you very well.",
+   "ex": "I am Anis. I like drawing pictures and I live in Sylhet.",
+   "slip": "Some students say only their name. Share your hobby and home so friends know you better.",
+   "key": "Name, hobby, place: that is how you introduce yourself.",
+   "show": {
+    "k": "parts",
+    "title": "Introducing yourself",
+    "a": [
+     "I am Fariha",
+     "I like to play",
+     "I live in Safipur"
+    ],
+    "b": [
+     "Your name",
+     "Your hobby",
+     "Your home place"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Morning greetings start the school day nicely",
+   "t": "When you walk into your classroom in the morning, you can say good morning to your teacher. Teacher Nasima Begum smiles and tells the class welcome to your new room. Hearing kind words makes everyone feel happy and ready to learn. This friendly hello is called a morning greeting.",
+   "ex": "Say good morning to your mother when you wake up in your Dhaka home.",
+   "key": "A bright good morning makes school feel like home.",
+   "p": 7
+  },
+  {
+   "h": "Students answer the teacher back with bright smiles",
+   "t": "When the teacher greets the room, all the children stand up straight. They say good morning right back and tell her they are very glad to see her today. This polite answer shows you care about your teacher. We call this a happy classroom reply.",
+   "ex": "Stand up and tell your teacher good morning with a loud clear voice.",
+   "key": "Always answer a greeting with a happy smile.",
+   "p": 7
+  },
+  {
+   "h": "The teacher tells us we will learn to talk about friends",
+   "t": "Teacher Nasima Begum holds up her book and says let us introduce one another today. This means we will take turns telling the class about the people sitting next to us. Learning about each other helps us become good friends. This plan is called a classroom introduction lesson.",
+   "ex": "Turn to your seatmate in school and say let us learn together today.",
+   "key": "Learning about friends makes school fun.",
+   "p": 7
+  },
+  {
+   "h": "Fariha tells us where she lives and what she loves",
+   "t": "Fariha stands by her desk and tells everyone her home is in Safipur village. She adds that she loves to run and play games with her friends outside. Sharing your home town and your favorite game helps people know you. This short story about yourself is called a personal detail.",
+   "ex": "Think of your own village or town and the game you play after school.",
+   "key": "Name your home and your fun game so friends know you.",
+   "p": 7
+  },
+  {
+   "h": "Shuvo tells us his age and his hobby",
+   "t": "Shuvo holds up nine fingers to show he is nine years old today. He tells the class his favorite hobby is to make paper kites that fly high in the sky. Telling your age and what you love to make is very exciting. We call this sharing your personal facts.",
+   "ex": "Tell your brother you are nine years old and love to draw pictures.",
+   "key": "Share your age and your hobby with pride.",
+   "show": {
+    "k": "parts",
+    "title": "Shuvo's facts",
+    "a": [
+     "Nine years old",
+     "Make kites"
+    ],
+    "b": [
+     "His age",
+     "His hobby"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Present your friend to the class by using special phrases",
+   "t": "Help your classmate make new friends today. Point to your classmate and say meet my friend. Tell the class their name, hobby, and home. Use he or she when talking about them.",
+   "ex": "Hello everyone, meet my friend Mina. She likes to read books.",
+   "slip": "Many students say I when talking about a friend. Use he or she for your friend.",
+   "key": "Meet my friend, then tell their name, hobby, and home.",
+   "show": {
+    "k": "compare",
+    "title": "Me | My friend",
+    "a": [
+     "Stating name",
+     "Stating hobby",
+     "Stating home"
+    ],
+    "b": [
+     "I am Shuvo",
+     "I like to make kites",
+     "I live in Safipur"
+    ],
+    "c": [
+     "Meet my friend Shuvo",
+     "He likes to make kites",
+     "He lives in Safipur"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The student profile table shows how to share facts",
+   "t": "Look at the big table on page two of your English book. It shows your name, your hobby, and your home place clearly in rows. When you want to talk about a friend, you use special words like now meet my friend, she likes to, and she lives in. This guide page is called a profile table.",
+   "ex": "Point to the table in your book and read the words out loud.",
+   "key": "Use the profile table to speak about your friend.",
+   "show": {
+    "k": "parts",
+    "title": "Profile table guide",
+    "a": [
+     "Name and hobby",
+     "Now meet my friend",
+     "She lives in"
+    ],
+    "b": [
+     "Talk about yourself",
+     "Point to your friend",
+     "Tell their home place"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Students practice pairwork by drawing and writing together",
+   "t": "Sit with a partner at your desk and draw a picture of each other on paper. Then fill in the missing blanks on your worksheet with your names, hobbies, and homes. Working together with a classmate like this is called pairwork practice.",
+   "ex": "Draw your desk partner in your exercise book right now.",
+   "key": "Draw your friend and write their details together.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of pairwork",
+    "a": [
+     "Sit in pairs",
+     "Draw a picture",
+     "Complete sentences"
+    ],
+    "b": [
+     "Face your friend",
+     "Draw each other on paper",
+     "Write names and hobbies"
+    ]
+   },
+   "p": 9
+  }
+ ],
+ "words": [
+  {
+   "w": "Greetings",
+   "m": "Polite words said when meeting someone"
+  },
+  {
+   "w": "Hobby",
+   "m": "An activity you love doing for fun"
+  },
+  {
+   "w": "Introduce",
+   "m": "To help people get to know each other"
+  },
+  {
+   "w": "Friend",
+   "m": "A person you like and play with"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What greeting do you use after 2 p.m.?",
+   "a": "Good afternoon"
+  },
+  {
+   "q": "What greeting do you use after sunset?",
+   "a": "Good evening"
+  },
+  {
+   "q": "What greeting did Nasima Begum use in the morning?",
+   "a": "Good morning"
+  },
+  {
+   "q": "Where does Fariha live?",
+   "a": "Safipur"
+  },
+  {
+   "q": "What is Shuvo's hobby?",
+   "a": "To make kites"
+  },
+  {
+   "q": "How do you start presenting your friend?",
+   "a": "Hello, everyone. Meet my friend..."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which greeting should you use when you meet your teacher at 9 a.m.?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Good night"
+   ],
+   "a": 0,
+   "why": "In the morning hours, we always say good morning.",
+   "p": 9,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Your clock shows 3:30 p.m. What greeting is correct?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Good day"
+   ],
+   "a": 1,
+   "why": "After 2 p.m. in the afternoon, we greet people with good afternoon.",
+   "p": 9,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "You meet a friend after the sun has set. What should you say?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Goodbye"
+   ],
+   "a": 2,
+   "why": "After sunset, we use the greeting good evening.",
+   "p": 9,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "How old is Shuvo according to the lesson?",
+   "o": [
+    "8 years old",
+    "9 years old",
+    "10 years old",
+    "11 years old"
+   ],
+   "a": 1,
+   "why": "Shuvo says I am 9 years old.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Where does Fariha live?",
+   "o": [
+    "Safipur",
+    "Sylhet",
+    "Dhaka",
+    "Khulna"
+   ],
+   "a": 0,
+   "why": "Fariha says she lives in Safipur.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What is Shuvo's favourite hobby?",
+   "o": [
+    "Playing football",
+    "Making kites",
+    "Catching fish",
+    "Planting trees"
+   ],
+   "a": 1,
+   "why": "Shuvo mentions that he likes to make kites.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What is the name of the English teacher in Unit 1?",
+   "o": [
+    "Nasima Begum",
+    "Fariha Sultana",
+    "Salma Akhter",
+    "Farhana Rahman"
+   ],
+   "a": 0,
+   "why": "The teacher introduces herself as Nasima Begum.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "When introducing your friend to the class, how do you start?",
+   "o": [
+    "Goodbye everyone",
+    "Hello everyone, meet my friend",
+    "Listen to me",
+    "Who are you"
+   ],
+   "a": 1,
+   "why": "The dialogue shows Shuvo and Fariha saying Hello everyone, meet my friend.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "If your friend is a girl, which word do you use for her hobbies?",
+   "o": [
+    "He likes",
+    "She likes",
+    "They like",
+    "You like"
+   ],
+   "a": 1,
+   "why": "For a female friend, we use she likes.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Which sentence correctly introduces a place where your friend lives?",
+   "o": [
+    "She/he lives in Safipur",
+    "She/he live in Safipur",
+    "She/he living in Safipur",
+    "She/he lived in Safipur"
+   ],
+   "a": 0,
+   "why": "The correct grammar pattern from the table is she/he lives in followed by the place.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Why do we introduce ourselves to new classmates?",
+   "o": [
+    "To get to know one another",
+    "To buy new books",
+    "To find the classroom",
+    "To sing a song"
+   ],
+   "a": 0,
+   "why": "Introductions help people learn each other's names and hobbies to become friends.",
+   "p": 7,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What did the students say when the teacher greeted them in the morning?",
+   "o": [
+    "Good morning, teacher.",
+    "Good afternoon, teacher.",
+    "Goodbye, teacher.",
+    "Good evening, teacher."
+   ],
+   "a": 0,
+   "why": "The students reply with Good morning, teacher.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What did the teacher say before starting introductions?",
+   "o": [
+    "Let's introduce one another today.",
+    "Let's write a story today.",
+    "Let's draw a picture today.",
+    "Let's sing a song today."
+   ],
+   "a": 0,
+   "why": "Teacher Nasima Begum says Let's introduce one another today.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which word fills the blank: I like ___ (hobby)?",
+   "o": [
+    "to play",
+    "playing is",
+    "played",
+    "playful"
+   ],
+   "a": 0,
+   "why": "The table shows I like to followed by the hobby activity.",
+   "p": 8,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "How did the students feel when they met their new English teacher?",
+   "o": [
+    "Happy to see her",
+    "Sad to see her",
+    "Angry with her",
+    "Afraid of her"
+   ],
+   "a": 0,
+   "why": "The students say We are happy to see you.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  }
+ ],
+ "fill": [
+  {
+   "t": "After 2 p.m., we greet someone by saying Good ___.",
+   "o": [
+    "afternoon",
+    "morning",
+    "evening"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "When introducing yourself, you state your name, hobby, and ___.",
+   "o": [
+    "place",
+    "school",
+    "teacher"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "When presenting a male friend, you say he ___ to make kites.",
+   "o": [
+    "likes",
+    "like",
+    "liking"
+   ],
+   "a": 0,
+   "s": 7
+  }
+ ],
+ "match": [
+  [
+   "Morning greeting",
+   "Good morning"
+  ],
+  [
+   "Greeting after 2 p.m.",
+   "Good afternoon"
+  ],
+  [
+   "Greeting after sunset",
+   "Good evening"
+  ],
+  [
+   "Fariha's home",
+   "Safipur"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Me",
+   "My Friend"
+  ],
+  "items": [
+   [
+    "I'm Fariha",
+    0
+   ],
+   [
+    "I like to play",
+    0
+   ],
+   [
+    "I live in Safipur",
+    0
+   ],
+   [
+    "Meet my friend Shuvo",
+    1
+   ],
+   [
+    "He likes to make kites",
+    1
+   ],
+   [
+    "She lives in Safipur",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Order of greeting expressions through the day",
+  "items": [
+   "Good morning",
+   "Good afternoon",
+   "Good evening"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer these questions based on the lesson.",
+   "parts": [
+    {
+     "q": "What greeting do you use at 10 a.m.?",
+     "m": 2,
+     "a": "Good morning"
+    },
+    {
+     "q": "What is Shuvo's hobby?",
+     "m": 2,
+     "a": "To make kites"
+    },
+    {
+     "q": "How do you introduce your friend to the class?",
+     "m": 3,
+     "a": "Hello, everyone. Meet my friend..."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What do you like to do with your best friend after school?",
+  "How would you greet your head teacher if you met them at 5 p.m.?"
+ ],
+ "lab": "trace",
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "Greeting your teacher",
+   "text": "You meet your English teacher Nasima Begum at school at 3:00 p.m. How should you greet her?",
+   "options": [
+    {
+     "t": "Good morning, teacher!",
+     "ok": false,
+     "say": "It is 3:00 p.m., so the morning has passed."
+    },
+    {
+     "t": "Good afternoon, teacher!",
+     "ok": true,
+     "say": "Great! After 2:00 p.m., we say Good afternoon."
+    },
+    {
+     "t": "Good evening, teacher!",
+     "ok": false,
+     "say": "The sun has not set yet, so it is not evening."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 1,
+   "title": "tap everything that belongs in your self-introduction",
+   "text": "Choose the three things you should tell your new class.",
+   "options": [
+    {
+     "t": "Your name",
+     "ok": true,
+     "say": "Yes, friends need to know what to call you."
+    },
+    {
+     "t": "Your hobby",
+     "ok": true,
+     "say": "Yes, sharing what you like to do helps make friends."
+    },
+    {
+     "t": "Where you live",
+     "ok": true,
+     "say": "Yes, your town or village tells where you come from."
+    },
+    {
+     "t": "What you ate for breakfast",
+     "ok": false,
+     "say": "Breakfast menu is not part of a basic self-introduction."
+    },
+    {
+     "t": "Your shoe size",
+     "ok": false,
+     "say": "Shoe size is not needed when introducing yourself."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 7,
+   "title": "Introducing your friend",
+   "text": "You want to introduce Shuvo to the class. Shuvo is 9 years old and likes making kites. Which sentence is correct?",
+   "options": [
+    {
+     "t": "Meet my friend Shuvo. He likes to make kites.",
+     "ok": true,
+     "say": "Correct! You used 'he' and shared his hobby."
+    },
+    {
+     "t": "I like to make kites and I live in Safipur.",
+     "ok": false,
+     "say": "That introduces yourself, not your friend Shuvo."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.27,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 7,
+   "x": 0.37,
+   "y": 0.86,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 7,
+   "x": 0.62,
+   "y": 0.86,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 8,
+   "x": 0.27,
+   "y": 0.27,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 8,
+   "x": 0.72,
+   "y": 0.27,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.7,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.32,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.66,
+   "k": "q",
+   "i": 1
+  }
+ ]
+}
