@@ -1,0 +1,242 @@
+{
+ "1": {
+  "at": "2026-12-31T11:44:37.383Z",
+  "title": "Natural Numbers and Fractions",
+  "from": 6,
+  "to": 49,
+  "pages": 44,
+  "read": 44,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 16,
+    "steps": 14,
+    "q": 10,
+    "asked": 10,
+    "d3": 1
+   },
+   {
+    "from": 17,
+    "to": 27,
+    "steps": 21,
+    "q": 6,
+    "asked": 6,
+    "d3": 1
+   },
+   {
+    "from": 28,
+    "to": 38,
+    "steps": 14,
+    "q": 5,
+    "asked": 5,
+    "d3": 1
+   },
+   {
+    "from": 39,
+    "to": 49,
+    "steps": 16,
+    "q": 10,
+    "asked": 10,
+    "d3": 1
+   }
+  ],
+  "steps": 65,
+  "q": 31,
+  "d3": 4,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 72,
+  "found": [
+   {
+    "p": 6,
+    "t": "Natural numbers are used for counting objects, starting 1, 2, 3, 4, 5, 6, 7, 8 and so on."
+   },
+   {
+    "p": 6,
+    "t": "Numbers except zero are natural numbers."
+   },
+   {
+    "p": 6,
+    "t": "The first nine digits are significant."
+   },
+   {
+    "p": 6,
+    "t": "Numeration is writing numbers using these digits."
+   },
+   {
+    "p": 7,
+    "t": "Larger places are thousands, Ajut, Lac, Nijut, and Crore."
+   },
+   {
+    "p": 7,
+    "t": "In 333, the right 3 is 3, the middle 3 is 30, and the left 3 is 300."
+   },
+   {
+    "p": 9,
+    "t": "The greatest single-digit number is 9."
+   },
+   {
+    "p": 9,
+    "t": "The greatest seven-digit number is 9,999,999."
+   },
+   {
+    "p": 9,
+    "t": "The smallest seven-digit number is 1,000,000."
+   },
+   {
+    "p": 10,
+    "t": "The International Counting System uses groups of three: Ones, Thousands, Millions, Billions."
+   },
+   {
+    "p": 10,
+    "t": "A comma is placed after every three digits from the right in the International system."
+   },
+   {
+    "p": 10,
+    "t": "One million is 1,000,000."
+   },
+   {
+    "p": 10,
+    "t": "One billion is 1,000,000,000."
+   },
+   {
+    "p": 13,
+    "t": "Prime numbers have only two factors: 1 and the number itself, like 2, 5, 13."
+   },
+   {
+    "p": 13,
+    "t": "Composite numbers have more than two factors, like 6, 9, 12."
+   },
+   {
+    "p": 14,
+    "t": "A number is divisible by 2 if its ones digit is 0, 2, 4, 6, or 8."
+   },
+   {
+    "p": 14,
+    "t": "If both tens and ones digits are 0, it is also divisible by 4."
+   },
+   {
+    "p": 15,
+    "t": "A number is divisible by 5 if its ones digit is 0 or 5."
+   },
+   {
+    "p": 16,
+    "t": "A number is divisible by 6 if it is divisible by both 2 and 3."
+   },
+   {
+    "p": 17,
+    "t": "To find the greatest number from digits, arrange them from largest to smallest."
+   },
+   {
+    "p": 17,
+    "t": "To find the smallest, arrange from smallest to largest."
+   },
+   {
+    "p": 17,
+    "t": "Subtracting these gives a result."
+   },
+   {
+    "p": 17,
+    "t": "The sum of digits of that result can be checked for divisibility by 9."
+   },
+   {
+    "p": 17,
+    "t": "You can find missing digits in a number to make it divisible by 3 or 9 by testing digits 0-9."
+   },
+   {
+    "p": 17,
+    "t": "Exercises include finding prime numbers between 30 and 70, identifying co-prime pairs, and checking divisibility rules for 4 and 6."
+   },
+   {
+    "p": 18,
+    "t": "For example, factors of 12 are 1, 2, 3, 4, 6, 12."
+   },
+   {
+    "p": 18,
+    "t": "Factors of 30 are 1, 2, 3, 5, 6, 10, 15, 30."
+   },
+   {
+    "p": 19,
+    "t": "For three numbers like 28, 48, and 72, find the H.C.F. of two, then find the H.C.F. of that result and the third number."
+   },
+   {
+    "p": 19,
+    "t": "The Lowest Common Multiple (L.C.M.) is the smallest number that is a multiple of given numbers."
+   },
+   {
+    "p": 19,
+    "t": "Multiples of 4 are 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48."
+   },
+   {
+    "p": 19,
+    "t": "Multiples of 6 are 6, 12, 18, 24, 30, 36, 42, 48."
+   },
+   {
+    "p": 19,
+    "t": "Multiples of 8 are 8, 16, 24, 32, 40, 48."
+   },
+   {
+    "p": 20,
+    "t": "The L.C.M. of 4, 6, and 8 is 24 because it is the smallest number appearing in all their lists of multiples."
+   },
+   {
+    "p": 20,
+    "t": "The L.C.M. is the product of all divisors and the numbers in the last row."
+   },
+   {
+    "p": 21,
+    "t": "You can find the L.C.M. of 30, 36, and 40 by listing their prime factors: 30=2x3x5, 36=2x2x3x3, 40=2x2x2x5."
+   },
+   {
+    "p": 21,
+    "t": "H.C.F. can also be found by division for three numbers by finding the H.C.F. of two, then the H.C.F. of that result and the third number."
+   },
+   {
+    "p": 22,
+    "t": "To find the greatest number that divides two numbers with remainders, subtract the remainders first, then find the H.C.F. of the results."
+   },
+   {
+    "p": 22,
+    "t": "To find the smallest number that leaves a remainder when divided, find the L.C.M. of the divisors and then adjust based on the remainder."
+   },
+   {
+    "p": 23,
+    "t": "To find the H.C.F. of numbers of fruits remaining after some rot, subtract the rotted amount from each total first."
+   },
+   {
+    "p": 24,
+    "t": "The H.C.F. of 156, 221, and 390 is 13."
+   }
+  ],
+  "left": [],
+  "readIn": 55,
+  "writtenIn": 838,
+  "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it, gemini-3.5-flash-lite",
+  "clock": {
+   "read": [
+    4,
+    49,
+    46
+   ],
+   "check": [
+    8,
+    64,
+    112
+   ],
+   "3d": [
+    19,
+    4021,
+    306
+   ],
+   "add": [
+    4,
+    94,
+    135
+   ]
+  }
+ }
+}

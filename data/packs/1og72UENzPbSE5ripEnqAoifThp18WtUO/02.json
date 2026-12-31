@@ -1,0 +1,839 @@
+{
+ "book": "1og72UENzPbSE5ripEnqAoifThp18WtUO",
+ "no": 2,
+ "title": "The Purpose of God's Creation",
+ "lang": "en",
+ "from": 20,
+ "to": 28,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T11:51:12.432Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "Have you ever wondered why the world was created and what your special role is in taking care of it?",
+ "goal": "By the end of this lesson, you will be able to explain the purpose of God's creation, describe the mutual dependency of all living things, and identify your responsibility to protect the environment.",
+ "summary": [
+  {
+   "h": "The Act of Creation",
+   "t": "God created the world from nothing for His glory. He finished His work in six days and rested on the seventh. Everything He made was good.",
+   "p": 20
+  },
+  {
+   "h": "The Bible and Creation",
+   "t": "The first three chapters of Genesis in the Holy Bible describe the creation in detail. God created things not for His own fullness, but for the perfection and well-being of the universe. The seventh day is holy and devoted to God.",
+   "p": 20
+  },
+  {
+   "h": "The Mystery of Creation",
+   "t": "Creation is a mystery that shows God's power. God sent His Son to save and renew creation after humans sinned. We should understand this plan.",
+   "p": 21
+  },
+  {
+   "h": "Beauty and the Creator",
+   "t": "A poem by Kazi Nazrul Islam praises God's creation, mentioning the sky, stars, sea, mountains, and the beauty of nature. The first line of the Holy Bible (Gen 1:1) states that God created heaven and earth. God is the creator of everything visible and invisible. He has revealed Himself to humanity gradually. A mystery is something that cannot be explained easily. God has arranged everything perfectly.",
+   "p": 21
+  },
+  {
+   "h": "Mutual Dependency",
+   "t": "All creations are connected and depend on each other. The sun, water, and plants work together to support life. We must protect this harmony.",
+   "p": 22
+  },
+  {
+   "h": "Understanding Our Origin",
+   "t": "The Holy Bible provides a clear description of creation. We should know where we come from and where we are going, as well as the origin of all visible and invisible things. God formed a nation to reveal Himself more clearly.",
+   "p": 22
+  },
+  {
+   "h": "Nature's Gifts",
+   "t": "Nature provides us with food, medicine, and beauty. Sunlight, rain, and animals all play a part in our survival. We see God's vitality in these gifts.",
+   "p": 23
+  },
+  {
+   "h": "Harmony in Nature",
+   "t": "Elements like the sun, moon, stars, animals, seas, rivers, mountains, soil, and air exist in harmony. Water from seas and rivers evaporates to form clouds and comes down as rain, which increases soil fertility. Sunlight provides strength and warmth.",
+   "p": 23
+  },
+  {
+   "h": "The Usefulness of Creation",
+   "t": "We depend on trees for oxygen, food, clothes, medicine, furniture, and firewood. Animals help maintain the balance of nature. Some birds eat insects that harm crops, and rats are controlled by snakes. Birds, butterflies, and grasshoppers increase the beauty of nature. Flowers are used for worship, decoration, and to welcome guests. The scent of flowers refreshes our mind, and bees collect honey from them for our use.",
+   "p": 23
+  },
+  {
+   "h": "Our Responsibility",
+   "t": "God made us co-workers to protect His creation. We must not misuse resources like air and water. We should respect all life.",
+   "p": 24
+  },
+  {
+   "h": "Lessons from Creation",
+   "t": "We gain satisfaction by understanding the mutual dependency of creation through knowledge and faith. The Book of Wisdom teaches us to love everything God created and not to hate it. Every creation has its own characteristics and life. Nature is currently being oppressed by industrialization and needs rest to be enriched. A poem describes the natural resources like water, fruit, milk, and grain.",
+   "p": 24
+  },
+  {
+   "h": "Living with Respect",
+   "t": "All land is holy, just as the place where Moses met God. We show our love for God by caring for our neighbors and the environment. Simple living helps save resources.",
+   "p": 25
+  },
+  {
+   "h": "Service and Stewardship",
+   "t": "Helping the sick and the poor is a way to serve God. Our actions show our faith and care for God's creation. We should be like George and Misty.",
+   "p": 26
+  },
+  {
+   "h": "Review and Reflection",
+   "t": "We should reflect on how we treat nature. We can show God's love through our daily actions. We must plant trees and protect animals.",
+   "p": 27
+  }
+ ],
+ "words": [
+  {
+   "w": "Mystery",
+   "m": "Something that cannot be explained easily."
+  },
+  {
+   "w": "Dependency",
+   "m": "The state of relying on others for support."
+  },
+  {
+   "w": "Stewardship",
+   "m": "The responsibility of taking care of something."
+  },
+  {
+   "w": "Vitality",
+   "m": "The state of being strong and active; life force."
+  },
+  {
+   "w": "Creation",
+   "m": "Everything that God has made."
+  },
+  {
+   "w": "Harmony",
+   "m": "A state of peaceful agreement and balance."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who is the creator of all things?",
+   "a": "God is the creator of all things."
+  },
+  {
+   "q": "How long did it take God to create the world?",
+   "a": "God created the world in six days and rested on the seventh."
+  },
+  {
+   "q": "Why did God create the world?",
+   "a": "For His glory and the well-being of the universe."
+  },
+  {
+   "q": "What is a mystery?",
+   "a": "Something that cannot be explained easily."
+  },
+  {
+   "q": "How can we show our love for God?",
+   "a": "By loving and caring for His creations."
+  },
+  {
+   "q": "What is our responsibility toward creation?",
+   "a": "To protect and save it, not to ruin it."
+  },
+  {
+   "q": "Why is the seventh day special?",
+   "a": "It is a holy day devoted to God."
+  },
+  {
+   "q": "What does 'dominate' mean in this context?",
+   "a": "To rule and save, not to ruin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was the condition of the world before creation?",
+   "o": [
+    "Deep darkness",
+    "Full of light",
+    "Already perfect",
+    "A busy place"
+   ],
+   "a": 0,
+   "why": "The text states the universe was dark and empty before creation.",
+   "p": 20,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Why did God create the world?",
+   "o": [
+    "For His own fullness",
+    "For His glory",
+    "Because He was bored",
+    "To make money"
+   ],
+   "a": 1,
+   "why": "The text says He created everything for His glory.",
+   "p": 20,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What does the mystery of creation mean for Christians?",
+   "o": [
+    "It is a puzzle to ignore",
+    "It is important for our salvation",
+    "It is only for scientists",
+    "It is not important"
+   ],
+   "a": 1,
+   "why": "The text explains that the mystery of creation is important in our Christian life and connected to our salvation.",
+   "p": 21,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What happens when humans sin against creation?",
+   "o": [
+    "It becomes more beautiful",
+    "It stays the same",
+    "The beauty is destroyed",
+    "It becomes richer"
+   ],
+   "a": 2,
+   "why": "The text states that human beings have destroyed the beauty of creation with their sins.",
+   "p": 21,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Why are all creations mutually dependent?",
+   "o": [
+    "Because they are all alive",
+    "Because they are connected and related",
+    "Because God made them that way for fun",
+    "Because they have no choice"
+   ],
+   "a": 1,
+   "why": "The text says all His creations are mutually connected and related.",
+   "p": 22,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What is the role of sunlight in nature?",
+   "o": [
+    "It makes plants grow",
+    "It causes pollution",
+    "It is only for night time",
+    "It is not important"
+   ],
+   "a": 0,
+   "why": "The text explains that sunlight helps trees, vegetables, and crops grow.",
+   "p": 23,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "How do birds help the environment?",
+   "o": [
+    "They eat crops",
+    "They keep it clean by eating rotten things",
+    "They make too much noise",
+    "They do nothing"
+   ],
+   "a": 1,
+   "why": "The text mentions that crows and vultures keep our environment clean by eating rotten things.",
+   "p": 23,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is our duty as God's co-workers?",
+   "o": [
+    "To use everything for luxury",
+    "To protect all His creations",
+    "To ignore nature",
+    "To dominate and ruin"
+   ],
+   "a": 1,
+   "why": "The text states that we are God's co-workers to protect all His creations.",
+   "p": 24,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Why should we not misuse natural resources?",
+   "o": [
+    "Because they are for our luxury",
+    "Because they are not for ourselves",
+    "Because they are infinite",
+    "Because they are ugly"
+   ],
+   "a": 1,
+   "why": "The text says natural resources are not for ourselves.",
+   "p": 24,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "What did the burning bush incident teach Moses?",
+   "o": [
+    "That the land was holy",
+    "That he should run away",
+    "That he should build a house",
+    "That he should cut the trees"
+   ],
+   "a": 0,
+   "why": "The text says God told Moses to take off his shoes because he stood in a holy place.",
+   "p": 25,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "How can we show a positive attitude toward creation?",
+   "o": [
+    "By polluting the air",
+    "By taking care of all creations",
+    "By ignoring the needs of others",
+    "By wasting water"
+   ],
+   "a": 1,
+   "why": "The text says taking care of all creations shows our positive attitude.",
+   "p": 25,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "What does George's service represent?",
+   "o": [
+    "Showing off his wealth",
+    "Care for God's creation and service to God",
+    "A way to become famous",
+    "A way to ignore the poor"
+   ],
+   "a": 1,
+   "why": "The text says his actions show care for God's creation and service to God.",
+   "p": 26,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "What is the purpose of visiting the sick?",
+   "o": [
+    "To become famous",
+    "To help and do good for others",
+    "To achieve success",
+    "To fulfill the world"
+   ],
+   "a": 1,
+   "why": "The text says the purpose is to help and do good for others.",
+   "p": 26,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "What is the main difference between James and Subash?",
+   "o": [
+    "James loves nature, Subash does not",
+    "James plants trees, Subash cuts them",
+    "Subash loves nature, James does not",
+    "There is no difference"
+   ],
+   "a": 2,
+   "why": "The text contrasts James, who cuts trees, with Subash, who loves nature and plants trees.",
+   "p": 27,
+   "lv": 3,
+   "s": 13
+  },
+  {
+   "q": "How does Misty take care of God's creation?",
+   "o": [
+    "By destroying the garden",
+    "By using natural materials to create art",
+    "By not working at all",
+    "By wasting resources"
+   ],
+   "a": 1,
+   "why": "The text says Misty uses natural materials to create art, showing she takes care of God's creation.",
+   "p": 27,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "What is one way to show God's love?",
+   "o": [
+    "By hating His creation",
+    "By loving His creations",
+    "By ignoring His creation",
+    "By destroying His creation"
+   ],
+   "a": 1,
+   "why": "The text states that by loving His creations we can show our love to God.",
+   "p": 20,
+   "lv": 1,
+   "s": 13
+  }
+ ],
+ "fill": [
+  {
+   "t": "God created the world from ___.",
+   "o": [
+    "nothing",
+    "chaos",
+    "light"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The mystery of creation is important to our ___.",
+   "o": [
+    "salvation",
+    "wealth",
+    "fame"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "All of God's creations are mutually ___.",
+   "o": [
+    "connected",
+    "isolated",
+    "separate"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Sunlight provides us with ___ and keeps us healthy.",
+   "o": [
+    "strength",
+    "money",
+    "food"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "We are God's ___ in protecting creation.",
+   "o": [
+    "co-workers",
+    "slaves",
+    "masters"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "All land is ___ because it belongs to God.",
+   "o": [
+    "holy",
+    "empty",
+    "private"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "George's service shows his care for God's ___.",
+   "o": [
+    "creation",
+    "money",
+    "business"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "We should ___ trees to help the environment.",
+   "o": [
+    "plant",
+    "cut",
+    "burn"
+   ],
+   "a": 0,
+   "s": 13
+  }
+ ],
+ "match": [
+  [
+   "Sunlight",
+   "Provides strength and warmth"
+  ],
+  [
+   "Rain",
+   "Increases soil fertility"
+  ],
+  [
+   "Flowers",
+   "Used for worship and decoration"
+  ],
+  [
+   "Crows",
+   "Keep environment clean"
+  ],
+  [
+   "Bees",
+   "Collect honey"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Natural Resources",
+   "Human Actions"
+  ],
+  "items": [
+   [
+    "Water",
+    0
+   ],
+   [
+    "Air",
+    0
+   ],
+   [
+    "Soil",
+    0
+   ],
+   [
+    "Planting trees",
+    1
+   ],
+   [
+    "Helping the sick",
+    1
+   ],
+   [
+    "Protecting animals",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Days of Creation",
+  "items": [
+   "God created the universe",
+   "God created everything in six days",
+   "God rested on the seventh day"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Your friend wants to cut down a tree in the school garden to make space for a game.",
+   "parts": [
+    {
+     "q": "Is this a good idea? (1 mark)",
+     "m": 1,
+     "a": "No, it is not a good idea."
+    },
+    {
+     "q": "Why or why not? (2 marks)",
+     "m": 2,
+     "a": "Trees are part of God's creation and are essential for our environment. They provide oxygen and help maintain balance."
+    },
+    {
+     "q": "What should you tell your friend? (3 marks)",
+     "m": 3,
+     "a": "I should explain that we have a responsibility to protect God's creation and that the tree is important for the school environment."
+    },
+    {
+     "q": "What alternative solution can you suggest? (4 marks)",
+     "m": 4,
+     "a": "I can suggest playing the game in an open area that does not require cutting down the tree, or planting a new tree elsewhere to replace the lost greenery."
+    }
+   ]
+  },
+  {
+   "stem": "You see a neighbor who is sick and alone.",
+   "parts": [
+    {
+     "q": "What is your duty? (1 mark)",
+     "m": 1,
+     "a": "My duty is to help and care for them."
+    },
+    {
+     "q": "Why is this important? (2 marks)",
+     "m": 2,
+     "a": "Because we are all God's creation and we should show love to others as God loves us."
+    },
+    {
+     "q": "How can you help? (3 marks)",
+     "m": 3,
+     "a": "I can visit them, bring them food or medicine, and offer my support."
+    },
+    {
+     "q": "How does this relate to the lesson? (4 marks)",
+     "m": 4,
+     "a": "This relates to the lesson because it shows we are co-workers with God, and caring for others is a way to serve God and show our love for His creation."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you help take care of the plants and animals in your own home or school?",
+  "What is one thing you can do this week to show your love for God's creation?"
+ ],
+ "scenes": [
+  {
+   "title": "The Act of Creation",
+   "at": 0,
+   "parts": [
+    {
+     "n": "Earth",
+     "d": "The world God created for us to live in.",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      2,
+      2,
+      2
+     ],
+     "c": "#4488ff"
+    },
+    {
+     "n": "Sun",
+     "d": "The source of light and energy for all life.",
+     "s": "sphere",
+     "p": [
+      0,
+      3,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#ffff00"
+    },
+    {
+     "n": "Cloud 1",
+     "d": "making the atmosphere for life.",
+     "s": "sphere",
+     "p": [
+      -1.5,
+      2,
+      0
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#ffffff",
+     "o": 0.8
+    },
+    {
+     "n": "Cloud 1 Part 2",
+     "d": "part of the cloud structure.",
+     "s": "sphere",
+     "p": [
+      -1.8,
+      2.2,
+      0
+     ],
+     "z": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "c": "#8890a8",
+     "o": 0.8
+    },
+    {
+     "n": "Cloud 2",
+     "d": "making the atmosphere for air to breathe.",
+     "s": "sphere",
+     "p": [
+      1.5,
+      2.5,
+      0
+     ],
+     "z": [
+      0.04,
+      0.5,
+      0.5
+     ],
+     "c": "#ffffff",
+     "o": 0.8
+    },
+    {
+     "n": "Water",
+     "d": "the oceans and oceans of water.",
+     "s": "ellipsoid",
+     "p": [
+      0,
+      -0.5,
+      0
+     ],
+     "z": [
+      2.2,
+      0.5,
+      2.2
+     ],
+     "c": "#0000ff",
+     "o": 0.15
+    },
+    {
+     "n": "use of water for life'            : ",
+     "d": "",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "c": "#0000ff",
+     "o": 0.15
+    },
+    {
+     "n": "Land",
+     "d": "",
+     "s": "sphere",
+     "p": [
+      0,
+      0,
+      0
+     ],
+     "z": [
+      1,
+      0.5,
+      1
+     ],
+     "c": "#884422"
+    },
+    {
+     "n": "a tree",
+     "d": "",
+     "s": "cylinder",
+     "p": [
+      0.5,
+      -0.5,
+      0.5
+     ],
+     "z": [
+      0.1,
+      0.1,
+      1
+     ],
+     "c": "#8890a8",
+     "o": 0.5
+    },
+    {
+     "n": "leaves",
+     "d": "",
+     "s": "sphere",
+     "p": [
+      0.5,
+      0,
+      0.5
+     ],
+     "z": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "c": "#228822",
+     "o": 0.5
+    },
+    {
+     "n": "a tree 2",
+     "d": "reflection of life on earth.",
+     "s": "cylinder",
+     "p": [
+      1,
+      -0.5,
+      -1
+     ],
+     "z": [
+      0.1,
+      0.1,
+      0.8
+     ],
+     "c": "#442200",
+     "o": 0.5
+    },
+    {
+     "n": "leaves 2",
+     "d": "",
+     "s": "sphere",
+     "p": [
+      1,
+      -0.2,
+      -1
+     ],
+     "z": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "c": "#228822",
+     "o": 0.5
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You see a beautiful garden that God created. How do you treat it?",
+   "options": [
+    {
+     "t": "Pick flowers for no reason.",
+     "ok": false,
+     "say": "That's not very respectful to the beauty of God's work. Try again!"
+    },
+    {
+     "t": "Water the plants and enjoy the view.",
+     "ok": true,
+     "say": "Well done! You are caring for God's creation. That'            : "
+    },
+    {
+     "t": "Throw trash in the garden.",
+     "ok": false,
+     "say": "That's not very respectful to God' idea of harmony- Try again!"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 20,
+   "x": 0.25,
+   "y": 0.35,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 22,
+   "x": 0.25,
+   "y": 0.2,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 23,
+   "x": 0.25,
+   "y": 0.2,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 25,
+   "x": 0.25,
+   "y": 0.45,
+   "k": "q",
+   "i": 9
+  }
+ ]
+}

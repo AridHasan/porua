@@ -8487,7 +8487,17 @@
  },
  "1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Natural Numbers and Fractions",
+    "from": 6,
+    "to": 49,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 182,
   "toc": [
    {
@@ -8541,6 +8551,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1xhYuwb3edu8bLBxsfCn1foloMUArOYva": {
@@ -8599,10 +8613,11 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2
   },
   "skip": [
-   1
+   1,
+   2
   ]
  },
  "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-": {
@@ -9224,7 +9239,17 @@
  },
  "1LtY-DN7dvz17bwnlablW8OMjDSAVzlON": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থজীবন",
+    "from": 6,
+    "to": 20,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -9260,11 +9285,27 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1LpdPp-hzhOOgYTuvOqM7qe4I9vHLMm1E": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy Life",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 77,
   "toc": [
    {
@@ -9297,7 +9338,11 @@
     "from": 57,
     "to": 77
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1K74HUUVPok1vpoUAFvtB9v70SsS4ULMn": {
   "class": 6,
@@ -9424,7 +9469,19 @@
  },
  "1qOIvmKcAUEeK_hfqwMTLaJJJopbsjoHx": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 20,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 40,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -9457,7 +9514,11 @@
     "from": 55,
     "to": 73
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1MnUeQUpgNz83fslF3lCT-ttuWaPkrRs0": {
   "class": 3,
@@ -9730,7 +9791,19 @@
  },
  "1JkwvqcFXDAxHpQNOCdqK7N1c3B6P8-GB": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Agriculture in Our Life",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 22,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -9769,7 +9842,11 @@
     "from": 97,
     "to": 116
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1qh_BUX2LMauZZJKFawbsMELTbE7CtPmm": {
   "class": 6,
@@ -9916,7 +9993,17 @@
  },
  "133GxFnlHd-eIheS4PvDtyEVSCwf2rRia": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Preliminary Concept Of Home And Home Environment",
+    "from": 8,
+    "to": 18,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -10009,7 +10096,11 @@
     "from": 133,
     "to": 142
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1EZHcarOGPxX8zotAh-zuNhXa9HH8XrYk": {
   "class": 6,
@@ -10114,7 +10205,17 @@
  },
  "1yXWgJHUGfCU7Nw1BGT1iMBl8zeEqelS_": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "The History of Arts and Crafts Education in Bangladesh",
+    "from": 14,
+    "to": 19,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 72,
   "toc": [
    {
@@ -10136,11 +10237,25 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1RexfMFVRKH4R8S3J44J2W9PMkX90Jdvx": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আল্লাহর প্রতি ইমান",
+    "from": 18,
+    "to": 23,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -10161,11 +10276,27 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1ZKj_ig4py_GvUxRtsBhCLgJMhmShcrGX": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 11,
+    "to": 23,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -10201,11 +10332,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1qQWF-tcdgXyO_F7N0kllv26S6On5aWxT": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid",
+    "from": 6,
+    "to": 24,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 126,
   "toc": [
    {
@@ -10238,7 +10383,11 @@
     "from": 109,
     "to": 125
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "10DmphJ7IFpiwtiiN1zccRmJsdNg2YTVl": {
   "class": 6,
@@ -10388,7 +10537,17 @@
  },
  "1lyza8ziLMuotkD-jK18uhxVYbs7Bl3SW": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি",
+    "from": 6,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -10406,11 +10565,25 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1ug5XK-LMw4oyxSUt6dB3E35NHcKZUUGt": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Creator and Creation",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -10461,7 +10634,11 @@
     "from": 84,
     "to": 97
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1RA67guStXzeec5-SScE2scC2tVJwn08j": {
   "class": 6,
@@ -10518,7 +10695,17 @@
  },
  "14C5MLUg2HMm1w8nH7dyTeJ4J2BseCWSN": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরকে জানা",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -10581,11 +10768,25 @@
     "from": 94,
     "to": 101
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1og72UENzPbSE5ripEnqAoifThp18WtUO": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "The Purpose of God's Creation",
+    "from": 20,
+    "to": 28,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 113,
   "toc": [
    {
@@ -10655,7 +10856,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "13nH3rG-AWqTmjPBv83ohdRW1l3nDotvd": {
   "class": 6,
@@ -10735,7 +10940,19 @@
  },
  "1p51gqVQmeORUlxs1ZuwchkxYaHqZSs3H": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Gautama Buddha's Love for All Living Beings",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -10804,7 +11021,11 @@
     "from": 112,
     "to": 117
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "12tfybndKT3EjyeYgofS8wHWQoSrUU0FE": {
   "class": 6,
@@ -10845,7 +11066,19 @@
  },
  "1b3hRQyckERKpHfyG1CptWro-NbJf85x0": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "বিশেষ্যপদপ্রয়োগঃ",
+    "from": 14,
+    "to": 15,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 8,
+    "again": 0
+   }
+  ],
   "pages": 58,
   "toc": [
    {
@@ -10879,11 +11112,27 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1J8ojYQm-ArSuDshe3JDBqAdBj13rPyLN": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কাবুলিওয়ালা",
+    "from": 10,
+    "to": 17,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -10898,7 +11147,11 @@
     "from": 18,
     "to": 22
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "17-VmdNBgsDKqK4VhDW1fOaG9CE7GUbZA": {
   "class": 7,
