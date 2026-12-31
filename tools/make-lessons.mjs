@@ -119,6 +119,8 @@ async function ask(d, a, b, prompt, o) { try { return [{ a, b, ...(await bot.ask
 let turn = 0; const draft = (job, c) => { const k = job.id + ':' + c.no; return drafts.get(k) || drafts.set(k, { turn: ++turn, clock: {} }).get(k); }; // what is finished of a chapter, so a problem half-way never costs all of it
 /** The chapter that was started first goes first, with all its requests, so chapters finish one after another instead of all at the end. */
 const rank = (job, c, st) => 1e6 - draft(job, c).turn * 10 + st, timed = (job, c, st) => (ms, wait) => { const x = draft(job, c).clock[st] ||= { n: 0, ms: 0, wait: 0 }; x.n++; x.ms += ms; x.wait += wait; };
+/** Gemma writes. While every Gemma that may do a job is overloaded or used up, Flash-Lite stands in. */
+const writers = (not = '') => () => bot.up(WRITE.filter(m => m !== not)) ? WRITE : [...WRITE, ...LITES];
 const LITES = READERS.filter(m => !isGemma(m)), fast = () => set.fast !== false && bot.any(LITES);
 /** Is this enough to work with? A thin answer is not worth keeping. */
 const enough = (x, pages) => (x.summary || []).filter(s => s.h?.trim() && s.t?.trim()).length >= Math.max(3, pages * .4) && (x.quiz || []).length >= 5;
@@ -140,7 +142,7 @@ const reading = async (job, c) => { const D = draft(job, c); if (D.read) return 
 let ROOM = +(env.PART_TOKENS || 5500); // notes that go into one request
 /** Writes one part: steps, questions, 3D models, and two checks that every page and every fact is taught. */
 async function piece(job, c, L, P, step) {
-  const notes = P.notes.map(x => `[page ${x.p}] ${x.t}`).join('\n'), o = (st, schema, temperature, pr) => ({ schema, temperature, models: WRITE, pr: rank(job, c, pr), clock: timed(job, c, st), tag: tag(job, c, st) }), pics = P.pics;
+  const notes = P.notes.map(x => `[page ${x.p}] ${x.t}`).join('\n'), o = (st, schema, temperature, pr) => ({ schema, temperature, models: writers(), pr: rank(job, c, pr), clock: timed(job, c, st), tag: tag(job, c, st) }), pics = P.pics;
   const add = async (r, list) => { const v = (await bot.ask(askMore(job, c, L, list), o('add', MORE, .4, 4))).data.steps || [], ok = v.filter(s => s.h?.trim() && s.t?.trim()), has = new Set(ok.flatMap(s => s.of || [])); return { r: insert(r, ok.map(s => ({ ...s, p: P.notes.some(x => x.p === s.p) ? s.p : list[s.of?.[0]]?.p || P.notes[0].p }))), n: ok.length, left: list.filter((_, i) => !has.has(i)) }; };
   step('write');
   if (!P.core && fast() && !P.plain) try { const x = await bot.ask(askBoth(job, c, L, notes), { ...o('write', BOTH, .4, 2), models: LITES, only: true }); if (enough(x.data, P.notes.length)) { const y = split(x.data); P.core = y.core; P.quick = { data: y.quiz, model: x.model }; } } catch (x) { if (x.k === 'badkey' || x.k === 'big') throw x; }
@@ -159,7 +161,7 @@ async function piece(job, c, L, P, step) {
   // Another model answers every question without seeing the answers. Sums need working out, so those go to the other Gemma.
   step('check'); if (!P.said) { let said = [], rest = qs.map((_, i) => i); P.judge = '';
     if (P.facts) try { const v = await pickAnswers(q => judge(P.whole, q), qs); ({ said, rest } = v); if (v.used) P.judge = JUDGES[0]; } catch (x) { if (x.k === 'badkey') throw x; }
-    if (rest.length || !P.facts) { const v = await bot.ask(askCheck(rest.map(i => qs[i]), P.facts ? '' : notes, P.whole), { ...o('check', CHECK, 0, 4), not: P.quiz.model }); (v.data.answers || []).forEach((x, i) => { const k = rest[Number.isInteger(x.no) ? x.no : i]; if (k !== undefined) said[k] = x.pick; }); P.judge = [P.judge, v.model].filter(Boolean).join(' + ');
+    if (rest.length || !P.facts) { const v = await bot.ask(askCheck(rest.map(i => qs[i]), P.facts ? '' : notes, P.whole), { ...o('check', CHECK, 0, 4), not: P.quiz.model, models: writers(P.quiz.model) }); (v.data.answers || []).forEach((x, i) => { const k = rest[Number.isInteger(x.no) ? x.no : i]; if (k !== undefined) said[k] = x.pick; }); P.judge = [P.judge, v.model].filter(Boolean).join(' + ');
       if (!P.facts) { P.found = [...new Map((v.data.missed || []).filter(x => String(x.fact || '').trim().length > 8).map(x => [x.fact.trim(), { p: x.p, t: x.fact.trim() }])).values()].slice(0, 40); if (P.found.length) { const a = await add(r, P.found); r = a.r; P.left.push(...a.left); } } }
     P.said = said; P.full = r; }
   r = P.full; const said = P.said;

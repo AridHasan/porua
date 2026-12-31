@@ -27,18 +27,19 @@ function refusal(why) { let d = []; try { d = [].concat(JSON.parse(why))[0].erro
  * watch(event) hears about every request: what was asked, of which model, how long it took and what came back. */
 export function ai(models, watch = () => {}) {
   let count = 0, timer; const chain = [...models], found = [], out = new Set(), gone = new Set(), stats = {}, state = new Map(), queue = [], less = new Map();
-  /** per model: w = what was sent in the last minute, hold = Google asked to wait until then, cut = how much of the limit we dare to use, bn = tokens for one Bangla letter, pages = real tokens for each guessed one on pictures. Both are learned from the answers */
-  const st = m => state.get(m) || state.set(m, { w: [], hold: 0, cut: 1, at: 0, cap: Infinity, pages: 1 }).get(m), top = m => Math.min(pace(m).tpm, st(m).cap);
+  /** per model: w = what was sent in the last minute, hold = Google asked to wait until then, cut = how much of the limit we dare to use, bn = tokens for one Bangla letter, pages = real tokens for each guessed one on pictures. Both are learned from the answers.
+   * row = how often in a row the model was overloaded (503), rest = it is left alone until then, trial = one single request is finding out whether it is back */
+  const st = m => state.get(m) || state.set(m, { w: [], hold: 0, cut: 1, at: 0, cap: Infinity, pages: 1, row: 0, rest: 0, trial: false }).get(m), top = m => Math.min(pace(m).tpm, st(m).cap);
   /** 0 when this model can take n more tokens now, otherwise when to look again. */
   function when(m, n, t) {
-    const s = st(m), { rpm } = pace(m), lim = top(m) * s.cut; while (s.w.length && s.w[0].t <= t - MINUTE) s.w.shift(); if (t < s.hold) return s.hold; if (!s.w.length) return 0;
+    const s = st(m), { rpm } = pace(m), lim = top(m) * s.cut; while (s.w.length && s.w[0].t <= t - MINUTE) s.w.shift(); if (t < s.hold) return s.hold; if (t < s.rest) return s.rest; if (s.row && s.trial) return t + RETRY / 20; if (!s.w.length) return 0;
     const gap = s.w.at(-1).t + MINUTE / rpm * .8; if (t < gap) return gap; if (s.w.length >= rpm) return s.w[s.w.length - rpm].t + MINUTE;
     let sum = s.w.reduce((a, x) => a + x.n, 0); if (sum + n <= lim) return 0; for (const x of s.w) { sum -= x.n; if (sum + n <= lim) return x.t + MINUTE; } return s.w.at(-1).t + MINUTE;
   }
   /** Lets requests go in order: work that finishes a lesson first, then whoever waited longest. A model that an earlier request is waiting for is kept for it. */
   function pump() {
     clearTimeout(timer); const t = Date.now(), kept = new Set(); let next = Infinity; queue.sort((a, b) => b.pr - a.pr || a.no - b.no);
-    for (const q of [...queue]) { const ms = q.models(); let go = !ms.length ? null : undefined, slot; for (const m of ms) { if (kept.has(m)) continue; const n = q.size(m), at = when(m, n, t); if (!at) { go = m; st(m).w.push(slot = { t, n }); break; } next = Math.min(next, at); } if (go === undefined) { ms.forEach(m => kept.add(m)); continue; } queue.splice(queue.indexOf(q), 1); q.ok({ model: go, slot }); }
+    for (const q of [...queue]) { const ms = q.models(); let go = !ms.length ? null : undefined, slot; for (const m of ms) { if (kept.has(m)) continue; const n = q.size(m), at = when(m, n, t); if (!at) { go = m; st(m).w.push(slot = { t, n }); if (st(m).row) st(m).trial = true; break; } next = Math.min(next, at); } if (go === undefined) { ms.forEach(m => kept.add(m)); continue; } queue.splice(queue.indexOf(q), 1); q.ok({ model: go, slot }); }
     if (queue.length && next < Infinity) timer = setTimeout(pump, Math.max(3, next - t + 3));
   }
   const bn = { gemma: .55, gemini: .55 }, fam = m => isGemma(m) ? 'gemma' : 'gemini'; // models of one family count alike
@@ -52,7 +53,7 @@ export function ai(models, watch = () => {}) {
   /** How many requests are waiting in line for any of these models. */
   const line = ms => queue.filter(q => q.models().some(m => ms.includes(m))).length;
   async function request(prompt, { pdf, schema, temperature = .3, not = '', models: mine, pr = 0, think = false, pages: many, sharp = true, questions, only = false, clock }, tell) {
-    tell({ state: 'wait', prompt, schema }); const list = () => (typeof mine === 'function' ? mine() : mine) || chain; const drawn = m => isGemma(m) || pdf?.length > 13e6, each = m => !drawn(m) ? 600 : isGemma(m) && !sharp ? 560 : 1120, pages = many || pdf ? many || await PDFDocument.load(pdf, { ignoreEncryption: true }).then(d => d.getPageCount(), () => 8) : 0; let asked = false, pics, from = Date.now(), bad = 0, limits = 0, try1 = 0;
+    tell({ state: 'wait', prompt, schema }); const list = () => (typeof mine === 'function' ? mine() : mine) || chain; const drawn = m => isGemma(m) || pdf?.length > 13e6, each = m => !drawn(m) ? 600 : isGemma(m) && !sharp ? 560 : 1120, pages = many || pdf ? many || await PDFDocument.load(pdf, { ignoreEncryption: true }).then(d => d.getPageCount(), () => 8) : 0; let asked = false, pics, from = Date.now(), bad = 0, limits = 0, try1 = 0, since = 0;
     const [wide, plain] = letters(questions ? prompt + JSON.stringify(questions) : prompt), words = m => wide * bn[fam(m)] + plain / 3.6 + 400, size = m => Math.ceil(words(m) + pages * each(m) * st(m).pages), left = () => [...list(), ...found].filter((m, i, a) => !out.has(m) && a.indexOf(m) === i);
     const pick = () => { const ok = left().filter(m => size(m) <= top(m)), other = ok.filter(m => m !== not); return other.length ? other : ok; };
     for (;;) {
@@ -67,9 +68,9 @@ export function ai(models, watch = () => {}) {
       let status = 599, why = '', a; try {
         beat(+(env.FIRST_MS || 240000)); const r = await fetch(questions ? `${BASE}/decisions` : `${BASE}/models/${model}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, signal: stop.signal, body: JSON.stringify(questions ? { model, input: prompt, questions } : { contents: [{ parts: [...parts, { text }] }], generationConfig: cfg }) });
         status = r.status; if (r.ok) { status = 599; a = questions ? await r.json().then(j => ({ text: JSON.stringify(j.answers || null), use: { promptTokenCount: j.usage?.total_input_tokens } })) : await listen(r, () => beat()); status = a.bad ? a.bad.code || 500 : 200; why = a.bad ? JSON.stringify({ error: a.bad }) : ''; } else why = await r.text();
-      } catch (e) { why = stop.signal.aborted ? 'no answer for a long time' : e.cause?.code || e.message; } finally { clearTimeout(quiet); clearTimeout(dead); }
+      } catch (e) { why = stop.signal.aborted ? 'no answer for a long time' : e.cause?.code || e.message; } finally { clearTimeout(quiet); clearTimeout(dead); } if (z.trial) { z.trial = false; setTimeout(pump, 0); }
       if (status === 200) {
-        const n = a.use.promptTokenCount; if (n) { const f = fam(model); if (!pdf) { if (wide > 1500) bn[f] = Math.min(2, Math.max(.2, bn[f] * .5 + (n - plain / 3.6 - 400) / wide * .5)); } else z.pages = Math.min(3, Math.max(.2, z.pages * .7 + Math.max(0, n - words(model)) / (pages * each(model)) * .3)); slot.n = n; } z.cut = Math.min(1, z.cut + .02); s.calls++; s.tokens += n || slot.n; const ms = Date.now() - t0, wait = t0 - from; s.ms += ms; s.wait += wait; if (clock) clock(ms, wait, model);
+        const n = a.use.promptTokenCount; if (z.row) { if (z.row > 2) console.log(`  ${model} is answering again`); z.row = 0; z.rest = 0; } delete s.rest; if (n) { const f = fam(model); if (!pdf) { if (wide > 1500) bn[f] = Math.min(2, Math.max(.2, bn[f] * .5 + (n - plain / 3.6 - 400) / wide * .5)); } else z.pages = Math.min(3, Math.max(.2, z.pages * .7 + Math.max(0, n - words(model)) / (pages * each(model)) * .3)); slot.n = n; } z.cut = Math.min(1, z.cut + .02); s.calls++; s.tokens += n || slot.n; const ms = Date.now() - t0, wait = t0 - from; s.ms += ms; s.wait += wait; if (clock) clock(ms, wait, model);
         try { const data = JSON.parse(a.text); tell({ state: 'ok', ms: Date.now() - t0, in: n || 0, out: a.use.candidatesTokenCount || 0, reply: a.text }); return { data, model }; } catch { from = Date.now(); tell({ state: 'again', why: a.end === 'MAX_TOKENS' ? 'The reply was too long and was cut off' : 'The reply was not complete JSON', reply: a.text }); if (++bad >= 3) throw odd(`${model} did not return valid JSON`, 'answer'); continue; }
       }
       const said = (why.match(/"message":\s*"([^"]+)/) || [, why])[1].slice(0, 200); if (status === 401 || /API[ _]key/i.test(why) && [400, 403].includes(status)) throw new Quota(`Google refused the key: ${said || 'API key'}`, 'badkey');
@@ -80,12 +81,18 @@ export function ai(models, watch = () => {}) {
       }
       if (status === 404 || status === 403) { console.log(`  ${model} is not available`); out.add(model); gone.add(model); pump(); continue; }
       if (status === 400 && !questions) { const k = cfg.thinkingConfig && /think/i.test(why) ? 'think' : cfg.mediaResolution ? 'fine' : cfg.thinkingConfig ? 'think' : !L.has('schema') ? 'schema' : ''; if (k) { L.add(k); continue; } } // some models refuse these options
-      if (status >= 500) { tell({ state: 'again', why: status === 599 ? `${model}: ${why}, trying again` : `${model} answered ${status}, trying again` }); if (++bad >= 4) throw odd(status === 599 ? `${model}: ${why}` : `${model} ${status}`, status === 599 ? 'net' : 'busy'); z.hold = Math.max(z.hold, Date.now() + RETRY / 10 * bad); continue; } throw new Error(`${model} ${status}: ${said}`);
+      // Overloaded. Asking again at once only adds to the crowd, so the model rests: 20 seconds, then twice as long each time, at most 10 minutes. Then one single request tries it.
+      // Meanwhile this request goes to the next model on its list. Only when none of them answers for a long time is it given up.
+      if (status >= 500) {
+        const now = Date.now(); since ||= now; s.down = (s.down || 0) + 1; if (slot.t >= z.since || !z.since) { z.since = now; z.row++; const ms = Math.min(RETRY * 10, RETRY / 3 * 2 ** (z.row - 1)); z.rest = now + ms * (.9 + Math.random() * .2); s.rest = new Date(z.rest).toISOString(); if (z.row === 3) console.log(`  ${model} is overloaded at Google (${status}). Others take over, it is tried again now and then.`); }
+        tell({ state: 'again', why: status === 599 ? `${model}: ${why}. Another model takes over` : `${model} is overloaded (${status}). Another model takes over` }); if (now - since > RETRY * (only ? 3 : 12)) throw odd(status === 599 ? `${model}: ${why}` : `${model} ${status}`, status === 599 ? 'net' : 'busy'); pump(); continue;
+      }
+      throw new Error(`${model} ${status}: ${said}`);
     }
   }
   /** Closed questions for a Decision model: questions = { name: { type, instructions, criteria } }. Returns the answers by name. */
   const judge = async (input, questions, o) => { const all = Object.entries(questions), out = {}; for (let i = 0; i < all.length; i += 150) Object.assign(out, (await ask(input, { ...o, questions: Object.fromEntries(all.slice(i, i + 150)) })).data); return out; };
-  return { ask, judge, stats, line, spent: () => chain.filter(m => out.has(m)), left: () => chain.some(m => !out.has(m)), /** true while a model that takes many pages at once is still free */ wide: ms => ms.some(m => !isGemma(m) && !out.has(m)), any: ms => ms.some(m => !out.has(m)) };
+  return { ask, judge, stats, line, spent: () => chain.filter(m => out.has(m)), left: () => chain.some(m => !out.has(m)), /** true while a model that takes many pages at once is still free */ wide: ms => ms.some(m => !isGemma(m) && !out.has(m)), any: ms => ms.some(m => !out.has(m)), /** true while at least one of them has a share left and is not overloaded */ up: ms => ms.some(m => !out.has(m) && st(m).row < 2) };
 }
 export const S = { type: 'STRING' }, I = { type: 'INTEGER' }, N = { type: 'NUMBER' }, B = { type: 'BOOLEAN' }, A = items => ({ type: 'ARRAY', items }), O = (properties, skip = []) => ({ type: 'OBJECT', properties, required: Object.keys(properties).filter(k => !skip.includes(k)) }), E = (...e) => ({ type: 'STRING', enum: e });
 /** Commits what is ready and asks GitHub to publish it now. Does nothing on your own computer. */
