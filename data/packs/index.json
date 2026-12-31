@@ -6225,7 +6225,17 @@
  },
  "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings and Farewells",
+    "from": 2,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -6258,7 +6268,11 @@
     "from": 86,
     "to": 98
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1V5eBwsQYrG-6qajVZUwwetml5Oezl10r": {
   "class": 1,

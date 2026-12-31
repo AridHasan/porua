@@ -1,0 +1,864 @@
+{
+ "book": "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy",
+ "no": 1,
+ "title": "Unit-1 Greetings and Farewells",
+ "lang": "en",
+ "from": 2,
+ "to": 11,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2026-12-31",
+ "at": "2026-12-31T03:43:59.301Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "hook": "How can you say hello to your friends in English?",
+ "goal": "The student will be able to greet people and ask how they are in English.",
+ "summary": [
+  {
+   "h": "The Book Cover",
+   "t": "This is your English for Today book. It is for Class One. It is made by the NCTB.",
+   "p": 2
+  },
+  {
+   "h": "Book Information",
+   "t": "This book is for the year 2023. It is made by the NCTB in Dhaka. It is for your school.",
+   "p": 2
+  },
+  {
+   "h": "Who Made the Book?",
+   "t": "Many people worked to make this book. Writers and illustrators made the pictures. It is for free distribution.",
+   "p": 3
+  },
+  {
+   "h": "The Writers",
+   "t": "Many people wrote this book. They made the art and drawings too. It has many editions from 2022 to 2025.",
+   "p": 3
+  },
+  {
+   "h": "Why We Learn English",
+   "t": "Learning English is important for the 21st century. This book helps you learn to speak and listen. It is designed to be fun and interactive.",
+   "p": 4
+  },
+  {
+   "h": "About the Curriculum",
+   "t": "Primary school is very important. The NCTB makes books to help you learn and be happy. These books help you speak English and learn new things.",
+   "p": 4
+  },
+  {
+   "h": "What is Inside?",
+   "t": "Look at the table of contents. Unit 1 is about Greetings and Farewells. It has many lessons.",
+   "p": 5
+  },
+  {
+   "h": "Unit Summary",
+   "t": "You will learn Alphabets and Numbers in Unit 2. You will learn Classroom Instructions in Unit 3. You will learn Questions and Answers in Unit 4. You will learn Rhymes and Sounds in Unit 5.",
+   "p": 5
+  },
+  {
+   "h": "Unit 1 Theme",
+   "t": "Welcome to Unit 1. The theme is Greetings and Farewells. This is how we say hello.",
+   "p": 6
+  },
+  {
+   "h": "Saying Good Morning",
+   "t": "We can say Good morning to people. We can say it to a teacher or students. We can say it to a boy or a girl.",
+   "p": 7
+  },
+  {
+   "h": "Lesson Activities",
+   "t": "Look at the pictures and say what you see. Listen to the teacher and repeat. Talk with your friends in pairs.",
+   "p": 7
+  },
+  {
+   "h": "Practicing with Friends",
+   "t": "We can practice saying Good morning in pairs. You can say it to your friend. You can say it back.",
+   "p": 8
+  },
+  {
+   "h": "Pair Work",
+   "t": "Say the words in pairs. Use the speech bubbles to talk. Talk with two children in the dialogue.",
+   "p": 8
+  },
+  {
+   "h": "Talking to the Teacher",
+   "t": "A teacher says Good morning to students. Students say Good morning, teacher. You can say Good morning to a specific name like Tuly or Rafi.",
+   "p": 9
+  },
+  {
+   "h": "Look, Listen and Say",
+   "t": "Look at the picture and say the words. Listen and repeat the dialogue. Talk with your friend in pairs.",
+   "p": 9
+  },
+  {
+   "h": "Hanging Out with Friends",
+   "t": "We can say Hello to our friends. We can ask How are you? We can answer I am fine. Thank you.",
+   "p": 10
+  },
+  {
+   "h": "Practice Together",
+   "t": "Listen and say the words. Work with a partner. Look, listen, repeat and say the dialogue.",
+   "p": 10
+  },
+  {
+   "h": "Asking and Answering",
+   "t": "We can ask And you? to be polite. We can say Fine, thanks. This is how we talk to friends like Raju or Sheela.",
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "Greetings",
+   "m": "Saying hello to someone."
+  },
+  {
+   "w": "Good morning",
+   "m": "What we say when we meet in the morning."
+  },
+  {
+   "w": "How are you?",
+   "m": "A question to ask how someone feels."
+  },
+  {
+   "w": "I am fine",
+   "m": "A way to say you are feeling good."
+  },
+  {
+   "w": "Hello",
+   "m": "A friendly way to say hi."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the name of this book?",
+   "a": "English for Today."
+  },
+  {
+   "q": "What do we say in the morning?",
+   "a": "Good morning."
+  },
+  {
+   "q": "qHow do you ask a friend how they are?",
+   "a": "How are you?"
+  },
+  {
+   "q": "How do you answer if you are feeling good?",
+   "a": "I am fine. Thank you."
+  },
+  {
+   "q": "What do you say after saying hello?",
+   "a": "How are you?"
+  },
+  {
+   "q": "What do you say to your teacher in the morning?",
+   "a": "Good morning, teacher."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who made the English for Today book?",
+   "o": [
+    "Only one person",
+    "NCTB",
+    "The students",
+    "Only the teachers"
+   ],
+   "a": 1,
+   "why": "Step 0 states the book is made by the NCTB.",
+   "p": 2,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Who made the pictures in the book?",
+   "o": [
+    "The students",
+    "The teachers",
+    "Illustrators",
+    "The parents"
+   ],
+   "a": 2,
+   "why": "Step 1 says writers and illustrators made the pictures.",
+   "p": 3,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What does this book help you learn to do?",
+   "o": [
+    "Read and write",
+    "Draw and paint",
+    "Speak and listen",
+    "Sing and dance"
+   ],
+   "a": 2,
+   "why": "Step 2 says the book helps you learn to speak and listen.",
+   "p": 4,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "What is the theme of Unit 1?",
+   "o": [
+    "Numbers and Colors",
+    "Greetings and Farewells",
+    "Animals and Birds",
+    "Family and Home"
+   ],
+   "a": 1,
+   "why": "Step 4 states the theme is Greetings and Farewells.",
+   "p": 7,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "When can you say 'Good morning'?",
+   "o": [
+    "Only at night",
+    "Only to teachers",
+    "In the morning",
+    "Only to boys"
+   ],
+   "a": 2,
+   "why": "Step 5 explains saying Good morning to people.",
+   "p": 8,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "If your friend says 'Good morning', what should you do?",
+   "o": [
+    "Say nothing",
+    "Say it back",
+    "Walk away",
+    "Close your book"
+   ],
+   "a": 1,
+   "why": "Step 6 says you can say it back to your friend.",
+   "p": 9,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "What do students say when a teacher says 'Good morning'?",
+   "o": [
+    "Hello friend",
+    "I am fine",
+    "Good morning, teacher",
+    "Thank you"
+   ],
+   "a": 2,
+   "why": "Step 7 says students say 'Good morning, teacher'.",
+   "p": 10,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "What is a polite way to greet a friend?",
+   "o": [
+    "Say Hello",
+    "Say Goodbye",
+    "Say Sleep",
+    "Say Quiet"
+   ],
+   "a": 0,
+   "why": "Step 8 says we can say Hello to our friends.",
+   "p": 11,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "What is the correct answer to 'How are you?'",
+   "o": [
+    "I am a student",
+    "I am fine. Thank you",
+    "Good morning",
+    "Hello"
+   ],
+   "a": 1,
+   "why": "Step 8 says we can answer 'I am fine. Thank you'.",
+   "p": 11,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "What should you ask to be polite after someone asks how you are?",
+   "o": [
+    "Who are you?",
+    "And you?",
+    "Where are you?",
+    "What is this?"
+   ],
+   "a": 1,
+   "why": "Step 9 says we can ask 'And you?' to be polite.",
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "If Raju says 'How are you?', what is a polite response?",
+   "o": [
+    "I am a boy",
+    "Fine, thanks",
+    "Good morning",
+    "Hello Raju"
+   ],
+   "a": 1,
+   "why": "Step 9 says we can say 'Fine, thanks' to friends like Raju.",
+   "lv": 3,
+   "s": 17
+  },
+  {
+   "q": "Which of these is a greeting?",
+   "o": [
+    "I am fine",
+    "Good morning",
+    "Thank you",
+    "And you?"
+   ],
+   "a": 1,
+   "why": "Step 5 and 7 show 'Good morning' as a greeting.",
+   "p": 8,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "What can you say to Tuly in the morning?",
+   "o": [
+    "Good night",
+    "Good morning, Tuly",
+    "I am fine",
+    "And you?"
+   ],
+   "a": 1,
+   "why": "Step 7 says you can say Good morning to a specific name like Tuly.",
+   "p": 10,
+   "lv": 3,
+   "s": 13
+  },
+  {
+   "q": "What is the purpose of the book's design?",
+   "o": [
+    "To be hard",
+    "To be boring",
+    "To be fun and interactive",
+    "To be for teachers only"
+   ],
+   "a": 2,
+   "why": "Step 2 says it is designed to be fun and interactive.",
+   "p": 4,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Where can you find the list of lessons in the book?",
+   "o": [
+    "On the cover",
+    "In the table of contents",
+    "At the end of the book",
+    "In the pictures"
+   ],
+   "a": 1,
+   "why": "Step 3 tells us to look at the table of contents.",
+   "p": 6,
+   "lv": 2,
+   "s": 6
+  }
+ ],
+ "fill": [
+  {
+   "t": "We say ___ to people in the morning.",
+   "o": [
+    "Good morning",
+    "Hello",
+    "Bye"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "When we meet a friend, we can say ___.",
+   "o": [
+    "Hello",
+    "Goodbye",
+    "No"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "To ask how a friend is, we say ___.",
+   "o": [
+    "How are you?",
+    "What is it?",
+    "Who are you?"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "If you are feeling good, you say ___.",
+   "o": [
+    "I am fine",
+    "I am sad",
+    "I am bad"
+   ],
+   "a": 0,
+   "s": 15
+  }
+ ],
+ "match": [
+  [
+   "NCTB",
+   "Made the book"
+  ],
+  [
+   "Illustrators",
+   "Made the pictures"
+  ],
+  [
+   "Good morning",
+   "Greeting for the morning"
+  ],
+  [
+   "I am fine",
+   "Answer to How are you?"
+  ],
+  [
+   "And you?",
+   "Polite question"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Greetings",
+   "Answers"
+  ],
+  "items": [
+   [
+    "Hello",
+    0
+   ],
+   [
+    "Good morning",
+    0
+   ],
+   [
+    "I am fine",
+    1
+   ],
+   [
+    "Fine, thanks",
+    1
+   ],
+   [
+    "How are you?",
+    0
+   ],
+   [
+    "Thank you",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Conversation Steps",
+  "items": [
+   "Hello",
+   "How are you?",
+   "I am fine",
+   "And you?",
+   "Fine, thanks"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Talking to a teacher",
+   "parts": [
+    {
+     "q": "What do you say to your teacher in the morning?",
+     "m": 1,
+     "a": "Good morning, teacher."
+    }
+   ]
+  },
+  {
+   "stem": "Talking to a friend",
+   "parts": [
+    {
+     "q": "What do you say after 'I am fine' to be polite?",
+     "m": 1,
+     "a": "And you?"
+    }
+   ]
+  },
+  {
+   "stem": "About the book",
+   "parts": [
+    {
+     "q": "Who made the pictures in your English book?",
+     "m": 1,
+     "a": "Illustrators made the pictures."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you greet your teacher at school?",
+  "How do you say hello to your neighbor in your village?"
+ ],
+ "scenes": [
+  {
+   "title": "The Greeting Classroom",
+   "at": 9,
+   "parts": [
+    {
+     "n": "Teacher's Desk",
+     "d": "Where the teacher stands to greet the class.",
+     "s": "box",
+     "p": [
+      0,
+      0.5,
+      -1.5
+     ],
+     "z": [
+      1,
+      1,
+      0.8
+     ],
+     "c": "#8B4513"
+    },
+    {
+     "n": "Student Desk 1",
+     "d": "A place for a student to sit and say Good Morning.",
+     "s": "box",
+     "p": [
+      -1,
+      0.4,
+      0
+     ],
+     "z": [
+      0.6,
+      0.8,
+      0.4
+     ],
+     "c": "#DEB887"
+    },
+    {
+     "n": "Student Desk 2",
+     "d": "Another place for a student to practice greetings.",
+     "s": "box",
+     "p": [
+      1,
+      0.4,
+      0
+     ],
+     "z": [
+      0.6,
+      0.8,
+      0.4
+     ],
+     "c": "#DEB887"
+    },
+    {
+     "n": "Chair 1",
+     "d": "A chair for the student.",
+     "s": "box",
+     "p": [
+      -1,
+      0.2,
+      0.4
+     ],
+     "z": [
+      0.3,
+      0.4,
+      0.3
+     ],
+     "c": "#A52A2A"
+    },
+    {
+     "n": "Chair 2",
+     "d": "A chair for the student.",
+     "s": "box",
+     "p": [
+      1,
+      0.2,
+      0.4
+     ],
+     "z": [
+      0.3,
+      0.4,
+      0.3
+     ],
+     "c": "#A52A2A"
+    },
+    {
+     "n": "Blackboard",
+     "d": "The board where the teacher writes 'Hello'.",
+     "s": "box",
+     "p": [
+      0,
+      1.5,
+      -2.2
+     ],
+     "z": [
+      2.5,
+      1.2,
+      0.1
+     ],
+     "c": "#006400"
+    },
+    {
+     "n": "Floor",
+     "d": "The ground of the classroom.",
+     "s": "box",
+     "p": [
+      0,
+      -0.1,
+      0
+     ],
+     "z": [
+      4,
+      0.1,
+      4
+     ],
+     "c": "#D3D3D3"
+    }
+   ]
+  },
+  {
+   "title": "Friends Greeting",
+   "at": 15,
+   "parts": [
+    {
+     "n": "Boy Figure",
+     "d": "Raju greeting his friend.",
+     "s": "capsule",
+     "p": [
+      -0.5,
+      0.7,
+      0
+     ],
+     "z": [
+      0.2,
+      1.2
+     ],
+     "c": "#ADD8E6"
+    },
+    {
+     "n": "Girl Figure",
+     "d": "Sheela greeting her friend.",
+     "s": "capsule",
+     "p": [
+      0.5,
+      0.7,
+      0
+     ],
+     "z": [
+      0.2,
+      1.2
+     ],
+     "c": "#FFB6C1"
+    },
+    {
+     "n": "Boy Head",
+     "d": "Raju's head.",
+     "s": "sphere",
+     "p": [
+      -0.5,
+      1.4,
+      0
+     ],
+     "z": [
+      0.15
+     ],
+     "c": "#FFE4C4"
+    },
+    {
+     "n": "Girl Head",
+     "d": "Sheela's head.",
+     "s": "sphere",
+     "p": [
+      0.5,
+      1.4,
+      0
+     ],
+     "z": [
+      0.15
+     ],
+     "c": "#FFE4C4"
+    },
+    {
+     "n": "Ground",
+     "d": "The place where friends meet.",
+     "s": "box",
+     "p": [
+      0,
+      -0.1,
+      0
+     ],
+     "z": [
+      2,
+      0.1,
+      2
+     ],
+     "c": "#90EE90"
+    }
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 9,
+   "title": "Meeting the Teacher",
+   "text": "You walk into the classroom and see your teacher. What do you say?",
+   "options": [
+    {
+     "t": "Good morning, teacher!",
+     "ok": true,
+     "say": "The teacher smiles and says, 'Good morning! Please take your seat.'"
+    },
+    {
+     "t": "Bye bye!",
+     "ok": false,
+     "say": "Wait! You just arrived. You should say hello first."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 15,
+   "title": "Tap everything that is a greeting",
+   "text": "Which of these words do we use to say hello?",
+   "options": [
+    {
+     "t": "Hello",
+     "ok": true,
+     "say": "Yes! Hello is a friendly greeting."
+    },
+    {
+     "t": "Good morning",
+     "ok": true,
+     "say": "Yes! We say this in the morning."
+    },
+    {
+     "t": "Apple",
+     "ok": false,
+     "say": "No, an apple is a fruit, not a greeting."
+    },
+    {
+     "t": "How are you?",
+     "ok": true,
+     "say": "Yes! This is how we ask about a friend."
+    },
+    {
+     "t": "Table",
+     "ok": false,
+     "say": "No, a table is furniture."
+    },
+    {
+     "t": "Hi",
+     "ok": true,
+     "say": "Yes! Hi is a short way to say hello."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 17,
+   "title": "Talking to Raju",
+   "text": "Raju says, 'How are you?' What is the polite way to answer?",
+   "options": [
+    {
+     "t": "I am fine. Thank you. And you?",
+     "ok": true,
+     "say": "Raju is happy! He says, 'I am fine too, thanks!'"
+    },
+    {
+     "t": "I am okay.",
+     "ok": false,
+     "say": "That is okay, but adding 'Thank you' and 'And you?' is more polite."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 2,
+   "x": 0.5,
+   "y": 0.63,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 6,
+   "x": 0.8,
+   "y": 0.68,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 7,
+   "x": 0.66,
+   "y": 0.27,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.8,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.43,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.82,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 9,
+   "x": 0.7,
+   "y": 0.27,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 10,
+   "x": 0.7,
+   "y": 0.28,
+   "k": "3d",
+   "i": 1
+  },
+  {
+   "p": 10,
+   "x": 0.35,
+   "y": 0.52,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.82,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.68,
+   "k": "q",
+   "i": 7
+  }
+ ]
+}
