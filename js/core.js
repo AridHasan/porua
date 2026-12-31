@@ -109,7 +109,7 @@ export const siteBooks = () => getJSON('data/books.json').catch(() => ({}));
 let idxAt = 0; export const packIndex = () => { if (Date.now() - idxAt > 6e5) { idxAt = Date.now(); const old = cache['data/packs/index.json']; delete cache['data/packs/index.json']; if (old) getJSON('data/packs/index.json').catch(() => cache['data/packs/index.json'] = old); } return getJSON('data/packs/index.json').catch(() => ({})); };
 export const testCounts = () => getJSON('data/packs/tests.json').catch(() => ({}));
 /** What the owner set in the admin panel. */
-export const site = { top: 10, login: true, approval: false, progress: true, ask: {}, courses: {}, hide: [], hideQ: [], checked: [], notice: {} };
+export const site = { top: 10, login: true, approval: false, progress: true, ask: {}, courses: {}, hide: [], hideQ: [], checked: [], say: {}, notice: {} };
 export const loadSite = () => fetch('data/settings.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(s => Object.assign(site, s)).catch(() => site);
 const madePacks = {}; export const holdPack = p => { madePacks[p.book + ':' + p.no] = p; };
 export const getPack = (book, file) => file.startsWith('made:') ? Promise.resolve(madePacks[file.slice(5)]) : getJSON(`data/packs/${book}/${file}`).then(p => site.checked.includes(`${book}:${p.no}`) ? { ...p, reviewed: true } : p);
@@ -118,6 +118,9 @@ export const STREAMS = {
   bn: ['বাংলা ভার্সন', 'Bangla version'], en: ['ইংরেজি ভার্সন', 'English version'],
   madrasa: ['মাদ্রাসা', 'Madrasa'], vocational: ['কারিগরি', 'Vocational'],
 };
+/** Two years that share their books for one exam. */
+export const BANDS = [1, 2, 3, 4, 5, 6, 7, 8, [9, 10], [11, 12]];
+export const bandName = b => !Array.isArray(b) ? className(b) : b[0] === 9 ? L('৯ম–১০ম শ্রেণি (SSC)', 'Class 9–10 (SSC)') : L('একাদশ–দ্বাদশ শ্রেণি (HSC)', 'Class 11–12 (HSC)');
 export const className = c => L(['', '১ম', '২য়', '৩য়', '৪র্থ', '৫ম', '৬ষ্ঠ', '৭ম', '৮ম', '৯ম', '১০ম', 'একাদশ', 'দ্বাদশ'][c] + ' শ্রেণি', 'Class ' + c);
 export function streamsFor(c) { return c > 10 ? ['bn', 'en'] : c > 5 ? ['bn', 'en', 'madrasa', 'vocational'] : ['bn', 'en', 'madrasa']; }
 export function shelfFor(cat, cls, stream) {

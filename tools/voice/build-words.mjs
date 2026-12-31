@@ -1,0 +1,22 @@
+// Makes voice/words.json: how 60,000 Bangla words are said, and by the same table how words nobody listed are most likely said.
+// Source: Google's Bengali pronunciation dictionary (bn/data/lexicon.tsv in github.com/google/language-resources, CC BY 4.0). Run: node tools/voice/build-words.mjs lexicon.tsv
+import fs from 'node:fs'; import { whole } from '../../js/say.js';
+const SAY = Object.fromEntries('k kh g gh c ch j jh T Th D Dh t th d dh p f b bh m n N r l s sh h a i u o e O E i^ u^ o^ e^'.split(' ').map((x, i) => [x, 'k kʰ ɡ ɡʰ tʃ tʃʰ ɟ ɟʰ ʈ ʈʰ ɖ ɖʰ t tʰ d dʰ p f b bʰ m n ŋ ɾ l s ʃ h a i u o e ɔ æ i u o j'.split(' ')[i]]));
+export const FEATS = [1, -1, 'p', 2, -2, 3, 'q', -3, 4, -4];
+const L = new Map(); for (const l of fs.readFileSync(process.argv[2], 'utf8').split('\n')) { const [w, p, t] = l.split('\t'); if (!p || l[0] === '#' || /letter|abbr/.test(t || '') || !/^[\u0980-\u09ff\u200c\u200d]+$/.test(w)) continue; const u = whole(w); if (!L.has(u)) L.set(u, p.split(' ').filter(x => x !== '.')); }
+// A word keeps its vowels when an ending is added: মিশ্রণ, মিশ্রণে, মিশ্রণের.
+let fixed = 0; for (const [w, p] of L) for (const [e, s] of [['ে', ['e']], ['ের', ['e', 'r']]]) if (w.endsWith(e)) { const b = L.get(w.slice(0, -e.length)); if (!b || b.length + s.length !== p.length || /^[aiueoOE]/.test(b.at(-1))) continue; const y = [...b, ...s], d = y.filter((x, i) => x !== p[i]); if (d.length === 1 && /^[oO]$/.test(d[0])) { L.set(w, y); fixed++; } }
+const data = [...L];
+// 1. Which letter makes which sounds? Found by going over all words again and again.
+let P = null, al = []; const V = /^[aiueoOE]/, CON = /[\u0995-\u09b9\u09dc-\u09df]/, SIGN = /[\u09be-\u09cc\u0985-\u0994]/;
+for (let r = 0; r < 6; r++) { const cnt = new Map(), tot = new Map(); al = data.map(([w, p]) => {
+  const g = [...w], n = g.length, m = p.length, best = Array.from({ length: n + 1 }, () => new Float64Array(m + 1).fill(1e9)), back = Array.from({ length: n + 1 }, () => new Int8Array(m + 1)); best[0][0] = 0;
+  for (let i = 0; i < n; i++) for (let j = 0; j <= m; j++) if (best[i][j] < 1e9) for (let k = 0; k <= 3 && j + k <= m; k++) { const c = p.slice(j, j + k).join(' '), cost = P ? -Math.log((P.get(g[i] + c) || 0) + 1e-5) : [1, .5, 1.2, 3][k] + (CON.test(g[i]) && k && V.test(p[j]) ? 3 : 0) + (SIGN.test(g[i]) && k && !V.test(p[j]) ? 3 : 0) + (g[i] === '্' && k ? 3 : 0); if (best[i][j] + cost < best[i + 1][j + k]) { best[i + 1][j + k] = best[i][j] + cost; back[i + 1][j + k] = k; } }
+  if (best[n][m] >= 1e9) return null; const a = []; for (let i = n, j = m; i; i--) { const k = back[i][j]; a.unshift(p.slice(j - k, j).join(' ')); j -= k; } a.forEach((c, i) => { cnt.set(g[i] + c, (cnt.get(g[i] + c) || 0) + 1); tot.set(g[i], (tot.get(g[i]) || 0) + 1); }); return a; }); P = new Map([...cnt].map(([k, v]) => [k, v / tot.get(k[0])])); }
+// 2. A tree that looks at ever more neighbours until the answer is clear.
+const ipa = (c, g) => c ? c.split(' ').map(x => x === 'j' && g === 'য' ? 'dʒ' : SAY[x]).join('') : '', table = [], no = y => { let i = table.indexOf(y); if (i < 0) i = table.push(y) - 1; return i; };
+const rows = data.flatMap(([w], n) => { const g = [...w], a = al[n]?.map((c, i) => no(ipa(c, g[i]))); return a ? a.map((y, i) => ({ g, i, p: a[i - 1] ?? -1, q: a[i - 2] ?? -1, y })) : []; }), at = (r, f) => f === 'p' ? r.p : f === 'q' ? r.q : r.g[r.i + f] ?? '#';
+const grow = (rs, d) => { const c = new Map(); for (const r of rs) c.set(r.y, (c.get(r.y) || 0) + 1); const y = [...c].sort((a, b) => b[1] - a[1])[0][0]; if (c.size === 1 || d >= FEATS.length) return y; const by = new Map(), k = {}; for (const r of rs) { const v = at(r, FEATS[d]); (by.get(v) || by.set(v, []).get(v)).push(r); } for (const [v, x] of by) { const s = grow(x, d + 1); if (s !== y) k[v] = s; } return Object.keys(k).length ? [y, k] : y; };
+const by = new Map(); for (const r of rows) (by.get(r.g[r.i]) || by.set(r.g[r.i], []).get(r.g[r.i])).push(r); const tree = Object.fromEntries([...by].map(([g, rs]) => [g, grow(rs, 0)]));
+fs.writeFileSync(new URL('../../voice/words.json', import.meta.url), JSON.stringify({ from: 'Google Bengali pronunciation dictionary, CC BY 4.0, turned into a table', table, tree }));
+const { learn, listed } = await import('../../js/say.js'); if (learn) { learn({ table, tree }); let bad = 0; data.forEach(([w], n) => { if (al[n] && listed(w, true) !== al[n].map((c, i) => ipa(c, [...w][i])).join('')) bad++; }); console.log(data.length, 'words,', fixed, 'evened out,', bad, 'not kept exactly'); }

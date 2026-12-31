@@ -93,6 +93,16 @@ export async function crawlYear(index, year, log = console.log) {
   }
   return shelves;
 }
+/** Class 9 and 10 use the same books (SSC), and so do 11 and 12 (HSC). When NCTB lists the two years apart, they become one shelf again, each book once. Only if most books really differ do they stay apart. */
+export function pair(fresh, old = { shelves: [] }) {
+  const key = t => String(t || '').normalize('NFC').replace(/[\s‘’'",.:;()-]/g, ''), same = (a, b) => ['bn', 'en'].some(k => a[k] && b[k] && (a[k].id === b[k].id || key(a[k].t) === key(b[k].t)));
+  for (const [x, y] of [[9, 10], [11, 12]]) for (const stream of ['general', 'madrasa', 'vocational']) {
+    const id = `${x}-${y}-${stream}`, a = fresh.get(`${x}-${stream}`), b = fresh.get(`${y}-${stream}`), both = fresh.get(id), list = [both, a, b].filter(s => s?.books.length); if (!list.length || !a && !b) continue;
+    const year = Math.max(...list.map(s => s.year)), now = list.filter(s => s.year === year), was = old.shelves.find(s => s.id === id); if (now.length < 2 && !was) continue;
+    if (now.length === 2 && a && b && !both) { const n = a.books.filter(p => b.books.some(q => same(p, q))).length; if (n < Math.min(a.books.length, b.books.length) * .6) continue; }
+    const books = []; for (const s of now) for (const p of s.books) { const q = books.find(q => same(p, q)); if (q) for (const k of ['bn', 'en']) q[k] ||= p[k]; else books.push({ ...p }); } fresh.set(id, { ...now[0], id, classes: [x, y], year, books }); fresh.delete(`${x}-${stream}`); fresh.delete(`${y}-${stream}`);
+  } return fresh;
+}
 export function merge(old, fresh) {
   const out = old.shelves.map(s => {
     const f = fresh.get(s.id); if (!f?.books.length) return s;
@@ -116,7 +126,7 @@ async function main() {
   if (process.argv.includes('--offline')) { problem = old.problem || ''; return save(); }
   const why = e => `${e.message}${e.cause ? ` (${e.cause.code || e.cause.message})` : ''}`;
   try { for (const l of links(unwrap(await get(HOME)), HOME)) { const m = bn2en(l.text).match(/(20\d\d)\s*শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক/); if (m) found[m[1]] = l.url; } } catch (e) { console.log('Home page not reachable:', problem = why(e)); }
-  for (const y of Object.keys(found).map(Number).sort((a, b) => a - b).slice(-2)) try { const got = await crawlYear(found[y], y); if (![...got.values()].some(s => s.books.length)) throw new Error('its pages held no book lists'); shelves = fill(merge({ shelves }, got)); ok = true; } catch (e) { console.log(`Year ${y} failed:`, problem = why(e)); }
+  for (const y of Object.keys(found).map(Number).sort((a, b) => a - b).slice(-2)) try { const got = await crawlYear(found[y], y); if (![...got.values()].some(s => s.books.length)) throw new Error('its pages held no book lists'); shelves = fill(merge({ shelves }, pair(got, { shelves }))); ok = true; } catch (e) { console.log(`Year ${y} failed:`, problem = why(e)); }
   if (ok) problem = ''; save(); if (!ok) { console.error('NCTB could not be read. The books already known are still used.'); process.exitCode = 1; }
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

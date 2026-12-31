@@ -7,7 +7,7 @@ import { show3d } from './scene3d.js';
 import { bird, icon } from './icons.js';
 import { act } from './acts.js';
 import { sound } from './sound.js';
-import { readAloud, quiet, noVoice } from './voice.js';
+import { readAloud, quiet, noVoice, warm } from './voice.js';
 import { tutor, tutorOn, tutorTitle } from './tutor.js';
 import { langOf } from './tongue.js';
 import { config } from './config.js';
@@ -74,5 +74,5 @@ export function learn(root, p, { part, exit, openPage, title, child, book }) {
       <p>${esc(p.hook || '')}</p><p class="dim">${L('এবার উত্তরটা কাউকে নিজের ভাষায় বুঝিয়ে বলো। বোঝাতে পারলেই শেখা হয়।', 'Now explain the answer to someone in your own words. If you can teach it, you know it.')}</p>${firstTime ? `<p class="dim">${L(`${num(p.cards.length)}টি কার্ড তোমার তালিকায় যোগ হলো।`, `${p.cards.length} cards were added to your deck.`)}</p>` : ''}<button class="btn wide" id="ln-end">${L('শেষ', 'Done')}</button></div>`;
     $('#ln-end').onclick = exit;
   }
-  show(); return () => { alive = false; shut(); stopStep?.(); quiet(); };
+  if (p.lang !== 'en') warm(); show(); return () => { alive = false; shut(); stopStep?.(); quiet(); };
 }

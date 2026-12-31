@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
-      - run: mkdir _site && cp -r index.html manifest.webmanifest sw.js css js fonts icons vendor data _site/
+      - run: mkdir _site && cp -r index.html manifest.webmanifest sw.js css js fonts icons vendor voice data _site/
       - name: Tell the site which repository it belongs to
         run: node -e 'const f="_site/data/site.json",fs=require("fs");fs.writeFileSync(f,JSON.stringify({...JSON.parse(fs.readFileSync(f)),repo:process.env.GITHUB_REPOSITORY}))'
       - uses: actions/cache@v4
