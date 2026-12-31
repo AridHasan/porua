@@ -1,0 +1,244 @@
+{
+ "1": {
+  "at": "2026-12-31T21:52:40.607Z",
+  "title": "Natural Numbers and Fractions",
+  "from": 6,
+  "to": 49,
+  "pages": 44,
+  "read": 44,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 49,
+    "steps": 77,
+    "q": 16,
+    "asked": 16,
+    "d3": 2
+   }
+  ],
+  "steps": 77,
+  "q": 16,
+  "d3": 2,
+  "pagesAdded": [
+   12,
+   17,
+   22,
+   23,
+   24,
+   30,
+   32,
+   37,
+   41,
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "facts": 123,
+  "added": 40,
+  "found": [
+   {
+    "p": 7,
+    "t": "Numbers from 10 to 99 have special names like twenty-five or seventy-one."
+   },
+   {
+    "p": 8,
+    "t": "Digits in lacs and nijuts places are read together as lacs."
+   },
+   {
+    "p": 9,
+    "t": "The greatest seven-digit number is 9,999,999."
+   },
+   {
+    "p": 9,
+    "t": "The smallest seven-digit number is 10,00,000."
+   },
+   {
+    "p": 11,
+    "t": "To express a number in the international system, place commas after every three digits from the right. For example, 204340432004 is two hundred four billion three hundred forty million four hundred th"
+   },
+   {
+    "p": 20,
+    "t": "Common multiples of 4, 6, and 8 include 24 and 48, and their lowest common multiple is 24) The lowest common multiple of two or more numbers is called their Lowest Common Multiple."
+   },
+   {
+    "p": 20,
+    "t": "Prime factors of 4, 6, and 8 are 2 times 2, 2 times 3, and 2 times 2 times 2 respectively."
+   },
+   {
+    "p": 20,
+    "t": "In these prime factors, the maximum repetition of 2 is 3 times and of 3 is 1 time, so successive multiplication gives 24) Euclid's process of determining L.C.M."
+   },
+   {
+    "p": 20,
+    "t": "is demonstrated with 12, 18, 20, and 105, yielding 1260."
+   },
+   {
+    "p": 21,
+    "t": "The required L.C.M."
+   },
+   {
+    "p": 21,
+    "t": "For 10 and 30, prime factors are 2 times 5 and 2 times 3 times 5, making H.C.F."
+   },
+   {
+    "p": 21,
+    "t": "30) Example 5 determines L.C.M."
+   },
+   {
+    "p": 21,
+    "t": "of 30, 36, and 40 as 360 using prime factors."
+   },
+   {
+    "p": 21,
+    "t": "Example 6 determines H.C.F."
+   },
+   {
+    "p": 21,
+    "t": "of 42, 48, and 56 by division method, finding the last divisor to be 2."
+   },
+   {
+    "p": 22,
+    "t": "of 360 and 456, which is 24) Example 8 finds the greatest number dividing 57, 98, and 183 with no remainder by finding H.C.F., which is 3) Example 9 finds the smallest number when added by 5 is divisi"
+   },
+   {
+    "p": 23,
+    "t": "Example 10 involves baskets of 159 mangoes, 227 black berries, and 401 litchis."
+   },
+   {
+    "p": 23,
+    "t": "to determine the number of boys as 13."
+   },
+   {
+    "p": 24,
+    "t": "by division method, L.C.M."
+   },
+   {
+    "p": 27,
+    "t": "of denominators converts them to 20 over 28 and 21 over 28) If denominators are equal, the fraction with the greater numerator is greater."
+   },
+   {
+    "p": 28,
+    "t": "If numerators of two fractions are equal, the fraction having a greater denominator is less than the other."
+   },
+   {
+    "p": 28,
+    "t": "Example 2 arranges 1 over 8, 3 over 16, and 7 over 24 in ascending order by finding the L.C.M."
+   },
+   {
+    "p": 28,
+    "t": "of denominators as 48) Section 1.13 covers addition and subtraction of fractions."
+   },
+   {
+    "p": 31,
+    "t": "Example 6 adds 20 metre 3 over 5 cm and 7 metre 3 over 10 cm, resulting in 27 metre 9 over 10 cm."
+   },
+   {
+    "p": 31,
+    "t": "Example 7 calculates total distance walked, ridden by rickshaw, and bus as 14 whole 1 over 40 km."
+   },
+   {
+    "p": 33,
+    "t": "Problem 10 and 11 of Exercise 1.4 deal with gold weights and Zabeed's travel distances by rickshaw, bicycle, foot, and horse cart."
+   },
+   {
+    "p": 33,
+    "t": "Multiplication of a fraction by an integer means adding the fraction that many times, resulting in fraction times integer equals numerator times integer divided by denominator."
+   },
+   {
+    "p": 34,
+    "t": "Multiplication of a fraction by a fraction is demonstrated using a square of 1 metre by 1 metre divided into small rectangles."
+   },
+   {
+    "p": 34,
+    "t": "Example 1 multiplies 2 whole 3 over 7 by 3 whole 2 over 5, yielding 8 whole 9 over 35."
+   },
+   {
+    "p": 36,
+    "t": "A fraction is exactly divisible by another if the quotient is an integer."
+   },
+   {
+    "p": 36,
+    "t": "A fraction has an infinite number of factors."
+   },
+   {
+    "p": 38,
+    "t": "To find the greatest number that divides fractions to give an integer, find the H.C.F."
+   },
+   {
+    "p": 38,
+    "t": "of those fractions."
+   },
+   {
+    "p": 39,
+    "t": "To find the smallest number exactly divisible by several fractions, calculate the L.C.M."
+   },
+   {
+    "p": 39,
+    "t": "of those fractions."
+   },
+   {
+    "p": 40,
+    "t": "If no sign is present before a bracket, 'of' is assumed."
+   },
+   {
+    "p": 45,
+    "t": "Alternatively, convert decimals to common fractions first."
+   },
+   {
+    "p": 47,
+    "t": "of integers, and properties of one-digit natural numbers."
+   },
+   {
+    "p": 49,
+    "t": "Short answer questions include finding the greatest and smallest seven-digit numbers with specific constraints, finding H.C.F."
+   },
+   {
+    "p": 49,
+    "t": "of 12 and 30 using prime factorization, solving a sum of fractions problem, and converting inches to centimeters."
+   }
+  ],
+  "left": [],
+  "readIn": 47,
+  "writtenIn": 631,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    3,
+    46,
+    87
+   ],
+   "write": [
+    1,
+    21,
+    102
+   ],
+   "3d": [
+    1,
+    11,
+    13
+   ],
+   "add": [
+    5,
+    37,
+    49
+   ],
+   "check": [
+    4,
+    5,
+    393
+   ]
+  },
+  "score": 91,
+  "before": 74,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 71,
+  "ex": 77,
+  "v": 2
+ }
+}
