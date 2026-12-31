@@ -36,6 +36,18 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 2. **Settings > Secrets and variables > Actions > New repository secret**: `GEMINI_API_KEY`.
 3. **Actions > Autopilot > Run workflow** to start now. After that it runs four times a day.
 
+**One free key is enough.** Two more secrets are possible but not needed, and each has its own job:
+
+| Secret | When it is used |
+| --- | --- |
+| `GEMINI_API_KEY` | Always first. Free, until today's share is used up. |
+| `GEMINI_API_KEY_PAID` | Optional, and Off in the admin panel unless you switch it on. Goes on when the free share is used up. From a project with billing. |
+| `GEMINI_API_KEY_BACKUP` | Optional. Only when Google refuses the first key, for example because it was deleted. |
+
+Several free keys do not give more: Google counts per project, not per key. Collecting free projects or accounts to get round the limits is against section 2(d) of the [Google APIs terms](https://developers.google.com/terms), and Google restricts projects for it. That is why the robot does not change keys when a limit is reached.
+
+*Setting up the paid key:* in Google AI Studio make a second project, press **Set up billing** next to it and prepay the smallest amount ($5 in November 2026). Set a monthly limit for that project on the **Spend** page. Make a key in it and add it as `GEMINI_API_KEY_PAID`. In the admin panel, **Lesson plan > Paid key when the free share is used up**, choose the most it may spend in a day. It is Off until you choose an amount, so nothing can cost money by accident. Only Flash-Lite and Decision, the cheap models, ever use it, and only for lessons. The admin panel shows what was spent, counted from Google's December 2026 prices; Google's own Spend page is the exact number. The amount per day is also visible in `data/status.json`, which is public.
+
 ### 3. Login, ranking, tutor and admin panel (Cloudflare and Gmail, free)
 
 1. **Cloudflare:** create a free account and open **Workers & Pages** once, so it gives you a `workers.dev` address. Create an API token from the **Edit Cloudflare Workers** template.

@@ -6,7 +6,7 @@ export const sleep = ms => new Promise(k => setTimeout(k, ms));
 export const dhakaDay = (t = Date.now()) => new Date(t + 6 * 3600e3).toISOString().slice(0, 10);
 /** Your choices from the admin panel. Anything missing falls back to the usual. */
 export function settings() {
-  const base = { year: 'auto', classes: [], streams: [], perRun: 5, renew: {}, hours: 3, fast: true, more: false, paused: false, lessonModels: ['gemma-4-31b-it', 'gemma-4-26b-a4b-it'], readModels: ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'], checkModels: ['gemini-decision-2', 'gemini-decision-1'], testModels: ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'], tests: true, testSets: 5, hide: [], redo: {}, checked: [] }, s = { ...base, ...read('settings.json', {}) };
+  const base = { year: 'auto', classes: [], streams: [], perRun: 5, payDay: 0, renew: {}, hours: 3, fast: true, more: false, paused: false, lessonModels: ['gemma-4-31b-it', 'gemma-4-26b-a4b-it'], readModels: ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'], checkModels: ['gemini-decision-2', 'gemini-decision-1'], testModels: ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'], tests: true, testSets: 5, hide: [], redo: {}, checked: [] }, s = { ...base, ...read('settings.json', {}) };
   for (const k of ['lessonModels', 'testModels']) if (!Array.isArray(s[k]) || !s[k].length) s[k] = base[k]; if (!Array.isArray(s.readModels)) s.readModels = base.readModels; if (!Array.isArray(s.checkModels)) s.checkModels = base.checkModels; s.hours = Math.max(1, Math.min(5, +s.hours || 3)); s.perRun = Math.max(1, Math.min(10, s.perRun | 0 || 5)); return s;
 }
 /** The books that should get lessons: one school year if you chose one, otherwise the newest edition of each. */

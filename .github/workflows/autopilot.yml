@@ -111,7 +111,7 @@ jobs:
         name: Write lessons
         continue-on-error: true
         run: LITE_RPM=11 NOTES_DIR="$HOME/porua-notes" node tools/make-lessons.mjs
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_PAID: "${{ secrets.GEMINI_API_KEY_PAID }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
       - name: Keep what was read
         if: always()
         continue-on-error: true
@@ -148,7 +148,7 @@ jobs:
         name: Write new test questions
         continue-on-error: true
         run: LITE_RPM=11 node tools/make-tests.mjs
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}" }
       - name: Save tests
         if: always()
         run: sh tools/save.sh "Add tests" data/packs data/tests-status.json && gh workflow run deploy.yml
@@ -162,7 +162,7 @@ jobs:
     concurrency: { group: "videos-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'videos') && 'one' || github.run_id }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 130
-    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", FORCE: "${{ inputs.only == 'videos' && '1' || '' }}" }
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", FORCE: "${{ inputs.only == 'videos' && '1' || '' }}" }
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
