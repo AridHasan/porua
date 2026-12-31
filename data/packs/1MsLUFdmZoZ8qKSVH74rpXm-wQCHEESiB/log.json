@@ -1,0 +1,91 @@
+{
+ "1": {
+  "at": "2026-12-31T10:56:24.615Z",
+  "title": "Going to a New School",
+  "from": 1,
+  "to": 3,
+  "pages": 3,
+  "read": 3,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 1,
+    "to": 3,
+    "steps": 7,
+    "q": 14,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 7,
+  "q": 14,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 13,
+  "added": 7,
+  "found": [
+   {
+    "p": 1,
+    "t": "It is published by the National Curriculum and Textbook Board, Bangladesh."
+   },
+   {
+    "p": 2,
+    "t": "It is the official textbook for Class Six students starting from the academic year 2023."
+   },
+   {
+    "p": 3,
+    "t": "This page provides publication details."
+   },
+   {
+    "p": 3,
+    "t": "The book is published by the National Curriculum and Textbook Board, Bangladesh, located at 69-70, Motijheel Commercial Area, Dhaka."
+   },
+   {
+    "p": 3,
+    "t": "The first edition was written and edited by AMM Hamidur Rahman, Shaheen M."
+   },
+   {
+    "p": 3,
+    "t": "Zulfeqar Haider, Goutam Roy, and Surajit Roy Majumder."
+   },
+   {
+    "p": 3,
+    "t": "The first publication was in September 2012, with revisions in September 2014, November 2020, and October 2025."
+   }
+  ],
+  "left": [],
+  "readIn": 517,
+  "writtenIn": 37,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    5,
+    1
+   ],
+   "write": [
+    1,
+    6,
+    0
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "add": [
+    1,
+    5,
+    18
+   ],
+   "3d": [
+    1,
+    8,
+    0
+   ]
+  }
+ }
+}

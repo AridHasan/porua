@@ -2622,7 +2622,19 @@
  },
  "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Introduction to Animals",
+    "from": 17,
+    "to": 29,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -2698,7 +2710,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw": {
   "class": 3,
@@ -2975,12 +2991,13 @@
    "1": 2,
    "2": 2,
    "3": 2,
-   "4": 1
+   "4": 2
   },
   "skip": [
    1,
    2,
-   3
+   3,
+   4
   ]
  },
  "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y": {
@@ -4947,10 +4964,13 @@
   ],
   "tries": {
    "1": 2,
-   "2": 1
+   "2": 2,
+   "3": 2
   },
   "skip": [
-   1
+   1,
+   2,
+   3
   ]
  },
  "1TSukmeDPLFBuuQEf8GsEe77d4h7tVNrQ": {
@@ -5721,8 +5741,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1": {
   "class": 5,
@@ -6051,7 +6074,17 @@
  },
  "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Climate Change and Its Socio-economic Impacts",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -6150,7 +6183,14 @@
     "from": 159,
     "to": 166
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1X-_EqoLXLB3y4Dn28Qjmq_lJ4ekNV9Cz": {
   "class": 5,
@@ -6506,7 +6546,10 @@
     "from": 71,
     "to": 88
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1RypAhZAcSGOz88-2zhAMHVzbueMPbaiC": {
   "class": 5,
@@ -6952,7 +6995,17 @@
  },
  "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 2,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -6961,7 +7014,11 @@
     "from": 2,
     "to": 10
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy": {
   "class": 1,
@@ -7770,7 +7827,19 @@
  },
  "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "اَللّٰهُ خَالِقٌ",
+    "from": 13,
+    "to": 18,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 230,
   "toc": [
    {
@@ -7866,11 +7935,27 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1NPpobeFqF6MvaDoFGU-R7QlgTE7BoRSX": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "হ্যান্ড টুলস এর যত কথা",
+    "from": 5,
+    "to": 10,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 10,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -7879,11 +7964,25 @@
     "from": 5,
     "to": 10
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1m6PqA8vqD-mUVVqzqlKdaDSQHsA0bfYb": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -7946,11 +8045,25 @@
     "from": 101,
     "to": 106
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Going to a New School",
+    "from": 1,
+    "to": 3,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 115,
   "toc": [
    {
@@ -7965,7 +8078,11 @@
     "from": 4,
     "to": 5
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1BgtvHGIKb9IstXkn_OziI0ECQ76s4W-b": {
   "class": 6,
@@ -8457,7 +8574,7 @@
     "no": 1,
     "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
     "from": 1,
-    "to": 1
+    "to": 16
    },
    {
     "no": 2,

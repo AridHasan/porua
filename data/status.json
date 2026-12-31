@@ -1,14 +1,13 @@
 {
  "day": "2026-12-31",
- "at": "2026-12-31T10:47:29.568Z",
+ "at": "2026-12-31T11:05:58.686Z",
  "running": true,
  "books": 450,
- "done": 92,
- "whole": 11,
+ "done": 99,
+ "whole": 13,
  "waiting": [
   "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz",
   "1jbIqeDMYPZMNIi0X54CLZ5DvJE_UChY9",
-  "1NPpobeFqF6MvaDoFGU-R7QlgTE7BoRSX",
   "1ckEB1y0SGO10-pfmplYFbxEUlOAWZ6tx",
   "1J8ojYQm-ArSuDshe3JDBqAdBj13rPyLN",
   "17-VmdNBgsDKqK4VhDW1fOaG9CE7GUbZA",
@@ -37,8 +36,6 @@
   "1UUENxZqFaumaueCb6ygHadr5Bv1Noi4w",
   "1HjEGQQLJdkehaeSol_0P83KhhelWlWZm",
   "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1",
-  "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX",
-  "1m6PqA8vqD-mUVVqzqlKdaDSQHsA0bfYb",
   "1sjIDgfX268s2YwuFzVN9xD1-59V8el_L",
   "1AbN87zg7ipqFJhtySGK3JEvHL5Uv4zak",
   "1O0aS5cJsRDqc47nIWY2uVLqldAEZGtk-",
@@ -48,9 +45,7 @@
   "1dwxaTMC6YDvszR-mSZUWMSIiNHBITSFJ",
   "1UqalVZOhbNe7DXcDz-pCmjldrrR5Ebki",
   "1Y_RjYybrW9YzXgsF517SFUlxshu2jOYb",
-  "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk",
   "14ejrQyTTMfy5JDPDcnPOcekBAn1b9Kdf",
-  "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB",
   "1Wtqc-MSvKsZoXX_oag7tTZpQ_VB8z8DG",
   "1VObRqdZYh7TJo37QBRV8mqCWaO5tV-1n",
   "1m7TlILofUr64YC61XBW96rhW0fvCI_dv",
@@ -63,7 +58,6 @@
   "1M41ItDU7oGZwVjkHo_wX8xKznfCUa5U4",
   "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
   "1iGjTCkn3GWvJSNNnboRY_s0wHB_jMeLB",
-  "1SEHFKa4Kb_cue9o1cWQ_SVbYTrC-2Vma",
   "1WhdraA55PFWAigg2UcN9_LpQcy1lEMfe",
   "1kwlR7XZyuhKBv1vuYREIYkTPPFETtM_e",
   "1ZGVzHw8KHYDxWTU_2m5JEDrhhW_bkyNF",
@@ -105,7 +99,6 @@
   "1Q-AO-KOOOHO-GG64CJEW-8nUYsXvwXwX",
   "1xv3fiAjOaj4rQtYNQlVVJvZf0vn-geyu",
   "1RypAhZAcSGOz88-2zhAMHVzbueMPbaiC",
-  "1o07FiDkV0-RvMcUCicaOcV7aron0O-Fg",
   "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI",
   "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o",
   "1lHtDGleEErb82E6A1dy2W4tO9iduVfXz",
@@ -358,32 +351,32 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 94,
- "problems": 4,
+ "chapters": 101,
+ "problems": 12,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 72,
-   "tokens": 337942
+   "calls": 90,
+   "tokens": 407719
   },
   "gemini-3.5-flash-lite": {
-   "calls": 7,
-   "tokens": 24620
+   "calls": 14,
+   "tokens": 57549
   },
   "gemma-4-31b-it": {
-   "calls": 669,
-   "tokens": 951719
+   "calls": 673,
+   "tokens": 956469
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 2186,
-   "tokens": 3006224
+   "calls": 2275,
+   "tokens": 3104015
   },
   "gemini-decision-2": {
-   "calls": 213,
-   "tokens": 931746
+   "calls": 234,
+   "tokens": 997822
   },
   "gemini-decision-1": {
-   "calls": 6,
-   "tokens": 25599
+   "calls": 12,
+   "tokens": 51573
   }
  },
  "log": [
@@ -401,13 +394,13 @@
   },
   {
    "d": "2026-12-31",
-   "books": 92,
-   "of": 439,
-   "chapters": 94
+   "books": 99,
+   "of": 437,
+   "chapters": 101
   }
  ],
  "pace": {
-  "each": 206,
-  "took": 615
+  "each": 187,
+  "took": 732
  }
 }
