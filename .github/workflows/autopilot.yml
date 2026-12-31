@@ -88,12 +88,20 @@ jobs:
         run: f=$(sh tools/certs.sh nctb.gov.bd drive.egovcloud.gov.bd); [ -z "$f" ] || echo "NODE_EXTRA_CA_CERTS=$f" >> "$GITHUB_ENV"
       - name: Use the books already known
         run: node tools/build-catalog.mjs --offline
+      - name: Bring back what was read before   # so no chapter is ever downloaded and read twice
+        uses: actions/cache/restore@v4
+        with: { path: ~/porua-notes, key: "notes-${{ github.run_id }}-${{ github.run_attempt }}", restore-keys: notes- }
       - id: go
         if: env.ONLY == 'everything' || env.ONLY == 'lessons'
         name: Write lessons with Gemma 4
         continue-on-error: true
-        run: node tools/make-lessons.mjs
+        run: NOTES_DIR="$HOME/porua-notes" node tools/make-lessons.mjs
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
+      - name: Keep what was read
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with: { path: ~/porua-notes, key: "notes-${{ github.run_id }}-${{ github.run_attempt }}" }
       - name: Save lessons
         if: always()   # also when another run takes over
         run: sh tools/save.sh "Add lessons" data/packs data/status.json && gh workflow run deploy.yml

@@ -4,7 +4,7 @@ import { pool } from './bank.js';
 import * as G from './games.js';
 import { LABS, run } from './labs.js';
 import { show3d } from './scene3d.js';
-import { scenesOf } from './learn.js';
+import { scenesOf, near } from './learn.js';
 import { sound } from './sound.js';
 import { config } from './config.js';
 import { tutor, tutorOn, tutorTitle } from './tutor.js';
@@ -196,7 +196,7 @@ export async function reader(root, book, { page: startPage, openLesson }) {
   }
   async function ask(image) {
     const c = chapterAt(page); let notes = '';
-    if (c) try { const p = await getPack(c.src, c.file); notes = p.summary.map(s => `${s.h}: ${s.t}`).join('\n').slice(0, 3000); } catch {}
+    if (c) try { const p = await getPack(c.src, c.file); notes = near(p, Math.max(0, p.summary.findIndex(s => s.p >= page))); } catch {}
     open(tutorTitle(lang), b => sheetStop = tutor(b, { lang, cls: book.cls, book: book.t, page, notes, image, pageImage: () => shot() }));
   }
 
