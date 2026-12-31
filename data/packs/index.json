@@ -986,7 +986,13 @@
   "day": {
    "d": "2026-12-30",
    "n": 1
-  }
+  },
+  "tries": {
+   "2": 2
+  },
+  "skip": [
+   2
+  ]
  },
  "1cPWmd0GOITHffO2oQd0gPHGRVZcyttot": {
   "class": 1,
@@ -7733,7 +7739,19 @@
  },
  "112Zt1Me1BUmvToLaRL-E3JFYiYQnkocJ": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "اَلَدَّرْسُ الثَّانِي",
+    "from": 14,
+    "to": 15,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -7780,11 +7798,16 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "13BW0cJQrEUpA4wHxnlMUbtDfyfpnQhPC": {
   "class": 2,
