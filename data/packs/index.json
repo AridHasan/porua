@@ -1324,7 +1324,17 @@
  },
  "1timM9_-X87oqE-C5yCsV5kYf2JKydzEK": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions, and Farewells",
+    "from": 7,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -1390,6 +1400,10 @@
   ],
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
   }
  },
  "1QY1URkKhpoAqVTuPRaLHgBJZ7_3lGpyq": {
@@ -1539,7 +1553,19 @@
  },
  "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "تَكْوِينُ الْكَلِمَةِ",
+    "from": 14,
+    "to": 19,
+    "file": "02.json",
+    "d": "2026-12-31",
+    "full": 1,
+    "miss": 10,
+    "again": 0
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -1633,7 +1659,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz": {
   "class": 3,
@@ -1834,7 +1864,17 @@
  },
  "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের কথা",
+    "from": 10,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -2017,7 +2057,11 @@
     "from": 108,
     "to": 110
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif": {
   "class": 3,
@@ -2667,7 +2711,8 @@
     "from": 6,
     "to": 16,
     "file": "01.json",
-    "d": "2026-12-30"
+    "d": "2026-12-31",
+    "full": 1
    }
   ],
   "pages": 118,
@@ -6555,12 +6600,25 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "11ocXh6iuZtju1iD2jaJzJ6kPFLELOeqq": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions, and Farewells",
+    "from": 7,
+    "to": 11,
+    "file": "01.json",
+    "d": "2026-12-31",
+    "full": 1
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -6623,7 +6681,11 @@
     "from": 99,
     "to": 106
    }
-  ]
+  ],
+  "day": {
+   "d": "2026-12-31",
+   "n": 1
+  }
  },
  "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk": {
   "class": 2,

@@ -1,0 +1,87 @@
+{
+ "1": {
+  "at": "2026-12-31T04:37:38.479Z",
+  "title": "Greetings, Introductions, and Farewells",
+  "from": 7,
+  "to": 11,
+  "pages": 5,
+  "read": 5,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 11,
+    "steps": 9,
+    "q": 16,
+    "asked": 16,
+    "d3": 3
+   }
+  ],
+  "steps": 9,
+  "q": 16,
+  "d3": 3,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 6,
+  "found": [
+   {
+    "p": 7,
+    "t": "Ashim replies that he lives near the Town Hall."
+   },
+   {
+    "p": 7,
+    "t": "Fatiha then shares that she lives in Ukilpara."
+   },
+   {
+    "p": 8,
+    "t": "The dialogue structure is: 'Hello!', 'Hello!', 'I'm [name]. What's [your] name?', 'My name is [name].', 'Where do you live?', 'I live in [place].'."
+   },
+   {
+    "p": 9,
+    "t": "The dialogue includes: 'Hello, [name]. How are you today?', 'Hi, [name]. I am good. And you?', 'I am just fine.', 'That's great!', 'How old are you?', 'I am [age].', 'How about you?', 'Umm... I am [ag"
+   },
+   {
+    "p": 10,
+    "t": "The dialogue structure is: 'Hello [name]. How [are] you?', 'Hi [name]. I [am] good. And you?', 'I am [okay/fine]. I have a class now.', 'Oh, really.', 'Yes. I think I [have] to go now.', 'Sure. Goodby"
+   },
+   {
+    "p": 11,
+    "t": "The poem includes: 'Bye bye, butterfly', 'Take care, polar bear', 'After a while, crocodile', 'Got to go, buffalo', 'See you later, alligator', 'See you soon, penguin', 'Take a bow, brown cow', 'Give "
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 1174,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "write": [
+    1,
+    32,
+    55
+   ],
+   "check": [
+    2,
+    37,
+    41
+   ],
+   "3d": [
+    1,
+    75,
+    2
+   ],
+   "quiz": [
+    3,
+    846,
+    115
+   ],
+   "add": [
+    1,
+    25,
+    1
+   ]
+  }
+ }
+}

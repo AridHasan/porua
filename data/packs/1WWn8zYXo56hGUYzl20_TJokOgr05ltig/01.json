@@ -2,736 +2,756 @@
  "book": "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
  "no": 1,
  "title": "Our Environment",
- "lang": "en",
+ "lang": "bn",
  "from": 6,
  "to": 16,
  "by": "gemma-4-31b-it",
  "checkedBy": "gemma-4-26b-a4b-it",
- "made": "2026-12-30",
- "at": "2026-12-30T00:18:56.788Z",
+ "made": "2026-12-31",
+ "at": "2026-12-31T04:46:04.836Z",
  "checked": true,
  "reviewed": false,
- "hook": "Did you know that everything around you is part of your environment?",
- "goal": "You will be able to identify natural and social elements of your environment and learn how to keep it clean.",
+ "full": true,
+ "hook": "তুমি কি জানো, আমাদের চারপাশের গাছপালা আর মানুষ—সবাই মিলে কীভাবে একটি সুন্দর পৃথিবী তৈরি করে?",
+ "goal": "তুমি প্রাকৃতিক ও সামাজিক পরিবেশের পার্থক্য বুঝতে পারবে এবং পরিবেশ রক্ষার উপায়গুলো জানতে পারবে।",
  "summary": [
   {
-   "h": "What is Environment?",
-   "t": "The environment is everything around us. It consists of natural and social elements.",
+   "h": "পরিবেশ কী?",
+   "t": "আমাদের চারপাশের সবকিছুই পরিবেশ। সূর্য, পাহাড়, নদী এবং গাছপালা হলো প্রাকৃতিক পরিবেশ। অন্যদিকে মানুষের তৈরি ঘরবাড়ি, স্কুল এবং যানবাহন হলো সামাজিক পরিবেশ।"
+  },
+  {
+   "h": "প্রাকৃতিক পরিবেশের বৈচিত্র্য",
+   "t": "প্রাকৃতিক পরিবেশ অনেক রকমের হয়। যেমন উঁচু পাহাড়, সমতল ভূমি, নদী, সমুদ্র এবং বিভিন্ন ধরনের আবহাওয়া। এখানে বিভিন্ন ধরনের উদ্ভিদ ও জীবজন্তু থাকে।",
    "p": 6
   },
   {
-   "h": "Natural Elements",
-   "t": "These are things made by nature. Examples include the sun, water, and plants.",
+   "h": "সামাজিক পরিবেশের বৈচিত্র্য",
+   "t": "মানুষের ধর্ম, উৎসব, পেশা এবং শিক্ষা প্রতিষ্ঠান সামাজিক পরিবেশের বৈচিত্র্য তৈরি করে। আমাদের যাতায়াত ব্যবস্থা এবং ঘরবাড়িও এর অংশ।",
    "p": 6
   },
   {
-   "h": "Social Elements",
-   "t": "These are man-made things. Examples include houses and roads.",
+   "h": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+   "t": "তোমার চারপাশে সূর্য, পাহাড়, নদী ও গাছপালা আছে, এগুলো হলো প্রাকৃতিক পরিবেশ। আবার মানুষের ধর্ম, উৎসব, পেশা ও স্কুল হলো সামাজিক পরিবেশ। এই দুই ধরণের পরিবেশ নিয়েই আমাদের চারপাশ গড়ে উঠেছে।",
    "p": 6
   },
   {
-   "h": "Caring for our Environment",
-   "t": "We should keep our environment clean. This includes picking up litter and arranging our desks.",
+   "h": "তোমার চারপাশ চেনা",
+   "t": "তোমার নিজের এলাকার প্রাকৃতিক রূপ এবং তোমার আবাসিক এলাকার বৈচিত্র্য লক্ষ্য করো। নদী, গাছপালা, স্কুল এবং রিকশার মতো উপাদানগুলো পরিবেশের বৈচিত্র্য বাড়ায়।",
+   "p": 7
+  },
+  {
+   "h": "পরিবেশের বৈচিত্র্য",
+   "t": "প্রাকৃতিক পরিবেশের বৈচিত্র্য দেখা যায় ভূপ্রকৃতি, জীবজন্তু এবং আবহাওয়ায়। তেমনি সামাজিক পরিবেশের বৈচিত্র্য দেখা যায় মানুষের পেশা, যাতায়াত ব্যবস্থা এবং ঘরবাড়িতে। এই ভিন্নতা আমাদের পরিবেশকে সুন্দর করে।",
+   "p": 7
+  },
+  {
+   "h": "প্রকৃতির দান",
+   "t": "প্রাকৃতিক পরিবেশ থেকে আমরা অনেক কিছু পাই। যেমন নদী থেকে আমরা মাছ পাই এবং নৌকায় যাতায়াত করি।",
+   "p": 8
+  },
+  {
+   "h": "ঋতু ও ফল",
+   "t": "বাংলাদেশ ছয় ঋতুর দেশ। গ্রীষ্মকালে আম, কাঁঠাল ও জলপাই পাওয়া যায়। শীতকালে কমলা বা মাল্টা পাওয়া যায়। কলা ও পেঁপে সারা বছর পাওয়া যায়।",
+   "p": 8
+  },
+  {
+   "h": "মিলেমিশে থাকা",
+   "t": "সামাজিক পরিবেশের মানুষ বিভিন্ন জাতি ও ধর্মের হয়ে থাকে। তবে সবাই মিলেমিশে বাস করে, যা আমাদের সমাজের জন্য খুব গুরুত্বপূর্ণ।",
+   "p": 9
+  },
+  {
+   "h": "জলাশয়ের গুরুত্ব ও সমস্যা",
+   "t": "নদী ও জলাশয় আমাদের যাতায়াত ও মাছ পেতে সাহায্য করে। কিন্তু শহরের রাস্তায় পানি জমে জলাবদ্ধতা তৈরি হলে মানুষকে নৌকায় যাতায়াত করতে হয়। তাই আমাদের জলাশয়গুলোর যত্ন নিতে হবে।",
+   "p": 9
+  },
+  {
+   "h": "যানবাহন ও জীবের গুরুত্ব",
+   "t": "নৌকা, রিকশা, বাস ও ট্রাকের আলাদা আলাদা প্রয়োজনীয়তা আছে। পরিবেশের ভারসাম্য রক্ষায় প্রতিটি জীবজন্তুর বিশেষ ভূমিকা রয়েছে।",
+   "p": 10
+  },
+  {
+   "h": "পরিবেশ দূষণ",
+   "t": "রাস্তার পাশে ময়লা জমলে বায়ু দূষণ হয়। নদীতে প্লাস্টিক ফেললে পানি দূষিত হয়। শহরের রাস্তায় পানি জমলে জলাবদ্ধতা তৈরি হয়।",
+   "p": 11
+  },
+  {
+   "h": "পরিবেশ রক্ষা",
+   "t": "আমাদের উচিত বাড়ি, স্কুল ও রাস্তার চারপাশ পরিষ্কার রাখা। পলিথিন ও প্লাস্টিকের বোতল ব্যবহার করা যাবে না। ময়লা নির্দিষ্ট স্থানে ফেলতে হবে।",
+   "p": 12
+  },
+  {
+   "h": "গাছ ও পাহাড়ের গুরুত্ব",
+   "t": "গাছ আমাদের অক্সিজেন দেয় এবং কার্বন ডাই-অক্সাইড গ্রহণ করে। তাই গাছ ও পাহাড় কাটা যাবে না। জলাশয়ে ময়লা ফেললে জলজ প্রাণীর ক্ষতি হয়।",
+   "p": 12
+  },
+  {
+   "h": "ছোট ছোট কাজ",
+   "t": "শ্রেণিকক্ষ পরিষ্কার করা, গাছের গোড়ায় পানি দেওয়া এবং রাস্তার ময়লা পরিষ্কার করার মতো ছোট কাজ দিয়ে আমরা পরিবেশ রক্ষা করতে পারি।",
+   "p": 13
+  },
+  {
+   "h": "পরিবেশ রক্ষা",
+   "t": "নদী, খাল ও জলাশয়ে ময়লা ফেললে জলজ প্রাণীর আবাসস্থল নষ্ট হয়। এতে পরিবেশ দূষিত হয়ে যায়। তাই তুমি কখনোই পানিতে ময়লা ফেলবে না।",
+   "p": 13
+  },
+  {
+   "h": "প্রকৃতি ও আবহাওয়া",
+   "t": "ভারী বৃষ্টিপাতে বন্যা হতে পারে এবং বৃষ্টির অভাব হলে খরা হয়। সমাজে কৃষক, ব্যবসায়ী ও শিক্ষকের মতো বিভিন্ন পেশার মানুষ থাকেন।",
    "p": 14
+  },
+  {
+   "h": "আবহাওয়া ও প্রাণীর আবাস",
+   "t": "বাংলাদেশে গ্রীষ্মকালে খুব গরম লাগে। বিভিন্ন অঞ্চলের আবহাওয়া ভিন্ন হয় বলে সেখানে ভিন্ন ভিন্ন প্রাণী বাস করে। তুমি কি জানো কেন তারা আলাদা জায়গায় থাকে?",
+   "p": 15
+  },
+  {
+   "h": "পরিবেশের বৈচিত্র্য ও প্রভাব",
+   "t": "প্রাকৃতিক পরিবেশের উপাদানগুলো আমাদের পরিবেশকে বৈচিত্র্যময় করে। যেমন, নদী-নালা-বিল পরিবেশের বৈচিত্র্য তৈরি করে। আবার ভারী বৃষ্টিপাতে বন্যা হয় এবং বৃষ্টির অভাব হলে খরা হয়।",
+   "p": 16
   }
  ],
  "words": [
   {
-   "w": "Environment",
-   "m": "Everything that is around us."
+   "w": "প্রাকৃতিক পরিবেশ",
+   "m": "প্রকৃতি দ্বারা সৃষ্ট উপাদান যেমন সূর্য, নদী, পাহাড়।"
   },
   {
-   "w": "Natural elements",
-   "m": "Things made by nature, like the sun and plants."
+   "w": "সামাজিক পরিবেশ",
+   "m": "মানুষের তৈরি উপাদান যেমন স্কুল, ঘরবাড়ি, যানবাহন।"
   },
   {
-   "w": "Social elements",
-   "m": "Things made by people, like roads and houses."
+   "w": "বৈচিত্র্য",
+   "m": "নানা রকম বা ভিন্ন ভিন্ন রূপ।"
   },
   {
-   "w": "Litter",
-   "m": "Trash or rubbish left lying around."
+   "w": "জলাবদ্ধতা",
+   "m": "পানির কারণে রাস্তা বা এলাকা ডুবে থাকা।"
+  },
+  {
+   "w": "অক্সিজেন",
+   "m": "গাছ থেকে পাওয়া বাতাস যা আমরা শ্বাস নেওয়ার জন্য ব্যবহার করি।"
+  },
+  {
+   "w": "খরা",
+   "m": "দীর্ঘদিন বৃষ্টি না হওয়ার ফলে শুষ্ক অবস্থা।"
   }
  ],
  "cards": [
   {
-   "q": "What does the environment consist of?",
-   "a": "Natural and social elements."
+   "q": "প্রাকৃতিক পরিবেশের দুটি উদাহরণ দাও।",
+   "a": "সূর্য এবং নদী।"
   },
   {
-   "q": "What are natural elements?",
-   "a": "Things like the sun, water, and plants."
+   "q": "সামাজিক পরিবেশের দুটি উদাহরণ দাও।",
+   "a": "স্কুল এবং রিকশা।"
   },
   {
-   "q": "What are social elements?",
-   "a": "Things like houses and roads."
+   "q": "গ্রীষ্মকালে কোন কোন ফল পাওয়া যায়?",
+   "a": "আম, কাঁঠাল এবং জলপাই।"
   },
   {
-   "q": "Are houses natural or social elements?",
-   "a": "Social elements."
+   "q": "সারা বছর পাওয়া যায় এমন দুটি ফলের নাম কী?",
+   "a": "কলা এবং পেঁপে।"
   },
   {
-   "q": "Is the sun a natural element?",
-   "a": "Yes, it is."
+   "q": "গাছ আমাদের কী দেয়?",
+   "a": "অক্সিজেন।"
   },
   {
-   "q": "How can we help our environment?",
-   "a": "By cleaning up and picking up litter."
+   "q": "নদীতে প্লাস্টিক ফেললে কী হয়?",
+   "a": "পানি দূষিত হয় এবং জলজ প্রাণীর ক্ষতি হয়।"
+  },
+  {
+   "q": "ভারী বৃষ্টিপাতে কী হতে পারে?",
+   "a": "বন্যা হতে পারে।"
+  },
+  {
+   "q": "বৃষ্টির অভাব হলে তাকে কী বলে?",
+   "a": "খরা বলে।"
   }
  ],
  "quiz": [
   {
-   "q": "What is the environment?",
+   "q": "আমাদের চারপাশের সবকিছুকে কী বলা হয়?",
    "o": [
-    "Everything around us",
-    "Only the trees and plants",
-    "Only the houses and roads",
-    "Things made by people"
+    "সামাজিক পরিবেশ",
+    "প্রাকৃতিক পরিবেশ",
+    "পরিবেশ",
+    "আবাসিক এলাকা"
    ],
-   "a": 0,
-   "why": "The environment is defined as everything around us.",
-   "p": 6,
+   "a": 2,
+   "why": "আমাদের চারপাশের সবকিছুই পরিবেশ।",
    "lv": 1,
    "s": 0
   },
   {
-   "q": "Which of these is a natural element of the environment?",
+   "q": "নিচের কোনটি প্রাকৃতিক পরিবেশের উদাহরণ?",
    "o": [
-    "A house",
-    "A road",
-    "The sun",
-    "A desk"
+    "স্কুল",
+    "ঘরবাড়ি",
+    "পাহাড়",
+    "যানবাহন"
    ],
    "a": 2,
-   "why": "The sun is made by nature, not by people.",
-   "p": 6,
+   "why": "সূর্য, পাহাড়, নদী এবং গাছপালা হলো প্রাকৃতিক পরিবেশ।",
    "lv": 1,
-   "s": 1
+   "s": 0
   },
   {
-   "q": "What are social elements?",
+   "q": "মানুষের তৈরি ঘরবাড়ি ও স্কুল কোন পরিবেশের অংশ?",
    "o": [
-    "Things made by nature",
-    "Things made by people",
-    "Things that can grow",
-    "Things that are in the sky"
+    "প্রাকৃতিক পরিবেশ",
+    "সামাজিক পরিবেশ",
+    "জলজ পরিবেশ",
+    "বনজ পরিবেশ"
    ],
    "a": 1,
-   "why": "Social elements are man-made things.",
-   "p": 6,
+   "why": "মানুষের তৈরি ঘরবাড়ি, স্কুল এবং যানবাহন হলো সামাজিক পরিবেশ।",
    "lv": 1,
-   "s": 2
+   "s": 0
   },
   {
-   "q": "Which of these is an example of a social element?",
+   "q": "প্রাকৃতিক পরিবেশের বৈচিত্র্যের উদাহরণ কোনটি?",
    "o": [
-    "Water",
-    "Plants",
-    "A road",
-    "The sun"
-   ],
-   "a": 2,
-   "why": "Roads are man-made things.",
-   "p": 6,
-   "lv": 1,
-   "s": 2
-  },
-  {
-   "q": "If you see a piece of trash on the floor, what is the best thing to do?",
-   "o": [
-    "Walk away from it",
-    "Wait for someone else to pick it up",
-    "Pick it up and put it in a bin",
-    "Kick it under a desk"
-   ],
-   "a": 2,
-   "why": "Picking up litter helps keep the environment clean.",
-   "p": 14,
-   "lv": 3,
-   "s": 3
-  },
-  {
-   "q": "Why is a plant considered a natural element?",
-   "o": [
-    "Because it is made by people",
-    "Because it is made by nature",
-    "Because it is in a house",
-    "Because it is green"
+    "শিক্ষা প্রতিষ্ঠান",
+    "সমুদ্র ও নদী",
+    "মানুষের পেশা",
+    "উৎসব"
    ],
    "a": 1,
-   "why": "Natural elements are things made by nature.",
+   "why": "উঁচু পাহাড়, সমতল ভূমি, নদী, সমুদ্র এবং বিভিন্ন ধরনের আবহাওয়া প্রাকৃতিক পরিবেশের বৈচিত্র্য।",
    "p": 6,
    "lv": 2,
    "s": 1
   },
   {
-   "q": "Why is a house considered a social element?",
+   "q": "সামাজিক পরিবেশের বৈচিত্র্য তৈরি করে কোনটি?",
    "o": [
-    "Because it is made by nature",
-    "Because it is made by people",
-    "Because it is made of wood",
-    "Because people live in it"
+    "নদী ও পাহাড়",
+    "আবহাওয়া",
+    "মানুষের ধর্ম ও উৎসব",
+    "গাছপালা"
    ],
-   "a": 1,
-   "why": "Social elements are man-made things.",
+   "a": 2,
+   "why": "মানুষের ধর্ম, উৎসব, পেশা এবং শিক্ষা প্রতিষ্ঠান সামাজিক পরিবেশের বৈচিত্র্য তৈরি করে।",
    "p": 6,
    "lv": 2,
    "s": 2
   },
   {
-   "q": "Which of these is NOT a natural element?",
+   "q": "নদী থেকে আমরা কী পাই?",
    "o": [
-    "Water",
-    "The sun",
-    "A road",
-    "Plants"
+    "ফল",
+    "মাছ",
+    "সবজি",
+    "অক্সিজেন"
    ],
-   "a": 2,
-   "why": "A road is a social element because it is man-made.",
-   "p": 6,
-   "lv": 2,
-   "s": 1
+   "a": 1,
+   "why": "নদী থেকে আমরা মাছ পাই।",
+   "p": 8,
+   "lv": 1,
+   "s": 6
   },
   {
-   "q": "Which of these is NOT a social element?",
+   "q": "গ্রীষ্মকালে কোন ফলগুলো পাওয়া যায়?",
    "o": [
-    "A house",
-    "A road",
-    "A desk",
-    "Water"
+    "কমলা ও মাল্টা",
+    "কলা ও পেঁপে",
+    "আম ও কাঁঠাল",
+    "আপেল ও আঙুর"
+   ],
+   "a": 2,
+   "why": "গ্রীষ্মকালে আম, কাঁঠাল ও জলপাই পাওয়া যায়।",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "সারা বছর পাওয়া যায় এমন ফল কোনটি?",
+   "o": [
+    "আম",
+    "কাঁঠাল",
+    "কমলা",
+    "কলা ও পেঁপে"
    ],
    "a": 3,
-   "why": "Water is a natural element, not man-made.",
-   "p": 6,
-   "lv": 2,
-   "s": 2
-  },
-  {
-   "q": "If you are walking in a park and see a flower, what kind of element is it?",
-   "o": [
-    "Social",
-    "Natural",
-    "Man-made",
-    "None of these"
-   ],
-   "a": 1,
-   "why": "Flowers are plants, and plants are natural elements.",
-   "p": 6,
-   "lv": 3,
-   "s": 1
-  },
-  {
-   "q": "If you are walking on a sidewalk, what kind of element is it?",
-   "o": [
-    "Natural",
-    "Social",
-    "Nature-made",
-    "None of these"
-   ],
-   "a": 1,
-   "why": "Sidewalks are man-made, so they are social elements.",
-   "p": 6,
-   "lv": 3,
-   "s": 2
-  },
-  {
-   "q": "What happens when we pick up litter?",
-   "o": [
-    "The environment becomes dirty",
-    "The environment stays dirty",
-    "The environment becomes clean",
-    "Nothing happens"
-   ],
-   "a": 2,
-   "why": "Picking up litter is a way to keep the environment clean.",
-   "p": 14,
-   "lv": 2,
-   "s": 3
-  },
-  {
-   "q": "Which of these is a way to care for the environment?",
-   "o": [
-    "Throwing trash on the road",
-    "Picking up litter",
-    "Leaving desks messy",
-    "Breaking plants"
-   ],
-   "a": 1,
-   "why": "Picking up litter is an example of caring for the environment.",
-   "p": 14,
+   "why": "কলা ও পেঁপে সারা বছর পাওয়া যায়।",
+   "p": 8,
    "lv": 1,
-   "s": 3
+   "s": 7
   },
   {
-   "q": "If you see a classmate leaving a wrapper on the floor, what should you do?",
+   "q": "শীতকালে কোন ফল পাওয়া যায়?",
    "o": [
-    "Leave it there",
-    "Tell them to put it in the bin",
-    "Throw more trash",
-    "Ignore it"
+    "আম",
+    "জলপাই",
+    "কমলা বা মাল্টা",
+    "পেঁপে"
    ],
-   "a": 1,
-   "why": "Encouraging others to keep the environment clean is caring for the environment.",
-   "p": 14,
-   "lv": 3,
-   "s": 3
+   "a": 2,
+   "why": "শীতকালে কমলা বা মাল্টা পাওয়া যায়।",
+   "p": 8,
+   "lv": 1,
+   "s": 7
   },
   {
-   "q": "What is the main difference between natural and social elements?",
+   "q": "পরিবেশের ভারসাম্য রক্ষায় কার ভূমিকা রয়েছে?",
    "o": [
-    "Natural elements are big, social are small",
-    "Natural are made by nature, social are made by people",
-    "Natural elements are always green",
-    "Social elements are always grey"
+    "শুধুমাত্র মানুষের",
+    "শুধুমাত্র গাছের",
+    "প্রতিটি জীবজন্তুর",
+    "শুধুমাত্র যানবাহনের"
    ],
-   "a": 1,
-   "why": "Natural elements are nature-made, while social elements are man-made.",
-   "p": 6,
+   "a": 2,
+   "why": "পরিবেশের ভারসাম্য রক্ষায় প্রতিটি জীবজন্তুর বিশেষ ভূমিকা রয়েছে।",
+   "p": 10,
    "lv": 2,
-   "s": 1
+   "s": 10
   },
   {
-   "q": "If you arrange your desk, you are:",
+   "q": "নদীতে প্লাস্টিক ফেললে কী হবে?",
    "o": [
-    "Making the environment dirty",
-    "Caring for your environment",
-    "Creating a social element",
-    "Creating a natural element"
+    "পানি পরিষ্কার হবে",
+    "পানি দূষিত হবে",
+    "মাছ বাড়বে",
+    "বন্যা হবে"
    ],
    "a": 1,
-   "why": "Arranging desks is a way to keep the environment clean.",
-   "p": 14,
+   "why": "নদীতে প্লাস্টিক ফেললে পানি দূষিত হয়।",
+   "p": 11,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "বায়ু দূষণের একটি কারণ কী হতে পারে?",
+   "o": [
+    "গাছ লাগানো",
+    "রাস্তার পাশে ময়লা জমা",
+    "নদীতে মাছ ধরা",
+    "শ্রেণিকক্ষ পরিষ্কার করা"
+   ],
+   "a": 1,
+   "why": "রাস্তার পাশে ময়লা জমলে বায়ু দূষণ হয়।",
+   "p": 11,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "পরিবেশ রক্ষা করতে আমাদের কী করা উচিত নয়?",
+   "o": [
+    "গাছের গোড়ায় পানি দেওয়া",
+    "শ্রেণিকক্ষ পরিষ্কার রাখা",
+    "পলিথিন ব্যবহার করা",
+    "নির্দিষ্ট স্থানে ময়লা ফেলা"
+   ],
+   "a": 2,
+   "why": "পলিথিন ও প্লাস্টিকের বোতল ব্যবহার করা যাবে না।",
+   "p": 12,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "গাছ আমাদের কী দেয়?",
+   "o": [
+    "কার্বন ডাই-অক্সাইড",
+    "প্লাস্টিক",
+    "অক্সিজেন",
+    "পলিথিন"
+   ],
+   "a": 2,
+   "why": "গাছ আমাদের অক্সিজেন দেয়।",
+   "p": 12,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "বৃষ্টির অভাব হলে কী হয়?",
+   "o": [
+    "বন্যা",
+    "খরা",
+    "জলাবদ্ধতা",
+    "বায়ু দূষণ"
+   ],
+   "a": 1,
+   "why": "বৃষ্টির অভাব হলে খরা হয়।",
+   "p": 13,
    "lv": 2,
-   "s": 3
+   "s": 16
   },
   {
-   "q": "Which of these is a natural element found in the sky?",
+   "q": "ভারী বৃষ্টিপাতে কী হতে পারে?",
    "o": [
-    "An airplane",
-    "A kite",
-    "The sun",
-    "A birdhouse"
+    "খরা",
+    "বন্যা",
+    "বায়ু দূষণ",
+    "পাহাড় কাটা"
    ],
-   "a": 2,
-   "why": "The sun is a natural element made by nature.",
-   "p": 6,
-   "lv": 3,
-   "s": 1
-  },
-  {
-   "q": "Which of these is a social element found in a school?",
-   "o": [
-    "The grass",
-    "The trees",
-    "The desks",
-    "The rain"
-   ],
-   "a": 2,
-   "why": "Desks are man-made things, so they are social elements.",
-   "p": 6,
-   "lv": 3,
-   "s": 2
-  },
-  {
-   "q": "What is the best way to keep your school environment clean?",
-   "o": [
-    "Throwing trash in the bin",
-    "Leaving trash on the floor",
-    "Throwing trash out the window",
-    "Waiting for the cleaner"
-   ],
-   "a": 0,
-   "why": "Using a bin for trash is a way to keep the environment clean.",
-   "p": 14,
-   "lv": 3,
-   "s": 3
-  },
-  {
-   "q": "If you see a cat near a fence, the cat is a:",
-   "o": [
-    "Social element",
-    "Man-made element",
-    "Natural element",
-    "None of these"
-   ],
-   "a": 2,
-   "why": "Animals like cats are part of nature.",
-   "p": 14,
-   "lv": 3,
-   "s": 1
+   "a": 1,
+   "why": "ভারী বৃষ্টিপাতে বন্যা হতে পারে।",
+   "p": 13,
+   "lv": 2,
+   "s": 16
   }
  ],
  "fill": [
   {
-   "t": "The environment consists of natural and ___ elements.",
+   "t": "সূর্য ও পাহাড় হলো ___ পরিবেশের উপাদান।",
    "o": [
-    "social",
-    "water",
-    "sun"
+    "প্রাকৃতিক",
+    "সামাজিক",
+    "মানুষের তৈরি"
    ],
    "a": 0,
    "s": 0
   },
   {
-   "t": "The sun, water, and plants are ___ elements.",
+   "t": "উঁচু পাহাড় ও সমতল ভূমি ___ পরিবেশের বৈচিত্র্য।",
    "o": [
-    "natural",
-    "social",
-    "man-made"
+    "প্রাকৃতিক",
+    "সামাজিক",
+    "কৃত্রিম"
    ],
    "a": 0,
    "s": 1
   },
   {
-   "t": "Houses and roads are ___ elements.",
+   "t": "মানুষের ধর্ম ও পেশা ___ পরিবেশের বৈচিত্র্য।",
    "o": [
-    "social",
-    "natural",
-    "green"
+    "সামাজিক",
+    "প্রাকৃতিক",
+    "জলজ"
    ],
    "a": 0,
    "s": 2
   },
   {
-   "t": "We should keep our environment clean by picking up ___.",
+   "t": "নদী, স্কুল ও রিকশা পরিবেশের ___ তৈরি করে।",
    "o": [
-    "litter",
-    "plants",
-    "water"
+    "বৈচিত্র্য",
+    "দূষণ",
+    "অভাব"
    ],
    "a": 0,
-   "s": 3
+   "s": 4
+  },
+  {
+   "t": "আমরা ___ থেকে মাছ পাই।",
+   "o": [
+    "নদী",
+    "পাহাড়",
+    "রাস্তা"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "শীতকালে ___ জাতীয় ফল পাওয়া যায়।",
+   "o": [
+    "কমলা",
+    "আম",
+    "কাঁঠাল"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "মানুষ বিভিন্ন জাতি ও ধর্মের হলেও ___ বাস করে।",
+   "o": [
+    "মিলেমিশে",
+    "আলাদা হয়ে",
+    "ঝগড়া করে"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "পরিবেশের ___ রক্ষায় সব ধরণের জীবের ভূমিকা আছে।",
+   "o": [
+    "ভারসাম্য",
+    "দূষণ",
+    "বিপর্যয়"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "রাস্তার পাশে ময়লা জমলে ___ দূষণ হয়।",
+   "o": [
+    "বায়ু",
+    "মাটি",
+    "শব্দ"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "ময়লা নির্দিষ্ট ___ ফেলতে হবে।",
+   "o": [
+    "স্থানে",
+    "রাস্তায়",
+    "নদীতে"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "গাছ আমাদের ___ দেয়।",
+   "o": [
+    "অক্সিজেন",
+    "কার্বন ডাই-অক্সাইড",
+    "নাইট্রোজেন"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "গাছের গোড়ায় ___ দেওয়া পরিবেশ রক্ষার কাজ।",
+   "o": [
+    "পানি",
+    "তেল",
+    "প্লাস্টিক"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "বৃষ্টির অভাব হলে ___ হয়।",
+   "o": [
+    "খরা",
+    "বন্যা",
+    "ঝড়"
+   ],
+   "a": 0,
+   "s": 16
   }
  ],
  "match": [
   [
-   "Natural Elements",
-   "Made by nature"
+   "প্রাকৃতিক পরিবেশ",
+   "পাহাড় ও নদী"
   ],
   [
-   "Social Elements",
-   "Made by people"
+   "সামাজিক পরিবেশ",
+   "স্কুল ও ঘরবাড়ি"
   ],
   [
-   "Sun",
-   "Natural element"
+   "গ্রীষ্মকাল",
+   "আম ও কাঁঠাল"
   ],
   [
-   "Road",
-   "Social element"
+   "শীতকাল",
+   "কমলা ও মাল্টা"
   ],
   [
-   "Picking up litter",
-   "Caring for environment"
+   "গাছ",
+   "অক্সিজেন প্রদান"
   ]
  ],
  "sort": {
   "bins": [
-   "Natural Elements",
-   "Social Elements"
+   "প্রাকৃতিক পরিবেশ",
+   "সামাজিক পরিবেশ"
   ],
   "items": [
    [
-    "Sun",
+    "নদী",
     0
    ],
    [
-    "Water",
+    "সমুদ্র",
     0
    ],
    [
-    "Plants",
+    "গাছপালা",
     0
    ],
    [
-    "House",
+    "শিক্ষা প্রতিষ্ঠান",
     1
    ],
    [
-    "Road",
+    "যানবাহন",
     1
    ],
    [
-    "Desk",
+    "মানুষের পেশা",
+    1
+   ],
+   [
+    "পাহাড়",
+    0
+   ],
+   [
+    "ঘরবাড়ি",
     1
    ]
   ]
  },
  "order": {
-  "title": "Steps to care for the environment",
+  "title": "বৃষ্টির পরিমাণ অনুযায়ী পরিবেশের অবস্থা",
   "items": [
-   "Find litter on the floor",
-   "Pick up the litter",
-   "Put the litter in a bin"
+   "বৃষ্টির অভাব (খরা)",
+   "স্বাভাবিক বৃষ্টি",
+   "ভারী বৃষ্টিপাত (বন্যা)"
   ]
  },
  "written": [
   {
-   "stem": "Answer the following questions about the environment:",
+   "stem": "পরিবেশ সম্পর্কে নিচের প্রশ্নগুলোর উত্তর দাও:",
    "parts": [
     {
-     "q": "What is the environment?",
+     "q": "পরিবেশ কাকে বলে?",
      "m": 2,
-     "a": "The environment is everything around us."
+     "a": "আমাদের চারপাশের সবকিছুই পরিবেশ।"
     },
     {
-     "q": "What is the difference between natural and social elements?",
+     "q": "পরিবেশ দূষণ কীভাবে হয়?",
      "m": 3,
-     "a": "Natural elements are things made by nature, like the sun and water. Social elements are man-made things, like houses and roads."
+     "a": "রাস্তার পাশে ময়লা জমলে বায়ু দূষণ হয় এবং নদীতে প্লাস্টিক ফেললে পানি দূষিত হয়।"
     },
     {
-     "q": "How can you help keep your environment clean?",
-     "m": 3,
-     "a": "I can help keep the environment clean by picking up litter and arranging my desk."
+     "q": "আমরা কীভাবে পরিবেশ রক্ষা করতে পারি?",
+     "m": 5,
+     "a": "আমরা বাড়ি, স্কুল ও রাস্তার চারপাশ পরিষ্কার রেখে, পলিথিন ও প্লাস্টিকের বোতল ব্যবহার না করে এবং ময়লা নির্দিষ্ট স্থানে ফেলে পরিবেশ রক্ষা করতে পারি।"
     }
    ]
   }
  ],
  "think": [
-  "Look around your classroom. Can you find three social elements?",
-  "What are some things you can do at home to keep your environment clean?"
+  "তোমার বাড়ির আশেপাশে কোন কোন প্রাকৃতিক এবং সামাজিক উপাদান আছে? একটি তালিকা তৈরি করো।",
+  "তোমার স্কুল বা গ্রামের পরিবেশ পরিষ্কার রাখতে তুমি প্রতিদিন কী কী করতে পারো?"
  ],
  "scenes": [
   {
-   "title": "Our Environment",
+   "title": "আমাদের চারপাশের পরিবেশ",
    "at": 0,
    "parts": [
     {
-     "n": "Ground",
-     "d": "The earth we stand on.",
-     "s": "box",
+     "n": "নদী",
+     "d": "প্রাকৃতিক পরিবেশের একটি অংশ",
+     "s": "cylinder",
      "p": [
       0,
-      -0.1,
+      0,
       0
      ],
      "z": [
-      6,
-      0.2,
-      6
-     ],
-     "c": "#228B22"
-    },
-    {
-     "n": "Sun",
-     "d": "A natural element that gives light.",
-     "s": "sphere",
-     "p": [
       2,
-      2.5,
-      -2
-     ],
-     "z": [
-      0.5
-     ],
-     "c": "#FFFF00"
-    },
-    {
-     "n": "Tree",
-     "d": "A natural plant that grows in the soil.",
-     "s": "cylinder",
-     "p": [
-      -1.5,
       0.5,
-      1
+      3
      ],
-     "z": [
-      0.1,
-      0.1,
-      1
-     ],
-     "c": "#8B4513"
+     "c": "#4da6ff",
+     "o": 0.8
     },
     {
-     "n": "Tree Leaves",
-     "d": "The green part of the tree.",
-     "s": "sphere",
-     "p": [
-      -1.5,
-      1.1,
-      1
-     ],
-     "z": [
-      0.6
-     ],
-     "c": "#006400"
-    },
-    {
-     "n": "Pond",
-     "d": "A natural water body.",
-     "s": "cylinder",
-     "p": [
-      1,
-      -0.05,
-      1
-     ],
-     "z": [
-      0.8,
-      0.8,
-      0.1
-     ],
-     "c": "#4169E1"
-    },
-    {
-     "n": "House",
-     "d": "A social element made by people.",
+     "n": "ঘাস",
+     "d": "প্রাকৃতিক পরিবেশের অংশ",
      "s": "box",
      "p": [
       0,
-      0.5,
-      -1
-     ],
-     "z": [
-      1,
-      1,
-      1
-     ],
-     "c": "#D2B48C"
-    },
-    {
-     "n": "Roof",
-     "d": "The top of the house.",
-     "s": "cone",
-     "p": [
-      0,
-      1.1,
-      -1
-     ],
-     "z": [
-      0.8,
-      0.4
-     ],
-     "c": "#A52A2A"
-    },
-    {
-     "n": "Road",
-     "d": "A man-made path for travel.",
-     "s": "box",
-     "p": [
-      0,
-      -0.05,
+      -0.5,
       0
      ],
      "z": [
-      1,
-      0.1,
+      4,
+      0.2,
       4
      ],
-     "c": "#808080"
+     "c": "#7cfc00"
     },
     {
-     "n": "Rickshaw Wheel 1",
-     "d": "Part of a man-made vehicle.",
-     "s": "ring",
-     "p": [
-      0.3,
-      0.1,
-      0
-     ],
-     "r": [
-      0,
-      90,
-      0
-     ],
-     "z": [
-      0.2,
-      0.05
-     ],
-     "c": "#000000"
-    },
-    {
-     "n": "Rickshaw Wheel 2",
-     "d": "Part of a man-made vehicle.",
-     "s": "ring",
-     "p": [
-      0.3,
-      0.1,
-      0.6
-     ],
-     "r": [
-      0,
-      90,
-      0
-     ],
-     "z": [
-      0.2,
-      0.05
-     ],
-     "c": "#000000"
-    },
-    {
-     "n": "Rickshaw Seat",
-     "d": "Where the passenger sits.",
+     "n": "ঘরবাড়ি",
+     "d": "সামাজিক পরিবেশের অংশ",
      "s": "box",
      "p": [
-      0.3,
-      0.2,
-      0.3
+      1.5,
+      0.5,
+      1.5
      ],
      "z": [
-      0.4,
+      1,
+      1,
+      1
+     ],
+     "c": "#ffcc99"
+    },
+    {
+     "n": "গাছ",
+     "d": "প্রাকৃতিক পরিবেশের অংশ",
+     "s": "cylinder",
+     "p": [
+      -1.5,
+      0.5,
+      -1
+     ],
+     "z": [
       0.2,
+      0.8,
+      0.2
+     ],
+     "c": "#8b4513"
+    },
+    {
+     "n": "গাছের পাতা",
+     "d": "প্রাকৃতিক পরিবেশের অংশ",
+     "s": "sphere",
+     "p": [
+      -1.5,
+      1.5,
+      -1
+     ],
+     "z": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "c": "#228b22"
+    },
+    {
+     "n": "সূর্য",
+     "d": "প্রাকৃতিক পরিবেশের অংশ",
+     "s": "sphere",
+     "p": [
+      2.5,
+      2.5,
+      -2.5
+     ],
+     "z": [
+      0.5,
+      0.5,
       0.5
      ],
-     "c": "#FF0000"
+     "c": "#ffff00"
     }
    ]
   }
  ],
  "acts": [
   {
-   "k": "pickall",
-   "at": 1,
-   "title": "Tap everything that is natural",
-   "text": "Look at the scene and pick the things made by nature.",
-   "options": [
-    {
-     "t": "Sun",
-     "ok": true,
-     "say": "Yes! The sun is natural."
-    },
-    {
-     "t": "Tree",
-     "ok": true,
-     "say": "Yes! Trees are natural."
-    },
-    {
-     "t": "Water",
-     "ok": true,
-     "say": "Yes! Water is natural."
-    },
-    {
-     "t": "House",
-     "ok": false,
-     "say": "No, a house is man-made."
-    },
-    {
-     "t": "Road",
-     "ok": false,
-     "say": "No, roads are man-made."
-    }
-   ]
-  },
-  {
    "k": "story",
-   "at": 3,
-   "title": "What do you do?",
-   "text": "You see some candy wrappers on the ground in your schoolyard. What should you do?",
+   "at": 0,
+   "title": "তুমি কি পরিবেশ চেনা পারে?",
+   "text": "তুমি রাস্তা দিয়ে হাঁটতে হাঁটতে দেখছো একটি সুন্দর গ্রামের দৃশ্য। সেখানে নদী, গাছপালা আর একটি ছোট ঘর আছে। তুমি কি এগুলোকে প্রাকৃতিক বা সামাজিক পরিবেশ বলতে পারো?",
    "options": [
     {
-     "t": "Leave them there",
-     "ok": false,
-     "say": "The environment stays dirty and looks bad."
-    },
-    {
-     "t": "Pick them up and put them in the bin",
+     "t": "প্রাকৃতিক পরিবেশ",
      "ok": true,
-     "say": "Great! Now the schoolyard is clean and healthy."
+     "say": "ঠিক বলেছ! নদী, গাছপালা আর সূর্য সব প্রাকৃতিক পরিবেশের অংশ।"
     },
     {
-     "t": "toss them further away",
+     "t": "সামাজিক পরিবেশ",
      "ok": false,
-     "say": "TheH environment becomes even more polluted."
+     "say": "না, সামাজিক পরিবেশ হলো মানুষের তৈরি জিনিস, যেমন ঘরবাড়ি বা স্কুল।"
+    },
+    {
+     "t": "সবই পরিবেশ",
+     "ok": true,
+     "say": "sosh_ok! নদী, গাছপালা আর ঘরবাড়ি সব মিলিয়েই আমাদের পরিবেশ।"
+    },
+    {
+     "t": "wrong_one",
+     "ok": false,
+     "say": "আরেকবার চেষ্টা করো!"
     }
    ]
   }
@@ -745,25 +765,32 @@
    "i": 0
   },
   {
-   "p": 14,
-   "x": 0.337,
-   "y": 0.276,
+   "p": 8,
+   "x": 0.5,
+   "y": 0.6,
    "k": "q",
-   "i": 4
+   "i": 5
   },
   {
-   "p": 14,
-   "x": 0.337,
-   "y": 0.456,
-   "k": "q",
-   "i": 11
-  },
-  {
-   "p": 14,
-   "x": 0.337,
-   "y": 0.643,
+   "p": 12,
+   "x": 0.34,
+   "y": 0.235,
    "k": "q",
    "i": 12
+  },
+  {
+   "p": 12,
+   "x": 0.34,
+   "y": 0.475,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.51,
+   "k": "q",
+   "i": 14
   }
  ]
 }
