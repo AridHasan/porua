@@ -7623,7 +7623,10 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "tries": {
+   "1": 1
+  }
  },
  "18724uu8V-e0uDdlqK1vJ8KFP9LJiK4aa": {
   "class": 5,
@@ -7684,7 +7687,20 @@
  },
  "17BztqsIRaF4aVtDSl-vQ6ZyOKh8nr4eK": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Great Life and Teachings of Gautama Buddha",
+    "from": 7,
+    "to": 35,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 16
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -7719,7 +7735,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1W2cPX4XKw_AFwgrVf00uyr3oyRaYaiVe": {
   "class": 5,
