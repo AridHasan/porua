@@ -2350,12 +2350,10 @@
     "from": 7,
     "to": 26,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 93,
-    "miss": 1,
-    "again": 1
+    "score": 96
    }
   ],
   "pages": 130,
@@ -11470,7 +11468,21 @@
  },
  "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings and Farewells",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "toc": [
    {
     "no": 1,
@@ -11518,6 +11530,10 @@
      "why": "page"
     }
    ]
+  },
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
   }
  },
  "1t8jumurzslsEgNJUKSsCWs6zxYhAFnMB": {
@@ -11578,7 +11594,19 @@
  },
  "12aoIzvQn2PzfnyiZnHmDqptsKc_Lw_-5": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তুলনা করি",
+    "from": 1,
+    "to": 4,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 92
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -11677,6 +11705,10 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
   }
  },
  "1JaERhupmf-kCDHjAz77t7RKy7vAPTLo8": {
@@ -11798,7 +11830,19 @@
  },
  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "গণনা",
+    "from": 5,
+    "to": 8,
+    "file": "02.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 91
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -11898,7 +11942,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ToR2sJ-dayS025xrfdr6l5AyQDm1aepc": {
   "class": 1,
@@ -12036,12 +12084,12 @@
     "from": 21,
     "to": 44,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 81,
-    "miss": 3,
-    "again": 0
+    "score": 94,
+    "miss": 5,
+    "again": 1
    }
   ],
   "pages": 74,
@@ -12688,7 +12736,19 @@
  },
  "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings, Introductions and Farewells",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -12757,6 +12817,10 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
   }
  },
  "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK": {
@@ -13147,7 +13211,20 @@
  },
  "1m_C7bxzk7cov7Q5QeWYtVMOmBYcEA-mI": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings, Introductions and Farewells",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "of": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd"
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -13212,7 +13289,11 @@
    }
   ],
   "same": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr": {
   "class": 4,
@@ -13682,12 +13763,12 @@
     "from": 5,
     "to": 20,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 97,
-    "miss": 14,
-    "again": 0
+    "score": 92,
+    "miss": 9,
+    "again": 1
    }
   ],
   "pages": 162,
@@ -13785,12 +13866,12 @@
     "from": 6,
     "to": 25,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 93,
-    "miss": 6,
-    "again": 0
+    "score": 100,
+    "miss": 1,
+    "again": 1
    }
   ],
   "pages": 162,
@@ -14133,12 +14214,10 @@
     "from": 6,
     "to": 28,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 84,
-    "miss": 19,
-    "again": 0
+    "score": 80
    }
   ],
   "toc": [
@@ -15008,12 +15087,12 @@
     "from": 6,
     "to": 25,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 94,
-    "miss": 9,
-    "again": 0
+    "score": 100,
+    "miss": 5,
+    "again": 1
    }
   ],
   "pages": 130,
@@ -15558,7 +15637,55 @@
  },
  "1R9A3MJdusk1-mLSKDq3cC_2spmEqNOs4": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 5,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "নবি, রাসুল ও মহানবি (স.)-এর সাহাবিগণের জীবনচরিত",
+    "from": 32,
+    "to": 50
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 51,
+    "to": 64
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 65,
+    "to": 72
+   },
+   {
+    "no": 5,
+    "title": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 73,
+    "to": 80
+   }
+  ],
+  "was": {
+   "id": "1sZupwNI7-P5rWtUlA0CYy28TxmHJXpZ2",
+   "d": "2027-01-02",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "আকাইদ ও ইবাদত",
+     "kept": 0,
+     "n": 0,
+     "why": "order"
+    }
+   ]
+  }
  },
  "14veY_EaFW2Ak8BqFPJDaa1fWvMJqZOFD": {
   "class": 4,
@@ -15890,7 +16017,45 @@
  "1gU61tI-qGamcYYhmOdyowEu2tWLKXw9H": {
   "class": 4,
   "chapters": [],
-  "pages": 110
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি এবং উপাসনা ও প্রার্থনা",
+    "from": 5,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 18,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 38,
+    "to": 59
+   },
+   {
+    "no": 4,
+    "title": "ধর্মগ্রন্থ, দেব-দেবী ও পূজা-পার্বণ, যোগব্যায়াম, মন্দির ও তীর্থক্ষেত্র",
+    "from": 60,
+    "to": 90
+   },
+   {
+    "no": 5,
+    "title": "জীবসেবা ও দেশপ্রেম",
+    "from": 91,
+    "to": 107
+   }
+  ],
+  "was": {
+   "id": "1YWpeZDJccxTUQ2li1w-VgWOVIrH_xYVo",
+   "d": "2027-01-02",
+   "same": 0,
+   "new": 1
+  }
  },
  "1yAZpLRTVEtNVmjb8VMF3Mt9L93LwbHn8": {
   "class": 4,
@@ -15961,7 +16126,39 @@
     "to": 16
    }
   ],
-  "pages": 70
+  "pages": 70,
+  "was": {
+   "id": "1hEwEXqeE9omSCGc_uQqkKqcOKcKav5-L",
+   "d": "2027-01-02",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "আকাইদ",
+     "kept": 0,
+     "n": 17,
+     "what": [
+      [
+       "প্রিয়নবি মুহাম্মদ",
+       "প্রিয়নবি হজরত মুহাম্মদ"
+      ],
+      [
+       "মৌলিক বিষয় ৬টি",
+       "মৌলিক বিষয়সমূহ নিম্নরূপ"
+      ],
+      [
+       "প্রিয়নবি মুহাম্মদ",
+       "প্রিয়নবি হজরত মুহাম্মদ"
+      ],
+      [
+       "আরাফ : ১৮০",
+       "(সুরা আরাফ : ১৮০)"
+      ]
+     ]
+    }
+   ]
+  }
  },
  "1pEzBhXFWybWkTJEa367jyAlLVVQsw3ET": {
   "class": 5,
@@ -16067,12 +16264,10 @@
     "from": 1,
     "to": 29,
     "file": "01.json",
-    "d": "2027-01-01",
+    "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 74,
-    "miss": 33,
-    "again": 0
+    "score": 93
    }
   ],
   "pages": 78,
@@ -16508,7 +16703,21 @@
  },
  "1nnUF6po1xlpKaDN8_bGRPdEW5qNbgmn5": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation, Worship and Prayer",
+    "from": 5,
+    "to": 20,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -16542,7 +16751,11 @@
     "to": 94
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP": {
   "class": 4,

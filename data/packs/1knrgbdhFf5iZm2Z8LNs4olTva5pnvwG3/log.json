@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-01T02:56:22.438Z",
+  "at": "2027-01-01T18:59:49.356Z",
   "title": "Greetings, Farewells, Introductions and Numbers",
   "from": 7,
   "to": 26,
@@ -13,113 +13,53 @@
    {
     "from": 7,
     "to": 26,
-    "steps": 26,
-    "q": 18,
+    "steps": 24,
+    "q": 14,
     "asked": 18,
-    "d3": 0
+    "d3": 1
    }
   ],
-  "steps": 26,
-  "q": 18,
-  "d3": 0,
+  "steps": 24,
+  "q": 14,
+  "d3": 1,
   "pagesAdded": [
-   17,
-   23
+   9,
+   12
   ],
   "facts": 0,
-  "added": 28,
+  "added": 10,
   "found": [
    {
     "p": 7,
-    "t": "Fatiha greets Sanjoy by saying good morning and asking his name."
-   },
-   {
-    "p": 7,
-    "t": "Sanjoy replies with good morning and states his name is Sanjoy."
-   },
-   {
-    "p": 7,
-    "t": "Fatiha asks how Sanjoy is, and Sanjoy responds that he is good and thanks her."
+    "t": "For any time, Hello or Hi works well."
    },
    {
     "p": 8,
-    "t": "Rana asks for a name and Sima responds."
-   },
-   {
-    "p": 8,
-    "t": "Sarah asks for a name and Manik responds."
-   },
-   {
-    "p": 9,
-    "t": "Alex is my name, Football is my game, Red is my colour, and Rose is my flower."
-   },
-   {
-    "p": 10,
-    "t": "Sakiba says she likes to play football."
-   },
-   {
-    "p": 10,
-    "t": "Sakiba says English is her favourite subject."
+    "t": "Students are instructed to act out this dialogue with a friend."
    },
    {
     "p": 11,
-    "t": "Zahid and Sakiba talk about their favourite things."
-   },
-   {
-    "p": 12,
-    "t": "A teacher greets students with 'Good morning, students' and the students reply with 'Good morning, teacher'."
-   },
-   {
-    "p": 12,
-    "t": "A teacher greets the students with 'Hello students, Good afternoon' and the students reply with 'Good afternoon, teacher'."
+    "t": "They must also identify the meaning of the word game by choosing between sport or reading book."
    },
    {
     "p": 13,
-    "t": "Faria introduces her cousin, Rita, and then introduces Rahat to Rita."
-   },
-   {
-    "p": 13,
-    "t": "Rita says 'Nice to meet you' and Rahat replies 'Nice meeting you, too'."
-   },
-   {
-    "p": 14,
-    "t": "A teacher says 'Goodbye, students. It's time to go' and the students reply 'Goodbye, teacher'."
-   },
-   {
-    "p": 14,
-    "t": "A teacher says 'Goodbye, Ripa' and the students reply 'Goodbye, teacher'."
-   },
-   {
-    "p": 15,
-    "t": "Namira explains she is going to buy some medicines."
+    "t": "Rahat asks who Faria's companion is."
    },
    {
     "p": 16,
-    "t": "Two boys greet each other with 'Good night, see you tomorrow' and 'Good night, see you in the morning'."
+    "t": "Two boys greet each other with Good night, see you tomorrow and Good night, see you in the morning."
    },
    {
     "p": 16,
-    "t": "The song 'It's time to go home' expresses that it is time to leave, that they had fun, and that they are saying goodbye."
-   },
-   {
-    "p": 18,
-    "t": "The calendar for September 2026 shows the days of the week from Sunday to Saturday and dates from 1 to 30."
+    "t": "The song It's time to go home expresses that it is time to leave, that they had fun, and that they are saying goodbye."
    },
    {
     "p": 19,
-    "t": "A calendar page for June 2026 starts on a Monday with the number 1."
+    "t": "June has 30 days in total."
    },
    {
-    "p": 20,
-    "t": "Students match cardinal numbers 1 through 9 with their corresponding words."
-   },
-   {
-    "p": 21,
-    "t": "Jerin is in class 3."
-   },
-   {
-    "p": 21,
-    "t": "Jerin's name, age, class, and school name are recorded in a table."
+    "p": 19,
+    "t": "To fill a calendar, write numbers in order from 1 to 30 in the boxes corresponding to the days of the week."
    },
    {
     "p": 22,
@@ -127,58 +67,46 @@
    },
    {
     "p": 25,
-    "t": "The numbers 11, 12, 13, 14, 15, 16, 17, 18, 19, and 20 are presented in words."
-   },
-   {
-    "p": 26,
-    "t": "Students match the numbers 11, 12, 15, 18, and 20 with their word forms."
-   },
-   {
-    "p": 26,
-    "t": "Students practice writing the words for 12, 13, 14, 15, 18, and 20."
-   },
-   {
-    "p": 26,
-    "t": "Students practice writing missing number words in sequences starting from eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, and eighteen."
+    "t": "A game is described where students use number cards in figures and words to practice ordering and pairing numbers from 11 to 20."
    }
   ],
-  "left": [
-   {
-    "p": 7,
-    "t": "Fatiha greets Sanjoy by saying good morning and asking his name."
-   }
-  ],
+  "left": [],
   "readIn": 0,
-  "writtenIn": 1401,
-  "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemma-4-26b-a4b-it",
+  "writtenIn": 469,
+  "by": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-3.1-flash-lite",
   "clock": {
    "write": [
-    1,
-    13,
-    0
+    2,
+    81,
+    74
    ],
    "3d": [
     1,
-    161,
-    38
+    58,
+    20
    ],
    "add": [
-    5,
-    820,
-    33
+    2,
+    11,
+    3
    ],
    "check": [
+    2,
     3,
-    54,
-    258
+    0
+   ],
+   "quiz": [
+    1,
+    45,
+    175
    ]
   },
-  "score": 93,
-  "before": 37,
-  "better": "gemma-4-31b-it",
-  "pics": 20,
-  "ex": 26,
+  "score": 96,
+  "before": 80,
+  "better": "gemini-3.6-flash",
+  "pics": 21,
+  "ex": 24,
   "v": 2
  }
 }

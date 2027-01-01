@@ -1,0 +1,80 @@
+{
+ "1": {
+  "at": "2027-01-01T19:07:17.390Z",
+  "title": "Unit-1 Greetings, Introductions and Farewells",
+  "from": 6,
+  "to": 10,
+  "pages": 5,
+  "read": 5,
+  "again": [
+   8,
+   9,
+   10
+  ],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 10,
+    "steps": 8,
+    "q": 5,
+    "asked": 5,
+    "d3": 1
+   }
+  ],
+  "steps": 8,
+  "q": 5,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 3,
+  "found": [
+   {
+    "p": 6,
+    "t": "A warm-up activity involves standing in a circle and playing a game called 'Hello' following teacher instructions."
+   },
+   {
+    "p": 6,
+    "t": "A dialogue between Fatiha and Ashim teaches how to ask for someone's name and where they live."
+   },
+   {
+    "p": 7,
+    "t": "Exercises include listening and repeating, and filling in blanks in a dialogue to practice these skills."
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 127,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "write": [
+    1,
+    5,
+    1
+   ],
+   "3d": [
+    1,
+    77,
+    0
+   ],
+   "check": [
+    2,
+    6,
+    37
+   ],
+   "add": [
+    1,
+    2,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 93,
+  "better": "gemini-4-hydrogen",
+  "pics": 7,
+  "ex": 8,
+  "v": 2
+ }
+}
