@@ -4,6 +4,7 @@
  "streams": [],
  "perRun": 10,
  "payDay": 0,
+ "lists": {},
  "renew": {},
  "video": {},
  "tube": {
@@ -14,7 +15,7 @@
  "more": false,
  "hours": 5,
  "fast": true,
- "paused": false,
+ "paused": true,
  "lessonModels": [
   "gemma-4-31b-it",
   "gemma-4-26b-a4b-it"
