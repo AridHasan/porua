@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
- "at": "2027-01-01T00:11:46.816Z",
- "running": false,
+ "at": "2027-01-01T00:25:21.171Z",
+ "running": true,
  "books": 450,
  "done": 120,
  "whole": 5,
@@ -338,43 +338,43 @@
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
  "chapters": 120,
- "problems": 30,
+ "problems": 0,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 456,
-   "tokens": 2275677
+   "calls": 470,
+   "tokens": 2342787
   },
   "gemini-3.5-flash-lite": {
-   "calls": 458,
-   "tokens": 2316382
+   "calls": 461,
+   "tokens": 2334417
   },
   "gemma-4-31b-it": {
-   "calls": 153,
-   "tokens": 451509
+   "calls": 169,
+   "tokens": 490639
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 366,
-   "tokens": 1074192
+   "calls": 396,
+   "tokens": 1147274
   },
   "gemini-4-hydrogen": {
-   "calls": 13,
-   "tokens": 85685
+   "calls": 17,
+   "tokens": 122676
   },
   "gemini-3.8-flash": {
-   "calls": 10,
-   "tokens": 44773
+   "calls": 16,
+   "tokens": 88777
   },
   "gemini-3.6-flash": {
-   "calls": 7,
-   "tokens": 36275
+   "calls": 10,
+   "tokens": 54123
   },
   "gemini-decision-2": {
-   "calls": 289,
-   "tokens": 1621364
+   "calls": 309,
+   "tokens": 1744342
   },
   "gemini-decision-1": {
-   "calls": 103,
-   "tokens": 639587
+   "calls": 104,
+   "tokens": 643345
   }
  },
  "paid": {
