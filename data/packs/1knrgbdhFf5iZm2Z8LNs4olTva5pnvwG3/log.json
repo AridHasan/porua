@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-01T02:06:31.589Z",
+  "at": "2027-01-01T02:56:22.438Z",
   "title": "Greetings, Farewells, Introductions and Numbers",
   "from": 7,
   "to": 26,
@@ -13,21 +13,21 @@
    {
     "from": 7,
     "to": 26,
-    "steps": 16,
-    "q": 16,
-    "asked": 16,
+    "steps": 26,
+    "q": 18,
+    "asked": 18,
     "d3": 0
    }
   ],
-  "steps": 16,
-  "q": 16,
+  "steps": 26,
+  "q": 18,
   "d3": 0,
   "pagesAdded": [
-   9,
-   17
+   17,
+   23
   ],
   "facts": 0,
-  "added": 16,
+  "added": 28,
   "found": [
    {
     "p": 7,
@@ -35,31 +35,67 @@
    },
    {
     "p": 7,
-    "t": "Sanjoy responds that he is good and thanks her, then asks how Fatiha is."
+    "t": "Sanjoy replies with good morning and states his name is Sanjoy."
+   },
+   {
+    "p": 7,
+    "t": "Fatiha asks how Sanjoy is, and Sanjoy responds that he is good and thanks her."
    },
    {
     "p": 8,
-    "t": "Students are instructed to act out this dialogue with a friend."
+    "t": "Rana asks for a name and Sima responds."
+   },
+   {
+    "p": 8,
+    "t": "Sarah asks for a name and Manik responds."
+   },
+   {
+    "p": 9,
+    "t": "Alex is my name, Football is my game, Red is my colour, and Rose is my flower."
+   },
+   {
+    "p": 10,
+    "t": "Sakiba says she likes to play football."
+   },
+   {
+    "p": 10,
+    "t": "Sakiba says English is her favourite subject."
    },
    {
     "p": 11,
-    "t": "Students must identify the meaning of the word 'game' by choosing between 'sport' or 'reading book'."
+    "t": "Zahid and Sakiba talk about their favourite things."
    },
    {
-    "p": 13,
-    "t": "Rahat and Faria greet each other with 'Good evening'."
+    "p": 12,
+    "t": "A teacher greets students with 'Good morning, students' and the students reply with 'Good morning, teacher'."
+   },
+   {
+    "p": 12,
+    "t": "A teacher greets the students with 'Hello students, Good afternoon' and the students reply with 'Good afternoon, teacher'."
    },
    {
     "p": 13,
     "t": "Faria introduces her cousin, Rita, and then introduces Rahat to Rita."
    },
    {
+    "p": 13,
+    "t": "Rita says 'Nice to meet you' and Rahat replies 'Nice meeting you, too'."
+   },
+   {
     "p": 14,
     "t": "A teacher says 'Goodbye, students. It's time to go' and the students reply 'Goodbye, teacher'."
    },
    {
+    "p": 14,
+    "t": "A teacher says 'Goodbye, Ripa' and the students reply 'Goodbye, teacher'."
+   },
+   {
     "p": 15,
-    "t": "Rahat asks Namira where she is going, and Namira explains she is going to buy some medicines."
+    "t": "Namira explains she is going to buy some medicines."
+   },
+   {
+    "p": 16,
+    "t": "Two boys greet each other with 'Good night, see you tomorrow' and 'Good night, see you in the morning'."
    },
    {
     "p": 16,
@@ -71,19 +107,23 @@
    },
    {
     "p": 19,
-    "t": "The calendar page for June 2026 starts on a Monday with the number 1."
+    "t": "A calendar page for June 2026 starts on a Monday with the number 1."
    },
    {
-    "p": 19,
-    "t": "June has 30 days in total."
+    "p": 20,
+    "t": "Students match cardinal numbers 1 through 9 with their corresponding words."
    },
    {
     "p": 21,
-    "t": "Jerin introduces herself, stating she is 8 years old, in class 3 at Mohonpur Government Primary School, and lives in Mohonpur."
+    "t": "Jerin is in class 3."
+   },
+   {
+    "p": 21,
+    "t": "Jerin's name, age, class, and school name are recorded in a table."
    },
    {
     "p": 22,
-    "t": "The girl's name is Jerin. She is in class 3. Her school is Mohonpur Government Primary School. She lives in Mohonpur. She lives with her family."
+    "t": "She lives with her family."
    },
    {
     "p": 25,
@@ -92,118 +132,53 @@
    {
     "p": 26,
     "t": "Students match the numbers 11, 12, 15, 18, and 20 with their word forms."
+   },
+   {
+    "p": 26,
+    "t": "Students practice writing the words for 12, 13, 14, 15, 18, and 20."
+   },
+   {
+    "p": 26,
+    "t": "Students practice writing missing number words in sequences starting from eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, and eighteen."
    }
   ],
   "left": [
    {
-    "p": 9,
-    "t": "This page introduces the topic of talking about oneself through a chain drill exercise. A student named Alex provides examples: Alex is my name, Football is my game, Red is my colour, and Rose is my f"
-   },
-   {
-    "p": 17,
-    "t": "When greeting someone in the evening, say 'Good evening'. When introducing a friend, say 'Meet my friend' followed by their name. To introduce someone to a friend, say 'And [Name], this is [Name]'. Wh"
-   },
-   {
     "p": 7,
     "t": "Fatiha greets Sanjoy by saying good morning and asking his name."
-   },
-   {
-    "p": 7,
-    "t": "Sanjoy responds that he is good and thanks her, then asks how Fatiha is."
-   },
-   {
-    "p": 8,
-    "t": "Students are instructed to act out this dialogue with a friend."
-   },
-   {
-    "p": 11,
-    "t": "Students must identify the meaning of the word 'game' by choosing between 'sport' or 'reading book'."
-   },
-   {
-    "p": 13,
-    "t": "Rahat and Faria greet each other with 'Good evening'."
-   },
-   {
-    "p": 13,
-    "t": "Faria introduces her cousin, Rita, and then introduces Rahat to Rita."
-   },
-   {
-    "p": 14,
-    "t": "A teacher says 'Goodbye, students. It's time to go' and the students reply 'Goodbye, teacher'."
-   },
-   {
-    "p": 15,
-    "t": "Rahat asks Namira where she is going, and Namira explains she is going to buy some medicines."
-   },
-   {
-    "p": 16,
-    "t": "The song 'It's time to go home' expresses that it is time to leave, that they had fun, and that they are saying goodbye."
-   },
-   {
-    "p": 18,
-    "t": "The calendar for September 2026 shows the days of the week from Sunday to Saturday and dates from 1 to 30."
-   },
-   {
-    "p": 19,
-    "t": "The calendar page for June 2026 starts on a Monday with the number 1."
-   },
-   {
-    "p": 19,
-    "t": "June has 30 days in total."
-   },
-   {
-    "p": 21,
-    "t": "Jerin introduces herself, stating she is 8 years old, in class 3 at Mohonpur Government Primary School, and lives in Mohonpur."
-   },
-   {
-    "p": 22,
-    "t": "The girl's name is Jerin. She is in class 3. Her school is Mohonpur Government Primary School. She lives in Mohonpur. She lives with her family."
-   },
-   {
-    "p": 25,
-    "t": "The numbers 11, 12, 13, 14, 15, 16, 17, 18, 19, and 20 are presented in words."
-   },
-   {
-    "p": 26,
-    "t": "Students match the numbers 11, 12, 15, 18, and 20 with their word forms."
    }
   ],
   "readIn": 0,
-  "writtenIn": 3221,
-  "by": "gemma-4-31b-it",
+  "writtenIn": 1401,
+  "by": "gemini-3.5-flash-lite",
   "checkedBy": "gemma-4-26b-a4b-it",
   "clock": {
    "write": [
     1,
-    90,
-    2
+    13,
+    0
    ],
    "3d": [
     1,
-    22,
-    95
+    161,
+    38
    ],
    "add": [
-    3,
-    373,
-    720
+    5,
+    820,
+    33
    ],
    "check": [
-    2,
-    19,
-    1809
-   ],
-   "quiz": [
-    1,
-    82,
-    8
+    3,
+    54,
+    258
    ]
   },
-  "score": 96,
-  "before": 89,
-  "better": "gemma-4-26b-a4b-it",
-  "pics": 15,
-  "ex": 16,
+  "score": 93,
+  "before": 37,
+  "better": "gemma-4-31b-it",
+  "pics": 20,
+  "ex": 26,
   "v": 2
  }
 }
