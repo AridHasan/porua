@@ -11794,7 +11794,8 @@
    1
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   }
  },
  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh": {
@@ -12020,7 +12021,8 @@
    "new": 1
   },
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -12361,6 +12363,9 @@
      "n": 12
     }
    ]
+  },
+  "tries": {
+   "2": 1
   }
  },
  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf": {
@@ -13840,7 +13845,8 @@
      "why": "order"
     }
    ]
-  }
+  },
+  "same": 0
  },
  "1c56MWllvnNo23yHdvqOX_DvA435VX-Sg": {
   "class": 2,
@@ -13907,7 +13913,10 @@
     "from": 125,
     "to": 138
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1ghqNHohlxkOJwUkipP8lmcYT10VHhIgF": {
   "class": 4,
@@ -14069,7 +14078,21 @@
  },
  "18x1NYCxnoD1JReGK-Vb-ngPk6O5D6vak": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 6,
+    "to": 28,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 84,
+    "miss": 19,
+    "again": 0
+   }
+  ],
   "toc": [
    {
     "no": 1,
@@ -14122,6 +14145,10 @@
      ]
     }
    ]
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0": {
@@ -14391,6 +14418,12 @@
      ]
     }
    ]
+  },
+  "skip": [
+   1
+  ],
+  "tries": {
+   "1": 2
   }
  },
  "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf": {
@@ -14568,6 +14601,19 @@
     "on": 1,
     "by": 0,
     "link": 1
+   },
+   {
+    "no": 2,
+    "title": "تَكْوِينُ الْكَلِمَةِ",
+    "from": 17,
+    "to": 19,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 59,
+    "miss": 1,
+    "again": 0
    }
   ],
   "toc": [
@@ -14604,6 +14650,10 @@
      "n": 10
     }
    ]
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1qOL7XPmYgemje2BP3hJhe_KLMA_BZ02X": {
@@ -15148,11 +15198,292 @@
  "1GvjfZmZX_Hn52K0Oze38tfHKD6ZZ8RIb": {
   "class": 4,
   "chapters": [],
-  "pages": 122
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+    "from": 1,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 9,
+    "to": 10
+   }
+  ],
+  "was": {
+   "id": "1WwAgcX-CxgYEZv9kmjDDW5M-qzSJFxa3",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1S_qPXciJZp6hRa_KOr-SDcsnM8zkAvHo": {
   "class": 4,
   "chapters": [],
-  "pages": 122
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+    "from": 1,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 9,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "ছেলে-মেয়ে সমতা",
+    "from": 18,
+    "to": 24
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী",
+    "from": 25,
+    "to": 34
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের মুক্তিযুদ্ধের পটভূমি",
+    "from": 35,
+    "to": 41
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের চিরায়ত সাংস্কৃতিক উৎসব",
+    "from": 42,
+    "to": 48
+   },
+   {
+    "no": 7,
+    "title": "এশিয়ার ভৌগোলিক ও সাংস্কৃতিক বৈচিত্র্য",
+    "from": 49,
+    "to": 58
+   },
+   {
+    "no": 8,
+    "title": "সামাজিক দায়িত্ব ও নাগরিক অধিকার",
+    "from": 59,
+    "to": 70
+   },
+   {
+    "no": 9,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 10,
+    "title": "আমাদের দেশ",
+    "from": 77,
+    "to": 88
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশের জনসংখ্যা",
+    "from": 89,
+    "to": 94
+   },
+   {
+    "no": 12,
+    "title": "শ্রম ও পেশা",
+    "from": 95,
+    "to": 101
+   },
+   {
+    "no": 13,
+    "title": "অর্থ ও সম্পদ",
+    "from": 102,
+    "to": 107
+   },
+   {
+    "no": 14,
+    "title": "জরুরি পরিস্থিতি মোকাবিলা",
+    "from": 108,
+    "to": 115
+   }
+  ],
+  "was": {
+   "id": "1cBpBK0mYNA-sNqOxwOPtaARld5taGTZ9",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1RuqKcAU_dwZ5fejc8lcSS6ywXkR3L5N_": {
+  "class": 5,
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "নাজেরা পঠন",
+    "from": 1,
+    "to": 55
+   },
+   {
+    "no": 2,
+    "title": "হিফজ ও লেখা",
+    "from": 56,
+    "to": 66
+   },
+   {
+    "no": 3,
+    "title": "অর্থ শেখা",
+    "from": 67,
+    "to": 75
+   },
+   {
+    "no": 4,
+    "title": "তাজবিদ",
+    "from": 76,
+    "to": 89
+   }
+  ],
+  "was": {
+   "id": "1BIE0FSp-PyV-DoOhKmz8LcEO9rcaxchp",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1yqGP-VWrruYmMBBpnAEVX4gH9i4GuQVR": {
+  "class": 6,
+  "chapters": [],
+  "pages": 149,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 1,
+    "to": 3
+   },
+   {
+    "no": 2,
+    "title": "পরীক্ষণ",
+    "from": 4,
+    "to": 4
+   },
+   {
+    "no": 3,
+    "title": "পরিমাপের প্রয়োজনীয়তা",
+    "from": 5,
+    "to": 5
+   },
+   {
+    "no": 4,
+    "title": "মৌলিক ও যৌগিক একক",
+    "from": 6,
+    "to": 10
+   }
+  ],
+  "was": {
+   "id": "1kwlR7XZyuhKBv1vuYREIYkTPPFETtM_e",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "15ux4bsktPnXUAqWnGSLJjxh_rvCcUDI-": {
+  "class": 3,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 1,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "রাসুল (স.) ও তাঁর সাহাবিগণের জীবনচরিত",
+    "from": 30,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 40,
+    "to": 49
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 50,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 60,
+    "to": 68
+   }
+  ],
+  "was": {
+   "id": "1KSegBPjHNygGuJJE77byNjBAv-HNvz9y",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1R9A3MJdusk1-mLSKDq3cC_2spmEqNOs4": {
+  "class": 4,
+  "chapters": []
+ },
+ "14veY_EaFW2Ak8BqFPJDaa1fWvMJqZOFD": {
+  "class": 4,
+  "chapters": []
+ },
+ "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M": {
+  "class": 4,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "১ম অধ্যায়: নাজেরা পঠন",
+    "from": 6,
+    "to": 40
+   },
+   {
+    "no": 2,
+    "title": "২য় অধ্যায়: হিফজ ও লেখা",
+    "from": 41,
+    "to": 53
+   },
+   {
+    "no": 3,
+    "title": "৩য় অধ্যায়: তাজভিদ",
+    "from": 54,
+    "to": 63
+   }
+  ],
+  "pages": 66,
+  "was": {
+   "id": "1_BoWlbnyPjiiR7VBbhJSsYbG9YCIdhSy",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "১ম অধ্যায়: নাজেরা পঠন",
+     "kept": 0,
+     "n": 84,
+     "why": "page"
+    }
+   ]
+  }
+ },
+ "16OeNk5KYyjqe5R6RFq1B9_BESpVRLDUz": {
+  "class": 5,
+  "chapters": []
  }
 }
