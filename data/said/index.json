@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:41:46.955Z",
+ "at": "2027-01-01T22:03:29.782Z",
  "made": {
   "1juxm-8ZgKlW4m2twGcN_WxCOIxgutFsI:1": {
    "v": "Sulafat",
@@ -5794,16 +5794,18 @@
   "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh": "Sulafat",
   "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY": "Sulafat",
   "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti": "Sulafat",
-  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6": "Sulafat"
+  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6": "Sulafat",
+  "1v-UJd0z0etvwEsJ8-PJJycJ7yO6yDDwR": "Sulafat"
  },
  "share": {
   "d": "2027-01-01",
   "n": {
    "gemini-3.8-flash-tts": 20,
-   "gemini-3.8-flash-lite-tts": 15
+   "gemini-3.8-flash-lite-tts": 18
   },
   "out": {
-   "gemini-3.8-flash-tts": 1
+   "gemini-3.8-flash-tts": 1,
+   "gemini-3.8-flash-lite-tts": 1
   }
  },
  "samples": [
