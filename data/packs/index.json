@@ -16252,16 +16252,588 @@
  "1QFjU0WNeV-Z8L12r3OCiQvnWWXGeBGz2": {
   "class": 3,
   "chapters": [],
-  "pages": 92
+  "pages": 92,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Great Renunciation of Siddhartha Gautama and Attainment of Buddhahood",
+    "from": 5,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "Introduction to the Tipitaka",
+    "from": 15,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "Vandana",
+    "from": 23,
+    "to": 28
+   },
+   {
+    "no": 4,
+    "title": "Pañcasila (Five Precepts)",
+    "from": 29,
+    "to": 36
+   },
+   {
+    "no": 5,
+    "title": "Sanghadana",
+    "from": 37,
+    "to": 44
+   },
+   {
+    "no": 6,
+    "title": "The Stories of Ideal Life",
+    "from": 45,
+    "to": 52
+   },
+   {
+    "no": 7,
+    "title": "Worships and Festivals",
+    "from": 53,
+    "to": 62
+   },
+   {
+    "no": 8,
+    "title": "Holy Places of Pilgrimage",
+    "from": 63,
+    "to": 74
+   },
+   {
+    "no": 9,
+    "title": "Life and Nature in Jataka",
+    "from": 75,
+    "to": 89
+   }
+  ],
+  "was": {
+   "id": "1hPTTEmTG2XqcwYNAkEOq6PG13ulQC6in",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "The Great Renunciation of Siddhartha Gautama and Attainment of Buddhahood",
+     "kept": 0,
+     "n": 0,
+     "why": "order"
+    }
+   ]
+  }
  },
  "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
   "class": 4,
   "chapters": [],
-  "pages": 94
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের জীবন ও সূত্র পিটক",
+    "from": 1,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 21,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "নীতিশিক্ষা ও কর্ম",
+    "from": 34,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "পূজা-উৎসব ও ঐতিহাসিক স্থান",
+    "from": 51,
+    "to": 71
+   },
+   {
+    "no": 5,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 72,
+    "to": 86
+   }
+  ],
+  "was": {
+   "id": "1JxBSAPEYJ2sS3KqSQLB6MJo7wR3mNjQw",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
   "class": 4,
   "chapters": [],
-  "pages": 94
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Life of Gautama Buddha and Sutta Piṭaka",
+    "from": 1,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Ideal Biography",
+    "from": 21,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Moral Education and Kamma",
+    "from": 34,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "Worship-Festivals and Historical Places",
+    "from": 51,
+    "to": 71
+   },
+   {
+    "no": 5,
+    "title": "Living beings and Nature in the Jātaka",
+    "from": 72,
+    "to": 86
+   }
+  ],
+  "was": {
+   "id": "1rhuwqA0wqOkyyxj6OwV8qlyR6OHg848I",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1kYMrQAHAaUhQl9wXcM-lN6mBaImUWc1P": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সৃষ্টি ও সৃষ্টি এবং উপাসনা ও প্রার্থনা",
+    "from": 1,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত্র",
+    "from": 17,
+    "to": 29
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 30,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "ধর্মগ্রন্থ, পূজা-পার্বণ ও ধর্মীয় উৎসব এবং শান্তিপূর্ণ সহাবস্থান",
+    "from": 44,
+    "to": 70
+   },
+   {
+    "no": 5,
+    "title": "প্রকৃতি ও পরিবেশ এবং দেশপ্রেম",
+    "from": 71,
+    "to": 94
+   }
+  ]
+ },
+ "1nnUF6po1xlpKaDN8_bGRPdEW5qNbgmn5": {
+  "class": 3,
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation, Worship and Prayer",
+    "from": 5,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Ideal Life",
+    "from": 21,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Moral and Humane Virtues",
+    "from": 34,
+    "to": 47
+   },
+   {
+    "no": 4,
+    "title": "Scriptures, Puja-Parvana, Festivals and Peaceful Coexistence",
+    "from": 48,
+    "to": 74
+   },
+   {
+    "no": 5,
+    "title": "Nature, Environment and Patriotism",
+    "from": 75,
+    "to": 94
+   }
+  ],
+  "same": 0
+ },
+ "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "أَحِبُّ الله",
+    "from": 8,
+    "to": 15,
+    "file": "../1xv3fiAjOaj4rQtYNQlVVJvZf0vn-geyu/01.json#0,1",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "of": "1xv3fiAjOaj4rQtYNQlVVJvZf0vn-geyu",
+    "on": 1,
+    "by": 0,
+    "link": 1
+   }
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title": "أَحِبُّ الله",
+    "from": 8,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "الدُّعَاء",
+    "from": 16,
+    "to": 20
+   },
+   {
+    "no": 3,
+    "title": "الشَّمْسُ لَا تَنَامُ",
+    "from": 21,
+    "to": 27
+   },
+   {
+    "no": 4,
+    "title": "آدَابُ الطَّعَام",
+    "from": 28,
+    "to": 30
+   },
+   {
+    "no": 5,
+    "title": "نَعْتُ الرَّسُول - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+    "from": 31,
+    "to": 43
+   },
+   {
+    "no": 6,
+    "title": "هِوَايَةُ مَرْيَم",
+    "from": 44,
+    "to": 49
+   },
+   {
+    "no": 7,
+    "title": "الْأَلْفَاظُ الْهَامَّة",
+    "from": 50,
+    "to": 55
+   },
+   {
+    "no": 8,
+    "title": "الْوَلَدُ وَالْحَقْل",
+    "from": 56,
+    "to": 60
+   },
+   {
+    "no": 9,
+    "title": "الْفَتَى النَّظِيف",
+    "from": 61,
+    "to": 67
+   },
+   {
+    "no": 10,
+    "title": "وَطَنِي بِنْغَلَادِيش",
+    "from": 68,
+    "to": 71
+   },
+   {
+    "no": 11,
+    "title": "زِيَارَةُ مَكَّةَ الْمُكَرَّمَة",
+    "from": 72,
+    "to": 80
+   },
+   {
+    "no": 12,
+    "title": "لِأَبِي وَأُمِّي",
+    "from": 81,
+    "to": 84
+   },
+   {
+    "no": 13,
+    "title": "الدَّرَّاجَةُ لِلْمَدْرَسَة",
+    "from": 85,
+    "to": 90
+   },
+   {
+    "no": 14,
+    "title": "عِيدُ الْأَضْحَى",
+    "from": 91,
+    "to": 98
+   }
+  ],
+  "pages": 102,
+  "was": {
+   "id": "1xv3fiAjOaj4rQtYNQlVVJvZf0vn-geyu",
+   "d": "2027-01-01",
+   "same": 1,
+   "new": 0,
+   "list": [
+    {
+     "no": 1,
+     "t": "أَحِبُّ الله",
+     "kept": 1,
+     "n": 21
+    }
+   ]
+  }
+ },
+ "17BztqsIRaF4aVtDSl-vQ6ZyOKh8nr4eK": {
+  "class": 5,
+  "chapters": [],
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Great Life and Teachings of Gautama Buddha",
+    "from": 5,
+    "to": 33
+   },
+   {
+    "no": 2,
+    "title": "Ideal Biography",
+    "from": 34,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "Dasasīla, Dāna and Consequence of Kamma",
+    "from": 45,
+    "to": 68
+   },
+   {
+    "no": 4,
+    "title": "Rituals and the Great Pilgrimages",
+    "from": 69,
+    "to": 86
+   },
+   {
+    "no": 5,
+    "title": "Living Beings and Nature in the Jātaka",
+    "from": 87,
+    "to": 102
+   }
+  ],
+  "was": {
+   "id": "1qsASAatkPTl0sRfKMhUTBmI71n6HcLhU",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1QjWXfSpoPDFG6PMDPQDxPybosuG-kO8L": {
+  "class": 6,
+  "chapters": [],
+  "pages": 89,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সমাজ বিবর্তনের ইতিহাস",
+    "from": 1,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের ইতিহাস",
+    "from": 10,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের সংস্কৃতি ও সমাজ",
+    "from": 23,
+    "to": 27
+   },
+   {
+    "no": 4,
+    "title": "বিশ্ব-ভৌগোলিক পরিমন্ডলে বাংলাদেশ",
+    "from": 28,
+    "to": 37
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের অর্থনীতি",
+    "from": 38,
+    "to": 47
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক",
+    "from": 48,
+    "to": 56
+   },
+   {
+    "no": 7,
+    "title": "বাংলাদেশের জনসংখ্যা পরিচিতি",
+    "from": 57,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের প্রাকৃতিক পরিবেশ",
+    "from": 65,
+    "to": 70
+   },
+   {
+    "no": 9,
+    "title": "শিশুর বেড়ে ওঠা ও প্রতিবন্ধকতা: সামাজিকীকরণ",
+    "from": 71,
+    "to": 77
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশ ও আঞ্চলিক সহযোগিতা",
+    "from": 78,
+    "to": 83
+   }
+  ],
+  "was": {
+   "id": "1MwPARV0cDBIPEvIcyBLyI_ywLfrqOHNI",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT": {
+  "class": 6,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "History of Social Evolution",
+    "from": 1,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "History of Bangladesh",
+    "from": 12,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "Culture and Society of Bangladesh",
+    "from": 28,
+    "to": 33
+   },
+   {
+    "no": 4,
+    "title": "Bangladesh in Global Geographical Environment",
+    "from": 34,
+    "to": 43
+   },
+   {
+    "no": 5,
+    "title": "Economy of Bangladesh",
+    "from": 44,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "Bangladesh and the Citizens of Bangladesh",
+    "from": 54,
+    "to": 63
+   },
+   {
+    "no": 7,
+    "title": "Introduction to the Population of Bangladesh",
+    "from": 64,
+    "to": 73
+   },
+   {
+    "no": 8,
+    "title": "Environment of Bangladesh",
+    "from": 74,
+    "to": 80
+   },
+   {
+    "no": 9,
+    "title": "Children's Growth and Obstacles: Socialization",
+    "from": 81,
+    "to": 88
+   },
+   {
+    "no": 10,
+    "title": "Bangladesh and Regional Co-operation",
+    "from": 89,
+    "to": 96
+   }
+  ],
+  "was": {
+   "id": "1HRumSBLdYXxOYQTnoaFe5okVUCz1Nq8o",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1Xaeh3jL2j_Vb-NzS8bjBRJi6yrfBR9Vx": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 1,
+    "to": 4
+   },
+   {
+    "no": 2,
+    "title": "ফসল, মৎস্য, পশুপাখি ও বনায়ন",
+    "from": 5,
+    "to": 8
+   },
+   {
+    "no": 3,
+    "title": "কৃষিবিষয়ক প্রয়োজনীয় তথ্য ও সেবা প্রাপ্তির উৎস",
+    "from": 9,
+    "to": 10
+   }
+  ],
+  "was": {
+   "id": "1hE5MPU8Zx2YvdAhBlUpksTekrky6-Gd3",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "18FIuU7w0pSFu6clehxViYRJKAIIDlGQJ": {
+  "class": 3,
+  "chapters": []
+ },
+ "1dr3TwF475Eca616Fo5eHR6-caA28QHOn": {
+  "class": 6,
+  "chapters": [],
+  "pages": 149
  }
 }
