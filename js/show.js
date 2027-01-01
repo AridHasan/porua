@@ -16,6 +16,8 @@ const DRAW = {
 };
 const own = ['compare', 'tree', 'sum', 'formula'];
 /** step = worked problems open line by line. */
+/** A picture cut out of the student's own textbook (tools/pics.mjs). When it cannot be loaded, nothing is shown. */
+export const bookPic = (x, lang) => x?.f ? `<figure class="bpic"><img src="data/packs/${E(x.f)}" width="${+x.w || 720}" height="${+x.h || 480}" alt="${E(x.cap || '')}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption><b>${lang === 'en' ? 'From your book' : 'তোমার বই থেকে'}</b>${x.cap ? ' ' + E(x.cap) : ''}</figcaption></figure>` : '';
 export const picture = (x, step) => DRAW[x?.k] ? `<figure class="pic">${own.includes(x.k) ? '' : `<figcaption>${E(x.title)}</figcaption>`}${DRAW[x.k](x, step)}</figure>` : '';
 export function wire(el, x, { done } = {}) {
   if (!x || !el) return; $$('[data-cy]', el).forEach(b => b.onclick = () => { $$('[data-cy]', el).forEach(o => o.setAttribute('aria-pressed', o === b)); $('.s-cycle p', el).textContent = x.b?.[+b.dataset.cy] || x.a[+b.dataset.cy]; });

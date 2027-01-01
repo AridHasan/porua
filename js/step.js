@@ -4,6 +4,10 @@
 export const TEACH = 2;
 /** Marks a lesson needs. Below this it is written again another day. */
 export const PASS = 75;
+/** Marks the robot aims for. A lesson below it, or with things left out, is written again up to twice, and the better version stays. */
+export const GOAL = 85, TRIES = 2, FEW = 3;
+/** Good enough for good: it reached the goal, or it was tried often enough and passes. Only such a lesson gets a video and moves on to next year's book. */
+export const settled = (c, goal = GOAL) => !!c && (c.score ?? 0) >= PASS && ((c.score ?? 0) >= goal && (c.miss || 0) <= FEW || (c.again || 0) >= TRIES);
 const str = s => typeof s === 'string' && s.trim().length > 0, tidy = (s, n) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, n), num = s => { const m = String(s).replace(/[০-৯]/g, d => d.charCodeAt(0) - 0x9e6).replace(/,/g, '').match(/-?\d+(?:\.\d+)?/); return m ? +m[0] : NaN; };
 /** kind → [least and most rows, which columns are needed, longest text in each column] */
 export const SHOWS = { flow: [3, 6, 'a', [44, 90, 0]], cycle: [3, 6, 'a', [40, 80, 0]], compare: [2, 6, 'abc', [36, 90, 90]], tree: [2, 6, 'a', [40, 110, 0]], time: [2, 7, 'ab', [30, 110, 0]], sum: [2, 9, 'a', [90, 90, 0]], bars: [2, 7, 'ab', [36, 30, 0]], formula: [2, 6, 'ab', [16, 70, 30]], parts: [2, 9, 'ab', [44, 60, 0]] };

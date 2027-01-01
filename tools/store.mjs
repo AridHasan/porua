@@ -1,0 +1,11 @@
+// Finished films wait here for their turn on YouTube: in the release "films" of this repository. YouTube takes only some videos a day, but films can be made all day.
+// A lesson is complete when its small .json is there; that is always sent last. On a computer and in the tests it is an ordinary folder (STORE_DIR).
+import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto'; import { execFileSync } from 'node:child_process';
+const env = process.env, TAG = 'films', dir = () => env.STORE_DIR, gh = (args, ms = 60000) => execFileSync('gh', ['release', ...args], { encoding: 'utf8', timeout: ms, stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 5e7 });
+/** One name for one version of a lesson, so a film of an older text is never mistaken for the new one. */
+export const nameOf = (k, s) => `f.${k.replace(':', '.')}.${createHash('sha1').update(s).digest('hex').slice(0, 10)}`;
+/** [{ n: file name, at: when it came }] */
+export function list() { if (dir()) return fs.existsSync(dir()) ? fs.readdirSync(dir()).map(n => ({ n, at: fs.statSync(path.join(dir(), n)).mtimeMs })) : []; try { return JSON.parse(gh(['view', TAG, '--json', 'assets'])).assets.map(a => ({ n: a.name, at: Date.parse(a.updatedAt || a.createdAt) })); } catch (e) { if (/not found/i.test(String(e.stderr))) return []; throw e; } }
+export function put(files) { if (dir()) { fs.mkdirSync(dir(), { recursive: true }); for (const f of files) fs.copyFileSync(f, path.join(dir(), path.basename(f))); return; } try { gh(['view', TAG]); } catch { try { gh(['create', TAG, '--title', 'Films on their way to YouTube', '--notes', 'Lesson videos wait here for their turn. The robot takes them away again by itself.', '--latest=false']); } catch {} /* another machine was quicker */ } for (const f of files) gh(['upload', TAG, f, '--clobber'], 600000); }
+export function get(name, to) { const f = path.join(to, name); if (dir()) fs.copyFileSync(path.join(dir(), name), f); else gh(['download', TAG, '--pattern', name, '--dir', to, '--clobber'], 600000); return f; }
+export function drop(names) { for (const n of names) try { dir() ? fs.rmSync(path.join(dir(), n), { force: true }) : gh(['delete-asset', TAG, n, '-y']); } catch {} }

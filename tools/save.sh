@@ -7,7 +7,7 @@ cp tools/merge.mjs "$t/merge.mjs"
 while read -r f; do [ -f "$f" ] && mkdir -p "$t/mine/$(dirname "$f")" && cp "$f" "$t/mine/$f"; done < "$t/list"
 for i in 1 2 3 4 5; do
   $T git fetch -q origin main && git reset -q --hard origin/main || { sleep 5; continue; }
-  while read -r f; do [ -f "$t/mine/$f" ] || { case $f in data/said/*) rm -f "$f" ;; esac; continue; }; mkdir -p "$(dirname "$f")"; node "$t/merge.mjs" "$t/mine/$f" "$f" "$t/one" "$f" && mv "$t/one" "$f"; done < "$t/list"
+  while read -r f; do [ -f "$t/mine/$f" ] || { case $f in data/said/*|data/packs/*/p/*) rm -f "$f" ;; esac; continue; }; mkdir -p "$(dirname "$f")"; node "$t/merge.mjs" "$t/mine/$f" "$f" "$t/one" "$f" && mv "$t/one" "$f"; done < "$t/list"
   git add "$@"; git diff --cached --quiet && exit 0
   git commit -qm "$m" && $T git push -q origin HEAD:main && exit 0
   sleep $((i * 4))

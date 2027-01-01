@@ -1,6 +1,6 @@
 // How a lesson is taught: the instructions the AI writers follow, an example of a good step, and the marks a finished lesson gets.
 // Change the teaching here. Everything about files, limits and models is in make-lessons.mjs.
-import { S, I, N, B, A, O, E } from './ai.mjs'; import { SHOWS, TEACH, PASS, extras, cleanShow } from '../js/step.js'; import { KIT, kitList } from '../js/kit.js'; import { spoken } from '../js/tongue.js';
+import { S, I, N, B, A, O, E } from './ai.mjs'; import { SHOWS, TEACH, PASS, GOAL, TRIES, settled, extras, cleanShow } from '../js/step.js'; import { KIT, kitList } from '../js/kit.js'; import { spoken } from '../js/tongue.js';
 export const STEP = { h: S, t: S, show: O({ k: E('none', ...Object.keys(SHOWS)), title: S, a: A(S), b: A(S), c: A(S) }), ex: S, slip: S, key: S };
 export const SCENES = A(O({ m: E(...Object.keys(KIT)), of: S, at: I, say: S }));
 const SUBJECTS = [
@@ -84,4 +84,4 @@ export function inspect(list, job) {
   if (kinds < want) bad.push({ why: `only ${kinds} kind(s) of picture, use at least ${want}` }); const math = subject(job.title) === 'maths' ? Math.min(1, sums / Math.max(1, Math.ceil(n * .35))) : 1; if (math < 1) bad.push({ why: 'too few problems are solved line by line ("sum" pictures)' });
   const alien = list.filter(s => stray(s, job.lang)).length / Math.max(1, n); return { bad: bad.slice(0, 60), alien, score: Math.round((1 - Math.min(1, alien * 2)) * ((n ? clear / n : 0) * 35 + shows * 22 + exs * 18 + keys * 8 + slips * 7 + Math.min(1, kinds / want) * 5 + math * 5)) };
 }
-export { cleanShow, extras, TEACH, PASS };
+export { cleanShow, extras, TEACH, PASS, GOAL, TRIES, settled };

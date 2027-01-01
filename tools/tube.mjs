@@ -24,10 +24,11 @@ export async function upload(file, { title, text, tags = [], lang = 'bn', kids, 
   // One try only: sending a whole film twice could put it on the channel twice.
   const r = await call(to, { method: 'PUT', headers: { 'Content-Type': 'video/mp4' }, body: await openAsBlob(file) }, 1), j = await r.json(); if (!j.id) throw new Error('YouTube gave no number for the video'); return { id: j.id, privacy: j.status?.privacyStatus };
 }
-/** { id: 'public' | 'private' | 'unlisted' | 'gone' | 'failed' } for videos this robot uploaded. */
-export async function look(ids) {
-  const out = {}; for (let i = 0; i < ids.length; i += 50) { const part = ids.slice(i, i + 50), j = await call(`${API}/youtube/v3/videos?part=status&id=${part.join(',')}`).then(r => r.json()); for (const id of part) out[id] = 'gone'; for (const v of j.items || []) out[v.id] = ['failed', 'rejected', 'deleted'].includes(v.status.uploadStatus) ? 'failed' : v.status.privacyStatus; } return out;
+/** { id: { p: 'public' | 'private' | 'unlisted' | 'gone' | 'failed', n: times watched } } for videos this robot uploaded. */
+export async function numbers(ids) {
+  const out = {}; for (let i = 0; i < ids.length; i += 50) { const part = ids.slice(i, i + 50), j = await call(`${API}/youtube/v3/videos?part=status,statistics&id=${part.join(',')}`).then(r => r.json()); for (const id of part) out[id] = { p: 'gone' }; for (const v of j.items || []) out[v.id] = { p: ['failed', 'rejected', 'deleted'].includes(v.status.uploadStatus) ? 'failed' : v.status.privacyStatus, ...(v.statistics?.viewCount !== undefined ? { n: +v.statistics.viewCount } : {}) }; } return out;
 }
+export const look = async ids => Object.fromEntries(Object.entries(await numbers(ids)).map(([id, x]) => [id, x.p]));
 export const retire = (id, kids) => send('videos?part=status', { id, status: { privacyStatus: 'private', selfDeclaredMadeForKids: !!kids } }, 'PUT');
 export const playlist = (title, text, lang, privacy = 'public') => send('playlists?part=snippet,status', { snippet: { title: cut(title, 140), description: cut(text, 1000), defaultLanguage: lang }, status: { privacyStatus: privacy } }).then(j => j.id);
 export const addTo = (list, id) => send('playlistItems?part=snippet', { snippet: { playlistId: list, resourceId: { kind: 'youtube#video', videoId: id } } });

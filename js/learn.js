@@ -12,7 +12,7 @@ import { tutor, tutorOn, tutorTitle } from './tutor.js';
 import { langOf } from './tongue.js';
 import { config } from './config.js';
 import { words as spoken } from './step.js';
-import { picture, wire, box as note } from './show.js';
+import { picture, bookPic, wire, box as note } from './show.js';
 
 /** A lesson may have one 3D scene (older files) or several, each tied to a step. */
 export const scenesOf = p => p.scenes || [];
@@ -52,7 +52,7 @@ export function learn(root, p, { part, exit, openPage, title, child, book, said 
     if (s.k === 'say') {
       // One step comes in small beats: two sentences at a time, then the picture, the example, and the mistake with the line to remember.
       shown = new Set(); const x = p.summary[s.i], sent = x.t.match(/[^।.?!]+(?:[।.?!](?!\s|$)[^।.?!]*)*[।.?!]*/g)?.map(t => t.trim()).filter(Boolean) || [x.t], beats = []; for (let k = 0; k < sent.length; k += 2) beats.push(sent.length - k === 3 ? sent.slice(k, k += 3) : sent.slice(k, k + 2)); const more = [x.show && [picture(x.show, true), L('ছবিতে দেখাও', 'Show me')], x.ex && [note('ex', x.ex, p.lang), L('একটা উদাহরণ দাও', 'Give me an example')], (x.slip || x.key) && [note('slip', x.slip, p.lang) + note('key', x.key, p.lang), x.slip ? L('ভুল হয় কোথায়?', 'Where do people go wrong?') : L('এক কথায়?', 'In one line?')]].filter(Boolean), total = beats.length + more.length; let n = 1;
-      box.innerHTML = `<h2>${esc(x.h)}</h2>${talk('<div class="lines"></div>')}<div class="more"></div><p class="mean" aria-live="polite"></p><div class="row wrap"><button class="btn quiet" data-hear>${icon('sound')} ${L('শোনাও', 'Listen')}</button>${x.p && openPage ? `<button class="btn quiet" data-p>${L('বইয়ের পাতা', 'Book page')}</button>` : ''}</div>${nextBtn()}`;
+      box.innerHTML = `<h2>${esc(x.h)}</h2>${bookPic(x.pic, p.lang)}${talk('<div class="lines"></div>')}<div class="more"></div><p class="mean" aria-live="polite"></p><div class="row wrap"><button class="btn quiet" data-hear>${icon('sound')} ${L('শোনাও', 'Listen')}</button>${x.p && openPage ? `<button class="btn quiet" data-p>${L('বইয়ের পাতা', 'Book page')}</button>` : ''}</div>${nextBtn()}`;
       const lines = $('.lines', box), rest = $('.more', box), add = (el, html) => { const d = document.createElement('div'); d.className = 'beat new'; d.innerHTML = html; el.append(d); $$('.gl', d).forEach(b => b.onclick = () => { $('.mean', box).innerHTML = `<b>${esc(b.dataset.n)}</b>: ${esc(b.dataset.w)}`; sound('tap'); }); return d; };
       const label = () => { $('[data-next]', box).textContent = n >= total ? L('বুঝেছি', 'Got it') : n < beats.length ? L('তারপর?', 'And then?') : more[n - beats.length][1]; };
       const open = quietly => { const k = n - 1, d = k < beats.length ? add(lines, beats[k].map(t => `<p>${words(t)}</p>`).join('')) : add(rest, more[k - beats.length][0]); if (k >= beats.length && x.show && k === beats.length) wire(d, x.show); label(); if (!quietly && n > 1) d.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };

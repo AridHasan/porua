@@ -29,6 +29,7 @@ test('crawl sorts books onto the right shelves', async () => {
   const half = new Map([['7-general', { ...old.shelves.find(s => s.id === '7-general'), year: 2026, books: old.shelves[0].books }]]); assert.equal(merge({ shelves: m }, half).find(s => s.id === '7-general').books.length, 22);
 });
 const runTool = (f, env, args = []) => new Promise((k, no) => execFile(process.execPath, [new URL(f, import.meta.url).pathname, ...args], { env: { ...process.env, ...env } }, (e, o, x) => e ? no(new Error(o + x)) : k(o)));
+process.env.BOOK_PICS = '0'; // pictures have tests of their own (pics.test.mjs)
 const fakeBook = async n => { const doc = await PDFDocument.create(); for (let i = 0; i < n; i++) doc.addPage([300, 400]); return Buffer.concat([Buffer.from(await doc.save()), Buffer.alloc(1200, 32)]); };
 test('lesson writer: one new chapter for every book every day, Gemma only, blind check, 3D retry, year choice, redo', async () => {
   const pdf = await fakeBook(30), calls = []; let bad = false, slow = 0;

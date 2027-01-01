@@ -113,7 +113,7 @@ const cache = {};
 export const getJSON = url => cache[url] ||= fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete cache[url]; throw e; });
 export const catalog = () => Promise.all([getJSON('data/catalog.json'), getJSON('data/extra.json').catch(() => ({ shelves: [] }))]).then(([c, x]) => ({ ...c, shelves: [...c.shelves, ...x.shelves] }));
 /** The robot's own films of a chapter on YouTube, one for each part, as soon as everybody may see them. */
-export const tubeOf = async keys => { const m = (await getJSON('data/videos.json').catch(() => ({}))).made || {}, v = keys.map(k => m[k]).find(Boolean)?.v || []; return v.length && v.every(x => x.p === 'public') ? v.map(x => x.id) : []; };
+export const tubeOf = async keys => { const m = (await getJSON('data/videos.json').catch(() => ({}))).made || {}, one = keys.map(k => m[k]).find(Boolean), v = one?.part ? [] : one?.v || []; /* not before all its parts are up */ return v.length && v.every(x => x.p === 'public') ? v.map(x => x.id) : []; };
 export const siteBooks = () => getJSON('data/books.json').catch(() => ({}));
 /** The list of lessons is looked up again every ten minutes, so new ones appear without closing the app. */
 let idxAt = 0; export const packIndex = () => { if (Date.now() - idxAt > 6e5) { idxAt = Date.now(); const old = cache['data/packs/index.json']; delete cache['data/packs/index.json']; if (old) getJSON('data/packs/index.json').catch(() => cache['data/packs/index.json'] = old); } return getJSON('data/packs/index.json').catch(() => ({})); };
