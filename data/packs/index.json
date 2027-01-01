@@ -4710,7 +4710,20 @@
  },
  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 91,
+    "pic": 0
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -4726,7 +4739,14 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
   "class": 4,
@@ -4845,15 +4865,97 @@
  "1E9Ui0d8La-tINZMjh13dhpKhad284PV1": {
   "class": 4,
   "chapters": [],
-  "pages": 150
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় : ঈশ্বরের দশ আজ্ঞা ও নৈতিক শিক্ষা",
+    "from": 8,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় : যীশু ঈশ্বর ও মানুষ",
+    "from": 28,
+    "to": 51
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় অধ্যায় : উদারতা ও ন্যায়-অন্যায়বোধ",
+    "from": 52,
+    "to": 93
+   },
+   {
+    "no": 4,
+    "title": "চতুর্থ অধ্যায় : শান্তিপূর্ণ সহাবস্থান",
+    "from": 94,
+    "to": 129
+   },
+   {
+    "no": 5,
+    "title": "পঞ্চম অধ্যায় : জলবায়ু পরিবর্তন ও খ্রীষ্টীয় দায়িত্ব",
+    "from": 130,
+    "to": 149
+   }
+  ],
+  "tv": 2
  },
  "1GWSDyP2ZG6JiWlJNcxY2y3c5B8eNylMA": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Ten Commandments and Moral Education",
+    "from": 7,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "Jesus: God and Man",
+    "from": 29,
+    "to": 52
+   },
+   {
+    "no": 3,
+    "title": "Generosity and Sense of Justice and Injustice",
+    "from": 53,
+    "to": 94
+   },
+   {
+    "no": 4,
+    "title": "Peaceful Coexistence",
+    "from": 95,
+    "to": 130
+   },
+   {
+    "no": 5,
+    "title": "Climate Change and Christian Responsibility",
+    "from": 131,
+    "to": 150
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1qRP_0VDvqCyYDhkCX9mksfWKhGQNVtOV": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "খেলাধুলা ও আমাদের জীবন",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 80,
+    "pic": 8,
+    "again": 0
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -4942,11 +5044,30 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1BoWwbX4morW9KHCCuQVGhluwtLQmDSBl": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "খেলাধুলা ও আমাদের জীবন",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 67,
+    "pic": 3,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 86,
   "toc": [
    {
@@ -5034,11 +5155,28 @@
     "to": 83
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Games and Sports in Our Life",
+    "from": 5,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 2
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -5127,11 +5265,28 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1zUYbU537NO8fSeqQgNOvrPCt5OMdbMGo": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংস্কৃতির পরিচয়",
+    "from": 6,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 8
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -5148,7 +5303,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1TMp8MQbuD9QYH8i5YuNkcnpG87DfvAyJ": {
   "class": 4,
@@ -5645,7 +5804,20 @@
  },
  "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "At the Library",
+    "from": 6,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 2
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -5769,11 +5941,30 @@
     "to": 118
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1lVQob3A4DL2o8W1exrgz3cdu9d2nuJAW": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 8,
+    "to": 23,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 5,
+    "miss": 18,
+    "again": 0
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -5837,7 +6028,11 @@
     "to": 190
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1-INEM6bE9pGp5pfxBolq5PAbm0i8vIRU": {
   "class": 5,
@@ -5978,7 +6173,20 @@
  },
  "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 11
+   }
+  ],
   "pages": 161,
   "toc": [
    {
@@ -6060,11 +6268,28 @@
     "to": 155
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1UBEZZoiGIiJv1RHjN2qLijMglKgqMZXA": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 9
+   }
+  ],
   "pages": 161,
   "toc": [
    {
@@ -6146,11 +6371,28 @@
     "to": 155
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1raf7-yWoW8S-2uyBEmKtSFydICkY24vM": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Habitats of Living Organisms",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "pic": 10
+   }
+  ],
   "pages": 171,
   "toc": [
    {
@@ -6233,11 +6475,28 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1cWVHe0b2_dMhpqpEdQel8Mz_KJfVGtKV": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 6,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 1
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -6338,11 +6597,30 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1JOs0egvmHOCdZcJ56ONPbfVAWottrfFc": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 7,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -6442,7 +6720,11 @@
     "to": 170
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ZyxTs6oAkXp-B62Dvvp6lSEmymc6bDHm": {
   "class": 5,
@@ -6580,5 +6862,399 @@
    }
   ],
   "tv": 2
+ },
+ "16OeNk5KYyjqe5R6RFq1B9_BESpVRLDUz": {
+  "class": 5,
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 6,
+    "to": 40
+   },
+   {
+    "no": 2,
+    "title": "নবি, রাসুল ও মহানবি (স.)-এর সাহাবিগণের জীবনচরিত",
+    "from": 41,
+    "to": 58
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 59,
+    "to": 70
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 5,
+    "title": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 77,
+    "to": 85
+   }
+  ],
+  "tv": 2
+ },
+ "1AZTGfVUp4UTqr_CzbazY-uOX5-HjFzLQ": {
+  "class": 5,
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 40
+   },
+   {
+    "no": 2,
+    "title": "Lives of Nabi, Rasul and Companions of the Great Prophet (S.)",
+    "from": 41,
+    "to": 58
+   },
+   {
+    "no": 3,
+    "title": "Acquiring Moral and Humane Qualities",
+    "from": 59,
+    "to": 70
+   },
+   {
+    "no": 4,
+    "title": "Religious Harmony",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 5,
+    "title": "Love for Animate World and Nature",
+    "from": 77,
+    "to": 85
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "11oy9f-H9wr7ybuOzh2t2fAEUWcxPs0i0": {
+  "class": 5,
+  "chapters": [],
+  "pages": 90,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদের পরিচয়",
+    "from": 6,
+    "to": 6
+   },
+   {
+    "no": 2,
+    "title": "আল্লাহ তাআলার পরিচয় ও আল-আসমাউল হুসনা",
+    "from": 7,
+    "to": 10
+   },
+   {
+    "no": 3,
+    "title": "ঈমানের পরিচয়",
+    "from": 11,
+    "to": 11
+   },
+   {
+    "no": 4,
+    "title": "ইসলামের পরিচয়",
+    "from": 12,
+    "to": 12
+   },
+   {
+    "no": 5,
+    "title": "শিরক, কুফর ও নিফাক",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 6,
+    "title": "সুন্নাত ও বিদআত",
+    "from": 15,
+    "to": 22
+   },
+   {
+    "no": 7,
+    "title": "নবি ও রসুলের পরিচয়",
+    "from": 23,
+    "to": 23
+   },
+   {
+    "no": 8,
+    "title": "খাতমে নবুওয়াত ও মু'জিযাহ",
+    "from": 23,
+    "to": 23
+   },
+   {
+    "no": 9,
+    "title": "আসমানি কিতাবসমূহ",
+    "from": 23,
+    "to": 23
+   },
+   {
+    "no": 10,
+    "title": "ফেরেশতাগণ",
+    "from": 24,
+    "to": 24
+   },
+   {
+    "no": 11,
+    "title": "আখিরাত",
+    "from": 25,
+    "to": 27
+   },
+   {
+    "no": 12,
+    "title": "তাকদির",
+    "from": 28,
+    "to": 28
+   },
+   {
+    "no": 13,
+    "title": "ওলি ও কারামাত",
+    "from": 29,
+    "to": 32
+   },
+   {
+    "no": 14,
+    "title": "ফিকহ শাস্ত্র ও ইমামগণের পরিচয়",
+    "from": 33,
+    "to": 34
+   },
+   {
+    "no": 15,
+    "title": "ফরজ, ওয়াজিব, সুন্নাত ও মুস্তাহাব",
+    "from": 35,
+    "to": 36
+   },
+   {
+    "no": 16,
+    "title": "হালাল, হারাম, মাকরুহ ও মুবাহ",
+    "from": 37,
+    "to": 38
+   },
+   {
+    "no": 17,
+    "title": "অজু",
+    "from": 39,
+    "to": 40
+   },
+   {
+    "no": 18,
+    "title": "গোসল",
+    "from": 41,
+    "to": 41
+   },
+   {
+    "no": 19,
+    "title": "তায়াম্মুম",
+    "from": 42,
+    "to": 42
+   },
+   {
+    "no": 20,
+    "title": "পানির বিবরণ",
+    "from": 43,
+    "to": 43
+   },
+   {
+    "no": 21,
+    "title": "নাজাসাত",
+    "from": 44,
+    "to": 45
+   },
+   {
+    "no": 22,
+    "title": "প্রস্রাব ও পায়খানা করার নিয়ম",
+    "from": 46,
+    "to": 48
+   },
+   {
+    "no": 23,
+    "title": "সালাত ভঙ্গের কারণ",
+    "from": 49,
+    "to": 53
+   },
+   {
+    "no": 24,
+    "title": "জামআতের সাথে সালাত আদায়",
+    "from": 54,
+    "to": 54
+   },
+   {
+    "no": 25,
+    "title": "জুমুআর সালাত",
+    "from": 55,
+    "to": 55
+   },
+   {
+    "no": 26,
+    "title": "দুই ঈদের সালাত",
+    "from": 56,
+    "to": 56
+   },
+   {
+    "no": 27,
+    "title": "বিতরের সালাত",
+    "from": 57,
+    "to": 57
+   },
+   {
+    "no": 28,
+    "title": "তারাবিহর সালাত",
+    "from": 58,
+    "to": 58
+   },
+   {
+    "no": 29,
+    "title": "জানাজার সালাত",
+    "from": 59,
+    "to": 59
+   },
+   {
+    "no": 30,
+    "title": "সাওম",
+    "from": 60,
+    "to": 61
+   },
+   {
+    "no": 31,
+    "title": "সুনুর ও ইফতার",
+    "from": 62,
+    "to": 62
+   },
+   {
+    "no": 32,
+    "title": "সাদাকাতুল ফিতর ও ইতিকাফ",
+    "from": 63,
+    "to": 63
+   },
+   {
+    "no": 33,
+    "title": "যাকাত",
+    "from": 64,
+    "to": 65
+   },
+   {
+    "no": 34,
+    "title": "হজ্জ",
+    "from": 66,
+    "to": 70
+   },
+   {
+    "no": 35,
+    "title": "আখলাককে হাসানাহ",
+    "from": 71,
+    "to": 71
+   },
+   {
+    "no": 36,
+    "title": "আত্মশুদ্ধি",
+    "from": 72,
+    "to": 72
+   },
+   {
+    "no": 37,
+    "title": "মাতা-পিতার প্রতি দায়িত্ব ও কর্তব্য",
+    "from": 73,
+    "to": 73
+   },
+   {
+    "no": 38,
+    "title": "রোগীর সেবা",
+    "from": 74,
+    "to": 74
+   },
+   {
+    "no": 39,
+    "title": "বড়োদের প্রতি সম্মান ও ছোটদের প্রতি স্নেহ",
+    "from": 74,
+    "to": 74
+   },
+   {
+    "no": 40,
+    "title": "সহপাঠী ও মেহমানদের সাথে উত্তম ব্যবহার",
+    "from": 75,
+    "to": 75
+   },
+   {
+    "no": 41,
+    "title": "সালাম বিনিময়",
+    "from": 76,
+    "to": 77
+   },
+   {
+    "no": 42,
+    "title": "মিথ্যা, চোগলখোরি, গিবত ও হিংসা",
+    "from": 78,
+    "to": 81
+   },
+   {
+    "no": 43,
+    "title": "দোয়া-মুনাজাতের পরিচয়",
+    "from": 82,
+    "to": 82
+   },
+   {
+    "no": 44,
+    "title": "কুরআন মাজিদ হতে মুনাজাতের দু'টি দোয়া",
+    "from": 83,
+    "to": 83
+   },
+   {
+    "no": 45,
+    "title": "যানবাহনে আরোহণের দোয়া",
+    "from": 84,
+    "to": 84
+   },
+   {
+    "no": 46,
+    "title": "সকাল-সন্ধ্যায় যে দোয়া পড়তে হয়",
+    "from": 84,
+    "to": 84
+   },
+   {
+    "no": 47,
+    "title": "বিপদাপদ ও দুশ্চিন্তা দূর হওয়ার দোয়া",
+    "from": 85,
+    "to": 85
+   },
+   {
+    "no": 48,
+    "title": "সাইয়্যিদুল ইস্তিগফার",
+    "from": 86,
+    "to": 88
+   }
+  ],
+  "tv": 2
+ },
+ "1pEzBhXFWybWkTJEa367jyAlLVVQsw3ET": {
+  "class": 5,
+  "chapters": [],
+  "pages": 102
+ },
+ "1QA12LknH9wSlVk0S1mv7MBfQm2l5nrnp": {
+  "class": 5,
+  "chapters": []
+ },
+ "1Ij3KK3EaODgNea5jL45fe1LBpbmvLvAm": {
+  "class": 5,
+  "chapters": []
+ },
+ "18724uu8V-e0uDdlqK1vJ8KFP9LJiK4aa": {
+  "class": 5,
+  "chapters": []
+ },
+ "17BztqsIRaF4aVtDSl-vQ6ZyOKh8nr4eK": {
+  "class": 5,
+  "chapters": []
  }
 }

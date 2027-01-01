@@ -1,0 +1,120 @@
+{
+ "1": {
+  "at": "2027-01-01T21:37:04.384Z",
+  "title": "At the Library",
+  "from": 6,
+  "to": 11,
+  "pages": 6,
+  "read": 6,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 11,
+    "steps": 14,
+    "q": 16,
+    "asked": 18,
+    "d3": 0
+   }
+  ],
+  "steps": 14,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   6
+  ],
+  "facts": 23,
+  "added": 11,
+  "found": [
+   {
+    "p": 6,
+    "t": "The units cover topics like the library, school garden, home district, student council, emails, nature, poems, healthy food, and storytelling."
+   },
+   {
+    "p": 7,
+    "t": "Rina and Omar meet a new girl named Rupa at the library."
+   },
+   {
+    "p": 7,
+    "t": "Rupa recently moved to the neighbourhood."
+   },
+   {
+    "p": 8,
+    "t": "Rupa is waiting for her library card so she has not borrowed books yet. They plan to meet at the library again tomorrow after school."
+   },
+   {
+    "p": 9,
+    "t": "Examples of stressed syllables include en-JOY, FIC-tion, FA-mous, WON-der-ful, LI-brar-y, to-MOR-row, bi-o-GRAPH-ies, NEIGH-bour-hood, and to-DAY."
+   },
+   {
+    "p": 9,
+    "t": "Clapping hands helps to feel the rhythm of these stressed syllables."
+   },
+   {
+    "p": 10,
+    "t": "Emphasizing 'recently' tells the time."
+   },
+   {
+    "p": 10,
+    "t": "Emphasizing 'kind' asks about a choice."
+   },
+   {
+    "p": 10,
+    "t": "Emphasizing 'science fiction' tells the favourite book."
+   },
+   {
+    "p": 10,
+    "t": "Emphasizing 'tomorrow' asks about time."
+   },
+   {
+    "p": 11,
+    "t": "Voices fall when answering questions, making statements, or asking questions that begin with Who, What, When, Where, Why, and How."
+   }
+  ],
+  "left": [],
+  "readIn": 13,
+  "writtenIn": 2337,
+  "by": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2, gemini-3.5-flash-lite",
+  "clock": {
+   "read": [
+    1,
+    7,
+    6
+   ],
+   "write": [
+    3,
+    454,
+    1620
+   ],
+   "3d": [
+    1,
+    2,
+    4
+   ],
+   "add": [
+    3,
+    6,
+    6
+   ],
+   "check": [
+    4,
+    2,
+    91
+   ],
+   "quiz": [
+    1,
+    47,
+    34
+   ]
+  },
+  "score": 100,
+  "before": 93,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 10,
+  "ex": 14,
+  "v": 2
+ }
+}

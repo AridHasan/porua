@@ -1,0 +1,779 @@
+{
+ "book": "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3",
+ "no": 1,
+ "title": "At the Library",
+ "lang": "en",
+ "from": 6,
+ "to": 11,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemini-decision-2, gemini-3.5-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-01T21:37:04.384Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do some people sound like they are singing when they speak English, while others sound flat?",
+ "goal": "you can use stress and intonation to speak English clearly and express your meaning",
+ "summary": [
+  {
+   "h": "The contents page helps you find your lessons quickly.",
+   "t": "Look at the first page of your English book. You see a list of unit names and page numbers. This list is called the contents page. It acts like a map to find where each lesson starts.",
+   "ex": "If you want to read about the school garden, look for it on the list. Then turn to the page number written next to it.",
+   "slip": "Some think you must flip through every page to find a lesson. The contents page saves you time by telling you exactly where to go.",
+   "key": "Use the contents page to find your lesson fast.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of the contents page",
+    "a": [
+     "Unit Name",
+     "Page Number"
+    ],
+    "b": [
+     "The title of the lesson",
+     "Where to open your book"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "There are twenty different units in your English book.",
+   "t": "Count the total number of units listed on your page. You will find twenty different topics to learn this year. These topics include the library, nature, healthy food, and storytelling.",
+   "ex": "You will start with the library and finish with storytelling. Each unit helps you learn more English words and ideas.",
+   "slip": "You might think the book only has a few chapters. It actually has twenty distinct units to guide your learning.",
+   "key": "Your book has twenty units to explore.",
+   "p": 6
+  },
+  {
+   "h": "Your English book has many interesting topics.",
+   "t": "Open your book. You will see twenty different units inside. They cover things like the library, school garden, and healthy food. You will also read about nature, emails, and storytelling.",
+   "ex": "Look at your table of contents to find the page for the library unit.",
+   "key": "Your book covers many parts of our daily life.",
+   "show": {
+    "k": "parts",
+    "title": "Topics in your book",
+    "a": [
+     "Library",
+     "School garden",
+     "Home district",
+     "Student council",
+     "Emails",
+     "Nature",
+     "Poems",
+     "Healthy food",
+     "Storytelling"
+    ],
+    "b": [
+     "Books",
+     "Plants",
+     "Place",
+     "Group",
+     "Writing",
+     "World",
+     "Verses",
+     "Eating",
+     "Tales"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "A library is a place for books",
+   "t": "Imagine a big room full of shelves and quiet people. You can sit and read a book there or take one home for a while. This place is called a library.",
+   "ex": "Rupa is a new girl who loves books. She wants a library card to take storybooks home.",
+   "key": "A library is for reading and borrowing books.",
+   "show": {
+    "k": "tree",
+    "title": "Things you do at a library",
+    "a": [
+     "Reading",
+     "Borrowing"
+    ],
+    "b": [
+     "Read a book on a chair",
+     "Take a book home with a card"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3/p/1-3-4ebfc0c0.jpg",
+    "p": 7,
+    "w": 450,
+    "h": 620,
+    "cap": "Public library building entrance illustration"
+   }
+  },
+  {
+   "h": "Rina and Omar meet a new friend named Rupa.",
+   "t": "Imagine a quiet library. Rina and Omar see a new girl there. Her name is Rupa. She just moved to their neighbourhood to live.",
+   "ex": "When you see a new student in your class, say hello to them.",
+   "key": "Rupa is a new friend in the neighbourhood.",
+   "p": 7
+  },
+  {
+   "h": "Different people like different books",
+   "t": "Some people love stories about magic or space. Others like true stories about real people who did great things. These true stories are called biographies.",
+   "ex": "Rina likes science fiction, but Omar likes biographies.",
+   "key": "Biographies are true stories of famous people.",
+   "show": {
+    "k": "compare",
+    "title": "Storybooks | Biographies",
+    "a": [
+     "Content",
+     "Example"
+    ],
+    "b": [
+     "Made up stories",
+     "A tale about a space alien"
+    ],
+    "c": [
+     "True life stories",
+     "A book about Kazi Nazrul Islam"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Rupa waits for her library card to borrow books.",
+   "t": "Rupa wants to take books home. She needs a library card first. She is waiting for it now. They will meet again tomorrow after school.",
+   "ex": "Do you have a library card for your school library?",
+   "slip": "Some think you can take any book without a card.",
+   "key": "You need a card to borrow library books.",
+   "show": {
+    "k": "flow",
+    "title": "Rupa's library plan",
+    "a": [
+     "Waiting",
+     "Get card",
+     "Borrow books",
+     "Meet friends"
+    ],
+    "b": [
+     "No card yet",
+     "Card arrives soon",
+     "Take books home",
+     "See Rina and Omar"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3/p/1-6-d4f78b3b.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 458,
+    "cap": "Three children talking with a book"
+   }
+  },
+  {
+   "h": "Some parts of words are louder",
+   "t": "Say the word 'enjoy'. You do not say 'en-joy' evenly. You say 'en-JOY' with a louder beat. This loud part is called a stressed syllable.",
+   "ex": "In the word 'famous', the first part 'FA' is said louder than 'mous'.",
+   "slip": "Students think every part of a word has the same volume. Actually, one part is usually stronger.",
+   "key": "Stress is the louder part of a word.",
+   "show": {
+    "k": "parts",
+    "title": "Wonderful",
+    "a": [
+     "WON",
+     "der",
+     "ful"
+    ],
+    "b": [
+     "Stressed (loud)",
+     "Unstressed",
+     "Unstressed"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Clapping helps you find the loud parts of words.",
+   "t": "Say a word like today. Clap your hands on the loud part. To-DAY. The loud part is called the stressed syllable. Try it with these words.",
+   "ex": "Clap your name to see which part is the loudest.",
+   "slip": "People often make all parts of a word equally loud.",
+   "key": "Clap your hands to feel the rhythm of words.",
+   "show": {
+    "k": "parts",
+    "title": "Clap the loud parts",
+    "a": [
+     "en-JOY",
+     "FIC-tion",
+     "FA-mous",
+     "WON-der-ful",
+     "LI-brar-y",
+     "to-MOR-row",
+     "bi-o-GRAPH-ies",
+     "NEIGH-bour-hood",
+     "to-DAY"
+    ],
+    "b": [
+     "Loud end",
+     "Loud start",
+     "Loud start",
+     "Loud start",
+     "Loud start",
+     "Loud middle",
+     "Loud middle",
+     "Loud start",
+     "Loud end"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Loud words in a sentence change the meaning",
+   "t": "Say 'I like red apples' but make 'RED' very loud. Now say it again but make 'APPLES' very loud. The word you say louder gets the most attention. This is called emphasis.",
+   "ex": "If you say 'I want a BLUE pen', you mean not the red one. If you say 'I want a blue PEN', you mean not the blue pencil.",
+   "slip": "Students often think emphasis is just being noisy. It is actually a way to highlight one specific piece of information.",
+   "key": "The loudest word is the most important one.",
+   "show": {
+    "k": "compare",
+    "title": "Emphasis | Meaning",
+    "a": [
+     "Loud word",
+     "Meaning"
+    ],
+    "b": [
+     "STORYBOOKS",
+     "It is the type of book"
+    ],
+    "c": [
+     "TOMORROW",
+     "It is the time we meet"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Loud words change what you mean in a sentence.",
+   "t": "If you say 'I recently moved', you show when. If you say 'I like science fiction', you show your book choice. The loud word tells the most important fact.",
+   "ex": "Say 'I am hungry' loudly on 'hungry' to show how you feel.",
+   "key": "Make the important word loud to be clear.",
+   "p": 10
+  },
+  {
+   "h": "Emphasizing the word kind asks for a choice",
+   "t": "Imagine you see many colorful books on a library shelf. If you ask 'What kind of book is this?', you want to know the category. You make the word 'kind' louder to show you need a specific choice. This helps your friend know you are choosing between different types.",
+   "ex": "If you ask 'What book do you want?', you might get any book. If you ask 'What kind of book do you want?', you might get a storybook or a science book.",
+   "slip": "Some think all words in a question are equally loud. Actually, the word you stress tells the listener what kind of answer you need.",
+   "key": "Stress the word kind to ask for a category.",
+   "p": 10
+  },
+  {
+   "h": "Your voice goes up and down",
+   "t": "When you say 'Hello!' or ask 'Are you okay?', your voice climbs up at the end. When you say 'I am fine' or ask 'Who are you?', your voice slides down. This is called intonation.",
+   "ex": "Your voice rises when you say 'Good morning!' to a teacher.",
+   "slip": "Many think all questions end with a rising voice. 'Who' and 'What' questions actually fall.",
+   "key": "Voices rise for Yes/No and fall for Wh-questions.",
+   "show": {
+    "k": "compare",
+    "title": "Rising Voice | Falling Voice",
+    "a": [
+     "When to use",
+     "Example"
+    ],
+    "b": [
+     "Yes/No questions or greetings",
+     "Is it raining?"
+    ],
+    "c": [
+     "Statements or 'Wh' questions",
+     "Where is the book?"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Your voice falls when you finish a statement or question.",
+   "t": "When you ask who, what, or where, your voice goes down. It also goes down when you say a statement. This shows you are finished speaking.",
+   "ex": "Say 'Where is the book?' and let your voice drop at the end.",
+   "slip": "Some students raise their voice at the end of every sentence.",
+   "key": "Let your voice fall to show you are finished.",
+   "show": {
+    "k": "flow",
+    "title": "Voice direction",
+    "a": [
+     "Who are you?",
+     "What is that?",
+     "Where is Rupa?",
+     "I am a student."
+    ],
+    "b": [
+     "Voice falls down",
+     "Voice falls down",
+     "Voice falls down",
+     "Voice falls down"
+    ]
+   },
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "Library",
+   "m": "A place to read or borrow books"
+  },
+  {
+   "w": "Biography",
+   "m": "A true story about a famous person's life"
+  },
+  {
+   "w": "Syllable",
+   "m": "A part of a word spoken with one beat"
+  },
+  {
+   "w": "Stress",
+   "m": "Making one part of a word louder"
+  },
+  {
+   "w": "Emphasis",
+   "m": "Making a word louder to show it is important"
+  },
+  {
+   "w": "Intonation",
+   "m": "The rise and fall of the voice while speaking"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What can you do at a library?",
+   "a": "You can read books there or borrow them to take home."
+  },
+  {
+   "q": "What is a biography?",
+   "a": "A true story about the life of a famous person."
+  },
+  {
+   "q": "What is a stressed syllable?",
+   "a": "The part of a word that is said louder than the other parts."
+  },
+  {
+   "q": "How do you feel the rhythm of stress?",
+   "a": "By clapping your hands to the beats of the word."
+  },
+  {
+   "q": "When does the voice rise in English?",
+   "a": "When asking Yes/No questions or giving greetings."
+  },
+  {
+   "q": "When does the voice fall in English?",
+   "a": "When making statements or asking Who, What, When, Where, Why, and How questions."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If you want to find the lesson about 'Healthy Food' quickly, what should you look at first?",
+   "o": [
+    "The library shelves",
+    "The contents page",
+    "The storyteller",
+    "The school garden"
+   ],
+   "a": 1,
+   "why": "The contents page acts like a map to find lessons. Looking at shelves or gardens is for finding physical objects, not lesson locations.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How many units are there in your English book in total?",
+   "o": [
+    "Ten units",
+    "Fifteen units",
+    "Twenty units",
+    "Thirty units"
+   ],
+   "a": 2,
+   "why": "The text states there are twenty different units. Choosing any other number is a recall error.",
+   "p": 6,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "If a book is about the real life of Kazi Nazrul Islam, what category does it belong to?",
+   "o": [
+    "Storybooks",
+    "Biographies",
+    "Poems",
+    "Emails"
+   ],
+   "a": 1,
+   "why": "The text says biographies are true life stories. Storybooks are made-up tales.",
+   "p": 8,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "Rupa wants to take a book home. What is the first thing she must do?",
+   "o": [
+    "Find a shelf",
+    "Get a library card",
+    "Ask a teacher",
+    "Read a story"
+   ],
+   "a": 1,
+   "why": "The text says she needs a library card first to borrow books. Reading or finding shelves comes before borrowing, but the card is the requirement.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "If you say 'I want a BLUE pen' instead of 'I want a blue PEN', what are you emphasizing?",
+   "o": [
+    "The color of the pen",
+    "The object itself",
+    "The fact that you are moving",
+    "The time you meet"
+   ],
+   "a": 0,
+   "why": "Making 'BLUE' loud highlights the color. Making 'PEN' loud would highlight the object.",
+   "p": 10,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "If you ask 'What KIND of book is this?', which word is you making louder to ask for a category?",
+   "o": [
+    "What",
+    "kind",
+    "of",
+    "book"
+   ],
+   "a": 1,
+   "why": "The text says stressing 'kind' asks for a choice or category. Stressing 'what' is a general question.",
+   "p": 10,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "When asking a 'Yes/No' question like 'Is it raining?', how should your voice move?",
+   "o": [
+    "It stays the same",
+    "It goes up",
+    "It goes down",
+    "It goes sideways"
+   ],
+   "a": 1,
+   "why": "The text states voices rise for Yes/No questions. Falling voice is for statements or 'Wh' questions.",
+   "p": 11,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "If you say 'Where is the book?', how does your voice end?",
+   "o": [
+    "It rises up",
+    "It falls down",
+    "It stays flat",
+    "It gets louder"
+   ],
+   "a": 1,
+   "why": "The text says 'Wh' questions like 'Where' cause the voice to fall. Rising voice is for greetings or Yes/No questions.",
+   "p": 11,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "If a student has 5 units and their friend has 15 units, how many units do they have together?",
+   "o": [
+    "10 units",
+    "15 units",
+    "20 units",
+    "25 units"
+   ],
+   "a": 2,
+   "why": "5 + 15 = 20, which is the total number of units in the book.",
+   "p": 6,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "If a book is a 'made up' story about a space alien, it is a:",
+   "o": [
+    "Biography",
+    "Library card",
+    "Email",
+    "Storybook"
+   ],
+   "a": 3,
+   "why": "The text defines storybooks as made up stories. Biographies are true stories.",
+   "p": 8,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "q: Which word is stressed in 'I like science fiction' to show your book choice?",
+   "o": [
+    "I",
+    "like",
+    "science",
+    "fiction"
+   ],
+   "a": 2,
+   "why": "The text says emphasizing 'science fiction' shows your choice. 'Science' is the specific part of the choice.",
+   "p": 10,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "If you say 'I am hungry' and make 'hungry' loud, what are you showing?",
+   "o": [
+    "The time",
+    "The place",
+    "How you feel",
+    "The object"
+   ],
+   "a": 2,
+   "why": "The text says making 'hungry' loud shows how you feel. Making other words loud would show different things.",
+   "p": 8,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "If you say 'Hello!' to a teacher, what happens to your voice?",
+   "o": [
+    "It falls down",
+    "It rises up",
+    "It stays the same",
+    "It gets very quiet"
+   ],
+   "a": 1,
+   "why": "The text says your voice rises for greetings like 'Hello!'. Falling voice is for statements.",
+   "p": 11,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "If you want to find the 'School Garden' unit, where do you look?",
+   "o": [
+    "The back of the book",
+    "The contents page",
+    "The library",
+    "The stories"
+   ],
+   "a": 1,
+   "why": "The contents page is the map to find lessons. The garden is a topic, not a place to find it in the book.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "If a student reads 2 units and then 3 more, how many units have they read?",
+   "o": [
+    "2 units",
+    "3 units",
+    "5 units",
+    "6 units"
+   ],
+   "a": 2,
+   "why": "2 + 3 = 5. This is a simple sum using the total units context.",
+   "p": 6,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "If you say 'Who are you?', how should your voice move at the end?",
+   "o": [
+    "It rises up",
+    "It falls down",
+    "It stays flat",
+    "It gets louder"
+   ],
+   "a": 1,
+   "why": "The text says 'Wh' questions like 'Who' cause the voice to fall. Rising voice is for Yes/No questions.",
+   "p": 8,
+   "lv": 2,
+   "s": 13
+  }
+ ],
+ "fill": [
+  {
+   "t": "A ___ is a place where people go to read or borrow books.",
+   "o": [
+    "library",
+    "garden",
+    "market"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "A true story about a famous person is called a ___.",
+   "o": [
+    "biography",
+    "fiction",
+    "poem"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "The louder part of a word is the ___ syllable.",
+   "o": [
+    "stressed",
+    "quiet",
+    "last"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "We use ___ to make a specific word in a sentence sound more important.",
+   "o": [
+    "emphasis",
+    "whispering",
+    "silence"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "Your voice ___ when you ask a question that can be answered with yes or no.",
+   "o": [
+    "rises",
+    "falls",
+    "stops"
+   ],
+   "a": 0,
+   "s": 12
+  }
+ ],
+ "match": [],
+ "sort": {
+  "bins": [
+   "Storybooks",
+   "Biographies"
+  ],
+  "items": [
+   [
+    "A tale about a space alien",
+    0
+   ],
+   [
+    "A book about Kazi Nazrul Islam",
+    1
+   ],
+   [
+    "A made up story",
+    0
+   ],
+   [
+    "A book about a real person",
+    0
+   ],
+   [
+    "A book about a real person",
+    1
+   ],
+   [
+    "A text about a famous person's life",
+    1
+   ],
+   [
+    "A book about magic",
+    0
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to borrow a book",
+  "items": [
+   "Look at the contents page",
+   "Get a library card",
+   "Borrow books",
+   "Take books home"
+  ]
+ },
+ "written": [
+  {
+   "stem": "What is a library?",
+   "parts": [
+    {
+     "q": "What is a library?",
+     "m": 2,
+     "a": "A library is a place for reading and borrowing books."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is a contents page?",
+     "m": 2,
+     "a": "The contents page is a list of unit names and page numbers that helps you find lessons quickly."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "q": "What is a biography?",
+     "m": 2,
+     "a": "A biography is a true life story about a real person."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Do you have a library at your school? What is your favourite book there?",
+  "Try saying 'Hello' to your friend. Does your voice go up or down at the end?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "You are at the library and see a book you love. What do you do?",
+   "options": [
+    {
+     "t": "Take it home without telling anyone.",
+     "ok": false,
+     "say": "The librarian needs to know so others can find it later."
+    },
+    {
+     "t": "Ask the librarian for a library card to borrow it.",
+     "ok": true,
+     "say": "That is right, now you can take it home properly!"
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 7,
+   "title": "tap everything that has a stressed part",
+   "text": "Which of these words have a part that sounds louder than the others?",
+   "options": [
+    {
+     "t": "EN-joy",
+     "ok": true,
+     "say": "Yes, 'en' is the loud part."
+    },
+    {
+     "t": "to-DAY",
+     "ok": true,
+     "say": "Yes, 'day' is the loud part."
+    },
+    {
+     "t": "book",
+     "ok": false,
+     "say": "This is only one syllable, it cannot have a stressed part."
+    },
+    {
+     "t": "FA-mous",
+     "ok": true,
+     "say": "Yes, 'fa' is the loud part."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "q",
+   "i": 2
+  }
+ ]
+}
