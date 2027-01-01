@@ -11089,6 +11089,9 @@
      ]
     }
    ]
+  },
+  "tries": {
+   "1": 1
   }
  },
  "1Gle2UMu8UaJAujE0LbJDKc08cUUfVmLw": {
@@ -11504,7 +11507,21 @@
  },
  "1t8jumurzslsEgNJUKSsCWs6zxYhAFnMB": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings and Farewells",
+    "from": 11,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 91,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -11538,7 +11555,11 @@
    "same": 0,
    "new": 1
   },
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "12aoIzvQn2PzfnyiZnHmDqptsKc_Lw_-5": {
   "class": 1,
@@ -11854,7 +11875,10 @@
     "from": 121,
     "to": 122
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1ToR2sJ-dayS025xrfdr6l5AyQDm1aepc": {
   "class": 1,
@@ -11873,6 +11897,18 @@
     "on": 1,
     "by": 0,
     "link": 1
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় হিফজ ও লেখা",
+    "from": 28,
+    "to": 42,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 67,
+    "again": 0
    }
   ],
   "toc": [
@@ -11909,6 +11945,10 @@
      "n": 3
     }
    ]
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1WWmFnJMvPYOqCp9vt2k2eFooID6CIcYq": {
@@ -13412,7 +13452,19 @@
  },
  "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Numbers",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 87
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -13476,7 +13528,11 @@
     "to": 138
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD": {
   "class": 6,
@@ -13747,18 +13803,867 @@
  },
  "1c56MWllvnNo23yHdvqOX_DvA435VX-Sg": {
   "class": 2,
-  "chapters": []
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 1,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "স্থানীয় মান",
+    "from": 17,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "সংখ্যা প্যাটার্ন",
+    "from": 25,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "যোগ ও বিয়োগ",
+    "from": 40,
+    "to": 72
+   },
+   {
+    "no": 5,
+    "title": "গুণ",
+    "from": 73,
+    "to": 101
+   },
+   {
+    "no": 6,
+    "title": "জ্যামিতিক প্যাটার্ন",
+    "from": 102,
+    "to": 103
+   },
+   {
+    "no": 7,
+    "title": "জ্যামিতিক আকৃতি",
+    "from": 104,
+    "to": 106
+   },
+   {
+    "no": 8,
+    "title": "পরিমাণ",
+    "from": 107,
+    "to": 120
+   },
+   {
+    "no": 9,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 121,
+    "to": 124
+   },
+   {
+    "no": 10,
+    "title": "উপান্ত সংগ্রহ ও বিন্যাস",
+    "from": 125,
+    "to": 138
+   }
+  ]
  },
  "1ghqNHohlxkOJwUkipP8lmcYT10VHhIgF": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 7,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 29,
+    "to": 46
+   },
+   {
+    "no": 3,
+    "title": "গুণ",
+    "from": 47,
+    "to": 53
+   },
+   {
+    "no": 4,
+    "title": "ভাগ",
+    "from": 54,
+    "to": 72
+   },
+   {
+    "no": 5,
+    "title": "গাণিতিক বাক্য",
+    "from": 73,
+    "to": 86
+   },
+   {
+    "no": 6,
+    "title": "গুণিতক ও গুণনীয়ক",
+    "from": 87,
+    "to": 102
+   },
+   {
+    "no": 7,
+    "title": "সাধারণ ভগ্নাংশ",
+    "from": 103,
+    "to": 116
+   },
+   {
+    "no": 8,
+    "title": "দশমিক ভগ্নাংশ",
+    "from": 117,
+    "to": 126
+   },
+   {
+    "no": 9,
+    "title": "পরিমাপ",
+    "from": 127,
+    "to": 148
+   },
+   {
+    "no": 10,
+    "title": "জ্যামিতি",
+    "from": 149,
+    "to": 174
+   },
+   {
+    "no": 11,
+    "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
+    "from": 175,
+    "to": 182
+   }
+  ],
+  "was": {
+   "id": "1xF9mIw5rJce8_5D-lC6kepBms-ZwLxp6",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1xc5xOZV_fSFcLqarZxwNDRFs3en3eYuz": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Value",
+    "from": 8,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "Addition and Subtraction",
+    "from": 30,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "Multiplication",
+    "from": 48,
+    "to": 55
+   },
+   {
+    "no": 4,
+    "title": "Division",
+    "from": 56,
+    "to": 73
+   },
+   {
+    "no": 5,
+    "title": "Mathematical Sentence",
+    "from": 74,
+    "to": 87
+   },
+   {
+    "no": 6,
+    "title": "Multiples and Factors",
+    "from": 88,
+    "to": 103
+   },
+   {
+    "no": 7,
+    "title": "Common Fractions",
+    "from": 104,
+    "to": 117
+   },
+   {
+    "no": 8,
+    "title": "Decimal Fractions",
+    "from": 118,
+    "to": 127
+   },
+   {
+    "no": 9,
+    "title": "Measurement",
+    "from": 128,
+    "to": 149
+   },
+   {
+    "no": 10,
+    "title": "Geometry",
+    "from": 150,
+    "to": 175
+   },
+   {
+    "no": 11,
+    "title": "Data Collection and Arrangement",
+    "from": 176,
+    "to": 182
+   }
+  ],
+  "was": {
+   "id": "1ACMCZw6qi8cC-K8n7Q7Na7jiFEKHzmiY",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "18x1NYCxnoD1JReGK-Vb-ngPk6O5D6vak": {
   "class": 2,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 6,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায়: হিফজ ও লেখা",
+    "from": 29,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় অধ্যায়: তাজভিদ",
+    "from": 34,
+    "to": 49
+   }
+  ],
+  "pages": 49,
+  "was": {
+   "id": "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+     "kept": 0,
+     "n": 21,
+     "what": [
+      [
+       "م + و + ا + ت",
+       "ر + م + ت"
+      ],
+      [
+       "পাশাপাশি মিলিয়ে লেখ :",
+       "পাশাপাশি মিলিয়ে লেখো।"
+      ],
+      [
+       "ফর সাথে মিলিত হয়? লেখ।",
+       "ফর সাথে মিলিত হয়? লেখো।"
+      ],
+      [
+       "হতে হরফ চিহ্নিত কর :",
+       "হতে হরফ চিহ্নিত করো :"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0": {
+  "class": 5,
+  "chapters": [],
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+    "from": 11,
+    "to": 21
+   },
+   {
+    "no": 3,
+    "title": "খাদ্য",
+    "from": 22,
+    "to": 30
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকাল",
+    "from": 31,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের গঠন",
+    "from": 39,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "শক্তির রূপান্তর",
+    "from": 47,
+    "to": 59
+   },
+   {
+    "no": 7,
+    "title": "বলের ধারণা ও প্রয়োগ",
+    "from": 60,
+    "to": 70
+   },
+   {
+    "no": 8,
+    "title": "ভূমীরূপ",
+    "from": 71,
+    "to": 84
+   },
+   {
+    "no": 9,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 85,
+    "to": 91
+   },
+   {
+    "no": 10,
+    "title": "পৃথিবীর গতি",
+    "from": 92,
+    "to": 102
+   },
+   {
+    "no": 11,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 103,
+    "to": 118
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে প্রযুক্তি",
+    "from": 119,
+    "to": 130
+   },
+   {
+    "no": 13,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 131,
+    "to": 150
+   }
+  ],
+  "was": {
+   "id": "1aHTCSSWeBC64nYWSehCwcsQJVU6_B6MG",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g": {
+  "class": 6,
+  "chapters": [],
+  "pages": 109,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 1,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "বাগযন্ত্র, ধ্বনি ও বর্ণ",
+    "from": 10,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "সন্ধি",
+    "from": 23,
+    "to": 29
+   },
+   {
+    "no": 4,
+    "title": "শব্দ ও শব্দের গঠন",
+    "from": 30,
+    "to": 33
+   },
+   {
+    "no": 5,
+    "title": "নর ও নারীবাচক শব্দ (লিঙ্গ)",
+    "from": 34,
+    "to": 34
+   },
+   {
+    "no": 6,
+    "title": "বচন",
+    "from": 35,
+    "to": 35
+   },
+   {
+    "no": 7,
+    "title": "পক্ষ বা পুরুষ",
+    "from": 36,
+    "to": 39
+   },
+   {
+    "no": 8,
+    "title": "বাক্য ও বাক্যগঠন",
+    "from": 40,
+    "to": 42
+   },
+   {
+    "no": 9,
+    "title": "বাগার্থ",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 10,
+    "title": "বানান",
+    "from": 48,
+    "to": 50
+   },
+   {
+    "no": 11,
+    "title": "বিরামচিহ্ন",
+    "from": 51,
+    "to": 54
+   },
+   {
+    "no": 12,
+    "title": "অভিধান",
+    "from": 55,
+    "to": 59
+   },
+   {
+    "no": 13,
+    "title": "অনুধাবন",
+    "from": 60,
+    "to": 61
+   },
+   {
+    "no": 14,
+    "title": "সারাংশ ও সারমর্ম রচনা",
+    "from": 62,
+    "to": 67
+   },
+   {
+    "no": 15,
+    "title": "ভাবসম্প্রসারণ",
+    "from": 68,
+    "to": 72
+   },
+   {
+    "no": 16,
+    "title": "পত্র রচনা",
+    "from": 73,
+    "to": 77
+   },
+   {
+    "no": 17,
+    "title": "অনুচ্ছেদ রচনা",
+    "from": 78,
+    "to": 80
+   },
+   {
+    "no": 18,
+    "title": "প্রবন্ধ রচনা",
+    "from": 81,
+    "to": 103
+   }
+  ],
+  "was": {
+   "id": "1rQ3XbgX7azu9CWBvyWNtI8uB9PDa-DYX",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1OpxevufrW4OoHMJm3YWEFQtNOZMT7H1X": {
+  "class": 2,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "ঈমান",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "নবি-রাসুল, আসমানি কিতাব ও ফেরেশতা",
+    "from": 11,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "তাহারাত ও অজু",
+    "from": 16,
+    "to": 21
+   }
+  ],
+  "pages": 42,
+  "was": {
+   "id": "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "ঈমান",
+     "kept": 0,
+     "n": 22,
+     "what": [
+      [
+       "allah taalar banda o rasul.",
+       "sallam allah taalar banda o"
+      ],
+      [
+       "ihhi wa sallam allah taalar banda o ra",
+       "hu alaihi wa sallam allah taalar banda"
+      ],
+      [
+       "ortho: allah chhara kono hon | alaihi wa sallam allah r ra",
+       "ortho: allah chhara kono hon | sallallahu alaihi wa sallam aa"
+      ],
+      [
+       "alaihi wa sallam allah r banda o rasul",
+       "lallahu alaihi wa sallam allah r banda"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf": {
+  "class": 3,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "প্রাণী পরিচিতি",
+    "from": 11,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "সুস্বাস্থ্যের জন্য খাদ্য",
+    "from": 23,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 39,
+    "to": 56
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 57,
+    "to": 65
+   },
+   {
+    "no": 6,
+    "title": "বস্তুর উপর বলের প্রভাব",
+    "from": 66,
+    "to": 76
+   },
+   {
+    "no": 7,
+    "title": "পানি",
+    "from": 77,
+    "to": 91
+   },
+   {
+    "no": 8,
+    "title": "মাটি",
+    "from": 92,
+    "to": 106
+   },
+   {
+    "no": 9,
+    "title": "জীবনের জন্য সূর্য",
+    "from": 107,
+    "to": 117
+   },
+   {
+    "no": 10,
+    "title": "প্রযুক্তির সঙ্গে পরিচয়",
+    "from": 118,
+    "to": 128
+   },
+   {
+    "no": 11,
+    "title": "তথ্য ও যোগাযোগ",
+    "from": 129,
+    "to": 140
+   }
+  ],
+  "was": {
+   "id": "1jn-X5lOgECnoypp29eYtYAw_DHZ9qhm6",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1iRtOeVxHFESNm1WLG6x6PDkFkyadUsqh": {
+  "class": 3,
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Plants",
+    "from": 5,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "Introduction to Animals",
+    "from": 15,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "Food for Good Health",
+    "from": 27,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "Matter",
+    "from": 45,
+    "to": 64
+   },
+   {
+    "no": 5,
+    "title": "Energy",
+    "from": 65,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "Effects of Force on Objects",
+    "from": 74,
+    "to": 85
+   },
+   {
+    "no": 7,
+    "title": "Water",
+    "from": 86,
+    "to": 101
+   },
+   {
+    "no": 8,
+    "title": "Soil",
+    "from": 102,
+    "to": 118
+   },
+   {
+    "no": 9,
+    "title": "The Sun for Life",
+    "from": 119,
+    "to": 132
+   },
+   {
+    "no": 10,
+    "title": "Introduction to Technology",
+    "from": 133,
+    "to": 144
+   },
+   {
+    "no": 11,
+    "title": "Information and Communication",
+    "from": 145,
+    "to": 159
+   }
+  ],
+  "was": {
+   "id": "1Z_dMhkriUM96PjEHDbuWoZ6J6wHmzXFk",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1JjfWj773DYucsu_eRFsujNceZZU-XQZe": {
+  "class": 2,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "نَتَعَلَّمُ بِالصُّوَرِ",
+    "from": 13,
+    "to": 16,
+    "file": "../1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX/01.json#0,1",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "of": "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX",
+    "on": 1,
+    "by": 0,
+    "link": 1
+   }
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title": "نَتَعَلَّمُ بِالصُّوَرِ",
+    "from": 13,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "تَكْوِينُ الْكَلِمَةِ",
+    "from": 17,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "التَّعْرِيفُ",
+    "from": 20,
+    "to": 21
+   }
+  ],
+  "pages": 82,
+  "was": {
+   "id": "1zLNF4oNTktMiKB8dXSpIZOPRxFc7g4XX",
+   "d": "2027-01-01",
+   "same": 1,
+   "new": 0,
+   "list": [
+    {
+     "no": 1,
+     "t": "نَتَعَلَّمُ بِالصُّوَرِ",
+     "kept": 1,
+     "n": 10
+    }
+   ]
+  }
+ },
+ "1qOL7XPmYgemje2BP3hJhe_KLMA_BZ02X": {
+  "class": 4,
+  "chapters": [],
+  "pages": 165,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Growth and Reproduction of Living Things",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Health Protection",
+    "from": 18,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "Accidents and First Aid",
+    "from": 32,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "Matter",
+    "from": 43,
+    "to": 58
+   },
+   {
+    "no": 5,
+    "title": "Energy",
+    "from": 59,
+    "to": 72
+   },
+   {
+    "no": 6,
+    "title": "Motion and Force",
+    "from": 73,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "Natural Resources",
+    "from": 78,
+    "to": 96
+   },
+   {
+    "no": 8,
+    "title": "The Universe",
+    "from": 97,
+    "to": 115
+   },
+   {
+    "no": 9,
+    "title": "Weather",
+    "from": 116,
+    "to": 133
+   },
+   {
+    "no": 10,
+    "title": "Information and Technology",
+    "from": 134,
+    "to": 149
+   },
+   {
+    "no": 11,
+    "title": "Information and Communication Technology in Problem Solving",
+    "from": 150,
+    "to": 160
+   }
+  ],
+  "was": {
+   "id": "1ZZW1CKVkRWykvMTDeaVa5BP_PXbbOoHf",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "Growth and Reproduction of Living Things",
+     "kept": 0,
+     "n": 0,
+     "why": "order"
+    }
+   ]
+  }
+ },
+ "1bYZ6EKC19Q1Gv7OX_yQr8kRzpx9xFhcv": {
+  "class": 4,
+  "chapters": [],
+  "pages": 162
+ },
+ "1UBEZZoiGIiJv1RHjN2qLijMglKgqMZXA": {
+  "class": 5,
+  "chapters": []
+ },
+ "1YZLzrxxV9ilCMLhj33ur8DLLkZwdQJ0Y": {
+  "class": 3,
   "chapters": []
  }
 }

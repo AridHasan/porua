@@ -1,0 +1,824 @@
+{
+ "book": "1t8jumurzslsEgNJUKSsCWs6zxYhAFnMB",
+ "no": 1,
+ "title": "Unit-1 Greetings and Farewells",
+ "lang": "en",
+ "from": 11,
+ "to": 14,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-01",
+ "at": "2027-01-01T03:33:28.694Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You see a friend at school. You want to be nice. What do you say first?",
+ "goal": "you can greet people and tell them how you feel",
+ "summary": [
+  {
+   "h": "Say hello to start a talk",
+   "t": "You see a friend. You smile and say a word to get their attention. This is how we start being friendly. We call this a greeting.",
+   "ex": "Sakib sees Sara. He says, 'Hello, Sara!'",
+   "slip": "Some students think a greeting is only for people you know. In fact, you can greet a stranger to be polite.",
+   "key": "Say Hello to start.",
+   "show": {
+    "k": "flow",
+    "title": "Starting a talk",
+    "a": [
+     "See a friend",
+     "Smile",
+     "Say Hello"
+    ],
+    "b": [
+     "You spot someone you know",
+     "You look happy",
+     "The friend looks at you"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Ask how a person is doing",
+   "t": "After hello, you want to know if your friend is happy or well. You ask a short question. This shows you care about them.",
+   "ex": "Sakib asks, 'How are you?'",
+   "slip": "Many students think 'How are you?' is just a greeting like 'Hello'. It is a question that needs an answer.",
+   "key": "Ask 'How are you?'",
+   "show": {
+    "k": "parts",
+    "title": "Asking how you are",
+    "a": [
+     "How",
+     "are",
+     "you"
+    ],
+    "b": [
+     "The question word",
+     "The verb",
+     "The person"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Tell people you are doing well",
+   "t": "When someone asks about you, you tell them you feel good. You also say thank you because they asked. This is a polite way to answer.",
+   "ex": "// In the original text, original step 1 and 2 were combined. The instructions actually say",
+   "slip": "Many students think they can just say 'I am fine' and stop. A good response is to say 'Thank you' too.",
+   "key": "Say 'I am fine. Thanks.'",
+   "show": {
+    "k": "parts",
+    "title": "I am fine. Thanks.",
+    "a": [
+     "I am fine",
+     "Thanks"
+    ],
+    "b": [
+     "How I feel",
+     "Being polite"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Ask the other person back",
+   "t": "It is not enough to just answer. A good friend keeps the talk going. You must ask the other person how they feel too. This keeps the talk moving back and forth.",
+   "ex": "Sara says, 'I am fine. Thanks. And you?'",
+   "slip": "Some students think they can just stop after answering. A good talker is a good listener and asks back.",
+   "key": "Always ask 'And you?'",
+   "show": {
+    "k": "flow",
+    "title": "The back and forth",
+    "a": [
+     "Person A asks",
+     "Person B answers",
+     "Person B asks back"
+    ],
+    "b": [
+     "How are you?",
+     "I am fine, thanks.",
+     "And you?"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Talk with a friend to say hello",
+   "t": "Find a friend. Look at them and smile. Now say the words to start a talk. This is how we greet each other.",
+   "ex": "Sami and Maya are at school. Sami says, \"Hello, Maya!\"",
+   "key": "Smile and say hello to start a talk.",
+   "show": {
+    "k": "flow",
+    "title": "Greeting a friend",
+    "a": [
+     "Look",
+     "Smile",
+     "Speak"
+    ],
+    "b": [
+     "See your friend",
+     "Show you are happy",
+     "Say Hello"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Tell people you are doing well (more)",
+   "t": "When someone asks how you are, you can say you are happy and healthy. You can use short words or a long sentence. Both are right.",
+   "ex": "A teacher asks, \"How are you?\" You say, \"Fine, thanks.\"",
+   "key": "Say 'Fine, thanks' or 'I am fine' to answer.",
+   "p": 11
+  },
+  {
+   "h": "Tell people you are doing well (more) 2",
+   "t": "Someone asks how you are. You feel good and happy. You say these words to let them know. This is called a response.",
+   "ex": "Sara says 'Fine, thanks' when her teacher asks her how she is.",
+   "key": "Say 'Fine, thanks' or 'I am fine' to answer.",
+   "show": {
+    "k": "compare",
+    "title": "Short | Full",
+    "a": [
+     "Response 1",
+     "Response 2"
+    ],
+    "b": [
+     "Fine, thanks.",
+     "I am fine."
+    ],
+    "c": [
+     "Short way",
+     "Full way"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Use different greetings for different times of day",
+   "t": "The sun moves in the sky. The sun comes up in the morning. When the sun comes up, we use a special hello. It tells the person we are starting a new day together.",
+   "ex": "A student says, 'Good morning, teacher.'",
+   "slip": "Many students think 'Good morning' 'Good afternoon' and 'Good evening' most often use the same word. In fact, they change based on the time.",
+   "key": "Use 'Good morning' in the morning.",
+   "show": {
+    "k": "time",
+    "title": "The sun moves",
+    "a": [
+     "Morning",
+     "Afternoon",
+     "Evening"
+    ],
+    "b": [
+     "Good morning",
+     "Good afternoon",
+     "Good evening"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Listen and say greetings",
+   "t": "Listen to your teacher. Hear the words they say. Now you say the same words back. This helps you learn to speak English.",
+   "ex": "The teacher says \"Hello\", and you say \"Hello\" back.",
+   "key": "Listen first, then say it.",
+   "p": 12
+  },
+  {
+   "h": "Say hello to a person by name",
+   "t": "When you see a woman or a man, say hello. Add their name at the end. This makes the person feel special.",
+   "ex": "You see your friend Anika. You say, \"Hello, Anika.\"",
+   "key": "Say hello and then the person's name.",
+   "show": {
+    "k": "parts",
+    "title": "Hello, Rita",
+    "a": [
+     "Hello",
+     "Rita"
+    ],
+    "b": [
+     "Greeting",
+     "Name"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Ask the other person how they are",
+   "t": "You have answered the question. Now it is the other person's turn. Ask them back using a short phrase. Then listen to their answer.",
+   "ex": "You say, \"I am fine. And you?\"",
+   "key": "Say 'And you?' to ask back.",
+   "show": {
+    "k": "flow",
+    "title": "Asking back",
+    "a": [
+     "Answer",
+     "Ask back",
+     "Listen"
+    ],
+    "b": [
+     "Say 'I am fine'",
+     "Say 'And you?'",
+     "Hear the answer"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Say thank you to be kind",
+   "t": "When someone is kind to you, say thank you. It shows you are a polite person. This is how we end a greeting.",
+   "ex": "A friend gives you a pencil. You say, \"Thank you.\"",
+   "key": "Say 'Thank you' to be polite.",
+   "p": 12
+  },
+  {
+   "h": "Find the missing words in a talk",
+   "t": "Read a talk between two people. Some words are gone. Use what you have learned to put the missing words back in.",
+   "ex": "If you see \"___ you\", the missing word is \"Thank\".",
+   "key": "Use what you know to fill in the blanks.",
+   "p": 12
+  },
+  {
+   "h": "Say the missing words in a talk",
+   "t": "Two people are talking. One person says a part. You pretend to be the other person. Say the missing words out loud.",
+   "ex": "Shihab says, \"Hello, Shihab.\" You say, \"Hello, Rita.\"",
+   "key": "Say the words that fit the talk.",
+   "p": 12
+  },
+  {
+   "h": "Answer how you are doing",
+   "t": "When a friend like Shihab asks you how you are, answer him. Tell him you are doing well. This is the right way to answer.",
+   "ex": "Shihab asks, \"How are you?\" You say, \"I am fine.\"",
+   "key": "Say 'I am fine' to answer the question.",
+   "show": {
+    "k": "parts",
+    "title": "I am fine",
+    "a": [
+     "I",
+     "am",
+     "fine"
+    ],
+    "b": [
+     "Who is speaking",
+     "Linking word",
+     "How I feel"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Ask the other person back (more)",
+   "t": "You told the other person you are fine. Now you want to know if they are happy too. You ask them the same thing. This is a polite way to talk.",
+   "ex": "Amina says 'I am fine' then asks 'And you?' to her friend.",
+   "key": "Ask 'And you?' to be polite.",
+   "show": {
+    "k": "flow",
+    "title": "Asking Back",
+    "a": [
+     "Answer",
+     "Ask back",
+     "Other person answers"
+    ],
+    "b": [
+     "I am fine.",
+     "And you?",
+     "I am fine too."
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Say thank you to be kind (more)",
+   "t": "Someone says something nice to you. You feel happy. You say these words to show you are glad. This is called saying thank you.",
+   "ex": "Rita says 'Thank you' when Shihab helps her with a book.",
+   "key": "Say 'Thank you' to show you are glad.",
+   "show": {
+    "k": "parts",
+    "title": "Thank you",
+    "a": [
+     "Thank",
+     "you"
+    ],
+    "b": [
+     "The act of giving thanks",
+     "The person you are talking to"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Find the right words for a talk",
+   "t": "Two people are talking. Some words are gone. You look at the talk and think of the words that fit. You put the words back to make the talk right.",
+   "ex": "Shihab sees 'I am ___' and writes 'fine' in the gap.",
+   "slip": "Some think any word fits. Only words that make sense in the talk fit.",
+   "key": "Read the talk to find the missing word.",
+   "show": {
+    "k": "sum",
+    "title": "Filling the Gap",
+    "a": [
+     "Hello, how are ___?",
+     "I am fine, thank ___.",
+     "Hello, how are you?"
+    ],
+    "b": [
+     "Missing word: you",
+     "Missing word: you",
+     "The full sentence"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "We use nice words to show we are kind",
+   "t": "When someone gives you a sweet, you say a special word. This word makes people feel happy. We call this saying thank you. It is a way to be kind.",
+   "ex": "If your mother gives you a pencil, say 'Thank you.'",
+   "slip": "Some kids think you only say it to adults. You can say it to anyone who are kind to you.",
+   "key": "Say thank you to be kind.",
+   "show": {
+    "k": "parts",
+    "title": "The kind word",
+    "a": [
+     "Thank",
+     "you"
+    ],
+    "b": [
+     "The first part",
+     "The second part"
+    ]
+   },
+   "p": 12
+  }
+ ],
+ "words": [
+  {
+   "w": "Greeting",
+   "m": "Words to start a talk"
+  },
+  {
+   "w": "Hello",
+   "m": "A friendly word to start"
+  },
+  {
+   "w": "Fine",
+   "m": "Feeling good or well"
+  },
+  {
+   "w": "Thanks",
+   "m": "A short way to say thank you"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the first word you say to a friend?",
+   "a": "Hello"
+  },
+  {
+   "q": "What do you ask after saying Hello?",
+   "a": "How are you?"
+  },
+  {
+   "q": "How do you answer 'How are you?'",
+   "a": "I am fine, thanks."
+  },
+  {
+   "q": "What do you say to ask the other person how they are?",
+   "a": "And you?"
+  },
+  {
+   "q": "What do you say to a teacher in the morning?",
+   "a": "Good morning, teacher."
+  },
+  {
+   "q": "What does 'I am fine' mean?",
+   "a": "It means I feel good."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You see a new student in class. You want to be polite and start a talk. What should you do?",
+   "o": [
+    "Say 'I am fine'",
+    "Say 'Hello'",
+    "Say 'And you?'",
+    "Say 'Thank you'"
+   ],
+   "a": 1,
+   "why": "Step 0 says you say Hello to start a talk and can greet strangers to be polite. 'I am fine' is an answer, not a start.",
+   "p": 11,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Your friend asks, 'How are you?' You answer, 'I am fine.' What is missing to make your response polite?",
+   "o": [
+    "A smile",
+    "The word 'Hello'",
+    "The word 'Thanks'",
+    "The word 'And you?'"
+   ],
+   "a": 2,
+   "why": "Step 2 says a good response is to say 'Thank you' too. 'And you?' is for keeping the talk going, but 'Thanks' is for the answer itself.",
+   "p": 11,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Sami says, 'Hello, Maya!' Maya says, 'Hello, Sami!' Now Maya wants to know if Sami is well. What should she say?",
+   "o": [
+    " 'I am fine.' ",
+    " 'Thank you.' ",
+    " 'And you?' ",
+    " 'How are you?' "
+   ],
+   "a": 3,
+   "why": "Step 1 says after hello, you ask 'How are you?' to know if your friend is well. 'And you?' comes after you have already answered.",
+   "p": 11,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "You just told your teacher, 'I am fine, thanks.' You want to keep the talk moving. What is the next step?",
+   "o": [
+    "Say 'Hello' again",
+    "Ask 'And you?'",
+    "Say 'Thank you'",
+    "Say 'Good morning'"
+   ],
+   "a": 1,
+   "why": "Step 3 explains that to keep the talk moving back and forth, you must ask the other person how they feel using 'And you?'.",
+   "p": 11,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "If you answer 'Fine, thanks' instead of 'I am fine. Thanks.', is your answer wrong?",
+   "o": [
+    "Yes, it is too short",
+    "No, both are right",
+    "Yes, it needs 'Hello'",
+    "No, but it is rude"
+   ],
+   "a": 1,
+   "why": "Step 5 and 6 state that you can use short words ('Fine, thanks') or a long sentence ('I am fine'), and both are right.",
+   "p": 11,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "The sun has just come up in the sky. You see your teacher. Which greeting is best for this time?",
+   "o": [
+    " 'Good evening' ",
+    " 'Good afternoon' ",
+    " 'Good morning' ",
+    " 'Hello, teacher' "
+   ],
+   "a": 2,
+   "why": "Step 7 says when the sun comes up in the morning, we use 'Good morning'.",
+   "p": 12,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "You see your friend Anika. You want her to feel special. How should you greet her?",
+   "o": [
+    " Just say 'Hello' ",
+    " Say 'Hello, Anika' ",
+    " Say 'How are you?' ",
+    " Say 'Good morning' "
+   ],
+   "a": 1,
+   "why": "Step 9 says adding the person's name at the end makes them feel special.",
+   "p": 12,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "A friend gives you a pencil. You want to show you are a polite person. What do you say?",
+   "o": [
+    " 'I am fine' ",
+    " 'And you?' ",
+    " 'Hello' ",
+    " 'Thank you' "
+   ],
+   "a": 3,
+   "why": "Step 11 and 18 say to say 'Thank you' when someone is kind to you or gives you something.",
+   "p": 12,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "In a talk, you see: 'Hello, how are ___?'. Which word fits the gap to make the sentence right?",
+   "o": [
+    " 'I' ",
+    " 'you' ",
+    " 'fine' ",
+    " 'thanks' "
+   ],
+   "a": 1,
+   "why": "Step 17 gives this exact example where 'you' is the missing word that makes sense in the talk.",
+   "p": 12,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "You are pretending to be the second person. Shihab says, 'Hello, Shihab.' What is the most likely answer?",
+   "o": [
+    " 'I am fine' ",
+    " 'Thank you' ",
+    " 'Hello, Rita' ",
+    " 'And you?' "
+   ],
+   "a": 2,
+   "why": "Step 13 shows an example where if Shihab greets, you answer back with 'Hello' and the other person's name (Rita).",
+   "p": 12,
+   "lv": 3,
+   "s": 13
+  },
+  {
+   "q": "Your mother gives you a sweet. You think you only say 'Thank you' to adults. Is this correct?",
+   "o": [
+    " Yes, only for adults ",
+    " No, say it to anyone kind ",
+    " Yes, only for teachers ",
+    " No, only for friends "
+   ],
+   "a": 1,
+   "why": "Step 18 explicitly states that some kids think you only say it to adults, but you can say it to anyone who is kind to you.",
+   "p": 12,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "Which of these is a 'Full way' to respond to 'How are you?'",
+   "o": [
+    " 'Fine, thanks.' ",
+    " 'And you?' ",
+    " 'I am fine.' ",
+    " 'Hello!' "
+   ],
+   "a": 2,
+   "why": "Step 6 defines 'I am fine' as the Full way and 'Fine, thanks' as the Short way.",
+   "p": 11,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What is the correct order of a polite talk between two friends?",
+   "o": [
+    " Answer -> Greet -> Ask back ",
+    " Greet -> Answer -> Ask back ",
+    " Greet -> Ask back -> Answer ",
+    " Answer -> Ask back -> Greet "
+   ],
+   "a": 1,
+   "why": "Based on steps 0, 1, 2, and 3: First you greet (Hello), then you answer the 'How are you' question, then you ask 'And you?' back.",
+   "p": 11,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "If you see 'I am ___' in a gap, and the person was asked how they are, what word fits?",
+   "o": [
+    " 'you' ",
+    " 'hello' ",
+    " 'fine' ",
+    " 'thanks' "
+   ],
+   "a": 2,
+   "why": "Step 17 says if Shihab sees 'I am ___', he writes 'fine' in the gap because it describes how he feels.",
+   "p": 12,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "You want to start a talk. You spot a friend and smile. What is the very next thing you should do?",
+   "o": [
+    " Ask 'How are you?' ",
+    " Say 'Hello' ",
+    " Say 'Thank you' ",
+    " Say 'I am fine' "
+   ],
+   "a": 1,
+   "why": "Step 0 lists the order: See a friend -> Smile -> Say Hello.",
+   "p": 11,
+   "lv": 1,
+   "s": 0
+  }
+ ],
+ "fill": [
+  {
+   "t": "To start a talk, I say ___.",
+   "o": [
+    "Hello",
+    "Goodbye",
+    "Fine"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "I ask my friend, 'How ___ you?'",
+   "o": [
+    "are",
+    "is",
+    "am"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "I answer, 'I am ___. Thanks.'",
+   "o": [
+    "fine",
+    "hello",
+    "morning"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "After I answer, I ask, '___ you?'",
+   "o": [
+    "And",
+    "How",
+    "I"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "In the morning, I say 'Good ___, teacher.'",
+   "o": [
+    "morning",
+    "night",
+    "afternoon"
+   ],
+   "a": 0,
+   "s": 7
+  }
+ ],
+ "match": [
+  [
+   "Morning",
+   "Good morning"
+  ],
+  [
+   "Afternoon",
+   "Good afternoon"
+  ],
+  [
+   "Evening",
+   "Good evening"
+  ],
+  [
+   "Starting a talk",
+   "Hello"
+  ],
+  [
+   "Being polite",
+   "Thank you"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Greetings",
+   "Responses"
+  ],
+  "items": [
+   [
+    "Hello",
+    0
+   ],
+   [
+    "Good morning",
+    0
+   ],
+   [
+    "Good afternoon",
+    0
+   ],
+   [
+    "I am fine",
+    1
+   ],
+   [
+    "Fine, thanks",
+    1
+   ],
+   [
+    "Thank you",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to start a talk",
+  "items": [
+   "See a friend",
+   "Smile",
+   "Say Hello"
+  ]
+ },
+ "written": [
+  {
+   "stem": "A friend asks you, 'How are you?'",
+   "parts": [
+    {
+     "q": "What is a polite full answer?",
+     "m": 1,
+     "a": "I am fine. Thanks."
+    },
+    {
+     "q": "What do you ask to keep the talk moving?",
+     "m": 1,
+     "a": "And you?"
+    }
+   ]
+  },
+  {
+   "stem": "You see your teacher in the morning.",
+   "parts": [
+    {
+     "q": "What is the special hello for this time?",
+     "m": 1,
+     "a": "Good morning, teacher."
+    }
+   ]
+  },
+  {
+   "stem": "Someone is kind to you.",
+   "parts": [
+    {
+     "q": "What do you say to show you are glad?",
+     "m": 1,
+     "a": "Thank you."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Who is the first person you say 'Hello' to when you wake up?",
+  "How do you feel today? Can you say it in English?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You see your friend Sakib. You smile and say something to start the talk.",
+   "options": [
+    {
+     "t": "Say 'Hello, Sakib!'",
+     "ok": true,
+     "say": "Great! Sakib smiles back and says 'Hello!'"
+    },
+    {
+     "t": "Say nothing and walk away.",
+     "ok": false,
+     "say": "That is not a good greeting. Sakib might feel sad. Try again!"
+    },
+    {
+     "t": "Say 'How are you?' without saying hello first.",
+     "ok": false,
+     "say": "That is a bit too fast. Say hello first to get their attention. Try again!"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 11,
+   "x": 0.218,
+   "y": 0.644,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 11,
+   "x": 0.741,
+   "y": 0.639,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 12,
+   "x": 0.3,
+   "y": 0.58,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.85,
+   "k": "q",
+   "i": 7
+  }
+ ]
+}

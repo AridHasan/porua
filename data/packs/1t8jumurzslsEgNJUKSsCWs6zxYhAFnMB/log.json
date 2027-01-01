@@ -1,0 +1,134 @@
+{
+ "1": {
+  "at": "2027-01-01T03:33:28.694Z",
+  "title": "Unit-1 Greetings and Farewells",
+  "from": 11,
+  "to": 14,
+  "pages": 4,
+  "read": 2,
+  "again": [
+   12,
+   13,
+   14
+  ],
+  "blank": [],
+  "unread": [
+   13,
+   14
+  ],
+  "parts": [
+   {
+    "from": 11,
+    "to": 12,
+    "steps": 19,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 19,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 16,
+  "added": 9,
+  "found": [
+   {
+    "p": 11,
+    "t": "Students practice greeting and responding to greetings in pairs."
+   },
+   {
+    "p": 11,
+    "t": "Sara responds with 'Fine, thanks.' and 'I am fine."
+   },
+   {
+    "p": 12,
+    "t": "(2) and is part of Unit 1) Section A teaches students to look, listen, and say greetings and responses."
+   },
+   {
+    "p": 12,
+    "t": "A woman greets Rita by saying, 'Hello, Rita."
+   },
+   {
+    "p": 12,
+    "t": "And you?' The woman then says, 'I am fine too."
+   },
+   {
+    "p": 12,
+    "t": "Thank you.' Section B provides an exercise to fill in missing words in a dialogue."
+   },
+   {
+    "p": 12,
+    "t": "___ you.' Section C involves saying missing words in a dialogue between Shihab and Rita."
+   },
+   {
+    "p": 12,
+    "t": "Shihab says, 'Hello, Shihab."
+   },
+   {
+    "p": 12,
+    "t": "And ___?' Shihab says, 'I am fine."
+   }
+  ],
+  "left": [
+   {
+    "p": 12,
+    "t": "(2) and is part of Unit 1) Section A teaches students to look, listen, and say greetings and responses."
+   },
+   {
+    "p": 12,
+    "t": "Thank you.' Section B provides an exercise to fill in missing words in a dialogue."
+   },
+   {
+    "p": 12,
+    "t": "___ you.' Section C involves saying missing words in a dialogue between Shihab and Rita."
+   },
+   {
+    "p": 12,
+    "t": "And ___?' Shihab says, 'I am fine."
+   }
+  ],
+  "readIn": 71,
+  "writtenIn": 2730,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    2,
+    12,
+    59
+   ],
+   "write": [
+    6,
+    1959,
+    59
+   ],
+   "3d": [
+    1,
+    27,
+    7
+   ],
+   "check": [
+    5,
+    1,
+    0
+   ],
+   "add": [
+    5,
+    522,
+    15
+   ],
+   "quiz": [
+    1,
+    133,
+    5
+   ]
+  },
+  "score": 91,
+  "before": 86,
+  "better": "gemma-4-26b-a4b-it",
+  "pics": 14,
+  "ex": 19,
+  "v": 2
+ }
+}
