@@ -47,6 +47,23 @@
      "p": "public"
     }
    ]
+  },
+  "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z:1": {
+   "s": "1b7961354c:Sulafat2:1440p",
+   "d": "2027-01-02",
+   "at": "2027-01-01T20:57:58.238Z",
+   "v": [
+    {
+     "id": "pBUP0MUBYMc",
+     "sec": 297,
+     "p": "public"
+    },
+    {
+     "id": "HV26qSobDLU",
+     "sec": 225,
+     "p": "public"
+    }
+   ]
   }
  },
  "lists": {
@@ -59,13 +76,14 @@
   "1juxm-8ZgKlW4m2twGcN_WxCOIxgutFsI": "PLG1V4-dSbl4o",
   "1Gle2UMu8UaJAujE0LbJDKc08cUUfVmLw": "PLXify9X4UtME",
   "1WWmFnJMvPYOqCp9vt2k2eFooID6CIcYq": "PLAWCk3TQ1Rgo",
-  "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J": "PLb40TrjL8Yeg"
+  "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J": "PLb40TrjL8Yeg",
+  "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z": "PLZHFjgtF-8rc"
  },
  "day": {
   "d": "2027-01-02",
-  "n": 5
+  "n": 7
  },
- "waiting": 2,
+ "waiting": 1,
  "skipped": {
   "en": 0,
   "weak": 0,
@@ -74,7 +92,7 @@
   "soon": 6
  },
  "state": "ok",
- "at": "2027-01-01T20:57:48.212Z",
+ "at": "2027-01-01T20:58:00.452Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -98,16 +116,6 @@
    "_d72z5QMJIQ"
   ]
  },
- "ready": {
-  "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z:1": {
-   "at": "2027-01-01T20:57:22.828Z",
-   "sec": [
-    297,
-    225
-   ],
-   "took": 66,
-   "cores": 4
-  }
- },
- "tried": "2027-01-01T20:55:37.857Z"
+ "ready": {},
+ "tried": "2027-01-01T20:57:49.481Z"
 }
