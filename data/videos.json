@@ -21,7 +21,7 @@
   "soon": 4
  },
  "state": "ok",
- "at": "2027-01-01T20:46:52.590Z",
+ "at": "2027-01-01T20:48:55.453Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -45,6 +45,15 @@
    "_d72z5QMJIQ"
   ]
  },
- "ready": {},
+ "ready": {
+  "1juxm-8ZgKlW4m2twGcN_WxCOIxgutFsI:1": {
+   "at": "2027-01-01T20:47:23.755Z",
+   "sec": [
+    285
+   ],
+   "took": 46,
+   "cores": 4
+  }
+ },
  "tried": "2027-01-01T20:46:52.590Z"
 }
