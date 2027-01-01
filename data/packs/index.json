@@ -11230,6 +11230,19 @@
     "on": 1,
     "by": 0,
     "link": 1
+   },
+   {
+    "no": 2,
+    "title": "স্কুলে কেমন লাগছে",
+    "from": 12,
+    "to": 14,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "miss": 1,
+    "again": 0
    }
   ],
   "toc": [
@@ -11428,6 +11441,13 @@
      ]
     }
    ]
+  },
+  "tries": {
+   "2": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z": {
@@ -11731,7 +11751,13 @@
    "same": 0,
    "new": 1
   },
-  "same": 0
+  "same": 0,
+  "skip": [
+   1
+  ],
+  "tries": {
+   "1": 2
+  }
  },
  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh": {
   "class": 1,
@@ -11932,6 +11958,9 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "tries": {
+   "1": 1
   }
  },
  "1FD6BRuXHsmOatZdo-GIKZ2U76WMJk5ns": {
@@ -11970,6 +11999,20 @@
     "on": 1,
     "by": 0,
     "link": 1
+   },
+   {
+    "no": 2,
+    "title": "স্কুলে কেমন লাগছে",
+    "from": 12,
+    "to": 14,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "miss": 1,
+    "again": 0,
+    "of": "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J"
    }
   ],
   "toc": [
@@ -12178,7 +12221,11 @@
    ]
   },
   "same": "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK": {
   "class": 3,
@@ -12817,17 +12864,900 @@
  },
  "180Qb4w0afqIXC3BNnf0hNOYI3a5ld98M": {
   "class": 5,
-  "chapters": []
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14,
+    "file": "../1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG/01.json#0,1",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "of": "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG",
+    "on": 1,
+    "by": 0,
+    "link": 1
+   }
+  ],
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "তিতুমীর",
+    "from": 15,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "দূরের পাল্লা",
+    "from": 28,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "পত্র লিখি",
+    "from": 33,
+    "to": 36
+   },
+   {
+    "no": 5,
+    "title": "ঠিক আছে",
+    "from": 37,
+    "to": 40
+   },
+   {
+    "no": 6,
+    "title": "সুখু আর দুখু",
+    "from": 41,
+    "to": 46
+   },
+   {
+    "no": 7,
+    "title": "সাইক্লোন",
+    "from": 47,
+    "to": 50
+   },
+   {
+    "no": 8,
+    "title": "রয়েল বেঙ্গল টাইগার",
+    "from": 51,
+    "to": 55
+   },
+   {
+    "no": 9,
+    "title": "টুকটুক ও চিকু",
+    "from": 56,
+    "to": 61
+   },
+   {
+    "no": 10,
+    "title": "রাখাল ছেলে",
+    "from": 62,
+    "to": 65
+   },
+   {
+    "no": 11,
+    "title": "কুটির শিল্প",
+    "from": 66,
+    "to": 71
+   },
+   {
+    "no": 12,
+    "title": "শিষ্যের সাধনা",
+    "from": 72,
+    "to": 77
+   },
+   {
+    "no": 13,
+    "title": "পাখির মতো",
+    "from": 78,
+    "to": 82
+   },
+   {
+    "no": 14,
+    "title": "কোপোকাত",
+    "from": 83,
+    "to": 92
+   },
+   {
+    "no": 15,
+    "title": "সংকল্প",
+    "from": 93,
+    "to": 98
+   },
+   {
+    "no": 16,
+    "title": "স্মরণীয় যাঁরা বরণীয় যাঁরা",
+    "from": 99,
+    "to": 106
+   },
+   {
+    "no": 17,
+    "title": "মাটির নিচে পুরানো নগর",
+    "from": 107,
+    "to": 110
+   },
+   {
+    "no": 18,
+    "title": "ইচ্ছামতী",
+    "from": 111,
+    "to": 115
+   },
+   {
+    "no": 19,
+    "title": "ভাষার খেলা",
+    "from": 116,
+    "to": 120
+   },
+   {
+    "no": 20,
+    "title": "শিক্ষাগুরুর মর্যাদা",
+    "from": 121,
+    "to": 127
+   },
+   {
+    "no": 21,
+    "title": "বিদায় হজের ভাষণ",
+    "from": 128,
+    "to": 132
+   },
+   {
+    "no": 22,
+    "title": "আমরা তোমাদের ভুলব না",
+    "from": 133,
+    "to": 138
+   },
+   {
+    "no": 23,
+    "title": "পোস্টার লিখি, প্ল্যাকার্ড লিখি",
+    "from": 139,
+    "to": 142
+   }
+  ],
+  "pages": 142,
+  "was": {
+   "id": "1xr4GvdhmHYG8a9JI7DJlkNA9_ZmcI6dG",
+   "d": "2027-01-01",
+   "same": 1,
+   "new": 0,
+   "list": [
+    {
+     "no": 1,
+     "t": "বৈচিত্র্যময় বাংলাদেশ",
+     "kept": 1,
+     "n": 14,
+     "what": [
+      [
+       "বাংলাদেশের মানুষের পোশাক-পরিচ্ছদেও বৈচিত্র্য আছে। পাজামা-পাঞ্জাবি, শার্ট-প্যান্ট,\nশার্ট-ব্",
+       "বাংলাদেশের মানুষের পোশাক-পরিচ্ছদেও বৈচিত্র্য আছে। পাজামা-পাঞ্জাবি, শার্ট-প্যান্ট,\nশাড়ি-ব্"
+      ],
+      [
+       "উদ্বাপন\nক্ষুদ্র জাতিগোষ্ঠী\nজীবিকা নির্বাহ\nপন\nগতিগোষ্ঠী\n",
+       "উদ্বাপন\nক্ষুদ্র নৃ-গোষ্ঠী\nজীবিকা নির্বাহ\nপন\n-গোষ্ঠী"
+      ],
+      [
+       "পন\nগতিগোষ্ঠী\n",
+       "পন\n-গোষ্ঠী"
+      ],
+      [
+       "বৈচিত্র্য\nস্বাচ্ছন্দ্য\nহাঁড়ি-কুড়ি\nহাঁপর\n",
+       "বৈচিত্র্য\nহাঁড়ি-কুড়ি\nহাঁপর"
+      ]
+     ]
+    }
+   ]
+  }
  },
  "1m_C7bxzk7cov7Q5QeWYtVMOmBYcEA-mI": {
   "class": 2,
-  "chapters": []
+  "chapters": [],
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Unit-1 Greetings, Introductions and Farewells",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "Unit-2 The Alphabet, Words and Numbers",
+    "from": 11,
+    "to": 35
+   },
+   {
+    "no": 3,
+    "title": "Unit-3 Commands, Instructions and Requests",
+    "from": 36,
+    "to": 40
+   },
+   {
+    "no": 4,
+    "title": "Unit-4 Asking and Answering Questions",
+    "from": 41,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Unit-5 Days of The Week",
+    "from": 47,
+    "to": 59
+   },
+   {
+    "no": 6,
+    "title": "Unit-6 Let's Play with Sounds",
+    "from": 60,
+    "to": 67
+   },
+   {
+    "no": 7,
+    "title": "Unit-7 Colours, Shapes and Signs",
+    "from": 68,
+    "to": 79
+   },
+   {
+    "no": 8,
+    "title": "Unit-8 My Family, Friends and I",
+    "from": 80,
+    "to": 88
+   },
+   {
+    "no": 9,
+    "title": "Unit-9 Animals and Birds",
+    "from": 89,
+    "to": 97
+   },
+   {
+    "no": 10,
+    "title": "Unit-10 Story Time",
+    "from": 98,
+    "to": 106
+   }
+  ],
+  "same": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd",
+  "by": 0
  },
  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introducing One Another",
+    "from": 1,
+    "to": 3
+   },
+   {
+    "no": 2,
+    "title": "Have a Great Day",
+    "from": 4,
+    "to": 5
+   },
+   {
+    "no": 3,
+    "title": "My School Assembly",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "no": 4,
+    "title": "Enjoying Annual Sports",
+    "from": 9,
+    "to": 11
+   },
+   {
+    "no": 5,
+    "title": "The Little Doctor",
+    "from": 12,
+    "to": 17
+   },
+   {
+    "no": 6,
+    "title": "Sounds and Numbers",
+    "from": 18,
+    "to": 21
+   },
+   {
+    "no": 7,
+    "title": "Telling the Time",
+    "from": 22,
+    "to": 26
+   },
+   {
+    "no": 8,
+    "title": "My Family",
+    "from": 27,
+    "to": 33
+   },
+   {
+    "no": 9,
+    "title": "Gardening",
+    "from": 34,
+    "to": 40
+   },
+   {
+    "no": 10,
+    "title": "A Letter to a Friend",
+    "from": 41,
+    "to": 45
+   },
+   {
+    "no": 11,
+    "title": "A Holiday Trip",
+    "from": 46,
+    "to": 50
+   },
+   {
+    "no": 12,
+    "title": "Making Friends",
+    "from": 51,
+    "to": 56
+   },
+   {
+    "no": 13,
+    "title": "Planning to Visit a Book Fair",
+    "from": 57,
+    "to": 63
+   },
+   {
+    "no": 14,
+    "title": "Poem: Tears of the Earth",
+    "from": 64,
+    "to": 66
+   },
+   {
+    "no": 15,
+    "title": "Environment Pollution",
+    "from": 67,
+    "to": 70
+   },
+   {
+    "no": 16,
+    "title": "Talking with a Nepalese Boy",
+    "from": 71,
+    "to": 76
+   },
+   {
+    "no": 17,
+    "title": "The Land of Mountains",
+    "from": 77,
+    "to": 81
+   },
+   {
+    "no": 18,
+    "title": "Caring for Others",
+    "from": 82,
+    "to": 98
+   }
+  ],
+  "was": {
+   "id": "1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp": {
+  "class": 2,
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা",
+    "from": 1,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "স্থানীয় মান",
+    "from": 17,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "সংখ্যা প্যাটার্ন",
+    "from": 25,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "যোগ ও বিয়োগ",
+    "from": 40,
+    "to": 72
+   },
+   {
+    "no": 5,
+    "title": "গুণ",
+    "from": 73,
+    "to": 101
+   },
+   {
+    "no": 6,
+    "title": "জ্যামিতিক প্যাটার্ন",
+    "from": 102,
+    "to": 103
+   },
+   {
+    "no": 7,
+    "title": "জ্যামিতিক আকৃতি",
+    "from": 104,
+    "to": 106
+   },
+   {
+    "no": 8,
+    "title": "পরিমাণ",
+    "from": 107,
+    "to": 120
+   },
+   {
+    "no": 9,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 121,
+    "to": 124
+   },
+   {
+    "no": 10,
+    "title": "উপান্ত সংগ্রহ ও বিন্যাস",
+    "from": 125,
+    "to": 138
+   }
+  ]
+ },
+ "1pT-pSBkq20qhnZdrDiCo7Gadg2PbtPeX": {
+  "class": 4,
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introducing One Another",
+    "from": 5,
+    "to": 7
+   },
+   {
+    "no": 2,
+    "title": "Have a Great Day",
+    "from": 8,
+    "to": 9
+   }
+  ],
+  "was": {
+   "id": "1jAYbdXXv3Ssj83C3aRvfMDjs16WfERKv",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1lVQob3A4DL2o8W1exrgz3cdu9d2nuJAW": {
+  "class": 5,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 1,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "গাণিতিক বাক্য",
+    "from": 17,
+    "to": 30
+   },
+   {
+    "no": 3,
+    "title": "গুণিতক ও গুণনীয়ক",
+    "from": 31,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "সাধারণ ভগ্নাংশ",
+    "from": 49,
+    "to": 62
+   },
+   {
+    "no": 5,
+    "title": "দশমিক ভগ্নাংশ",
+    "from": 63,
+    "to": 90
+   },
+   {
+    "no": 6,
+    "title": "শতকরা",
+    "from": 91,
+    "to": 104
+   },
+   {
+    "no": 7,
+    "title": "গড়",
+    "from": 105,
+    "to": 114
+   },
+   {
+    "no": 8,
+    "title": "পরিমাপ",
+    "from": 115,
+    "to": 148
+   },
+   {
+    "no": 9,
+    "title": "জ্যামিতি",
+    "from": 149,
+    "to": 170
+   },
+   {
+    "no": 10,
+    "title": "উপাত্ত বিন্যাসকরণ",
+    "from": 171,
+    "to": 190
+   }
+  ],
+  "was": {
+   "id": "1K_cBXyel3gy2MRZy6Bp8VH5NhH5ExHT1",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY": {
+  "class": 2,
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Numbers",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "Place Value",
+    "from": 22,
+    "to": 29
+   },
+   {
+    "no": 3,
+    "title": "Number Patterns",
+    "from": 30,
+    "to": 44
+   },
+   {
+    "no": 4,
+    "title": "Addition and Subtraction",
+    "from": 45,
+    "to": 77
+   },
+   {
+    "no": 5,
+    "title": "Multiplication",
+    "from": 78,
+    "to": 106
+   },
+   {
+    "no": 6,
+    "title": "Geometric Patterns",
+    "from": 107,
+    "to": 108
+   },
+   {
+    "no": 7,
+    "title": "Geometric Shapes",
+    "from": 109,
+    "to": 111
+   },
+   {
+    "no": 8,
+    "title": "Measurement",
+    "from": 112,
+    "to": 125
+   },
+   {
+    "no": 9,
+    "title": "Bangladeshi Currency",
+    "from": 126,
+    "to": 129
+   },
+   {
+    "no": 10,
+    "title": "Data Collection and Arrangement",
+    "from": 130,
+    "to": 138
+   }
+  ],
+  "same": 0
+ },
+ "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD": {
+  "class": 6,
+  "chapters": [],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সাত ভাই চম্পা",
+    "from": 5,
+    "to": 10
+   }
+  ],
+  "was": {
+   "id": "1tflfTwzd2s8maa45Vw7xjpShlQxQ3S0O",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3": {
+  "class": 6,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "Going to a New Madrasah",
+    "from": 7,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "Congratulations! Well Done!",
+    "from": 10,
+    "to": 12
+   },
+   {
+    "no": 3,
+    "title": "At a Railway Station",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 4,
+    "title": "Where are You From?",
+    "from": 15,
+    "to": 17
+   }
+  ],
+  "pages": 114,
+  "was": {
+   "id": "1fW4DrixN5T6D6tyaPH_ukwGtd0nUSsWW",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "Going to a New Madrasah",
+     "kept": 0,
+     "n": 10,
+     "what": [
+      [
+       "daughter! I'm so > u!",
+       "daughter! I'm so proud of you! \n ha Rv the wav"
+      ],
+      [
+       "Baba \n Lily \n i) nave to go now. I'll call you again. \n Baba \n Bye, daughter. Take care. \n",
+       "Baba \n Lily \n you again. \n Baba \n Bye, daughter. Take care. \n Lily \n You too, Baba. Bye! \n"
+      ],
+      [
+       "ue first day.",
+       "the first day."
+      ],
+      [
+       "sah in Dhaka and her parents live in a small tc > her father over telephone.",
+       "sah in Dhaka and her parents live in a small tc > her father over the telephone."
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "1Z5HwPMDBDws7V1sZElU5MJMGxSO24hTQ": {
+  "class": 3,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 5,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "যোগ",
+    "from": 21,
+    "to": 30
+   },
+   {
+    "no": 3,
+    "title": "বিয়োগ",
+    "from": 31,
+    "to": 41
+   },
+   {
+    "no": 4,
+    "title": "যোগ ও বিয়োগের সম্পর্ক",
+    "from": 42,
+    "to": 52
+   },
+   {
+    "no": 5,
+    "title": "গুণ",
+    "from": 53,
+    "to": 62
+   },
+   {
+    "no": 6,
+    "title": "ভাগ",
+    "from": 63,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "গুণ ও ভাগের সম্পর্ক",
+    "from": 78,
+    "to": 90
+   },
+   {
+    "no": 8,
+    "title": "যোগ, বিয়োগ, গুণ ও ভাগসংক্রান্ত সমস্যা",
+    "from": 91,
+    "to": 106
+   },
+   {
+    "no": 9,
+    "title": "ভগ্নাংশ",
+    "from": 107,
+    "to": 117
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশি মুদ্রা",
+    "from": 118,
+    "to": 132
+   },
+   {
+    "no": 11,
+    "title": "পরিমাণ",
+    "from": 133,
+    "to": 148
+   },
+   {
+    "no": 12,
+    "title": "জ্যামিতি",
+    "from": 149,
+    "to": 162
+   }
+  ],
+  "was": {
+   "id": "1sd7ebdMkuU6Wv0BUgccqYV4UxpwUmTyC",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1v-UJd0z0etvwEsJ8-PJJycJ7yO6yDDwR": {
+  "class": 3,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Value",
+    "from": 6,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "Addition",
+    "from": 26,
+    "to": 35
+   },
+   {
+    "no": 3,
+    "title": "Subtraction",
+    "from": 36,
+    "to": 41
+   },
+   {
+    "no": 4,
+    "title": "Relation between Addition and Subtraction",
+    "from": 42,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Multiplication",
+    "from": 47,
+    "to": 67
+   },
+   {
+    "no": 6,
+    "title": "Division",
+    "from": 68,
+    "to": 82
+   },
+   {
+    "no": 7,
+    "title": "Relation between Multiplication and Division",
+    "from": 83,
+    "to": 88
+   },
+   {
+    "no": 8,
+    "title": "Problems Related to Addition, Subtraction, Multiplication and Division",
+    "from": 89,
+    "to": 95
+   },
+   {
+    "no": 9,
+    "title": "Fractions",
+    "from": 96,
+    "to": 111
+   },
+   {
+    "no": 10,
+    "title": "Bangladeshi Currency",
+    "from": 112,
+    "to": 122
+   },
+   {
+    "no": 11,
+    "title": "Measurement",
+    "from": 123,
+    "to": 137
+   },
+   {
+    "no": 12,
+    "title": "Geometry",
+    "from": 138,
+    "to": 153
+   },
+   {
+    "no": 13,
+    "title": "Data Collection and Arrangement",
+    "from": 154,
+    "to": 162
+   }
+  ],
+  "was": {
+   "id": "115wNAy7MFdjmux9UvW7YzCwTYe8-tF-n",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "Numbers and Place Value",
+     "kept": 0,
+     "n": 0,
+     "why": "order"
+    }
+   ]
+  }
+ },
+ "1c56MWllvnNo23yHdvqOX_DvA435VX-Sg": {
+  "class": 2,
+  "chapters": []
+ },
+ "1ghqNHohlxkOJwUkipP8lmcYT10VHhIgF": {
+  "class": 4,
+  "chapters": []
+ },
+ "1xc5xOZV_fSFcLqarZxwNDRFs3en3eYuz": {
+  "class": 4,
+  "chapters": []
+ },
+ "18x1NYCxnoD1JReGK-Vb-ngPk6O5D6vak": {
   "class": 2,
   "chapters": []
  }
