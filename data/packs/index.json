@@ -4741,7 +4741,22 @@
  },
  "1yAZpLRTVEtNVmjb8VMF3Mt9L93LwbHn8": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation: Worship and Prayers",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 3,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -4776,7 +4791,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi": {
   "class": 4,
@@ -6228,7 +6247,22 @@
  },
  "1NGo_YJLhE3Z3bhzMOOdTqfOn7430gio5": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Multiplication and Division",
+    "from": 8,
+    "to": 23,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 88,
+    "pic": 9,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 190,
   "toc": [
    {
@@ -6293,7 +6327,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0": {
   "class": 5,
@@ -6852,7 +6890,22 @@
  },
  "1ZyxTs6oAkXp-B62Dvvp6lSEmymc6bDHm": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Climate Change",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 6,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -6953,7 +7006,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1RuqKcAU_dwZ5fejc8lcSS6ywXkR3L5N_": {
   "class": 5,
@@ -7362,7 +7419,20 @@
  },
  "1pEzBhXFWybWkTJEa367jyAlLVVQsw3ET": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
+    "from": 5,
+    "to": 24,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "pic": 4
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -7396,7 +7466,11 @@
     "to": 100
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1QA12LknH9wSlVk0S1mv7MBfQm2l5nrnp": {
   "class": 5,
@@ -7614,21 +7688,657 @@
  "1nXq4NjK9e8wGRD2zzPpy-iLRbVgTpW82": {
   "class": 6,
   "chapters": [],
-  "pages": 109
+  "pages": 109,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সততার পুরস্কার",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "মিনু",
+    "from": 11,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "নীল নদ আর পিরামিডের দেশ",
+    "from": 17,
+    "to": 23
+   },
+   {
+    "no": 4,
+    "title": "তোলপাড়",
+    "from": 24,
+    "to": 30
+   },
+   {
+    "no": 5,
+    "title": "আকাশ",
+    "from": 31,
+    "to": 35
+   },
+   {
+    "no": 6,
+    "title": "মাদার তেরেসা",
+    "from": 36,
+    "to": 41
+   },
+   {
+    "no": 7,
+    "title": "আমাদের লোকশিল্প",
+    "from": 42,
+    "to": 49
+   },
+   {
+    "no": 8,
+    "title": "কত কাল ধরে",
+    "from": 50,
+    "to": 54
+   },
+   {
+    "no": 9,
+    "title": "তৃতীয় ভাষা",
+    "from": 55,
+    "to": 60
+   },
+   {
+    "no": 10,
+    "title": "কার্টুন, ব্যঙ্গচিত্র ও পোস্টারের ভাষা",
+    "from": 61,
+    "to": 66
+   },
+   {
+    "no": 11,
+    "title": "জন্মভূমি",
+    "from": 67,
+    "to": 69
+   },
+   {
+    "no": 12,
+    "title": "সুখ",
+    "from": 70,
+    "to": 73
+   },
+   {
+    "no": 13,
+    "title": "মানুষ জাতি",
+    "from": 74,
+    "to": 77
+   },
+   {
+    "no": 14,
+    "title": "ঝিঙে ফুল",
+    "from": 78,
+    "to": 81
+   },
+   {
+    "no": 15,
+    "title": "আসমানি",
+    "from": 82,
+    "to": 85
+   },
+   {
+    "no": 16,
+    "title": "চিঠি বিলি",
+    "from": 86,
+    "to": 89
+   },
+   {
+    "no": 17,
+    "title": "বাঁচতে দাও",
+    "from": 90,
+    "to": 95
+   },
+   {
+    "no": 18,
+    "title": "পাখির কাছে ফুলের কাছে",
+    "from": 96,
+    "to": 99
+   },
+   {
+    "no": 19,
+    "title": "ফাগুন মাস",
+    "from": 100,
+    "to": 104
+   }
+  ],
+  "tv": 2
  },
  "1PuyFEgfGgrFQoSoBQvCXtOyaSpXkmQjb": {
   "class": 6,
   "chapters": [],
-  "pages": 109
+  "pages": 109,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সততার পুরস্কার",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "মিনু",
+    "from": 11,
+    "to": 16
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD": {
   "class": 6,
   "chapters": [],
-  "pages": 66
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সাত ভাই চম্পা",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "আলাউদ্দিনের চেরাগ",
+    "from": 11,
+    "to": 19
+   }
+  ],
+  "tv": 2
  },
  "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3": {
   "class": 6,
   "chapters": [],
-  "pages": 114
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Going to a New Madrasah",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "Congratulations! Well Done!",
+    "from": 9,
+    "to": 11
+   },
+   {
+    "no": 3,
+    "title": "At a Railway Station",
+    "from": 12,
+    "to": 13
+   },
+   {
+    "no": 4,
+    "title": "Where are You From?",
+    "from": 14,
+    "to": 17
+   },
+   {
+    "no": 5,
+    "title": "Thanks for Your Work",
+    "from": 18,
+    "to": 21
+   },
+   {
+    "no": 6,
+    "title": "It Smells Good!",
+    "from": 22,
+    "to": 23
+   },
+   {
+    "no": 7,
+    "title": "Holding Hands",
+    "from": 24,
+    "to": 25
+   },
+   {
+    "no": 8,
+    "title": "Grocery Shopping",
+    "from": 26,
+    "to": 32
+   },
+   {
+    "no": 9,
+    "title": "Health is Wealth",
+    "from": 33,
+    "to": 37
+   },
+   {
+    "no": 10,
+    "title": "Remedies: Modern and Traditional",
+    "from": 38,
+    "to": 41
+   },
+   {
+    "no": 11,
+    "title": "Are You Listening?-1",
+    "from": 42,
+    "to": 43
+   },
+   {
+    "no": 12,
+    "title": "An Unseen Beauty of Bangladesh",
+    "from": 44,
+    "to": 46
+   },
+   {
+    "no": 13,
+    "title": "Our Pride",
+    "from": 47,
+    "to": 50
+   },
+   {
+    "no": 14,
+    "title": "The Lion's Mane",
+    "from": 51,
+    "to": 53
+   },
+   {
+    "no": 15,
+    "title": "An Old People's Home",
+    "from": 54,
+    "to": 56
+   },
+   {
+    "no": 16,
+    "title": "Boats Sail on the Rivers",
+    "from": 57,
+    "to": 57
+   },
+   {
+    "no": 17,
+    "title": "Are You Listening?-2",
+    "from": 58,
+    "to": 60
+   },
+   {
+    "no": 18,
+    "title": "Make Your Snacks",
+    "from": 61,
+    "to": 64
+   },
+   {
+    "no": 19,
+    "title": "Stop, Look and Listen",
+    "from": 65,
+    "to": 65
+   },
+   {
+    "no": 20,
+    "title": "Hason Raja: The Mystic Bard of Bangladesh",
+    "from": 66,
+    "to": 67
+   },
+   {
+    "no": 21,
+    "title": "Wonders of the World-1",
+    "from": 68,
+    "to": 69
+   },
+   {
+    "no": 22,
+    "title": "Wonders of the World-2",
+    "from": 70,
+    "to": 72
+   },
+   {
+    "no": 23,
+    "title": "We Live in a Global Village",
+    "from": 73,
+    "to": 75
+   },
+   {
+    "no": 24,
+    "title": "Our Wage Earners",
+    "from": 76,
+    "to": 79
+   },
+   {
+    "no": 25,
+    "title": "The Concert for Bangladesh",
+    "from": 80,
+    "to": 82
+   },
+   {
+    "no": 26,
+    "title": "Buying Clothes",
+    "from": 83,
+    "to": 87
+   },
+   {
+    "no": 27,
+    "title": "Andre",
+    "from": 88,
+    "to": 88
+   },
+   {
+    "no": 28,
+    "title": "Are You Listening?-3",
+    "from": 89,
+    "to": 90
+   },
+   {
+    "no": 29,
+    "title": "Taking a Test",
+    "from": 91,
+    "to": 92
+   },
+   {
+    "no": 30,
+    "title": "What Should We Do?",
+    "from": 93,
+    "to": 94
+   },
+   {
+    "no": 31,
+    "title": "Too Much or Too Little Water",
+    "from": 95,
+    "to": 96
+   },
+   {
+    "no": 32,
+    "title": "An Invitation for Ibrahim",
+    "from": 97,
+    "to": 98
+   },
+   {
+    "no": 33,
+    "title": "The Garden",
+    "from": 99,
+    "to": 105
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g": {
+  "class": 6,
+  "chapters": [],
+  "pages": 109,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "বাগ্যন্ত্র, ধ্বনি ও বর্ণ",
+    "from": 16,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "সন্ধি",
+    "from": 29,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "শব্দ ও শব্দের গঠন",
+    "from": 36,
+    "to": 39
+   },
+   {
+    "no": 5,
+    "title": "নর ও নারীবাচক শব্দ (লিঙ্গ)",
+    "from": 40,
+    "to": 40
+   },
+   {
+    "no": 6,
+    "title": "বচন",
+    "from": 41,
+    "to": 41
+   },
+   {
+    "no": 7,
+    "title": "পক্ষ বা পুরুষ",
+    "from": 42,
+    "to": 45
+   },
+   {
+    "no": 8,
+    "title": "বাক্য ও বাক্যগঠন",
+    "from": 46,
+    "to": 48
+   },
+   {
+    "no": 9,
+    "title": "বাগর্থ",
+    "from": 49,
+    "to": 53
+   },
+   {
+    "no": 10,
+    "title": "বানান",
+    "from": 54,
+    "to": 56
+   },
+   {
+    "no": 11,
+    "title": "বিরামচিহ্ন",
+    "from": 57,
+    "to": 60
+   },
+   {
+    "no": 12,
+    "title": "অভিধান",
+    "from": 61,
+    "to": 65
+   },
+   {
+    "no": 13,
+    "title": "অনুধাবন",
+    "from": 66,
+    "to": 67
+   },
+   {
+    "no": 14,
+    "title": "সারাংশ ও সারমর্ম রচনা",
+    "from": 68,
+    "to": 73
+   },
+   {
+    "no": 15,
+    "title": "ভাবসম্প্রসারণ",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 16,
+    "title": "পত্র রচনা",
+    "from": 79,
+    "to": 83
+   },
+   {
+    "no": 17,
+    "title": "অনুচ্ছেদ রচনা",
+    "from": 84,
+    "to": 86
+   },
+   {
+    "no": 18,
+    "title": "প্রবন্ধ রচনা",
+    "from": 87,
+    "to": 109
+   }
+  ],
+  "tv": 2
+ },
+ "1RoE9cQYNOTbS6gcDr-GbhzfyRX3ZXesd": {
+  "class": 6,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "The Tenses",
+    "from": 30,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "Articles: a, an, the",
+    "from": 45,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "Possessives",
+    "from": 51,
+    "to": 54
+   },
+   {
+    "no": 5,
+    "title": "The -ing form of Verb: Gerund and Participle",
+    "from": 55,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "Sentences",
+    "from": 62,
+    "to": 73
+   },
+   {
+    "no": 7,
+    "title": "Introductory ‘There’ and ‘It’",
+    "from": 74,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "Punctuation and Capitalisation",
+    "from": 78,
+    "to": 87
+   },
+   {
+    "no": 9,
+    "title": "Letters and E-mails",
+    "from": 88,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Writing Paragraphs",
+    "from": 101,
+    "to": 106
+   }
+  ],
+  "tv": 2,
+  "same": "1Ie0VkyubXyHWc61Bwo_Nej8KHZxwalFa",
+  "by": 0
+ },
+ "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Going to a New School",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "Congratulations! Well Done!",
+    "from": 9,
+    "to": 11
+   },
+   {
+    "no": 3,
+    "title": "At a Railway Station",
+    "from": 12,
+    "to": 13
+   },
+   {
+    "no": 4,
+    "title": "Where are You From?",
+    "from": 14,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1Ie0VkyubXyHWc61Bwo_Nej8KHZxwalFa": {
+  "class": 6,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "The Tenses",
+    "from": 30,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "Articles: a, an, the",
+    "from": 45,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "Possessives",
+    "from": 51,
+    "to": 54
+   },
+   {
+    "no": 5,
+    "title": "The -ing form of Verb: Gerund and Participle",
+    "from": 55,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "Sentences",
+    "from": 62,
+    "to": 73
+   },
+   {
+    "no": 7,
+    "title": "Introductory 'There' and 'It'",
+    "from": 74,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "Punctuation and Capitalisation",
+    "from": 78,
+    "to": 87
+   },
+   {
+    "no": 9,
+    "title": "Letters and E-mails",
+    "from": 88,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Writing Paragraphs",
+    "from": 101,
+    "to": 122
+   }
+  ],
+  "tv": 2
  }
 }
