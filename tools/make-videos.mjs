@@ -50,7 +50,7 @@ export async function studio() {
     async close() { await browser.close().catch(() => {}); server.close(); } };
 }
 /** Is this job of the same run on GitHub still at work? When GitHub does not answer, it is taken to be. */
-const busy = name => { try { return execFileSync('gh', ['api', `repos/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}/jobs?per_page=100`, '-q', `.jobs[] | select(.name | startswith("${name}")) | .status`], { encoding: 'utf8', timeout: 60000 }).trim().split('\n').some(x => x && x !== 'completed'); } catch { return true; } };
+const busy = name => { try { const l = execFileSync('gh', ['api', `repos/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}/jobs?per_page=100`, '-q', `.jobs[] | select(.name | startswith("${name}")) | .status`], { encoding: 'utf8', timeout: 60000 }).trim(); /* a job that waits for others is not listed yet, so it still has to come */ return !l || l.split('\n').some(x => x && x !== 'completed'); } catch { return true; } };
 /** On GitHub three kinds of machines work side by side until the lesson writer has finished. ROLE=voices gives every ready lesson its voice, ROLE=films (several machines, PART=1/3) turns it into films and stores them, ROLE=upload sends them to YouTube, as many a day as YouTube takes.
  *  Each writes only its own list, so they never get in each other's way. Without ROLE one program does all of it, one after another. */
 export async function robot(make = studio) {
