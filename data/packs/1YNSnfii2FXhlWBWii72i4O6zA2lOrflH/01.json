@@ -1,0 +1,708 @@
+{
+ "book": "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH",
+ "no": 1,
+ "title": "Going to a New School",
+ "lang": "en",
+ "from": 6,
+ "to": 8,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-01T22:55:24.067Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you describe yourself on a form like your name, age, height, and hobbies just like Tarun did when he joined a new school?",
+ "goal": "You will be able to write about yourself and describe a memorable first day at school using proper descriptive words and punctuation.",
+ "summary": [
+  {
+   "h": "Filling out personal information forms",
+   "t": "When you join a new school, your teacher needs to know about you. You can write your name, age, height, eye color, hair color, hobbies, and likes and dislikes on a form. This helps others get to know you quickly and clearly.",
+   "ex": "Shuvo wrote his name is Shuvo Ahmed, he is 12 years old, and he loves playing cricket.",
+   "slip": "Some students write their whole life story on a form instead of short, clear facts.",
+   "key": "Keep personal facts short and clear on an information form.",
+   "show": {
+    "k": "flow",
+    "title": "Parts of personal information",
+    "a": [
+     "Name and Age",
+     "Physical traits",
+     "Hobbies",
+     "Preferences"
+    ],
+    "b": [
+     "Who you are and how old",
+     "Hair, eyes, and height",
+     "What you like doing for fun",
+     "What you like or dislike eating"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tarun Chowdhury is an eleven year old boy with brown eyes and hair",
+   "t": "Think about a new friend you met in your school yard today. Tarun Chowdhury is a boy who moved to a new city with his parents. He is eleven years old with brown eyes, brown hair, and stands four feet three inches tall. We call this a personal profile when we describe someone like this.",
+   "ex": "Shuvo lives in Sylhet, has black hair, and is four feet tall.",
+   "key": "A profile tells us a person age, looks, and where they live.",
+   "show": {
+    "k": "parts",
+    "title": "Tarun Chowdhury profile",
+    "a": [
+     "Name",
+     "Age",
+     "Hair",
+     "Eyes",
+     "Height"
+    ],
+    "b": [
+     "Tarun",
+     "Eleven",
+     "Brown",
+     "Brown",
+     "Four feet three inches"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tarun likes playing football, drawing, and reading comic books",
+   "t": "Imagine what you do after finishing your daily homework in the afternoon. Tarun loves playing football on the field and drawing pictures in his book. He also enjoys collecting stamps and reading comic books, while eating peanuts. When we talk about things we love doing for fun, we call them hobbies and likes.",
+   "ex": "Tarun really dislikes any kind of soft drinks like Cola or Fanta.",
+   "slip": "Some think hobbies are only for weekends. In fact, you can enjoy them every single day.",
+   "key": "Hobbies are fun activities we love doing in our free time.",
+   "show": {
+    "k": "tree",
+    "title": "Tarun free time activities",
+    "a": [
+     "Sports",
+     "Art",
+     "Reading",
+     "Snacks"
+    ],
+    "b": [
+     "Football",
+     "Drawing",
+     "Comic books",
+     "Peanuts"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Describing your first day at a new school",
+   "t": "Your first day at a new school can feel interesting, exciting, or a little frightening. Tarun rode in a rickshaw with his father, reached the gate, found his classroom, and met friendly teachers and students. Sharing these experiences helps us connect with new friends.",
+   "ex": "Nipa walked to her new school in Dhaka with her mother and felt very excited to meet her classmates.",
+   "slip": "Many think the first day at a new school is always scary, but friendly classmates make it interesting.",
+   "key": "A new school brings new friends and interesting experiences.",
+   "show": {
+    "k": "flow",
+    "title": "Tarun's first day steps",
+    "a": [
+     "Journey",
+     "Arrival",
+     "Classroom",
+     "Greeting"
+    ],
+    "b": [
+     "Rode in a rickshaw with father for 15 minutes",
+     "Father said goodbye at the school gate",
+     "Found everyone in class and took a seat",
+     "Teacher greeted them and students were friendly"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH/p/1-3-f2e37abc.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 467,
+    "cap": "Students walking in front of a school building"
+   }
+  },
+  {
+   "h": "Comparing words with similar meanings",
+   "t": "Words with similar meanings are called synonyms. They help us describe feelings or things in different ways. For example, happy and glad both mean you are feeling good.",
+   "ex": "When you say you are tired, you can also say you are exhausted. Both words tell people you need a rest.",
+   "slip": "Thinking that synonyms must mean exactly the same thing; they are just very close in meaning.",
+   "key": "Synonyms are different words with similar meanings.",
+   "show": {
+    "k": "compare",
+    "title": "Synonym | Meaning",
+    "a": [
+     "Happy",
+     "Frightened",
+     "Thrilled"
+    ],
+    "b": [
+     "Glad",
+     "Afraid",
+     "Excited"
+    ],
+    "c": [
+     "Joyful",
+     "Scared",
+     "Very happy"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Using punctuation to read poems",
+   "t": "Punctuation marks act like road signs for your voice. An exclamation mark shows excitement. A question mark shows you are asking something. A full stop tells you to pause because the thought is finished.",
+   "ex": "In a poem, read the line with a full stop slowly. Read the line with an exclamation mark with more energy.",
+   "slip": "Ignoring punctuation and reading everything in one flat, fast tone.",
+   "key": "Punctuation marks guide your voice and expression.",
+   "show": {
+    "k": "parts",
+    "title": "Punctuation marks in poetry",
+    "a": [
+     "Exclamation mark (!)",
+     "Question mark (?)",
+     "Full stop (.)"
+    ],
+    "b": [
+     "Shows strong emotion or excitement.",
+     "Asks a direct question.",
+     "Ends a complete statement."
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The poem Let us Play shows the joy of running after school",
+   "t": "Listen to the sound of children laughing loudly when the school bell rings. Kate Greenaway wrote a poem named Let us Play about this exact feeling. The poem describes the pure joy of school ending and outdoor games beginning. When writing about happiness like this, poets use cheerful words about running and shouting.",
+   "ex": "The students in Dhaka rush to the school gate to fly paper kites.",
+   "slip": "Some think poems only teach hard rules. Poems actually share feelings like joy and freedom.",
+   "key": "Poems capture the happiness of playtime after school work.",
+   "show": {
+    "k": "flow",
+    "title": "From school to play",
+    "a": [
+     "School bell rings",
+     "Lessons end",
+     "Children run outside",
+     "Laughter begins"
+    ],
+    "b": [
+     "The day is done",
+     "Books are closed",
+     "Feet move fast",
+     "Everyone plays together"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH/p/1-6-379dc9d0.jpg",
+    "p": 8,
+    "w": 513,
+    "h": 620,
+    "cap": "Children playing and running outside school"
+   }
+  }
+ ],
+ "words": [
+  {
+   "w": "hobby",
+   "m": "An activity done regularly in one's leisure time for pleasure."
+  },
+  {
+   "w": "frightened",
+   "m": "Feeling afraid or anxious."
+  },
+  {
+   "w": "thrilled",
+   "m": "Extremely pleased and excited."
+  },
+  {
+   "w": "synonym",
+   "m": "A word or phrase that means exactly or nearly the same as another."
+  }
+ ],
+ "cards": [
+  {
+   "q": "How old is Tarun Chowdhury?",
+   "a": "He is 11 years old."
+  },
+  {
+   "q": "What color are Tarun's eyes and hair?",
+   "a": "Brown."
+  },
+  {
+   "q": "What are Tarun's hobbies?",
+   "a": "Collecting stamps and reading."
+  },
+  {
+   "q": "How did Tarun go to his new school?",
+   "a": "With his father in a rickshaw."
+  },
+  {
+   "q": "How long did the journey to school take?",
+   "a": "Fifteen minutes."
+  },
+  {
+   "q": "What is a synonym for happy?",
+   "a": "Glad."
+  },
+  {
+   "q": "Who wrote the poem Let us Play?",
+   "a": "Kate Greenaway."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is Tarun Chowdhury's age?",
+   "o": [
+    "10 years old",
+    "11 years old",
+    "12 years old",
+    "9 years old"
+   ],
+   "a": 1,
+   "why": "Tarun states in his form that he is 11 years old. 10 is a common misremembered age.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is Tarun's height?",
+   "o": [
+    "4 feet, 3 inches",
+    "5 feet, 1 inch",
+    "3 feet, 9 inches",
+    "4 feet, 8 inches"
+   ],
+   "a": 0,
+   "why": "He mentions he is 4 feet, 3 inches tall. Other heights are incorrect.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of the following is one of Tarun's hobbies?",
+   "o": [
+    "Playing cricket",
+    "Collecting stamps",
+    "Gardening",
+    "Swimming"
+   ],
+   "a": 1,
+   "why": "Tarun states his hobbies are collecting stamps and reading. Cricket is not mentioned.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What does Tarun really dislike?",
+   "o": [
+    "Peanuts",
+    "Comic books",
+    "Soft drinks",
+    "Football"
+   ],
+   "a": 2,
+   "why": "He states he really does not like any kind of soft drinks.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How did Tarun travel to school on his first day?",
+   "o": [
+    "By bus",
+    "Walking",
+    "In a rickshaw",
+    "On a bicycle"
+   ],
+   "a": 2,
+   "why": "The text says he was going to school with his father in a rickshaw.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "How long did it take to reach school?",
+   "o": [
+    "Ten minutes",
+    "Fifteen minutes",
+    "Twenty minutes",
+    "Half an hour"
+   ],
+   "a": 1,
+   "why": "He notes they reached school after fifteen minutes.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Who left Tarun at the school gate?",
+   "o": [
+    "His mother",
+    "His teacher",
+    "His father",
+    "His friend"
+   ],
+   "a": 2,
+   "why": "His father said goodbye and left him at the school gate.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What did Tarun find when he entered his classroom?",
+   "o": [
+    "The teacher waiting",
+    "A seat",
+    "An empty room",
+    "His father"
+   ],
+   "a": 1,
+   "why": "He walked into his classroom and found a seat after everyone had gone inside.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "How were the students in Tarun's new class?",
+   "o": [
+    "Noisy",
+    "Shy",
+    "Friendly",
+    "Unhelpful"
+   ],
+   "a": 2,
+   "why": "He found the students very friendly in his new class.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which word means the same as 'frightened'?",
+   "o": [
+    "Afraid",
+    "Glad",
+    "Amusing",
+    "Thrilled"
+   ],
+   "a": 0,
+   "why": "Frightened and afraid both mean experiencing fear.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "What is a suitable synonym for 'happy' from Column B?",
+   "o": [
+    "Loving",
+    "Glad",
+    "Afraid",
+    "Amusing"
+   ],
+   "a": 1,
+   "why": "Glad is matched with happy in the vocabulary exercise.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Who wrote the poem 'Let's Play'?",
+   "o": [
+    "Tarun Chowdhury",
+    "Kate Greenaway",
+    "Rabindranath Tagore",
+    "Kazi Nazrul Islam"
+   ],
+   "a": 1,
+   "why": "Kate Greenaway is credited as the author of the poem Let's Play.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What punctuation mark is used to show excitement in a poem like 'Oh, what fun!'?",
+   "o": [
+    "Full stop",
+    "Question mark",
+    "Exclamation mark",
+    "Comma"
+   ],
+   "a": 2,
+   "why": "Exclamation marks are used for strong feelings and excitement.",
+   "p": 8,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "If a student wants to talk about their hobbies on a form, what should they write?",
+   "o": [
+    "Their home address",
+    "Activities they enjoy in free time",
+    "Their father's profession",
+    "The bus number"
+   ],
+   "a": 1,
+   "why": "Hobbies are activities done for pleasure in free time, like reading or collecting stamps.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Why did Tarun's teacher give him a form to fill out?",
+   "o": [
+    "To test his drawing skills",
+    "To know more about him",
+    "To check his handwriting",
+    "To punish him"
+   ],
+   "a": 1,
+   "why": "The text states his new teacher gave him the form because she wanted to know more about him.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What can you infer about Tarun's first day after reading the passage?",
+   "o": [
+    "It was dull and lonely",
+    "It turned out to be interesting and welcoming",
+    "It was full of fights",
+    "He got lost and cried"
+   ],
+   "a": 1,
+   "why": "Tarun calls it interesting and mentions friendly students and a warm teacher.",
+   "p": 7,
+   "lv": 3,
+   "s": 3
+  }
+ ],
+ "fill": [
+  {
+   "t": "Tarun's name is Tarun ___. (Chowdhury / Ahmed / Khan)",
+   "o": [
+    "Chowdhury",
+    "Ahmed",
+    "Khan"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Tarun went to school with his father in a ___. (rickshaw / bus / car)",
+   "o": [
+    "rickshaw",
+    "bus",
+    "car"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "A word with a similar meaning to frightened is ___. (afraid / happy / tired)",
+   "o": [
+    "afraid",
+    "happy",
+    "tired"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "An exclamation mark (!) shows ___ in a poem. (excitement / a question / a pause)",
+   "o": [
+    "excitement",
+    "a question",
+    "a pause"
+   ],
+   "a": 0,
+   "s": 5
+  }
+ ],
+ "match": [
+  [
+   "interesting",
+   "amusing"
+  ],
+  [
+   "frightened",
+   "afraid"
+  ],
+  [
+   "happy",
+   "glad"
+  ],
+  [
+   "excited",
+   "thrilled"
+  ],
+  [
+   "warmly",
+   "lovingly"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Likes",
+   "Dislikes"
+  ],
+  "items": [
+   [
+    "Reading comic books",
+    0
+   ],
+   [
+    "Eating peanuts",
+    0
+   ],
+   [
+    "Collecting stamps",
+    0
+   ],
+   [
+    "Soft drinks",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Tarun's Journey to School",
+  "items": [
+   "Sitting in the rickshaw with father",
+   "Reaching school after fifteen minutes",
+   "Father saying goodbye at the school gate",
+   "Walking into the classroom to find a seat"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Read about Tarun's form and answer questions about personal details.",
+   "parts": [
+    {
+     "q": "What is Tarun's full name?",
+     "m": 1,
+     "a": "Tarun Chowdhury."
+    },
+    {
+     "q": "How old is Tarun and what are his physical features?",
+     "m": 2,
+     "a": "Tarun is 11 years old. He has brown eyes, brown hair, and is 4 feet, 3 inches tall."
+    },
+    {
+     "q": "What are Tarun's hobbies and favorite things to eat?",
+     "m": 3,
+     "a": "His hobbies are collecting stamps and reading. He likes to read comic books and eat peanuts."
+    },
+    {
+     "q": "Write four sentences describing your own name, age, height, and favorite hobby.",
+     "m": 4,
+     "a": "My name is Anika. I am 12 years old and 4 feet 5 inches tall. My favorite hobby is drawing pictures."
+    }
+   ]
+  },
+  {
+   "stem": "Consider Tarun's first day at school and answer questions about school experiences.",
+   "parts": [
+    {
+     "q": "How did Tarun go to school?",
+     "m": 1,
+     "a": "With his father in a rickshaw."
+    },
+    {
+     "q": "How long did the journey take?",
+     "m": 2,
+     "a": "The journey to school took fifteen minutes."
+    },
+    {
+     "q": "How did Tarun feel about the students in his new class?",
+     "m": 3,
+     "a": "He found the students very friendly and the teacher warmly greeted them."
+    },
+    {
+     "q": "Write a short paragraph about how you felt on your first day at school and why.",
+     "m": 4,
+     "a": "On my first day at school, I felt nervous because everything was new. However, my teacher smiled and my classmates shared their pencils, which made me feel very happy."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How did you feel on your very first day at your current school?",
+  "What are your favorite hobbies that you would write on an introduction form?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you write on a form?",
+   "text": "You are at a new school and the teacher gives you a form to fill out. What should you write?",
+   "options": [
+    {
+     "t": "My whole life story",
+     "ok": false,
+     "say": "That is too long! The teacher needs quick facts."
+    },
+    {
+     "t": "My name, age, and hobbies",
+     "ok": true,
+     "say": "Correct! These are the short, clear facts the teacher needs."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 4,
+   "title": "Tap the synonyms for 'Happy'",
+   "text": "Which of these words have a similar meaning to 'Happy'?",
+   "options": [
+    {
+     "t": "Glad",
+     "ok": true,
+     "say": "Yes, glad means you are happy."
+    },
+    {
+     "t": "Scared",
+     "ok": false,
+     "say": "No, that is the opposite of happy."
+    },
+    {
+     "t": "Joyful",
+     "ok": true,
+     "say": "Yes, joyful means full of joy and happiness."
+    },
+    {
+     "t": "Angry",
+     "ok": false,
+     "say": "No, that is a different feeling."
+    },
+    {
+     "t": "Cheerful",
+     "ok": true,
+     "say": "Yes, cheerful means bright and happy."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.73,
+   "y": 0.63,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.55,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 8,
+   "x": 0.68,
+   "y": 0.65,
+   "k": "q",
+   "i": 9
+  }
+ ]
+}
