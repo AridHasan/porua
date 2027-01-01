@@ -15,7 +15,7 @@
  "more": false,
  "hours": 5,
  "fast": true,
- "paused": true,
+ "paused": false,
  "lessonModels": [
   "gemma-4-31b-it",
   "gemma-4-26b-a4b-it"
