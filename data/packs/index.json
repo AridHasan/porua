@@ -16247,6 +16247,12 @@
      "why": "page"
     }
    ]
+  },
+  "skip": [
+   1
+  ],
+  "tries": {
+   "1": 2
   }
  },
  "1QFjU0WNeV-Z8L12r3OCiQvnWWXGeBGz2": {
@@ -16323,7 +16329,8 @@
      "why": "order"
     }
    ]
-  }
+  },
+  "same": 0
  },
  "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
   "class": 4,
@@ -16829,11 +16836,265 @@
  },
  "18FIuU7w0pSFu6clehxViYRJKAIIDlGQJ": {
   "class": 3,
-  "chapters": []
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "সিনাই পর্বতে ঈশ্বরের দশ আজ্ঞা",
+    "from": 10,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "যীশুর কর্মজীবন",
+    "from": 28,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "পরোপকার ও শ্রদ্ধাবোধ",
+    "from": 48,
+    "to": 75
+   },
+   {
+    "no": 4,
+    "title": "প্রার্থনা ও বিশ্বশান্তি",
+    "from": 76,
+    "to": 95
+   },
+   {
+    "no": 5,
+    "title": "মানুষ, প্রকৃতি ও জীবজগৎ",
+    "from": 96,
+    "to": 113
+   }
+  ],
+  "pages": 114,
+  "was": {
+   "id": "1g5celNzNGe0pLzfT28PWxCIEg1pmOg_Y",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "সিনাই পর্বতে ঈশ্বরের দশ আজ্ঞা",
+     "kept": 0,
+     "n": 89,
+     "why": "page"
+    }
+   ]
+  }
  },
  "1dr3TwF475Eca616Fo5eHR6-caA28QHOn": {
   "class": 6,
   "chapters": [],
-  "pages": 149
+  "pages": 149,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 1,
+    "to": 1
+   },
+   {
+    "no": 2,
+    "title": "পরীক্ষণ",
+    "from": 2,
+    "to": 3
+   },
+   {
+    "no": 3,
+    "title": "পরিমাপের প্রয়োজনীয়তা",
+    "from": 4,
+    "to": 4
+   },
+   {
+    "no": 4,
+    "title": "মৌলিক ও যোগিক একক",
+    "from": 5,
+    "to": 5
+   }
+  ],
+  "was": {
+   "id": "10DVauOWIN6gPmKKjd-rxRPVLLyolBcJD",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj": {
+  "class": 6,
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Scientific Process and Measurement",
+    "from": 1,
+    "to": 5
+   }
+  ],
+  "was": {
+   "id": "1PNOAPkCFrhcmUrPe-5btT7W1fVzJnghv",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1M6QurY5pslbPi6IHjOXBphfMqKHAs712": {
+  "class": 6,
+  "chapters": [],
+  "pages": 89,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy life",
+    "from": 1,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Boy Scouting, Girl-in Scouting and Girl Guiding",
+    "from": 18,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Introduction to Health Science, Healthcare and Mental Health",
+    "from": 34,
+    "to": 52
+   },
+   {
+    "no": 4,
+    "title": "Adolescent Period in Our life",
+    "from": 53,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "Sports for Life",
+    "from": 62,
+    "to": 83
+   }
+  ],
+  "was": {
+   "id": "1LpdPp-hzhOOgYTuvOqM7qe4I9vHLMm1E",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1zbwIPSDM-ZrtoOWAC5Fh5uz3tde8OVIT": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "no": 2,
+    "title": "ফসল, মৎস্য, পশুপাখি ও বনায়ন",
+    "from": 3,
+    "to": 4
+   },
+   {
+    "no": 3,
+    "title": "কৃষিবিষयक প্রয়োজনীয় তথ্য ও সেবা প্রাপ্তির উৎস",
+    "from": 5,
+    "to": 114
+   }
+  ],
+  "was": {
+   "id": "1ZuhRBfH9jkf88BtbOwn7PR14VIU2jttD",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "16WeIe_yVinQJndXOIKvx_rC6sJIAW6hr": {
+  "class": 6,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "الْوَحْدَةُ الْأُولَى قِسْمُ عِلْمِ الصَّرْفِ",
+    "from": 4,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "الْوَحْدَةُ الثَّانِيَةُ قِسْمُ عِلْمِ النَّحْوِ",
+    "from": 16,
+    "to": 66
+   },
+   {
+    "no": 3,
+    "title": "الْوَحْدَةُ الثَّالِثَةُ قِسْمُ التَّرْجَمَةِ",
+    "from": 67,
+    "to": 105
+   },
+   {
+    "no": 4,
+    "title": "الْوَحْدَةُ الرَّابِعَةُ قِسْمُ الطَّلَبِ وَالرِّسَالَةِ",
+    "from": 106,
+    "to": 122
+   },
+   {
+    "no": 5,
+    "title": "الْوَحْدَةُ الْخَامِسَةُ قِسْمُ الْإِنْشَاءِ الْعَرَبِيِّ",
+    "from": 123,
+    "to": 142
+   }
+  ],
+  "was": {
+   "id": "1RA67guStXzeec5-SScE2scC2tVJwn08j",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1jfErLgiM5mLn_mVn0CSxGp5POBn65Y1O": {
+  "class": 3,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Ten Commandments of Lord God on Mount Sinai",
+    "from": 11,
+    "to": 32
+   },
+   {
+    "no": 2,
+    "title": "The Apostolic Life of Jesus Christ",
+    "from": 33,
+    "to": 51
+   },
+   {
+    "no": 3,
+    "title": "Benevolence and Respect",
+    "from": 52,
+    "to": 79
+   },
+   {
+    "no": 4,
+    "title": "Prayer and World Peace",
+    "from": 80,
+    "to": 100
+   },
+   {
+    "no": 5,
+    "title": "Man, Nature and Living World",
+    "from": 101,
+    "to": 114
+   }
+  ],
+  "same": 0
  }
 }
