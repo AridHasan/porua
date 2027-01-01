@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2026-12-31T21:41:42.724Z",
+  "at": "2027-01-01T00:49:14.139Z",
   "title": "Parts of Speech",
   "from": 6,
   "to": 30,
@@ -13,7 +13,7 @@
    {
     "from": 6,
     "to": 17,
-    "steps": 42,
+    "steps": 34,
     "q": 10,
     "asked": 10,
     "d3": 0
@@ -21,13 +21,13 @@
    {
     "from": 18,
     "to": 30,
-    "steps": 25,
+    "steps": 28,
     "q": 10,
     "asked": 10,
     "d3": 1
    }
   ],
-  "steps": 67,
+  "steps": 62,
   "q": 20,
   "d3": 1,
   "pagesAdded": [
@@ -35,12 +35,8 @@
    21
   ],
   "facts": 44,
-  "added": 43,
+  "added": 57,
   "found": [
-   {
-    "p": 6,
-    "t": "There are eight parts of speech in English: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction, Interjection."
-   },
    {
     "p": 6,
     "t": "Shanta lives in Rajshahi with her parents. She is a student of class six. She goes to school regularly. She loves to read books. She also loves music."
@@ -52,6 +48,10 @@
    {
     "p": 6,
     "t": "Underlined words in the passage are naming words called nouns."
+   },
+   {
+    "p": 6,
+    "t": "Nouns refer to names of people, countries, cities, foods, fruits, flowers, animals, qualities, institutions, and relations."
    },
    {
     "p": 7,
@@ -78,8 +78,20 @@
     "t": "Sentences can be written with specific nouns like reasons, business, illness, marriage, and happiness."
    },
    {
+    "p": 9,
+    "t": "In conversations, items like pencils, erasers, pencil, eraser, toothpaste, soap, and coconut oil are mentioned."
+   },
+   {
     "p": 10,
     "t": "Measure words from a box include a piece of, two cups of, a sheet of, stick of, a grain of, two kilograms of, and a lot of."
+   },
+   {
+    "p": 11,
+    "t": "Questions can be asked using countable and uncountable nouns such as money, advice, furniture, information, and hair."
+   },
+   {
+    "p": 11,
+    "t": "The noun television can be used both as a countable noun and an uncountable noun depending on the context."
    },
    {
     "p": 12,
@@ -91,18 +103,6 @@
    },
    {
     "p": 13,
-    "t": "Pronouns have subject form, object form, and possessive form."
-   },
-   {
-    "p": 13,
-    "t": "Subject forms are I, we, you, he, she, they."
-   },
-   {
-    "p": 13,
-    "t": "Object forms are me, us, you, him, her, them."
-   },
-   {
-    "p": 13,
     "t": "Possessive forms are my, mine, our, ours, your, yours, his, her, hers, their, theirs."
    },
    {
@@ -111,15 +111,19 @@
    },
    {
     "p": 14,
+    "t": "Sentences can be created using various pronoun forms."
+   },
+   {
+    "p": 14,
     "t": "Words like happy, intelligent, bright, gentle, polite, proud, rich, and arrogant are adjectives describing people in a passage."
    },
    {
     "p": 16,
-    "t": "Examples of degrees of adjectives include rich, richer, richest and beautiful, more beautiful, most beautiful."
+    "t": "Action verbs include teach, spend, buy, enjoy, borrow."
    },
    {
-    "p": 16,
-    "t": "Action verbs include teach, spend, buy, enjoy, borrow."
+    "p": 18,
+    "t": "Regular verbs form their past and past participle by adding -ed to the base form."
    },
    {
     "p": 18,
@@ -128,6 +132,42 @@
    {
     "p": 19,
     "t": "Examples include arise/arose/arisen, bear/bore/borne/born, begin/began/begun, choose/chose/chosen, draw/drew/drawn, drive/drove/driven, eat/ate/eaten, fall/fell/fallen, fight/fought/fought, and give/g"
+   },
+   {
+    "p": 20,
+    "t": "Auxiliary verbs, also called helping verbs, come before action verbs to help form continuous tenses, negatives, and interrogatives."
+   },
+   {
+    "p": 20,
+    "t": "They have no meaning of their own and are used with a principal verb."
+   },
+   {
+    "p": 20,
+    "t": "Examples from the conversation include do, does, did, have, am, is, and are."
+   },
+   {
+    "p": 21,
+    "t": "Do, does, and did are used in present and past simple tenses to frame questions and negative sentences."
+   },
+   {
+    "p": 21,
+    "t": "Am, is, and are are used in the present continuous tense."
+   },
+   {
+    "p": 21,
+    "t": "fact: Am, is, and are are used in the present continuous tense."
+   },
+   {
+    "p": 21,
+    "t": "Was and were are used in the past continuous tense."
+   },
+   {
+    "p": 21,
+    "t": "Have and has are used in the present perfect tense, and had is used in the past perfect tense."
+   },
+   {
+    "p": 22,
+    "t": "Modals are a type of auxiliary verb used before an action verb to express ability, permission, possibility, necessity, obligation, or advice."
    },
    {
     "p": 22,
@@ -139,11 +179,15 @@
    },
    {
     "p": 23,
-    "t": "Can/could express ability, possibility, permission, or request."
+    "t": "Modals express different meanings. Can/could express ability, possibility, permission, or request."
    },
    {
     "p": 23,
     "t": "May/might express giving permission or possibility."
+   },
+   {
+    "p": 23,
+    "t": "fact: May/might express giving permission or possibility."
    },
    {
     "p": 23,
@@ -152,89 +196,72 @@
    {
     "p": 23,
     "t": "Will/would express offer, simple future, polite request, or asking someone to do something."
-   },
-   {
-    "p": 23,
-    "t": "Must/ought to express obligation, certainty, expectation, necessity, or determination."
-   },
-   {
-    "p": 24,
-    "t": "Negative sentences with modals are formed by putting the negative word after the modal."
-   },
-   {
-    "p": 24,
-    "t": "Cannot is written as a single word."
-   },
-   {
-    "p": 24,
-    "t": "Examples include home, soon, slowly, fast, and tomorrow."
-   },
-   {
-    "p": 25,
-    "t": "Adverbs of time refer to when an action happens."
-   },
-   {
-    "p": 25,
-    "t": "Adverbs of place refer to where an action happens."
-   },
-   {
-    "p": 25,
-    "t": "Adverbs of manner refer to how an action happens."
-   },
-   {
-    "p": 25,
-    "t": "Examples include yesterday (time), upstairs (place), and fast (manner)."
-   },
-   {
-    "p": 26,
-    "t": "Adverbs of frequency (like often, never, always, hardly) are usually placed between the subject and the verb."
-   },
-   {
-    "p": 26,
-    "t": "Adverbs can also modify adjectives or other adverbs, such as 'fairly' modifying 'clever' or 'very' modifying 'badly'."
-   },
-   {
-    "p": 26,
-    "t": "Linking adverbs like 'firstly', 'secondly', and 'thirdly' are used to link sentences and indicate a sequence."
    }
   ],
   "left": [
    {
     "p": 6,
-    "t": "There are eight parts of speech in English: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction, Interjection."
+    "t": "Shanta lives in Rajshahi with her parents. She is a student of class six. She goes to school regularly. She loves to read books. She also loves music."
+   },
+   {
+    "p": 6,
+    "t": "All her friends are fond of her."
+   },
+   {
+    "p": 6,
+    "t": "Underlined words in the passage are naming words called nouns."
+   },
+   {
+    "p": 7,
+    "t": "There is no end to the list of noun categories, and four nouns can be supplied for each category."
+   },
+   {
+    "p": 7,
+    "t": "Examples of singular and plural forms include cat and cats, dog and dogs, cow and cows, bus and buses, watch and watches."
+   },
+   {
+    "p": 12,
+    "t": "Dialogue analysis shows words like they, their, me, them, we used in place of names like Mr."
+   },
+   {
+    "p": 13,
+    "t": "Pronouns can be filled in sentences correctly."
+   },
+   {
+    "p": 22,
+    "t": "Common modals include can, could, may, might, shall, should, will, would, must, and ought to."
+   },
+   {
+    "p": 26,
+    "t": "Adverbs of frequency (like often, never, always, hardly) are usually placed between the subject and the verb."
    }
   ],
-  "readIn": 18,
-  "writtenIn": 221,
+  "readIn": 0,
+  "writtenIn": 2205,
   "by": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
-  "checkedBy": "gemini-decision-2, gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2, gemma-4-31b-it",
   "clock": {
-   "read": [
-    2,
-    26,
-    10
-   ],
    "3d": [
     2,
-    10,
-    10
+    277,
+    253
    ],
    "add": [
-    8,
-    35,
-    20
+    13,
+    1472,
+    1545
    ],
    "check": [
-    7,
-    4,
-    186
+    8,
+    93,
+    200
    ]
   },
-  "score": 96,
+  "score": 99,
   "before": 77,
-  "better": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
-  "pics": 58,
-  "ex": 67,
+  "better": "gemini-4-hydrogen, gemini-3.8-flash",
+  "pics": 46,
+  "ex": 62,
   "v": 2
  }
 }
