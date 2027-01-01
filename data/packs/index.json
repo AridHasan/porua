@@ -14564,7 +14564,21 @@
  },
  "1iRtOeVxHFESNm1WLG6x6PDkFkyadUsqh": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introduction to Plants",
+    "from": 5,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -14640,7 +14654,11 @@
    "same": 0,
    "new": 1
   },
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1JjfWj773DYucsu_eRFsujNceZZU-XQZe": {
   "class": 2,
@@ -15157,7 +15175,21 @@
  },
  "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের পরিবেশ",
+    "from": 1,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 84,
+    "miss": 11,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -15184,6 +15216,10 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6": {
@@ -15973,7 +16009,45 @@
  "1QA12LknH9wSlVk0S1mv7MBfQm2l5nrnp": {
   "class": 5,
   "chapters": [],
-  "pages": 106
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Characteristics of Hindu Religion",
+    "from": 1,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Incarnation and Ideal Life",
+    "from": 21,
+    "to": 41
+   },
+   {
+    "no": 3,
+    "title": "Moral and Human Values",
+    "from": 42,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "Scriptures, Deities and Puja, Temples and Pilgrimage Sites",
+    "from": 57,
+    "to": 84
+   },
+   {
+    "no": 5,
+    "title": "Service to the Living Beings and Patriotism",
+    "from": 85,
+    "to": 106
+   }
+  ],
+  "was": {
+   "id": "1Y74qy6zbzCzNMWhKxyfUbflPTvX7DOI-",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1RYOeOd0ageeplzwlq-B5i6w8WXDh6YpF": {
   "class": 3,
@@ -16055,5 +16129,139 @@
    "same": 0,
    "new": 1
   }
+ },
+ "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E": {
+  "class": 6,
+  "chapters": [],
+  "pages": 109,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Information and Communication Technology",
+    "from": 1,
+    "to": 35
+   },
+   {
+    "no": 2,
+    "title": "Introduction to Computers",
+    "from": 36,
+    "to": 57
+   },
+   {
+    "no": 3,
+    "title": "Safe Use of Information and Communication Technology",
+    "from": 58,
+    "to": 71
+   },
+   {
+    "no": 4,
+    "title": "My Drawing and Writing",
+    "from": 72,
+    "to": 89
+   },
+   {
+    "no": 5,
+    "title": "Introduction to Problem-Solving Strategies",
+    "from": 90,
+    "to": 109
+   }
+  ],
+  "was": {
+   "id": "1nbu5OQxUUXQ3aqmrnu8bIxvH7soILyRz",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1-dltT4ZYDatJtPQGqgOM93Q723FL-wTE": {
+  "class": 3,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "সিদ্ধার্থ গৌতমের গৃহত্যাগ ও বুদ্ধত্ব লাভ",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "ত্রিপিটক পরিচয়",
+    "from": 17,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "বন্দনা",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 4,
+    "title": "পঞ্চশীল",
+    "from": 31,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "সংঘদান",
+    "from": 39,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 47,
+    "to": 54
+   },
+   {
+    "no": 7,
+    "title": "পূজা ও উৎসব",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "তীর্থস্থান",
+    "from": 65,
+    "to": 76
+   },
+   {
+    "no": 9,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 77,
+    "to": 93
+   }
+  ],
+  "pages": 94,
+  "was": {
+   "id": "1hStfhnRzkyVi-LIJ65Z2XNn-Ul-2wfC2",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "সিদ্ধার্থ গৌতমের গৃহত্যাগ ও বুদ্ধত্ব লাভ",
+     "kept": 0,
+     "n": 90,
+     "why": "page"
+    }
+   ]
+  }
+ },
+ "1QFjU0WNeV-Z8L12r3OCiQvnWWXGeBGz2": {
+  "class": 3,
+  "chapters": [],
+  "pages": 92
+ },
+ "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
+  "class": 4,
+  "chapters": [],
+  "pages": 94
+ },
+ "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
+  "class": 4,
+  "chapters": [],
+  "pages": 94
  }
 }
