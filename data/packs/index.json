@@ -1913,7 +1913,22 @@
  },
  "1YZLzrxxV9ilCMLhj33ur8DLLkZwdQJ0Y": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Farewells, Introductions and Numbers",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 15,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -1965,11 +1980,28 @@
     "to": 130
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Z5HwPMDBDws7V1sZElU5MJMGxSO24hTQ": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "pic": 4
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -2051,7 +2083,11 @@
     "to": 162
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1v-UJd0z0etvwEsJ8-PJJycJ7yO6yDDwR": {
   "class": 3,
@@ -2594,7 +2630,20 @@
  },
  "1RYOeOd0ageeplzwlq-B5i6w8WXDh6YpF": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "pic": 6
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -2629,7 +2678,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1kYMrQAHAaUhQl9wXcM-lN6mBaImUWc1P": {
   "class": 3,
@@ -3736,7 +3789,22 @@
  },
  "1r7YPakhshZ2hFdcXKd7YEGAb0jLobmyS": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 7,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 7,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -3806,7 +3874,11 @@
     "to": 157
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1qOL7XPmYgemje2BP3hJhe_KLMA_BZ02X": {
   "class": 4,
@@ -4104,7 +4176,20 @@
  },
  "14dVD8wr3oNC3c2euW03vYAOiv82YwPUB": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Natural and Social Environment",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 8
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -4121,7 +4206,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1S_qPXciJZp6hRa_KOr-SDcsnM8zkAvHo": {
   "class": 4,
@@ -4582,7 +4671,42 @@
  },
  "1yAZpLRTVEtNVmjb8VMF3Mt9L93LwbHn8": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation: Worship and Prayers",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Ideal Lives",
+    "from": 19,
+    "to": 38
+   },
+   {
+    "no": 3,
+    "title": "Moral and Human Virtues",
+    "from": 39,
+    "to": 60
+   },
+   {
+    "no": 4,
+    "title": "Scriptures, Deities, Puja and Festivals, Yoga, Temples and Pilgrimage Sites",
+    "from": 61,
+    "to": 91
+   },
+   {
+    "no": 5,
+    "title": "Service to the Living Beings and Patriotism",
+    "from": 92,
+    "to": 109
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi": {
   "class": 4,
@@ -4606,15 +4730,100 @@
  },
  "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের জীবন ও সূত্র পিটক",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 27,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "নীতিশিক্ষা ও কর্ম",
+    "from": 40,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "পূজা-উৎসব ও ঐতিহাসিক স্থান",
+    "from": 57,
+    "to": 77
+   },
+   {
+    "no": 5,
+    "title": "জাতকে জীব ও প্রকৃতি",
+    "from": 78,
+    "to": 92
+   }
+  ],
+  "tv": 2
  },
  "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Life of Gautama Buddha and Sutta Piṭaka",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "Ideal Biography",
+    "from": 27,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "Moral Education and Kamma",
+    "from": 40,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "Worship-Festivals and Historical Places",
+    "from": 57,
+    "to": 77
+   },
+   {
+    "no": 5,
+    "title": "Living beings and Nature in the Jātaka",
+    "from": 78,
+    "to": 92
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "أَحَبُّ الله",
+    "from": 8,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "الدُّعَاء",
+    "from": 16,
+    "to": 16
+   }
+  ],
+  "tv": 2
  },
  "1E9Ui0d8La-tINZMjh13dhpKhad284PV1": {
   "class": 4,
@@ -4626,11 +4835,188 @@
  },
  "1qRP_0VDvqCyYDhkCX9mksfWKhGQNVtOV": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "খেলাধুলা ও আমাদের জীবন",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "সুস্থতার জন্য শরীরচর্চা",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 3,
+    "title": "খেলাধুলার জন্য পুষ্টি",
+    "from": 15,
+    "to": 21
+   },
+   {
+    "no": 4,
+    "title": "খেলাধুলায় মানসিক ও সামাজিক দক্ষতা",
+    "from": 21,
+    "to": 23
+   },
+   {
+    "no": 5,
+    "title": "খেলাধুলায় ইনজুরি ও প্রাথমিক চিকিৎসা",
+    "from": 24,
+    "to": 29
+   },
+   {
+    "no": 6,
+    "title": "অ্যাথলেটিকস",
+    "from": 30,
+    "to": 35
+   },
+   {
+    "no": 7,
+    "title": "ফুটবল",
+    "from": 36,
+    "to": 42
+   },
+   {
+    "no": 8,
+    "title": "ক্রিকেট",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 9,
+    "title": "কাবাডি",
+    "from": 48,
+    "to": 51
+   },
+   {
+    "no": 10,
+    "title": "ব্যাডমিন্টন",
+    "from": 52,
+    "to": 55
+   },
+   {
+    "no": 11,
+    "title": "সাঁতার",
+    "from": 56,
+    "to": 59
+   },
+   {
+    "no": 12,
+    "title": "দাবা",
+    "from": 60,
+    "to": 64
+   },
+   {
+    "no": 13,
+    "title": "আত্মরক্ষায় মার্শাল আর্ট (কারাতে/জুডো/তায়কোয়ানডো/উশু)",
+    "from": 65,
+    "to": 81
+   },
+   {
+    "no": 14,
+    "title": "খেলব মোরা, গড়ব দেশ",
+    "from": 82,
+    "to": 83
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1BoWwbX4morW9KHCCuQVGhluwtLQmDSBl": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "খেলাধুলা ও আমাদের জীবন",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "সুস্থতার জন্য শরীরচর্চা",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 3,
+    "title": "খেলাধুলার জন্য পুষ্টি",
+    "from": 15,
+    "to": 20
+   },
+   {
+    "no": 4,
+    "title": "খেলাধুলায় মানসিক ও সামাজিক দক্ষতা",
+    "from": 21,
+    "to": 23
+   },
+   {
+    "no": 5,
+    "title": "খেলাধুলায় ইনজুরি ও প্রাথমিক চিকিৎসা",
+    "from": 24,
+    "to": 29
+   },
+   {
+    "no": 6,
+    "title": "অ্যাথলেটিকস",
+    "from": 30,
+    "to": 35
+   },
+   {
+    "no": 7,
+    "title": "ফুটবল",
+    "from": 36,
+    "to": 42
+   },
+   {
+    "no": 8,
+    "title": "ক্রিকেট",
+    "from": 43,
+    "to": 47
+   },
+   {
+    "no": 9,
+    "title": "কাবাডি",
+    "from": 48,
+    "to": 51
+   },
+   {
+    "no": 10,
+    "title": "ব্যাডমিন্টন",
+    "from": 52,
+    "to": 55
+   },
+   {
+    "no": 11,
+    "title": "সাঁতার",
+    "from": 56,
+    "to": 59
+   },
+   {
+    "no": 12,
+    "title": "দাবা",
+    "from": 60,
+    "to": 64
+   },
+   {
+    "no": 13,
+    "title": "আত্মরক্ষায় মার্শাল আর্ট (কারাতে/জুডো/তায়কোয়ানদো/উশু)",
+    "from": 65,
+    "to": 81
+   },
+   {
+    "no": 14,
+    "title": "খেলব মোরা, গড়ব দেশ",
+    "from": 82,
+    "to": 83
+   }
+  ],
+  "tv": 2
  },
  "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC": {
   "class": 4,
@@ -4647,5 +5033,460 @@
  "11osUVZ660vAZuwqfXUfi1cphng8SATlj": {
   "class": 4,
   "chapters": []
+ },
+ "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK": {
+  "class": 5,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 3
+   }
+  ],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "তিতুমীর",
+    "from": 15,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "দূরের পাল্লা",
+    "from": 28,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "পত্র লিখি",
+    "from": 33,
+    "to": 36
+   },
+   {
+    "no": 5,
+    "title": "ঠিক আছে",
+    "from": 37,
+    "to": 40
+   },
+   {
+    "no": 6,
+    "title": "সুখ আর দুঃখ",
+    "from": 41,
+    "to": 46
+   },
+   {
+    "no": 7,
+    "title": "সাইক্লোন",
+    "from": 47,
+    "to": 50
+   },
+   {
+    "no": 8,
+    "title": "রয়্যাল বেঙ্গল টাইগার",
+    "from": 51,
+    "to": 55
+   },
+   {
+    "no": 9,
+    "title": "টুকটুক ও চিকু",
+    "from": 56,
+    "to": 61
+   },
+   {
+    "no": 10,
+    "title": "রাখাল ছেলে",
+    "from": 62,
+    "to": 67
+   },
+   {
+    "no": 11,
+    "title": "কুটির শিল্প",
+    "from": 68,
+    "to": 71
+   },
+   {
+    "no": 12,
+    "title": "শিষ্যের সাধনা",
+    "from": 72,
+    "to": 77
+   },
+   {
+    "no": 13,
+    "title": "পাখির মতো",
+    "from": 78,
+    "to": 82
+   },
+   {
+    "no": 14,
+    "title": "কুপোকাত",
+    "from": 83,
+    "to": 86
+   },
+   {
+    "no": 15,
+    "title": "সংকল্প",
+    "from": 87,
+    "to": 88
+   },
+   {
+    "no": 16,
+    "title": "স্মরণীয় যাঁরা বরণীয় যাঁরা",
+    "from": 89,
+    "to": 96
+   },
+   {
+    "no": 17,
+    "title": "মাটির নিচে পুরানো নগর",
+    "from": 97,
+    "to": 106
+   },
+   {
+    "no": 18,
+    "title": "ইচ্ছামতী",
+    "from": 107,
+    "to": 110
+   },
+   {
+    "no": 19,
+    "title": "ভাষার খেলা",
+    "from": 111,
+    "to": 115
+   },
+   {
+    "no": 20,
+    "title": "শিক্ষাগুরুর মর্যাদা",
+    "from": 116,
+    "to": 120
+   },
+   {
+    "no": 21,
+    "title": "বিদায় হজের ভাষণ",
+    "from": 121,
+    "to": 127
+   },
+   {
+    "no": 22,
+    "title": "আমরা তোমাদের ভুলব না",
+    "from": 128,
+    "to": 132
+   },
+   {
+    "no": 23,
+    "title": "পোস্টার লিখি, প্ল্যাকার্ড লিখি",
+    "from": 133,
+    "to": 142
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "180Qb4w0afqIXC3BNnf0hNOYI3a5ld98M": {
+  "class": 5,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 3
+   }
+  ],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বৈচিত্র্যময় বাংলাদেশ",
+    "from": 10,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "তিতুমীর",
+    "from": 15,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "দূরের পাল্লা",
+    "from": 28,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "পত্র লিখি",
+    "from": 33,
+    "to": 36
+   },
+   {
+    "no": 5,
+    "title": "ঠিক আছে",
+    "from": 37,
+    "to": 40
+   },
+   {
+    "no": 6,
+    "title": "সুখ আর দুখ",
+    "from": 41,
+    "to": 46
+   },
+   {
+    "no": 7,
+    "title": "সাইক্লোন",
+    "from": 47,
+    "to": 50
+   },
+   {
+    "no": 8,
+    "title": "রয়েল বেঙ্গল টাইগার",
+    "from": 51,
+    "to": 55
+   },
+   {
+    "no": 9,
+    "title": "টুকটুক ও চিকু",
+    "from": 56,
+    "to": 61
+   },
+   {
+    "no": 10,
+    "title": "রাখাল ছেলে",
+    "from": 62,
+    "to": 67
+   },
+   {
+    "no": 11,
+    "title": "কুটির শিল্প",
+    "from": 68,
+    "to": 71
+   },
+   {
+    "no": 12,
+    "title": "শিষ্যের সাধনা",
+    "from": 72,
+    "to": 77
+   },
+   {
+    "no": 13,
+    "title": "পাখির মতো",
+    "from": 78,
+    "to": 82
+   },
+   {
+    "no": 14,
+    "title": "কুপোকাত",
+    "from": 83,
+    "to": 86
+   },
+   {
+    "no": 15,
+    "title": "সংকল্প",
+    "from": 87,
+    "to": 88
+   },
+   {
+    "no": 16,
+    "title": "স্মরণীয় যাঁরা বরণীয় যাঁরা",
+    "from": 89,
+    "to": 96
+   },
+   {
+    "no": 17,
+    "title": "মাটির নিচে পুরানো নগর",
+    "from": 97,
+    "to": 100
+   },
+   {
+    "no": 18,
+    "title": "ইছামতী",
+    "from": 101,
+    "to": 105
+   },
+   {
+    "no": 19,
+    "title": "ভাষার খেলা",
+    "from": 106,
+    "to": 110
+   },
+   {
+    "no": 20,
+    "title": "শিক্ষাগুরুর মর্যাদা",
+    "from": 111,
+    "to": 117
+   },
+   {
+    "no": 21,
+    "title": "বিদায় হজের ভাষণ",
+    "from": 118,
+    "to": 122
+   },
+   {
+    "no": 22,
+    "title": "আমরা তোমাদের ভুলব না",
+    "from": 123,
+    "to": 128
+   },
+   {
+    "no": 23,
+    "title": "পোস্টার লিখি, প্ল্যাকার্ড লিখি",
+    "from": 129,
+    "to": 142
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3": {
+  "class": 5,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "At the Library",
+    "from": 6,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "Our School Garden",
+    "from": 12,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "Be Quiet, Please",
+    "from": 17,
+    "to": 20
+   },
+   {
+    "no": 4,
+    "title": "My Home District",
+    "from": 21,
+    "to": 28
+   },
+   {
+    "no": 5,
+    "title": "Student Council",
+    "from": 29,
+    "to": 34
+   },
+   {
+    "no": 6,
+    "title": "An Email from Indonesia",
+    "from": 35,
+    "to": 39
+   },
+   {
+    "no": 7,
+    "title": "The Sundarbans",
+    "from": 40,
+    "to": 43
+   },
+   {
+    "no": 8,
+    "title": "A Field Trip to Remember",
+    "from": 44,
+    "to": 51
+   },
+   {
+    "no": 9,
+    "title": "Get Ready to Listen",
+    "from": 52,
+    "to": 56
+   },
+   {
+    "no": 10,
+    "title": "Poem: The Swing",
+    "from": 57,
+    "to": 58
+   },
+   {
+    "no": 11,
+    "title": "Making Request",
+    "from": 59,
+    "to": 65
+   },
+   {
+    "no": 12,
+    "title": "Eating Healthy Food",
+    "from": 66,
+    "to": 73
+   },
+   {
+    "no": 13,
+    "title": "Quality Time Together",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 14,
+    "title": "The Champion Girl",
+    "from": 79,
+    "to": 83
+   },
+   {
+    "no": 15,
+    "title": "Poem: The Secret Song",
+    "from": 84,
+    "to": 86
+   },
+   {
+    "no": 16,
+    "title": "The Giving Tree",
+    "from": 87,
+    "to": 95
+   },
+   {
+    "no": 17,
+    "title": "The Air We Share",
+    "from": 96,
+    "to": 101
+   },
+   {
+    "no": 18,
+    "title": "Nakshi Kantha",
+    "from": 102,
+    "to": 104
+   },
+   {
+    "no": 19,
+    "title": "The Wind and the Sun",
+    "from": 105,
+    "to": 110
+   },
+   {
+    "no": 20,
+    "title": "Writing a Story",
+    "from": 111,
+    "to": 118
+   }
+  ],
+  "tv": 2
  }
 }
