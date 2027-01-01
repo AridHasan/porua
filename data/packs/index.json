@@ -10742,7 +10742,20 @@
  },
  "1juxm-8ZgKlW4m2twGcN_WxCOIxgutFsI": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমার পরিচয়",
+    "from": 10,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 66,
+    "again": 0
+   }
+  ],
   "toc": [
    {
     "no": 1,
@@ -11092,6 +11105,10 @@
   },
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1Gle2UMu8UaJAujE0LbJDKc08cUUfVmLw": {
@@ -11877,8 +11894,11 @@
    }
   ],
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1ToR2sJ-dayS025xrfdr6l5AyQDm1aepc": {
   "class": 1,
@@ -12000,12 +12020,29 @@
    "new": 1
   },
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1FD6BRuXHsmOatZdo-GIKZ2U76WMJk5ns": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "اَلْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ",
+    "from": 21,
+    "to": 44,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 81,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -12020,7 +12057,11 @@
     "from": 45,
     "to": 74
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1JfjUhlpW8v_Bwuj964sXw5D6700RYEjk": {
   "class": 2,
@@ -14656,14 +14697,462 @@
  "1bYZ6EKC19Q1Gv7OX_yQr8kRzpx9xFhcv": {
   "class": 4,
   "chapters": [],
-  "pages": 162
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 7,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "স্বাস্থ্যসুরক্ষা",
+    "from": 19,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "দুর্ঘটনা ও প্রাথমিক চিকিৎসা",
+    "from": 33,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 44,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 60,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "গতি ও বল",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 7,
+    "title": "প্রাকৃতিক সম্পদ",
+    "from": 79,
+    "to": 86
+   },
+   {
+    "no": 8,
+    "title": "মহাবিশ্ব",
+    "from": 87,
+    "to": 115
+   },
+   {
+    "no": 9,
+    "title": "আবহাওয়া",
+    "from": 116,
+    "to": 132
+   },
+   {
+    "no": 10,
+    "title": "তথ্য ও প্রযুক্তি",
+    "from": 133,
+    "to": 147
+   },
+   {
+    "no": 11,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 148,
+    "to": 157
+   }
+  ],
+  "was": {
+   "id": "1MYZZ6TnSVjxUoIeKpqaWNjix9iupW9BF",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1UBEZZoiGIiJv1RHjN2qLijMglKgqMZXA": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 11,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+    "from": 22,
+    "to": 30
+   },
+   {
+    "no": 3,
+    "title": "খাদ্য",
+    "from": 31,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকাল",
+    "from": 39,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের গঠন",
+    "from": 47,
+    "to": 59
+   },
+   {
+    "no": 6,
+    "title": "শক্তির রূপান্তর",
+    "from": 60,
+    "to": 70
+   },
+   {
+    "no": 7,
+    "title": "বলের ধারণা ও প্রয়োগ",
+    "from": 71,
+    "to": 84
+   },
+   {
+    "no": 8,
+    "title": "ভূমীরূপ",
+    "from": 85,
+    "to": 91
+   },
+   {
+    "no": 9,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 92,
+    "to": 102
+   },
+   {
+    "no": 10,
+    "title": "পৃথিবীর গতি",
+    "from": 103,
+    "to": 118
+   },
+   {
+    "no": 11,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 119,
+    "to": 130
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে প্রযুক্তি",
+    "from": 131,
+    "to": 150
+   },
+   {
+    "no": 13,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 151,
+    "to": 161
+   }
+  ],
+  "was": {
+   "id": "14ejrQyTTMfy5JDPDcnPOcekBAn1b9Kdf",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1YZLzrxxV9ilCMLhj33ur8DLLkZwdQJ0Y": {
   "class": 3,
-  "chapters": []
+  "chapters": [],
+  "pages": 130,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Greetings, Farewells, Introductions and Numbers",
+    "from": 6,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "My Friends, Family and Numbers",
+    "from": 26,
+    "to": 38
+   },
+   {
+    "no": 3,
+    "title": "Commands, Instructions, Requests and Numbers",
+    "from": 39,
+    "to": 52
+   },
+   {
+    "no": 4,
+    "title": "Let's Play with Sounds and Numbers",
+    "from": 53,
+    "to": 69
+   },
+   {
+    "no": 5,
+    "title": "Their Days",
+    "from": 70,
+    "to": 87
+   },
+   {
+    "no": 6,
+    "title": "Cleanliness",
+    "from": 88,
+    "to": 101
+   },
+   {
+    "no": 7,
+    "title": "Save Our Water",
+    "from": 102,
+    "to": 113
+   },
+   {
+    "no": 8,
+    "title": "Facts and Fables",
+    "from": 114,
+    "to": 130
+   }
+  ]
+ },
+ "1raf7-yWoW8S-2uyBEmKtSFydICkY24vM": {
+  "class": 5,
+  "chapters": [],
+  "pages": 171,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Habitats of Living Organisms",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "Interdependence of Living Organisms and the Environment",
+    "from": 11,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "Food",
+    "from": 24,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "Adolescence",
+    "from": 35,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "Structure of Matter",
+    "from": 43,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "Transformation of Energy",
+    "from": 52,
+    "to": 65
+   },
+   {
+    "no": 7,
+    "title": "Concept and Application of Force",
+    "from": 66,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "Landform",
+    "from": 78,
+    "to": 92
+   },
+   {
+    "no": 9,
+    "title": "Conservation of Environment",
+    "from": 93,
+    "to": 100
+   },
+   {
+    "no": 10,
+    "title": "Motion of the Earth",
+    "from": 101,
+    "to": 111
+   },
+   {
+    "no": 11,
+    "title": "Climate Change",
+    "from": 112,
+    "to": 129
+   },
+   {
+    "no": 12,
+    "title": "Technology in Our Lives",
+    "from": 130,
+    "to": 141
+   },
+   {
+    "no": 13,
+    "title": "Using Information and Communication Technology in Solving Problems",
+    "from": 142,
+    "to": 161
+   }
+  ],
+  "was": {
+   "id": "1uxtq4cD70VUTyQxkcnOBvBYj2WpzX3sh",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 2,
+    "title": "Congratulations! Well Done!",
+    "from": 8,
+    "to": 9
+   }
+  ],
+  "was": {
+   "id": "1MsLUFdmZoZ8qKSVH74rpXm-wQCHEESiB",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti": {
+  "class": 3,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের পরিবেশ",
+    "from": 1,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "আমাদের পরিবেশের বৈচিত্র্য",
+    "from": 11,
+    "to": 20
+   },
+   {
+    "no": 3,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশের বৈচিত্র্যের গুরুত্ব",
+    "from": 21,
+    "to": 34
+   }
+  ],
+  "was": {
+   "id": "15XHREkEQf7PioxmaVo7fW-EWLRKYrDEw",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6": {
+  "class": 3,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Our Environment",
+    "from": 9,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "We All Are Human",
+    "from": 15,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "Our History",
+    "from": 25,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "Our Culture",
+    "from": 39,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "Continents and Oceans",
+    "from": 46,
+    "to": 56
+   },
+   {
+    "no": 6,
+    "title": "Child's Roles in Family and School",
+    "from": 57,
+    "to": 65
+   },
+   {
+    "no": 7,
+    "title": "Child Rights and Safety",
+    "from": 66,
+    "to": 75
+   },
+   {
+    "no": 8,
+    "title": "Moral and Human Qualities",
+    "from": 76,
+    "to": 81
+   },
+   {
+    "no": 9,
+    "title": "Our Country",
+    "from": 82,
+    "to": 93
+   },
+   {
+    "no": 10,
+    "title": "Different Occupations",
+    "from": 94,
+    "to": 103
+   },
+   {
+    "no": 11,
+    "title": "Use of Money",
+    "from": 104,
+    "to": 108
+   },
+   {
+    "no": 12,
+    "title": "Addressing Emergency Situations",
+    "from": 109,
+    "to": 118
+   }
+  ],
+  "was": {
+   "id": "1WWn8zYXo56hGUYzl20_TJokOgr05ltig",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1GvjfZmZX_Hn52K0Oze38tfHKD6ZZ8RIb": {
+  "class": 4,
+  "chapters": [],
+  "pages": 122
+ },
+ "1S_qPXciJZp6hRa_KOr-SDcsnM8zkAvHo": {
+  "class": 4,
+  "chapters": [],
+  "pages": 122
  }
 }
