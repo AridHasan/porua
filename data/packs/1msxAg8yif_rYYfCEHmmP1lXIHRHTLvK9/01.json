@@ -6,9 +6,9 @@
  "from": 6,
  "to": 28,
  "by": "gemini-3.5-flash-lite",
- "checkedBy": "gemini-decision-2, gemma-4-31b-it",
- "made": "2027-01-01",
- "at": "2027-01-01T02:47:56.307Z",
+ "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-01T18:54:50.402Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -17,632 +17,721 @@
  "goal": "you can understand self-respect, build self-confidence, practice creativity, and value all forms of hard work in daily life.",
  "summary": [
   {
-   "h": "Creative thoughts and hard work bring true pleasure",
-   "t": "Think about finishing a drawing and feeling very happy inside. We get deep pleasure when we complete any task using our energy. To succeed, we must be strong in creative thoughts and ideas. Doing this requires applying both our physical strength and our intellectual labour.",
-   "ex": "When students in Dhaka build a science project together, they use both hands and bright ideas.",
-   "slip": "Some think only play brings joy. In truth, creating things through work brings the best pleasure.",
-   "key": "Creative thought and labour bring true pleasure.",
+   "h": "You feel strong inside when you create a new idea for your work",
+   "t": "Look at the clay toys made by potters in Rayer Bazar. They use new shapes because they have creative thoughts in their mind. These fresh ideas help you succeed in making things better. Having strong and creative thoughts inside your mind brings great pleasure to your daily work.",
+   "ex": "When you draw a new alpana design on your floor during Eid or Puja, you are using your own creative thoughts.",
+   "slip": "Some think only famous artists can be creative. In truth, every student uses creative thoughts when solving a daily problem in a new way.",
+   "key": "Fresh thoughts in your mind bring success and pleasure to work.",
    "show": {
     "k": "flow",
-    "title": "Steps to joyful work",
+    "title": "How creative thoughts build success",
     "a": [
-     "Creative thoughts",
-     "Physical labour",
-     "Intellectual labour",
-     "Completed task"
+     "New idea",
+     "Fresh shape",
+     "Better work",
+     "Pleasure"
     ],
     "b": [
-     "Thinking of new ideas",
-     "Using your body and hands",
-     "Using your brain to plan",
-     "Feeling great pleasure"
+     "Thinking in mind",
+     "Making clay toy",
+     "Succeeding well",
+     "Feeling happy"
     ]
    },
    "p": 6
   },
   {
-   "h": "Doing work makes you feel proud of yourself",
-   "t": "Think of a time you cleaned your room alone. You feel a sense of pride because you did it. This feeling of value for your own actions is called self-respect. When you work hard, your self-respect grows.",
-   "ex": "Nitu is a college student who helps her mother with house chores. She feels more respect for herself because she is useful at home.",
-   "slip": "Some think only big jobs bring respect. Actually, even small chores like washing your plate increase your self-respect.",
-   "key": "Work leads to pride, and pride is self-respect.",
+   "h": "Both your body and your brain work together to complete every task",
+   "t": "Lift a heavy sack of rice at the Dokkin Khan market, and your arms feel tired. Now try to solve a difficult math problem, and your head feels tired. When you use your muscles to move things, that is physical labour. When you use your brain to think and calculate, we call that intellectual labour.",
+   "ex": "A carpenter in Paltan uses physical labour to saw wood and intellectual labour to measure the exact size of a table.",
+   "slip": "Many think studying is not real work because your hands stay clean. In fact, thinking hard is hard intellectual labour.",
+   "key": "Physical labour uses muscles, while intellectual labour uses the brain.",
    "show": {
-    "k": "flow",
-    "title": "How work builds self-respect",
+    "k": "compare",
+    "title": "Physical labour | Intellectual labour",
     "a": [
-     "Start a task",
-     "Put in effort",
-     "Finish the work",
-     "Feel proud"
+     "Main part used",
+     "Bangladesh example",
+     "How you feel"
     ],
     "b": [
-     "Decide to clean the yard",
-     "Sweep and pick up leaves",
-     "The yard looks beautiful",
-     "You feel good about yourself"
+     "Muscles and limbs",
+     "Pulling a rickshaw in Dhaka",
+     "Tired arms and legs"
+    ],
+    "c": [
+     "Brain and mind",
+     "Solving a sum in school",
+     "Tired head and eyes"
     ]
    },
    "p": 6
   },
   {
-   "h": "You can find strength in your spirit, not just your body",
-   "t": "Look at Aziz in your class. He lost his left leg in an accident and uses crutches to walk. Even so, he stands first in school examinations. His good behavior makes everyone love him. This shows that your mind and spirit are stronger than your physical body.",
-   "ex": "A student who cannot walk well might still be the top scorer in a math test. This shows talent is in the mind.",
-   "slip": "Many think a person is only as strong as their muscles. In fact, true strength is in your character and your mind.",
-   "key": "Spirit and mind are stronger than the physical body.",
-   "p": 6
-  },
-  {
-   "h": "We can learn different ways to value ourselves and our work.",
-   "t": "Look at the people around you. Some people work with their hands, and some work with their minds. Some people believe in themselves, and some create new things. We call these values: self-respect, self-confidence, creativity, physical labour, and intellectual labour.",
-   "ex": "A farmer in Bogra Bogra works with his body to grow crops. A teacher in a school in Dhaka is using intellectual labour.",
-   "slip": "Some people think physical and intellectual labour are different kinds of work. In fact, they are both important and equal.",
-   "key": "Different types of work and values help us grow.",
+   "h": "You understand self-respect, self-confidence, creativity, and labour.",
+   "t": "Look around your home and school in Bangladesh to see people doing different tasks. Some tasks need muscle power while others need your thinking brain. When you learn to value your own abilities and actions, you build self-respect and self-confidence. This lesson helps you understand these qualities along with creativity and labour.",
+   "ex": "Think of a mason building a brick wall in Dhaka; he uses physical labour and his creative mind together.",
+   "slip": "Some think only high officials do real work, but all honest labour matters equally.",
+   "key": "Self-respect and confidence grow through honest physical and intellectual labour.",
    "show": {
     "k": "tree",
-    "title": "Ways to value yourself",
+    "title": "Core qualities at work",
     "a": [
-     "Physical labour",
-     "Intellectual labour",
-     "Creativity",
      "Self-respect",
-     "Self-confidence"
+     "Self-confidence",
+     "Creativity",
+     "Labour"
     ],
     "b": [
-     "Using your body",
-     "Using your mind",
-     "Making new things",
-     "Honouring your identity",
-     "Trusting your skills"
+     "Honouring your work",
+     "Trusting your skills",
+     "Making new ideas",
+     "Physical and mental effort"
     ]
    },
    "p": 6
   },
   {
-   "h": "Self-respect means holding honour for your own identity and actions",
-   "t": "When you look at your own name and actions with honour, you have self-respect. Breaking down the word, self means own and respect means honour. Nitu showed this by helping her mother cheerfully without feeling ashamed of household work.",
-   "ex": "Cleaning your own study table without waiting for your mother shows your self-respect.",
-   "slip": "Many think self-respect means showing off wealth, but it actually means honouring your own honest work.",
-   "key": "Self-respect is honouring your own identity and honest work.",
+   "h": "You know yourself by what you do and think",
+   "t": "Think about how you study, draw, or help your mother cook. Your body moves to do the work, and your mind plans how to do it well. When you put your physical strength and your clever thinking together, we call it labour. This effort makes you respect yourself and trust your own abilities.",
+   "ex": "When Rina sews a Nakshi Kantha, her fingers move the needle and her mind chooses the colorful thread patterns.",
+   "slip": "Some think only office work is labour, but moving your muscles for any task is physical labour.",
+   "key": "Labour uses both your body and your brain.",
    "show": {
     "k": "compare",
-    "title": "Self-respect | Meaning",
+    "title": "Body work | Mind work",
     "a": [
-     "Word part",
-     "Action"
+     "Sweeping the floor",
+     "Solving a math sum",
+     "Making a paper boat"
     ],
     "b": [
-     "Self = own",
-     "Doing household chores"
+     "Using hands",
+     "Thinking",
+     "Cutting and folding"
     ],
     "c": [
-     "Respect = honour",
-     "Feeling proud and happy"
+     "Using brain",
+     "Writing",
+     "Imagining a shape"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "You honour your own name and honest work.",
+   "t": "Imagine Nitu cheerfully helping her mother with housework instead of feeling ashamed. She knows that every honest chore builds pride in who she is. When you value your own name and actions, you hold true dignity. Self means own and respect means honour, so this feeling is called self-respect.",
+   "ex": "In Rajshahi, twelve-year-old Karim cleans his own study table and two pairs of shoes every Friday without waiting for his mother.",
+   "slip": "Many students think self-respect comes from wearing expensive clothes or showing off wealth. In truth, it comes from taking pride in your own honest actions.",
+   "key": "Self-respect means honouring your own identity and honest work.",
+   "show": {
+    "k": "parts",
+    "title": "Self-respect",
+    "a": [
+     "Self",
+     "Respect"
+    ],
+    "b": [
+     "Your own identity",
+     "Honour for honest actions"
     ]
    },
    "p": 7
   },
   {
-   "h": "Your character is more important than your body",
-   "t": "Imagine a student who cannot walk but always smiles and studies hard. People love him not for his legs, but for his kindness and brain. This shows that our value comes from our behavior and will. True respect comes from how we treat others.",
-   "ex": "Aziz lost his leg in an accident and uses crutches. He stands first in school because he focuses on his studies and behaves well.",
-   "key": "Good behavior and hard work earn the most respect.",
-   "show": {
-    "k": "compare",
-    "title": "Body | Character",
-    "a": [
-     "Physical state",
-     "Behavior",
-     "Achievement"
-    ],
-    "b": [
-     "May be weak or injured",
-     "Kind and polite",
-     "Wins through hard work"
-    ],
-    "c": [
-     "Does not define value",
-     "Earns love from all",
-     "Earns true respect"
-    ]
-   },
-   "p": 7
-  },
-  {
-   "h": "A self-respected person performs duties and respects others",
-   "t": "A person with self-respect does their work well without feeling ashamed. Taposh and Shagor showed this by listening to each other's ideas without fighting. Respecting another person's view is a sign of your own self-respect.",
-   "ex": "If a friend suggests a different way to solve a puzzle, listen to them instead of ignoring them.",
-   "slip": "Some think being loud makes you strong, but listening shows true confidence.",
-   "key": "Do your work well and listen to everyone.",
-   "show": {
-    "k": "flow",
-    "title": "Traits of a self-respected person",
-    "a": [
-     "Do your duty",
-     "Know your limits",
-     "Listen to others"
-    ],
-    "b": [
-     "Complete all your tasks",
-     "Understand what you can do",
-     "Respect different opinions"
-    ]
-   },
-   "p": 8
-  },
-  {
-   "h": "Respecting others is a part of respecting yourself",
-   "t": "Listen to a friend who has a different idea than yours. You do not have to agree, but you must listen politely. When you value another person's thoughts, you show that you are a mature person. This is how you show respect for others' opinions.",
-   "ex": "Taposh and Shagor discuss a teacher's lecture. They listen to each other's views without fighting.",
-   "slip": "Many think respecting someone means agreeing with everything they say. Respect means listening politely even if you disagree.",
-   "key": "Value others' opinions to show your own maturity.",
-   "show": {
-    "k": "flow",
-    "title": "Handling a different opinion",
-    "a": [
-     "Friend speaks",
-     "You listen",
-     "You think",
-     "You respond"
-    ],
-    "b": [
-     "They share a new idea",
-     "You stay quiet and attentive",
-     "You consider their point",
-     "You speak politely"
-    ]
-   },
-   "p": 8
-  },
-  {
-   "h": "Knowing who you are helps you grow",
-   "t": "Look at your favorite hobby or the place where you live. These things make you who you are. Being aware of your identity, your home, and what you love is part of self-respect. It helps you understand your place in the world.",
-   "ex": "A student who knows they love drawing and lives in a fishing village understands their unique identity.",
-   "key": "Self-respect starts with knowing yourself and your world.",
+   "h": "You define yourself by your actions and your surroundings",
+   "t": "Look at Nitu, who helps her mother at home every day. She feels proud because her work shows she cares for her family. Knowing who you are and what you love is called self-identity. This awareness helps you build your own self-respect.",
+   "ex": "Nitu feels good when she cleans the kitchen because she knows she is a helpful daughter.",
+   "key": "Self-respect starts with knowing your own worth.",
    "show": {
     "k": "tree",
-    "title": "Parts of Self-Identity",
+    "title": "Parts of self-respect",
     "a": [
-     "Self-Identity",
+     "Self-identity",
      "Surroundings",
      "Passions"
     ],
     "b": [
      "Knowing your name and values",
-     "Knowing your village or city",
-     "Knowing what you love to do"
+     "Caring for your home and school",
+     "Doing what you truly love"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "True strength comes from how you face your challenges",
+   "t": "Aziz lost his leg, but he still studies hard and treats everyone kindly. He does not let his physical condition stop his success in school. People respect him because he works hard despite his difficulties. This shows that dignity is earned through your actions, not just your body.",
+   "ex": "Even if you cannot run fast, you can still be the best student in your class.",
+   "slip": "Some think dignity is about being perfect, but it is about doing your best.",
+   "key": "Dignity is earned through honest work.",
+   "p": 7
+  },
+  {
+   "h": "Helping with household work increases your self-respect.",
+   "t": "Watch Nitu, a college student in your neighborhood, as she finishes her studies and helps her mother cook. She does not feel small doing chores at home. Instead, sharing family responsibilities makes her feel proud. Taking part in daily housework like this increases your self-respect.",
+   "ex": "Rina helps her father clean their small grocery shop in Sylhet after school every afternoon.",
+   "slip": "Many students think household chores are only for parents, but helping out builds your own dignity.",
+   "key": "Helping with chores at home builds your self-respect.",
+   "show": {
+    "k": "flow",
+    "title": "Nitu helps at home",
+    "a": [
+     "Finish college study",
+     "Join mother in kitchen",
+     "Complete daily chores",
+     "Feel proud inside"
+    ],
+    "b": [
+     "Focus on education",
+     "Support the family",
+     "Work with dedication",
+     "Gain deep self-respect"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Good behavior and hard work earn love despite physical challenges.",
+   "t": "Imagine Aziz, a talented student in your school who lost his left leg in an accident. He walks using crutches to move around the classroom every day. Because he always behaves well and stands first in exams, everyone loves him. Overcoming physical hardship with a smile shows true inner strength.",
+   "ex": "A blind student in a Rajshahi school wins prizes in recitation by practicing hard every evening.",
+   "slip": "Some believe a physical disability stops a person from success, but strong character matters most.",
+   "key": "Good behavior and determination make you respected by everyone.",
+   "show": {
+    "k": "compare",
+    "title": "Challenge | Response",
+    "a": [
+     "Body movement",
+     "Study result",
+     "Friendliness",
+     "Community view"
+    ],
+    "b": [
+     "Uses crutches",
+     "Stands first in school",
+     "Shows good behavior",
+     "Loved by everyone"
+    ],
+    "c": [
+     "Lost left leg",
+     "Talented student",
+     "Kind to others",
+     "Respected locally"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Doing your duty and listening to others shows self-respect.",
+   "t": "Watch Taposh in class listening calmly while his friend shares a different idea. He does not quarrel because listening shows he values other people's thoughts. You also stay honest when you know your own physical and mental limits. Doing every lawful duty without shyness and respecting opinions proves your self-respect.",
+   "ex": "During a group discussion in a Comilla school, Rafiq quietly hears three teammates' ideas before sharing his own plan.",
+   "slip": "Some think shouting loudest in a debate makes you strong. Actually, strong self-respect means doing your duty and listening calmly to others.",
+   "key": "Do your duty well, know your limits, and respect every opinion.",
+   "show": {
+    "k": "tree",
+    "title": "Signs of self-respect",
+    "a": [
+     "Lawful duty",
+     "Own limits",
+     "Others' opinions"
+    ],
+    "b": [
+     "Finish tasks properly",
+     "Know your strengths",
+     "Listen without quarrelling"
     ]
    },
    "p": 8
   },
   {
-   "h": "Dignity is gained only through honest work",
-   "t": "Look at a worker sweeping the school yard cleanly. When you do any job with honesty, people respect you. Dignity and honour are never given for free; they are gained only through work. This means your value grows every time you work hard.",
-   "ex": "A tailor in the local market who stitches shirts neatly earns the respect of the whole village.",
-   "slip": "Many think sitting idle makes you look important. In fact, true dignity comes only from active work.",
-   "key": "Dignity and respect belong to those who work.",
+   "h": "Respecting others means listening to their ideas",
+   "t": "Taposh and Shagor talk about their teacher's lesson together. They listen to each other even when they disagree. When you value another person's opinion, you show them respect. This makes your own ideas stronger through conversation.",
+   "ex": "If your friend thinks a math problem is easy, listen to how they solved it.",
+   "key": "Listen well to learn more.",
+   "p": 8
+  },
+  {
+   "h": "A person with self-respect feels shame when doing unfair deeds",
+   "t": "Take a moment to think when someone takes a sweet that does not belong to them. A person who respects themselves will feel a warm flush of shame inside their heart for doing that unfair deed. This inner feeling stops them from doing wrong things again. When you feel shame for bad actions, you show true self-respect.",
+   "ex": "If you accidentally take your classmate's pen, your honest heart feels shame and you return it right away.",
+   "slip": "Some think feeling shame is a sign of weakness. In truth, feeling shame for unfair deeds is the first sign of a strong, self-respecting person.",
+   "key": "Feeling shame for unfair deeds proves you have self-respect.",
    "p": 9
   },
   {
-   "h": "Fair actions show our self-respect",
-   "t": "Imagine checking a list of daily tasks with yes or no answers. A self-respected person always feels shame for unfair deeds. They speak in a low voice so they do not disturb others around them. They also obey all school rules gladly.",
-   "ex": "Waiting quietly in the school assembly line in Khulna shows you respect your classmates.",
-   "slip": "Some think shouting proves you are brave. Actually, speaking softly and following rules show true self-respect.",
-   "key": "Fair actions and quiet obedience show self-respect.",
+   "h": "Speaking softly and obeying school rules show respect for others",
+   "t": "Sit in your classroom when the head teacher is talking on the assembly ground. You keep your voice low so you do not disturb your friends nearby. You also follow every single rule of your school without arguing. Doing these polite things every day is how a self-respected person acts.",
+   "ex": "When you enter the library at your school in Sylhet, you walk quietly and follow the reading rules.",
+   "slip": "Many think rules are only there to punish students. In fact, obeying rules peacefully shows your high self-respect.",
+   "key": "Low voice and obeying rules show you respect everyone around you.",
    "show": {
-    "k": "compare",
-    "title": "Respectful habits | Unfair habits",
+    "k": "flow",
+    "title": "Steps of respectful action in school",
     "a": [
-     "Voice level",
+     "Quiet voice",
      "School rules",
-     "Wrong deeds"
+     "Self-respect"
     ],
     "b": [
-     "Low and polite",
-     "Obeyed gladly",
-     "Feeling deep shame"
-    ],
-    "c": [
-     "Loud and noisy",
-     "Broken often",
-     "Feeling no regret"
+     "Not disturbing others",
+     "Obeying every rule",
+     "Gaining true dignity"
     ]
    },
    "p": 9
   },
   {
-   "h": "Physical labour is the foundation of our daily comfort",
-   "t": "People who pull rickshaws or work in fields do hard physical labour. Our lives are easy because they work to provide food and transport. We show respect by being kind to them and helping them when they rest.",
-   "ex": "Offering a glass of water to the person cleaning your school yard is a way to show respect.",
-   "slip": "Some think physical work is lowly, but it is actually very important for society.",
-   "key": "Respect those who do hard physical work.",
+   "h": "Dignity is gained only through work.",
+   "t": "Sit quietly and think about how people view someone who sits idle all day. Respect does not come from sitting empty-handed or wearing fine clothes. When you sweat and put effort into doing tasks yourself, people praise your character. Dignity is gained only through work.",
+   "ex": "A rickshaw puller in Khulna earns his own living with honesty, holding his head high with true dignity.",
+   "slip": "Some think status comes from wealth alone, but true dignity comes from honest work.",
+   "key": "True dignity is earned only through honest work.",
+   "p": 9
+  },
+  {
+   "h": "You can identify self-respecting actions by checking daily statements.",
+   "t": "Read through a list of daily statements about your habits and choices at school. For each statement, you must decide if the action shows self-respect or not. Writing Yes or No for seven different work statements helps you identify these actions. This exercise trains your mind to choose honorable paths.",
+   "ex": "You check if copying homework from a friend shows self-respect and write No.",
+   "slip": "Some think all actions are equal, but testing them with a checklist shows the difference.",
+   "key": "Evaluate your daily actions to practice self-respect.",
+   "show": {
+    "k": "parts",
+    "title": "Activity checklist for self-respect",
+    "a": [
+     "Read statement",
+     "Think about action",
+     "Decide value",
+     "Write Yes or No"
+    ],
+    "b": [
+     "Look at the task",
+     "Check honesty",
+     "See if it builds dignity",
+     "Mark your answer"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Hard workers deserve our respect because they make life easy.",
+   "t": "Think of a rickshaw puller sweating in the sun or a farmer planting rice. Boatmen and field workers use heavy muscle power to carry us and grow food. Without their daily toil, our towns and homes could not run smoothly. Work done mostly with body strength is called physical labour, and deserves our care. Always speak kindly to workers and serve them well when they take rest.",
+   "ex": "In Barishal, Salma pours a cool glass of safe drinking water for the school gardener resting after cutting grass for two hours.",
+   "slip": "Some people look down on physical labour as lowly work. In fact, physical workers build the comfort we enjoy every single day.",
+   "key": "Physical labour powers daily life, so respect and care for every worker.",
    "show": {
     "k": "tree",
-    "title": "Types of physical labour",
+    "title": "Examples of physical labour",
     "a": [
      "Rickshaw pulling",
      "Rowing boats",
      "Field work"
     ],
     "b": [
-     "Carries people to school",
-     "Helps cross the river",
-     "Grows rice for meals"
+     "Carrying people",
+     "Crossing rivers",
+     "Growing crops"
     ]
    },
    "p": 10
   },
   {
-   "h": "Standing up for fair treatment builds dignity",
-   "t": "Jagadish Chandra Basu was a professor who was paid less than others because of his nationality. He protested this unfairness by working for three years without pay until they paid him equally. Standing up for what is right shows great dignity.",
-   "ex": "If a teacher gives one student a grade they did not earn, speaking up politely about the rules is fair.",
-   "slip": "Some think you must always be quiet, but peaceful protest is a way to fix injustice.",
-   "key": "Stand up for fairness with dignity.",
+   "h": "You build dignity when you peacefully refuse unfair treatment.",
+   "t": "Imagine doing the exact same job as someone else for less pay. Jagadish Chandra Basu faced this after returning from London as a top scholar. He got temporary work with only two-thirds of an English professor's pay. He worked three years without taking salary until the authority paid equal wages. Standing firmly against injustice without fear protects your true dignity.",
+   "ex": "In a Sylhet cricket match, captain Tariq refused to accept an unfair rule that kept two younger players off the field.",
+   "slip": "Many think staying silent before unfair rules keeps the peace. In truth, peaceful protest like Basu's wins fair treatment and self-respect.",
+   "key": "Never accept unfair treatment; stand firm peacefully for equal respect.",
    "show": {
     "k": "time",
     "title": "Jagadish Chandra Basu's protest",
     "a": [
-     "Start",
-     "Protest",
-     "Victory"
+     "Year 1: Unfair post",
+     "Years 1 to 3",
+     "Final victory"
     ],
     "b": [
-     "Paid less than others",
-     "Worked for free",
-     "Won equal pay"
+     "Paid two-thirds salary",
+     "Taught without any pay",
+     "Received equal salary"
     ]
    },
    "p": 10
   },
   {
-   "h": "Cleanliness shows you value yourself",
-   "t": "See a person with neat clothes and combed hair. They look ready and disciplined. When you keep your body and clothes clean, you tell the world you care for yourself. This tidiness is a visible sign of self-respect.",
-   "ex": "Washing your face and wearing a clean school uniform every morning shows you respect your role as a student.",
-   "key": "A clean appearance is a mirror of self-respect.",
+   "h": "Cleanliness is a sign of self-respect",
+   "t": "Look at your clothes and your desk today. Keeping yourself clean and tidy shows that you value your own life. It tells others that you have self-respect. A tidy person is ready to do good work.",
+   "ex": "Wash your school uniform every week to show you care about your identity.",
+   "key": "Tidy habits show a tidy mind.",
    "show": {
-    "k": "compare",
-    "title": "Untidy | Tidy",
+    "k": "parts",
+    "title": "Signs of self-respect",
     "a": [
-     "Appearance",
-     "Feeling",
-     "Message"
+     "Clean clothes",
+     "Tidy books",
+     "Polite words"
     ],
     "b": [
-     "Dirty clothes, messy hair",
-     "Feels lazy or ignored",
-     "Does not care for self"
-    ],
-    "c": [
-     "Clean clothes, neat hair",
-     "Feels fresh and ready",
-     "Values their own identity"
+     "Shows you care",
+     "Shows you are organized",
+     "Shows you respect others"
     ]
    },
    "p": 10
   },
   {
-   "h": "Standing up for fairness brings dignity",
-   "t": "Imagine being paid less than others for the same work. It feels unfair and hurtful. If you politely but firmly refuse this unfairness, you protect your dignity. This means you value your work enough to demand a fair reward.",
-   "ex": "Professor Jagadish Chandra Basu refused his salary for three years because English men were paid more for the same work. He won when the authority surrendered.",
-   "slip": "Some think protesting is being rude. Protesting unfairness politely is actually a sign of high self-respect.",
-   "key": "Do not accept unfairness; stand up for your dignity.",
+   "h": "Writing stories on colorful posters and hanging them on the wall shares ideas",
+   "t": "Take a big sheet of white paper and write an inspiring story with your pen. Then use tape to hang that poster firmly on your classroom wall for everyone to read. When your friends walk past and read your words, they learn new thoughts. This creative classroom activity lets you share your voice with the whole school.",
+   "ex": "Students in Class 6 at the local high school write stories about honesty on chart paper and stick them near the door.",
+   "key": "Writing stories on posters and hanging them on walls shares good ideas.",
    "show": {
-    "k": "flow",
-    "title": "Fighting for fairness",
+    "k": "parts",
+    "title": "Making a wall poster",
     "a": [
-     "Unfair treatment",
-     "Protest",
-     "Firm stand",
-     "Justice"
+     "White paper",
+     "Story writing",
+     "Hanging up"
     ],
     "b": [
-     "Paid less than others",
-     "Say it is not right",
-     "Refuse the unfair pay",
-     "Authority gives fair pay"
-    ]
-   },
-   "p": 10
-  },
-  {
-   "h": "Writing and hanging posters share good stories",
-   "t": "Take a large paper and write an inspiring story on it. Then hang your colourful poster firmly on the classroom wall. When others read it, they learn good lessons about work and life. This is a creative way to share ideas.",
-   "ex": "Students in Rajshahi draw posters about cleanliness and hang them near the school gate.",
-   "slip": "Some think writing stories is only for notebooks. In fact, hanging posters lets everyone share the learning.",
-   "key": "Hang your stories on the wall to inspire all.",
-   "show": {
-    "k": "flow",
-    "title": "Making and showing posters",
-    "a": [
-     "Write story",
-     "Make poster",
-     "Hang on wall",
-     "Others read"
-    ],
-    "b": [
-     "Put ideas on paper",
-     "Make it look neat",
-     "Attach to classroom wall",
-     "Share lessons with friends"
+     "The clean base",
+     "Putting thoughts in words",
+     "Fixing it on the wall"
     ]
    },
    "p": 11
   },
   {
-   "h": "Self-confidence is reliance on your own knowledge and skills",
-   "t": "When you stand before the class to speak without fear, you are showing self-confidence. Rakib showed this while giving a speech at the Annual Prize Giving Ceremony. Self-confidence means full reliance on your own ability to work.",
-   "ex": "Raising your hand to solve a hard math problem on the blackboard shows self-confidence.",
-   "slip": "Some confuse blind boasting with self-confidence, but real confidence comes from true skill.",
-   "key": "Self-confidence is reliance on your own working skills.",
+   "h": "Self-confidence grows when you trust your own real skills.",
+   "t": "Think of Rakib speaking at his annual prize ceremony without any fear. His hands do not shake because he prepared his speech well before coming. When you practice a skill, you know you can handle the task. Trusting your own knowledge, ability, and working skills is called self-confidence.",
+   "ex": "In Bogura, Class 6 student Tasnim raises her hand to solve a tough fraction sum on the board after practicing ten sums at home.",
+   "slip": "Some confuse loud boasting with self-confidence. Real self-confidence is quiet trust built on knowledge and practice.",
+   "key": "Self-confidence is trusting your own knowledge, ability, and skills.",
    "show": {
-    "k": "parts",
-    "title": "Self-confidence components",
+    "k": "flow",
+    "title": "How self-confidence works",
     "a": [
-     "Knowledge",
-     "Ability",
-     "Working skills"
+     "Gain knowledge",
+     "Practice skills",
+     "Trust yourself",
+     "Speak without fear"
     ],
     "b": [
-     "What you have learned",
-     "Power to do tasks",
-     "Practical skills"
+     "Learn the subject well",
+     "Build working ability",
+     "Rely on real skill",
+     "Finish the task calmly"
     ]
    },
    "p": 12
   },
   {
-   "h": "Confidence comes from trying and learning",
-   "t": "Watch a student raise their hand in class. They are not afraid to be wrong because they want to learn. This belief in your own ability to act or speak is self-confidence. It grows when you practice and face your fears.",
-   "ex": "Rakib speaks at the annual prize-giving ceremony without fear. He believes in his ability to speak well.",
-   "key": "Self-confidence is believing you can do it.",
+   "h": "Self-confidence is trusting your real skills",
+   "t": "Rakib speaks on stage without fear because he practiced his speech. Nitu wears a life jacket to swim safely. These students trust their skills, which is called self-confidence. It is not about magic, but about knowing what you can actually do.",
+   "ex": "If you want to sing, practice every day until you feel ready for the stage.",
+   "slip": "Some think confidence is just wishing for success, but it requires real skill.",
+   "key": "Trust your skills, not just your wishes.",
    "show": {
-    "k": "tree",
-    "title": "Ways to show Confidence",
+    "k": "flow",
+    "title": "Building confidence",
     "a": [
-     "Speaking",
-     "Learning",
-     "Participating"
+     "Practice",
+     "Preparation",
+     "Action"
     ],
     "b": [
-     "Giving a speech in public",
-     "Taking a swimming lesson",
-     "Asking questions in class"
+     "Learn the skill",
+     "Get ready safely",
+     "Do the task"
     ]
    },
    "p": 12
   },
   {
-   "h": "Over-confidence without skill leads to failure",
-   "t": "Habu thought he was a great wrestler and tried to jump from a hill to fly. He did not have the skills to fly, so he fell and got hurt. This is over-confidence, which is a false belief in your own power.",
-   "ex": "Trying to swim in a deep pond without learning how first is over-confidence.",
-   "slip": "Some think wishing hard is enough, but you must actually practice the skill.",
-   "key": "Know your limits; avoid over-confidence.",
+   "h": "Lesson-5 introduces self-confidence.",
+   "t": "Turn to Lesson-5 in your book to explore the power of believing in yourself. When you trust your own abilities to finish a tough task without shaking, you practice self-confidence. This chapter introduces self-confidence to help you face challenges bravely. Let us see how this works in real life situations.",
+   "ex": "A young girl in Barishal prepares to speak on stage for the first time by breathing deeply.",
+   "slip": "Some think confidence is something you are born with, but it grows when you try new things.",
+   "key": "Lesson-5 introduces self-confidence to help you face challenges.",
+   "p": 12
+  },
+  {
+   "h": "Pictures show students displaying self-confidence in different situations.",
+   "t": "Look at the pictures in your lesson showing students acting without fear. Rakib speaks bravely at an annual prize-giving ceremony on stage. Nitu learns swimming in a pool while wearing a bright life jacket. Other students raise their hands high in class after finishing a lesson.",
+   "ex": "A boy in Bogura stands up in front of the assembly to read out the daily news.",
+   "slip": "Some feel that making mistakes means you have no confidence, but trying anyway is what counts.",
+   "key": "Confidence shows when you speak, learn, and answer without fear.",
+   "show": {
+    "k": "flow",
+    "title": "Scenes of self-confidence",
+    "a": [
+     "Rakib on stage",
+     "Nitu in pool",
+     "Classroom session"
+    ],
+    "b": [
+     "Speaks without fear at prize-giving",
+     "Wears life jacket for swimming class",
+     "Raises hand to answer teacher"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Believing you can do impossible things without skill is dangerous.",
+   "t": "Suppose someone jumps into a deep river without ever learning how to swim. In a folk tale, Habu jumped off a hill thinking he could fly. Without wings or real skill, he fell hard and lost his life. Believing a false idea without knowing your limits is dangerous over-confidence. True confidence always checks your real preparation before taking a big risk.",
+   "ex": "In Chandpur, a boy who only swam in a small pond jumped into the wide Padma River without a life jacket and nearly drowned.",
+   "slip": "Many think wishing very hard will keep them safe in a risky task. In fact, wishful thinking without training is over-confidence and leads to harm.",
+   "key": "Know your limits and prepare well; never trust blind over-confidence.",
    "show": {
     "k": "compare",
     "title": "Self-confidence | Over-confidence",
     "a": [
-     "Basis",
+     "What it trusts",
+     "Preparation",
      "Result"
     ],
     "b": [
-     "Real ability and skills",
-     "Success in work"
+     "Real skills and limits",
+     "Trained and ready",
+     "Safe success"
     ],
     "c": [
-     "False belief without wings",
+     "False wishes",
+     "No training or tools",
      "Harm and failure"
     ]
    },
    "p": 13
   },
   {
-   "h": "Believing without skill is dangerous",
-   "t": "Imagine a man who thinks he can fly just because he eats a lot. He jumps from a hill and gets hurt. This is not confidence; it is a wrong belief. True confidence is based on real skill and knowledge, not just a feeling.",
-   "ex": "Habu thought he was a great wrestler and could fly. He jumped from a hill and died because he had over-confidence.",
-   "slip": "Many think being 'very confident' is always good. Confidence without skill is actually over-confidence and is risky.",
-   "key": "Confidence needs skill; without skill, it is just a dream.",
-   "show": {
-    "k": "compare",
-    "title": "Self-Confidence | Over-Confidence",
-    "a": [
-     "Basis",
-     "Action",
-     "Result"
-    ],
-    "b": [
-     "Based on skill and practice",
-     "Tries things they are trained for",
-     "Success or learning"
-    ],
-    "c": [
-     "Based on wrong beliefs",
-     "Tries things they cannot do",
-     "Failure or injury"
-    ]
-   },
+   "h": "Over-confidence is a dangerous mistake",
+   "t": "Habu ate a lot and thought he could fly by jumping from a hill. He did not have the skill to fly, so he got hurt. This was over-confidence, which is a false belief in your own power. Always check if your belief matches your real ability.",
+   "ex": "Do not try to climb a tall tree just because you saw a monkey do it.",
+   "slip": "Some think confidence means you can do anything, but you must know your limits.",
+   "key": "Know your limits to stay safe.",
    "p": 13
   },
   {
-   "h": "Conquering obstacles with self-confidence like Musa Ibrahim",
-   "t": "When Musa Ibrahim climbed Mount Everest, he faced oxygen shortage and life-threatening dangers. Despite all obstacles, he did not submit to defeat and became the first Bangladeshi conqueror. Self-confidence helps us overcome the hardest obstacles in life.",
-   "ex": "Continuing your studies despite falling sick before exam weeks shows true resilience.",
-   "slip": "Some give up at the first sign of trouble, but self-confidence keeps you struggling till the end.",
-   "key": "Self-confidence is the master key to success.",
+   "h": "Self-confidence helps you push through the hardest dangers.",
+   "t": "High on Mount Everest, the air is thin and freezing winds blow hard. Musa Ibrahim faced low oxygen and deadly cold as he climbed upward. He refused to quit because years of training gave him strong inner trust. By not giving up, he became the first Bangladeshi to reach the peak. Self-confidence keeps you fighting through obstacles until you succeed.",
+   "ex": "In Khulna, blind student Farhana kept studying with audio notes after illness and passed her Class 6 final exam with top marks.",
+   "slip": "Some students stop trying at the very first sign of trouble. In truth, self-confidence is what carries you past setbacks to success.",
+   "key": "Self-confidence is the strength that conquers life's hardest obstacles.",
    "show": {
     "k": "flow",
-    "title": "Journey to Everest",
+    "title": "Musa Ibrahim's climb",
     "a": [
-     "Practice",
-     "Climbing",
-     "Victory"
+     "Hard training",
+     "Facing danger",
+     "Never quitting",
+     "Everest summit"
     ],
     "b": [
-     "Hard training in Dhaka University",
-     "Facing oxygen shortage and danger",
-     "Conquering Everest successfully"
+     "Prepared body and mind",
+     "Low oxygen and cold",
+     "Trusted his own strength",
+     "First Bangladeshi conqueror"
     ]
    },
    "p": 14
   },
   {
-   "h": "Love for country gives strength to resist",
-   "t": "Think of people fighting for their freedom against a powerful enemy. They were outnumbered, but they had a strong love for their land. This patriotism, combined with self-confidence, gave them the power to win. They believed their cause was right.",
-   "ex": "During the Liberation War, the sons of Bengal resisted the Pakistani rulers with great patriotism and self-confidence.",
-   "key": "Patriotism and confidence can defeat any oppressor.",
+   "h": "Courage helps you overcome great hardship",
+   "t": "Ferdousy faced terrible attacks but kept studying until she reached university. Our ancestors fought for freedom with the same strong spirit. When you face danger with a clear goal, you show true self-confidence. This helps you push through even the hardest times.",
+   "ex": "When you have a hard exam, remember Ferdousy and keep studying.",
+   "key": "Keep going when things get hard.",
+   "p": 14
+  },
+  {
+   "h": "Patriotism and self-confidence helped the sons of Bengal resist rulers.",
+   "t": "Remember our historic liberation war when Pakistani rulers deprived our people of basic rights. Instead of giving up in fear, the brave sons of Bengal stood up against injustice. They fought back with deep patriotism and strong self-confidence. Their courage proved that a confident nation can overcome any power.",
+   "ex": "Freedom fighters in 1971 crossed rivers at night with immense self-confidence to protect their motherland.",
+   "slip": "Some think small nations cannot fight oppression, but self-confidence brings ultimate victory.",
+   "key": "Patriotism and self-confidence give a nation the power to resist injustice.",
    "show": {
-    "k": "flow",
-    "title": "The path to Freedom",
+    "k": "compare",
+    "title": "Oppression | Resistance",
     "a": [
-     "Oppression",
-     "Patriotism",
-     "Confidence",
-     "Victory"
+     "Rulers' action",
+     "People's feeling",
+     "Final response",
+     "Outcome"
     ],
     "b": [
-     "Rulers treat people badly",
-     "Love for the motherland",
-     "Belief in the right cause",
-     "Winning the Liberation War"
+     "Deprived us",
+     "Faced hardship",
+     "Resisted bravely",
+     "Achieved freedom"
+    ],
+    "c": [
+     "Pakistani rulers",
+     "Sons of Bengal",
+     "Used patriotism",
+     "Won victory"
     ]
    },
    "p": 14
   },
   {
-   "h": "Courage helps you overcome great pain",
-   "t": "Imagine someone who loses their sight but refuses to stop learning. They use their heart and mind to keep moving forward. This strength to face hard times is true self-confidence. It proves that a disability cannot stop a determined soul.",
-   "ex": "Ferdousy became blind after an acid attack, but she studied hard and got into the University of Dhaka.",
-   "key": "Determination turns obstacles into stepping stones.",
+   "h": "Ferdousy kept studying hard even when dark danger struck her",
+   "t": "Think of sitting with your books when cruel boys throw acid to blind your eyes. Ferdousy faced this terrible pain in her small town without giving up. She read through her fingers and ears until she entered Dhaka University. This steady power to move on is called overcoming great hardship.",
+   "ex": "Rokeya lost her sight yet learned Arabic and English by night. She never stopped reading books.",
+   "slip": "Some think blindness stops all learning. In truth, eager minds find ways to read.",
+   "key": "Keep your eyes on your goal when darkness falls.",
    "show": {
     "k": "flow",
-    "title": "Overcoming Hardship",
+    "title": "Ferdousy path to university",
     "a": [
-     "Tragedy",
-     "Determination",
-     "Hard Work",
-     "Success"
+     "Born in small town",
+     "Attentive studies",
+     "Acid attack",
+     "Dhaka University"
     ],
     "b": [
-     "Acid attack causes blindness",
-     "Decision to keep studying",
-     "Attentive study",
-     "Admission to Dhaka University"
+     "Growing up quietly",
+     "Reading every day",
+     "Sudden blindness",
+     "Success in classes"
     ]
    },
    "p": 15
   },
   {
-   "h": "You can be confident in many areas of life",
-   "t": "Confidence is not just for one thing, like sports or study. You can be confident when speaking, when helping others, or when solving a problem. Every time you try something new, you build a new area of confidence. This makes you a complete person.",
-   "ex": "Students can show confidence by participating in a mock Parliamentary discussion about stopping child marriage and dowry.",
-   "key": "Practice confidence in every part of your life.",
+   "h": "You can show self-confidence in four different parts of your daily life",
+   "t": "Look at the four pictures on your page showing students speaking, working, playing, and helping. Each picture shows a place where you must trust your own heart. When you stand up for what is right, you use self-confidence.",
+   "ex": "Rahim raised his hand to answer the teacher while his friends kept silent.",
+   "slip": "Many think only leaders are confident. Everyone shows it in small daily acts.",
+   "key": "Trust your steps in study, play, and work.",
    "show": {
     "k": "tree",
-    "title": "Areas of Confidence",
+    "title": "Areas of self-confidence",
     "a": [
-     "Academic",
-     "Social",
-     "Physical",
-     "Civic"
+     "Picture one",
+     "Picture two",
+     "Picture three",
+     "Picture four"
     ],
     "b": [
-     "Answering in class",
-     "Making new friends",
-     "Learning a new sport",
-     "Discussing social issues"
+     "Speaking in class",
+     "Working in field",
+     "Playing a game",
+     "Helping at home"
     ]
    },
    "p": 15
   },
   {
-   "h": "A person can keep going even after a terrible tragedy.",
-   "t": "Imagine Ferdousy, a girl from a small town. She studied hard and loved learning. Some bad boys threw acid on her face. This attack made her blind. But she did not stop her studies. She went to University of Dhaka to learn more. This shows how a strong mind helps us face life's hardest hits.",
-   "ex": "Ferdousy's story is a powerful example of how one can still succeed even after losing sight.",
-   "slip": "Students might think a person' person's life is over after a tragedy. In fact, a person can still achieve great things through strong will.",
-   "key": "A strong mind can overcome any tragedy.",
+   "h": "Young people can debate in a parliament to stop harmful social evils",
+   "t": "Imagine sitting in a big hall where lawmakers talk about rules for the country. Students in our lesson hold a mock parliament to speak against child marriage and dowry. When you discuss a deep problem out loud, we call it a parliamentary discussion.",
+   "ex": "The village club met under the banyan tree to ban child marriage in Dhaka.",
+   "slip": "Some think children cannot change laws. In fact, young voices start great reforms.",
+   "key": "Speak out in council to drive away bad custom.",
    "show": {
-    "k": "flow",
-    "title": "Ferdousy's journey to success",
+    "k": "compare",
+    "title": "Child marriage | Law debate",
     "a": [
-     "Born in a small town",
-     "Acid attack",
-     "Lost her sight",
-     "University of Dhaka student"
+     "What stops study",
+     "Who must speak",
+     "Main goal"
     ],
     "b": [
-     "She lived in a small village",
-     "She studied hard",
-     "She became blind",
-     "She continued her education"
+     "Child marriage",
+     "Young students",
+     "Protect girls"
+    ],
+    "c": [
+     "Clear laws",
+     "Brave speakers",
+     "Stop dowry"
     ]
    },
    "p": 15
   },
   {
-   "h": "Creativity means creating something new or doing work afresh",
-   "t": "When you look at old discarded items and turn them into useful art, you are being creative. Shantunu's mother explained that creativity is creating something new. Sadia showed creativity by making a pen stand out of colored paper and an old glass.",
-   "ex": "Making a flower vase out of an empty plastic water bottle is a creative act.",
-   "slip": "Many think only great artists can be creative, but anyone can make new things from everyday waste.",
-   "key": "Creativity is making something new from everyday things.",
-   "show": {
-    "k": "parts",
-    "title": "Making a pen stand",
-    "a": [
-     "Old glass",
-     "Colorful papers",
-     "Finished stand"
-    ],
-    "b": [
-     "Base container",
-     "Wrapped around glass",
-     "Beautiful creative pen holder"
-    ]
-   },
-   "p": 16
-  },
-  {
-   "h": "You can make new things from old items",
-   "t": "Look at a pile of old pens and empty glass jars. You can melt the plastic or cut colorful paper to make something useful. This turns waste into a tool for your desk. We call this creating something new from old materials.",
-   "ex": "Use an old plastic bottle to make a small flower pot for your balcony. Cut the top off and poke holes in the bottom for water.",
-   "slip": "Students often think only factories can make new things. In reality, any person can create something useful with their own hands.",
-   "key": "Old items can become new, useful tools.",
+   "h": "Creativity is making something new or working in a fresh way.",
+   "t": "Look at an old empty glass and scraps of coloured paper on your desk. Sadia wrapped bright paper around the glass to build a neat pen stand. Instead of throwing waste away, she thought of a fresh use for it. As Shantunu's mother explained, making something new or working afresh is called creativity.",
+   "ex": "In Dinajpur, twelve-year-old Joya cuts an empty two-litre plastic bottle in half and paints it to grow mint leaves on her balcony.",
+   "slip": "Many think only famous painters or poets can be creative. Actually, anyone shows creativity when turning everyday waste into something useful.",
+   "key": "Creativity means creating something new or doing daily work afresh.",
    "show": {
     "k": "flow",
-    "title": "Making a pen stand",
+    "title": "Sadia's creative pen stand",
     "a": [
      "Old glass",
-     "Colorful paper",
-     "Cutting and gluing",
+     "Coloured paper",
+     "Fresh idea",
      "Pen stand"
     ],
     "b": [
-     "The base material",
-     "The decoration",
-     "The process of making",
-     "The final useful object"
+     "Saved from waste",
+     "Cut into neat shapes",
+     "Wrapped around the glass",
+     "Useful holder on desk"
     ]
    },
    "p": 16
   },
   {
-   "h": "You can turn old things into useful items",
-   "t": "Look at a pile of discarded pens and broken glass. You can melt them to make a new paperweight. You can also use colorful paper and an old glass to make a pen stand. This is called being creative.",
-   "ex": "Sadia uses old pens to make a pen a beautiful paperweight. She uses an old glass and colorful paper to make a pen stand.",
-   "slip": "Some people think creativity is only for artists. In fact, it is the ability to use your imagination to make something useful from what is around you.",
-   "key": "Use your imagination to make new things from old items.",
+   "h": "Creativity is finding a new way to solve a problem",
+   "t": "Creativity is making something new or working in a fresh way. In a meeting about stopping child marriage, you can suggest new ideas to help. By thinking differently, you solve problems that others cannot. This is how you use your mind to create change.",
+   "ex": "Instead of just reading, draw a poster to show why child marriage is wrong.",
+   "key": "Creativity is a new way to solve old problems.",
    "show": {
-    "k": "flow",
-    "title": "Making a pen stand",
+    "k": "tree",
+    "title": "Using creativity",
     "a": [
-     "Old glass",
-     "Cut paper",
-     "Glue paper",
-     "Finished stand"
+     "New ideas",
+     "Fresh methods",
+     "Problem solving"
     ],
     "b": [
-     "The base is ready",
-     "The paper is cut",
-     "The paper is glued",
-     "The stand is ready"
+     "Writing a play",
+     "Changing a habit",
+     "Stopping bad customs"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "You can turn old things into new treasures.",
+   "t": "Look at your old, broken pens and empty glass jars. Instead of throwing them away, you can use them to create something useful. This act of making something new from old materials is called upcycling. It saves money and keeps our environment clean.",
+   "ex": "Sadia collected her used pens and melted the plastic to mold a heavy paper weight for her desk. She also cut colorful waste paper to decorate an old glass into a beautiful pen stand.",
+   "slip": "Many think old things are just garbage. Actually, they are raw materials for new creations.",
+   "key": "Old things are new opportunities waiting for your creativity.",
+   "show": {
+    "k": "tree",
+    "title": "Turning trash into treasure",
+    "a": [
+     "Old pens",
+     "Used paper",
+     "Old glass"
+    ],
+    "b": [
+     "Melted into a paper weight",
+     "Cut into a pen stand",
+     "Used as a base for a stand"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Lesson nine opens the door to creativity and fresh thinking",
+   "t": "Look at a blank sheet of paper before you draw your first line. Lesson nine brings us to the very start of creativity, which means making something brand new. This power lets you shape ideas that never existed before.",
+   "ex": "Mina used old bamboo sticks to build a tiny bridge over the puddle.",
+   "slip": "Many think only artists have creativity. Every child can think in a fresh way.",
+   "key": "Lesson nine shows the path to making new things.",
+   "show": {
+    "k": "parts",
+    "title": "Opening lesson nine",
+    "a": [
+     "Blank paper",
+     "Fresh thought",
+     "New making",
+     "Creativity"
+    ],
+    "b": [
+     "Starting point",
+     "Unique idea",
+     "Hand work",
+     "The skill"
     ]
    },
    "p": 16
@@ -672,36 +761,118 @@
    "p": 17
   },
   {
-   "h": "Your creativity shows who you are",
-   "t": "Look at your desk or your room. You can use your art to decorate these places. These decorations show your unique ideas to others. This is called your creative identity.",
-   "ex": "You can draw a flower on your notebook cover. This makes your desk look special and yours.",
-   "slip": "Some think creativity is only for big art. In fact, decorating your home or table shows your identity too.",
-   "key": "Decorations show your creative identity.",
+   "h": "Decorating rooms shows your creative identity to everyone",
+   "t": "Look around your living room and notice how small crafts brighten the space. When you place your own handmade items on a table, they show your personal style and ideas. Your Head Master knows that decorating your home and classroom reveals your unique creativity to guests.",
+   "ex": "Put your colorful paper craft on the living room shelf in your Dhaka apartment so guests can see your skill.",
+   "slip": "Some think only expensive shop items make a room look nice. Actually, your own handmade crafts show true creativity.",
+   "key": "Decorating your spaces shares your creative identity with others.",
+   "show": {
+    "k": "tree",
+    "title": "Spaces to Decorate",
+    "a": [
+     "Classroom",
+     "Reading table",
+     "Home"
+    ],
+    "b": [
+     "School wall magazine",
+     "Handmade pen stand",
+     "Painted flower vase"
+    ]
+   },
    "p": 17
   },
   {
-   "h": "Students make creative wall magazines and crafts",
-   "t": "You can express your creativity using discarded materials around you. Shathi built a wall magazine using bamboo strips and poems. Raiyan made pen stands from empty soft drink cans. Waste materials can quickly turn into beautiful art.",
-   "ex": "Raiyan gives his handmade flower vases and photo frames as presents to his friends.",
-   "slip": "Some think old plastic bottles are only trash. In fact, they can be turned into useful pen holders.",
-   "key": "Turn trash into useful items.",
+   "h": "Students make creative crafts from waste",
+   "t": "Look at the trash bin in your classroom. Old cans and scrap papers often end up there. You can shape discarded things into new, useful items. Shathi made a wall magazine using split bamboo. Raiyan turned empty drink cans into flower vases.",
+   "ex": "Raiyan gives his handmade pen stands as birthday gifts to classmates.",
+   "slip": "Some think old plastic bottles are only trash. In fact, you can turn them into useful pen holders.",
+   "key": "Turn discarded waste into useful craft.",
    "show": {
     "k": "compare",
-    "title": "Shathi's work | Raiyan's work",
+    "title": "Shathi's craft | Raiyan's craft",
     "a": [
-     "Activity type",
-     "Materials used",
-     "Final product"
+     "Material",
+     "Work done",
+     "Final craft"
     ],
     "b": [
-     "Wall magazine",
-     "Bamboo and poems",
-     "Classroom magazine"
+     "Old bamboo and paper",
+     "Pastes poems on mat",
+     "Class wall magazine"
     ],
     "c": [
-     "Craft making",
-     "Plastic bottles and cans",
+     "Empty drink cans",
+     "Cuts and decorates cans",
      "Pen stands and vases"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Shathi made a wall magazine using bamboo and old mats",
+   "t": "Walk into your school storeroom and find a discarded straw mat gathering dust. Shathi and her friends took their class teacher's advice to build a wall magazine from such simple things. They shaped a sturdy frame from green bamboos and pasted inspiring poems onto the mat.",
+   "ex": "Collect dried jute sticks and old newspaper sheets to hang a class notice board in your village school.",
+   "slip": "Many think a wall magazine needs costly store boards. In fact, simple bamboo and mats work wonderfully.",
+   "key": "Use local materials like bamboo and mats to build a wall magazine.",
+   "show": {
+    "k": "flow",
+    "title": "Making a Wall Magazine",
+    "a": [
+     "Get teacher's advice",
+     "Collect materials",
+     "Build bamboo frame",
+     "Paste poems on mat"
+    ],
+    "b": [
+     "Plan what to write",
+     "Find old mat and bamboo",
+     "Tie the frame tightly",
+     "Display poems proudly"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Raiyan turns discarded items into lovely gifts",
+   "t": "Look inside your dustbin at the empty soft drink bottles and soda cans thrown away. Raiyan collects these trashed items along with colored papers instead of throwing them out. He shapes them carefully to make flower vases, cute dolls, and photo frames for his friends.",
+   "ex": "Wash a discarded plastic water bottle, wrap it with colored paper, and gift it as a pen stand in Rajshahi.",
+   "slip": "Some think empty cans are just useless garbage. Actually, they make great pen stands and vases with a little work.",
+   "key": "Trashes like bottles and cans become beautiful gifts.",
+   "show": {
+    "k": "parts",
+    "title": "Crafts from Trash",
+    "a": [
+     "Empty cans",
+     "Soft drink bottles",
+     "Colored papers"
+    ],
+    "b": [
+     "Pen stands",
+     "Flower vases",
+     "Dolls and photo frames"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Nafisa draws nature, dresses, and historical events",
+   "t": "Pick up your color pencils and sketch the green paddy fields outside your window. Nafisa is very skilled at drawing natural scenes and happy marriage ceremonies. She even paints creative clothing designs and drew a powerful picture of the liberation war for the Thana Education Officer.",
+   "ex": "Paint a picture of the red and green national flag next to a Sundarbans tiger for your local upazila officer.",
+   "slip": "Many think drawing is only for paper notebooks. In fact, you can design dresses and create historical art for officials.",
+   "key": "Draw nature, dress designs, and history to inspire others.",
+   "show": {
+    "k": "tree",
+    "title": "Nafisa's Artworks",
+    "a": [
+     "Nature and weddings",
+     "Dress designs",
+     "Liberation war"
+    ],
+    "b": [
+     "Scenery and ceremonies",
+     "Patterns on fabric",
+     "Gift for Thana Education Officer"
     ]
    },
    "p": 18
@@ -755,76 +926,79 @@
    "p": 20
   },
   {
-   "h": "Physical labour is manual work that helps society",
-   "t": "You move your body when walking or playing sports. Using muscle power for work is called physical labour. Rickshaw pullers pedal hard to transport people every day. Farmers grow golden crops to feed our whole nation. This daily manual work keeps our body strong and healthy.",
-   "ex": "Washing dishes, cleaning houses, and washing clothes are also forms of physical labour.",
-   "slip": "Some think physical labour only means heavy lifting. In fact, walking in the veranda or washing clothes is also physical labour.",
-   "key": "Physical labour keeps our body strong and healthy.",
+   "h": "Physical labour uses body energy for daily work",
+   "t": "Your muscles work whenever you walk, run, or dig soil. The body uses up energy to move loads and tools. Work done using bodily energy like this is called physical labour. Farmers and rickshaw pullers do this every day. Their hard labour produces crops and transports people across Bangladesh.",
+   "ex": "Washing heavy dishes and scrubbing the floor at home are common physical labours.",
+   "slip": "Some think physical labour only means lifting huge weights. In fact, sweeping a courtyard or walking briskly is also physical labour.",
+   "key": "Physical labour keeps our body strong and serves society.",
    "show": {
     "k": "flow",
-    "title": "Impact of physical labour",
+    "title": "Value of physical labour",
     "a": [
-     "Manual work",
-     "Rickshaw pulling",
-     "Agriculture",
-     "Body health"
+     "Body movement",
+     "Hard labour",
+     "Good result",
+     "Strong health"
     ],
     "b": [
-     "Moving the body",
-     "Transporting people easily",
-     "Growing golden crops",
-     "Increasing body resistance"
+     "Muscles burn energy",
+     "Farming and pulling rickshaws",
+     "Crops grow and people travel",
+     "Body builds strong resistance"
     ]
    },
    "p": 21
   },
   {
-   "h": "Orphan Raton achieved success through hard physical labour and honesty",
-   "t": "Success comes when intelligence and hard work join with honesty. Orphan Raton started selling newspapers as a young child. Later he bought a motorbike for newspaper delivery. Now he owns both a poultry farm and cattle farm. He works sixteen hours daily to build a happy life.",
-   "ex": "Raton collects 30-35 litres of milk from three cows daily on his cattle farm.",
-   "slip": "Some think success happens automatically. In fact, it requires perseverance, honesty, and hard labour.",
-   "key": "Hard labour and perseverance bring success.",
+   "h": "Honest hard labour brings success over time",
+   "t": "Orphan Raton worked in newspaper stalls to earn his food. He walked many miles every day delivering papers honestly. Later, he bought a motorbike to deliver papers faster. Today, he runs his own cattle and poultry farms. Hard work and honesty changed his poor life completely.",
+   "ex": "Raton now collects 35 litres of fresh milk daily from his three cows.",
+   "slip": "Some think success happens by sheer luck. In fact, honest physical labour and patience bring real success.",
+   "key": "Patience and hard physical labour lead to success.",
    "show": {
     "k": "time",
-    "title": "Raton's journey",
+    "title": "Raton's path to success",
     "a": [
      "Childhood",
-     "1989",
      "1992",
-     "Present"
+     "Later years",
+     "Today"
     ],
     "b": [
-     "Worked in newspaper stalls for food",
-     "Had a desire to run his own business",
-     "Started selling Daily Chandni Bazar",
-     "Owns a poultry and cattle farm"
+     "Worked at stalls for food",
+     "Delivered newspapers on foot",
+     "Bought delivery motorbike",
+     "Runs successful dairy farm"
     ]
    },
    "p": 23
   },
   {
-   "h": "Intellectual labour is mental work using thoughts and knowledge",
-   "t": "You use your brain when solving a tricky riddle. Work using your thoughts and memory is called intellectual labour. A doctor listens to a patient to find sickness symptoms. The doctor then prescribes the right medicine using mental skill. This careful thought process helps cure sick people.",
-   "ex": "Solving mathematical problems by a teacher and writing books by an author require intellectual labour.",
-   "slip": "Some think sitting at a desk means resting. In fact, studying and writing are hard intellectual labour.",
-   "key": "Intellectual labour uses thoughts, memory, and knowledge.",
+   "h": "Intellectual labour solves problems using the brain",
+   "t": "Think about solving a hard puzzle in class. You sit still, yet your head feels tired after a while. Your brain is working hard to find patterns and answers. Work done using thought, memory, and knowledge is called intellectual labour. For instance, a doctor uses deep knowledge to diagnose diseases and write prescriptions.",
+   "ex": "A teacher spends hours checking exam papers and planning next week's science lesson.",
+   "slip": "Some think sitting at a desk means no work is happening. In fact, studying and writing require heavy intellectual labour.",
+   "key": "Intellectual labour relies on thought and knowledge.",
    "show": {
     "k": "compare",
     "title": "Physical labour | Intellectual labour",
     "a": [
-     "Main organ used",
-     "Example task",
-     "Result"
+     "Main tool",
+     "Body state",
+     "Daily example",
+     "Main benefit"
     ],
     "b": [
      "Muscles",
+     "Body moves constantly",
      "Pulling a rickshaw",
-     "Transportation"
+     "Transports heavy loads"
     ],
     "c": [
      "Brain",
-     "Diagnosing a disease",
-     "Medical cure"
+     "Body often sits quietly",
+     "Diagnosing an illness",
+     "Finds the right cure"
     ]
    },
    "p": 24
@@ -854,85 +1028,49 @@
    "p": 26
   },
   {
-   "h": "Students write creative stories and poems about nature",
-   "t": "Think about a village where people cut down all trees. Soon the rain stops and crops fail to grow. You can write a poem about planting new trees. Creative writing helps us share ideas to protect our environment. Expressing thoughts on nature inspires everyone to care for trees.",
-   "ex": "Write a short poem about planting saplings in Bolpur village to bring back the rain.",
-   "slip": "Some think writing stories is only for adults. In fact, students can write wonderful stories and poems in class.",
-   "key": "Express your thoughts through stories and poems.",
+   "h": "Students express nature through stories and poems",
+   "t": "Imagine a village where all green trees are cut down. The birds fly away, the soil dries, and rain stops falling. When students write poems about this tragedy, they think deeply about nature. This creative writing touches people's hearts and warns them to protect trees. Writing verses about living issues spreads care throughout the community.",
+   "ex": "Students in Bolpur village wrote four rhymes to help villagers plant fruit saplings.",
+   "slip": "Some think creative writing is only for poets. In fact, any student can write verses about nature.",
+   "key": "Poems and stories help us protect our living world.",
    "show": {
     "k": "flow",
-    "title": "Writing about nature",
+    "title": "Creating a nature poem",
     "a": [
-     "Observe nature",
-     "Cut trees issue",
-     "Write a poem",
-     "Inspire community"
+     "See the harm",
+     "Feel the sorrow",
+     "Write verses",
+     "Inspire others"
     ],
     "b": [
-     "Look at green surroundings",
-     "Notice rain stopping",
-     "Express thoughts in verses",
-     "Save trees together"
+     "Trees are cut down",
+     "Realise the loss of rain",
+     "Compose a village poem",
+     "Neighbours plant new trees"
     ]
    },
    "p": 27
   },
   {
-   "h": "You can answer questions about dignity and self-respect",
-   "t": "Think about how you feel when someone treats you with kindness. You feel valued and important. This feeling of being worthy of honor is called dignity. When you value yourself and yourself, you have self-respect. Together, these make you feel proud of your honest work.",
-   "ex": "A farmer who grows organic rice is treated with respect by the people in the village. He has dignity because his work helps everyone.",
-   "slip": "Students often think dignity is only for rich people. In fact, every person who does honest work has dignity.",
-   "key": "Dignity is being worthy of honor; self-respect comes from honest work.",
+   "h": "Sample questions check your true understanding",
+   "t": "Read the story of Asma working hard in her poultry farm with pride. Try to answer the multiple choice questions about keeping your dignity and self-respect. Then explain how Rahim Miah started his own poster writing business after failing to get a job. We call these test items sample questions to see how well you learned.",
+   "ex": "Imagine Rahim Miah designing colorful hand-written signs for a shop in Dhaka to earn an honest living.",
+   "slip": "Students often think tests are only for memorizing facts. In truth, sample questions test how you use your skills in real life.",
+   "key": "Sample questions test your true understanding and practical skills.",
    "show": {
-    "k": "compare",
-    "title": "Dignity | Self-Respect",
+    "k": "parts",
+    "title": "Parts of our final sample test",
     "a": [
-     "Focus",
-     "Feeling",
-     "Source"
+     "Multiple choice",
+     "Asma poultry story",
+     "Rahim Miah poster business"
     ],
     "b": [
-     "How others treat you",
-     "Feeling worthy of honor",
-     "Kindness from others"
-    ],
-    "c": [
-     "How you treat yourself",
-     "Feeling proud of your worth",
-     "Your own honest effort"
+     "Questions on dignity and self-respect",
+     "Reading comprehension passage",
+     "Creative question on starting work"
     ]
    },
-   "p": 28
-  },
-  {
-   "h": "You can understand a story about working in a poultry farm",
-   "t": "Imagine a girl named Asma who wakes up early to feed the chickens. She cleans the cages and collects eggs. She does this work with a smile because she knows it helps her family. This is an example of finding pleasure in hard work.",
-   "ex": "If you help your mother in the kitchen, you are doing work like Asma. You are contributing to your family's needs.",
-   "key": "Working with a smile makes hard work feel like pleasure.",
-   "show": {
-    "k": "flow",
-    "title": "Asma's Day at the Poultry Farm",
-    "a": [
-     "Wake up",
-     "Feeding",
-     "Cleaning",
-     "Collecting"
-    ],
-    "b": [
-     "Asma starts her day early",
-     "She gives food and water to the chickens",
-     "She keeps the cages clean for health",
-     "She gathers the eggs to sell"
-    ]
-   },
-   "p": 28
-  },
-  {
-   "h": "You can solve a problem about starting a business",
-   "t": "Rahim Miah wanted a job, but he could not find one. He did not give up or sit idle. Instead, he used his skill in drawing and writing to start a poster writing business. He turned a challenge into a chance to create something new.",
-   "ex": "A woman in your village might start selling handmade jute bags to earn money. She is using her skill to start her own business.",
-   "slip": "Many think that only a big company can be a job. In fact, any honest work that uses your skill is a job.",
-   "key": "When a challenge occurs, use your skills to create your own work.",
    "p": 28
   }
  ],
@@ -1053,7 +1191,7 @@
    "why": "Taposh teaches that we must respect each other's opinions instead of quarrelling.",
    "p": 8,
    "lv": 1,
-   "s": 6
+   "s": 9
   },
   {
    "q": "How did Jagadish Chandra Basu protest against disparity in salary?",
@@ -1067,7 +1205,7 @@
    "why": "Jagadish Chandra Basu decided not to take salary for three consecutive years until the authority surrendered.",
    "p": 10,
    "lv": 1,
-   "s": 12
+   "s": 16
   },
   {
    "q": "What is the core meaning of self-confidence?",
@@ -1081,7 +1219,7 @@
    "why": "Self-confidence is confidence and reliance on one's own knowledge and working skills.",
    "p": 13,
    "lv": 1,
-   "s": 16
+   "s": 19
   },
   {
    "q": "Why did Habu fail when he tried to fly from the hill?",
@@ -1095,7 +1233,7 @@
    "why": "Habu's belief was over-confidence because he needed wings and learning to fly.",
    "p": 13,
    "lv": 2,
-   "s": 18
+   "s": 23
   },
   {
    "q": "Who was the first Bangladeshi to climb Mount Everest?",
@@ -1109,7 +1247,7 @@
    "why": "Musa Ibrahim climbed the top of Mount Everest as the first Bangladeshi.",
    "p": 14,
    "lv": 1,
-   "s": 20
+   "s": 25
   },
   {
    "q": "What does creativity mean according to Shantunu's mother?",
@@ -1123,7 +1261,7 @@
    "why": "Creativity is defined as creating something new and doing work afresh.",
    "p": 16,
    "lv": 1,
-   "s": 25
+   "s": 31
   },
   {
    "q": "What did Sadia make using an old glass and colorful papers?",
@@ -1137,7 +1275,7 @@
    "why": "Sadia made a pen stand by cutting colorful papers and using an old glass.",
    "p": 16,
    "lv": 1,
-   "s": 25
+   "s": 31
   },
   {
    "q": "What kind of work is rickshaw pulling considered to be?",
@@ -1151,7 +1289,7 @@
    "why": "Rickshaw pulling is hard physical labour that deserves our respect.",
    "p": 10,
    "lv": 1,
-   "s": 11
+   "s": 15
   },
   {
    "q": "What is the primary source of new creative ideas?",
@@ -1165,7 +1303,7 @@
    "why": "New ideas come up through our thoughts when we think of issues and incidents around us. Buying toys does not create ideas.",
    "p": 17,
    "lv": 1,
-   "s": 28
+   "s": 35
   },
   {
    "q": "How did Shathi and her friends make the frame of their wall magazine?",
@@ -1179,7 +1317,7 @@
    "why": "Story-1 states they made the frame of the wall magazine with the bamboos found in the garden.",
    "p": 18,
    "lv": 1,
-   "s": 30
+   "s": 37
   },
   {
    "q": "Why should we write the names of subjects on the sides of our books?",
@@ -1193,7 +1331,7 @@
    "why": "Writing names on the sides helps us easily find our necessary book from the heap instead of getting down all of them.",
    "p": 19,
    "lv": 2,
-   "s": 31
+   "s": 41
   },
   {
    "q": "Which famous inventor created the electric bulb?",
@@ -1207,7 +1345,7 @@
    "why": "Thomas Alva Edison created the electric bulb which makes everything bright even in the darkness of night.",
    "p": 20,
    "lv": 1,
-   "s": 32
+   "s": 42
   },
   {
    "q": "Which of the following activities is an example of physical labour?",
@@ -1221,21 +1359,7 @@
    "why": "Pulling a rickshaw is manual work requiring muscle energy, which is physical labour. The others are mental work.",
    "p": 21,
    "lv": 2,
-   "s": 33
-  },
-  {
-   "q": "How many hours a day does Raton work on average?",
-   "o": [
-    "15-16 hours",
-    "5-6 hours",
-    "8-9 hours",
-    "19-20 hours"
-   ],
-   "a": 0,
-   "why": "Raton tells that every day he works 15-16 hours on an average to turn his life around.",
-   "p": 23,
-   "lv": 1,
-   "s": 34
+   "s": 43
   },
   {
    "q": "What kind of labour does a doctor perform when diagnosing a patient's disease?",
@@ -1249,7 +1373,7 @@
    "why": "A doctor listens to problems, identifies symptoms, and diagnoses diseases using intellect, which is intellectual labour.",
    "p": 24,
    "lv": 2,
-   "s": 35
+   "s": 45
   },
   {
    "q": "What inspired Leonardo Da Vinci to make the design of a helicopter?",
@@ -1263,7 +1387,7 @@
    "why": "Seeing the flying birds in the sky, Leonardo got the idea and made the design of the helicopter.",
    "p": 21,
    "lv": 1,
-   "s": 36
+   "s": 46
   },
   {
    "q": "Why is intellectual labour dangerous if misused?",
@@ -1277,7 +1401,7 @@
    "why": "The text cautions that intellectual labour shouldn't be used for human destruction, for example making deadly weapons.",
    "p": 26,
    "lv": 2,
-   "s": 36
+   "s": 46
   },
   {
    "q": "What topic was assigned for writing stories or poems in the group work on page 11?",
@@ -1291,7 +1415,7 @@
    "why": "The group work text describes people cutting trees, trees disappearing, and rain stopping in Bolpur village.",
    "p": 27,
    "lv": 1,
-   "s": 37
+   "s": 47
   }
  ],
  "fill": [
@@ -1313,7 +1437,7 @@
     "play"
    ],
    "a": 0,
-   "s": 6
+   "s": 9
   },
   {
    "t": "We should respect those who do physical ___ like rickshaw pulling.",
@@ -1323,7 +1447,7 @@
     "games"
    ],
    "a": 0,
-   "s": 11
+   "s": 15
   },
   {
    "t": "Jagadish Chandra Basu worked without taking salary for three ___ years.",
@@ -1333,7 +1457,7 @@
     "lazy"
    ],
    "a": 0,
-   "s": 12
+   "s": 16
   },
   {
    "t": "Self-confidence means reliance on one's own knowledge and ___.",
@@ -1343,7 +1467,7 @@
     "magic"
    ],
    "a": 0,
-   "s": 16
+   "s": 19
   },
   {
    "t": "Habu's belief of flying without wings was over-confidence or wrong ___.",
@@ -1353,7 +1477,7 @@
     "truth"
    ],
    "a": 0,
-   "s": 18
+   "s": 23
   },
   {
    "t": "Musa Ibrahim climbed Mount Everest as the first ___.",
@@ -1363,7 +1487,7 @@
     "student"
    ],
    "a": 0,
-   "s": 20
+   "s": 25
   },
   {
    "t": "Sadia made a pen stand by cutting colorful papers and using an old ___.",
@@ -1373,7 +1497,7 @@
     "brick"
    ],
    "a": 0,
-   "s": 25
+   "s": 31
   },
   {
    "t": "New ideas come up through our ___.",
@@ -1383,7 +1507,7 @@
     "shoes"
    ],
    "a": 0,
-   "s": 28
+   "s": 35
   },
   {
    "t": "Raiyan makes flower vases and pen stands from empty cans of soft drinks and colored ___.",
@@ -1393,7 +1517,7 @@
     "bricks"
    ],
    "a": 0,
-   "s": 30
+   "s": 37
   },
   {
    "t": "We can write the names of subjects on the sides of books to find them easily instead of getting down all of ___.",
@@ -1403,7 +1527,7 @@
     "papers"
    ],
    "a": 0,
-   "s": 31
+   "s": 41
   },
   {
    "t": "Rabindranath Tagore was a Nobel Laureate ___.",
@@ -1413,7 +1537,7 @@
     "pilot"
    ],
    "a": 0,
-   "s": 32
+   "s": 42
   },
   {
    "t": "Rickshaw pullers do a lot of physical labour while pulling the ___.",
@@ -1423,7 +1547,7 @@
     "plane"
    ],
    "a": 0,
-   "s": 33
+   "s": 43
   },
   {
    "t": "Orphan Raton started selling The Daily Chandni Bazar at ___ Bazar.",
@@ -1433,7 +1557,7 @@
     "Jonaidanga"
    ],
    "a": 0,
-   "s": 34
+   "s": 44
   },
   {
    "t": "A doctor diagnosing a disease is an example of ___ labour.",
@@ -1443,7 +1567,7 @@
     "manual"
    ],
    "a": 0,
-   "s": 35
+   "s": 45
   },
   {
    "t": "Man saw birds flying and desired to fly, so man made an ___.",
@@ -1453,7 +1577,7 @@
     "bicycle"
    ],
    "a": 0,
-   "s": 36
+   "s": 46
   }
  ],
  "match": [
@@ -1629,83 +1753,103 @@
  ],
  "scenes": [
   {
+   "m": "house",
+   "at": 4,
+   "say": "Observe the village home where household work and daily chores build self-respect."
+  },
+  {
    "m": "brain",
-   "at": 35,
-   "say": "Look at the cerebrum where thinking and intellectual labour take place."
+   "at": 45,
+   "say": "Look at the cerebrum where thinking and memory take place during intellectual labour."
   }
  ],
  "acts": [
   {
-   "k": "story",
-   "at": 6,
-   "title": "What do you do?",
-   "text": "Your classmate suggests a new way to clean the classroom. What do you do?",
+   "k": "pickall",
+   "at": 9,
+   "title": "Tap everything that shows self-respect",
+   "text": "Choose the actions that match what you learned about self-respect.",
    "options": [
     {
-     "t": "Ignore them and do it your way.",
-     "ok": false,
-     "say": "This does not show respect for your friend's ideas."
+     "t": "Helping your mother clean the kitchen cheerfully",
+     "ok": true,
+     "say": "Honest housework builds self-respect instead of shame."
     },
     {
-     "t": "Listen to their idea and talk about it together.",
+     "t": "Listening calmly when a classmate disagrees with you",
      "ok": true,
-     "say": "Great! Listening to others shows you have self-respect."
+     "say": "Respecting other people's opinions is a clear sign of self-respect."
+    },
+    {
+     "t": "Laughing at a rickshaw puller's worn clothes",
+     "ok": false,
+     "say": "Looking down on physical workers shows a lack of respect."
+    },
+    {
+     "t": "Doing your school duty properly without feeling shy",
+     "ok": true,
+     "say": "Performing your lawful duty well proves your self-respect."
+    },
+    {
+     "t": "Shouting over friends so only your idea wins",
+     "ok": false,
+     "say": "Quarrelling ignores others' views and hurts your dignity."
+    },
+    {
+     "t": "Knowing your own physical and mental limits honestly",
+     "ok": true,
+     "say": "Understanding your real strengths and limits shows self-respect."
     }
    ]
   },
   {
    "k": "story",
-   "at": 31,
-   "title": "Organizing your books",
-   "text": "You have many exercise books and text books mixed together on your reading table.",
+   "at": 37,
+   "title": "What do you do with empty plastic bottles?",
+   "text": "You have five empty plastic water bottles left after a school sports day.",
    "options": [
     {
-     "t": "Write subject names on the side spines of your books",
-     "ok": true,
-     "say": "You can quickly find any subject book without creating a messy pile."
+     "t": "Throw them all into the street drain.",
+     "ok": false,
+     "say": "Plastic bottles clog drains and cause dirty waterlogging in the street."
     },
     {
-     "t": "Pile all books on top of each other without labels",
-     "ok": false,
-     "say": "You will have to pull out every book to find the right one."
+     "t": "Cut and paint them to make pen holders for your study table.",
+     "ok": true,
+     "say": "You turned waste into neat, creative items that keep your desk organized."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 33,
-   "title": "tap everything that is a form of physical labour",
-   "text": "Identify tasks that use muscle power and body movement.",
+   "at": 45,
+   "title": "Tap all tasks that need mainly intellectual labour",
+   "text": "Select the activities where the mind does the primary work instead of physical muscle power.",
    "options": [
     {
-     "t": "Pulling a rickshaw",
+     "t": "Diagnosing an illness from symptoms",
      "ok": true,
-     "say": "Pulling a rickshaw uses muscle power to transport people."
+     "say": "A doctor uses memory and medical knowledge to identify diseases."
     },
     {
-     "t": "Writing a novel",
+     "t": "Pulling a loaded passenger rickshaw",
      "ok": false,
-     "say": "Writing a novel is intellectual labour using mental creativity."
+     "say": "Pulling a rickshaw relies heavily on muscle power, which is physical labour."
     },
     {
-     "t": "Washing dishes at home",
+     "t": "Writing an original science story",
      "ok": true,
-     "say": "Washing dishes involves manual body effort."
+     "say": "Inventing characters and plot requires deep thinking and imagination."
     },
     {
-     "t": "Diagnosing a sick patient",
+     "t": "Digging irrigation canals with a spade",
      "ok": false,
-     "say": "Diagnosing a patient is intellectual labour done by a doctor."
+     "say": "Digging soil is hard bodily physical labour."
     },
     {
-     "t": "Farming in golden fields",
+     "t": "Solving a tricky geometry problem",
      "ok": true,
-     "say": "Farming requires hard physical work in the fields."
-    },
-    {
-     "t": "Sweeping the floor",
-     "ok": true,
-     "say": "Sweeping uses muscle movement to clean."
+     "say": "Calculating angles and proving geometric shapes relies on logic and thought."
     }
    ]
   }
@@ -1765,27 +1909,27 @@
    "x": 0.75,
    "y": 0.2,
    "k": "q",
-   "i": 16
+   "i": 15
   },
   {
    "p": 26,
    "x": 0.35,
    "y": 0.35,
    "k": "q",
-   "i": 18
+   "i": 17
   }
  ],
  "parts": [
   {
    "at": 0,
-   "h": "Creative thoughts and hard work bring true pleasure",
+   "h": "You feel strong inside when you create a new idea for your work",
    "pages": [
     6,
     16
    ]
   },
   {
-   "at": 28,
+   "at": 35,
    "h": "New ideas come up through our thoughts",
    "pages": [
     17,

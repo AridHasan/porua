@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-01T02:47:56.308Z",
+  "at": "2027-01-01T18:54:50.403Z",
   "title": "Pleasure at Work",
   "from": 6,
   "to": 28,
@@ -13,23 +13,23 @@
    {
     "from": 6,
     "to": 16,
-    "steps": 28,
+    "steps": 35,
     "q": 10,
     "asked": 10,
-    "d3": 0
+    "d3": 1
    },
    {
     "from": 17,
     "to": 28,
-    "steps": 13,
-    "q": 10,
+    "steps": 14,
+    "q": 9,
     "asked": 10,
     "d3": 1
    }
   ],
-  "steps": 41,
-  "q": 20,
-  "d3": 1,
+  "steps": 49,
+  "q": 19,
+  "d3": 2,
   "pagesAdded": [
    6,
    9,
@@ -37,12 +37,8 @@
    28
   ],
   "facts": 30,
-  "added": 29,
+  "added": 21,
   "found": [
-   {
-    "p": 6,
-    "t": "Self respect is increased through the works."
-   },
    {
     "p": 6,
     "t": "Now we shall try to gain the idea of self-respect, self-confidence, creativity, physical and intellectual labour."
@@ -64,12 +60,16 @@
     "t": "Self-respect is also being aware of self-identity, surroundings and passions."
    },
    {
-    "p": 10,
-    "t": "Keeping yourself clean and tidy bears the identity of self-respect."
+    "p": 9,
+    "t": "Dignity is gained only through work."
+   },
+   {
+    "p": 9,
+    "t": "An activity requires writing Yes or No for seven different work statements to identify actions showing self-respect."
    },
    {
     "p": 10,
-    "t": "Jagadish Chandra Basu studied at the University of London, came back to India, was appointed professor on temporary basis, was paid two-thirds salary compared to English men, and protested by not taki"
+    "t": "Keeping yourself clean and tidy bears the identity of self-respect."
    },
    {
     "p": 12,
@@ -113,145 +113,44 @@
    },
    {
     "p": 18,
-    "t": "Nafisa is good at drawing pictures of nature and marriage ceremonies, and she even draws designs on dresses"
+    "t": "Shathi and her friends composed a wall magazine by taking their class teacher's advice, making a frame from bamboos, and pasting poems on a mat from the storeroom."
    },
    {
     "p": 18,
-    "t": "Shathi and her friends composed a wall magazine by taking their class teacher's advice, and pasting poems on a mat from the storeroom."
+    "t": "Raiyan collects trashed items like empty cans, soft drink bottles, and colored papers to make flower vases, pen stands, dolls, and photo frames for his friends."
    },
    {
-    "p": 20,
-    "t": "Thomas Alva Edison made thousands of innovations including the gramophone"
-   },
-   {
-    "p": 20,
-    "t": "Leonardo Da Vinci painted The Last Supper, and Madonna, and designed a plastic camera."
-   },
-   {
-    "p": 21,
-    "t": "Leonardo Da Vinci wrote about contact lenses and steam engines, and explained why the sky is blue."
-   },
-   {
-    "p": 22,
-    "t": "Physical labour is encouraged in every religion"
-   },
-   {
-    "p": 22,
-    "t": "Orphan Raton lost his father at age six, and his mother worked as a maid before sending Raton to work in newspaper stalls for food."
-   },
-   {
-    "p": 23,
-    "t": "Raton wants to educate his two daughters Ratri and Riti."
-   },
-   {
-    "p": 23,
-    "t": "Classroom cleaning and decoration activities are to be done in 13 class periods by 4 teams."
-   },
-   {
-    "p": 24,
-    "t": "Learning lessons regularly and using them in the future are examples of intellectual labour."
-   },
-   {
-    "p": 25,
-    "t": "Sewing cloth, delivering letters, and washing utensils involve physical labour or mixed tasks."
+    "p": 18,
+    "t": "Nafisa is good at drawing pictures of nature and marriage ceremonies, and she even draws designs on dresses and made a drawing of the liberation war for the Thana Education Officer."
    }
   ],
-  "left": [
-   {
-    "p": 6,
-    "t": "Now we shall try to gain the idea of self-respect, self-confidence, creativity, physical and intellectual labour."
-   },
-   {
-    "p": 10,
-    "t": "Jagadish Chandra Basu studied at the University of London, came back to India, was appointed professor on temporary basis, was paid two-thirds salary compared to English men, and protested by not taki"
-   },
-   {
-    "p": 12,
-    "t": "Lesson-5 introduces self-confidence."
-   },
-   {
-    "p": 12,
-    "t": "Pictures show Rakib making a speech at an annual prize-giving ceremony without fear, Nitu in a swimming instruction class wearing a life jacket, and students raising their hands in class after a lesso"
-   },
-   {
-    "p": 15,
-    "t": "Four pictures numbered 1 to 4 show areas where students can be self-confident."
-   },
-   {
-    "p": 16,
-    "t": "Lesson-9 introduces the concept of creativity."
-   },
-   {
-    "p": 18,
-    "t": "Nafisa is good at drawing pictures of nature and marriage ceremonies, and she even draws designs on dresses"
-   },
-   {
-    "p": 18,
-    "t": "Shathi and her friends composed a wall magazine by taking their class teacher's advice, and pasting poems on a mat from the storeroom."
-   },
-   {
-    "p": 20,
-    "t": "Thomas Alva Edison made thousands of innovations including the gramophone"
-   },
-   {
-    "p": 20,
-    "t": "Leonardo Da Vinci painted The Last Supper, and Madonna, and designed a plastic camera."
-   },
-   {
-    "p": 21,
-    "t": "Leonardo Da Vinci wrote about contact lenses and steam engines, and explained why the sky is blue."
-   },
-   {
-    "p": 22,
-    "t": "Physical labour is encouraged in every religion"
-   },
-   {
-    "p": 22,
-    "t": "Orphan Raton lost his father at age six, and his mother worked as a maid before sending Raton to work in newspaper stalls for food."
-   },
-   {
-    "p": 23,
-    "t": "Raton wants to educate his two daughters Ratri and Riti."
-   },
-   {
-    "p": 23,
-    "t": "Classroom cleaning and decoration activities are to be done in 13 class periods by 4 teams."
-   },
-   {
-    "p": 24,
-    "t": "Learning lessons regularly and using them in the future are examples of intellectual labour."
-   },
-   {
-    "p": 25,
-    "t": "Sewing cloth, delivering letters, and washing utensils involve physical labour or mixed tasks."
-   }
-  ],
+  "left": [],
   "readIn": 0,
-  "writtenIn": 895,
+  "writtenIn": 181,
   "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemini-decision-2, gemma-4-31b-it",
+  "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
   "clock": {
    "3d": [
     2,
-    124,
-    5
+    238,
+    0
    ],
    "add": [
-    10,
-    763,
-    333
+    8,
+    35,
+    42
    ],
    "check": [
     7,
-    41,
-    26
+    10,
+    5
    ]
   },
   "score": 100,
   "before": 91,
-  "better": "gemini-3.1-flash-lite, gemini-3.6-flash",
-  "pics": 37,
-  "ex": 41,
+  "better": "gemini-4-hydrogen, gemini-3.8-flash",
+  "pics": 42,
+  "ex": 49,
   "v": 2
  }
 }
