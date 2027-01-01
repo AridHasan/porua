@@ -70,7 +70,7 @@
   "d": "2027-01-01",
   "n": 9
  },
- "waiting": 0,
+ "waiting": 1,
  "skipped": {
   "en": 0,
   "weak": 0,
@@ -78,12 +78,13 @@
   "voice": 7,
   "soon": 3
  },
- "state": "ok",
- "at": "2027-01-01T02:55:33.271Z",
+ "state": "limit",
+ "at": "2027-01-01T03:06:35.009Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
    "i_GeQ7-fS1I"
   ]
- }
+ },
+ "say": "YouTube answered 400: uploadLimitExceeded The user has exceeded the number of videos they may upload."
 }
