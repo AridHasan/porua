@@ -1,0 +1,982 @@
+{
+ "book": "1YZLzrxxV9ilCMLhj33ur8DLLkZwdQJ0Y",
+ "no": 1,
+ "title": "Greetings, Farewells, Introductions and Numbers",
+ "lang": "en",
+ "from": 6,
+ "to": 25,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-01",
+ "at": "2027-01-01T04:56:58.103Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You see a new student in your class. You want to say hello, but you do not know what to say. How can you start a conversation?",
+ "goal": "You can greet people, introduce yourself and your friends, and count from 1 to 30 using words.",
+ "summary": [
+  {
+   "h": "We say hello to start a talk.",
+   "t": "When you see a friend or teacher, you want to be kind. You use a friendly word to start the talk. This is called a greeting. It makes the other person feel happy to talk to you.",
+   "ex": "Fatiha says 'Good morning' to Sanjoy at school.",
+   "slip": "Some students think they only need to greet people they know. In fact, a kind greeting to a stranger makes them feel welcome.",
+   "key": "Say hello to start.",
+   "show": {
+    "k": "flow",
+    "title": "Starting a talk",
+    "a": [
+     "See a friend",
+     "Say Hello",
+     "Start talking"
+    ],
+    "b": [
+     "You see them",
+     "You speak first",
+     "The talk begins"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "We ask how people are feeling.",
+   "t": "After saying hello, you want to know if they are okay. You ask 'How are you?' and they can answer 'I am fine, thank you.' This shows you care about them.",
+   "ex": "Sanjoy says, 'I am fine, and you?' to Fatiha.",
+   "key": "Ask 'How are you?'",
+   "p": 6
+  },
+  {
+   "h": "We ask others for their name",
+   "t": "Imagine you meet a new friend at the park. You want to know who they are. You ask, 'What is your name?' This is how we ask for a name.",
+   "ex": "Fatiha meets Sanjoy at school. She asks, 'What is your name?'",
+   "slip": "Some students think asking for a name is only for adults. In fact, you can ask anyone you new meet.",
+   "key": "Ask 'What is your name?' to know someone.",
+   "show": {
+    "k": "flow",
+    "title": "Meeting a new friend",
+    "a": [
+     "Meeting a person",
+     "Asking the name",
+     "The friend answers",
+     "Knowing the name"
+    ],
+    "b": [
+     "You see a new person",
+     "You say, 'What is your name?'",
+     "They say, 'My name is...'",
+     "Now you know them"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "We use different greetings for different times.",
+   "t": "The sun moves across the sky. In the morning, we say 'Good morning'. In the afternoon, we say 'Good afternoon'. In the evening, we say 'Good evening'.",
+   "ex": "A teacher says 'Good afternoon' to the students in class.",
+   "key": "Match greeting to time.",
+   "show": {
+    "k": "time",
+    "title": "Greetings by time",
+    "a": [
+     "Morning",
+     "Afternoon",
+     "tEvening"
+    ],
+    "b": [
+     "Good morning",
+     "Good afternoon",
+     "Good evening"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "We can tell people our name.",
+   "t": "When you meet someone new, they do not know who you are. You tell them your name so they can call you. You say 'My name is...'. This is an introduction.",
+   "ex": "Alex says, 'My name is Alex.'",
+   "key": "Use 'My name is'.",
+   "show": {
+    "k": "parts",
+    "title": "Introducing yourself",
+    "a": [
+     "My",
+     "name",
+     "is",
+     "Alex"
+    ],
+    "b": [
+     "Possessive",
+     "Noun",
+     "Verb",
+     "Name"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "We can talk about what we like.",
+   "t": "There are things you love to do or see. These are your 'favourites'. You can say 'My favourite game is cricket.' This helps people get to know you better.",
+   "ex": "Zahid says, 'Cricket is my favourite game.'",
+   "slip": "Students might think 'favourite' means 'any game'. It means the one you like most.",
+   "key": "Favourite means most liked.",
+   "show": {
+    "k": "tree",
+    "title": "Things I like",
+    "a": [
+     "Game",
+     "Colour",
+     "Flower"
+    ],
+    "b": [
+     "Football",
+     "Red",
+     "Rose"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "We can say goodbye.",
+   "t": "When a talk ends, you use a farewell word. You can say 'Goodbye' or 'See you later.' This lets the other person know you are leaving now.",
+   "ex": "Rahat says 'Goodbye' to Namira at the shop.",
+   "key": "Say goodbye to end.",
+   "show": {
+    "k": "flow",
+    "title": "Ending a talk",
+    "a": [
+     "Talk ends",
+     "Say Goodbye",
+     "Walk away"
+    ],
+    "b": [
+     "The talk is over",
+     "You speak",
+     "You leave"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "We can say good night.",
+   "t": "The moon is out and it is time to sleep. You say 'Good night' to your family. This is a special greeting for when you are going to bed.",
+   "ex": "A child says, 'Good night, see you tomorrow.'",
+   "key": "Good night for sleep.",
+   "p": 16
+  },
+  {
+   "h": "We can introduce a friend.",
+   "t": "You have two friends who do not know each other. You tell one friend about the other. You say 'Meet my friend, [Name].' This helps them start a new friendship.",
+   "ex": "Zabed says, 'Sabiha, meet my friend, Mahmud Hasan.'",
+   "key": "Introduce others too.",
+   "show": {
+    "k": "flow",
+    "title": "Introducing a friend",
+    "a": [
+     "You",
+     "Friend A",
+     "Friend B"
+    ],
+    "b": [
+     "You are there",
+     "You tell A about B",
+     "A and B meet"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "We can count from 1 to 10.",
+   "t": "Numbers are used to count things. We write them as figures like '1' and also as words like 'one'. This helps us know exactly how many things there are.",
+   "ex": "There are six apples in a basket.",
+   "slip": "Some students think 1 and 'one' are different things. They are the same number.",
+   "key": "Numbers have words.",
+   "show": {
+    "k": "bars",
+    "title": "Numbers 1-10",
+    "a": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six",
+     "seven"
+    ],
+    "b": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "We can find the next number.",
+   "t": "Numbers follow a pattern. When you count up, you add one more. If you have 9, the next number is 10. If you have 12, the next is 13.",
+   "ex": "The number after 14 is 15.",
+   "key": "Count in order.",
+   "show": {
+    "k": "flow",
+    "title": "Counting up",
+    "a": [
+     "11",
+     "12",
+     "13"
+    ],
+    "b": [
+     "eleven",
+     "twelve",
+     "thirteen"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "We can tell our age.",
+   "t": "People ask you how old you are. You answer by saying your number of years. You say 'I am [number] years old.'",
+   "ex": "Jerin is 8 years old.",
+   "key": "I am [age].",
+   "show": {
+    "k": "parts",
+    "title": "Talking about age",
+    "a": [
+     "I",
+     "am",
+     "8",
+     "years old"
+    ],
+    "b": [
+     "Subject",
+     "Verb",
+     "Age",
+     "Description"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "We can say where we live.",
+   "t": "Someone may ask where your home is. You tell them the name of your village or town. You say 'I live in [place].'",
+   "ex": "Jerin lives in Mohonpur.",
+   "key": "I live in [place].",
+   "p": 20
+  },
+  {
+   "h": "We can say our school name.",
+   "t": "You go to a school to learn. You tell people the name of your school. You say 'My school is [name].'",
+   "ex": "Jerin's school is Mohonpur Government Primary School.",
+   "key": "My school is [name].",
+   "p": 21
+  },
+  {
+   "h": "We can count 11 to 20.",
+   "t": "After ten, the numbers get longer. We use special words for these. We say eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, and twenty.",
+   "ex": "There are fifteen students in the room.",
+   "key": "Learn 11 to 20.",
+   "show": {
+    "k": "bars",
+    "title": "Numbers 11-20",
+    "a": [
+     "eleven",
+     "twelve",
+     "thirteen",
+     "fourteen",
+     "fifteen",
+     "sixteen",
+     "seventeen"
+    ],
+    "b": [
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "We can count 21 to 30.",
+   "t": "These numbers are made of 'twenty' and another number. For example, twenty-one is twenty and one. Twenty-two is twenty and two. This pattern makes counting easier.",
+   "ex": "Twenty-five is 25.",
+   "slip": "Some think 21 is 'twenty one' without a dash. In writing, we use a dash: twenty-one.",
+   "key": "Twenty plus more.",
+   "show": {
+    "k": "sum",
+    "title": "How to make 21",
+    "a": [
+     "twenty",
+     "1",
+     "21"
+    ],
+    "b": [
+     "The base",
+     "The extra",
+     "The answer"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "We can say where we are going.",
+   "t": "If someone asks where you are going, you tell them your destination. You say 'I am going to [place].' This lets them know your plan.",
+   "ex": "Namira is going to buy some medicines.",
+   "key": "I am going to [place].",
+   "p": 14
+  },
+  {
+   "h": "We can say how we feel.",
+   "t": "When people ask 'How are you?', you can answer. You say 'I am fine, thanks.' This is a polite way to answer.",
+   "ex": "Faria says, 'I am fine, thanks.'",
+   "key": "I am fine.",
+   "p": 7
+  },
+  {
+   "h": "You can ask a friend what they like most",
+   "t": "Imagine you and a friend are talking. You want to know their favorite thing. You ask them a question. This is how we learn about each other.",
+   "ex": "Ask your brother, 'What is your favorite fruit?' He might say, 'Mango is my favorite fruit.'",
+   "key": "Use 'What is your favorite...' to ask about likes.",
+   "show": {
+    "k": "flow",
+    "title": "Asking about favorites",
+    "a": [
+     "The Question",
+     "The Answer",
+     "Sharing back"
+    ],
+    "b": [
+     "What is your favorite game?",
+     "Cricket is my favorite game.",
+     "I like to play football."
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "You can talk about school subjects you like",
+   "t": "Think about the books on your desk. Some are easy and fun. You tell your friend which one you enjoy. If they like it too, you both feel happy.",
+   "ex": "Sumi says, 'I like Math.' Kamal says, 'I like Math too!'",
+   "key": "Add 'too' at the end if you like the same thing.",
+   "p": 9
+  },
+  {
+   "h": "You can greet people in the evening",
+   "t": "The sun goes down and the sky turns orange. You meet a friend on the road. You say a special hello for this time of day. This is called a greeting.",
+   "ex": "Rahat sees Faria at 6 PM. He says, 'Good evening, Faria!'",
+   "slip": "Some students say 'Good night' when they meet. 'Good night' is only for saying goodbye before sleep.",
+   "key": "Say 'Good evening' when you meet people after sunset.",
+   "p": 12
+  },
+  {
+   "h": "You can tell a friend who a new person is",
+   "t": "You are with a friend and your cousin is there too. Your friend does not know your cousin. You tell your friend the name and the relation. This is called introducing someone.",
+   "ex": "Faria tells Rahat, 'This is my brother, Arif.'",
+   "key": "Use 'This is...' to introduce a person.",
+   "show": {
+    "k": "flow",
+    "title": "Introducing Rita",
+    "a": [
+     "The Question",
+     "The Introduction",
+     "The Meeting"
+    ],
+    "b": [
+     "Who is this?",
+     "This is Rita. She is my cousin.",
+     "Nice to meet you!"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "You can be polite when meeting someone for the first time",
+   "t": "You just met a new friend. You want to show them you are happy. You say a kind phrase. They say a kind phrase back to you.",
+   "ex": "Rita meets Rahat. Rita says, 'Nice to meet you.' Rahat smiles and says, 'Nice meeting you too.'",
+   "key": "Say 'Nice to meet you' to be friendly to new people.",
+   "p": 12
+  },
+  {
+   "h": "We can use numbers to match.",
+   "t": "You can play games with numbers. You match a number figure like '25' with its word form 'twenty-five'. This helps you remember the words.",
+   "ex": "Match 12 to twelve.",
+   "key": "Numbers and words match.",
+   "show": {
+    "k": "compare",
+    "title": "first | second",
+    "a": [
+     "Number 12",
+     "Number 25"
+    ],
+    "b": [
+     "12",
+     "25"
+    ],
+    "c": [
+     "twelve",
+     "twenty-five"
+    ]
+   },
+   "p": 25
+  }
+ ],
+ "words": [
+  {
+   "w": "Greeting",
+   "m": "A friendly word to start a talk."
+  },
+  {
+   "w": "Farewell",
+   "m": "A word to say goodbye."
+  },
+  {
+   "w": "Favourite",
+   "m": "The thing you like most."
+  },
+  {
+   "w": "Game",
+   "m": "A sport or play."
+  },
+  {
+   "w": "Numbers",
+   "m": "Counting words like one, two, three."
+  },
+  {
+   "w": "Introduction",
+   "m": "A way to tell someone who you are."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do you say in the morning?",
+   "a": "Good morning"
+  },
+  {
+   "q": "What is your favourite game?",
+   "a": "Cricket or football"
+  },
+  {
+   "q": "How do you say goodbye at night?",
+   "a": "Good night"
+  },
+  {
+   "q": "What is the number after 14?",
+   "a": "15"
+  },
+  {
+   "q": "What is the word for 20?",
+   "a": "twenty"
+  },
+  {
+   "q": "What is the word for 30?",
+   "a": "thirty"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You see your teacher at 8 AM. What is the best way to start the talk?",
+   "o": [
+    "Good afternoon",
+    "Good morning",
+    "Good evening",
+    "Good night"
+   ],
+   "a": 1,
+   "why": "8 AM is in the morning, so 'Good morning' is the correct greeting. 'Good afternoon' is for later in the day.",
+   "p": 7,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "If you have 14 pencils, and you find one more, what number comes next?",
+   "o": [
+    "Thirteen",
+    "Fourteen",
+    "Fifteen",
+    "Sixteen"
+   ],
+   "a": 2,
+   "why": "Counting up means adding one more; 14 plus 1 is 15. Thirteen comes before 14.",
+   "p": 19,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "Sami says, 'I like Math.' You also like Math. What should you say to show you like the same thing?",
+   "o": [
+    "I like Math too!",
+    "My name is Math.",
+    "I am fine, thanks.",
+    "Nice to meet you."
+   ],
+   "a": 0,
+   "why": "We add 'too' at the end when we like the same thing as someone else. 'Nice to meet you' is for first meetings.",
+   "p": 9,
+   "lv": 3,
+   "s": 19
+  },
+  {
+   "q": "Which of these is written correctly according to the lesson?",
+   "o": [
+    "twenty one",
+    "twenty-one",
+    "twentyone",
+    "twenty 1"
+   ],
+   "a": 1,
+   "why": "In writing, we use a dash between 'twenty' and 'one'. 'twenty one' without a dash is a common mistake.",
+   "p": 24,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "You are going to bed and want to say goodbye to your parents. What is the special greeting for this?",
+   "o": [
+    "Good evening",
+    "Good afternoon",
+    "Good night",
+    "Hello"
+   ],
+   "a": 2,
+   "why": "'Good night' is the special greeting used when going to sleep. 'Good evening' is for meeting people after sunset.",
+   "p": 16,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "You are with your friend Ali. You want to tell Ali about your cousin, Sara. How do you start the introduction?",
+   "o": [
+    "I am Sara.",
+    "This is Sara.",
+    "My name is Sara.",
+    "I live in Sara."
+   ],
+   "a": 1,
+   "why": "We use 'This is...' to introduce another person to a friend. 'My name is' is for introducing yourself.",
+   "p": 12,
+   "lv": 3,
+   "s": 21
+  },
+  {
+   "q": "If you have 19 marbles and you get one more, how many do you have now?",
+   "o": [
+    "Eighteen",
+    "Nineteen",
+    "Twenty",
+    "Twenty-one"
+   ],
+   "a": 2,
+   "why": "The number after 19 is 20. Eighteen comes before 19.",
+   "p": 20,
+   "lv": 3,
+   "s": 14
+  },
+  {
+   "q": "Someone asks you, 'How are you?' Which answer is the most polite?",
+   "o": [
+    "I am 8 years old.",
+    "I am fine, thanks.",
+    "My name is Faria.",
+    "I live in Mohonpur."
+   ],
+   "a": 1,
+   "why": "'I am fine, thanks' is the polite way to answer how you are feeling. 'I am 8 years old' answers a question about age.",
+   "p": 7,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "You want to know which game your friend likes the most. What question should you ask?",
+   "o": [
+    "How are you?",
+    "Where do you live?",
+    "What is your favourite game?",
+    "Who is this?"
+   ],
+   "a": 2,
+   "why": "We use 'What is your favourite...' to ask about things someone likes most. 'Where do you live' asks about home.",
+   "p": 9,
+   "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "You meet a stranger on the road. Why should you still say hello?",
+   "o": [
+    "To tell them your name.",
+    "To make them feel welcome.",
+    "To ask for their age.",
+    "To say goodbye."
+   ],
+   "a": 1,
+   "why": "A kind greeting to a stranger makes them feel welcome. Some students mistakenly think you only greet people you know.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "You are leaving a shop and talking to the shopkeeper. What should you say to let them know you are leaving?",
+   "o": [
+    "Hello",
+    "Good morning",
+    "Goodbye",
+    "I am fine"
+   ],
+   "a": 2,
+   "why": "'Goodbye' or 'See you later' are farewell words used when a talk ends and you are leaving. 'Hello' is for starting a talk.",
+   "p": 13,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "What does the word 'favourite' mean when you talk about a game?",
+   "o": [
+    "Any game you play",
+    "A game you hate",
+    "The game you like most",
+    "A game you just started"
+   ],
+   "a": 2,
+   "why": " 'Favourite' means the one you like most, not just any game.",
+   "p": 10,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "You meet a friend at 6 PM. Which greeting is correct for this time?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Good night"
+   ],
+   "a": 2,
+   "why": "6 PM is after sunset, so we say 'Good evening'. 'Good night' is only for goodbye before sleep.",
+   "p": 12,
+   "lv": 3,
+   "s": 20
+  },
+  {
+   "q": "Which of these is a correct introduction of yourself?",
+   "o": [
+    "I live in Alex.",
+    "My name is Alex.",
+    "I am going to Alex.",
+    "This is Alex."
+   ],
+   "a": 1,
+   "why": "'My name is...' is used for introducing yourself. 'This is...' is used for introducing someone else.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "If you want to tell someone about your school, which sentence is correct?",
+   "o": [
+    "I live in school.",
+    "My school is [Name].",
+    "I am going to school.",
+    "My name is school."
+   ],
+   "a": 1,
+   "why": "We use 'My school is [name]' to tell people the name of our school. 'I live in' is for village or town.",
+   "p": 21,
+   "lv": 2,
+   "s": 13
+  }
+ ],
+ "fill": [
+  {
+   "t": "In the morning, I say ___.",
+   "o": [
+    "Good morning",
+    "Good night",
+    "Goodbye"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "My name ___ Alex.",
+   "o": [
+    "is",
+    "am",
+    "are"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "The number after 10 is ___.",
+   "o": [
+    "eleven",
+    "twelve",
+    "ten"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "I am ___ years old.",
+   "o": [
+    "8",
+    "school",
+    "name"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "___ is my favourite game.",
+   "o": [
+    "Cricket",
+    "Red",
+    "Rose"
+   ],
+   "a": 0,
+   "s": 5
+  }
+ ],
+ "match": [
+  [
+   "Morning",
+   "Good morning"
+  ],
+  [
+   "Afternoon",
+   "Good afternoon"
+  ],
+  [
+   "Evening",
+   "Good evening"
+  ],
+  [
+   "Bedtime",
+   "Good night"
+  ],
+  [
+   "Ending a talk",
+   "Goodbye"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Numbers as Words",
+   "Numbers as Figures"
+  ],
+  "items": [
+   [
+    "one",
+    0
+   ],
+   [
+    "1",
+    1
+   ],
+   [
+    "twelve",
+    0
+   ],
+   [
+    "12",
+    1
+   ],
+   [
+    "twenty-five",
+    0
+   ],
+   [
+    "25",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to start a talk",
+  "items": [
+   "See a friend",
+   "Say Hello",
+   "Start talking"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Introducing yourself and others",
+   "parts": [
+    {
+     "q": "How do you tell someone your own name?",
+     "m": 1,
+     "a": "You say, 'My name is [Name].'"
+    },
+    {
+     "q": "How do you introduce a friend to another friend?",
+     "m": 2,
+     "a": "You say, 'Meet my friend, [Name].'"
+    }
+   ]
+  },
+  {
+   "stem": "Talking about your life",
+   "parts": [
+    {
+     "q": "How do you tell someone your age?",
+     "m": 1,
+     "a": "You say, 'I am [number] years old.'"
+    },
+    {
+     "q": "How do you tell someone where you live?",
+     "m": 1,
+     "a": "You say, 'I live in [place].'"
+    }
+   ]
+  },
+  {
+   "stem": "Greetings and Farewells",
+   "parts": [
+    {
+     "q": "What do you say when you meet someone in the evening?",
+     "m": 1,
+     "a": "You say, 'Good evening.'"
+    },
+    {
+     "q": "What do you say when you are leaving a talk?",
+     "m": 1,
+     "a": "You say, 'Goodbye' or 'See you later.'"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What do you say to your teacher when you arrive at school in the morning?",
+  "If a new student joins your class, how will you introduce yourself to them?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 0,
+   "say": "Look at the people greeting each other in the yard."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You see your teacher, Mr. Rahman, walking towards you in the morning. What do you say?",
+   "options": [
+    {
+     "t": "Good morning, sir!",
+     "ok": true,
+     "say": "Mr. Rahman smiles and says 'Good morning!' back to you."
+    },
+    {
+     "t": "Goodbye, sir!",
+     "ok": false,
+     "say": "Mr. Rahman looks confused because you are just arriving."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 3,
+   "title": "tap everything that is a morning greeting",
+   "text": "Which of these are we say in the morning?",
+   "options": [
+    {
+     "t": "Good morning",
+     "ok": true,
+     "say": "Yes, that is what we say in the morning!"
+    },
+    {
+     "t": "Good afternoon",
+     "ok": false,
+     "say": "No, that is for the afternoon."
+    },
+    {
+     "t": "tGood evening",
+     "ok": false,
+     "say": "No, that is for the afternoon or evening."
+    },
+    {
+     "t": "Hello",
+     "ok": true,
+     "say": "Yes, you can say Hello at any time!"
+    },
+    {
+     "t": "tGood night",
+     "ok": false,
+     "say": "Hush, that is for when you go to sleep."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.47,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.47,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.34,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.42,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.42,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.33,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.318,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 20,
+   "x": 0.26,
+   "y": 0.285,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.27,
+   "k": "q",
+   "i": 3
+  }
+ ]
+}

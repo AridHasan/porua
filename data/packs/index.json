@@ -13668,7 +13668,21 @@
  },
  "1Z5HwPMDBDws7V1sZElU5MJMGxSO24hTQ": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 5,
+    "to": 20,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 14,
+    "again": 0
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -13749,6 +13763,10 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1v-UJd0z0etvwEsJ8-PJJycJ7yO6yDDwR": {
@@ -14451,7 +14469,19 @@
  },
  "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 1,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 93
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -14526,6 +14556,10 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1iRtOeVxHFESNm1WLG6x6PDkFkyadUsqh": {
@@ -14940,7 +14974,21 @@
  },
  "1YZLzrxxV9ilCMLhj33ur8DLLkZwdQJ0Y": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Farewells, Introductions and Numbers",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "miss": 9,
+    "again": 0
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -14991,7 +15039,11 @@
     "from": 114,
     "to": 130
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1raf7-yWoW8S-2uyBEmKtSFydICkY24vM": {
   "class": 5,
@@ -15797,10 +15849,211 @@
  },
  "1yAZpLRTVEtNVmjb8VMF3Mt9L93LwbHn8": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation: Worship and Prayers",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Ideal Lives",
+    "from": 19,
+    "to": 38
+   },
+   {
+    "no": 3,
+    "title": "Moral and Human Virtues",
+    "from": 39,
+    "to": 60
+   },
+   {
+    "no": 4,
+    "title": "Scriptures, Deities, Puja and Festivals, Yoga, Temples and Pilgrimage Sites",
+    "from": 61,
+    "to": 91
+   },
+   {
+    "no": 5,
+    "title": "Service to the Living Beings and Patriotism",
+    "from": 92,
+    "to": 109
+   }
+  ],
+  "was": {
+   "id": "1L_SsS_xzhGjTHedEJyB1oQCWXJrMkwS7",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "The Creator and the Creation: Worship and Prayers",
+     "kept": 0,
+     "n": 86,
+     "why": "page"
+    }
+   ]
+  }
  },
  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "নবি, রাসুল ও কুরআন মাজিদ",
+    "from": 13,
+    "to": 16
+   }
+  ],
+  "pages": 70
+ },
+ "1pEzBhXFWybWkTJEa367jyAlLVVQsw3ET": {
+  "class": 5,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
+    "from": 6,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 26,
+    "to": 45
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 46,
+    "to": 60
+   },
+   {
+    "no": 4,
+    "title": "ধর্মগ্রন্থ, দেব-দেবী ও পুজা, মন্দির ও তীর্থক্ষেত্র",
+    "from": 61,
+    "to": 86
+   },
+   {
+    "no": 5,
+    "title": "জীবসেবা ও দেশপ্রেম",
+    "from": 87,
+    "to": 101
+   }
+  ],
+  "pages": 102,
+  "was": {
+   "id": "1FjsZYJPhB4PeUyu_BXqubCBKSAdlp4Lp",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "সৃষ্টিকর্তা ও হিন্দুধর্মের স্বরূপ",
+     "kept": 0,
+     "n": 82,
+     "why": "page"
+    }
+   ]
+  }
+ },
+ "1QA12LknH9wSlVk0S1mv7MBfQm2l5nrnp": {
+  "class": 5,
+  "chapters": [],
+  "pages": 106
+ },
+ "1RYOeOd0ageeplzwlq-B5i6w8WXDh6YpF": {
+  "class": 3,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 1,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "Lives of Rasul (S.) and his Companions",
+    "from": 30,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "Acquiring Moral and Humane Qualities",
+    "from": 40,
+    "to": 49
+   },
+   {
+    "no": 4,
+    "title": "Religious Harmony",
+    "from": 50,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "Love for Animate World and Nature",
+    "from": 60,
+    "to": 72
+   }
+  ],
+  "same": 0
+ },
+ "1pQKrfAQvSX6TVkh6ZCIdEMj-q-PogRO8": {
+  "class": 6,
+  "chapters": [],
+  "pages": 96,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 1,
+    "to": 32
+   },
+   {
+    "no": 2,
+    "title": "কম্পিউটার পরিচিতি",
+    "from": 33,
+    "to": 49
+   },
+   {
+    "no": 3,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+    "from": 50,
+    "to": 61
+   },
+   {
+    "no": 4,
+    "title": "আমার আঁকাআঁকি ও লেখাপ diri",
+    "from": 62,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "সমস্যা সমাধান কৌশল পরিচিতি",
+    "from": 79,
+    "to": 96
+   }
+  ],
+  "was": {
+   "id": "1m95qutwK8KqlcvmJiAoiT2Bi1LYF3um-",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  }
 }

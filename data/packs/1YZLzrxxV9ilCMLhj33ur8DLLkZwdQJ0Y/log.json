@@ -1,0 +1,157 @@
+{
+ "1": {
+  "at": "2027-01-01T04:56:58.103Z",
+  "title": "Greetings, Farewells, Introductions and Numbers",
+  "from": 6,
+  "to": 25,
+  "pages": 20,
+  "read": 20,
+  "again": [
+   15,
+   25
+  ],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 25,
+    "steps": 24,
+    "q": 15,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 24,
+  "q": 15,
+  "d3": 1,
+  "pagesAdded": [
+   9,
+   12
+  ],
+  "facts": 0,
+  "added": 10,
+  "found": [
+   {
+    "p": 6,
+    "t": "Fatiha asks for Sanjoy's name."
+   },
+   {
+    "p": 8,
+    "t": "A student named Alex says his name is Alex, his game is football, his colour is red, and his flower is rose."
+   },
+   {
+    "p": 10,
+    "t": "Students must identify the meaning of 'game' as 'sport'."
+   },
+   {
+    "p": 16,
+    "t": "Students learn how to say goodbye using phrases like 'Good night, see you tomorrow' and 'Good night, see you in the morning'."
+   },
+   {
+    "p": 16,
+    "t": "A song teaches farewell expressions such as 'It's time to go home', 'It's time to say goodbye', 'Goodbye, see you again', and 'We all had so much fun'."
+   },
+   {
+    "p": 18,
+    "t": "Students learn numbers from 1 to 30."
+   },
+   {
+    "p": 19,
+    "t": "Students also practice finding the previous number for given numbers like 9, 14, 17, 23, 26, and 28."
+   },
+   {
+    "p": 20,
+    "t": "Jerin is in class Three at Mohonpur Government Primary School."
+   },
+   {
+    "p": 23,
+    "t": "Students also participate in a game where groups of students pick number cards and arrange themselves in order."
+   },
+   {
+    "p": 24,
+    "t": "Students also participate in a game where groups of students pick number cards in words and must line up from twenty-one to thirty."
+   }
+  ],
+  "left": [
+   {
+    "p": 8,
+    "t": "A student named Alex says his name is Alex, his game is football, his colour is red, and his flower is rose."
+   },
+   {
+    "p": 10,
+    "t": "Students must identify the meaning of 'game' as 'sport'."
+   },
+   {
+    "p": 16,
+    "t": "Students learn how to say goodbye using phrases like 'Good night, see you tomorrow' and 'Good night, see you in the morning'."
+   },
+   {
+    "p": 16,
+    "t": "A song teaches farewell expressions such as 'It's time to go home', 'It's time to say goodbye', 'Goodbye, see you again', and 'We all had so much fun'."
+   },
+   {
+    "p": 18,
+    "t": "Students learn numbers from 1 to 30."
+   },
+   {
+    "p": 19,
+    "t": "Students also practice finding the previous number for given numbers like 9, 14, 17, 23, 26, and 28."
+   },
+   {
+    "p": 20,
+    "t": "Jerin is in class Three at Mohonpur Government Primary School."
+   },
+   {
+    "p": 23,
+    "t": "Students also participate in a game where groups of students pick number cards and arrange themselves in order."
+   },
+   {
+    "p": 24,
+    "t": "Students also participate in a game where groups of students pick number cards in words and must line up from twenty-one to thirty."
+   }
+  ],
+  "readIn": 716,
+  "writtenIn": 3214,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    4,
+    65,
+    1273
+   ],
+   "write": [
+    1,
+    94,
+    59
+   ],
+   "3d": [
+    4,
+    957,
+    404
+   ],
+   "add": [
+    6,
+    1112,
+    246
+   ],
+   "check": [
+    2,
+    15,
+    162
+   ],
+   "quiz": [
+    1,
+    144,
+    21
+   ]
+  },
+  "score": 94,
+  "before": 72,
+  "better": "gemma-4-31b-it",
+  "pics": 15,
+  "ex": 24,
+  "v": 2
+ }
+}
