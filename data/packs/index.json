@@ -2272,7 +2272,21 @@
  },
  "1gy7q4njDpOKGULXzGQVvhq2ZGpZMOfif": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Lesson 1: Hello",
+    "from": 7,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 130,
   "toc": [
    {
@@ -2305,7 +2319,11 @@
     "from": 16,
     "to": 16
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1knrgbdhFf5iZm2Z8LNs4olTva5pnvwG3": {
   "class": 3,
