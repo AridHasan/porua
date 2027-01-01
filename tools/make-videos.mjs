@@ -2,7 +2,7 @@
 //   node tools/make-videos.mjs                          what the robot does on GitHub
 //   node tools/make-videos.mjs --file BOOK:CHAPTER out/ only make the films, as MP4 files on this computer. A Gemini voice may follow (needs GEMINI_API_KEY)
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import http from 'node:http'; import { createHash } from 'node:crypto'; import { spawnSync, execFileSync } from 'node:child_process'; import { pathToFileURL } from 'node:url';
-import { read, write, settings, allBooks, dhakaDay } from './lib.mjs'; import * as tube from './tube.mjs'; import { tracker } from './live.mjs'; import { speak } from './speak.mjs'; import { narrate, audition, saidList, unpack, fits } from './narrate.mjs'; import { readyScenes } from '../js/scenes.js'; import { reels } from '../js/film.js';
+import { read, write, settings, allBooks, dhakaDay, origin } from './lib.mjs'; import * as tube from './tube.mjs'; import { tracker } from './live.mjs'; import { speak } from './speak.mjs'; import { narrate, audition, saidList, unpack, fits } from './narrate.mjs'; import { readyScenes } from '../js/scenes.js'; import { reels } from '../js/film.js';
 /** Height of the picture. 1440 is what YouTube calls 2K; it also makes YouTube use its better compression. */
 const TALL = +(process.env.VIDEO_HEIGHT || 1440);
 const env = process.env, HERE = path.join(import.meta.dirname, '..'), LOOK = 1, BEST = 85, say = s => console.log(s);
@@ -20,13 +20,13 @@ export function words(b, p, reel, n, info, site) {
 }
 /** Which lessons get a film now. Every book gets its first before any gets its second, and an old film waits until all lessons have one. */
 export function choose(books, idx, set, list, pack, said = null) {
-  const fresh = [], again = [], skipped = { en: 0, weak: 0, hidden: 0, voice: 0, soon: 0 }; for (const b of books) { let have = idx[b.id]?.chapters.filter(c => list[keyOf(b.id, c.no)]).length || 0; for (const c of idx[b.id]?.chapters || []) {
-    const k = keyOf(b.id, c.no); if (set.hide?.includes(k)) { skipped.hidden++; continue; } if (set.video?.[k]) continue; if ((c.score ?? 0) < BEST) { skipped.weak++; continue; } const has = list[k], asked = [set.redo?.[k], set.renew?.all, set.renew?.[b.id]].filter(Boolean).sort().at(-1) || '';
+  const fresh = [], again = [], skipped = { en: 0, weak: 0, hidden: 0, voice: 0, soon: 0 }; const seen = new Set(), newest = Math.max(0, ...books.map(b => b.year || 0)); for (const b of books) { const slot = c => { const o = origin(b.id, c); return keyOf(o.id, o.no); }; let have = idx[b.id]?.chapters.filter(c => list[slot(c)]).length || 0; for (const c of idx[b.id]?.chapters || []) {
+    const k = slot(c), here = keyOf(b.id, c.no); if (set.hide?.includes(here)) { skipped.hidden++; continue; } if (seen.has(k)) continue; seen.add(k); /* last year's lesson that still fits has one voice and one video */ if (set.video?.[here] || set.video?.[k]) continue; if ((c.score ?? 0) < BEST) { skipped.weak++; continue; } const has = list[k], asked = [set.redo?.[k], set.renew?.all, set.renew?.[b.id]].filter(Boolean).sort().at(-1) || '';
     // A public video with the natural voice keeps its address and its views, even when the robot improves the lesson. Only when you order the lesson again is the video made again.
     if (has?.v?.some(v => v.p === 'public') && (has.s || '').endsWith(`:${TALL}p`) && !(asked > (has.at || has.d || ''))) continue; if (!has && c.miss && !(c.again >= 2)) { skipped.soon++; continue; } // it will be written again soon, so its video waits
     let p; try { p = pack(b.id, c.file); } catch { continue; } const m = said?.[k]; if (said && !(m && fits(m, p))) { skipped.voice++; continue; } if (p.lang === 'en' && !said) { skipped.en++; continue; } // our own voice reads Bangla only, Google's reads both
-    const s = stamp(p) + (m ? `:${m.v}${m.w || ''}:${TALL}p` : ''), old = list[k]; if (old?.s === s) continue; (old ? again : fresh).push({ b, c, p, k, s, turn: have++ }); } }
-  return { jobs: [...fresh.sort((x, y) => x.turn - y.turn), ...again], skipped };
+    const s = stamp(p) + (m ? `:${m.v}${m.w || ''}:${TALL}p` : ''), old = list[k]; if (old?.s === s) continue; (old ? again : fresh).push({ b, c, p, k, s, turn: have++, old: newest - (b.year || 0) }); } }
+  return { jobs: [...fresh.sort((x, y) => x.old - y.old || x.turn - y.turn), ...again], skipped };
 }
 /** The browser that draws and speaks. Chrome is on every GitHub machine already. */
 export async function studio() {
@@ -67,7 +67,7 @@ export async function robot(make = studio) {
     if (V.test && all.some(v => v.id === V.test.id && v.p === 'public')) { V.locked = false; delete V.test; }
     const week = V.test && (Date.now() - Date.parse(V.test.at)) / 864e5 >= 7; if (V.locked && !force && !week) return stop('locked', 'Google has not checked your project yet, so uploads stay private. One is tried again every week.'); }
     const PACKS = new Map(); { const x = read('packs/index.json', {}); for (const id in x) for (const c of x[id].chapters) { const p = read(`packs/${id}/${c.file}`, null); if (p) PACKS.set(`${id}/${c.file}`, await readyScenes(p)); } }
-    const idx = read('packs/index.json', {}), { jobs, skipped } = choose(allBooks({ earlier: true }), idx, set, V.made, (id, f) => PACKS.get(`${id}/${f}`), google ? N.made : null), site = env.SITE_URL || (env.GITHUB_REPOSITORY ? `https://${env.GITHUB_REPOSITORY.split('/')[0]}.github.io/${env.GITHUB_REPOSITORY.split('/')[1]}/` : ''); V.waiting = jobs.length; V.skipped = skipped; const line = `${jobs.length} lessons still need a film. ${skipped.en} are in English, ${skipped.weak} are below ${BEST} marks, ${skipped.voice} wait for their voice.`; if (line !== films.line) say(films.line = line); if (V.locked) { delete V.made[V.test?.k]; }
+    const idx = read('packs/index.json', {}), { jobs, skipped } = choose(allBooks(), idx, set, V.made, (id, f) => PACKS.get(`${id}/${f}`), google ? N.made : null), site = env.SITE_URL || (env.GITHUB_REPOSITORY ? `https://${env.GITHUB_REPOSITORY.split('/')[0]}.github.io/${env.GITHUB_REPOSITORY.split('/')[1]}/` : ''); V.waiting = jobs.length; V.skipped = skipped; const line = `${jobs.length} lessons still need a film. ${skipped.en} are in English, ${skipped.weak} are below ${BEST} marks, ${skipped.voice} wait for their voice.`; if (line !== films.line) say(films.line = line); if (V.locked) { delete V.made[V.test?.k]; }
     for (const { b, c, p, k, s } of jobs) {
       if ((failed.get(k) || 0) > 1) continue; const R = reels(p); if (V.day.n && V.day.n + R.length > most) { full = true; break; } if (Date.now() > end) break; const rec = google && N.made[k], old = V.made[k], v = [], kids = b.cls <= 7;
       for (let reel = 0; reel < R.length; reel++) {

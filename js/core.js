@@ -121,8 +121,11 @@ export const testCounts = () => getJSON('data/packs/tests.json').catch(() => ({}
 /** What the owner set in the admin panel. */
 export const site = { top: 10, login: true, approval: false, progress: true, ask: {}, courses: {}, hide: [], hideQ: [], checked: [], say: {}, notice: {} };
 export const loadSite = () => fetch('data/settings.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(s => Object.assign(site, s)).catch(() => site);
+/** A chapter that did not change keeps last year's lesson: "../last year's book/02.json#3,2" = that lesson, every page three later, here it is chapter 2. */
+export const moved = (p, book, file) => { const m = String(file).match(/#(-?\d+),(\d+)$/); return m ? { ...shiftPages(p, +m[1]), book, no: +m[2] } : p; };
+export function shiftPages(o, by) { if (!by || !o || typeof o !== 'object') return o; if (Array.isArray(o)) return o.map(x => shiftPages(x, by)); return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, ['scenes', 'lab', 'order', 'clock'].includes(k) ? v : ['p', 'from', 'to'].includes(k) && Number.isInteger(v) ? v + by : ['pages', 'again', 'blank', 'unread', 'pagesAdded'].includes(k) && Array.isArray(v) ? v.map(x => Number.isInteger(x) ? x + by : x) : shiftPages(v, by)])); }
 const madePacks = {}; export const holdPack = p => { madePacks[p.book + ':' + p.no] = p; };
-export const getPack = (book, file) => file.startsWith('made:') ? Promise.resolve(madePacks[file.slice(5)]) : getJSON(`data/packs/${book}/${file}`).then(p => p.scenes?.length || p.scene ? import('./scenes.js').then(m => m.readyScenes(p)) : p).then(p => site.checked.includes(`${book}:${p.no}`) ? { ...p, reviewed: true } : p);
+export const getPack = (book, file) => file.startsWith('made:') ? Promise.resolve(madePacks[file.slice(5)]) : getJSON(`data/packs/${book}/${file.split('#')[0]}`).then(p => moved(p, book, file)).then(p => p.scenes?.length || p.scene ? import('./scenes.js').then(m => m.readyScenes(p)) : p).then(p => site.checked.includes(`${book}:${p.no}`) ? { ...p, reviewed: true } : p);
 
 export const STREAMS = {
   bn: ['বাংলা ভার্সন', 'Bangla version'], en: ['ইংরেজি ভার্সন', 'English version'],
@@ -138,7 +141,7 @@ export function shelfFor(cat, cls, stream) {
   const list = cat.shelves.filter(s => s.stream === kind && s.classes.includes(+cls));
   const bank = list.flatMap(s => s.books.map(b => {
     const v = stream === 'en' ? b.en : b.bn;
-    return v && { ...v, n: b.n, year: s.year, shelf: s.id, cls: +cls, stream, sub: subjectOf(b.bn.t + ' ' + (b.en?.t || '')) };
+    return v && { ...v, n: b.n, year: b.y || s.year, shelf: s.id, cls: +cls, stream, sub: subjectOf(b.bn.t + ' ' + (b.en?.t || '')) };
   }).filter(Boolean));
   const books = bank.filter((b, i) => bank.findIndex(x => x.id === b.id) === i);
   return { books, page: list[0]?.page || 'https://nctb.gov.bd/', year: list[0]?.year };
@@ -149,7 +152,7 @@ export function findBook(cat, id) {
     if (b[k]?.id === id) {
       const cls = s.classes.includes(+S.me?.cls) ? +S.me.cls : s.classes[0];
       const stream = k === 'bn' && S.me?.stream === 'en' && b.en?.id === id ? 'en' : st;
-      return { ...b[k], alt: b[k].alt, n: b.n, year: s.year, cls, stream, sub: subjectOf(b.bn.t + ' ' + (b.en?.t || '')) };
+      return { ...b[k], alt: b[k].alt, n: b.n, year: b.y || s.year, cls, stream, sub: subjectOf(b.bn.t + ' ' + (b.en?.t || '')) };
     } else if (b[k]?.prev === id) return { id, t: b[k].t, n: b.n, year: b[k].prevY || s.year - 1, cls: +S.me?.cls || s.classes[0], stream: st, sub: subjectOf(b.bn.t + ' ' + (b.en?.t || '')), now: b[k].id, old: true }; // the one earlier edition students may open
   return null;
 }
@@ -182,8 +185,8 @@ export const pdfDel = id => tx('readwrite', s => s.delete(id));
 /** Every ready chapter for a book. Chapters still missing for a new edition are borrowed from last year's. */
 export function chaptersOf(idx, book) {
   const show = (src, l) => (l || []).filter(c => !site.hide.includes(`${src}:${c.no}`));
-  const now = show(book.id, idx[book.id]?.chapters).map(c => ({ ...c, book, src: book.id })), key = t => t.replace(/[\s‘’'",.:;()-]/g, '');
-  const old = show(book.prev, idx[book.prev]?.chapters).filter(c => !now.some(n => key(n.title) === key(c.title))).map(c => ({ ...c, book, src: book.prev, old: true }));
+  const now = show(book.id, idx[book.id]?.chapters).map(c => { if (c.link && S.learn && !S.learn[`${book.id}:${c.no}`]) for (const k of [`${book.prev}:${c.on}`, `${c.of}:${c.on}`]) if (S.learn[k]) { S.learn[`${book.id}:${c.no}`] = { ...S.learn[k] }; break; } /* done in last year's book, and the lesson is the same */ return { ...c, book, src: book.id }; }), key = t => t.replace(/[\s‘’'",.:;()-]/g, '');
+  const old = show(book.prev, idx[book.prev]?.chapters).filter(c => !now.some(n => key(n.title) === key(c.title) || n.link && n.of === (c.of || book.prev) && n.on === (c.on || c.no))).map(c => ({ ...c, book, src: book.prev, old: true }));
   return [...now, ...old].sort((a, b) => a.no - b.no);
 }
 export async function lessons(cls = S.me.cls, stream = S.me.stream) {

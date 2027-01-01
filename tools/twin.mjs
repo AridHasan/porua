@@ -10,7 +10,7 @@ export function mates(jobs) {
   for (const j of [...jobs].sort((a, b) => (a.stream === 'bn' ? 0 : 1) - (b.stream === 'bn' ? 0 : 1) || a.cls - b.cls)) { const k = [band(j.classes || [j.cls]).join('-'), j.lang, j.year, plain(j.title)].join('|'); if (first.has(k)) out.set(j.id, first.get(k)); else first.set(k, j); }
   return out;
 }
-const near = (a, b) => { a = plain(a); b = plain(b); if (a === b) return true; if (a.length < 4 || b.length < 4) return false; const g = s => { const m = new Map(); for (let i = 0; i < s.length - 1; i++) m.set(s.slice(i, i + 2), (m.get(s.slice(i, i + 2)) || 0) + 1); return m; }, x = g(a), y = g(b); let same = 0; for (const [k, n] of x) same += Math.min(n, y.get(k) || 0); return 2 * same / (a.length + b.length - 2) > .75; };
+export const near = (a, b) => { a = plain(a); b = plain(b); if (a === b) return true; if (a.length < 4 || b.length < 4) return false; const g = s => { const m = new Map(); for (let i = 0; i < s.length - 1; i++) m.set(s.slice(i, i + 2), (m.get(s.slice(i, i + 2)) || 0) + 1); return m; }, x = g(a), y = g(b); let same = 0; for (const [k, n] of x) same += Math.min(n, y.get(k) || 0); return 2 * same / (a.length + b.length - 2) > .75; };
 /** Do two tables of contents belong to the same book? Every chapter must be as long in both, and nearly every title the same. Returns how many pages the second book lies behind the first, or null. */
 export function alike(a, b) {
   if (!a?.length || a.length !== b?.length) return null; const off = b[0].from - a[0].from; if (Math.abs(off) > 12) return null;

@@ -37,7 +37,7 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - if: env.ONLY == 'everything' || env.ONLY == 'books'
+      - if: env.ONLY == 'everything' || env.ONLY == 'books' || env.ONLY == 'lessons'
         name: Install tools
         run: npm install --prefix tools --no-audit --no-fund
       - name: Use the books already known
@@ -45,7 +45,7 @@ jobs:
       - name: Check the certificates of NCTB's servers
         run: f=$(sh tools/certs.sh nctb.gov.bd drive.egovcloud.gov.bd); [ -z "$f" ] || echo "NODE_EXTRA_CA_CERTS=$f" >> "$GITHUB_ENV"
       - id: books
-        if: env.ONLY == 'everything' || env.ONLY == 'books'
+        if: env.ONLY == 'everything' || env.ONLY == 'books' || env.ONLY == 'lessons'
         name: Look for new books on nctb.gov.bd
         continue-on-error: true
         run: node tools/build-catalog.mjs
@@ -82,9 +82,9 @@ jobs:
       - if: steps.copy.outcome == 'failure'
         name: Tell the owner copying failed
         run: sh tools/alert.sh "copying books"
-  lessons:   # starts at once with the books already known, without waiting for the search or the copies
+  lessons:   # starts as soon as NCTB's lists have been read, so a new year's books come first. It does not wait for the copies.
     name: Write lessons
-    needs: tidy
+    needs: [tidy, find]
     if: ${{ !cancelled() && inputs.only != 'reset' }}
     # Google's free limits are shared by everything that uses your key, so only one of these ever works at a time. One you start yourself takes over from the daily one.
     concurrency:

@@ -2,9 +2,11 @@
 // It takes the newest school year it can find. A class whose new books are not out yet keeps last year's.
 //   node tools/build-catalog.mjs
 import fs from 'node:fs';
-import { pathToFileURL } from 'node:url'; import { fill } from './lib.mjs';
+import { pathToFileURL } from 'node:url'; import { fill, settings } from './lib.mjs'; import { near } from './twin.mjs';
 const HOME = process.env.NCTB_HOME || 'https://nctb.gov.bd/', OUT = new URL('../data/catalog.json', import.meta.url);
-const KNOWN = { 2025: '/pages/static-pages/6922df2c933eb65569e20586', 2026: '/pages/static-pages/695b97ffc4774958d7b70329' };
+const KNOWN = { 2025: '/pages/static-pages/6922df2c933eb65569e20586', 2026: '/pages/static-pages/695b97ffc4774958d7b70329', 2027: '/pages/static-pages/6b0d1799bdc4549939958e81' };
+/** "২০২৬ শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক", "২০২৭ শিক্ষাবর্ষের পাঠ্যপুস্তকের তালিকা": NCTB names the page a little differently every year. */
+export const yearOf = t => +(bn2en(t.normalize('NFC')).match(/(20\d\d)\s*শিক্ষাবর্ষের\s*(?:সকল\s*স্তরের\s*)?(?:নতুন\s*)?পাঠ্যপুস্তক/)?.[1] || 0);
 const bn2en = s => s.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
 const clean = s => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&quot;/g, '"').replace(/\u00a0/g, ' ').normalize('NFC').replace(/\s+/g, ' ').trim();
 export const unwrap = h => /<table/i.test(h) ? h : h.replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&').replace(/\\"/g, '"').replace(/\\n/g, ' ').replace(/\\\//g, '/');
@@ -42,12 +44,14 @@ const driveId = u => /drive\.google\.com/.test(u) ? (u.match(/\/d\/([\w-]{20,})/
 export function booksIn(html, base) {
   const books = [];
   for (const g of tables(unwrap(html), base)) for (const row of g) {
-    const cells = [...row].filter(Boolean), found = [];
+    const cells = [...row].filter(Boolean), found = []; let odd = null;
     cells.forEach((c, i) => {
-      const main = c.links.map(l => driveId(l.url)).find(Boolean); if (!main) return;
+      const mine = [...new Set(c.links.map(l => driveId(l.url)).filter(Boolean))], main = mine[0], gov = c.links.map(l => l.url).filter(u => /egovcloud/.test(u)); if (!main) { if (gov.length && found.length === 1 && i > 1) odd = { gov, t: cells[i - 1]?.links.length ? '' : cells[i - 1]?.text }; return; }
       let t = ''; for (let k = i - 1; k >= 0 && !t; k--) if (!cells[k].links.length && !/^[\d০-৯।.\s]*$/.test(cells[k].text)) t = cells[k].text;
-      found.push({ t, id: main, alt: c.links.map(l => l.url).find(u => /egovcloud/.test(u)) });
+      found.push({ t, id: main, alt: gov[0], spare: mine[1] });
     });
+    // Sometimes both Google Drive links stand in the Bangla column and both government links in the English one. Then the second of each is the English book.
+    if (odd && found.length === 1 && found[0].spare) { found.push({ t: odd.t || found[0].t, id: found[0].spare, alt: odd.gov[1] || odd.gov[0] }); found[0].alt ||= odd.gov.length > 1 ? odd.gov[0] : undefined; } for (const f of found) { delete f.spare; if (!f.alt) delete f.alt; }
     if (!found.length || !found[0].t) continue;
     if (/ইংলিশ ভার্সন|ইংরেজি ভার্সন|english version/i.test(found[0].t) && found.length === 1) { // listed as its own row (HSC)
       const name = found[0].t.replace(/\s*\(.*?\)\s*/g, '').trim(), mate = books.find(b => b.bn.t === name);
@@ -103,18 +107,24 @@ export function pair(fresh, old = { shelves: [] }) {
     const books = []; for (const s of now) for (const p of s.books) { const q = books.find(q => same(p, q)); if (q) for (const k of ['bn', 'en']) q[k] ||= p[k]; else books.push({ ...p }); } fresh.set(id, { ...now[0], id, classes: [x, y], year, books }); fresh.delete(`${x}-${stream}`); fresh.delete(`${y}-${stream}`);
   } return fresh;
 }
+/** A book that is on last year's list but not on this year's may simply not be uploaded yet. It stays, with its own year (y), until its new edition is there or another school year begins. */
+function stay(s, f) {
+  const key = t => String(t || '').normalize('NFC').replace(/[\s‘’'",.:;()-]/g, ''), newer = f.year > s.year, named = (o, k) => f.books.find(b => b[k] && o[k] && (key(b[k].t) === key(o[k].t) || near(b[k].t, o[k].t)));
+  for (const o of s.books) { if (newer ? o.y : !o.y) continue; const b = named(o, 'bn'); if (!b) { f.books.push({ ...o, n: f.books.length + 1, y: o.y || s.year }); continue; } if (!newer) for (const k of ['bn', 'en']) if (b[k] && o[k] && !b[k].prev && b[k].id !== o[k].id) { b[k].prev = o[k].id; b[k].prevY = o.y; } }
+  return f;
+}
 export function merge(old, fresh) {
   const out = old.shelves.map(s => {
     const f = fresh.get(s.id); if (!f?.books.length) return s;
     if (f.year === s.year) for (const b of f.books) for (const k of ['bn', 'en']) { const o = s.books.find(o => o[k]?.id === b[k]?.id); if (o?.[k]?.prev) { b[k].prev = o[k].prev; b[k].prevY = o[k].prevY; } }
-    if (f.year === s.year && f.books.length < s.books.length / 2) return s; // a half-loaded page must not wipe a good shelf
+    if (f.year === s.year && f.books.length < s.books.filter(b => !b.y).length / 2) return s; // a half-loaded page must not wipe a good shelf
     if (f.year < s.year) { // the year before: kept only as the single earlier edition of the same title
       if (f.year === s.year - 1) for (const b of s.books) for (const k of ['bn', 'en']) { const key = t => t.normalize('NFC').replace(/[\s‘’'",.:;()-]/g, ''), o = b[k] && !b[k].prev && f.books.find(o => o[k] && key(o[k].t) === key(b[k].t)); if (o && o[k].id !== b[k].id) { b[k].prev = o[k].id; b[k].prevY = f.year; } }
       return s;
     }
     if (f.year > s.year) for (const b of f.books) for (const k of ['bn', 'en']) { // remember last year's edition, so its lessons fill in until the new ones are written
-      const key = t => t.normalize('NFC').replace(/[\s‘’'",.:;()-]/g, ''), was = b[k] && s.books.find(o => o[k] && key(o[k].t) === key(b[k].t)); if (was && was[k].id !== b[k].id) { b[k].prev = was[k].id; b[k].prevY = s.year; } }
-    return f;
+      const key = t => t.normalize('NFC').replace(/[\s‘’'",.:;()-]/g, ''), was = b[k] && (s.books.find(o => o[k] && key(o[k].t) === key(b[k].t)) || s.books.find(o => o[k] && near(o[k].t, b[k].t) && !f.books.some(x => x[k] && key(x[k].t) === key(o[k].t)))); if (was && was[k].id !== b[k].id) { b[k].prev = was[k].id; b[k].prevY = s.year; } }
+    return stay(s, f);
   });
   for (const [id, f] of fresh) if (f.books.length && !out.some(s => s.id === id)) out.push(f);
   return out.sort((a, b) => a.classes[0] - b.classes[0] || a.stream.localeCompare(b.stream));
@@ -125,7 +135,8 @@ async function main() {
   const save = () => { const out = { updated: old.updated, ...(problem ? { problem } : {}), shelves }; if (JSON.stringify(shelves) !== JSON.stringify(old.shelves)) out.updated = new Date().toISOString().slice(0, 10); if (JSON.stringify(out) === JSON.stringify(old)) return console.log('Nothing new.'); fs.writeFileSync(OUT, JSON.stringify(out, null, 1)); console.log('Saved', shelves.reduce((a, s) => a + s.books.length, 0), 'titles on', shelves.length, 'shelves.'); };
   if (process.argv.includes('--offline')) { problem = old.problem || ''; return save(); }
   const why = e => `${e.message}${e.cause ? ` (${e.cause.code || e.cause.message})` : ''}`;
-  try { for (const l of links(unwrap(await get(HOME)), HOME)) { const m = bn2en(l.text).match(/(20\d\d)\s*শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক/); if (m) found[m[1]] = l.url; } } catch (e) { console.log('Home page not reachable:', problem = why(e)); }
+  try { for (const l of links(unwrap(await get(HOME)), HOME)) { const y = yearOf(l.text); if (y && !/শিক্ষক|ডায়েরি|টকিং/.test(l.text)) found[y] = l.url; } } catch (e) { console.log('Home page not reachable:', problem = why(e)); }
+  for (const [y, u] of Object.entries(settings().lists || {})) if (+y && u) found[y] = u; // a page you gave in the admin panel wins
   for (const y of Object.keys(found).map(Number).sort((a, b) => a - b).slice(-2)) try { const got = await crawlYear(found[y], y); if (![...got.values()].some(s => s.books.length)) throw new Error('its pages held no book lists'); shelves = fill(merge({ shelves }, pair(got, { shelves }))); ok = true; } catch (e) { console.log(`Year ${y} failed:`, problem = why(e)); }
   if (ok) problem = ''; save(); if (!ok) { console.error('NCTB could not be read. The books already known are still used.'); process.exitCode = 1; }
 }

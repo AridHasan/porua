@@ -18,7 +18,7 @@ export function chosenBooks(set, { cls = 0, stream = '', ids = [] } = {}) {
 export function allBooks({ earlier } = {}) {
   const out = new Map(), shelves = [...fill(read('catalog.json').shelves), ...read('extra.json', { shelves: [] }).shelves];
   for (const s of shelves) for (const b of s.books) for (const [k, stream] of [['bn', s.stream === 'general' ? 'bn' : s.stream], ['en', 'en']]) {
-    const v = b[k]; if (v && !out.has(v.id)) out.set(v.id, { id: v.id, title: v.t, alt: v.alt, url: v.url, cls: s.classes[0], classes: s.classes, stream, year: s.year || 0, n: b.n, lang: langOf(v.t, stream) });
+    const v = b[k]; if (v && !out.has(v.id)) out.set(v.id, { id: v.id, title: v.t, alt: v.alt, url: v.url, cls: s.classes[0], classes: s.classes, stream, year: b.y || s.year || 0, n: b.n, lang: langOf(v.t, stream), ...(v.prev ? { prev: v.prev } : {}) });
     if (earlier && v?.prev && !out.has(v.prev)) out.set(v.prev, { id: v.prev, title: v.t, cls: s.classes[0], classes: s.classes, stream, year: v.prevY || s.year - 1, n: b.n, lang: langOf(v.t, stream) });
   }
   return [...out.values()].sort((a, b) => b.year - a.year || a.n - b.n || a.cls - b.cls);
@@ -33,7 +33,7 @@ export function fill(shelves, more = knownShelves()) {
     const alt = new Map(k.books.flatMap(b => [b.bn, b.en]).filter(v => v?.alt).map(v => [v.id, v.alt])); for (const b of s.books) for (const v of [b.bn, b.en]) if (v && !v.alt && alt.has(v.id)) v.alt = alt.get(v.id);
   } return out.sort((a, b) => a.classes[0] - b.classes[0] || a.stream.localeCompare(b.stream));
 }
-const altOf = id => { for (const s of knownShelves()) for (const b of s.books) for (const v of [b.bn, b.en]) if (v?.id === id) return v.alt; };
+export const altOf = id => { for (const s of knownShelves()) for (const b of s.books) for (const v of [b.bn, b.en]) if (v?.id === id) return v.alt; };
 const isPdf = b => b.length > 1000 && String.fromCharCode(...b.slice(0, 1024)).includes('%PDF');
 /** What each server did in this run, for the owner's live view: { host: { ok, bad, why } }. */
 export const hosts = {};
@@ -62,3 +62,7 @@ export async function getPdf(b, copies = {}) {
   }
   throw Object.assign(new Error(why.join('; ') || 'no address'), { k: kinds.length && kinds.every(k => k === 'drive') ? 'drive' : 'pdf' });
 }
+
+/** Where the lesson of a chapter lies. A chapter that is the same as last year's has no lesson of its own, it points to last year's: of = that book, on = the chapter there, by = how many pages it has moved. */
+export const origin = (id, c) => c.link ? { id: c.of, no: c.on } : { id, no: c.no };
+export const pathOf = (id, c) => c.link ? `packs/${c.of}/${String(c.file).split('/').pop().split('#')[0]}` : `packs/${id}/${c.file}`;

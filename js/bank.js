@@ -1,5 +1,5 @@
 // Decides which question a student gets next, and remembers how each one went.
-import { state, save, log, award, addCard, getPack, getJSON, testCounts, site, shuffle, L } from './core.js';
+import { state, save, log, award, addCard, getPack, getJSON, testCounts, shiftPages, site, shuffle, L } from './core.js';
 const hash = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
 export const lessonKey = c => `${c.src || c.book?.id || c.book}:${c.no}`;
 /** All questions of a lesson, each with a steady id so progress survives new question sets. */
@@ -14,7 +14,7 @@ export function derive(p) {
   return out;
 }
 /** The question sets the robot wrote later for this chapter. */
-export async function extraSets(src, c) { const n = (await testCounts())[src]?.[c.no] || 0, base = c.file.replace('.json', ''); return c.file.startsWith('made:') ? [] : (await Promise.all(Array.from({ length: n }, (_, k) => getJSON(`data/packs/${src}/${base}.t${k + 1}.json`).catch(() => null)))).filter(Boolean); }
+export async function extraSets(src, c) { const n = (await testCounts())[c.link ? c.of : src]?.[c.link ? c.on : c.no] || 0, base = c.file.split('#')[0].replace('.json', ''); return c.file.startsWith('made:') ? [] : (await Promise.all(Array.from({ length: n }, (_, k) => getJSON(`data/packs/${src}/${base}.t${k + 1}.json`).then(t => c.link ? shiftPages(t, c.by) : t).catch(() => null)))).filter(Boolean); }
 export async function poolFor(chapters) { return (await Promise.all(chapters.map(async c => { const p = await getPack(c.src, c.file), more = await extraSets(c.src, c), all = pool(p, { bookId: c.book.id, bookT: c.book.t, sub: c.book.sub, p2: !c.old }, [...p.quiz, ...more.flatMap(x => x.quiz), ...derive(p)]); return [...new Map(all.map(q => [q.id, q])).values()]; }))).flat(); }
 /** Picks test questions: never seen before first, then the ones seen longest ago. Every chosen chapter gets a fair share. */
 export function fresh(groups, count) {
