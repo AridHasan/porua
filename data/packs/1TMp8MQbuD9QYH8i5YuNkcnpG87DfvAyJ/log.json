@@ -1,0 +1,58 @@
+{
+ "1": {
+  "at": "2027-01-01T22:23:25.783Z",
+  "title": "সংস্কৃতির পরিচয়",
+  "from": 6,
+  "to": 9,
+  "pages": 4,
+  "read": 4,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 9,
+    "steps": 4,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 4,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 12,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 933,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "write": [
+    1,
+    10,
+    3
+   ],
+   "3d": [
+    1,
+    115,
+    2
+   ],
+   "check": [
+    2,
+    0,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 91,
+  "better": "gemini-4-hydrogen",
+  "pics": 4,
+  "ex": 4,
+  "v": 2
+ }
+}
