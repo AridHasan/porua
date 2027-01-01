@@ -1926,7 +1926,19 @@
  },
  "1njavjLmMBLhzo0JsPLwUM9Dh3WSOaohZ": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 6,
+    "to": 28,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 88
+   }
+  ],
   "pages": 50,
   "toc": [
    {
@@ -1947,7 +1959,11 @@
     "from": 34,
     "to": 50
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1WEPCCSJrt8JGdYiS7H4GSzv7F75k15fk": {
   "class": 2,
@@ -3315,7 +3331,21 @@
  },
  "1_guOxSH27DQo8TWnoe5d0oeoF69jROfT": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and Creations",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 66,
+    "again": 0
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -3349,7 +3379,11 @@
     "to": 77
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1ycWL_c8SKX08xtPd8t1kzCKTaMlRBY_X": {
   "class": 3,
