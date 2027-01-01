@@ -14117,7 +14117,8 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
-  }
+  },
+  "same": 0
  },
  "18x1NYCxnoD1JReGK-Vb-ngPk6O5D6vak": {
   "class": 2,
@@ -16054,7 +16055,21 @@
  },
  "1RYOeOd0ageeplzwlq-B5i6w8WXDh6YpF": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 1,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 74,
+    "miss": 33,
+    "again": 0
+   }
+  ],
   "pages": 78,
   "toc": [
    {
@@ -16088,7 +16103,11 @@
     "to": 72
    }
   ],
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1pQKrfAQvSX6TVkh6ZCIdEMj-q-PogRO8": {
   "class": 6,
@@ -16178,7 +16197,21 @@
  },
  "1-dltT4ZYDatJtPQGqgOM93Q723FL-wTE": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "ত্রিপিটক পরিচয়",
+    "from": 17,
+    "to": 24,
+    "file": "02.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "toc": [
    {
     "no": 1,
@@ -16256,6 +16289,10 @@
   ],
   "tries": {
    "1": 2
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
   }
  },
  "1QFjU0WNeV-Z8L12r3OCiQvnWWXGeBGz2": {
@@ -17099,5 +17136,151 @@
    }
   ],
   "same": 0
+ },
+ "1OTEbC2tQfHr53GgHyd8-GtWXnRL95PiG": {
+  "class": 4,
+  "chapters": [],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 7,
+    "to": 28
+   },
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 29,
+    "to": 46
+   },
+   {
+    "no": 3,
+    "title": "গুণ",
+    "from": 47,
+    "to": 54
+   },
+   {
+    "no": 4,
+    "title": "ভাগ",
+    "from": 55,
+    "to": 72
+   },
+   {
+    "no": 5,
+    "title": "গাণিতিক বাক্য",
+    "from": 73,
+    "to": 86
+   },
+   {
+    "no": 6,
+    "title": "গুণিতক ও গুণনীয়ক",
+    "from": 87,
+    "to": 102
+   },
+   {
+    "no": 7,
+    "title": "সাধারণ ভগ্নাংশ",
+    "from": 103,
+    "to": 116
+   },
+   {
+    "no": 8,
+    "title": "দশমিক ভগ্নাংশ",
+    "from": 117,
+    "to": 126
+   },
+   {
+    "no": 9,
+    "title": "পরিমাপ",
+    "from": 127,
+    "to": 148
+   },
+   {
+    "no": 10,
+    "title": "জ্যামিতি",
+    "from": 149,
+    "to": 174
+   },
+   {
+    "no": 11,
+    "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
+    "from": 175,
+    "to": 182
+   }
+  ]
+ },
+ "1r7YPakhshZ2hFdcXKd7YEGAb0jLobmyS": {
+  "class": 4,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 1,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "স্বাস্থ্যসুরক্ষা",
+    "from": 13,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "দুর্ঘটনা ও প্রাথমিক চিকিৎসা",
+    "from": 27,
+    "to": 37
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 38,
+    "to": 53
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 54,
+    "to": 67
+   },
+   {
+    "no": 6,
+    "title": "গতি ও বল",
+    "from": 68,
+    "to": 72
+   },
+   {
+    "no": 7,
+    "title": "প্রাকৃতিক সম্পদ",
+    "from": 73,
+    "to": 90
+   },
+   {
+    "no": 8,
+    "title": "মহাবিশ্ব",
+    "from": 91,
+    "to": 109
+   },
+   {
+    "no": 9,
+    "title": "আবহাওয়া",
+    "from": 110,
+    "to": 126
+   },
+   {
+    "no": 10,
+    "title": "তথ্য ও প্রযুক্তি",
+    "from": 127,
+    "to": 141
+   },
+   {
+    "no": 11,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 142,
+    "to": 151
+   }
+  ]
  }
 }
