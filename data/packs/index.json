@@ -13335,6 +13335,9 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
+  },
+  "tries": {
+   "1": 1
   }
  },
  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp": {
@@ -13428,7 +13431,10 @@
    "same": 0,
    "new": 1
   },
-  "same": 0
+  "same": 0,
+  "tries": {
+   "1": 1
+  }
  },
  "1lVQob3A4DL2o8W1exrgz3cdu9d2nuJAW": {
   "class": 5,
@@ -14822,7 +14828,8 @@
      "why": "order"
     }
    ]
-  }
+  },
+  "same": 0
  },
  "1bYZ6EKC19Q1Gv7OX_yQr8kRzpx9xFhcv": {
   "class": 4,
@@ -16370,7 +16377,13 @@
     }
    ]
   },
-  "same": 0
+  "same": 0,
+  "skip": [
+   1
+  ],
+  "tries": {
+   "1": 2
+  }
  },
  "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
   "class": 4,
@@ -17101,7 +17114,21 @@
  },
  "1jfErLgiM5mLn_mVn0CSxGp5POBn65Y1O": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Ten Commandments of Lord God on Mount Sinai",
+    "from": 11,
+    "to": 32,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 75,
+    "miss": 48,
+    "again": 0
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -17135,7 +17162,14 @@
     "to": 114
    }
   ],
-  "same": 0
+  "same": 0,
+  "tries": {
+   "1": 1
+  },
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1OTEbC2tQfHr53GgHyd8-GtWXnRL95PiG": {
   "class": 4,
