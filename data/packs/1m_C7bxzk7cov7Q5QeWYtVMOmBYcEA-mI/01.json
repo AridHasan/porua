@@ -1,0 +1,930 @@
+{
+ "book": "1m_C7bxzk7cov7Q5QeWYtVMOmBYcEA-mI",
+ "no": 1,
+ "title": "Greetings, Introductions and Farewells",
+ "lang": "en",
+ "from": 6,
+ "to": 10,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-01T20:42:21.624Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You meet a new friend in the village yard and want to say hello and ask their name, but you forgot the right words. What do you say?",
+ "goal": "You can greet people, introduce yourself, ask questions, and say goodbye politely.",
+ "summary": [
+  {
+   "h": "Saying hello in the morning",
+   "t": "When you wake up, see your family. You can greet them nicely. Say Good morning.",
+   "ex": "You walk out of your house in Dhaka. You say Good morning to your neighbour.",
+   "slip": "Some say Good morning at night. Say it only when the sun rises.",
+   "key": "Say Good morning when you meet early.",
+   "p": 6,
+   "pic": {
+    "f": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd/p/1-0-42c05b73.jpg",
+    "p": 6,
+    "w": 672,
+    "h": 375,
+    "cap": "Two children greeting each other"
+   }
+  },
+  {
+   "h": "Greeting with Hello and Hi",
+   "t": "You can greet anyone during the day. Smile and speak clearly. Say Hello or Hi.",
+   "ex": "You see your friend at the school gate. You say Hi.",
+   "slip": "Some think Hi is rude. It is just a friendly way to say hello.",
+   "key": "Say Hello or Hi to greet friends.",
+   "show": {
+    "k": "compare",
+    "title": "Formal | Informal",
+    "a": [
+     "Hello",
+     "Hi"
+    ],
+    "b": [
+     "Used for everyone",
+     "Used for friends"
+    ],
+    "c": [
+     "A polite greeting",
+     "A very short greeting"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd/p/1-1-8b4b4bfa.jpg",
+    "p": 7,
+    "w": 539,
+    "h": 620,
+    "cap": "Boy and girl waving and talking"
+   }
+  },
+  {
+   "h": "Asking and telling names",
+   "t": "When someone asks your name, answer politely. Say My name is. Then say your name.",
+   "ex": "When a new classmate asks, you say My name is Rahim.",
+   "slip": "Some say just their name. It is better to use the full phrase.",
+   "key": "Say My name is to tell who you are.",
+   "show": {
+    "k": "parts",
+    "title": "Name introduction",
+    "a": [
+     "My name is",
+     "Rina"
+    ],
+    "b": [
+     "Introduction phrase",
+     "Your own name"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Asking and telling where you live",
+   "t": "To find a home, ask where they live. Answer by saying I live in. Then say your village name.",
+   "ex": "You tell your friend I live in Sylhet.",
+   "slip": "Some say I live at. Use I live in for your town.",
+   "key": "Say I live in with your town name.",
+   "p": 6
+  },
+  {
+   "h": "Play a game to meet new friends",
+   "t": "Stand in a big circle with your friends. Take turns saying your name and waving. This helps everyone learn who is in the class. We call this the Hello game.",
+   "ex": "Siam says his name and waves to Riya. Now Riya says her name and waves back.",
+   "key": "Play the Hello game to make friends.",
+   "show": {
+    "k": "flow",
+    "title": "The Hello Game",
+    "a": [
+     "Make a circle",
+     "Say your name",
+     "Wave your hand",
+     "Next friend's turn"
+    ],
+    "b": [
+     "Everyone stands together",
+     "Let others know you",
+     "Say hello with your arm",
+     "The game keeps going"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd/p/1-4-bbe2dca0.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 545,
+    "cap": "Children standing in a circle holding hands"
+   }
+  },
+  {
+   "h": "Asking how someone feels",
+   "t": "Want to know if a friend is happy? Ask them. Say How are you today?",
+   "ex": "You ask your sister How are you today before breakfast.",
+   "slip": "Some forget to ask back. Always ask how your friend feels too.",
+   "key": "Ask How are you today to check feelings.",
+   "p": 8,
+   "pic": {
+    "f": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd/p/1-5-20d7a193.jpg",
+    "p": 8,
+    "w": 454,
+    "h": 620,
+    "cap": "Boy and girl talking together"
+   }
+  },
+  {
+   "h": "Answering how you feel",
+   "t": "When someone asks about your health, reply. Say I am fine. Or say I am just fine.",
+   "ex": "You smile at your teacher and say I am fine.",
+   "slip": "Some say I am good. I am fine is the correct way.",
+   "key": "Answer I am fine when asked how you are.",
+   "show": {
+    "k": "bars",
+    "title": "Feeling levels",
+    "a": [
+     "Fine",
+     "Just fine"
+    ],
+    "b": [
+     "1",
+     "2"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Asking and telling age",
+   "t": "To know a friend's age, ask them. Say How old are you? Answer by saying I am. Then say your age.",
+   "ex": "You tell your cousin I am seven years old.",
+   "slip": "Some say My age is. Say I am instead.",
+   "key": "Say I am with your age number.",
+   "p": 8
+  },
+  {
+   "h": "Saying farewells",
+   "t": "When it is time to leave school or part with friends, you use parting words. You can say Goodbye or Bye.",
+   "ex": "You wave your hand and say Goodbye as you leave the classroom.",
+   "key": "Say Goodbye or Bye to part ways.",
+   "show": {
+    "k": "parts",
+    "title": "Parting words",
+    "a": [
+     "Goodbye",
+     "Bye"
+    ],
+    "b": [
+     "Full farewell",
+     "Short farewell"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Leaving and suggesting meeting later",
+   "t": "If you must go home, tell friends. Say I have to go now. Suggest meeting later. Say See you again.",
+   "ex": "When sunset comes, you tell your friends I have to go now, See you again.",
+   "slip": "Some say Go now. Use I have to go now.",
+   "key": "Say See you again to meet later.",
+   "p": 9
+  },
+  {
+   "h": "Using rhymes and fun farewell phrases",
+   "t": "Rhymes help us remember fun words. Examples include See you soon. Or say See you later.",
+   "ex": "You wave to your friend and say See you soon, alligator.",
+   "slip": "Some think rhymes are only for songs. Use them to make friends smile.",
+   "key": "Use fun rhymes for farewells.",
+   "p": 10
+  },
+  {
+   "h": "Use fun words to say goodbye",
+   "t": "When you leave, you can say more than just goodbye. Some words are short and some are long. These words tell your friend you will see them again. These are farewell phrases.",
+   "ex": "Say 'See you soon' when you will see your friend tomorrow at school.",
+   "slip": "Some think 'So long' means a long road. It actually means 'Goodbye for a long time'.",
+   "key": "Farewell phrases are different ways to say goodbye.",
+   "show": {
+    "k": "compare",
+    "title": "Short | Long",
+    "a": [
+     "Bye bye",
+     "Take care",
+     "After a while",
+     "Got to go"
+    ],
+    "b": [
+     "Bye bye",
+     "Take care",
+     "Got to go",
+     "So long"
+    ],
+    "c": [
+     "After a while",
+     "See you later",
+     "See you soon",
+     "Take a bow"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Pair goodbye words with animal names",
+   "t": "You can make goodbye fun by adding an animal name. Say a phrase and then a funny animal. This makes your friend smile when you leave.",
+   "ex": "Say 'Bye bye, butterfly!' to your friend. It sounds like a song.",
+   "key": "Add an animal name to make goodbye fun.",
+   "show": {
+    "k": "compare",
+    "title": "Phrase | Animal",
+    "a": [
+     "Bye bye",
+     "Take care",
+     "After a while",
+     "Got to go",
+     "See you later",
+     "See you soon"
+    ],
+    "b": [
+     "Bye bye",
+     "Take care",
+     "After a while",
+     "Got to go",
+     "See you later",
+     "See you soon"
+    ],
+    "c": [
+     "butterfly",
+     "polar bear",
+     "crocodile",
+     "buffalo",
+     "alligator",
+     "penguin"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd/p/1-12-17654d59.jpg",
+    "p": 10,
+    "w": 558,
+    "h": 620,
+    "cap": "Cute animals like polar bear and crocodile"
+   }
+  },
+  {
+   "h": "Saying goodbye with fun phrases",
+   "t": "When you leave, you can say goodbye. Use a fun phrase to be kind. These words make friends smile.",
+   "ex": "Say Bye bye to your friend at the school gate. Tell your mother Got to go when you leave for class.",
+   "slip": "Some think you only say goodbye once. You can use many different phrases to be friendly.",
+   "key": "Fun words make saying goodbye happy.",
+   "show": {
+    "k": "parts",
+    "title": "Fun farewell phrases",
+    "a": [
+     "Bye bye",
+     "Take care",
+     "After a while",
+     "Got to go",
+     "See you later",
+     "See you soon",
+     "Take a bow",
+     "Give me a hug",
+     "So long"
+    ],
+    "b": [
+     "Simple goodbye",
+     "Stay safe",
+     "Wait a bit",
+     "Must leave",
+     "Meet again",
+     "Meet quickly",
+     "Show respect",
+     "Show love",
+     "Long goodbye"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Pairing farewells with animal names",
+   "t": "You can add an animal name. It sounds like a funny rhyme. This makes your friend laugh.",
+   "ex": "Say See you later, alligator to your friend. Say Bye bye, butterfly as you walk home.",
+   "slip": "Some think animal names are only for stories. Use them to make your goodbye special.",
+   "key": "Add an animal name to your goodbye.",
+   "show": {
+    "k": "parts",
+    "title": "Animal names for rhymes",
+    "a": [
+     "Butterfly",
+     "Polar bear",
+     "Crocodile",
+     "Buffalo",
+     "Alligator",
+     "Penguin",
+     "Brown cow",
+     "Lady bug",
+     "Dinosaur"
+    ],
+    "b": [
+     "Fly away",
+     "Big hug",
+     "See you",
+     "Big friend",
+     "See later",
+     "Walk slow",
+     "Moo now",
+     "Small bug",
+     "Big stomp"
+    ]
+   },
+   "p": 10
+  }
+ ],
+ "words": [
+  {
+   "w": "Greetings",
+   "m": "Ways to say hello to people"
+  },
+  {
+   "w": "Goodbye",
+   "m": "A word to say when leaving"
+  },
+  {
+   "w": "Fine",
+   "m": "Feeling well and happy"
+  },
+  {
+   "w": "Name",
+   "m": "The word you are called by"
+  },
+  {
+   "w": "Age",
+   "m": "How old you are in years"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do you say in the morning?",
+   "a": "Good morning"
+  },
+  {
+   "q": "How do you greet a friend?",
+   "a": "Hello or Hi"
+  },
+  {
+   "q": "How do you tell your name?",
+   "a": "My name is..."
+  },
+  {
+   "q": "How do you ask about health?",
+   "a": "How are you today?"
+  },
+  {
+   "q": "How do you answer when well?",
+   "a": "I am fine"
+  },
+  {
+   "q": "How do you ask for age?",
+   "a": "How old are you?"
+  },
+  {
+   "q": "What do you say when leaving?",
+   "a": "Goodbye or Bye"
+  },
+  {
+   "q": "What do you say to meet later?",
+   "a": "See you again"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is a common way to greet someone early in the day?",
+   "o": [
+    "Good morning",
+    "Goodbye",
+    "See you again",
+    "I am fine"
+   ],
+   "a": 0,
+   "why": "Good morning is used to greet early in the day. Goodbye is for leaving.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which word can you use to say hello to a friend anytime?",
+   "o": [
+    "Bye",
+    "Hello",
+    "Good morning",
+    "Got to go"
+   ],
+   "a": 1,
+   "why": "Hello is a friendly greeting word. Bye is for leaving.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "If someone asks What is your name?, how do you begin your answer?",
+   "o": [
+    "I live in",
+    "My name is",
+    "I am fine",
+    "How old are you"
+   ],
+   "a": 1,
+   "why": "My name is introduces your name. I live in tells your home location.",
+   "p": 6,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "How do you state your town or village when someone asks where you live?",
+   "o": [
+    "My name is",
+    "I am fine",
+    "I live in",
+    "Good morning"
+   ],
+   "a": 2,
+   "why": "I live in is used to state your home location. My name is tells your name.",
+   "p": 6,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What question do you ask to know how your friend feels today?",
+   "o": [
+    "How old are you?",
+    "Where do you live?",
+    "How are you today?",
+    "What is your name?"
+   ],
+   "a": 2,
+   "why": "How are you today? asks about health and feelings. How old are you? asks for age.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What is a correct answer when someone asks how you are?",
+   "o": [
+    "I am fine",
+    "My name is Rina",
+    "I live in Dhaka",
+    "Goodbye"
+   ],
+   "a": 0,
+   "why": "I am fine tells how you feel. My name is Rina tells your name.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "How do you ask a friend about their age?",
+   "o": [
+    "How are you today?",
+    "How old are you?",
+    "Where do you live?",
+    "What is your name?"
+   ],
+   "a": 1,
+   "why": "How old are you? asks for age. How are you today? asks about feelings.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "If you are seven years old, how do you answer the age question?",
+   "o": [
+    "I live in seven",
+    "My name is seven",
+    "I am seven",
+    "I am fine"
+   ],
+   "a": 2,
+   "why": "I am followed by your age number is correct. I live in is for location.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "What do you say when you want to say goodbye?",
+   "o": [
+    "Hello",
+    "Good morning",
+    "Goodbye",
+    "Hi"
+   ],
+   "a": 2,
+   "why": "Goodbye is a way to say farewell. Hello is for greeting.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What phrase suggests that you will meet your friend later?",
+   "o": [
+    "Good morning",
+    "See you again",
+    "My name is",
+    "I live in"
+   ],
+   "a": 1,
+   "why": "See you again suggests meeting later. Good morning is a greeting.",
+   "p": 9,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Why do we use rhymes with animal names in farewell lessons?",
+   "o": [
+    "To help us remember farewell words",
+    "To learn how to count",
+    "To ask for names",
+    "To ask where we live"
+   ],
+   "a": 0,
+   "why": "Rhymes help us remember farewell words easily. They are not for counting.",
+   "p": 10,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "If you need to leave your friends now, what can you say?",
+   "o": [
+    "I have to go now",
+    "How are you today?",
+    "What is your name?",
+    "Good morning"
+   ],
+   "a": 0,
+   "why": "I have to go now tells people you must leave. Good morning is a greeting.",
+   "p": 9,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Which greeting is short and friendly like Hello?",
+   "o": [
+    "Bye",
+    "Hi",
+    "Goodbye",
+    "Take care"
+   ],
+   "a": 1,
+   "why": "Hi is a short and friendly greeting word. Bye is a farewell.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What should you say if someone asks where your home is located?",
+   "o": [
+    "I am fine",
+    "I live in my village",
+    "My name is Mina",
+    "How old are you"
+   ],
+   "a": 1,
+   "why": "I live in my village states your home location. My name is tells your name.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a farewell phrase paired with a rhyme?",
+   "o": [
+    "Good morning",
+    "Hello",
+    "Take care",
+    "How are you"
+   ],
+   "a": 2,
+   "why": "Take care is a farewell phrase. Good morning is a greeting.",
+   "p": 10,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "What do you say after saying Goodbye to suggest meeting soon?",
+   "o": [
+    "See you again",
+    "My name is",
+    "I live in",
+    "Good morning"
+   ],
+   "a": 0,
+   "why": "See you again suggests meeting later. Good morning is for morning time.",
+   "p": 9,
+   "lv": 2,
+   "s": 9
+  }
+ ],
+ "fill": [
+  {
+   "t": "When you wake up, you say ___.",
+   "o": [
+    "Good morning",
+    "Goodbye",
+    "Hi"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Another simple greeting is ___.",
+   "o": [
+    "Hello",
+    "Age",
+    "Fine"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "To tell your name, say My name ___.",
+   "o": [
+    "is",
+    "are",
+    "live"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "To tell your home, say I ___ in.",
+   "o": [
+    "live",
+    "am",
+    "go"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "To ask about feelings, say How ___ you today?",
+   "o": [
+    "are",
+    "is",
+    "am"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "When asked how you are, say I am ___.",
+   "o": [
+    "fine",
+    "seven",
+    "bye"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "To ask age, say How old ___ you?",
+   "o": [
+    "are",
+    "is",
+    "am"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "When leaving school, you can say ___.",
+   "o": [
+    "Goodbye",
+    "Hello",
+    "Morning"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "To suggest meeting later, say See you ___.",
+   "o": [
+    "again",
+    "morning",
+    "name"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "Rhymes help us remember ___ words.",
+   "o": [
+    "farewell",
+    "morning",
+    "name"
+   ],
+   "a": 0,
+   "s": 10
+  }
+ ],
+ "match": [
+  [
+   "Good morning",
+   "Morning greeting"
+  ],
+  [
+   "My name is",
+   "Telling your name"
+  ],
+  [
+   "I live in",
+   "Stating home location"
+  ],
+  [
+   "How are you today?",
+   "Asking about feelings"
+  ],
+  [
+   "Goodbye",
+   "Saying farewell"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Greetings",
+   "Farewells"
+  ],
+  "items": [
+   [
+    "Good morning",
+    0
+   ],
+   [
+    "Hello",
+    0
+   ],
+   [
+    "Hi",
+    0
+   ],
+   [
+    "Goodbye",
+    1
+   ],
+   [
+    "Bye",
+    1
+   ],
+   [
+    "Take care",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of meeting and parting",
+  "items": [
+   "Say Good morning",
+   "Say Hello or Hi",
+   "Ask and tell names",
+   "Ask how someone feels",
+   "Say Goodbye"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Write the greeting you use when you meet someone in the morning.",
+   "parts": [
+    {
+     "q": "Greeting words",
+     "m": 5,
+     "a": "Good morning"
+    }
+   ]
+  },
+  {
+   "stem": "Write how you tell your name when asked.",
+   "parts": [
+    {
+     "q": "Name phrase",
+     "m": 5,
+     "a": "My name is"
+    }
+   ]
+  },
+  {
+   "stem": "Write a word to say when leaving your friends.",
+   "parts": [
+    {
+     "q": "Farewell word",
+     "m": 5,
+     "a": "Goodbye"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What do you say to your mother when you wake up in the morning?",
+  "What do you say to your teacher when you leave school for home?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 3,
+   "say": "Look at the home where you live."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What do you do?",
+   "text": "A new student sits next to you. How do you start?",
+   "options": [
+    {
+     "t": "Say nothing.",
+     "ok": false,
+     "say": "That is not friendly."
+    },
+    {
+     "t": "Say Hello, my name is.",
+     "ok": true,
+     "say": "Great! Now you have a friend."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 8,
+   "title": "tap everything that is a farewell",
+   "text": "Which of these are ways to say goodbye?",
+   "options": [
+    {
+     "t": "Goodbye",
+     "ok": true,
+     "say": "Yes, this is a farewell."
+    },
+    {
+     "t": "Good morning",
+     "ok": false,
+     "say": "No, that is a greeting."
+    },
+    {
+     "t": "Bye",
+     "ok": true,
+     "say": "Yes, this is a farewell."
+    },
+    {
+     "t": "See you soon",
+     "ok": true,
+     "say": "Yes, this is a farewell."
+    },
+    {
+     "t": "How are you?",
+     "ok": false,
+     "say": "No, that is a question."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 6,
+   "x": 0.7,
+   "y": 0.85,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 7,
+   "x": 0.6,
+   "y": 0.45,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 8,
+   "x": 0.7,
+   "y": 0.7,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 10,
+   "x": 0.72,
+   "y": 0.25,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 10,
+   "x": 0.2,
+   "y": 0.32,
+   "k": "q",
+   "i": 14
+  }
+ ]
+}

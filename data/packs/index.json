@@ -161,7 +161,7 @@
     "score": 97,
     "pic": 6,
     "miss": 1,
-    "again": 0
+    "again": 1
    }
   ],
   "pages": 98,
@@ -396,7 +396,7 @@
     "v": 2,
     "score": 81,
     "pic": 4,
-    "again": 0
+    "again": 1
    }
   ],
   "pages": 122,
@@ -628,7 +628,22 @@
  },
  "1ToR2sJ-dayS025xrfdr6l5AyQDm1aepc": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: কুরআন মাজিদ পঠন শিক্ষা",
+    "from": 6,
+    "to": 40,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 82,
+    "pic": 0,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 50,
   "toc": [
    {
@@ -650,7 +665,11 @@
     "to": 50
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1WWmFnJMvPYOqCp9vt2k2eFooID6CIcYq": {
   "class": 1,
@@ -697,7 +716,20 @@
  },
  "1FD6BRuXHsmOatZdo-GIKZ2U76WMJk5ns": {
   "class": 1,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "اَلْدَّرْسُ الْأَوَّلُ",
+    "from": 8,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "pic": 3
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -863,7 +895,11 @@
     "to": 62
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J": {
   "class": 2,
@@ -1268,7 +1304,22 @@
  },
  "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions and Farewells",
+    "from": 7,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 5,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -1332,11 +1383,31 @@
     "to": 106
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1m_C7bxzk7cov7Q5QeWYtVMOmBYcEA-mI": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Greetings, Introductions and Farewells",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 5,
+    "miss": 1,
+    "again": 0,
+    "of": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd"
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -1402,7 +1473,11 @@
   ],
   "tv": 2,
   "same": "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd",
-  "by": -1
+  "by": -1,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp": {
   "class": 2,
@@ -1416,9 +1491,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 79,
-    "pic": 2,
-    "again": 0
+    "score": 94,
+    "pic": 1
    }
   ],
   "pages": 138,
@@ -1588,10 +1662,10 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 83,
-    "pic": 5,
-    "miss": 6,
-    "again": 0
+    "score": 87,
+    "pic": 8,
+    "miss": 2,
+    "again": 1
    }
   ],
   "pages": 138,
@@ -1708,7 +1782,22 @@
  },
  "1OpxevufrW4OoHMJm3YWEFQtNOZMT7H1X": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ইমান",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 81,
+    "pic": 2,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 42,
   "toc": [
    {
@@ -1730,11 +1819,28 @@
     "to": 42
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1JjfWj773DYucsu_eRFsujNceZZU-XQZe": {
   "class": 2,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "النَّدْرُ الأَوَّلُ نَتَعَلَّمُ بِالصُّوَرِ",
+    "from": 8,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 4
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -1756,11 +1862,28 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের কথা",
+    "from": 10,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1
+   }
+  ],
   "pages": 110,
   "toc": [
    {
@@ -1782,7 +1905,11 @@
     "to": 110
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1YZLzrxxV9ilCMLhj33ur8DLLkZwdQJ0Y": {
   "class": 3,
@@ -2032,7 +2159,20 @@
  },
  "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "উদ্ভিদ পরিচিতি",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 7
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -2102,11 +2242,30 @@
     "to": 146
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1iRtOeVxHFESNm1WLG6x6PDkFkyadUsqh": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introduction to Plants",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 7,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -2177,7 +2336,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti": {
   "class": 3,
@@ -2376,7 +2539,20 @@
  },
  "15ux4bsktPnXUAqWnGSLJjxh_rvCcUDI-": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "pic": 7
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -2410,7 +2586,11 @@
     "to": 73
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1RYOeOd0ageeplzwlq-B5i6w8WXDh6YpF": {
   "class": 3,
@@ -2491,7 +2671,20 @@
  },
  "1nnUF6po1xlpKaDN8_bGRPdEW5qNbgmn5": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creator and the Creation, Worship and Prayer",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 7
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -2526,11 +2719,28 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1-dltT4ZYDatJtPQGqgOM93Q723FL-wTE": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সিদ্ধার্থ গৌতমের গৃহত্যাগ ও বুদ্ধত্ব লাভ",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 6
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -2588,23 +2798,204 @@
     "to": 93
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1QFjU0WNeV-Z8L12r3OCiQvnWWXGeBGz2": {
   "class": 3,
-  "chapters": []
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Great Renunciation of Siddhartha Gautama and Attainment of Buddhahood",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "pic": 7
+   }
+  ],
+  "pages": 92,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Great Renunciation of Siddhartha Gautama and Attainment of Buddhahood",
+    "from": 7,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "Introduction to the Tipiṭaka",
+    "from": 17,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "Vandanā",
+    "from": 25,
+    "to": 30
+   },
+   {
+    "no": 4,
+    "title": "Pañcasīla (Five Precepts)",
+    "from": 31,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "Saṅghadāna",
+    "from": 39,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "The Stories of Ideal Life",
+    "from": 47,
+    "to": 54
+   },
+   {
+    "no": 7,
+    "title": "Worships and Festivals",
+    "from": 55,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "Holy Places of Pilgrimage",
+    "from": 65,
+    "to": 76
+   },
+   {
+    "no": 9,
+    "title": "Life and Nature in Jātaka",
+    "from": 77,
+    "to": 91
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "18FIuU7w0pSFu6clehxViYRJKAIIDlGQJ": {
   "class": 3,
-  "chapters": []
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সিনাই পৰ্বতে ঈশ্বরের দশ আজ্ঞা",
+    "from": 7,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "যীশুর কর্মজীবন",
+    "from": 27,
+    "to": 46
+   },
+   {
+    "no": 3,
+    "title": "পরোপকার ও শ্রদ্ধাবোধ",
+    "from": 47,
+    "to": 74
+   },
+   {
+    "no": 4,
+    "title": "প্রার্থনা ও বিশ্বশান্তি",
+    "from": 75,
+    "to": 94
+   },
+   {
+    "no": 5,
+    "title": "মানুষ, প্রকৃতি ও জীবজগৎ",
+    "from": 95,
+    "to": 112
+   }
+  ],
+  "tv": 2
  },
  "1jfErLgiM5mLn_mVn0CSxGp5POBn65Y1O": {
   "class": 3,
-  "chapters": []
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Ten Commandments of Lord God on Mount Sinai",
+    "from": 8,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "pic": 5,
+    "miss": 1,
+    "again": 0
+   }
+  ],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Ten Commandments of Lord God on Mount Sinai",
+    "from": 8,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "The Apostolic Life of Jesus Christ",
+    "from": 30,
+    "to": 48
+   },
+   {
+    "no": 3,
+    "title": "Benevolence and Respect",
+    "from": 49,
+    "to": 76
+   },
+   {
+    "no": 4,
+    "title": "Prayer and World Peace",
+    "from": 77,
+    "to": 97
+   },
+   {
+    "no": 5,
+    "title": "Man, Nature and Living World",
+    "from": 98,
+    "to": 114
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "রূপময় বাংলাদেশ",
+    "from": 10,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 2
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -2752,11 +3143,28 @@
     "to": 138
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "17q5Hpf_GNq3H8IgIIfYwvtBtqZ9MOv_b": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "রূপময় বাংলাদেশ",
+    "from": 10,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 2
+   }
+  ],
   "pages": 138,
   "toc": [
    {
@@ -2773,11 +3181,28 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introducing One Another",
+    "from": 7,
+    "to": 9,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 3
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -2889,11 +3314,29 @@
     "to": 98
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1pT-pSBkq20qhnZdrDiCo7Gadg2PbtPeX": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introducing One Another",
+    "from": 7,
+    "to": 9,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 3,
+    "of": "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr"
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -3007,11 +3450,30 @@
   ],
   "tv": 2,
   "same": "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ghqNHohlxkOJwUkipP8lmcYT10VHhIgF": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 8,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 6,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 182,
   "toc": [
    {
@@ -3081,6 +3543,1109 @@
     "to": 182
    }
   ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1xc5xOZV_fSFcLqarZxwNDRFs3en3eYuz": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Value",
+    "from": 8,
+    "to": 22,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 9
+   }
+  ],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Value",
+    "from": 8,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "Addition and Subtraction",
+    "from": 23,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "Multiplication",
+    "from": 41,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "Division",
+    "from": 49,
+    "to": 66
+   },
+   {
+    "no": 5,
+    "title": "Mathematical Sentence",
+    "from": 67,
+    "to": 80
+   },
+   {
+    "no": 6,
+    "title": "Multiples and Factors",
+    "from": 81,
+    "to": 96
+   },
+   {
+    "no": 7,
+    "title": "Common Fractions",
+    "from": 97,
+    "to": 110
+   },
+   {
+    "no": 8,
+    "title": "Decimal Fractions",
+    "from": 111,
+    "to": 120
+   },
+   {
+    "no": 9,
+    "title": "Measurement",
+    "from": 121,
+    "to": 142
+   },
+   {
+    "no": 10,
+    "title": "Geometry",
+    "from": 143,
+    "to": 168
+   },
+   {
+    "no": 11,
+    "title": "Data Collection and Arrangement",
+    "from": 169,
+    "to": 182
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1OTEbC2tQfHr53GgHyd8-GtWXnRL95PiG": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 8,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 12,
+    "miss": 2,
+    "again": 0
+   }
+  ],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংখ্যা ও স্থানীয় মান",
+    "from": 8,
+    "to": 29
+   },
+   {
+    "no": 2,
+    "title": "যোগ ও বিয়োগ",
+    "from": 30,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "গুণ",
+    "from": 48,
+    "to": 55
+   },
+   {
+    "no": 4,
+    "title": "ভাগ",
+    "from": 56,
+    "to": 73
+   },
+   {
+    "no": 5,
+    "title": "াণিতিক বাক্য",
+    "from": 74,
+    "to": 87
+   },
+   {
+    "no": 6,
+    "title": "গুণিতক ও গুণনীয়ক",
+    "from": 88,
+    "to": 103
+   },
+   {
+    "no": 7,
+    "title": "সাধারণ ভগ্নাংশ",
+    "from": 104,
+    "to": 117
+   },
+   {
+    "no": 8,
+    "title": "দশমিক ভগ্নাংশ",
+    "from": 118,
+    "to": 127
+   },
+   {
+    "no": 9,
+    "title": "পরিমাপ",
+    "from": 128,
+    "to": 149
+   },
+   {
+    "no": 10,
+    "title": "জ্যামিতি",
+    "from": 150,
+    "to": 175
+   },
+   {
+    "no": 11,
+    "title": "উপাত্ত সংগ্রহ ও বিন্যস্তকরণ",
+    "from": 176,
+    "to": 182
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1r7YPakhshZ2hFdcXKd7YEGAb0jLobmyS": {
+  "class": 4,
+  "chapters": [],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 7,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "স্বাস্থ্যসুরক্ষা",
+    "from": 19,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "দুর্ঘটনা ও প্রাথমিক চিকিৎসা",
+    "from": 33,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 44,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 60,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "গতি ও বল",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 7,
+    "title": "প্রাকৃতিক সম্পদ",
+    "from": 79,
+    "to": 96
+   },
+   {
+    "no": 8,
+    "title": "মহাবিশ্ব",
+    "from": 97,
+    "to": 115
+   },
+   {
+    "no": 9,
+    "title": "আবহাওয়া",
+    "from": 116,
+    "to": 132
+   },
+   {
+    "no": 10,
+    "title": "তথ্য ও প্রযুক্তি",
+    "from": 133,
+    "to": 147
+   },
+   {
+    "no": 11,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 148,
+    "to": 157
+   }
+  ],
   "tv": 2
+ },
+ "1qOL7XPmYgemje2BP3hJhe_KLMA_BZ02X": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Growth and Reproduction of Living Things",
+    "from": 7,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 8,
+    "miss": 7,
+    "again": 0
+   }
+  ],
+  "pages": 165,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Growth and Reproduction of Living Things",
+    "from": 7,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Health Protection",
+    "from": 19,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "Accidents and First Aid",
+    "from": 33,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "Matter",
+    "from": 44,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "Energy",
+    "from": 60,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "Motion and Force",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 7,
+    "title": "Natural Resources",
+    "from": 79,
+    "to": 97
+   },
+   {
+    "no": 8,
+    "title": "The Universe",
+    "from": 98,
+    "to": 116
+   },
+   {
+    "no": 9,
+    "title": "Weather",
+    "from": 117,
+    "to": 134
+   },
+   {
+    "no": 10,
+    "title": "Information and Technology",
+    "from": 135,
+    "to": 150
+   },
+   {
+    "no": 11,
+    "title": "Information and Communication Technology in Problem Solving",
+    "from": 151,
+    "to": 161
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1bYZ6EKC19Q1Gv7OX_yQr8kRzpx9xFhcv": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 9
+   }
+  ],
+  "pages": 162,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের বৃদ্ধি ও প্রজনন",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "স্বাস্থ্যসুরক্ষা",
+    "from": 18,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "দুর্ঘটনা ও প্রাথমিক চিকিৎসা",
+    "from": 32,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "পদার্থ",
+    "from": 43,
+    "to": 58
+   },
+   {
+    "no": 5,
+    "title": "শক্তি",
+    "from": 59,
+    "to": 72
+   },
+   {
+    "no": 6,
+    "title": "গতি ও বল",
+    "from": 73,
+    "to": 77
+   },
+   {
+    "no": 7,
+    "title": "প্রাকৃতিক সম্পদ",
+    "from": 78,
+    "to": 95
+   },
+   {
+    "no": 8,
+    "title": "মহাবিশ্ব",
+    "from": 96,
+    "to": 114
+   },
+   {
+    "no": 9,
+    "title": "আবহাওয়া",
+    "from": 115,
+    "to": 131
+   },
+   {
+    "no": 10,
+    "title": "তথ্য ও প্রযুক্তি",
+    "from": 132,
+    "to": 146
+   },
+   {
+    "no": 11,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 147,
+    "to": 156
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1GvjfZmZX_Hn52K0Oze38tfHKD6ZZ8RIb": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+    "from": 5,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "pic": 4
+   }
+  ],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+    "from": 5,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 13,
+    "to": 21
+   },
+   {
+    "no": 3,
+    "title": "ছেলে-মেয়ে সমতা",
+    "from": 22,
+    "to": 28
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী",
+    "from": 29,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের মুক্তিযুদ্ধের পটভূমি",
+    "from": 39,
+    "to": 45
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের চিরায়ত সাংস্কৃতিক উৎসব",
+    "from": 46,
+    "to": 52
+   },
+   {
+    "no": 7,
+    "title": "এশিয়ার ভৌগোলিক ও সাংস্কৃতিক বৈচিত্র্য",
+    "from": 53,
+    "to": 62
+   },
+   {
+    "no": 8,
+    "title": "সামাজিক দায়িত্ব ও নাগরিক অধিকার",
+    "from": 63,
+    "to": 74
+   },
+   {
+    "no": 9,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 75,
+    "to": 80
+   },
+   {
+    "no": 10,
+    "title": "আমাদের দেশ",
+    "from": 81,
+    "to": 92
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশের জনসংখ্যা",
+    "from": 93,
+    "to": 98
+   },
+   {
+    "no": 12,
+    "title": "শ্রম ও পেশা",
+    "from": 99,
+    "to": 105
+   },
+   {
+    "no": 13,
+    "title": "অর্থ ও সম্পদ",
+    "from": 106,
+    "to": 111
+   },
+   {
+    "no": 14,
+    "title": "জরুরি পরিস্থিতি মোকাবিলা",
+    "from": 112,
+    "to": 119
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "14dVD8wr3oNC3c2euW03vYAOiv82YwPUB": {
+  "class": 4,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Natural and Social Environment",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "Religious Harmony",
+    "from": 14,
+    "to": 21
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1S_qPXciJZp6hRa_KOr-SDcsnM8zkAvHo": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 8,
+    "miss": 4,
+    "again": 0
+   }
+  ],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রাকৃতিক ও সামাজিক পরিবেশ",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 14,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "ছেলে-মেয়ে সমতা",
+    "from": 23,
+    "to": 30
+   },
+   {
+    "no": 4,
+    "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী",
+    "from": 30,
+    "to": 39
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের মুক্তিযুদ্ধের পটভূমি",
+    "from": 40,
+    "to": 46
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের চিরাযত সাংস্কৃতিক উৎসব",
+    "from": 47,
+    "to": 53
+   },
+   {
+    "no": 7,
+    "title": "এশিয়ার ভৌগোলিক ও সাংস্কৃতিক বৈচিত্র্য",
+    "from": 54,
+    "to": 63
+   },
+   {
+    "no": 8,
+    "title": "সামাজিক দায়িত্ব ও নাগরিক অধিকার",
+    "from": 64,
+    "to": 75
+   },
+   {
+    "no": 9,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 76,
+    "to": 81
+   },
+   {
+    "no": 10,
+    "title": "আমাদের দেশ",
+    "from": 82,
+    "to": 93
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশের জনসংখ্যা",
+    "from": 94,
+    "to": 99
+   },
+   {
+    "no": 12,
+    "title": "শ্রম ও পেশা",
+    "from": 100,
+    "to": 106
+   },
+   {
+    "no": 13,
+    "title": "অর্থ ও সম্পদ",
+    "from": 107,
+    "to": 112
+   },
+   {
+    "no": 14,
+    "title": "জরুরি পরিস্থিতি মোকাবিলা",
+    "from": 113,
+    "to": 120
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1R9A3MJdusk1-mLSKDq3cC_2spmEqNOs4": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইড ও ইবাদত",
+    "from": 6,
+    "to": 32,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 89,
+    "pic": 11,
+    "miss": 1,
+    "again": 0
+   }
+  ],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইড ও ইবাদত",
+    "from": 6,
+    "to": 32
+   },
+   {
+    "no": 2,
+    "title": "নবি, রাসুল ও মহানবি (স.)-এর সাহাবিগণের জীবনচরিত",
+    "from": 33,
+    "to": 51
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 52,
+    "to": 65
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 66,
+    "to": 73
+   },
+   {
+    "no": 5,
+    "title": "জীবজগৎ ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 74,
+    "to": 81
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "14veY_EaFW2Ak8BqFPJDaa1fWvMJqZOFD": {
+  "class": 4,
+  "chapters": [],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 32
+   },
+   {
+    "no": 2,
+    "title": "The Ideal Lives of Nabi, Rasul and Companions of the Great Prophet Muhammad (S.)",
+    "from": 33,
+    "to": 51
+   },
+   {
+    "no": 3,
+    "title": "Acquiring Moral and Humane Qualities",
+    "from": 52,
+    "to": 65
+   },
+   {
+    "no": 4,
+    "title": "Religious Harmony",
+    "from": 66,
+    "to": 73
+   },
+   {
+    "no": 5,
+    "title": "Love for Animate World and Nature",
+    "from": 74,
+    "to": 81
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M": {
+  "class": 4,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কুরআন মাজিদ তিলাওয়াতের গুরুত্ব ও ফজিলত",
+    "from": 6,
+    "to": 6,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0
+   }
+  ],
+  "pages": 66,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কুরআন মাজিদ তিলাওয়াতের গুরুত্ব ও ফজিলত",
+    "from": 6,
+    "to": 6
+   },
+   {
+    "no": 2,
+    "title": "সূরাতুল মুজ্জাম্মিল",
+    "from": 7,
+    "to": 9
+   },
+   {
+    "no": 3,
+    "title": "সূরাতুল মুদ্দাসসির",
+    "from": 10,
+    "to": 12
+   },
+   {
+    "no": 4,
+    "title": "সূরাতুল কিয়ামাহ",
+    "from": 13,
+    "to": 15
+   },
+   {
+    "no": 5,
+    "title": "সূরাতুল দাহর",
+    "from": 16,
+    "to": 18
+   },
+   {
+    "no": 6,
+    "title": "সূরাতুল মুরসালাত",
+    "from": 19,
+    "to": 21
+   },
+   {
+    "no": 7,
+    "title": "সূরাতুন নাবা",
+    "from": 22,
+    "to": 23
+   },
+   {
+    "no": 8,
+    "title": "সূরাতুন নাযিয়াত",
+    "from": 24,
+    "to": 26
+   },
+   {
+    "no": 9,
+    "title": "সূরাতু আবাসা",
+    "from": 27,
+    "to": 29
+   },
+   {
+    "no": 10,
+    "title": "সূরাতু তাকভির",
+    "from": 30,
+    "to": 31
+   },
+   {
+    "no": 11,
+    "title": "সূরাতুল ইনফিতার",
+    "from": 32,
+    "to": 32
+   },
+   {
+    "no": 12,
+    "title": "সূরাতুল মুতাফফিফিন",
+    "from": 33,
+    "to": 35
+   },
+   {
+    "no": 13,
+    "title": "সূরাতুল ইনশিকাক",
+    "from": 36,
+    "to": 37
+   },
+   {
+    "no": 14,
+    "title": "কুরআন মাজিদ পরিচিতি",
+    "from": 38,
+    "to": 40
+   },
+   {
+    "no": 15,
+    "title": "কুরআন মাজিদ হিফজ করা এবং লেখার গুরুত্ব ও ফজিলত",
+    "from": 41,
+    "to": 42
+   },
+   {
+    "no": 16,
+    "title": "সূরাতু ফিলয়াল",
+    "from": 43,
+    "to": 43
+   },
+   {
+    "no": 17,
+    "title": "সূরাতুল আদিয়াত",
+    "from": 44,
+    "to": 44
+   },
+   {
+    "no": 18,
+    "title": "সূরাতুল কারিয়াহ",
+    "from": 45,
+    "to": 45
+   },
+   {
+    "no": 19,
+    "title": "সূরাতু তাকাসুর",
+    "from": 46,
+    "to": 46
+   },
+   {
+    "no": 20,
+    "title": "সূরাতুল আসর",
+    "from": 46,
+    "to": 46
+   },
+   {
+    "no": 21,
+    "title": "সূরাতুল হুমাজাহ",
+    "from": 47,
+    "to": 51
+   },
+   {
+    "no": 22,
+    "title": "ইলমে তাজভিদের গুরুত্ব ও ফজিলত",
+    "from": 52,
+    "to": 52
+   },
+   {
+    "no": 23,
+    "title": "মাখরাজ",
+    "from": 53,
+    "to": 53
+   },
+   {
+    "no": 24,
+    "title": "মাদ",
+    "from": 54,
+    "to": 54
+   },
+   {
+    "no": 25,
+    "title": "নুন সাকিন ও তানভিন",
+    "from": 55,
+    "to": 57
+   },
+   {
+    "no": 26,
+    "title": "মিম সাকিন",
+    "from": 58,
+    "to": 58
+   },
+   {
+    "no": 27,
+    "title": "ওয়াজিব গুন্নাহ",
+    "from": 59,
+    "to": 59
+   },
+   {
+    "no": 28,
+    "title": "রা (ر) হরফ পড়ার বিবরণ",
+    "from": 59,
+    "to": 59
+   },
+   {
+    "no": 29,
+    "title": "আল্লাহ শব্দের লাম (ل) পড়ার বিবরণ",
+    "from": 60,
+    "to": 63
+   },
+   {
+    "no": 30,
+    "title": "নমুনা প্রশ্ন",
+    "from": 64,
+    "to": 64
+   },
+   {
+    "no": 31,
+    "title": "শিক্ষক নির্দেশিকা",
+    "from": 65,
+    "to": 66
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1gU61tI-qGamcYYhmOdyowEu2tWLKXw9H": {
+  "class": 4,
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি এবং উপাসনা ও প্রার্থনা",
+    "from": 7,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 20,
+    "to": 39
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি",
+    "from": 40,
+    "to": 61
+   },
+   {
+    "no": 4,
+    "title": "ধর্মগ্রন্থ, দেব-দেবী ও পূজা-পার্বণ, যোগব্যায়াম, মন্দির ও তীর্থক্ষেত্র",
+    "from": 62,
+    "to": 92
+   },
+   {
+    "no": 5,
+    "title": "জীবসেবা ও দেশপ্রেম",
+    "from": 93,
+    "to": 109
+   }
+  ],
+  "tv": 2
+ },
+ "1yAZpLRTVEtNVmjb8VMF3Mt9L93LwbHn8": {
+  "class": 4,
+  "chapters": []
+ },
+ "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi": {
+  "class": 4,
+  "chapters": [],
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "নবি, রসুল ও কুরআন মাজিদ",
+    "from": 13,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
+  "class": 4,
+  "chapters": []
+ },
+ "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
+  "class": 4,
+  "chapters": []
+ },
+ "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP": {
+  "class": 4,
+  "chapters": []
+ },
+ "1E9Ui0d8La-tINZMjh13dhpKhad284PV1": {
+  "class": 4,
+  "chapters": []
+ },
+ "1GWSDyP2ZG6JiWlJNcxY2y3c5B8eNylMA": {
+  "class": 4,
+  "chapters": []
+ },
+ "1qRP_0VDvqCyYDhkCX9mksfWKhGQNVtOV": {
+  "class": 4,
+  "chapters": []
+ },
+ "1BoWwbX4morW9KHCCuQVGhluwtLQmDSBl": {
+  "class": 4,
+  "chapters": []
+ },
+ "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC": {
+  "class": 4,
+  "chapters": []
+ },
+ "1zUYbU537NO8fSeqQgNOvrPCt5OMdbMGo": {
+  "class": 4,
+  "chapters": []
+ },
+ "1TMp8MQbuD9QYH8i5YuNkcnpG87DfvAyJ": {
+  "class": 4,
+  "chapters": []
+ },
+ "11osUVZ660vAZuwqfXUfi1cphng8SATlj": {
+  "class": 4,
+  "chapters": []
  }
 }

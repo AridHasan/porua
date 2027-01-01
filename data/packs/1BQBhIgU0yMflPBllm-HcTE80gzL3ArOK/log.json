@@ -1,0 +1,76 @@
+{
+ "1": {
+  "at": "2027-01-01T20:42:24.717Z",
+  "title": "আমাদের কথা",
+  "from": 10,
+  "to": 11,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 10,
+    "to": 11,
+    "steps": 7,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 7,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 16,
+  "added": 3,
+  "found": [
+   {
+    "p": 10,
+    "t": "তার বন্ধুদের নাম তিথি, মিতু ও বিমিত।"
+   },
+   {
+    "p": 11,
+    "t": "বিমিত মিতুকে কাছে ডাকছে।"
+   },
+   {
+    "p": 11,
+    "t": "মিতু সবার খোঁজ নিচ্ছে।"
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 220,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "write": [
+    1,
+    10,
+    59
+   ],
+   "3d": [
+    1,
+    4,
+    4
+   ],
+   "check": [
+    2,
+    0,
+    0
+   ],
+   "add": [
+    1,
+    5,
+    5
+   ]
+  },
+  "score": 100,
+  "before": 93,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 6,
+  "ex": 7,
+  "v": 2
+ }
+}

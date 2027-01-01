@@ -1,0 +1,63 @@
+{
+ "1": {
+  "at": "2027-01-01T20:47:09.973Z",
+  "title": "Introducing One Another",
+  "from": 7,
+  "to": 9,
+  "pages": 3,
+  "read": 3,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 9,
+    "steps": 5,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 5,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 1,
+  "found": [
+   {
+    "p": 7,
+    "t": "Students reply Good morning, teacher and say they are happy to see her."
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 88,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "3d": [
+    1,
+    3,
+    10
+   ],
+   "check": [
+    2,
+    11,
+    0
+   ],
+   "add": [
+    1,
+    3,
+    4
+   ]
+  },
+  "score": 100,
+  "before": 91,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 4,
+  "ex": 5,
+  "v": 2
+ }
+}

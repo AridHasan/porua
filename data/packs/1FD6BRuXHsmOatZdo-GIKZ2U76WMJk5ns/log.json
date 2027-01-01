@@ -1,0 +1,68 @@
+{
+ "1": {
+  "at": "2027-01-01T20:40:52.433Z",
+  "title": "اَلْدَّرْسُ الْأَوَّلُ",
+  "from": 8,
+  "to": 8,
+  "pages": 1,
+  "read": 1,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 8,
+    "to": 8,
+    "steps": 5,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 5,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 5,
+  "added": 1,
+  "found": [
+   {
+    "p": 8,
+    "t": "'আলিফ' দিয়ে শুরু হওয়া তিনটি শব্দ হলো: 'আল্লাহ' (আল্লাহ), 'আল্লামা' (সর্বজ্ঞ), এবং 'উম্মুন' (মা)।"
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 135,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "write": [
+    1,
+    9,
+    6
+   ],
+   "3d": [
+    1,
+    5,
+    21
+   ],
+   "check": [
+    2,
+    1,
+    0
+   ],
+   "add": [
+    1,
+    1,
+    14
+   ]
+  },
+  "score": 93,
+  "before": 56,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 4,
+  "ex": 5,
+  "v": 2
+ }
+}
