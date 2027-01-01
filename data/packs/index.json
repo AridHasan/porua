@@ -4383,7 +4383,20 @@
  },
  "14veY_EaFW2Ak8BqFPJDaa1fWvMJqZOFD": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 6,
+    "to": 32,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 9
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -4418,7 +4431,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M": {
   "class": 4,

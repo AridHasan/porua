@@ -1,0 +1,101 @@
+{
+ "1": {
+  "at": "2027-01-01T22:11:29.766Z",
+  "title": "Aqaid and Ibadat",
+  "from": 6,
+  "to": 32,
+  "pages": 27,
+  "read": 27,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 32,
+    "steps": 32,
+    "q": 14,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 32,
+  "q": 14,
+  "d3": 0,
+  "pagesAdded": [
+   22,
+   30,
+   31,
+   32
+  ],
+  "facts": 0,
+  "added": 8,
+  "found": [
+   {
+    "p": 7,
+    "t": "Attributive names include Al-Qadir, Al-Ghafur, As-Salam, Al-Jabbar, Al-Hakim, Al-Hamid, Al-'Aziz, Al-Wahhab, and Al-Barr."
+   },
+   {
+    "p": 7,
+    "t": "Rahmanun means the Most Powerful and Most Merciful."
+   },
+   {
+    "p": 8,
+    "t": "Qadirun means All-Powerful, controlling the day, night, seasons, and orbits."
+   },
+   {
+    "p": 9,
+    "t": "Halimun means the Most Forgiving and Most Forbearing."
+   },
+   {
+    "p": 10,
+    "t": "Karimun means the Most Dignified."
+   },
+   {
+    "p": 10,
+    "t": "Surah Al-A'raf, Ayat 180 states that to Allah belong the most beautiful names."
+   },
+   {
+    "p": 14,
+    "t": "Surah Az-Zariyat, Ayat 56 states that Allah did not create jinn and mankind except to worship Him."
+   },
+   {
+    "p": 14,
+    "t": "A person who guides someone to a good deed gets a reward similar to the one who does it."
+   }
+  ],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 227,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-3.1-flash-lite",
+  "clock": {
+   "write": [
+    1,
+    19,
+    18
+   ],
+   "3d": [
+    1,
+    149,
+    0
+   ],
+   "add": [
+    2,
+    8,
+    2
+   ],
+   "check": [
+    2,
+    3,
+    15
+   ]
+  },
+  "score": 97,
+  "before": 72,
+  "better": "gemini-3.6-flash",
+  "pics": 26,
+  "ex": 32,
+  "v": 2
+ }
+}
