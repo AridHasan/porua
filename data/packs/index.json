@@ -13753,7 +13753,21 @@
  },
  "1v-UJd0z0etvwEsJ8-PJJycJ7yO6yDDwR": {
   "class": 3,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Numbers and Place Value",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 162,
   "toc": [
    {
@@ -13850,7 +13864,11 @@
     }
    ]
   },
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1c56MWllvnNo23yHdvqOX_DvA435VX-Sg": {
   "class": 2,
@@ -15199,7 +15217,8 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
-  }
+  },
+  "same": 0
  },
  "1GvjfZmZX_Hn52K0Oze38tfHKD6ZZ8RIb": {
   "class": 4,
@@ -15447,7 +15466,54 @@
  "14veY_EaFW2Ak8BqFPJDaa1fWvMJqZOFD": {
   "class": 4,
   "chapters": [],
-  "pages": 82
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Aqaid and Ibadat",
+    "from": 5,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "The Ideal Lives of Nabi, Rasul and Companions of the Great Prophet Muhammad (S.)",
+    "from": 32,
+    "to": 50
+   },
+   {
+    "no": 3,
+    "title": "Acquiring Moral and Humane Qualities",
+    "from": 51,
+    "to": 64
+   },
+   {
+    "no": 4,
+    "title": "Religious Harmony",
+    "from": 65,
+    "to": 72
+   },
+   {
+    "no": 5,
+    "title": "Love for Animate World and Nature",
+    "from": 73,
+    "to": 80
+   }
+  ],
+  "was": {
+   "id": "1xmARvGHyEiEr7GQtnyrVqhXVDfb_Y7mc",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "Aqaid and Ibadat",
+     "kept": 0,
+     "n": 0,
+     "why": "order"
+    }
+   ]
+  }
  },
  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M": {
   "class": 4,
@@ -15593,11 +15659,148 @@
  "1UqL59f0nV2OOHingq8GDymv_By8D2Brz": {
   "class": 6,
   "chapters": [],
-  "pages": 182
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Natural Numbers and Fractions",
+    "from": 4,
+    "to": 44
+   },
+   {
+    "no": 2,
+    "title": "Ratios and Percentages",
+    "from": 45,
+    "to": 68
+   },
+   {
+    "no": 3,
+    "title": "Integers",
+    "from": 69,
+    "to": 87
+   },
+   {
+    "no": 4,
+    "title": "Basic Concepts of Algebra",
+    "from": 88,
+    "to": 109
+   },
+   {
+    "no": 5,
+    "title": "Simple Equations",
+    "from": 110,
+    "to": 122
+   },
+   {
+    "no": 6,
+    "title": "Basic Concepts of Geometry",
+    "from": 123,
+    "to": 142
+   },
+   {
+    "no": 7,
+    "title": "Practical Geometry",
+    "from": 143,
+    "to": 157
+   },
+   {
+    "no": 8,
+    "title": "Information and Data",
+    "from": 158,
+    "to": 171
+   }
+  ],
+  "was": {
+   "id": "1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
  },
  "1kK8gdVDx5_w7A7tHZKT4lWYH8UisyTfC": {
   "class": 6,
   "chapters": [],
-  "pages": 89
+  "pages": 89,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সমাজ বিবর্তনের ইতিহাস",
+    "from": 1,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের ইতিহাস",
+    "from": 10,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের সংস্কৃতি ও সমাজ",
+    "from": 23,
+    "to": 27
+   },
+   {
+    "no": 4,
+    "title": "বিশ্ব-ভৌগোলিক পরিমন্ডলে বাংলাদেশ",
+    "from": 28,
+    "to": 37
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের অর্থনীতি",
+    "from": 38,
+    "to": 47
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক",
+    "from": 48,
+    "to": 56
+   },
+   {
+    "no": 7,
+    "title": "বাংলাদেশের জনসংখ্যা পরিচিতি",
+    "from": 57,
+    "to": 64
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের প্রাকৃতিক পরিবেশ",
+    "from": 65,
+    "to": 70
+   },
+   {
+    "no": 9,
+    "title": "শিশুর বেড়ে ওঠা ও প্রতিবন্ধকতা: সামাজিকীকরণ",
+    "from": 71,
+    "to": 77
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশ ও আঞ্চলিক সহযোগিতা",
+    "from": 78,
+    "to": 83
+   }
+  ],
+  "was": {
+   "id": "1xhYuwb3edu8bLBxsfCn1foloMUArOYva",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "1gU61tI-qGamcYYhmOdyowEu2tWLKXw9H": {
+  "class": 4,
+  "chapters": [],
+  "pages": 110
+ },
+ "1yAZpLRTVEtNVmjb8VMF3Mt9L93LwbHn8": {
+  "class": 4,
+  "chapters": []
+ },
+ "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi": {
+  "class": 4,
+  "chapters": []
  }
 }
