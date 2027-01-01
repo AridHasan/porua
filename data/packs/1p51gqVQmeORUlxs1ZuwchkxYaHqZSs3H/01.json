@@ -1,0 +1,822 @@
+{
+ "book": "1p51gqVQmeORUlxs1ZuwchkxYaHqZSs3H",
+ "no": 1,
+ "title": "Gautama Buddha’s Love for All Living Beings",
+ "lang": "en",
+ "from": 1,
+ "to": 13,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-01",
+ "at": "2027-01-01T00:02:30.571Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If you see a small bird with a broken wing in your garden, would you try to catch it to keep it as a pet, or would you help it fly away again?",
+ "goal": "You can explain why Gautama Buddha valued all life and how his compassion can be shown through kind actions.",
+ "summary": [
+  {
+   "h": "The book is made by the government to help you learn.",
+   "t": "Look at the cover of your book. You see a statue of Buddha sitting on a lotus flower. This book is published by the National Curriculum and Textbook Board, or NCTB, in Dhaka. The NCTB is the government group that makes textbooks for students in Bangladesh.",
+   "ex": "The NCTB is located in Motijheel, Dhaka. You can find many government books with this logo.",
+   "slip": "Some might think any book is a textbook. Only books from the NCTB are official textbooks for your school.",
+   "key": "NCTB makes your official textbooks.",
+   "p": 1
+  },
+  {
+   "h": "Siddhartha Gautama was born a prince.",
+   "t": "Long ago, a baby was born into a royal family. He was named Siddhartha Gautama. His father was King Shuddhodana and his mother was Queen Mahamaya. They lived in the Shakya Kingdom.",
+   "ex": "Just like a king in a storybook, Siddhartha lived in a palace with everything he might need.",
+   "slip": "Students often think all princes are the same. Siddhartha was specifically a prince of the Shakya Dynasty.",
+   "key": "Siddhartha was a prince of the Shakya Kingdom.",
+   "show": {
+    "k": "tree",
+    "title": "The Shakya Family",
+    "a": [
+     "Father",
+     "Mother",
+     "Son"
+    ],
+    "b": [
+     "King Shuddhodana",
+     "Queen Mahamaya",
+     "Siddhartha Gautama"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Siddhartha learned many skills very quickly.",
+   "t": "As a young boy, he practiced many things. He learned how to write beautifully, how to ride horses, and how to fight with a sword. He was very good at these things very quickly.",
+   "ex": "In school, you might learn to read or play football; Siddhartha mastered many difficult arts in a very short time.",
+   "slip": "Students may think he was born knowing these things. He actually practiced hard to become an expert.",
+   "key": "Siddhartha was an expert in many subjects.",
+   "show": {
+    "k": "bars",
+    "title": "Skills learned by Siddhartha",
+    "a": [
+     "Calligraphy",
+     "Riding",
+     "Sword fighting",
+     "Warfare",
+     "Fine arts"
+    ],
+    "b": [
+     "5",
+     "5",
+     "5",
+     "5",
+     "5"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Siddhartha saw things that changed his mind about luxury.",
+   "t": "He lived in a palace with many beautiful things. One day, he went outside. He saw an old man, a sick person, a dead body, and a calm saint. These sights showed him that life involves suffering.",
+   "ex": "Seeing a person struggle with a heavy load can make you think about how hard life can be.",
+   "slip": "Some think he left because he was bored. He actually left to find a way to end the suffering he saw.",
+   "key": "The four observances showed him the reality of life.",
+   "show": {
+    "k": "flow",
+    "title": "The Four Observances",
+    "a": [
+     "Saw an old man",
+     "Saw a sick person",
+     "Saw a dead body",
+     "Saw a saint"
+    ],
+    "b": [
+     "Realized aging is natural",
+     "Realized sickness happens",
+     "Realized death is inevitable",
+     "Realized peace is possible"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Siddhartha decided to leave his royal life.",
+   "t": "He felt the palace was just a way to hide from the truth. He wanted to find a way to end suffering. This choice to give up luxury is called renunciation.",
+   "ex": "Leaving a comfortable bed to study hard for an exam is a small way of choosing a goal over comfort.",
+   "key": "Renunciation is giving up luxury to find truth.",
+   "show": {
+    "k": "compare",
+    "title": "Palace Life | Renunciation",
+    "a": [
+     "Goal",
+     "Comfort",
+     "Focus"
+    ],
+    "b": [
+     "Enjoyment",
+     "High luxury",
+     "Worldly pleasure"
+    ],
+    "c": [
+     "Truth",
+     "Simple life",
+     "Ending suffering"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Siddhartha left his home at night.",
+   "t": "At age twenty-nine, he left his palace. He took his horse, Kanthaka, and his driver, Channa. This departure is called Mahabhunishkramana.",
+   "ex": "The journey started on a quiet night under a full moon.",
+   "key": "Mahabhunishkramana is his great departure.",
+   "show": {
+    "k": "time",
+    "title": "The Great Departure",
+    "a": [
+     "Age 29",
+     "Full moon of Ashara",
+     "Crossing River Anoma",
+     "Arrival at Vesali"
+    ],
+    "b": [
+     "Siddhartha leaves palace",
+     "The time he left",
+     "Kanthaka stays behind",
+     "He travels on foot"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Siddhartha became the Buddha.",
+   "t": "He practiced meditation for six years. Finally, under a banyan tree, he reached enlightenment. This means he understood the ultimate truth. He became known as Gautama Buddha.",
+   "ex": "Like a seed growing into a tree after much rain and sun, he grew in wisdom.",
+   "key": "Enlightenment is reaching supreme wisdom.",
+   "show": {
+    "k": "flow",
+    "title": "Path to Enlightenment",
+    "a": [
+     "Six years of meditation",
+     "Full moon of Vesakha",
+     "Under a banyan tree",
+     "Became Buddha"
+    ],
+    "b": [
+     "Hard spiritual effort",
+     "The special day",
+     "The place of peace",
+     "Supreme enlightenment"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The Buddha taught his religion.",
+   "t": "After becoming Buddha, he taught his first disciples. This event is called Dhamma chakka pavattana sutta. He spent forty-five years preaching to bring peace to all.",
+   "ex": "He taught his first five followers in Saranath.",
+   "key": "Dhamma chakka pavattana sutta is the first teaching.",
+   "show": {
+    "k": "time",
+    "title": "Teaching Timeline",
+    "a": [
+     "First teaching",
+     "Next 45 years",
+     "Age 80"
+    ],
+    "b": [
+     "Dhamma chakka pavattana sutta",
+     "Preaching for peace",
+     "Achieved mahaparinibbana"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Buddha loved all living beings.",
+   "t": "Buddhism teaches that we should love all species. A common prayer is 'May all the living beings be happy'. This love for all life is a core part of his teaching.",
+   "ex": "When you see an insect, you don't step on it on purpose; you show love for life.",
+   "key": "Love for all living beings is central to Buddhism.",
+   "p": 11
+  },
+  {
+   "h": "The first rule is to not kill.",
+   "t": "Buddhists follow the Pancasila, which are five vows. The first sila is to not kill living creatures. This helps protect animals like lions and elephants.",
+   "ex": "Protecting a small bird or a deer in the forest is following the first sila.",
+   "key": "The first sila is to not kill.",
+   "show": {
+    "k": "tree",
+    "title": "The Pancasila Vows",
+    "a": [
+     "First Sila",
+     "Other Silas",
+     "General Goal"
+    ],
+    "b": [
+     "Abstain from killing",
+     "Follow moral rules",
+     "Living a righteous life"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Siddhartha saved a wounded swan.",
+   "t": "A wounded swan fell in his garden. Siddhartha nursed it back to health. His cousin Devadatta claimed it because he shot it. Siddhartha said the one who saves a life has more right to it.",
+   "ex": "If you find a lost kitten and feed it, you have a bond of care with it.",
+   "slip": "Some think the owner is the person who shot the bird. Siddhartha proved the one who saves is the rightful owner.",
+   "key": "The person who saves a life has more right to it.",
+   "show": {
+    "k": "compare",
+    "title": "Devadatta | Siddhartha",
+    "a": [
+     "Action",
+     "Claim",
+     "Right"
+    ],
+    "b": [
+     "Shot the swan",
+     "Claimed ownership",
+     "Wrongful"
+    ],
+    "c": [
+     "Saved the swan",
+     "Claimed care",
+     "Rightful"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Metta means loving kindness.",
+   "t": "The Pali word metta means benevolence, friendship, and loving kindness. It is the opposite of jealousy or envy. Metta makes the mind peaceful and kind.",
+   "ex": "Being happy for your friend's good marks in an exam shows metta.",
+   "key": "Metta is benevolence and loving kindness.",
+   "show": {
+    "k": "compare",
+    "title": "Metta | Envy",
+    "a": [
+     "Feeling",
+     "Effect on Mind",
+     "Result"
+    ],
+    "b": [
+     "Loving kindness",
+     "Peaceful",
+     "Friendship"
+    ],
+    "c": [
+     "Jealousy",
+     "Restless",
+     "Hatred"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Buddha taught how to win over anger.",
+   "t": "Buddha taught that we should use kindness to win over anger. We should use honesty to win over dishonesty. We should use truth to win over liars. This makes our lives better.",
+   "ex": "If someone is mean to you, being kind back can calm them down.",
+   "key": "Win anger with benevolence and lies with truth.",
+   "show": {
+    "k": "compare",
+    "title": "Wrong Way | Right Way",
+    "a": [
+     "Anger",
+     "Dishonesty",
+     "Lies"
+    ],
+    "b": [
+     "More anger",
+     "More trickery",
+     "More lies"
+    ],
+    "c": [
+     "Benevolence",
+     "Honesty",
+     "Truth"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Siddhartha tried to save baby goats.",
+   "t": "A shepherd took baby goats to be killed for a ceremony. Siddhartha was very sad about this. He offered to be killed himself to save the animals.",
+   "ex": "Siddhartha went to a ceremony to stop the animals from being killed.",
+   "key": "Siddhartha was willing to sacrifice himself for animals.",
+   "p": 13
+  }
+ ],
+ "words": [
+  {
+   "w": "Siddhartha Gautama",
+   "m": "The birth name of Buddha."
+  },
+  {
+   "w": "Renunciation",
+   "m": "Giving up luxury and worldly life to find truth."
+  },
+  {
+   "w": "Mahabhunishkramana",
+   "m": "The great departure from the palace."
+  },
+  {
+   "w": "Enlightenment",
+   "m": "Reaching supreme wisdom and understanding truth."
+  },
+  {
+   "w": "Metta",
+   "m": "Benevolence, friendship, and loving kindness."
+  },
+  {
+   "w": "w ",
+   "m": "The first sila of the Pancasila vows."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who was Siddhartha Gautama's father?",
+   "a": "King Shuddhodana"
+  },
+  {
+   "q": "Who was the son of Siddhartha Gautama?",
+   "a": "Rahu (or Rahul)"
+  },
+  {
+   "q": "What are the four observances?",
+   "a": "An old man, a sick person, a dead body, and a saint."
+  },
+  {
+   "q": "What argued Siddhartha against Devadatta regarding the swan?",
+   "a": "The person who saves a life has more right to it than the one who takes it."
+  },
+  {
+   "q": "implies what?",
+   "a": "Benevolence, friendship, and loving kindness."
+  },
+  {
+   "q": "What did Buddha do to save the baby goats?",
+   "a": "offered to be sacrificed in place of the baby goats"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Siddhartha saw an old man and a sick person. What did these sights most likely make him predict about his own future?",
+   "o": [
+    "That he would become a king",
+    "That he would never get old",
+    "That aging and sickness are natural",
+    "That he should stay in the palace"
+   ],
+   "a": 2,
+   "why": "The four observances taught him that aging and sickness are inevitable parts of life. Option 0 is what he gave up.",
+   "p": 6,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Siddhartha left the palace at age 29. He reached enlightenment after 6 years of meditation. At what age did he become the Buddha?",
+   "o": [
+    "Age 23",
+    "Age 35",
+    "Age 45",
+    "Age 80"
+   ],
+   "a": 1,
+   "why": "29 + 6 = 35. Age 80 is when he achieved mahaparinibbana.",
+   "p": 10,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "Devadatta claimed the swan because he shot it. Why did Siddhartha argue that he had a better claim to the bird?",
+   "o": [
+    "Because he was the prince",
+    "Because he found it first",
+    "Because he saved its life",
+    "Because it lived in his garden"
+   ],
+   "a": 2,
+   "why": "Siddhartha taught that the one who saves a life has more right to it than the one who tries to destroy it.",
+   "p": 11,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "A student feels jealous when a classmate gets a new toy. Which quality should they practice to remove this feeling?",
+   "o": [
+    "Renunciation",
+    "Calligraphy",
+    "Metta",
+    "Mahabhunishkramana"
+   ],
+   "a": 2,
+   "why": "Metta is loving kindness and the opposite of jealousy. Renunciation is giving up luxury.",
+   "p": 12,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "If someone tells a lie to you, what is the correct way to respond according to Buddha's teachings?",
+   "o": [
+    "Tell a lie back to them",
+    "Use truth to win over the lie",
+    "Ignore them completely",
+    "Get angry at the liar"
+   ],
+   "a": 1,
+   "why": "Buddha taught to win over liars with truth. Option 0 is the 'wrong way' mentioned in the text.",
+   "p": 12,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "Siddhartha gave up his royal life to find a way to end suffering. What is the correct term for this action?",
+   "o": [
+    "Enlightenment",
+    "Renunciation",
+    "Mahaparinibbana",
+    "Pancasila"
+   ],
+   "a": 1,
+   "why": "Renunciation is the act of giving up luxury to find truth. Enlightenment is the result of meditation.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Which of these is a mistake in describing Siddhartha's early life?",
+   "o": [
+    "He was born into the Shakya Kingdom",
+    "He learned to ride horses",
+    "He was born already knowing calligraphy",
+    "His father was King Shuddhodana"
+   ],
+   "a": 2,
+   "why": "The text states he practiced hard to become an expert; he was not born knowing these things.",
+   "p": 5,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What would happen if a person follows the first sila of the Pancasila?",
+   "o": [
+    "They would become a prince",
+    "They would avoid killing creatures",
+    "They would live in a palace",
+    "They would learn sword fighting"
+   ],
+   "a": 1,
+   "why": "The first sila is to abstain from killing living creatures.",
+   "p": 11,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Siddhartha left the palace with Kanthaka and Channa. What is this event called?",
+   "o": [
+    "Dhamma chakka pavattana sutta",
+    "Mahaparinibbana",
+    "Mahabhunishkramana",
+    "Enlightenment"
+   ],
+   "a": 2,
+   "why": "Mahabhunishkramana is the name for his great departure. Dhamma chakka is his first teaching.",
+   "p": 9,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Siddhartha saw a calm saint. What did this specific sight teach him?",
+   "o": [
+    "That death is inevitable",
+    "That sickness happens",
+    "That peace is possible",
+    "That aging is natural"
+   ],
+   "a": 2,
+   "why": "The saint represented the possibility of peace amidst suffering. The other options relate to the old man, sick person, and dead body.",
+   "p": 6,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Siddhartha offered to be killed himself to save baby goats. This shows that he:",
+   "o": [
+    "Liked being a prince",
+    "Valued animal life highly",
+    "Wanted to leave the palace",
+    "Was afraid of the shepherd"
+   ],
+   "a": 1,
+   "why": "His willingness to sacrifice himself shows his extreme love and compassion for all living beings.",
+   "p": 13,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "What is the main difference between the goals of Palace Life and Renunciation?",
+   "o": [
+    "Palace life is for truth, Renunciation is for luxury",
+    "Palace life is for enjoyment, Renunciation is for truth",
+    "Palace life is for meditation, Renunciation is for palace",
+    "Palace life is for peace, Renunciation is for fighting"
+   ],
+   "a": 1,
+   "why": "The text explicitly contrasts enjoyment/luxury of the palace with the truth/ending suffering of renunciation.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Under which tree did Siddhartha reach enlightenment?",
+   "o": [
+    "Mango tree",
+    "Lotus flower",
+    "Banyan tree",
+    "Coconut tree"
+   ],
+   "a": 2,
+   "why": "The text states he reached enlightenment under a banyan tree.",
+   "p": 10,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "How long did the Buddha spend preaching to bring peace to all after his enlightenment?",
+   "o": [
+    "6 years",
+    "29 years",
+    "45 years",
+    "80 years"
+   ],
+   "a": 2,
+   "why": "He spent forty-five years preaching. 6 years was the time he spent meditating.",
+   "p": 10,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "If a person is feeling angry, what is the most 'Buddhist' way to handle it according to the text?",
+   "o": [
+    "Use more anger to stop it",
+    "Use benevolence to win it over",
+    "Use a sword to fight it",
+    "Ignore the person entirely"
+   ],
+   "a": 1,
+   "why": "Buddha taught that kindness/benevolence is the way to win over anger.",
+   "p": 12,
+   "lv": 3,
+   "s": 12
+  }
+ ],
+ "fill": [
+  {
+   "t": "Siddhartha Gautama was born in the ___ kingdom.",
+   "o": [
+    "Shakya",
+    "Mughal",
+    "British"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "The departure of Siddhartha is known as ___.",
+   "o": [
+    "Mahabhunishkramana",
+    "Mahaparinibbana",
+    "Dhamma chakka pavattana sutta"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "t_the first sila of Pancasila is to abstain from ___.",
+   "o": [
+    "killing living creatures",
+    "lying",
+    "stealing"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "t_the Pali word 'metta' means ___.",
+   "o": [
+    "loving kindness",
+    "anger",
+    "grealth"
+   ],
+   "a": 0,
+   "s": 11
+  }
+ ],
+ "match": [
+  [
+   "King Shuddhodana",
+   "Father of Siddhartha"
+  ],
+  [
+   "Kanthaka",
+   "Siddhartha's horse"
+  ],
+  [
+   "Metta",
+   "Loving kindness"
+  ],
+  [
+   "Pancasila",
+   "Five moral vows"
+  ],
+  [
+   "Mahaparinibbana",
+   "Achieved at age 80"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Siddhartha's Skills",
+   "Four Observances"
+  ],
+  "items": [
+   [
+    "Calligraphy",
+    0
+   ],
+   [
+    "Sword fighting",
+    0
+   ],
+   [
+    "Riding horses",
+    0
+   ],
+   [
+    "Old man",
+    1
+   ],
+   [
+    "Sick person",
+    1
+   ],
+   [
+    "Dead body",
+    1
+   ],
+   [
+    "Calm saint",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Life Events of Siddhartha Gautama",
+  "items": [
+   "Born as a prince",
+   "Saw the four observances",
+   "Great Departure (Mahabhunishkramana)",
+   "Reached Enlightenment",
+   "First teaching (Dhamma chakka pavattana sutta)",
+   "Achieved Mahaparinibbana"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Siam is a student. One day he sees a classmate accidentally step on an ant. Siam remembers the lessons about Gautama Buddha's love for all living beings.",
+   "parts": [
+    {
+     "q": "What is the first sila of the Pancasila?",
+     "m": 1,
+     "a": "The first sila of the Pancasila is to abstain from killing living creatures."
+    },
+    {
+     "q": "Why is the first sila important for animals?",
+     "m": 2,
+     "a": "The first sila is important because it protects all living beings, including animals like lions and elephants, by teaching people not to kill them."
+    },
+    {
+     "q": "How does the story of the wounded swan explain who has the right to a life?",
+     "m": 3,
+     "a": "In the story, Devadatta shot the swan, but Siddhartha nursed it back to health. Siddhartha argued that the person who saves a life has more right to it than the person who tries to kill it."
+    },
+    {
+     "q": "If Siam wants to show 'Metta' towards his classmates and animals, what should he do?",
+     "m": 4,
+     "a": "To show Metta, Siam should practice loving kindness and benevolence. Towards animals, he should protect them and avoid harming them. Towards classmates, he should be a friend, avoid jealousy or envy, and use kindness to win over any anger."
+    }
+   ]
+  },
+  {
+   "stem": "Rina lives in a big house with many toys and expensive clothes. However, she notices that some children in her neighborhood are very sick and cannot go to school.",
+   "parts": [
+    {
+     "q": "What did Siddhartha see that made him realize life involves suffering?",
+     "m": 1,
+     "a": "Siddhartha saw an old man, a sick person, a dead body, and a calm saint."
+    },
+    {
+     "q": "What is renunciation?",
+     "m": 2,
+     "a": "Renunciation is the act of giving up luxury and worldly pleasures to find the truth and a way to end suffering."
+    },
+    {
+     "q": "Compare the goals of Palace Life and Renunciation.",
+     "m": 3,
+     "a": "The goal of Palace Life is enjoyment and worldly pleasure, focusing on high luxury and comfort. In contrast, the goal of Renunciation is to find the truth and end suffering, focusing on a simple life."
+    },
+    {
+     "q": "How can Rina use the Buddha's teachings to win over anger or dishonesty in her life?",
+     "m": 4,
+     "a": "Rina can use the Buddha's teachings by using benevolence (kindness) to win over anger, using honesty to win over dishonesty, and using truth to win over liars. This approach will make her life and the lives of those around her better."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "If you saw an animal in pain, what would you do to help it?",
+  "How can you show kindness to your friends and classmates at school?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "You see a classmate crying because they lost their favorite pen. You remember the four observances.",
+   "options": [
+    {
+     "t": "Ignore them and walk away.",
+     "ok": false,
+     "say": "You missed a chance to show compassion."
+    },
+    {
+     "t": "Help them look for the pen.",
+     "ok": true,
+     "say": "You are practicing the love for all beings that Buddha taught."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 9,
+   "title": "tap everything that is part of the first sila",
+   "text": "Which of these actions follow the rule to not kill living creatures?",
+   "options": [
+    {
+     "t": "Saving a fallen bird",
+     "ok": true,
+     "say": "Correct! Saving life is following the sila."
+    },
+    {
+     "t": "Killing a mosquito",
+     "ok": false,
+     "say": "This goes against the first sila."
+    },
+    {
+     "t": "Feeding a stray dog",
+     "ok": true,
+     "say": "Correct! Caring for animals is following the sila."
+    },
+    {
+     "t": "Hunting a deer",
+     "ok": false,
+     "say": "This is killing a living being."
+    },
+    {
+     "t": "Planting a tree for shade",
+     "ok": true,
+     "say": "Correct! Protecting nature helps all beings."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.495,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.33,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.31,
+   "k": "q",
+   "i": 3
+  }
+ ]
+}

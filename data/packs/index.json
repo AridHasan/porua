@@ -9770,7 +9770,10 @@
     "from": 31,
     "to": 40
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1ZKj_ig4py_GvUxRtsBhCLgJMhmShcrGX": {
   "class": 6,
@@ -9989,7 +9992,10 @@
     "from": 107,
     "to": 110
    }
-  ]
+  ],
+  "tries": {
+   "1": 1
+  }
  },
  "1lyza8ziLMuotkD-jK18uhxVYbs7Bl3SW": {
   "class": 6,
@@ -10121,7 +10127,19 @@
  },
  "1RA67guStXzeec5-SScE2scC2tVJwn08j": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "الْوَحْدَةُ الْأُولَى قِسْمُ عِلْمِ الصَّرْفِ",
+    "from": 1,
+    "to": 5,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -10136,11 +10154,29 @@
     "from": 6,
     "to": 10
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "14C5MLUg2HMm1w8nH7dyTeJ4J2BseCWSN": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরকে জানা",
+    "from": 4,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 12,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -10149,11 +10185,29 @@
     "from": 4,
     "to": 8
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "1og72UENzPbSE5ripEnqAoifThp18WtUO": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Knowing God",
+    "from": 6,
+    "to": 19,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 7,
+    "again": 0
+   }
+  ],
   "pages": 113,
   "toc": [
    {
@@ -10216,7 +10270,11 @@
     "from": 103,
     "to": 112
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "13nH3rG-AWqTmjPBv83ohdRW1l3nDotvd": {
   "class": 6,
@@ -10293,7 +10351,21 @@
  },
  "1p51gqVQmeORUlxs1ZuwchkxYaHqZSs3H": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Gautama Buddha’s Love for All Living Beings",
+    "from": 1,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-01",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "miss": 44,
+    "again": 0
+   }
+  ],
   "pages": 118,
   "toc": [
    {
@@ -10362,7 +10434,11 @@
     "from": 107,
     "to": 112
    }
-  ]
+  ],
+  "day": {
+   "d": "2027-01-01",
+   "n": 1
+  }
  },
  "12tfybndKT3EjyeYgofS8wHWQoSrUU0FE": {
   "class": 6,
@@ -10398,6 +10474,184 @@
     "title": "আরবিতে অভিব্যক্তি প্রকাশ",
     "from": 92,
     "to": 118
+   }
+  ]
+ },
+ "1b3hRQyckERKpHfyG1CptWro-NbJf85x0": {
+  "class": 6,
+  "chapters": [],
+  "pages": 58,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বর্ণপরিচয়ঃ",
+    "from": 1,
+    "to": 1
+   },
+   {
+    "no": 2,
+    "title": "বিশেষ্যপদপ্রয়োগঃ",
+    "from": 2,
+    "to": 2
+   },
+   {
+    "no": 3,
+    "title": "বিশেষণপদপ্রয়োগঃ",
+    "from": 3,
+    "to": 3
+   },
+   {
+    "no": 4,
+    "title": "সর্বনামপদপ্রয়োগঃ",
+    "from": 4,
+    "to": 4
+   },
+   {
+    "no": 5,
+    "title": "অব্যয়পদপ্রয়োগঃ",
+    "from": 5,
+    "to": 5
+   },
+   {
+    "no": 6,
+    "title": "কারকবিভক্তিপ্রয়োগঃ",
+    "from": 6,
+    "to": 6
+   },
+   {
+    "no": 7,
+    "title": "ঈশ্বরঃ",
+    "from": 7,
+    "to": 7
+   },
+   {
+    "no": 8,
+    "title": "মাতাপিতরৌ",
+    "from": 8,
+    "to": 8
+   },
+   {
+    "no": 9,
+    "title": "গুরুভক্তিঃ",
+    "from": 9,
+    "to": 9
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশস্য শরৎকালঃ",
+    "from": 10,
+    "to": 10
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশঃ",
+    "from": 11,
+    "to": 11
+   },
+   {
+    "no": 12,
+    "title": "নীলবর্ণশৃগালকথা",
+    "from": 12,
+    "to": 12
+   },
+   {
+    "no": 13,
+    "title": "মুনী-মূষিক-কথা",
+    "from": 13,
+    "to": 13
+   },
+   {
+    "no": 14,
+    "title": "কাক-বৰ্তক-কথা",
+    "from": 14,
+    "to": 14
+   },
+   {
+    "no": 15,
+    "title": "নীতিশোকাঃ",
+    "from": 15,
+    "to": 15
+   },
+   {
+    "no": 16,
+    "title": "শব্দরূপ",
+    "from": 16,
+    "to": 16
+   },
+   {
+    "no": 17,
+    "title": "ধাতুরূপ",
+    "from": 17,
+    "to": 17
+   },
+   {
+    "no": 18,
+    "title": "পদপ্রকরণ",
+    "from": 18,
+    "to": 18
+   },
+   {
+    "no": 19,
+    "title": "লিঙ্গপ্রকরণ",
+    "from": 19,
+    "to": 19
+   },
+   {
+    "no": 20,
+    "title": "কারক",
+    "from": 20,
+    "to": 20
+   }
+  ]
+ },
+ "1cs-JEcmvNSslABAxvrnIrZEpujtYWkHE": {
+  "class": 6,
+  "chapters": [],
+  "pages": 62,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পালি শব্দমালা",
+    "from": 1,
+    "to": 4
+   },
+   {
+    "no": 2,
+    "title": "গদ্য (রতনতত্ত্বং)",
+    "from": 5,
+    "to": 10
+   }
+  ]
+ },
+ "1OowiYOekdylcl3G5b26JNdbgq1izy9PU": {
+  "class": 6,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংগীতির নীতি",
+    "from": 1,
+    "to": 4
+   },
+   {
+    "no": 2,
+    "title": "তাল ও ছন্দ প্রকরণ",
+    "from": 5,
+    "to": 5
+   }
+  ]
+ },
+ "1ckEB1y0SGO10-pfmplYFbxEUlOAWZ6tx": {
+  "class": 7,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কাবুলিওয়ালা",
+    "from": 1,
+    "to": 6
    }
   ]
  }
