@@ -5011,7 +5011,22 @@
  },
  "1GWSDyP2ZG6JiWlJNcxY2y3c5B8eNylMA": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Ten Commandments and Moral Education",
+    "from": 7,
+    "to": 28,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 8,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -5046,7 +5061,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1qRP_0VDvqCyYDhkCX9mksfWKhGQNVtOV": {
   "class": 4,
@@ -7042,7 +7061,10 @@
     "to": 98
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "tries": {
+   "1": 1
+  }
  },
  "16OeNk5KYyjqe5R6RFq1B9_BESpVRLDUz": {
   "class": 5,
@@ -7159,7 +7181,20 @@
  },
  "11oy9f-H9wr7ybuOzh2t2fAEUWcxPs0i0": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদের পরিচয়",
+    "from": 6,
+    "to": 6,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -7451,7 +7486,11 @@
     "to": 88
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1pEzBhXFWybWkTJEa367jyAlLVVQsw3ET": {
   "class": 5,
@@ -7684,7 +7723,20 @@
  },
  "1W2cPX4XKw_AFwgrVf00uyr3oyRaYaiVe": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বিশ্বাসমন্ত্র ও খ্রিষ্ট বিশ্বাসের জীবন",
+    "from": 10,
+    "to": 35,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 9
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -7718,7 +7770,11 @@
     "to": 150
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "119tYqWp_VvwpP-WlSAre410FhK-267pe": {
   "class": 5,
@@ -7921,7 +7977,20 @@
  },
  "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সাত ভাই চম্পা",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 1
+   }
+  ],
   "pages": 66,
   "toc": [
    {
@@ -7937,11 +8006,28 @@
     "to": 19
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Going to a New Madrasah",
+    "from": 6,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -8144,7 +8230,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g": {
   "class": 6,
@@ -8281,7 +8371,23 @@
  },
  "1RoE9cQYNOTbS6gcDr-GbhzfyRX3ZXesd": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1,
+    "miss": 12,
+    "again": 0,
+    "of": "1Ie0VkyubXyHWc61Bwo_Nej8KHZxwalFa"
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -8347,7 +8453,11 @@
   ],
   "tv": 2,
   "same": "1Ie0VkyubXyHWc61Bwo_Nej8KHZxwalFa",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH": {
   "class": 6,
@@ -8400,7 +8510,22 @@
  },
  "1Ie0VkyubXyHWc61Bwo_Nej8KHZxwalFa": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Parts of Speech",
+    "from": 6,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1,
+    "miss": 12,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -8464,7 +8589,11 @@
     "to": 122
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1UxzZLydVtgak2r33QC0cHaV-9uH6AGc2": {
   "class": 6,
@@ -8824,7 +8953,20 @@
  },
  "1kK8gdVDx5_w7A7tHZKT4lWYH8UisyTfC": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সমাজ বিববর্তনের ইতিহাস",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 7
+   }
+  ],
   "pages": 89,
   "toc": [
    {
@@ -8889,7 +9031,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1QjWXfSpoPDFG6PMDPQDxPybosuG-kO8L": {
   "class": 6,
@@ -9144,6 +9290,369 @@
  },
  "1Xaeh3jL2j_Vb-NzS8bjBRJi6yrfBR9Vx": {
   "class": 6,
-  "chapters": []
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
+    "from": 14,
+    "to": 16
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1zbwIPSDM-ZrtoOWAC5Fh5uz3tde8OVIT": {
+  "class": 6,
+  "chapters": [],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "কৃষি প্রযুক্তি ও যন্ত্রপাতি",
+    "from": 14,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "কৃষি উপকরণ",
+    "from": 33,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 51,
+    "to": 62
+   },
+   {
+    "no": 5,
+    "title": "কৃষিজ উৎপাদন",
+    "from": 63,
+    "to": 93
+   },
+   {
+    "no": 6,
+    "title": "বনায়ন",
+    "from": 94,
+    "to": 113
+   }
+  ],
+  "tv": 2
+ },
+ "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj": {
+  "class": 6,
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Scientific Process and Measurement",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Living World",
+    "from": 19,
+    "to": 29
+   },
+   {
+    "no": 3,
+    "title": "Cellular Organization of Plants and Animals",
+    "from": 30,
+    "to": 38
+   },
+   {
+    "no": 4,
+    "title": "Morphology of Plants",
+    "from": 39,
+    "to": 51
+   },
+   {
+    "no": 5,
+    "title": "Photosynthesis",
+    "from": 52,
+    "to": 56
+   },
+   {
+    "no": 6,
+    "title": "Sensory Organs",
+    "from": 57,
+    "to": 66
+   },
+   {
+    "no": 7,
+    "title": "Properties of Matter and External Effect",
+    "from": 67,
+    "to": 79
+   },
+   {
+    "no": 8,
+    "title": "Mixture",
+    "from": 80,
+    "to": 95
+   },
+   {
+    "no": 9,
+    "title": "Phenomenon of Light",
+    "from": 96,
+    "to": 106
+   },
+   {
+    "no": 10,
+    "title": "Motion",
+    "from": 107,
+    "to": 120
+   },
+   {
+    "no": 11,
+    "title": "Force and simple Machines",
+    "from": 121,
+    "to": 131
+   },
+   {
+    "no": 12,
+    "title": "Origin and Formation of the Earth",
+    "from": 132,
+    "to": 143
+   },
+   {
+    "no": 13,
+    "title": "Food and Nutrition",
+    "from": 144,
+    "to": 155
+   },
+   {
+    "no": 14,
+    "title": "Environmental Balance and Our Life",
+    "from": 156,
+    "to": 166
+   }
+  ],
+  "tv": 2
+ },
+ "1Jenq4pf83SLnVDiliWSJ_t1hD5z9B_oI": {
+  "class": 6,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 7,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "গৃহের পরিষ্কার-পরিচ্ছন্নতা",
+    "from": 16,
+    "to": 20
+   },
+   {
+    "no": 3,
+    "title": "গৃহ ব্যবস্থাপনা",
+    "from": 21,
+    "to": 26
+   },
+   {
+    "no": 4,
+    "title": "পরিবার ও শিশু",
+    "from": 27,
+    "to": 34
+   },
+   {
+    "no": 5,
+    "title": "ছোটদের শিষ্টাচার শিক্ষা",
+    "from": 35,
+    "to": 44
+   },
+   {
+    "no": 6,
+    "title": "কৈশোরকালীন বিকাশ",
+    "from": 45,
+    "to": 53
+   },
+   {
+    "no": 7,
+    "title": "কৈশোরকালীন পরিবর্তন ও নিজের নিরাপত্তা রক্ষা",
+    "from": 54,
+    "to": 59
+   },
+   {
+    "no": 8,
+    "title": "খাদ্য, পুষ্টি ও স্বাস্থ্য",
+    "from": 60,
+    "to": 68
+   },
+   {
+    "no": 9,
+    "title": "খাদ্যের পুষ্টিমূল্য",
+    "from": 69,
+    "to": 78
+   },
+   {
+    "no": 10,
+    "title": "খাদ্য চাহিদা",
+    "from": 79,
+    "to": 85
+   },
+   {
+    "no": 11,
+    "title": "খাদ্যাভ্যাস গঠন",
+    "from": 86,
+    "to": 93
+   },
+   {
+    "no": 12,
+    "title": "বস্ত্র ও পরিচ্ছদের প্রাথমিক ধারণা",
+    "from": 94,
+    "to": 100
+   },
+   {
+    "no": 13,
+    "title": "বয়ন তন্তুর ধারণা",
+    "from": 101,
+    "to": 108
+   },
+   {
+    "no": 14,
+    "title": "পোশাকের যত্ন ও সংরক্ষণ",
+    "from": 109,
+    "to": 113
+   },
+   {
+    "no": 15,
+    "title": "সেলাইয়ের সরঞ্জাম ও বিভিন্ন ধরনের ফোঁড়",
+    "from": 114,
+    "to": 121
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1ewcmgWTV-Y0dDB8PB-JXNgs9Nn60cqnw": {
+  "class": 6,
+  "chapters": [],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "স্কাউটিং, গার্ল-ইন-স্কাউটিং ও গার্ল গাইডিং",
+    "from": 22,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি, স্বাস্থ্যসেবা ও মানসিক স্বাস্থ্য",
+    "from": 37,
+    "to": 53
+   },
+   {
+    "no": 4,
+    "title": "আমাদের জীবনে বয়ঃসন্ধিকাল",
+    "from": 54,
+    "to": 63
+   },
+   {
+    "no": 5,
+    "title": "জীবনের জন্য খেলাধুলা",
+    "from": 64,
+    "to": 81
+   }
+  ],
+  "tv": 2
+ },
+ "1M6QurY5pslbPi6IHjOXBphfMqKHAs712": {
+  "class": 6,
+  "chapters": [],
+  "pages": 89,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy life",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Boy Scouting, Girl-in Scouting and Girl Guiding",
+    "from": 18,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Introduction to Health Science, Healthcare and Mental Health",
+    "from": 34,
+    "to": 52
+   },
+   {
+    "no": 4,
+    "title": "Adolescent Period in Our life",
+    "from": 53,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "Sports for Life",
+    "from": 62,
+    "to": 83
+   }
+  ],
+  "tv": 2
+ },
+ "1Q_WpVjxMjKGqXJUSo_fH_U3s4En58SRQ": {
+  "class": 6,
+  "chapters": [],
+  "pages": 122,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 7,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "গৃহের পরিষ্কার-পরিচ্ছন্নতা",
+    "from": 16,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1J281XfMUYyaUVQUCApVH1Zie7HxZnaND": {
+  "class": 6,
+  "chapters": [],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 21
+   }
+  ],
+  "tv": 2,
+  "same": 0
  }
 }

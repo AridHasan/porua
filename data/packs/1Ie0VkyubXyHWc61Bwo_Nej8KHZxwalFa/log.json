@@ -1,0 +1,201 @@
+{
+ "1": {
+  "at": "2027-01-01T23:01:56.711Z",
+  "title": "Parts of Speech",
+  "from": 6,
+  "to": 29,
+  "pages": 24,
+  "read": 24,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 17,
+    "steps": 12,
+    "q": 11,
+    "asked": 11,
+    "d3": 0
+   },
+   {
+    "from": 18,
+    "to": 29,
+    "steps": 19,
+    "q": 10,
+    "asked": 10,
+    "d3": 0
+   }
+  ],
+  "steps": 31,
+  "q": 21,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 20,
+  "added": 20,
+  "found": [
+   {
+    "p": 6,
+    "t": "There are eight parts of speech in English: Noun, Pronoun, Adjective, Verb, Adverb, Preposition, Conjunction, and Interjection."
+   },
+   {
+    "p": 7,
+    "t": "Nouns can refer to categories like cities, foods, fruits, flowers, animals, qualities, institutions, and relations."
+   },
+   {
+    "p": 8,
+    "t": "Plural markers include s, es, and ies."
+   },
+   {
+    "p": 8,
+    "t": "Words ending with s, x, and ch take es."
+   },
+   {
+    "p": 8,
+    "t": "Words ending with y take ies."
+   },
+   {
+    "p": 9,
+    "t": "You can use 'how many' to ask about countable nouns."
+   },
+   {
+    "p": 9,
+    "t": "Uncountable nouns cannot be counted and do not have a plural form."
+   },
+   {
+    "p": 11,
+    "t": "Some nouns can be used as both countable and uncountable nouns, where the meaning changes depending on the context, such as television, chicken, brick, hair, and bus."
+   },
+   {
+    "p": 12,
+    "t": "Pronouns are words used in place of a noun or nouns, such as they, their, and them."
+   },
+   {
+    "p": 13,
+    "t": "Pronouns have subject forms like I, we, you, he, she, they; object forms like me, us, you, him, her, them; and possessive forms like my, mine, our, ours, your, yours, his, her, theirs, and theirs."
+   },
+   {
+    "p": 16,
+    "t": "Action verbs refer to actions like teach, spend, buy, enjoy, and borrow."
+   },
+   {
+    "p": 17,
+    "t": "Irregular verbs do not take d or ed, such as write, wrote, and written."
+   },
+   {
+    "p": 19,
+    "t": "Irregular verbs match across base, past, and past participle forms like grow, grew, grown."
+   },
+   {
+    "p": 20,
+    "t": "Auxiliary verbs like do, does, and did help form questions and negatives in present simple and past simple tenses."
+   },
+   {
+    "p": 21,
+    "t": "Modal auxiliaries like can, could, may, might, shall, should, will, would, must, and ought to express ability, permission, possibility, necessity, obligation, or advice without changing their form for"
+   },
+   {
+    "p": 22,
+    "t": "A single modal can express different meanings depending on the sentence, such as ability, polite request, permission, possibility, suggestion, advice, and obligation."
+   },
+   {
+    "p": 23,
+    "t": "Negative sentences with modals are formed by placing the negative word right after the modal, such as could not or cannot."
+   },
+   {
+    "p": 25,
+    "t": "Adverbs of frequency like often, never, and always are used between the subject and the verb."
+   },
+   {
+    "p": 26,
+    "t": "Adverbs can act as linkers to indicate a sequence of ideas in a passage."
+   },
+   {
+    "p": 27,
+    "t": "Prepositions express precise time, space, and direction relationships, illustrated by words like in, on, at, near, under, over, and through."
+   }
+  ],
+  "left": [
+   {
+    "p": 7,
+    "t": "Nouns can refer to categories like cities, foods, fruits, flowers, animals, qualities, institutions, and relations."
+   },
+   {
+    "p": 8,
+    "t": "Plural markers include s, es, and ies."
+   },
+   {
+    "p": 8,
+    "t": "Words ending with s, x, and ch take es."
+   },
+   {
+    "p": 8,
+    "t": "Words ending with y take ies."
+   },
+   {
+    "p": 9,
+    "t": "You can use 'how many' to ask about countable nouns."
+   },
+   {
+    "p": 9,
+    "t": "Uncountable nouns cannot be counted and do not have a plural form."
+   },
+   {
+    "p": 11,
+    "t": "Some nouns can be used as both countable and uncountable nouns, where the meaning changes depending on the context, such as television, chicken, brick, hair, and bus."
+   },
+   {
+    "p": 12,
+    "t": "Pronouns are words used in place of a noun or nouns, such as they, their, and them."
+   },
+   {
+    "p": 13,
+    "t": "Pronouns have subject forms like I, we, you, he, she, they; object forms like me, us, you, him, her, them; and possessive forms like my, mine, our, ours, your, yours, his, her, theirs, and theirs."
+   },
+   {
+    "p": 16,
+    "t": "Action verbs refer to actions like teach, spend, buy, enjoy, and borrow."
+   },
+   {
+    "p": 17,
+    "t": "Irregular verbs do not take d or ed, such as write, wrote, and written."
+   },
+   {
+    "p": 19,
+    "t": "Irregular verbs match across base, past, and past participle forms like grow, grew, grown."
+   }
+  ],
+  "readIn": 43,
+  "writtenIn": 386,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it, gemini-decision-2",
+  "clock": {
+   "read": [
+    2,
+    27,
+    45
+   ],
+   "3d": [
+    2,
+    149,
+    0
+   ],
+   "check": [
+    6,
+    14,
+    240
+   ],
+   "add": [
+    3,
+    11,
+    2
+   ]
+  },
+  "score": 100,
+  "before": 81,
+  "better": "gemini-3.8-flash, gemini-3.6-flash",
+  "pics": 31,
+  "ex": 31,
+  "v": 2
+ }
+}

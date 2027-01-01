@@ -1,0 +1,714 @@
+{
+ "book": "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3",
+ "no": 1,
+ "title": "Going to a New Madrasah",
+ "lang": "en",
+ "from": 6,
+ "to": 8,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-01T23:01:03.081Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If a new teacher asks you to fill out a form about yourself, what details about your height, hobbies, and likes would you write?",
+ "goal": "You can read about Tamim's life, describe yourself on a personal information form, write about your first day at madrasah, and understand a poem.",
+ "summary": [
+  {
+   "h": "Tamim shares his personal information on a school form",
+   "t": "When you join a new school, your teacher may ask you to complete a form about yourself. Tamim writes his name, age, physical appearance, and hobbies on a form for his new teacher. Writing these clear sentences helps others get to know you quickly.",
+   "ex": "You can write your own name, age, and favorite sports when introducing yourself to new friends in Dhaka.",
+   "slip": "Many students think a personal form only needs a name, but it includes physical traits, hobbies, and likes too.",
+   "key": "A personal form shares your name, age, appearance, and hobbies.",
+   "show": {
+    "k": "parts",
+    "title": "Tamim's personal details",
+    "a": [
+     "Name",
+     "Age",
+     "Height and Eyes",
+     "Hobbies",
+     "Dislikes"
+    ],
+    "b": [
+     "Tamim Chowdhury",
+     "11 years old",
+     "4 feet 3 inches tall, brown eyes",
+     "Collecting stamps and reading",
+     "Soft drinks"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tamim starts a new life in a new city",
+   "t": "Imagine moving your home to a city you do not know yet. Tamim moved with his parents to a new place today. He is starting at a new madrasah to learn with new friends. This big change is the start of his new journey.",
+   "ex": "Have you ever moved to a new house in Dhaka or Sylhet? It feels strange at first but exciting too.",
+   "slip": "Moving is just about changing houses. It is actually about changing your whole daily routine.",
+   "key": "A new city means a fresh start for Tamim.",
+   "show": {
+    "k": "flow",
+    "title": "Tamim's move",
+    "a": [
+     "Old home",
+     "Moving day",
+     "New city",
+     "New madrasah"
+    ],
+    "b": [
+     "He lived there before",
+     "Packing all his things",
+     "Arriving in a new place",
+     "Meeting new teachers"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tamim has his own special look and hobbies",
+   "t": "Look in a mirror and notice your own hair color and your favorite snacks. Tamim has brown hair that makes him look unique. He loves reading comic books and eating crunchy peanuts. These simple things show us what Tamim likes to do.",
+   "ex": "If you had to describe yourself, what is your favorite snack to eat after school?",
+   "slip": "People think hobbies are only sports. Hobbies can be quiet things like reading comics.",
+   "key": "What we like and how we look makes us who we are.",
+   "show": {
+    "k": "parts",
+    "title": "Tamim's features",
+    "a": [
+     "Brown hair",
+     "Comic books",
+     "Peanuts"
+    ],
+    "b": [
+     "His physical look",
+     "His favorite reading",
+     "His favorite snack"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Tamim enjoys his first day at a new madrasah",
+   "t": "Tamim rides a rickshaw to his new madrasah with his father. His father says goodbye and leaves him at the gate. Tamim enters his classroom and finds an empty seat. A teacher comes in and greets everyone warmly. His new classmates smile and make him feel welcome.",
+   "ex": "A student in Bogura also rides a rickshaw to school on the first day.",
+   "slip": "Some think a new madrasah feels frightening all day, but friendly teachers quickly bring comfort.",
+   "key": "A warm welcome makes a new madrasah feel like home.",
+   "show": {
+    "k": "flow",
+    "title": "Tamim's morning at madrasah",
+    "a": [
+     "Rickshaw ride",
+     "Madrasah gate",
+     "Classroom desk",
+     "Teacher's greeting"
+    ],
+    "b": [
+     "Rode with his father",
+     "Said goodbye to father",
+     "Found a place to sit",
+     "Welcomed the class warmly"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The first day at a new school is interesting",
+   "t": "Think about how you feel when you enter a room full of strangers. Tamim felt this way on his first day at the madrasah. He found the experience interesting because he learned new things. He was happy to be there despite the change.",
+   "ex": "Tamim met a boy who showed him where the library is on his first day.",
+   "slip": "New things are always scary. They can be interesting if you keep an open mind.",
+   "key": "New schools bring new chances to learn.",
+   "p": 7
+  },
+  {
+   "h": "The poem Let's Play invites us to be joyful",
+   "t": "Imagine finishing your hard work and feeling light and happy. The poem Let's Play asks who can laugh the loudest after lessons end. It invites us to stop working and start playing together. Joy is something we share when we finish our tasks.",
+   "ex": "When the bell rings at the end of the day, do you feel like laughing and running outside?",
+   "slip": "Work and play are separate. The poem shows that play is the reward for good work.",
+   "key": "Finish your work well so you can play with joy.",
+   "show": {
+    "k": "tree",
+    "title": "Joy after work",
+    "a": [
+     "Hard work",
+     "Finishing",
+     "Laughing"
+    ],
+    "b": [
+     "Studying at madrasah",
+     "Closing the books",
+     "Playing with friends"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Matching words with similar meanings helps build vocabulary",
+   "t": "Learning new words becomes easier when you pair them with words that have similar meanings. For example, interesting means amusing, frightened means afraid, happy means glad, excited means thrilled, and warmly means lovingly. Connecting these words expands your ability to express feelings.",
+   "ex": "If you feel very happy on Eid day, you can also say you feel glad or thrilled.",
+   "slip": "Students sometimes mix up frightened with excited, but frightened means being afraid while excited means being very enthusiastic.",
+   "key": "Match words with similar meanings to grow your vocabulary.",
+   "show": {
+    "k": "compare",
+    "title": "Column A | Column B meanings",
+    "a": [
+     "interesting",
+     "frightened",
+     "happy",
+     "excited",
+     "warmly"
+    ],
+    "b": [
+     "interesting",
+     "frightened",
+     "happy",
+     "excited",
+     "warmly"
+    ],
+    "c": [
+     "amusing",
+     "afraid",
+     "glad",
+     "thrilled",
+     "lovingly"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The poem Let's Play celebrates the joy of finishing lessons",
+   "t": "Poems use rhythm and punctuation to express joyful feelings in fewer words. In the poem Let's Play by Kate Greenaway, school lessons are finished and play has begun. Exclamation marks show strong emotion, question marks ask questions, and full stops end complete sentences.",
+   "ex": "When reading a cheerful poem aloud, your voice changes based on whether you see a question mark or an exclamation mark.",
+   "slip": "Some think punctuation marks are only decorative, but they tell the reader how to pause and feel.",
+   "key": "Exclamation marks, question marks, and full stops guide expression in reading.",
+   "show": {
+    "k": "parts",
+    "title": "Punctuation in the poem",
+    "a": [
+     "Exclamation mark (!)",
+     "Question mark (?)",
+     "Full stop (.)"
+    ],
+    "b": [
+     "Shows excitement like Oh, what fun!",
+     "Asks who will run fastest",
+     "Ends a complete statement"
+    ]
+   },
+   "p": 8
+  }
+ ],
+ "words": [
+  {
+   "w": "Madrasah",
+   "m": "An educational institution"
+  },
+  {
+   "w": "Hobbies",
+   "m": "Activities done for pleasure in spare time"
+  },
+  {
+   "w": "Rickshaw",
+   "m": "A three-wheeled passenger vehicle"
+  },
+  {
+   "w": "Frightened",
+   "m": "Feeling afraid or scared"
+  },
+  {
+   "w": "Thrilled",
+   "m": "Feeling very excited and happy"
+  },
+  {
+   "w": "Punctuation",
+   "m": "Marks used in writing to separate sentences and clarify meaning"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is Tamim's full name?",
+   "a": "Tamim Chowdhury"
+  },
+  {
+   "q": "How old is Tamim?",
+   "a": "11 years old"
+  },
+  {
+   "q": "What are Tamim's hobbies?",
+   "a": "Collecting stamps and reading"
+  },
+  {
+   "q": "How did Tamim go to madrasah?",
+   "a": "In a rickshaw with his father"
+  },
+  {
+   "q": "How long did the journey to madrasah take?",
+   "a": "Fifteen minutes"
+  },
+  {
+   "q": "Who wrote the poem Let's Play?",
+   "a": "Kate Greenaway"
+  },
+  {
+   "q": "What does frightened mean?",
+   "a": "Afraid"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the name of the new student introduced in the first lesson?",
+   "o": [
+    "Tamim Chowdhury",
+    "Tanvir Ahmed",
+    "Tarik Islam",
+    "Towhid Hossain"
+   ],
+   "a": 0,
+   "why": "The text states that Tamim has moved to a new city and his name is Tamim Chowdhury.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How old is Tamim according to his form?",
+   "o": [
+    "9 years old",
+    "10 years old",
+    "11 years old",
+    "12 years old"
+   ],
+   "a": 2,
+   "why": "Tamim's form clearly states that he is 11 years old.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What are Tamim's hobbies?",
+   "o": [
+    "Playing cricket and football",
+    "Collecting stamps and reading",
+    "Drawing and painting pictures",
+    "Watching television and sleeping"
+   ],
+   "a": 1,
+   "why": "The form lists Tamim's hobbies as collecting stamps and reading.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which drink does Tamim really dislike?",
+   "o": [
+    "Fresh fruit juice",
+    "Coconut water",
+    "Milk",
+    "Soft drinks"
+   ],
+   "a": 3,
+   "why": "The last line of Tamim's form states he really doesn't like any kind of soft drinks.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How did Tamim travel to his new madrasah on his first day?",
+   "o": [
+    "By bus",
+    "On foot",
+    "In a rickshaw",
+    "By bicycle"
+   ],
+   "a": 2,
+   "why": "Tamim went to madrasah with his father in a rickshaw.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Where did Tamim's father leave him?",
+   "o": [
+    "At the classroom door",
+    "At the madrasah gate",
+    "Near the Headmaster's office",
+    "By the playground"
+   ],
+   "a": 1,
+   "why": "His father said goodbye and left him at the madrasah gate.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What did Tamim find when he walked into his classroom?",
+   "o": [
+    "The teacher was already teaching",
+    "Everyone had gone to class and he found a seat",
+    "The room was completely empty",
+    "His friends were waiting outside"
+   ],
+   "a": 1,
+   "why": "Tamim went in, found that everyone had gone to class, walked into his classroom, and found a seat.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "How did Tamim describe his new classmates and teachers?",
+   "o": [
+    "Strict and quiet",
+    "Unfriendly and busy",
+    "Very friendly",
+    "Shy and distant"
+   ],
+   "a": 2,
+   "why": "Tamim found the students very friendly in his new class.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What is a word with a similar meaning to 'interesting' from the text?",
+   "o": [
+    "Amusing",
+    "Boring",
+    "Tired",
+    "Sad"
+   ],
+   "a": 0,
+   "why": "Column A matches interesting with amusing in Column B.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which word in Column B matches with 'frightened' from Column A?",
+   "o": [
+    "Glad",
+    "Afraid",
+    "Loving",
+    "Thrilled"
+   ],
+   "a": 1,
+   "why": "Frightened means being afraid.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "If someone is 'excited', which word has a similar meaning?",
+   "o": [
+    "Loving",
+    "Thrilled",
+    "Afraid",
+    "Amusing"
+   ],
+   "a": 1,
+   "why": "Excited matches with thrilled in the vocabulary matching exercise.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Who is the poet of the poem 'Let's Play'?",
+   "o": [
+    "Kate Greenaway",
+    "William Wordsworth",
+    "Rabindranath Tagore",
+    "Kazi Nazrul Islam"
+   ],
+   "a": 0,
+   "why": "The poem Let's Play is credited to Kate Greenaway.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "What punctuation mark is used at the end of the sentence 'Oh, what fun!'?",
+   "o": [
+    "Full stop (.)",
+    "Question mark (?)",
+    "Exclamation mark (!)",
+    "Comma (,)"
+   ],
+   "a": 2,
+   "why": "The sentence uses an exclamation mark to show strong feeling and excitement.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Why does the poet ask 'Who'll run fastest?' in the poem?",
+   "o": [
+    "To start a race",
+    "To show play has begun and invite children to play",
+    "To test their running speed",
+    "To finish lessons quickly"
+   ],
+   "a": 1,
+   "why": "Lessons are finished and play has begun, so the poem invites children to see who runs fastest or laughs loudest.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "What is the main purpose of filling out a personal information form like Tamim's?",
+   "o": [
+    "To test math skills",
+    "To let others know important details about you",
+    "To practice drawing pictures",
+    "To buy comic books"
+   ],
+   "a": 1,
+   "why": "A personal form gives teachers and friends basic facts about your name, age, height, and hobbies.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  }
+ ],
+ "fill": [
+  {
+   "t": "My name is ___ Chowdhury.",
+   "o": [
+    "Tamim",
+    "Rahim",
+    "Karim"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Tamim reached madrasah after fifteen ___.",
+   "o": [
+    "minutes",
+    "hours",
+    "seconds"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "The word interesting has a similar meaning to ___.",
+   "o": [
+    "amusing",
+    "boring",
+    "tiresome"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "An exclamation mark (!) shows ___.",
+   "o": [
+    "strong emotion",
+    "a question",
+    "end of a word"
+   ],
+   "a": 0,
+   "s": 7
+  }
+ ],
+ "match": [
+  [
+   "interesting",
+   "amusing"
+  ],
+  [
+   "frightened",
+   "afraid"
+  ],
+  [
+   "happy",
+   "glad"
+  ],
+  [
+   "excited",
+   "thrilled"
+  ],
+  [
+   "warmly",
+   "lovingly"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Likes and Hobbies",
+   "Physical Details"
+  ],
+  "items": [
+   [
+    "Collecting stamps",
+    0
+   ],
+   [
+    "Reading comic books",
+    0
+   ],
+   [
+    "Playing football",
+    0
+   ],
+   [
+    "Brown eyes",
+    1
+   ],
+   [
+    "Brown hair",
+    1
+   ],
+   [
+    "4 feet 3 inches tall",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Tamim's First Day Journey",
+  "items": [
+   "Moved to a new city with parents",
+   "Traveled in a rickshaw with father",
+   "Reached madrasah after 15 minutes",
+   "Entered gate and found classroom seat",
+   "Teacher arrived and greeted warmly"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Imagine you have just moved to a new school in Dhaka and your teacher asks you to write a short paragraph introducing yourself.",
+   "parts": [
+    {
+     "q": "Write your name and age.",
+     "m": 1,
+     "a": "My name is Sadia and I am 11 years old."
+    },
+    {
+     "q": "Mention two of your hobbies.",
+     "m": 2,
+     "a": "My hobbies are reading books and drawing pictures."
+    },
+    {
+     "q": "Describe one sport you are good at playing.",
+     "m": 3,
+     "a": "I am good at playing badminton with my friends after school."
+    },
+    {
+     "q": "Write about something you really dislike eating or drinking.",
+     "m": 4,
+     "a": "I really don't like any kind of soft drinks because they are not good for health."
+    }
+   ]
+  },
+  {
+   "stem": "Think about your own first day at a new madrasah or school.",
+   "parts": [
+    {
+     "q": "How did you travel to school?",
+     "m": 1,
+     "a": "I went to school in a rickshaw."
+    },
+    {
+     "q": "How long did the journey take?",
+     "m": 2,
+     "a": "The journey took about twenty minutes."
+    },
+    {
+     "q": "How did you feel when you entered the classroom?",
+     "m": 3,
+     "a": "I felt a little nervous at first, but everyone was very friendly."
+    },
+    {
+     "q": "What happened when the teacher arrived?",
+     "m": 4,
+     "a": "A teacher came into the classroom, warmly greeted us, and helped me find a comfortable seat."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How did you feel on your very first day at your new school or madrasah?",
+  "What are some hobbies you enjoy doing after your lessons are finished?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 3,
+   "say": "Look at the village home and its surroundings where children live and grow up."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "Meeting new classmates",
+   "text": "You just arrived at a new madrasah and nobody knows you yet. What do you do?",
+   "options": [
+    {
+     "t": "Sit silently in the corner and avoid looking at anyone.",
+     "ok": false,
+     "say": "Staying silent can make you feel lonely and nervous on your first day."
+    },
+    {
+     "t": "Smile, say hello, and tell your seatmate your name.",
+     "ok": true,
+     "say": "A friendly greeting helps you make new friends right away."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 6,
+   "title": "tap everything that has a similar meaning",
+   "text": "Which word pairs have similar meanings based on the lesson?",
+   "options": [
+    {
+     "t": "happy and glad",
+     "ok": true,
+     "say": "Both words describe feeling pleased and cheerful."
+    },
+    {
+     "t": "frightened and afraid",
+     "ok": true,
+     "say": "Both words mean feeling scared of something."
+    },
+    {
+     "t": "excited and bored",
+     "ok": false,
+     "say": "Bored is the opposite of feeling thrilled and excited."
+    },
+    {
+     "t": "warmly and lovingly",
+     "ok": true,
+     "say": "Both words show kind and caring feelings."
+    },
+    {
+     "t": "interesting and dull",
+     "ok": false,
+     "say": "Dull means boring, which is the opposite of interesting."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.63,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.52,
+   "y": 0.51,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 8,
+   "x": 0.69,
+   "y": 0.63,
+   "k": "q",
+   "i": 8
+  }
+ ]
+}

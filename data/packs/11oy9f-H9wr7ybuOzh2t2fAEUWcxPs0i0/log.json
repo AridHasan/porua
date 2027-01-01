@@ -1,0 +1,63 @@
+{
+ "1": {
+  "at": "2027-01-01T23:03:27.521Z",
+  "title": "আকাইদের পরিচয়",
+  "from": 6,
+  "to": 6,
+  "pages": 1,
+  "read": 1,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 6,
+    "steps": 4,
+    "q": 7,
+    "asked": 17,
+    "d3": 0
+   }
+  ],
+  "steps": 4,
+  "q": 7,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 9,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 1303,
+  "by": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+  "clock": {
+   "write": [
+    2,
+    78,
+    170
+   ],
+   "3d": [
+    1,
+    176,
+    0
+   ],
+   "check": [
+    3,
+    2,
+    192
+   ],
+   "quiz": [
+    2,
+    392,
+    289
+   ]
+  },
+  "score": 100,
+  "before": 91,
+  "better": "gemini-4-hydrogen",
+  "pics": 4,
+  "ex": 4,
+  "v": 2
+ }
+}
