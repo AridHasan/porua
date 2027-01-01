@@ -1,0 +1,80 @@
+{
+ "1": {
+  "at": "2027-01-01T20:28:28.390Z",
+  "title": "Greetings and Farewells",
+  "from": 7,
+  "to": 16,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 16,
+    "steps": 12,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 12,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [
+   8
+  ],
+  "facts": 0,
+  "added": 1,
+  "found": [
+   {
+    "p": 7,
+    "t": "Students learn to greet others by saying 'Good morning, good morning'."
+   }
+  ],
+  "left": [
+   {
+    "p": 7,
+    "t": "Students learn to greet others by saying 'Good morning, good morning'."
+   }
+  ],
+  "readIn": 0,
+  "writtenIn": 430,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "write": [
+    2,
+    51,
+    100
+   ],
+   "3d": [
+    1,
+    37,
+    0
+   ],
+   "add": [
+    2,
+    5,
+    1
+   ],
+   "check": [
+    2,
+    9,
+    46
+   ],
+   "quiz": [
+    1,
+    66,
+    24
+   ]
+  },
+  "score": 97,
+  "before": 66,
+  "better": "gemini-3.8-flash",
+  "pics": 8,
+  "ex": 12,
+  "v": 2
+ }
+}

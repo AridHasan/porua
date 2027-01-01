@@ -1,0 +1,832 @@
+{
+ "book": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z",
+ "no": 1,
+ "title": "Greetings and Farewells",
+ "lang": "en",
+ "from": 7,
+ "to": 16,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-01T20:28:28.390Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You see your teacher in the morning. You want to say something nice. What do you say?",
+ "goal": "You can greet people, ask how they are, and say goodbye politely.",
+ "summary": [
+  {
+   "h": "You say hello when the sun comes up.",
+   "t": "The sun is rising in the sky. It is a new day! When you see someone in the morning, you say 'Good morning'.",
+   "ex": "You see your mother at breakfast. Say, 'Good morning, Mother!'",
+   "slip": "Some think you only say it to friends. You can say it to your teacher too!",
+   "key": "Say 'Good morning' in the morning.",
+   "p": 7
+  },
+  {
+   "h": "You can greet a friend in the morning.",
+   "t": "Look at the sun rising. It is a new day. You can say 'Good morning' to your friend. This is how we say hello in the morning.",
+   "ex": "Meet Riya at the school gate. Say 'Good morning, Riya!'",
+   "slip": "Some kids' say 'Good morning' only to the teacher. You can say it to everyone you love.",
+   "key": "Say 'Good morning' in the morning.",
+   "p": 7,
+   "pic": {
+    "f": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z/p/1-1-ae577f87.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 388,
+    "cap": "Teacher and students greeting each other"
+   }
+  },
+  {
+   "h": "Say good morning to your friend",
+   "t": "Look at your friend in class. Speak clearly and say good morning. This is how we start a nice chat.",
+   "ex": "Say good morning to Mina when you meet her at school.",
+   "key": "Say good morning to everyone you meet.",
+   "show": {
+    "k": "compare",
+    "title": "Teacher and Friend | Peer Greeting",
+    "a": [
+     "Who we talk to",
+     "What we say"
+    ],
+    "b": [
+     "Teacher",
+     "Good morning, teacher"
+    ],
+    "c": [
+     "Friend",
+     "Good morning, friend"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z/p/1-2-0adabd20.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 412,
+    "cap": "Teacher and students saying good morning"
+   }
+  },
+  {
+   "h": "You can say hello to anyone.",
+   "t": "Greet your teacher in the morning. Greet your friend Tuly too. Saying this is very kind.",
+   "ex": "Say 'Good morning, Kaiser' to your classmate.",
+   "slip": "Some think greetings are only for friends. Teachers like them too.",
+   "key": "Use names to be extra polite.",
+   "show": {
+    "k": "tree",
+    "title": "Who to greet",
+    "a": [
+     "Teacher",
+     "Friends"
+    ],
+    "b": [
+     "Good morning, teacher",
+     "Good morning, Tuly"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z/p/1-3-351bf6ac.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 466,
+    "cap": "Teacher greeting students in the classroom"
+   }
+  },
+  {
+   "h": "You can ask how someone is feeling.",
+   "t": "You see your good friend. You want to know their day. Ask them, 'How are you?'",
+   "ex": "Ask your brother, 'How are you?'",
+   "key": "Ask 'How are you?' to be kind.",
+   "show": {
+    "k": "parts",
+    "title": "How to ask",
+    "a": [
+     "How",
+     "are you?"
+    ],
+    "b": [
+     "Asking word",
+     "About your friend"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z/p/1-4-3bbe0e0a.jpg",
+    "p": 10,
+    "w": 621,
+    "h": 480,
+    "cap": "Two students greeting each other"
+   }
+  },
+  {
+   "h": "You can answer the question about yourself.",
+   "t": "If someone asks you, 'How are you?', you can answer. You can say, 'I am fine. Thank you.' or 'I am fine. Thanks.'",
+   "ex": "If your friend asks, 'How are you?', say, 'I am fine. Thanks.'",
+   "slip": "Some think you can just say 'Fine'. It is better to say 'I am fine. Thanks.' to be polite.",
+   "key": "Say 'I am fine. Thanks.'",
+   "show": {
+    "k": "parts",
+    "title": "The answer",
+    "a": [
+     "I am fine",
+     "Thank you"
+    ],
+    "b": [
+     "The feeling",
+     "The thanks"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z/p/1-5-46ffa042.jpg",
+    "p": 10,
+    "w": 677,
+    "h": 620,
+    "cap": "Student answering how they are feeling"
+   }
+  },
+  {
+   "h": "You can ask the question back to them.",
+   "t": "Your friend asks about you. You tell them you are fine. Now ask them, 'And you?'",
+   "ex": "Say, 'I am fine. Thanks. And you?' to Rita.",
+   "key": "Ask 'And you?' to be kind.",
+   "show": {
+    "k": "flow",
+    "title": "A kind conversation",
+    "a": [
+     "You answer",
+     "You ask back",
+     "Friend answers"
+    ],
+    "b": [
+     "I am fine",
+     "And you?",
+     "Fine, thanks"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z/p/1-6-beb9586a.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 520,
+    "cap": "Girl and boy greeting each other"
+   }
+  },
+  {
+   "h": "You can say goodbye when it is time to go.",
+   "t": "A conversation ends when it is time to leave. You can say 'Goodbye' or 'Bye' to end it politely.",
+   "ex": "Say, 'Goodbye, teacher' when you leave the school.",
+   "key": "Say 'Goodbye' to leave.",
+   "p": 13
+  },
+  {
+   "h": "You can say goodbye to friends or teachers.",
+   "t": "School is over for today. Say 'Bye' to your friends. Say 'Goodbye' to your teacher.",
+   "ex": "Say 'Bye, Ranu' to your friend at the gate.",
+   "slip": "Some think 'Bye' is rude. It is fine with friends.",
+   "key": "Use 'Goodbye' or 'Bye'.",
+   "show": {
+    "k": "compare",
+    "title": "Friends | Teacher",
+    "a": [
+     "Word to use",
+     "When to use"
+    ],
+    "b": [
+     "Bye",
+     "Leaving friends"
+    ],
+    "c": [
+     "Goodbye",
+     "Leaving class"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "You can sing a poem about birds.",
+   "t": "Two little blackbirds sit up high. Their names are Peter and Paul. Soon they both fly away.",
+   "ex": "Sing the rhyme and move your fingers like flying birds.",
+   "key": "Sing the poem to have fun.",
+   "show": {
+    "k": "flow",
+    "title": "The two blackbirds",
+    "a": [
+     "Sit together",
+     "Peter flies",
+     "Paul flies"
+    ],
+    "b": [
+     "On the wall",
+     "Away he goes",
+     "Away he goes"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "You can use all your new words to talk.",
+   "t": "You can put everything together. You can say 'Good morning', ask 'How are you?', and then say 'Goodbye' when you leave. This is how you talk to people politely.",
+   "ex": "pretend you are Sakib and Sakib is talking to your doll or a toy.",
+   "key": "Use all your words to politely talk.",
+   "p": 15
+  },
+  {
+   "h": "You are ready for letters and numbers.",
+   "t": "You can greet people nicely. You need more words now. Next, learn letters and numbers.",
+   "ex": "Soon you will write ABC in your notebook.",
+   "key": "Letters and numbers come next.",
+   "show": {
+    "k": "tree",
+    "title": "The next unit",
+    "a": [
+     "Letters",
+     "Numbers"
+    ],
+    "b": [
+     "The Alphabet",
+     "One, two, three"
+    ]
+   },
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Good morning",
+   "m": "What you say when the sun comes up."
+  },
+  {
+   "w": "How are you?",
+   "m": "A question to ask how someone is feeling."
+  },
+  {
+   "w": "Fine",
+   "m": "A word to say you are feeling well."
+  },
+  {
+   "w": "Thanks",
+   "m": "A polite way to say thank you."
+  },
+  {
+   "w": "Goodbye",
+   "m": "A polite way to leave a person."
+  },
+  {
+   "w": "Bye",
+   "m": "A short way to say goodbye to a friend."
+  },
+  {
+   "w": "Blackbirds",
+   "m": "Birds that are black in color."
+  },
+  {
+   "w": "Alphabet",
+   "m": "The letters we use to write."
+  },
+  {
+   "w": "Numbers",
+   "m": "The things we count with 1, 2, 3."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do you say in the morning?",
+   "a": "Good morning!"
+  },
+  {
+   "q": "How do you ask a friend how they are?",
+   "a": "How are you?"
+  },
+  {
+   "q": "How do you answer 'How are you?'",
+   "a": "I am fine. Thanks."
+  },
+  {
+   "q": "What do you say when you leave?",
+   "a": "Goodbye!"
+  },
+  {
+   "q": "How do you ask the question back?",
+   "a": "And you?"
+  },
+  {
+   "q": "What are the names of the two blackbirds in the poem?",
+   "a": "Peter and Paul."
+  },
+  {
+   "q": "What do you say to a teacher in the morning?",
+   "a": "Good morning, teacher!"
+  },
+  {
+   "q": "What do you say to a friend like Ranu?",
+   "a": "Bye, Ranu!"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The sun is rising. You see your teacher. What do you say?",
+   "o": [
+    "Good morning, teacher!",
+    "Good afternoon, teacher!",
+    "Goodbye, teacher!",
+    "How are you, teacher?"
+   ],
+   "a": 0,
+   "why": "The sun rising means it is morning, so 'Good morning' is the correct greeting. 'How are you' is for asking about feelings, not the first greeting.",
+   "p": 7,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "You meet Mina at school. What is the best way to start a chat?",
+   "o": [
+    "Say goodbye to Mina.",
+    "Say good morning to Mina.",
+    "Ask and you?",
+    "Say I am fine."
+   ],
+   "a": 1,
+   "why": "Saying 'Good morning' is how we start a nice chat. 'Goodbye' is for leaving.",
+   "p": 8,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "You want to be extra polite to your classmate Kaiser. What should you do?",
+   "o": [
+    "Say 'Good morning'.",
+    "Say 'Good morning, Kaiser'.",
+    "Say 'Bye, Kaiser'.",
+    "Say 'How are you'."
+   ],
+   "a": 1,
+   "why": "Using names makes the greeting extra polite. Just saying 'Good morning' is polite, but not 'extra' polite.",
+   "p": 9,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "You see your good friend. You want to know how their day is going. What do you ask?",
+   "o": [
+    "Good morning!",
+    "I am fine, thanks.",
+    "How are you?",
+    "And you?"
+   ],
+   "a": 2,
+   "why": "'How are you?' is used to ask how someone is feeling. 'And you?' is used to ask back.",
+   "p": 10,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "Your friend asks, 'How are you?'. You are feeling good. What is the most polite answer?",
+   "o": [
+    "Fine.",
+    "I am fine.",
+    "I am fine. Thanks.",
+    "And you?"
+   ],
+   "a": 2,
+   "why": "It is better and more polite to say 'I am fine. Thanks.' than just 'Fine'.",
+   "p": 10,
+   "lv": 3,
+   "s": 5
+  },
+  {
+   "q": "You said 'I am fine. Thanks.' to Rita. What can you ask next to be kind?",
+   "o": [
+    "Good morning, Rita!",
+    "And you?",
+    "Goodbye, Rita!",
+    "How are you?"
+   ],
+   "a": 1,
+   "why": "After answering how you are, you ask 'And you?' to be kind to the other person.",
+   "p": 11,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "It is time to leave the school. You see your teacher. What do you say?",
+   "o": [
+    "Good morning, teacher!",
+    "How are you, teacher?",
+    "Goodbye, teacher!",
+    "And you, teacher?"
+   ],
+   "a": 2,
+   "why": "When it is time to go or leave, you say 'Goodbye'. 'Good morning' is for when you arrive.",
+   "p": 13,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "You are leaving your friend Ranu at the gate. What is a friendly way to say goodbye?",
+   "o": [
+    "Good morning, Ranu!",
+    "Bye, Ranu!",
+    "I am fine, thanks.",
+    "And you, Ranu?"
+   ],
+   "a": 1,
+   "why": "Saying 'Bye' is fine and friendly with friends. 'Goodbye' is also correct, but 'Bye' is specifically mentioned for friends.",
+   "p": 13,
+   "lv": 3,
+   "s": 8
+  },
+  {
+   "q": "In the poem, Peter and Paul are what kind of animals?",
+   "o": [
+    "Cats",
+    "Dogs",
+    "Birds",
+    "Fish"
+   ],
+   "a": 2,
+   "why": "The poem is about 'two little blackbirds'.",
+   "p": 14,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "What happens to Peter and Paul in the poem?",
+   "o": [
+    "They sit up high.",
+    "They fly away.",
+    "They sing a song.",
+    "They sleep."
+   ],
+   "a": 1,
+   "why": "The poem says 'Soon they both fly away'.",
+   "p": 14,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "You want to talk to people politely. What is the correct order of things to say?",
+   "o": [
+    "Goodbye -> How are you? -> Good morning",
+    "Good morning -> How are you? -> Goodbye",
+    "How are you? -> Goodbye -> Good morning",
+    "And you? -> Good morning -> Goodbye"
+   ],
+   "a": 1,
+   "why": "You start with a greeting, ask how they are, and end with a farewell. 'Goodbye' must come last.",
+   "p": 15,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "If you only say 'Fine' when asked 'How are you?', what is the mistake?",
+   "o": [
+    "It is too long.",
+    "It is not polite enough.",
+    "It is not a greeting.",
+    "It is an answer to 'And you?'"
+   ],
+   "a": 1,
+   "why": "The lesson says it is better to say 'I am fine. Thanks.' to be polite.",
+   "p": 10,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "You meet a new friend in the morning. You say 'Good morning'. What should you expect them to say back?",
+   "o": [
+    "Goodbye!",
+    "I am fine, thanks.",
+    "Good morning!",
+    "And you?"
+   ],
+   "a": 2,
+   "why": "When someone says 'Good morning', the natural response is to say 'Good morning' back.",
+   "p": 8,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "You meet your teacher in the morning. You say 'Good morning, teacher'. What is the cause of you saying this?",
+   "o": [
+    "Because it is morning.",
+    "Because you are leaving school.",
+    "Because you are friend with the teacher.",
+    "Because you are feeling fine."
+   ],
+   "a": 0,
+   "why": "You say 'Good morning' because the sun is rising and it is a new day.",
+   "p": 7,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "You want to ask your brother how he is feeling. What do you say?",
+   "o": [
+    "Good morning, brother!",
+    "How are you?",
+    "And you?",
+    "Goodbye, brother!"
+   ],
+   "a": 1,
+   "why": "'How are you?' is used to ask about someone's feelings.",
+   "p": 10,
+   "lv": 3,
+   "s": 4
+  }
+ ],
+ "fill": [
+  {
+   "t": "In the morning, say '___'",
+   "o": [
+    "Good morning",
+    "Hello",
+    "Goodbye"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "To ask how someone is, say 'How ___ you?'",
+   "o": [
+    "are",
+    "is",
+    "am"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "If you are well, say 'I am ___'",
+   "o": [
+    "fine",
+    "bad",
+    "sad"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "When you leave, say '___'",
+   "o": [
+    "Goodbye",
+    "Hello",
+    "Good morning"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "When you sing the poem, the birds are ___ blackbirds.",
+   "o": [
+    "little",
+    "big",
+    "red"
+   ],
+   "a": 0,
+   "s": 9
+  }
+ ],
+ "match": [
+  [
+   "Good morning",
+   "Starting a chat"
+  ],
+  [
+   "How are you?",
+   "Asking about feelings"
+  ],
+  [
+   "I am fine. Thanks.",
+   "Answering about yourself"
+  ],
+  [
+   "And you?",
+   "Asking back"
+  ],
+  [
+   "Goodbye",
+   "Ending a conversation"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Greetings",
+   "Farewells"
+  ],
+  "items": [
+   [
+    "Good morning",
+    0
+   ],
+   [
+    "How are you?",
+    0
+   ],
+   [
+    "Goodbye",
+    1
+   ],
+   [
+    "Bye",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "A Polite Conversation",
+  "items": [
+   "Good morning",
+   "How are you?",
+   "I am fine. Thanks.",
+   "And you?",
+   "Goodbye"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Fill in the blanks to complete the conversation.",
+   "parts": [
+    {
+     "q": "Student: Good morning, teacher. Teacher: Good morning. How ___ you?",
+     "m": 1,
+     "a": "are"
+    },
+    {
+     "q": "Student: I am fine. ___. Teacher: I am fine too. Goodbye!",
+     "m": 1,
+     "a": "Thanks"
+    },
+    {
+     "q": "Student: ___ goodbye, teacher!",
+     "m": 1,
+     "a": "Goodbye"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you say hello to your mother in the morning?",
+  "How do you say goodbye to your teacher at school?"
+ ],
+ "lab": "trace",
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 4,
+   "title": "Meeting a friend",
+   "text": "You see Raju at school in the morning. What do you say first?",
+   "options": [
+    {
+     "t": "Good morning, Raju! How are you?",
+     "ok": true,
+     "say": "Raju smiles and says he is fine!"
+    },
+    {
+     "t": "Goodbye, Raju!",
+     "ok": false,
+     "say": "Do not say goodbye when you just met!"
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 8,
+   "title": "tap everything that is a way to say goodbye",
+   "text": "Tap all the polite ways to say goodbye.",
+   "options": [
+    {
+     "t": "Goodbye, teacher!",
+     "ok": true,
+     "say": "This is a polite way to leave your class."
+    },
+    {
+     "t": "Good morning!",
+     "ok": false,
+     "say": "You say this when you arrive in the morning."
+    },
+    {
+     "t": "Bye, Robi!",
+     "ok": true,
+     "say": "This is friendly to say to a friend."
+    },
+    {
+     "t": "How are you?",
+     "ok": false,
+     "say": "You say this to ask how someone feels."
+    },
+    {
+     "t": "Bye, Tuly!",
+     "ok": true,
+     "say": "This is a kind goodbye to your friend."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.674,
+   "y": 0.281,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.781,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.392,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.802,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 9,
+   "x": 0.666,
+   "y": 0.238,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 10,
+   "x": 0.698,
+   "y": 0.241,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.478,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 10,
+   "x": 0.666,
+   "y": 0.781,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.581,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.666,
+   "y": 0.238,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.468,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 14,
+   "x": 0.238,
+   "y": 0.381,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 14,
+   "x": 0.781,
+   "y": 0.401,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 15,
+   "x": 0.5,
+   "y": 0.331,
+   "k": "q",
+   "i": 10
+  }
+ ]
+}

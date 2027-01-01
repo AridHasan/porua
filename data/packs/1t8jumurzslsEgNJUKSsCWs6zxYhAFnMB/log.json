@@ -1,0 +1,108 @@
+{
+ "1": {
+  "at": "2027-01-01T20:25:15.609Z",
+  "title": "Greetings and Farewells",
+  "from": 7,
+  "to": 16,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 16,
+    "steps": 22,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 22,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   8,
+   16
+  ],
+  "facts": 23,
+  "added": 9,
+  "found": [
+   {
+    "p": 7,
+    "t": "Students respond in chorus and in small groups."
+   },
+   {
+    "p": 7,
+    "t": "The greeting shows respect and happiness when meeting at school."
+   },
+   {
+    "p": 8,
+    "t": "Students practice greeting their teacher and classmates in pairs."
+   },
+   {
+    "p": 9,
+    "t": "Students learn to use names when greeting, such as Good morning students, Good morning teacher, Good morning Tuly, and Good morning Kaiser."
+   },
+   {
+    "p": 10,
+    "t": "when meeting friends or teachers."
+   },
+   {
+    "p": 11,
+    "t": "Children practice asking and answering health questions in pairs, saying Hello, Sakib, How are you?"
+   },
+   {
+    "p": 12,
+    "t": "Teacher and students complete missing words in dialogues about greetings and health."
+   },
+   {
+    "p": 13,
+    "t": "Friends say Bye, Ranu or Goodbye, Rata."
+   },
+   {
+    "p": 15,
+    "t": "Students recite lines of the poem Two Little Blackbirds in groups as a chain drill."
+   }
+  ],
+  "left": [
+   {
+    "p": 11,
+    "t": "Children practice asking and answering health questions in pairs, saying Hello, Sakib, How are you?"
+   }
+  ],
+  "readIn": 65,
+  "writtenIn": 163,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    15,
+    51
+   ],
+   "3d": [
+    1,
+    83,
+    0
+   ],
+   "add": [
+    3,
+    14,
+    4
+   ],
+   "check": [
+    4,
+    1,
+    0
+   ]
+  },
+  "score": 78,
+  "before": 78,
+  "better": "gemini-3.6-flash",
+  "pics": 14,
+  "ex": 22,
+  "v": 2
+ }
+}

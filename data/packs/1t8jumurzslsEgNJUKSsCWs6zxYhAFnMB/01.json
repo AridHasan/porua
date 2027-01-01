@@ -1,0 +1,1002 @@
+{
+ "book": "1t8jumurzslsEgNJUKSsCWs6zxYhAFnMB",
+ "no": 1,
+ "title": "Greetings and Farewells",
+ "lang": "en",
+ "from": 7,
+ "to": 16,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-01T20:25:15.608Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "When you meet your teacher in the morning at school, what friendly words do you say?",
+ "goal": "You can greet teachers and friends, ask how they are, and say goodbye politely in English.",
+ "summary": [
+  {
+   "h": "Saying good morning to start the day",
+   "t": "When you arrive at school in the morning, look at your teacher and friends. Smile and say Good morning to show you are happy to see them. Everyone answers Good morning back.",
+   "ex": "Say Good morning to your mother when you wake up at home in Dhaka.",
+   "slip": "Many think we say good morning in the afternoon. In fact we say good morning only before noon.",
+   "key": "Say Good morning when you meet someone early in the day.",
+   "show": {
+    "k": "flow",
+    "title": "Morning greeting at school",
+    "a": [
+     "Arrive at school",
+     "Look at teacher",
+     "Smile",
+     "Say Good morning"
+    ],
+    "b": [
+     "Walk into the classroom",
+     "Face your teacher",
+     "Be friendly",
+     "Greet everyone politely"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Speaking together in class",
+   "t": "When the teacher asks, all children say the words at the same time. Then small rows take turns to speak out loud. This helps everyone practice the new greeting words. We call this choral and group response.",
+   "ex": "In your classroom in Dhaka, all children say Good morning together.",
+   "slip": "Some think only one child should speak. In fact, speaking together helps everyone learn faster.",
+   "key": "Speak together to learn well.",
+   "p": 7
+  },
+  {
+   "h": "Showing respect with a smile",
+   "t": "When you walk into the classroom, you feel happy to see your friends. You smile and greet them to show you care. This kind greeting means respect and happiness at school.",
+   "ex": "You see your friend at the school gate in Sylhet and smile.",
+   "slip": "Some think greetings are just rules. In fact, they show love and respect.",
+   "key": "A happy greeting shows respect.",
+   "p": 7
+  },
+  {
+   "h": "Greeting your teacher and friends",
+   "t": "Look at your teacher. Smile and wave your hand. Say Good morning to be friendly.",
+   "ex": "When you enter your classroom in Dhaka, smile at your teacher. Wave to your friend sitting near the window.",
+   "slip": "Some think you must be quiet to be polite. It is polite to speak and smile.",
+   "key": "Smile, wave, and say Good morning.",
+   "show": {
+    "k": "flow",
+    "title": "How to say hello",
+    "a": [
+     "See a friend",
+     "Smile big",
+     "Wave hand",
+     "Say Good morning"
+    ],
+    "b": [
+     "Look at them",
+     "Make your face happy",
+     "Move your hand up",
+     "Speak clearly and kindly"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Using names when you say hello",
+   "t": "Saying a name shows you care. Add the name after your greeting. It makes people feel happy.",
+   "ex": "If your friend is named Mina, say Good morning Mina. She will smile back at you.",
+   "slip": "Some think you only use names to call someone. Use names to be kind.",
+   "key": "Say the name to be kind.",
+   "show": {
+    "k": "parts",
+    "title": "Greeting with a name",
+    "a": [
+     "Good morning",
+     "Rahim"
+    ],
+    "b": [
+     "The friendly greeting",
+     "The person's name"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Talking with your partner",
+   "t": "Turn to the friend sitting right next to you on the bench. One speaks first and the other answers back. Working in pairs helps you practice greetings easily.",
+   "ex": "You and Mina practice saying hello to each other on your school bench.",
+   "slip": "Some wait for the teacher to speak to them alone. In fact, practicing with a friend is best.",
+   "key": "Practice with your partner every day.",
+   "p": 8
+  },
+  {
+   "h": "Using names when greeting others",
+   "t": "It is very polite to say a person's name when you talk to them. Look at Tuly or Kaiser and say Good morning, Tuly or Good morning, Kaiser.",
+   "ex": "Say Good morning, Mina to your friend when you enter the classroom.",
+   "slip": "Some think you can just shout hello without looking. Always look at your friend and use their name.",
+   "key": "Use a friend's name to make your greeting friendly and personal.",
+   "p": 9
+  },
+  {
+   "h": "Saying names when you meet",
+   "t": "When you talk to someone, you look at their face and say their special name. You say Good morning teacher or Good morning Tuly. Using names makes our greeting friendly.",
+   "ex": "You say Good morning Kaiser when you see your friend by the mango tree.",
+   "slip": "Some forget to say the name. In fact, using a name is very polite.",
+   "key": "Always say the name when greeting.",
+   "show": {
+    "k": "parts",
+    "title": "Good morning Tuly",
+    "a": [
+     "Good morning",
+     "Tuly"
+    ],
+    "b": [
+     "Greeting words",
+     "Person name"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Saying hello to friends",
+   "t": "When you see your school friend Raju or Sheela, raise your hand and say Hello. Your friend will wave back and say Hello to you too.",
+   "ex": "Say Hello, Kamal when you meet your neighbor outside.",
+   "slip": "Some think hello is only for adults. You can say hello to any friend your age.",
+   "key": "Say Hello and wave when you meet a friend.",
+   "show": {
+    "k": "compare",
+    "title": "Hello greeting | Waving hand",
+    "a": [
+     "Action",
+     "Words",
+     "Response"
+    ],
+    "b": [
+     "Meeting a friend",
+     "Hello, Raju",
+     "Hello, Sheela"
+    ],
+    "c": [
+     "Waving hand",
+     "Hello, Sheela",
+     "Hello, Raju"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Asking how someone is",
+   "t": "After saying hello, you want to know how your friend feels. Ask How are you, Alam? Your friend smiles and answers I am fine. Thanks. And you?",
+   "ex": "Ask your classmate How are you, Rina? when sitting at your desk.",
+   "slip": "Some forget to say thanks when answering. Always say thank you when someone asks about you.",
+   "key": "Ask How are you? and answer I am fine. Thanks.",
+   "show": {
+    "k": "flow",
+    "title": "Health conversation",
+    "a": [
+     "Ask",
+     "Answer",
+     "Return question"
+    ],
+    "b": [
+     "How are you?",
+     "I am fine. Thanks.",
+     "And you?"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Greeting friends and teachers everywhere",
+   "t": "You meet people in the classroom, in the yard, and at the gate. Whenever you see a friend or teacher, you greet them politely. This is how we talk when meeting people.",
+   "ex": "You meet your head teacher near the office and say hello.",
+   "slip": "Some only greet inside the classroom. In fact, greet teachers anywhere at school.",
+   "key": "Greet friends and teachers wherever you meet.",
+   "p": 10
+  },
+  {
+   "h": "Asking how a friend feels",
+   "t": "After you say hello, you want to know how your friend is doing today. You look at them and ask How are you, Sakib? They smile and answer back.",
+   "ex": "You ask your friend Rina how she is feeling this morning.",
+   "slip": "Some just say hello and walk away. In fact, asking about health shows you care.",
+   "key": "Ask how your friend is today.",
+   "p": 11
+  },
+  {
+   "h": "You ask your friend how they are",
+   "t": "Look at your friend with a smile. You want to know if they feel happy today. You ask, How are you, Sakib? This is asking a health question.",
+   "ex": "In your school yard in Dhaka, see Mina and say, Hello, Mina, how are you?",
+   "slip": "Some think you only say hello and walk away. But we ask how they are to show we care.",
+   "key": "Say hello and ask how are you.",
+   "show": {
+    "k": "compare",
+    "title": "Friend | Greeting",
+    "a": [
+     "Who to talk to",
+     "What to say",
+     "How to feel"
+    ],
+    "b": [
+     "Your friend Sakib",
+     "How are you?",
+     "Happy and kind"
+    ],
+    "c": [
+     "Your teacher",
+     "Hello, teacher!",
+     "Ready to learn"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "You answer when someone asks how you are",
+   "t": "Listen to your friend's kind words. You feel good inside. You open your mouth and say, I am fine, thank you. This is answering a health question.",
+   "ex": "When Babul asks you in class, smile and say, I am fine, thank you.",
+   "slip": "Some children stay quiet when spoken to. But a polite child always answers back.",
+   "key": "Answer I am fine, thank you.",
+   "show": {
+    "k": "flow",
+    "title": "Answering your friend",
+    "a": [
+     "Hear the question",
+     "Feel the care",
+     "Open your mouth",
+     "Say the answer"
+    ],
+    "b": [
+     "How are you, Sakib?",
+     "Friend wants to know",
+     "Get ready to speak",
+     "I am fine, thank you."
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Completing missing words in dialogues",
+   "t": "Sometimes words in sentences are missing. Look at the blank line and think what word belongs there. For example, fill in are in How _ you?",
+   "ex": "Fill in the blank in Thank _you with the word _anks to make Thanks.",
+   "slip": "Some guess random words. Check the surrounding words to find the exact missing word.",
+   "key": "Read carefully and write the missing word correctly.",
+   "show": {
+    "k": "parts",
+    "title": "How __ you?",
+    "a": [
+     "How",
+     "__",
+     "you"
+    ],
+    "b": [
+     "Question word",
+     "Missing word are",
+     "Pronoun"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Filling in missing words",
+   "t": "Sometimes a sentence has a blank space where a word should be. You read the dialogue and think of the missing greeting word. Then you write it in the empty space.",
+   "ex": "You write the word morning in the blank space to make Good morning.",
+   "slip": "Some guess random words. In fact, think about what people say when they meet.",
+   "key": "Find the missing word to complete the talk.",
+   "show": {
+    "k": "parts",
+    "title": "Hello, ...",
+    "a": [
+     "Hello",
+     ","
+    ],
+    "b": [
+     "Greeting word",
+     "Missing name"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Saying goodbye when leaving",
+   "t": "When school finishes, it is time to go home. The teacher says Goodbye, students. It is time to go. You wave your hand and say Goodbye, teacher.",
+   "ex": "Say Goodbye, mother when leaving home for school.",
+   "slip": "Some leave without saying anything. Always say goodbye politely before parting.",
+   "key": "Say Goodbye when you leave your teacher or friends.",
+   "show": {
+    "k": "compare",
+    "title": "Teacher goodbye | Student goodbye",
+    "a": [
+     "Who speaks",
+     "What they say",
+     "When it happens"
+    ],
+    "b": [
+     "Teacher",
+     "Goodbye, students",
+     "End of school day"
+    ],
+    "c": [
+     "Student",
+     "Goodbye, teacher",
+     "Leaving the classroom"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Saying goodbye when leaving (more)",
+   "t": "When school is over and it is time to go home, you wave your hand. You say Bye, Ranu or Goodbye, Rata to your friends. This is how we part happily.",
+   "ex": "You wave to your friend at the school gate in Comilla.",
+   "slip": "Some just walk away without speaking. In fact, always say goodbye politely.",
+   "key": "Say goodbye when you leave.",
+   "p": 13
+  },
+  {
+   "h": "Reciting poems about birds",
+   "t": "Listen to the rhyme about Two Little Blackbirds sitting on a wall named Peter and Paul. When they fly away, we say Goodbye, Peter and Goodbye, Paul.",
+   "ex": "Recite a rhyme about two little sparrows sitting on a branch.",
+   "slip": "Some think the birds are real pets. They are characters in a rhyming finger play.",
+   "key": "Recite poems with actions and gestures in groups.",
+   "show": {
+    "k": "tree",
+    "title": "Two Little Blackbirds Poem",
+    "a": [
+     "Bird names",
+     "Action",
+     "Farewell"
+    ],
+    "b": [
+     "Peter and Paul",
+     "Sitting on a wall, then fly away",
+     "Goodbye, Peter and Paul"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Role-playing a complete conversation",
+   "t": "Put all your learning together with a partner. Act out a full dialogue starting with Good morning, asking how you are, thanking each other, and saying Goodbye at the end.",
+   "ex": "Role-play meeting your friend at the school gate in the morning.",
+   "slip": "Some stop after the greeting. Remember to continue until the goodbye farewell.",
+   "key": "Role-play from morning greeting to final goodbye with a friend.",
+   "show": {
+    "k": "flow",
+    "title": "Full conversation steps",
+    "a": [
+     "Greeting",
+     "Health",
+     "Farewell"
+    ],
+    "b": [
+     "Good morning, Sara",
+     "How are you? Fine, thanks",
+     "Goodbye, Sara"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Reciting bird poems in a chain drill",
+   "t": "Children stand in a long row like a chain. One group sings a line about the little blackbirds, and the next group sings the next line. Reciting poems together makes learning fun.",
+   "ex": "Your class recites the poem about two little blackbirds sitting on a hill.",
+   "slip": "Some think poems are only to read alone. In fact, chanting in groups is fun.",
+   "key": "Recite poem lines in a fun chain.",
+   "p": 15
+  },
+  {
+   "h": "Learning the alphabet and numbers",
+   "t": "Letters and numbers are like tools. They help us read and count things. Look at the blue lotus flower.",
+   "ex": "Count the petals on a flower in your garden. Write the letter A in your notebook.",
+   "slip": "Some think letters are just drawings. They are sounds we use to read.",
+   "key": "Letters make words and numbers count.",
+   "show": {
+    "k": "tree",
+    "title": "Our school tools",
+    "a": [
+     "Letters",
+     "Numbers"
+    ],
+    "b": [
+     "A B C",
+     "1 2 3"
+    ]
+   },
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Good morning",
+   "m": "A friendly greeting used in the morning"
+  },
+  {
+   "w": "Hello",
+   "m": "A friendly greeting when meeting someone"
+  },
+  {
+   "w": "How are you",
+   "m": "A question asking about someone's health"
+  },
+  {
+   "w": "Fine",
+   "m": "Feeling well and healthy"
+  },
+  {
+   "w": "Thanks",
+   "m": "A polite word to show gratitude"
+  },
+  {
+   "w": "Goodbye",
+   "m": "A polite farewell when leaving"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do you say when you meet your teacher in the morning?",
+   "a": "Good morning"
+  },
+  {
+   "q": "How do you answer when someone asks How are you?",
+   "a": "I am fine. Thanks."
+  },
+  {
+   "q": "What word do you say when leaving school?",
+   "a": "Goodbye"
+  },
+  {
+   "q": "What is the name of the first blackbird in the poem?",
+   "a": "Peter"
+  },
+  {
+   "q": "What is the name of the second blackbird in the poem?",
+   "a": "Paul"
+  },
+  {
+   "q": "Where are the two blackbirds sitting in the poem?",
+   "a": "On a wall"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What do you say when you meet your teacher in the morning?",
+   "o": [
+    "Good morning",
+    "Good night",
+    "Goodbye",
+    "Hello teacher"
+   ],
+   "a": 0,
+   "why": "We say Good morning when meeting someone early in the day. Good night is said before sleeping.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Why should you use a person's name when greeting them?",
+   "o": [
+    "It makes the greeting polite and personal",
+    "It makes them run away",
+    "It is a rule in mathematics",
+    "It is time to go home"
+   ],
+   "a": 0,
+   "why": "Using names shows friendliness and personal respect. The other options are incorrect.",
+   "p": 9,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which greeting is best when meeting a friend casually?",
+   "o": [
+    "Hello",
+    "Good night",
+    "Goodbye",
+    "Sleep well"
+   ],
+   "a": 0,
+   "why": "Hello is a friendly greeting when meeting friends during the day.",
+   "p": 10,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "How should you respond when a friend asks How are you?",
+   "o": [
+    "I am fine. Thanks. And you?",
+    "Good morning, teacher",
+    "Two little blackbirds",
+    "Goodbye, Paul"
+   ],
+   "a": 0,
+   "why": "We answer that we are fine and thank them, then return the question.",
+   "p": 10,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "What word is missing in the sentence: How ___ you?",
+   "o": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "a": 0,
+   "why": "The correct verb for you is are. Is goes with he or she, am goes with I.",
+   "p": 12,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "What do you say when leaving the classroom at the end of the day?",
+   "o": [
+    "Goodbye, teacher",
+    "Good morning, teacher",
+    "Hello, teacher",
+    "How are you?"
+   ],
+   "a": 0,
+   "why": "Goodbye is said when leaving someone. Good morning is said when arriving.",
+   "p": 13,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "What are the names of the two blackbirds in the poem?",
+   "o": [
+    "Peter and Paul",
+    "Raju and Sheela",
+    "Sakib and Sara",
+    "Tuly and Monika"
+   ],
+   "a": 0,
+   "why": "The poem states One called Peter, One called Paul.",
+   "p": 14,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "Where are the two blackbirds sitting in the poem?",
+   "o": [
+    "On a wall",
+    "In a tree",
+    "On a desk",
+    "On a boat"
+   ],
+   "a": 0,
+   "why": "The poem says Two little blackbirds sitting on a wall.",
+   "p": 14,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "What happens to Peter and Paul in the second part of the poem?",
+   "o": [
+    "They fly away",
+    "They go to sleep",
+    "They eat rice",
+    "They sing a song"
+   ],
+   "a": 0,
+   "why": "The poem says Fly away, Peter. Fly away, Paul.",
+   "p": 14,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "What is the correct order of a complete conversation?",
+   "o": [
+    "Greeting, health check, goodbye",
+    "Goodbye, greeting, health check",
+    "Health check, goodbye, greeting",
+    "Goodbye, goodbye, goodbye"
+   ],
+   "a": 0,
+   "why": "We first greet someone, then ask how they are, and say goodbye when leaving.",
+   "p": 15,
+   "lv": 3,
+   "s": 19
+  },
+  {
+   "q": "If your friend says Good morning, what should you reply?",
+   "o": [
+    "Good morning",
+    "Goodbye",
+    "I am a bird",
+    "Two little blackbirds"
+   ],
+   "a": 0,
+   "why": "We answer a greeting with the same greeting.",
+   "p": 7,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Which word completes the phrase: Thank ___?",
+   "o": [
+    "you",
+    "are",
+    "hello",
+    "morning"
+   ],
+   "a": 0,
+   "why": "The polite response is Thank you.",
+   "p": 10,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "Who says Goodbye, students. It is time to go.",
+   "o": [
+    "The teacher",
+    "Peter the bird",
+    "Raju",
+    "Sara"
+   ],
+   "a": 0,
+   "why": "Teachers dismiss the class at the end of the day.",
+   "p": 13,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "Why do we wave our hand when saying hello or goodbye?",
+   "o": [
+    "To be friendly and polite",
+    "To run fast",
+    "To write in our notebook",
+    "To close the door"
+   ],
+   "a": 0,
+   "why": "Waving is a friendly gesture accompanying greetings and farewells.",
+   "p": 10,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What should you say after someone says Goodbye, Peter?",
+   "o": [
+    "Goodbye, Paul",
+    "Good morning",
+    "How are you?",
+    "Hello, Raju"
+   ],
+   "a": 0,
+   "why": "In the poem, the farewells are Goodbye, Peter and Goodbye, Paul.",
+   "p": 14,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "If someone asks How are you? and you feel well, what do you say?",
+   "o": [
+    "I am fine. Thanks.",
+    "Good morning",
+    "Goodbye, teacher",
+    "Two little blackbirds"
+   ],
+   "a": 0,
+   "why": "We say I am fine when we feel healthy and well.",
+   "p": 10,
+   "lv": 1,
+   "s": 9
+  }
+ ],
+ "fill": [
+  {
+   "t": "Good ___, teacher.",
+   "o": [
+    "morning",
+    "evening",
+    "night"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Good morning, ___.",
+   "o": [
+    "Tuly",
+    "wall",
+    "bird"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "___, Raju.",
+   "o": [
+    "Hello",
+    "Goodbye",
+    "Thanks"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "How ___ you, Alam?",
+   "o": [
+    "are",
+    "is",
+    "am"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "I am fine. ___.",
+   "o": [
+    "Thanks",
+    "Hello",
+    "Goodbye"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "___, students. It is time to go.",
+   "o": [
+    "Goodbye",
+    "Hello",
+    "Good morning"
+   ],
+   "a": 0,
+   "s": 16
+  },
+  {
+   "t": "Two little blackbirds sitting on a ___.",
+   "o": [
+    "wall",
+    "tree",
+    "desk"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "Fly away, ___.",
+   "o": [
+    "Peter",
+    "Cat",
+    "Dog"
+   ],
+   "a": 0,
+   "s": 19
+  }
+ ],
+ "match": [
+  [
+   "Good morning",
+   "Morning greeting"
+  ],
+  [
+   "Hello",
+   "Friendly greeting to a friend"
+  ],
+  [
+   "How are you?",
+   "Asking about health"
+  ],
+  [
+   "I am fine",
+   "Answering about health"
+  ],
+  [
+   "Goodbye",
+   "Farewell when leaving"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Greetings",
+   "Farewells"
+  ],
+  "items": [
+   [
+    "Good morning",
+    0
+   ],
+   [
+    "Hello",
+    0
+   ],
+   [
+    "How are you?",
+    0
+   ],
+   [
+    "Goodbye",
+    1
+   ],
+   [
+    "Bye",
+    1
+   ],
+   [
+    "It is time to go",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Order of conversation steps",
+  "items": [
+   "Good morning",
+   "Hello",
+   "How are you?",
+   "I am fine. Thanks",
+   "Goodbye"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Answer the following questions about greetings.",
+   "parts": [
+    {
+     "q": "What do you say to your teacher when you enter the classroom in the morning?",
+     "m": 5,
+     "a": "Good morning, teacher."
+    },
+    {
+     "q": "What do you say when a friend asks How are you?",
+     "m": 5,
+     "a": "I am fine. Thanks. And you?"
+    },
+    {
+     "q": "What do you say when leaving school at the end of the day?",
+     "m": 5,
+     "a": "Goodbye, teacher."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Who do you greet first when you wake up at home?",
+  "What do you say to your teacher when you leave school?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 9,
+   "title": "Meeting a classmate",
+   "text": "You meet Rina at the school gate in the morning. What do you ask her?",
+   "options": [
+    {
+     "t": "Say 'How are you, Rina?'",
+     "ok": true,
+     "say": "Rina smiles and says, 'I am fine. Thanks!'"
+    },
+    {
+     "t": "Say 'Goodbye, Rina!'",
+     "ok": false,
+     "say": "You just arrived at school, so do not say goodbye yet."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 16,
+   "title": "Tap all polite greetings and farewells",
+   "text": "Select all the polite words we say when meeting or leaving.",
+   "options": [
+    {
+     "t": "Good morning",
+     "ok": true,
+     "say": "Good morning is used early in the day."
+    },
+    {
+     "t": "Goodbye",
+     "ok": true,
+     "say": "Goodbye is used when leaving."
+    },
+    {
+     "t": "Hello",
+     "ok": true,
+     "say": "Hello is a friendly greeting."
+    },
+    {
+     "t": "Stop here",
+     "ok": false,
+     "say": "This is an instruction, not a greeting."
+    },
+    {
+     "t": "Sit down",
+     "ok": false,
+     "say": "This is a command, not a greeting."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.28,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.78,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 9,
+   "x": 0.6,
+   "y": 0.25,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 10,
+   "x": 0.65,
+   "y": 0.23,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.52,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 10,
+   "x": 0.65,
+   "y": 0.82,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 12,
+   "x": 0.6,
+   "y": 0.28,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 13,
+   "x": 0.65,
+   "y": 0.23,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.35,
+   "y": 0.48,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 14,
+   "x": 0.25,
+   "y": 0.42,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 14,
+   "x": 0.78,
+   "y": 0.43,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 14,
+   "x": 0.53,
+   "y": 0.78,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 15,
+   "x": 0.5,
+   "y": 0.35,
+   "k": "q",
+   "i": 9
+  }
+ ]
+}

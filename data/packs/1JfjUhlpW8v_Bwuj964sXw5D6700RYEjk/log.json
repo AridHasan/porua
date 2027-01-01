@@ -1,0 +1,69 @@
+{
+ "1": {
+  "at": "2027-01-01T20:25:21.054Z",
+  "title": "আমার পরিচয়",
+  "from": 10,
+  "to": 11,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 10,
+    "to": 11,
+    "steps": 5,
+    "q": 14,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 5,
+  "q": 14,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 7,
+  "added": 1,
+  "found": [
+   {
+    "p": 10,
+    "t": "পাঠটির শিরোনাম আমার পরিচয়।"
+   }
+  ],
+  "left": [],
+  "readIn": 72,
+  "writtenIn": 81,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    10,
+    62
+   ],
+   "3d": [
+    1,
+    29,
+    2
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "add": [
+    1,
+    4,
+    4
+   ]
+  },
+  "score": 86,
+  "before": 83,
+  "better": "gemini-3.8-flash",
+  "pics": 4,
+  "ex": 5,
+  "v": 2,
+  "of": "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J"
+ }
+}
