@@ -11895,7 +11895,8 @@
    }
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   },
   "skip": [
    1
@@ -12365,8 +12366,11 @@
    ]
   },
   "tries": {
-   "2": 1
-  }
+   "2": 2
+  },
+  "skip": [
+   2
+  ]
  },
  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf": {
   "class": 4,
@@ -14423,7 +14427,8 @@
    1
   ],
   "tries": {
-   "1": 2
+   "1": 2,
+   "2": 1
   }
  },
  "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf": {
@@ -14582,7 +14587,8 @@
    "d": "2027-01-01",
    "same": 0,
    "new": 1
-  }
+  },
+  "same": 0
  },
  "1JjfWj773DYucsu_eRFsujNceZZU-XQZe": {
   "class": 2,
@@ -15440,7 +15446,8 @@
  },
  "14veY_EaFW2Ak8BqFPJDaa1fWvMJqZOFD": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 82
  },
  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M": {
   "class": 4,
@@ -15484,6 +15491,113 @@
  },
  "16OeNk5KYyjqe5R6RFq1B9_BESpVRLDUz": {
   "class": 5,
-  "chapters": []
+  "chapters": [],
+  "pages": 86,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও ইবাদত",
+    "from": 1,
+    "to": 35
+   },
+   {
+    "no": 2,
+    "title": "নবি, রাসূল ও মহানবি (স.)-এর সাহাবিবর্গের জীবনচরিত",
+    "from": 36,
+    "to": 53
+   },
+   {
+    "no": 3,
+    "title": "নৈতিক ও মানবিক গুণাবলি অর্জন",
+    "from": 54,
+    "to": 65
+   },
+   {
+    "no": 4,
+    "title": "ধর্মীয় সম্প্রীতি",
+    "from": 66,
+    "to": 71
+   },
+   {
+    "no": 5,
+    "title": "জীবজগত ও প্রকৃতির প্রতি ভালোবাসা",
+    "from": 72,
+    "to": 80
+   }
+  ],
+  "was": {
+   "id": "1SS08MLyximWuSMTPOph_NflIIMFR2OkV",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1
+  }
+ },
+ "11oy9f-H9wr7ybuOzh2t2fAEUWcxPs0i0": {
+  "class": 5,
+  "chapters": [],
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদের পরিচয়",
+    "from": 11,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "আল্লাহ তাআলার পরিচয় ও আল-আসমাউল হুসনা",
+    "from": 12,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "ইমানের পরিচয়",
+    "from": 16,
+    "to": 16
+   },
+   {
+    "no": 4,
+    "title": "ইসলামের পরিচয়",
+    "from": 17,
+    "to": 17
+   },
+   {
+    "no": 5,
+    "title": "শিরক, কুফর ও নিফাক",
+    "from": 18,
+    "to": 19
+   },
+   {
+    "no": 6,
+    "title": "সুন্নাত ও বিদআত",
+    "from": 20,
+    "to": 21
+   }
+  ],
+  "pages": 90,
+  "was": {
+   "id": "1iLgK5HSOTeoXo2ytTr1TMNe1OP_k_bCe",
+   "d": "2027-01-01",
+   "same": 0,
+   "new": 1,
+   "list": [
+    {
+     "no": 1,
+     "t": "আকাইদের পরিচয়",
+     "kept": 0,
+     "n": 1,
+     "why": "page"
+    }
+   ]
+  }
+ },
+ "1UqL59f0nV2OOHingq8GDymv_By8D2Brz": {
+  "class": 6,
+  "chapters": [],
+  "pages": 182
+ },
+ "1kK8gdVDx5_w7A7tHZKT4lWYH8UisyTfC": {
+  "class": 6,
+  "chapters": [],
+  "pages": 89
  }
 }
