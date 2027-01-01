@@ -4768,7 +4768,20 @@
  },
  "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Life of Gautama Buddha and Sutta Piṭaka",
+    "from": 7,
+    "to": 26,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 5
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -4803,7 +4816,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP": {
   "class": 4,
@@ -4827,7 +4844,8 @@
  },
  "1E9Ui0d8La-tINZMjh13dhpKhad284PV1": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 150
  },
  "1GWSDyP2ZG6JiWlJNcxY2y3c5B8eNylMA": {
   "class": 4,
@@ -5020,19 +5038,283 @@
  },
  "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 94,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Games and Sports in Our Life",
+    "from": 5,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "Exercise for Health",
+    "from": 9,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "Nutrition for Games and Sports",
+    "from": 17,
+    "to": 22
+   },
+   {
+    "no": 4,
+    "title": "Mental Ability and Social Skills in Games and Sports",
+    "from": 23,
+    "to": 26
+   },
+   {
+    "no": 5,
+    "title": "Injuries and First Aid in Games and Sports",
+    "from": 27,
+    "to": 32
+   },
+   {
+    "no": 6,
+    "title": "Athletics",
+    "from": 33,
+    "to": 39
+   },
+   {
+    "no": 7,
+    "title": "Football",
+    "from": 40,
+    "to": 46
+   },
+   {
+    "no": 8,
+    "title": "Cricket",
+    "from": 47,
+    "to": 51
+   },
+   {
+    "no": 9,
+    "title": "Kabaddi",
+    "from": 52,
+    "to": 55
+   },
+   {
+    "no": 10,
+    "title": "Badminton",
+    "from": 56,
+    "to": 59
+   },
+   {
+    "no": 11,
+    "title": "Swimming",
+    "from": 60,
+    "to": 64
+   },
+   {
+    "no": 12,
+    "title": "Chess",
+    "from": 65,
+    "to": 69
+   },
+   {
+    "no": 13,
+    "title": "Martial Arts in Self-Defence (Karate / Judo / Taekwondo / Wushu)",
+    "from": 70,
+    "to": 86
+   },
+   {
+    "no": 14,
+    "title": "We Will Play and Build the Country",
+    "from": 87,
+    "to": 94
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1zUYbU537NO8fSeqQgNOvrPCt5OMdbMGo": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংস্কৃতির পরিচয়",
+    "from": 6,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "পারিবারিক ও সামাজিক রীতিনীতি",
+    "from": 12,
+    "to": 16
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1TMp8MQbuD9QYH8i5YuNkcnpG87DfvAyJ": {
   "class": 4,
-  "chapters": []
+  "chapters": [],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংস্কৃতির পরিচয়",
+    "from": 6,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "পারিবারিক ও সামাজিক রীতিনীতি",
+    "from": 10,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "ভাষা, সাহিত্য ও সংস্কৃতি",
+    "from": 18,
+    "to": 21
+   },
+   {
+    "no": 4,
+    "title": "জাতীয় দিবস, উৎসব ও ঐতিহ্য",
+    "from": 22,
+    "to": 32
+   },
+   {
+    "no": 5,
+    "title": "শিল্পকলা",
+    "from": 33,
+    "to": 41
+   },
+   {
+    "no": 6,
+    "title": "লোকসংস্কৃতি",
+    "from": 42,
+    "to": 45
+   },
+   {
+    "no": 7,
+    "title": "খাদ্যসংস্কৃতি",
+    "from": 46,
+    "to": 53
+   },
+   {
+    "no": 8,
+    "title": "পোশাকসংস্কৃতি",
+    "from": 54,
+    "to": 59
+   },
+   {
+    "no": 9,
+    "title": "ক্ষুদ্র নৃ-গোষ্ঠীর সংস্কৃতি",
+    "from": 60,
+    "to": 67
+   },
+   {
+    "no": 10,
+    "title": "প্রকৃতি ও সংস্কৃতি",
+    "from": 68,
+    "to": 75
+   },
+   {
+    "no": 11,
+    "title": "নতুন কুঁড়ি",
+    "from": 76,
+    "to": 82
+   }
+  ],
+  "tv": 2
  },
  "11osUVZ660vAZuwqfXUfi1cphng8SATlj": {
   "class": 4,
-  "chapters": []
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introduction to Culture",
+    "from": 6,
+    "to": 9,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 2
+   }
+  ],
+  "pages": 82,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Culture",
+    "from": 6,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "Family and Social Customs",
+    "from": 10,
+    "to": 17
+   },
+   {
+    "no": 3,
+    "title": "Language, Literature and Culture",
+    "from": 18,
+    "to": 21
+   },
+   {
+    "no": 4,
+    "title": "National Days, Festivals and Traditions",
+    "from": 22,
+    "to": 32
+   },
+   {
+    "no": 5,
+    "title": "Fine Arts",
+    "from": 33,
+    "to": 41
+   },
+   {
+    "no": 6,
+    "title": "Folk Culture",
+    "from": 42,
+    "to": 45
+   },
+   {
+    "no": 7,
+    "title": "Food Culture",
+    "from": 46,
+    "to": 53
+   },
+   {
+    "no": 8,
+    "title": "Clothing Culture",
+    "from": 54,
+    "to": 59
+   },
+   {
+    "no": 9,
+    "title": "Cultures of Ethnic Communities",
+    "from": 60,
+    "to": 67
+   },
+   {
+    "no": 10,
+    "title": "Nature and Culture",
+    "from": 68,
+    "to": 75
+   },
+   {
+    "no": 11,
+    "title": "Notun Kuri",
+    "from": 76,
+    "to": 80
+   }
+  ],
+  "tv": 2,
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK": {
   "class": 5,
@@ -5485,6 +5767,816 @@
     "title": "Writing a Story",
     "from": 111,
     "to": 118
+   }
+  ],
+  "tv": 2
+ },
+ "1lVQob3A4DL2o8W1exrgz3cdu9d2nuJAW": {
+  "class": 5,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 8,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "গাণিতিক বাক্য",
+    "from": 24,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "গুণিতক ও গুণনীয়ক",
+    "from": 38,
+    "to": 55
+   },
+   {
+    "no": 4,
+    "title": "সাধারণ ভগ্নাংশ",
+    "from": 56,
+    "to": 69
+   },
+   {
+    "no": 5,
+    "title": "দশমিক ভগ্নাংশ",
+    "from": 70,
+    "to": 97
+   },
+   {
+    "no": 6,
+    "title": "শতকরা",
+    "from": 98,
+    "to": 111
+   },
+   {
+    "no": 7,
+    "title": "গড়",
+    "from": 112,
+    "to": 121
+   },
+   {
+    "no": 8,
+    "title": "পরিমাপ",
+    "from": 122,
+    "to": 155
+   },
+   {
+    "no": 9,
+    "title": "জ্যামিতি",
+    "from": 156,
+    "to": 177
+   },
+   {
+    "no": 10,
+    "title": "উপাত্ত বিন্যস্তকরণ",
+    "from": 178,
+    "to": 190
+   }
+  ],
+  "tv": 2
+ },
+ "1-INEM6bE9pGp5pfxBolq5PAbm0i8vIRU": {
+  "class": 5,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গুণ ও ভাগ",
+    "from": 7,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "গাণিতিক বাক্য",
+    "from": 23,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "গুণিতক ও গুণনীয়ক",
+    "from": 37,
+    "to": 54
+   },
+   {
+    "no": 4,
+    "title": "সাধারণ ভগ্নাংশ",
+    "from": 55,
+    "to": 68
+   },
+   {
+    "no": 5,
+    "title": "দশমিক ভগ্নাংশ",
+    "from": 69,
+    "to": 96
+   },
+   {
+    "no": 6,
+    "title": "শতকরা",
+    "from": 97,
+    "to": 110
+   },
+   {
+    "no": 7,
+    "title": "গড়",
+    "from": 111,
+    "to": 120
+   },
+   {
+    "no": 8,
+    "title": "পরিমাপ",
+    "from": 121,
+    "to": 154
+   },
+   {
+    "no": 9,
+    "title": "জ্যামিতি",
+    "from": 155,
+    "to": 176
+   },
+   {
+    "no": 10,
+    "title": "উপাত্ত বিন্যস্তকরণ",
+    "from": 177,
+    "to": 190
+   }
+  ],
+  "tv": 2
+ },
+ "1NGo_YJLhE3Z3bhzMOOdTqfOn7430gio5": {
+  "class": 5,
+  "chapters": [],
+  "pages": 190,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Multiplication and Division",
+    "from": 8,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "Mathematical Sentences",
+    "from": 24,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "Multiples and Factors",
+    "from": 38,
+    "to": 55
+   },
+   {
+    "no": 4,
+    "title": "Common Fractions",
+    "from": 56,
+    "to": 69
+   },
+   {
+    "no": 5,
+    "title": "Decimal Fractions",
+    "from": 70,
+    "to": 97
+   },
+   {
+    "no": 6,
+    "title": "Percentage",
+    "from": 98,
+    "to": 111
+   },
+   {
+    "no": 7,
+    "title": "Average",
+    "from": 112,
+    "to": 121
+   },
+   {
+    "no": 8,
+    "title": "Measurement",
+    "from": 122,
+    "to": 155
+   },
+   {
+    "no": 9,
+    "title": "Geometry",
+    "from": 156,
+    "to": 177
+   },
+   {
+    "no": 10,
+    "title": "Data Arrangement",
+    "from": 178,
+    "to": 190
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0": {
+  "class": 5,
+  "chapters": [],
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+    "from": 16,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "খাদ্য",
+    "from": 27,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকাল",
+    "from": 36,
+    "to": 43
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের গঠন",
+    "from": 44,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "শক্তির রূপান্তর",
+    "from": 52,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "বলের ধারণা ও প্রয়োগ",
+    "from": 65,
+    "to": 75
+   },
+   {
+    "no": 8,
+    "title": "ভূমিরূপ",
+    "from": 76,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 90,
+    "to": 96
+   },
+   {
+    "no": 10,
+    "title": "পৃথিবীর গতি",
+    "from": 97,
+    "to": 107
+   },
+   {
+    "no": 11,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 108,
+    "to": 123
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে প্রযুক্তি",
+    "from": 124,
+    "to": 135
+   },
+   {
+    "no": 13,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 136,
+    "to": 155
+   }
+  ],
+  "tv": 2
+ },
+ "1UBEZZoiGIiJv1RHjN2qLijMglKgqMZXA": {
+  "class": 5,
+  "chapters": [],
+  "pages": 161,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীবের আবাসস্থল",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "জীব ও পরিবেশের পারস্পরিক নির্ভরশীলতা",
+    "from": 16,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "খাদ্য",
+    "from": 27,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "বয়ঃসন্ধিকাল",
+    "from": 36,
+    "to": 43
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের গঠন",
+    "from": 44,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "শক্তির রূপান্তর",
+    "from": 52,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "বলের ধারণা ও প্রয়োগ",
+    "from": 65,
+    "to": 75
+   },
+   {
+    "no": 8,
+    "title": "ভূমিরূপ",
+    "from": 76,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "পরিবেশ সংরক্ষণ",
+    "from": 90,
+    "to": 96
+   },
+   {
+    "no": 10,
+    "title": "পৃথিবীর গতি",
+    "from": 97,
+    "to": 107
+   },
+   {
+    "no": 11,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 108,
+    "to": 123
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে প্রযুক্তি",
+    "from": 124,
+    "to": 135
+   },
+   {
+    "no": 13,
+    "title": "সমস্যা সমাধানে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 136,
+    "to": 155
+   }
+  ],
+  "tv": 2
+ },
+ "1raf7-yWoW8S-2uyBEmKtSFydICkY24vM": {
+  "class": 5,
+  "chapters": [],
+  "pages": 171,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Habitats of Living Organisms",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "Interdependence of Living Organisms and the Environment",
+    "from": 16,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "Food",
+    "from": 29,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "Adolescence",
+    "from": 40,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "Structure of Matter",
+    "from": 48,
+    "to": 56
+   },
+   {
+    "no": 6,
+    "title": "Transformation of Energy",
+    "from": 57,
+    "to": 70
+   },
+   {
+    "no": 7,
+    "title": "Concept and Application of Force",
+    "from": 71,
+    "to": 82
+   },
+   {
+    "no": 8,
+    "title": "Landform",
+    "from": 83,
+    "to": 97
+   },
+   {
+    "no": 9,
+    "title": "Conservation of Environment",
+    "from": 98,
+    "to": 105
+   },
+   {
+    "no": 10,
+    "title": "Motion of the Earth",
+    "from": 106,
+    "to": 116
+   },
+   {
+    "no": 11,
+    "title": "Climate Change",
+    "from": 117,
+    "to": 134
+   },
+   {
+    "no": 12,
+    "title": "Technology in Our Lives",
+    "from": 135,
+    "to": 146
+   },
+   {
+    "no": 13,
+    "title": "Using Information and Communication Technology in Solving Problems",
+    "from": 147,
+    "to": 166
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1cWVHe0b2_dMhpqpEdQel8Mz_KJfVGtKV": {
+  "class": 5,
+  "chapters": [],
+  "pages": 170,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "আমরা মানুষ",
+    "from": 9,
+    "to": 18
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী",
+    "from": 19,
+    "to": 31
+   },
+   {
+    "no": 4,
+    "title": "স্মরণীয় বরণীয় নেতা",
+    "from": 32,
+    "to": 44
+   },
+   {
+    "no": 5,
+    "title": "আমাদের মুক্তিযুদ্ধ",
+    "from": 45,
+    "to": 64
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের ঐতিহাসিক স্থান ও নিদর্শন",
+    "from": 65,
+    "to": 88
+   },
+   {
+    "no": 7,
+    "title": "দক্ষিণ এশিয়ার সাংস্কৃতিক বৈচিত্র্য",
+    "from": 89,
+    "to": 90
+   },
+   {
+    "no": 8,
+    "title": "আঞ্চলিক ও আন্তর্জাতিক সংস্থা",
+    "from": 91,
+    "to": 97
+   },
+   {
+    "no": 9,
+    "title": "রাষ্ট্র এবং সমাজে আমার অধিকার ও কর্তব্য",
+    "from": 98,
+    "to": 113
+   },
+   {
+    "no": 10,
+    "title": "নৈতিক ও সামাজিক আচরণ",
+    "from": 114,
+    "to": 118
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশের যোগাযোগ মানচিত্র",
+    "from": 119,
+    "to": 129
+   },
+   {
+    "no": 12,
+    "title": "বাংলাদেশের বনভূমি ও প্রাকৃতিক পর্যটন স্থান",
+    "from": 130,
+    "to": 136
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশের প্রাকৃতিক সম্পদ",
+    "from": 137,
+    "to": 144
+   },
+   {
+    "no": 14,
+    "title": "বাংলাদেশের জনসংখ্যা ও জনসম্পদ",
+    "from": 145,
+    "to": 151
+   },
+   {
+    "no": 15,
+    "title": "ব্যক্তিগত বাজেট ও ব্যাংক",
+    "from": 152,
+    "to": 157
+   },
+   {
+    "no": 16,
+    "title": "জরুরি পরিস্থিতি",
+    "from": 158,
+    "to": 170
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1JOs0egvmHOCdZcJ56ONPbfVAWottrfFc": {
+  "class": 5,
+  "chapters": [],
+  "pages": 170,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জলবায়ু পরিবর্তন",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "আমরা মানুষ",
+    "from": 14,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের ক্ষুদ্র নৃ-গোষ্ঠী",
+    "from": 24,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "স্মরণীয় বরণীয় নেতা",
+    "from": 37,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "আমাদের মুক্তিযুদ্ধ",
+    "from": 50,
+    "to": 69
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের ঐতিহাসিক স্থান ও নিদর্শন",
+    "from": 70,
+    "to": 85
+   },
+   {
+    "no": 7,
+    "title": "দক্ষিণ এশিয়ার সাংস্কৃতিক বৈচিত্র্য",
+    "from": 86,
+    "to": 95
+   },
+   {
+    "no": 8,
+    "title": "আঞ্চলিক ও আন্তর্জাতিক সংস্থা",
+    "from": 96,
+    "to": 102
+   },
+   {
+    "no": 9,
+    "title": "রাষ্ট্র এবং সমাজে আমার অধিকার ও কর্তব্য",
+    "from": 103,
+    "to": 118
+   },
+   {
+    "no": 10,
+    "title": "নৈতিক ও সামাজিক আচরণ",
+    "from": 119,
+    "to": 123
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশের যোগাযোগ মানচিত্র",
+    "from": 124,
+    "to": 134
+   },
+   {
+    "no": 12,
+    "title": "বাংলাদেশের বনভূমি ও প্রাকৃতিক পর্যটন স্থান",
+    "from": 135,
+    "to": 141
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশের প্রাকৃতিক সম্পদ",
+    "from": 142,
+    "to": 149
+   },
+   {
+    "no": 14,
+    "title": "বাংলাদেশের জনসংখ্যা ও জনসম্পদ",
+    "from": 150,
+    "to": 156
+   },
+   {
+    "no": 15,
+    "title": "ব্যক্তিগত বাজেট ও ব্যাংক",
+    "from": 157,
+    "to": 162
+   },
+   {
+    "no": 16,
+    "title": "জরুরি পরিস্থিতি",
+    "from": 163,
+    "to": 170
+   }
+  ],
+  "tv": 2
+ },
+ "1ZyxTs6oAkXp-B62Dvvp6lSEmymc6bDHm": {
+  "class": 5,
+  "chapters": [],
+  "pages": 170,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Climate Change",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "We Are Human Beings",
+    "from": 14,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "Ethnic Communities of Bangladesh",
+    "from": 24,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Memorable and Eminent Leaders",
+    "from": 37,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "Our Liberation War",
+    "from": 50,
+    "to": 69
+   },
+   {
+    "no": 6,
+    "title": "Historical Sites and Monuments of Bangladesh",
+    "from": 70,
+    "to": 85
+   },
+   {
+    "no": 7,
+    "title": "Cultural Diversity of South Asia",
+    "from": 86,
+    "to": 95
+   },
+   {
+    "no": 8,
+    "title": "Regional and International Associations",
+    "from": 96,
+    "to": 102
+   },
+   {
+    "no": 9,
+    "title": "My Rights and Duties in the State and Society",
+    "from": 103,
+    "to": 118
+   },
+   {
+    "no": 10,
+    "title": "Moral and Social Behaviour",
+    "from": 119,
+    "to": 123
+   },
+   {
+    "no": 11,
+    "title": "Communication Map of Bangladesh",
+    "from": 124,
+    "to": 134
+   },
+   {
+    "no": 12,
+    "title": "Forests and Natural Tourism Sites in Bangladesh",
+    "from": 135,
+    "to": 141
+   },
+   {
+    "no": 13,
+    "title": "Natural Resources of Bangladesh",
+    "from": 142,
+    "to": 149
+   },
+   {
+    "no": 14,
+    "title": "Population and Human Resources of Bangladesh",
+    "from": 150,
+    "to": 156
+   },
+   {
+    "no": 15,
+    "title": "Personal Budget and Bank",
+    "from": 157,
+    "to": 162
+   },
+   {
+    "no": 16,
+    "title": "Emergency Situations",
+    "from": 163,
+    "to": 168
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1RuqKcAU_dwZ5fejc8lcSS6ywXkR3L5N_": {
+  "class": 5,
+  "chapters": [],
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "১ম অধ্যায় নাজেরা পঠন",
+    "from": 6,
+    "to": 60
+   },
+   {
+    "no": 2,
+    "title": "২য় অধ্যায় হিফজ ও লেখা",
+    "from": 61,
+    "to": 71
+   },
+   {
+    "no": 3,
+    "title": "৩য় অধ্যায় অর্থ শেখা",
+    "from": 72,
+    "to": 80
+   },
+   {
+    "no": 4,
+    "title": "৪র্থ অধ্যায় তাজভিদ",
+    "from": 81,
+    "to": 98
    }
   ],
   "tv": 2

@@ -1,9 +1,9 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-01T21:09:34.368Z",
+ "at": "2027-01-01T21:26:26.683Z",
  "running": true,
  "books": 461,
- "done": 51,
+ "done": 53,
  "whole": 0,
  "waiting": [
   "1nXq4NjK9e8wGRD2zzPpy-iLRbVgTpW82",
@@ -93,7 +93,6 @@
   "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S",
   "1ZZQ-5noOn1tMnOIObuDQ0fySKSddp2b8",
   "1Ka4FVdhdz57D238ggZntQS7U32HYuclR",
-  "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D",
   "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP",
   "18724uu8V-e0uDdlqK1vJ8KFP9LJiK4aa",
   "17BztqsIRaF4aVtDSl-vQ6ZyOKh8nr4eK",
@@ -143,7 +142,6 @@
   "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt",
   "11hx5d6MtdEb4VPFsXy_MXKIlU_itJ0h7",
   "1TMp8MQbuD9QYH8i5YuNkcnpG87DfvAyJ",
-  "11osUVZ660vAZuwqfXUfi1cphng8SATlj",
   "1zbwIPSDM-ZrtoOWAC5Fh5uz3tde8OVIT",
   "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2",
   "1Hp7LGZGJ9D4TM6Q9eQVAatKQOFN6UTil",
@@ -417,24 +415,24 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 51,
- "problems": 1,
+ "chapters": 53,
+ "problems": 5,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 209,
-   "tokens": 1146573
+   "calls": 248,
+   "tokens": 1425666
   },
   "gemini-3.5-flash-lite": {
-   "calls": 184,
-   "tokens": 987546
+   "calls": 217,
+   "tokens": 1229078
   },
   "gemma-4-31b-it": {
-   "calls": 31,
-   "tokens": 92128
+   "calls": 32,
+   "tokens": 96621
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 33,
-   "tokens": 103550
+   "calls": 34,
+   "tokens": 107008
   },
   "gemini-4-hydrogen": {
    "calls": 0,
@@ -445,12 +443,12 @@
    "tokens": 5708
   },
   "gemini-decision-2": {
-   "calls": 113,
-   "tokens": 519366
+   "calls": 130,
+   "tokens": 615269
   },
   "gemini-decision-1": {
-   "calls": 39,
-   "tokens": 199427
+   "calls": 43,
+   "tokens": 225811
   },
   "gemini-3.6-flash": {
    "calls": 1,
@@ -466,13 +464,13 @@
  "log": [
   {
    "d": "2027-01-02",
-   "books": 51,
+   "books": 53,
    "of": 461,
-   "chapters": 51
+   "chapters": 53
   }
  ],
  "pace": {
-  "each": 50,
-  "took": 298
+  "each": 74,
+  "took": 287
  }
 }
