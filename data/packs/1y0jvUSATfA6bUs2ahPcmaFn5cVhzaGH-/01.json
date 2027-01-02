@@ -1,0 +1,864 @@
+{
+ "book": "1y0jvUSATfA6bUs2ahPcmaFn5cVhzaGH-",
+ "no": 1,
+ "title": "The Principles of Equality of Gautama Buddha",
+ "lang": "en",
+ "from": 6,
+ "to": 14,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T11:02:50.005Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can a poor sweeper and a prince sit together as equals in the same room?",
+ "goal": "You can explain Gautama Buddha's principles of equality and show how deeds matter more than birth.",
+ "summary": [
+  {
+   "h": "Gautama Buddha taught the principles of equality to remove social discrimination",
+   "t": "Look at people of different backgrounds living together in your village. Gautama Buddha was born in Kapilavatthu, Nepal, over 2500 years ago. He is the exponent of the Principles of Equality. This doctrine means justice, basic rights, equity, and respect for others, aiming to establish world peace and drive away sorrows.",
+   "ex": "In Bangladesh, people of all communities celebrate festivals together with mutual respect.",
+   "slip": "Many think equality is only about money, but Buddha taught it includes basic rights and respect for all.",
+   "key": "Buddha's doctrine of equality brings justice and peace.",
+   "show": {
+    "k": "flow",
+    "title": "Aims of Buddha's doctrine",
+    "a": [
+     "Birth in Kapilavatthu",
+     "Teaching doctrine",
+     "Removing discrimination",
+     "World peace"
+    ],
+    "b": [
+     "Over 2500 years ago",
+     "Justice and basic rights",
+     "No social differences",
+     "Sorrows and conflicts driven away"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Buddha was born in a place called Kapilavatthu in Nepal.",
+   "t": "Look at a map of Nepal. Long ago, over 2500 years ago, a great teacher lived there in a place called Kapilavatthu. He became a Buddha, a fully enlightened teacher, at age 35. He preached his teachings for 45 years. He lived until he was 80 years old. His teaching of equality is the base for world peace and stops sorrows and conflicts.",
+   "ex": "Imagine a traveler in Nepal today visiting the site of where Buddha was people lived 2500 years ago.",
+   "slip": "Some students might think Buddha's life was very short. In fact, he taught for a very long time, nearly half his life.",
+   "key": "Buddha's life was long and his teaching of equality is for peace.",
+   "show": {
+    "k": "time",
+    "title": "The life of Buddha",
+    "a": [
+     "Born in Kapilavatthu",
+     "Attained Buddhahood",
+     "Preached for 45 years",
+     "Died at age 80"
+    ],
+    "b": [
+     "2500 years ago",
+     "At age 35",
+     "For 45 years",
+     "At age 80"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "All people lose their caste identity when they enter the Bhikkhu Sangha",
+   "t": "Think of different rivers flowing into the big sea. Buddha used the analogy of rivers like the Ganga and Jamuna losing their identity when falling into the ocean. He first applied his principles in his Bhikkhu Sangha, allowing access to all classes so everyone is equal.",
+   "ex": "Rainwater from different roofs in Dhaka all mixes into the same river.",
+   "slip": "Some think caste follows you everywhere, but in the Sangha all distinctions disappeared.",
+   "key": "Like rivers in the ocean, all castes become one in the Sangha.",
+   "show": {
+    "k": "compare",
+    "title": "Separate rivers | Ocean",
+    "a": [
+     "Rivers like Ganga and Jamuna",
+     "People of different castes"
+    ],
+    "b": [
+     "Separate identities",
+     "Divided by birth"
+    ],
+    "c": [
+     "One big ocean",
+     "Equal in the Sangha"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Deeds, not birth, determine a person's true identity",
+   "t": "Look at a person working hard in the fields compared to someone resting. Buddha taught that none becomes a Chandal or Brahmin by birth, but by their actions. Truth and righteousness make a person pure, and he showed this by accepting an invitation from a courtesan named Amrapali.",
+   "ex": "A student who studies hard is known as a good learner, regardless of family background.",
+   "slip": "People often judge others by family name, but Buddha taught that deeds make the person.",
+   "key": "Deeds, not birth, make a person pure.",
+   "p": 7
+  },
+  {
+   "h": "A daughter can be as great as a son",
+   "t": "Look at a family where a daughter is very kind and helpful. A father might feel sad if he only has a son. Buddha comforted King Prasenjit by saying a daughter can be superior to a son. This means a daughter can be better if she is meritorious and dutiful. Meritorious means doing good deeds that bring good results. Dutiful means being respectful and doing what is right for the family. This was the first step to reform society, which means to change bad old customs.",
+   "ex": "In a village in Bangladesh, a girl helps her parents with hard work. She brings honor to a chapter of her family's goodness. honor is the respect we earn through our actions.",
+   "slip": "Some people think a son is always more important than a daughter. Buddha's teaching is that true greatnessness is based on on your actions, not your gender.",
+   "key": "Greatness is in your deeds, not your gender.",
+   "p": 7
+  },
+  {
+   "h": "Bhikkhu Ananda drank water from a Chandal girl to challenge caste rules.",
+   "t": "Think of the village well in your village where people of some groups are not allowed to drink. Bhikkhu Ananda walked tired and thirsty in the dusty road and asked a young Chandal girl named Prakriti for water from her pitcher. When he drank freely from her hand, he showed that no human being is low by birth. This brave act broke the unfair caste rules of the old society.",
+   "ex": "Imagine a visitor asking for a glass of tube-well water in a tea stall in Dhaka without asking who washed the glass.",
+   "slip": "Some think holy persons only accept gifts from rich people. In truth, Buddha taught to accept kindness from any human being.",
+   "key": "True respect means accepting water from any human hand.",
+   "show": {
+    "k": "flow",
+    "title": "Ananda breaks the old social rule",
+    "a": [
+     "Ananda is thirsty",
+     "He asks a Chandal girl",
+     "She gives water",
+     "He drinks from her hand"
+    ],
+    "b": [
+     "Walking under the hot sun in the village",
+     "Meeting the young girl near the village well",
+     "She hesitates because of old caste ideas",
+     "He accepts the water to show true equality"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Lower-class disciples earned great fame through their noble works",
+   "t": "Imagine a person doing humble cleaning work becoming respected by everyone. Buddha allowed lower-class people access to the Sangha. These disciples include Suniti the poor sweeper and Upali the barber's son. They attained high spiritual states and earned fame by their works.",
+   "ex": "A hard-working rickshaw puller in a village earns respect through honest daily labor.",
+   "slip": "Some think only wealthy people can achieve greatness, but Buddha proved humble workers can too.",
+   "key": "Lower-class disciples attained high honor through their deeds.",
+   "show": {
+    "k": "tree",
+    "title": "Lower-class disciples",
+    "a": [
+     "Suniti",
+     "Upali",
+     "Kullo Sthavir",
+     "Yasa Sthavir"
+    ],
+    "b": [
+     "Poor sweeper",
+     "Son of a barber",
+     "Son of a farmer",
+     "Son of a gardener"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Suniti the poor sweeper reached the highest peace of Arahanta.",
+   "t": "Look at the dust on the school floor that nobody wants to touch with their bare hands. Suniti worked hard every day as a poor sweeper in the streets, despised by wealthy people around him. When Gautama Buddha welcomed him into the monk order, Suniti practiced meditation with a pure heart. He reached Arahanta, the highest state of spiritual peace and wisdom.",
+   "ex": "Think of a street cleaner in Chittagong who works hard all night to keep the city clean.",
+   "slip": "Many believe spiritual peace is only for the rich or educated. In truth, hard work and a pure heart bring the highest peace.",
+   "key": "A pure heart makes the humblest worker noble.",
+   "show": {
+    "k": "flow",
+    "title": "From sweeper to Arahanta",
+    "a": [
+     "Poor sweeper work",
+     "Meeting the teacher",
+     "Joining the order",
+     "Reaching Arahanta"
+    ],
+    "b": [
+     "Cleaning the dirty streets of the town every morning",
+     "Gautama Buddha looks at him with pure kindness",
+     "Receiving the yellow robe and practicing the teachings",
+     "Attaining the highest holy wisdom of Arahanta"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Disciples from humble families earned lasting fame through noble works.",
+   "t": "Think of the different jobs people do in your neighborhood like cutting hair or growing vegetables. Many disciples in the early community came from these exact same humble families. Upali was a barber's son, Kullo Sthavir farmed the soil, and Yasa tended the garden plants. They earned great fame not through royal birth, but through their good works.",
+   "ex": "A boy whose father mends shoes in a Sylhet market can win a national prize for poetry.",
+   "slip": "Some think a person's future depends entirely on their parents' job. In truth, one's own noble deeds create true fame.",
+   "key": "Noble deeds bring true fame, no matter the family job.",
+   "show": {
+    "k": "compare",
+    "title": "Family background | Famous disciple",
+    "a": [
+     "Barber",
+     "Farmer",
+     "Gardener",
+     "Thief",
+     "Maid servant",
+     "Courtesan"
+    ],
+    "b": [
+     "Upali",
+     "Kullo Sthavir",
+     "Yasa Sthavir",
+     "Hirannyak Sthavir",
+     "Chandak",
+     "Vimal Sthavir"
+    ],
+    "c": [
+     "Son of a barber",
+     "Son of a farmer",
+     "Son of a gardener",
+     "Son of a thief",
+     "Son of a maid servant",
+     "Son of a courtesan"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Buddha established the Bhikkhuni Sangha to give women religious opportunities",
+   "t": "Look at women working side by side with men in agricultural fields. Buddha encouraged people of all classes to enter the Sangha. He established the Bhikkhuni Sangha specifically for women. Women like the mother of Sumangal and Bimala attained Arahanta through meditation.",
+   "ex": "Girls in Bangladesh schools take part in debates and sports just like boys.",
+   "slip": "Many think religious life was restricted to men, but Buddha created the Bhikkhuni Sangha for women.",
+   "key": "The Bhikkhuni Sangha gave women equal spiritual opportunities.",
+   "p": 10,
+   "pic": {
+    "f": "1y0jvUSATfA6bUs2ahPcmaFn5cVhzaGH-/p/1-9-5cc7a2d1.jpg",
+    "p": 10,
+    "w": 720,
+    "h": 520,
+    "cap": "Bhikkhus from various castes and creeds taking lessons"
+   }
+  },
+  {
+   "h": "Women can be as capable as men in learning and religion",
+   "t": "Think of a wise female teacher guiding students in a classroom. Queens and princesses like Mahaprajapati Gautami became Buddha's followers. Buddha told Ananda that women can be as capable as men. This enables women to participate actively in religion.",
+   "ex": "Female doctors and leaders in Bangladesh serve the country with great skill.",
+   "slip": "Some believe women lack leadership ability, but Buddha affirmed women are fully capable.",
+   "key": "Women are as capable as men in spiritual and social life.",
+   "show": {
+    "k": "compare",
+    "title": "Men | Women",
+    "a": [
+     "Capability",
+     "Participation"
+    ],
+    "b": [
+     "Capable in religion and learning",
+     "Active in the Sangha"
+    ],
+    "c": [
+     "Equally capable",
+     "Active in the Sangha"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Exercising equality removes conflicts and establishes justice",
+   "t": "Look at how fairness in a family game keeps everyone happy. Exercising the principle of equality helps remove racial conflicts and ensure basic rights. It creates tolerance and establishes the dignity of labor. This removes discrimination from the family to the state level.",
+   "ex": "Fair sharing of food among siblings at home prevents arguments.",
+   "slip": "People think equality happens by itself, but it takes conscious practice and tolerance.",
+   "key": "Equality removes discrimination and brings justice from family to state.",
+   "show": {
+    "k": "flow",
+    "title": "Results of equality",
+    "a": [
+     "Remove conflicts",
+     "Ensure basic rights",
+     "Dignity of labor",
+     "Justice at all levels"
+    ],
+    "b": [
+     "Racial differences end",
+     "Everyone is protected",
+     "All work is respected",
+     "Peace from family to state"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Modern followers reflect Buddha's principles through education and social service",
+   "t": "Think of a school in your neighborhood welcoming children from every home. Leaders like Aryashri Bhante taught that human birth is rare. Kaushik and Pulin Barua established schools for all children. This reflects Buddha's eternal principles in modern times.",
+   "ex": "Free primary schools in Bangladeshi villages welcome children from all economic backgrounds.",
+   "slip": "Some think Buddha's teachings only belong to ancient history, but people practice them today.",
+   "key": "Educating all children reflects Buddha's eternal principles.",
+   "p": 13
+  },
+  {
+   "h": "Modern teachers remind us that human birth is rare and equal.",
+   "t": "Feel your breath inside your chest and realize how precious every single human day is. The chief Bhikkhu of Swadharma Rashmi and Aryashri Bhante taught that human birth is very rare in this vast world. Because of this precious gift, no one should ever be discriminated against based on their daily profession. Everyone deserves equal respect.",
+   "ex": "A teacher in a Rajshahi school tells students that a day laborer and a doctor are both human.",
+   "slip": "Many think some jobs make a person less valuable. In truth, every honest worker deserves equal human respect.",
+   "key": "Human birth is rare, so never discriminate by profession.",
+   "show": {
+    "k": "tree",
+    "title": "Teachings of modern leaders",
+    "a": [
+     "Precious human birth",
+     "No job discrimination",
+     "Equal respect"
+    ],
+    "b": [
+     "Life is rare and valuable",
+     "Every profession has dignity",
+     "All humans deserve honor"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Personal success allows us to build schools for children from all backgrounds",
+   "t": "Imagine a child who grows up with very little food and no books in a small village. When that child works hard and grows up to be successful, they can build a big brick school. Kaushik did exactly this for all children, both rich and poor, showing the true teachings of Buddha.",
+   "ex": "A successful shopkeeper in Rajshahi uses his savings to buy notebooks and pencils for poor students in his lane.",
+   "slip": "Some think wealth should only be kept for one family. True success is shared by building schools for all children.",
+   "key": "Use your success to bring rich and poor children together.",
+   "show": {
+    "k": "flow",
+    "title": "How success helps the village",
+    "a": [
+     "Poor childhood",
+     "Hard work and success",
+     "Building a school",
+     "All children learning together"
+    ],
+    "b": [
+     "Growing up with very little money",
+     "Growing up to earn well",
+     "Constructing a school building",
+     "Rich and poor sit side by side"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "A person is judged by their daily deeds and not by their birth",
+   "t": "Look at two workers in a field where one works hard and the other sleeps all day. We do not praise the sleeping worker just because of their family name. We judge every person by what they actually do with their hands and heart. Gautama Buddha taught this truth in the Vasettha Sutta.",
+   "ex": "In Dhaka, an employer hires a worker based on how well they mend shoes, never asking about their family line.",
+   "slip": "Some think noble birth makes a person better. In truth, only good deeds give a person true dignity.",
+   "key": "A person is known by their deeds, not their birth.",
+   "show": {
+    "k": "compare",
+    "title": "Family name | Daily deeds",
+    "a": [
+     "How we view a person",
+     "What truly matters"
+    ],
+    "b": [
+     "The family they were born into",
+     "Their birth alone"
+    ],
+    "c": [
+     "Their actions and character",
+     "Their actual deeds"
+    ]
+   },
+   "p": 14
+  }
+ ],
+ "words": [
+  {
+   "w": "Doctrine",
+   "m": "A set of beliefs or principles taught by a leader."
+  },
+  {
+   "w": "Bhikkhu Sangha",
+   "m": "The community of Buddhist monks."
+  },
+  {
+   "w": "Bhikkhuni Sangha",
+   "m": "The community of Buddhist nuns."
+  },
+  {
+   "w": "Arahanta",
+   "m": "A perfected person who has attained spiritual enlightenment."
+  },
+  {
+   "w": "Chandal",
+   "m": "A person from a traditionally lower social class."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Where was Gautama Buddha born?",
+   "a": "Kapilavatthu, Nepal."
+  },
+  {
+   "q": "What did Buddha use as an analogy for losing caste identity?",
+   "a": "Rivers like Ganga and Jamuna falling into the ocean."
+  },
+  {
+   "q": "Who drank water from a Chandal's daughter, revolutionizing society?",
+   "a": "Bhikkhu Ananda."
+  },
+  {
+   "q": "What determines a person's identity according to Buddha?",
+   "a": "Deeds, not birth."
+  },
+  {
+   "q": "Name the poor sweeper accepted by Buddha who attained Arahanta.",
+   "a": "Suniti."
+  },
+  {
+   "q": "Who was the courtesan who invited Buddha?",
+   "a": "Amrapali."
+  },
+  {
+   "q": "What did Buddha establish to give women religious opportunities?",
+   "a": "The Bhikkhuni Sangha."
+  },
+  {
+   "q": "In which sutta did Buddha teach that there is no discrimination among people?",
+   "a": "Vaseṭṭha Sutta."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the primary aim of Gautama Buddha's Principles of Equality?",
+   "o": [
+    "To establish peace by removing social discrimination",
+    "To accumulate wealth for kingdoms",
+    "To create new royal rules",
+    "To divide people into strict castes"
+   ],
+   "a": 0,
+   "why": "Buddha's doctrine aims to drive away sorrows and conflicts by removing social discrimination. Wealth or division are contrary to his teachings.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How long ago was Gautama Buddha born?",
+   "o": [
+    "Over 2500 years ago",
+    "Exactly 500 years ago",
+    "1000 years ago",
+    "5000 years ago"
+   ],
+   "a": 0,
+   "why": "The text states Buddha was born in Kapilavatthu over 2500 years ago. Other numbers do not match the historical notes.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What analogy did Buddha use to explain how people lose their caste identity in his religion?",
+   "o": [
+    "Rivers like the Ganga and Jamuna losing their identity in the ocean",
+    "Seeds growing into different trees",
+    "Stars shining in the night sky",
+    "Birds flying across the mountains"
+   ],
+   "a": 0,
+   "why": "Buddha compared people entering his religion to rivers losing their separate identity when falling into the ocean.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Who revolutionized society by drinking water from a Chandal's daughter?",
+   "o": [
+    "Bhikkhu Ananda",
+    "King Prasenjit",
+    "Upali",
+    "Kaushik"
+   ],
+   "a": 0,
+   "why": "Bhikkhu Ananda drank water from a Chandal's daughter, breaking social barriers.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "According to Buddha, what makes a person pure?",
+   "o": [
+    "Truth and righteousness",
+    "A royal birth",
+    "Expensive clothing",
+    "Living in a large palace"
+   ],
+   "a": 0,
+   "why": "Buddha taught that truth and righteousness, expressed through deeds, make a person pure.",
+   "p": 8,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Who was Amrapali according to the text?",
+   "o": [
+    "A courtesan whose invitation Buddha accepted",
+    "A queen of Kapilavatthu",
+    "A famous Buddhist nun",
+    "The mother of Suniti"
+   ],
+   "a": 0,
+   "why": "Amrapali was a courtesan whose invitation Buddha accepted, showing his lack of discrimination.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What was Suniti's profession before entering the Sangha?",
+   "o": [
+    "Sweeper",
+    "King",
+    "Gardener",
+    "Barber"
+   ],
+   "a": 0,
+   "why": "Suniti was a poor sweeper who was accepted by Buddha and attained Arahanta.",
+   "p": 9,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Upali, one of Buddha's disciples, was the son of whom?",
+   "o": [
+    "A barber",
+    "A farmer",
+    "A thief",
+    "A maid servant"
+   ],
+   "a": 0,
+   "why": "The text notes Upali was the son of a barber, Kullo Sthavir was a farmer's son, and Chandak was a maid servant's son.",
+   "p": 9,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Why did Buddha establish the Bhikkhuni Sangha?",
+   "o": [
+    "To give women opportunities for religious activities",
+    "To train female soldiers",
+    "To manage palace affairs",
+    "To collect donations from merchants"
+   ],
+   "a": 0,
+   "why": "The Bhikkhuni Sangha was established specifically to give women opportunities for religious activities.",
+   "p": 10,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Which women attained Arahanta through meditation and devotion?",
+   "o": [
+    "The mother of Sumangal, Bimala, and Chapa",
+    "Mahaprajapati Gautami and Khema",
+    "Amrapali and the Chandal's daughter",
+    "Queen Prasenjit and Suniti"
+   ],
+   "a": 0,
+   "why": "The text specifically mentions the mother of Sumangal, Bimala, and Chapa attaining Arahanta through meditation and devotion.",
+   "p": 10,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "What did Buddha tell Ananda regarding women's capabilities?",
+   "o": [
+    "Women can be as capable as men",
+    "Women should only do household work",
+    "Women cannot study religion",
+    "Men are always superior in learning"
+   ],
+   "a": 0,
+   "why": "Buddha told Ananda that women can be as capable as men, supporting their role in religion and learning.",
+   "p": 11,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "Which of the following is a result of exercising the principle of equality?",
+   "o": [
+    "Removing racial conflicts and establishing justice",
+    "Creating more royal families",
+    "Increasing social discrimination",
+    "Building larger palaces"
+   ],
+   "a": 0,
+   "why": "Exercising equality helps remove racial conflicts, ensure basic rights, and establish justice.",
+   "p": 12,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "How far-reaching is the influence of Buddha's principles of equality in society?",
+   "o": [
+    "From family to state level",
+    "Only inside royal courts",
+    "Strictly within Nepal",
+    "Only during religious festivals"
+   ],
+   "a": 0,
+   "why": "The principles remove discrimination from the family to the state level.",
+   "p": 12,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What did Kaushik do that reflected Buddha's principles of equality?",
+   "o": [
+    "Established a school for all children, rich and poor",
+    "Built a grand palace in Kapilavatthu",
+    "Became the chief Bhikkhu",
+    "Wrote the Vaseṭṭha Sutta"
+   ],
+   "a": 0,
+   "why": "Kaushik came from a poor family, became successful, and established a school for all children, rich and poor.",
+   "p": 13,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "In which sutta did Buddha teach that there is no discrimination among people?",
+   "o": [
+    "Vaseṭṭha Sutta",
+    "Sangha Sutta",
+    "Ananda Sutta",
+    "Prasenjit Sutta"
+   ],
+   "a": 0,
+   "why": "Buddha taught in the Vaseṭṭha Sutta that there is no discrimination among people.",
+   "p": 14,
+   "lv": 1,
+   "s": 12
+  }
+ ],
+ "fill": [
+  {
+   "t": "Gautama Buddha is the exponent of the Principles of ___, meaning justice and basic rights.",
+   "o": [
+    "Equality",
+    "Wealth",
+    "Power"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Rivers lose their identity when falling into the ___.",
+   "o": [
+    "ocean",
+    "pond",
+    "canal"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "None becomes a Chandal or Brahmin by birth, but by ___.",
+   "o": [
+    "deeds",
+    "names",
+    "clothes"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Suniti, a poor ___, was accepted by Buddha and attained Arahanta.",
+   "o": [
+    "sweeper",
+    "merchant",
+    "prince"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Buddha established the Bhikkhuni Sangha to give ___ opportunities for religious activities.",
+   "o": [
+    "women",
+    "kings",
+    "elders"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "Buddha told ___ that women can be as capable as men.",
+   "o": [
+    "Ananda",
+    "Upali",
+    "Kaushik"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "Exercising equality helps remove ___ conflicts and ensure basic rights.",
+   "o": [
+    "racial",
+    "digital",
+    "musical"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "Kaushik established a school for all children, rich and ___, reflecting Buddha's principles.",
+   "o": [
+    "poor",
+    "smart",
+    "tall"
+   ],
+   "a": 0,
+   "s": 12
+  }
+ ],
+ "match": [
+  [
+   "Suniti",
+   "Poor sweeper"
+  ],
+  [
+   "Upali",
+   "Son of a barber"
+  ],
+  [
+   "Kullo Sthavir",
+   "Son of a farmer"
+  ],
+  [
+   "Yasa Sthavir",
+   "Son of a gardener"
+  ],
+  [
+   "Hirannyak Sthavir",
+   "Son of a thief"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Monastic Disciples",
+   "Royal Followers"
+  ],
+  "items": [
+   [
+    "Suniti",
+    0
+   ],
+   [
+    "Upali",
+    0
+   ],
+   [
+    "Mahaprajapati Gautami",
+    1
+   ],
+   [
+    "Khema",
+    1
+   ],
+   [
+    "Yasa Sthavir",
+    0
+   ],
+   [
+    "King Prasenjit",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Life events of Gautama Buddha",
+  "items": [
+   "Birth in Kapilavatthu",
+   "Attaining Buddhahood at age 35",
+   "Preaching for 45 years",
+   "Passing away at age 80"
+  ]
+ },
+ "written": [
+  {
+   "stem": "A local school in Bangladesh organizes a sports day where children from all economic backgrounds compete together in teams.",
+   "parts": [
+    {
+     "q": "What doctrine taught by Gautama Buddha supports treating all children equally regardless of their background?",
+     "m": 1,
+     "a": "The Principles of Equality."
+    },
+    {
+     "q": "How did Buddha first apply this doctrine in his community?",
+     "m": 2,
+     "a": "He applied it in his Bhikkhu Sangha by allowing access to all classes without discrimination."
+    },
+    {
+     "q": "Explain what determines a person's true identity according to Buddha's teachings.",
+     "m": 3,
+     "a": "Deeds, not birth, determine a person's true identity, and truth and righteousness make a person pure."
+    },
+    {
+     "q": "Describe two ways modern individuals reflect Buddha's principles of equality in society today.",
+     "m": 4,
+     "a": "By establishing schools for all children rich and poor, like Kaushik and Pulin Barua did, and by ensuring neglected people and women can participate in education and social life."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you practice fairness and respect toward your classmates from different backgrounds?",
+  "Why is it important to judge people by their good actions rather than their family name?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You see a new classmate sitting alone because of their family background. What do you do?",
+   "options": [
+    {
+     "t": "Invite them to sit and play with you",
+     "ok": true,
+     "say": "You follow Buddha's teaching by treating everyone as an equal."
+    },
+    {
+     "t": "Ignore them like the others do",
+     "ok": false,
+     "say": "This creates social discrimination which Buddha taught against."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 6,
+   "title": "tap everything that showed Buddha's equality",
+   "text": "Select the actions that match Buddha's principles.",
+   "options": [
+    {
+     "t": "Accepting Suniti the sweeper into the Sangha",
+     "ok": true,
+     "say": "Lower-class disciples were welcomed equally."
+    },
+    {
+     "t": "Judging people only by their birth",
+     "ok": false,
+     "say": "Buddha taught that deeds matter, not birth."
+    },
+    {
+     "t": "Establishing the Bhikkhuni Sangha for women",
+     "ok": true,
+     "say": "Women were given equal religious opportunities."
+    },
+    {
+     "t": "Turning away poor workers from the teachings",
+     "ok": false,
+     "say": "All classes had access to the Sangha."
+    },
+    {
+     "t": "Valuing truth and righteousness",
+     "ok": true,
+     "say": "Actions and character make a person pure."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "q",
+   "i": 8
+  }
+ ]
+}

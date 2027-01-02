@@ -1,0 +1,162 @@
+{
+ "1": {
+  "at": "2027-01-02T10:56:49.139Z",
+  "title": "Heritage and Art of Bangladesh",
+  "from": 6,
+  "to": 11,
+  "pages": 6,
+  "read": 6,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 11,
+    "steps": 19,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 19,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   6,
+   11
+  ],
+  "facts": 26,
+  "added": 15,
+  "found": [
+   {
+    "p": 7,
+    "t": "Bangladesh's geography is characterized by silted soil, marshy land, and many rivers."
+   },
+   {
+    "p": 7,
+    "t": "Historically, the region was ruled by the Maurjya dynasty (King Ashoka), the Gupta dynasty (Kings Somudra, Kumar, and Banya Gupta), and the Pal dynasty (Gopal, Dharmapal, Devpal, Mohipal, and Rampal)."
+   },
+   {
+    "p": 7,
+    "t": "Later, the Bormon and Sen dynasties ruled."
+   },
+   {
+    "p": 7,
+    "t": "The area was divided into Goura Kingdom (north-west) and Shomoto (south-east)."
+   },
+   {
+    "p": 7,
+    "t": "Bokhtiar Khilji conquered Bengal in 1204."
+   },
+   {
+    "p": 7,
+    "t": "Siraj-ud-doula was the last independent king."
+   },
+   {
+    "p": 7,
+    "t": "After British rule, India and Pakistan were formed in 1947."
+   },
+   {
+    "p": 8,
+    "t": "Excavated sites include Paharpur, Moynamoti, Mohasthangor, and Nateshwar."
+   },
+   {
+    "p": 8,
+    "t": "Surviving artifacts include iron and copper weapons, crockery, statues, terracotta plaques, stone inscriptions, and royal decrees. These are preserved in museums."
+   },
+   {
+    "p": 8,
+    "t": "Famous ancient buildings include Choto Shona Mosque, Bagha Mosque, Kusumba Mosque, Puthia Rajbari's Mosque, Shatgombuj Mosque, and Khan Jahan Ali's Mosque. These buildings feature terracotta plaques."
+   },
+   {
+    "p": 9,
+    "t": "Many ancient buildings exist, such as Boro Katra, Lalbag fort, Dhakeswari temple, and various mosques and forts across Bangladesh."
+   },
+   {
+    "p": 9,
+    "t": "Folk artists create terracotta dolls, fancy crockery, wooden dolls, and Nokshikantha."
+   },
+   {
+    "p": 9,
+    "t": "Jute bags, tablemats, clay pottery, pitchers, flower vases, and sculptures are also produced."
+   },
+   {
+    "p": 9,
+    "t": "Materials like wood, bamboo, and cane are used for furniture and musical instruments."
+   },
+   {
+    "p": 10,
+    "t": "Many educational institutions teach Arts and Crafts, connecting students to professional industries like advertising, cinema, and interior design."
+   }
+  ],
+  "left": [
+   {
+    "p": 7,
+    "t": "Later, the Bormon and Sen dynasties ruled."
+   },
+   {
+    "p": 7,
+    "t": "The area was divided into Goura Kingdom (north-west) and Shomoto (south-east)."
+   },
+   {
+    "p": 7,
+    "t": "Bokhtiar Khilji conquered Bengal in 1204."
+   },
+   {
+    "p": 7,
+    "t": "Siraj-ud-doula was the last independent king."
+   },
+   {
+    "p": 7,
+    "t": "After British rule, India and Pakistan were formed in 1947."
+   },
+   {
+    "p": 8,
+    "t": "Excavated sites include Paharpur, Moynamoti, Mohasthangor, and Nateshwar."
+   }
+  ],
+  "readIn": 166,
+  "writtenIn": 4823,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    9,
+    157
+   ],
+   "write": [
+    3,
+    400,
+    138
+   ],
+   "3d": [
+    1,
+    3,
+    172
+   ],
+   "add": [
+    6,
+    29,
+    66
+   ],
+   "check": [
+    5,
+    1,
+    0
+   ],
+   "quiz": [
+    3,
+    803,
+    109
+   ]
+  },
+  "score": 91,
+  "before": 94,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 15,
+  "ex": 19,
+  "v": 2
+ }
+}

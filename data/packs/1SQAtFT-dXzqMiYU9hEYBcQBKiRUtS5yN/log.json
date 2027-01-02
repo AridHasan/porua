@@ -1,0 +1,213 @@
+{
+ "2": {
+  "at": "2027-01-02T11:06:49.377Z",
+  "title": "Modals",
+  "from": 58,
+  "to": 74,
+  "pages": 17,
+  "read": 17,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 58,
+    "to": 65,
+    "steps": 8,
+    "q": 10,
+    "asked": 10,
+    "d3": 0
+   },
+   {
+    "from": 66,
+    "to": 74,
+    "steps": 14,
+    "q": 11,
+    "asked": 12,
+    "d3": 0
+   }
+  ],
+  "steps": 22,
+  "q": 21,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 23,
+  "found": [
+   {
+    "p": 58,
+    "t": "Helen Keller was a brilliant girl who could not see, hear or speak."
+   },
+   {
+    "p": 58,
+    "t": "She was able to overcome her difficulties, graduate from college with honours and become a useful citizen."
+   },
+   {
+    "p": 58,
+    "t": "She tried to say pa-pa and ma-ma as a baby."
+   },
+   {
+    "p": 58,
+    "t": "After falling ill with a high fever at nineteen months, she was permanently unable to see and hear."
+   },
+   {
+    "p": 58,
+    "t": "When she was 6 years old, doctors could do nothing for her deafness."
+   },
+   {
+    "p": 58,
+    "t": "Dr Bell suggested writing to the Perkins Institution for the blind in Boston to get help."
+   },
+   {
+    "p": 59,
+    "t": "Modal auxiliary verbs such as can, could, may, might, must, ought to, shall, should, will and would do not change form for different subjects."
+   },
+   {
+    "p": 59,
+    "t": "They behave irregularly in English and are different from normal verbs like work, play or visit."
+   },
+   {
+    "p": 59,
+    "t": "They give additional information about the function of the main verb that follows them."
+   },
+   {
+    "p": 60,
+    "t": "Modal verbs have a great variety of communicative functions."
+   },
+   {
+    "p": 60,
+    "t": "They express certainty, possibility, willingness, obligation, necessity and ability."
+   },
+   {
+    "p": 61,
+    "t": "Modal verbs express functions such as permission, ability, obligation, prohibition, lack of necessity, advice, possibility and probability."
+   },
+   {
+    "p": 61,
+    "t": "Expressions like dare, ought to, had better and need not also frequently behave like modal auxiliaries."
+   },
+   {
+    "p": 62,
+    "t": "Mustn't expresses prohibition or strong negative obligation."
+   },
+   {
+    "p": 62,
+    "t": "May and can express permission or polite requests."
+   },
+   {
+    "p": 63,
+    "t": "The new mobile phone has a removable plastic back panel, a 5.1 inch screen, a 13 megapixel camera, a finger print sensor and is water resistant."
+   },
+   {
+    "p": 65,
+    "t": "Could is used to express possibility or ability within a given condition such as if he studied harder he could pass the exam."
+   },
+   {
+    "p": 67,
+    "t": "Tohin's mother uses must and should to tell him to be at school on time and to go to bed earlier."
+   },
+   {
+    "p": 68,
+    "t": "Exercises train filling in gaps with should, must, and have to."
+   },
+   {
+    "p": 70,
+    "t": "Ought not advises against doing something."
+   },
+   {
+    "p": 71,
+    "t": "Would expresses polite willingness."
+   },
+   {
+    "p": 72,
+    "t": "Must expresses strong obligation or logical conclusion."
+   },
+   {
+    "p": 73,
+    "t": "Need expresses necessity, need not expresses lack of necessity or absence of obligation, and should or ought to expresses moderate obligation and advice."
+   }
+  ],
+  "left": [
+   {
+    "p": 58,
+    "t": "Dr Bell suggested writing to the Perkins Institution for the blind in Boston to get help."
+   },
+   {
+    "p": 59,
+    "t": "Modal auxiliary verbs such as can, could, may, might, must, ought to, shall, should, will and would do not change form for different subjects."
+   },
+   {
+    "p": 59,
+    "t": "They behave irregularly in English and are different from normal verbs like work, play or visit."
+   },
+   {
+    "p": 59,
+    "t": "They give additional information about the function of the main verb that follows them."
+   },
+   {
+    "p": 60,
+    "t": "Modal verbs have a great variety of communicative functions."
+   },
+   {
+    "p": 60,
+    "t": "They express certainty, possibility, willingness, obligation, necessity and ability."
+   },
+   {
+    "p": 61,
+    "t": "Modal verbs express functions such as permission, ability, obligation, prohibition, lack of necessity, advice, possibility and probability."
+   },
+   {
+    "p": 61,
+    "t": "Expressions like dare, ought to, had better and need not also frequently behave like modal auxiliaries."
+   },
+   {
+    "p": 62,
+    "t": "Mustn't expresses prohibition or strong negative obligation."
+   },
+   {
+    "p": 62,
+    "t": "May and can express permission or polite requests."
+   },
+   {
+    "p": 63,
+    "t": "The new mobile phone has a removable plastic back panel, a 5.1 inch screen, a 13 megapixel camera, a finger print sensor and is water resistant."
+   },
+   {
+    "p": 65,
+    "t": "Could is used to express possibility or ability within a given condition such as if he studied harder he could pass the exam."
+   }
+  ],
+  "readIn": 302,
+  "writtenIn": 608,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    2,
+    24,
+    575
+   ],
+   "3d": [
+    2,
+    6,
+    11
+   ],
+   "check": [
+    4,
+    26,
+    13
+   ],
+   "add": [
+    2,
+    9,
+    5
+   ]
+  },
+  "score": 97,
+  "before": 76,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 21,
+  "ex": 22,
+  "v": 2
+ }
+}

@@ -1,0 +1,1024 @@
+{
+ "book": "1gnzNEWFGIHlmIsmlyM5uDyW53lUSKpYb",
+ "no": 1,
+ "title": "The Holy Spirit",
+ "lang": "en",
+ "from": 6,
+ "to": 14,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T11:02:46.157Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "How did frightened disciples locked in a room suddenly become brave preachers understood by people from many different nations?",
+ "goal": "You can explain who the Holy Spirit is, describe the day of Pentecost, and list the gifts and fruits of the Holy Spirit in Christian life.",
+ "summary": [
+  {
+   "h": "The Holy Spirit is the third person of the Holy Trinity",
+   "t": "Look at the worship in church and think of three persons in one divine being. God is one, but exists as three distinct persons. The Holy Spirit is the third person of this Holy Trinity, existing from creation and remaining forever.",
+   "ex": "At St. Mary's Cathedral in Dhaka, believers pray to the Father, the Son, and the Holy Spirit as one God.",
+   "slip": "Some think the Holy Spirit is just a feeling. In fact, He is the third real person of the Holy Trinity.",
+   "key": "The Holy Spirit is the third person of the Holy Trinity.",
+   "p": 6
+  },
+  {
+   "h": "The Holy Spirit makes us holy, strengthens us, and matures our faith as our Helper",
+   "t": "When you try to do right but feel weak, someone beside you can lend a hand. Inside you, God gives a steady presence to guide your steps and grow your trust. This unseen divine guide who makes us holy, strengthens us, and matures our faith is the Holy Spirit as our Helper.",
+   "ex": "When you help a younger classmate solve a hard math problem at your school desk, you give them strength to finish.",
+   "slip": "Some think the Helper is just a human friend giving advice. In truth, the Holy Spirit is God's own power working inside us.",
+   "key": "The Holy Spirit is the Helper who strengthens our faith.",
+   "show": {
+    "k": "flow",
+    "title": "How the Helper works in us",
+    "a": [
+     "Feeling weak",
+     "Inner presence",
+     "Growing trust",
+     "Strong faith"
+    ],
+    "b": [
+     "You cannot do right alone",
+     "The Holy Spirit enters",
+     "Your faith matures steadily",
+     "You live a holy life"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The Holy Spirit descended on the Apostles on the day of Pentecost",
+   "t": "Fifty days after Jesus rose, disciples gathered in a room in Jerusalem. They heard a strong wind and saw tongues of fire on their heads. This event, when the Holy Spirit came upon them, is called the day of Pentecost.",
+   "ex": "During a church gathering in a local parish, believers feel a sudden renewal of strength like the early disciples.",
+   "slip": "Some think the disciples were drunk. Peter explained they were filled with the Holy Spirit.",
+   "key": "On Pentecost, the Holy Spirit descended on the Apostles with wind and fire.",
+   "show": {
+    "k": "flow",
+    "title": "Events on the day of Pentecost",
+    "a": [
+     "Fifty days after resurrection",
+     "Strong wind heard",
+     "Tongues of fire seen",
+     "Speaking foreign languages"
+    ],
+    "b": [
+     "Disciples gathered in Jerusalem",
+     "Disciples heard a rushing sound",
+     "Flames rested on their heads",
+     "Crowds from many nations understood"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The Holy Spirit empowers believers to be preachers",
+   "t": "Think of a shy person suddenly speaking with great courage to a large crowd. Enlightened by the Holy Spirit, the Apostles lost their fear and spoke the truth. This divine power that enables believers to preach is given by the Holy Spirit.",
+   "ex": "Christian youth in Gopalganj share Bible stories with neighbors without any fear.",
+   "slip": "Some think preaching ability comes only from public speaking training. It comes from the power of the Holy Spirit.",
+   "key": "The Holy Spirit empowers believers to be bold preachers.",
+   "show": {
+    "k": "compare",
+    "title": "Before Pentecost | After Pentecost",
+    "a": [
+     "State of mind",
+     "Action",
+     "Public response"
+    ],
+    "b": [
+     "Hiding in fear behind locked doors",
+     "Staying silent",
+     "None"
+    ],
+    "c": [
+     "Brave and enlightened",
+     "Preaching loudly to crowds",
+     "Many baptized"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The disciples were hiding in fear and praying before Pentecost",
+   "t": "Lock the door of your room and pull the curtains when you are afraid someone might hurt you. The followers of Jesus locked themselves inside a room in Jerusalem, praying quietly because they were terrified of enemies. Before receiving power from above, they stayed hidden and worried about what might happen next.",
+   "ex": "During a loud thunderstorm in Dhaka, small birds hide quietly under the roof tiles until the wind stops.",
+   "slip": "Many think the disciples were walking boldly in the streets all along. In fact, they were hiding behind locked doors in deep fear.",
+   "key": "Before the Holy Spirit came, the disciples hid in fear.",
+   "p": 7
+  },
+  {
+   "h": "The Holy Spirit arrived with wind, fire, and foreign languages on Pentecost",
+   "t": "Ten days after Jesus went up to Heaven, his followers gathered together in a room. Suddenly they heard a roaring sound like a strong wind and saw small flames of fire resting on their heads. Filled by the power of the Holy Spirit, they instantly began speaking in different foreign languages they had never learned.",
+   "ex": "At a crowded railway station in Kamalapur, people speak many different languages like Bengali, English, and Sylheti all at once.",
+   "slip": "Some believe the disciples just mumbled words they memorized. In fact, the Holy Spirit enabled them to speak entirely new foreign languages on the spot.",
+   "key": "On Pentecost, wind, fire, and new languages marked the Spirit's arrival.",
+   "show": {
+    "k": "parts",
+    "title": "Signs of Pentecost",
+    "a": [
+     "Strong wind",
+     "Tongues of fire",
+     "Foreign languages"
+    ],
+    "b": [
+     "Heard by everyone gathered",
+     "Resting on their heads",
+     "Spoken by the Spirit's power"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A large crowd in Jerusalem was amazed to hear their own languages",
+   "t": "Walk through a market where traders from distant towns speak your exact village dialect. A large crowd of Jewish people who had traveled from many different nations gathered in Jerusalem. They were completely amazed because each person heard the disciples speaking in their very own native language.",
+   "ex": "A tourist visiting the historic Shat Gombuj Mosque in Bagerhat hears a guide speaking fluent German.",
+   "slip": "Many think the crowd spoke only one local tongue. In truth, visitors from many nations all heard their distinct native languages.",
+   "key": "The crowd in Jerusalem was amazed to hear their own languages.",
+   "p": 7
+  },
+  {
+   "h": "Peter explained that the event fulfilled the prophet Joel's words",
+   "t": "Look at a dark cloud and remember the weather forecast that promised rain today. When people in the crowd mocked the disciples, Peter stood up bravely before everyone. He explained that they were not drunk on wine, but that this amazing event was the exact fulfillment of what the ancient prophet Joel had written.",
+   "ex": "A student reads an old letter from their grandfather that predicts a new bridge will open across the river.",
+   "slip": "Some think the disciples had been drinking alcohol. In fact, Peter proved they were filled with the Holy Spirit as prophesied long ago.",
+   "key": "Peter showed that Joel's prophecy was fulfilled that day.",
+   "p": 7
+  },
+  {
+   "h": "We receive the Holy Spirit through sacraments",
+   "t": "Think of pouring clean water over someone to wash and welcome them into a family. Baptism, Holy Communion, and Confirmation are important sacraments through which we receive the Holy Spirit. Baptism washes away original sin and makes us children of God.",
+   "ex": "A child in a church in Barisal receives baptism to begin their life as a child of God.",
+   "slip": "Some think sacraments are only traditional ceremonies. They are holy acts through which we receive the Holy Spirit.",
+   "key": "Baptism, Holy Communion, and Confirmation are sacraments of the Holy Spirit.",
+   "show": {
+    "k": "tree",
+    "title": "Sacraments receiving the Holy Spirit",
+    "a": [
+     "Baptism",
+     "Holy Communion",
+     "Confirmation"
+    ],
+    "b": [
+     "Washes away original sin",
+     "Nourishes spiritual life",
+     "Gives the Holy Spirit in fullness"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Enlightened by the Holy Spirit, the Apostles lost their fear and corrected mistakes",
+   "t": "Switch on a bright electric lamp in a dark room so you can see where everything is placed. Touched by the Holy Spirit, the inner darkness and worry of the Apostles vanished completely. With their fear gone, they boldly corrected people's mistakes and taught the true way of God.",
+   "ex": "A shy child who was afraid to speak in class suddenly raises their hand to answer the teacher's question correctly.",
+   "slip": "Many think the Apostles grew brave through their own natural courage. In truth, the Holy Spirit removed their fear and enlightened them.",
+   "key": "Enlightened by the Spirit, the Apostles lost their fear.",
+   "show": {
+    "k": "compare",
+    "title": "Before Spirit | After Spirit",
+    "a": [
+     "State of mind",
+     "Action",
+     "Attitude"
+    ],
+    "b": [
+     "Hiding in fear",
+     "Staying quiet",
+     "Unsure"
+    ],
+    "c": [
+     "Fear disappeared",
+     "Correcting mistakes",
+     "Boldly teaching"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Peter spoke loudly to the crowd, revealing the truth and leading many to baptism",
+   "t": "Stand on a raised platform in your school yard and speak clearly so everyone on the field hears you. Peter, who had earlier been afraid to admit he knew Jesus, now stood tall and spoke loudly to the entire crowd. He revealed God's truth so clearly that many people believed and asked to be baptized.",
+   "ex": "A teacher calls out loudly across the playground to stop a fight and guide the children to play nicely together.",
+   "slip": "Some think Peter whispered his message to a few close friends. In fact, he spoke loudly to a huge public crowd.",
+   "key": "Peter's bold speech led many people to baptism.",
+   "show": {
+    "k": "flow",
+    "title": "Peter's public witness",
+    "a": [
+     "Speaking loudly",
+     "Revealing truth",
+     "People believing",
+     "Baptism"
+    ],
+    "b": [
+     "Everyone hears him",
+     "Explaining God's word",
+     "Hearts are touched",
+     "Water washes them"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Inspiration in Christianity is divine power from God",
+   "t": "Feel the strong current of a large river pushing your boat forward without any effort from your oars. When Christian writers and speakers share God's message, the energy and wisdom do not come from their own minds. This invisible divine power from God that moves people to speak and write His truth is called inspiration.",
+   "ex": "Wind filling the white sails of a wooden fishing boat on the Padma river, pushing it swiftly forward.",
+   "slip": "Many think inspiration is just a clever human idea or poetic talent. In truth, Christian inspiration is divine power directly from God.",
+   "key": "Inspiration is divine power given by God.",
+   "p": 8
+  },
+  {
+   "h": "God is the source of all power and has a master plan to redeem humanity",
+   "t": "Look at the main electricity power station in your district that sends current to every house and school. God is the ultimate source of all power and strength in the universe. He holds a complete master plan for the redemption, or saving, of all humanity from sin.",
+   "ex": "An engineer consulting a detailed blueprint on a table to build a safe bridge across a wide canal.",
+   "slip": "Some believe human beings saved themselves through their own clever rules. In fact, God alone is the source of power and has a master plan of redemption.",
+   "key": "God is the source of power and has a plan to redeem humanity.",
+   "p": 8
+  },
+  {
+   "h": "No one can say 'Jesus is Lord' except by the Holy Spirit",
+   "t": "Try to lift a heavy sack of rice by yourself when your muscles are completely tired. Saint Paul teaches that truly acknowledging Jesus as Lord is something humans cannot do by their own weak strength. Only when the Holy Spirit works inside a person can they sincerely confess that Jesus is Lord.",
+   "ex": "A small key turning a heavy iron padlock open because someone inserted it correctly and applied gentle pressure.",
+   "slip": "Many think anyone can call Jesus Lord just by repeating the letters with their lips. In truth, true confession comes only through the Holy Spirit.",
+   "key": "Only by the Holy Spirit can we truly call Jesus Lord.",
+   "p": 9
+  },
+  {
+   "h": "The Holy Spirit strengthens our hearts, inspires us to know God, and deepens our faith",
+   "t": "Press your hand against your chest and feel your steady heartbeat giving you life energy. The Holy Spirit strengthens our hearts when we feel weak inside. He inspires us to know God personally and deepens our faith day by day.",
+   "ex": "Water soaking slowly into the roots of a mango tree during the monsoon season, making it firm in the ground.",
+   "slip": "Some think faith grows entirely through reading books without inner help. In fact, the Holy Spirit must strengthen and inspire our hearts.",
+   "key": "The Holy Spirit strengthens our hearts and deepens our faith.",
+   "show": {
+    "k": "tree",
+    "title": "Work of the Spirit in our hearts",
+    "a": [
+     "Strengthening",
+     "Inspiring",
+     "Deepening"
+    ],
+    "b": [
+     "Giving inner courage",
+     "Knowing God closely",
+     "Growing our faith"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The Holy Spirit is always present in the church to bring unity, peace, and justice",
+   "t": "Sit inside a quiet church building and feel the calm atmosphere surrounding you. The Holy Spirit is always present inside the church, inspiring every believer to walk the true path. He gives us strength to face pain, sorrows, and tests while establishing unity, peace, and justice among us.",
+   "ex": "Village elders sitting together under a banyan tree in Sylhet to settle a disagreement fairly and restore peace.",
+   "slip": "Many think peace and justice happen simply by human agreements. In truth, the Holy Spirit is always present in the church to establish them.",
+   "key": "The Holy Spirit brings unity, peace, and justice to the church.",
+   "show": {
+    "k": "tree",
+    "title": "Fruits of the Spirit in the Church",
+    "a": [
+     "Unity",
+     "Peace",
+     "Justice"
+    ],
+    "b": [
+     "Bringing people together",
+     "Calming all troubles",
+     "Fairness for everyone"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The Holy Spirit gives different gifts for the common good",
+   "t": "Look at a human body where each part has a different job to help the whole. God gives different gifts through the Holy Spirit for the common good of the church. These include wisdom, knowledge, faith, healing, and prophecy.",
+   "ex": "A church member with the gift of teaching helps children in Sunday school understand Bible verses.",
+   "slip": "Some think spiritual gifts are only for personal pride. They are given for the common good of all.",
+   "key": "The Holy Spirit distributes various gifts for the common good.",
+   "show": {
+    "k": "sum",
+    "title": "Gifts of the Holy Spirit",
+    "a": [
+     "Wisdom and Knowledge",
+     "Faith and Healing",
+     "Prophecy and Tongues"
+    ],
+    "b": [
+     "To guide believers correctly",
+     "To heal and strengthen the sick",
+     "To proclaim God's word clearly"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "God gives different gifts through the Holy Spirit for the common good",
+   "t": "Look at a carpenter, a potter, and a weaver in your village market, each doing a different useful job. God gives different special abilities to different people through the Holy Spirit. These gifts are given not for showing off, but for the common good of everyone.",
+   "ex": "Different students in a classroom bringing their own skills in drawing, singing, and mathematics to decorate the school stage.",
+   "slip": "Some think spiritual gifts are given so individuals can feel superior to others. In truth, every gift is given strictly for the common good.",
+   "key": "God gives different gifts through the Spirit for the common good.",
+   "show": {
+    "k": "tree",
+    "title": "Gifts of the Holy Spirit",
+    "a": [
+     "Wisdom and knowledge",
+     "Faith and healing",
+     "Miracles and prophecy",
+     "Discernment and tongues"
+    ],
+    "b": [
+     "Understanding God's mind",
+     "Curing the sick",
+     "Doing mighty works and speaking God's word",
+     "Telling spirits apart and speaking foreign languages"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1gnzNEWFGIHlmIsmlyM5uDyW53lUSKpYb/p/1-17-165c698c.jpg",
+    "p": 10,
+    "w": 709,
+    "h": 620,
+    "cap": "Twelve Fruits of the Holy Spirit"
+   }
+  },
+  {
+   "h": "The church is like a body with many parts forming one body in Christ",
+   "t": "Wiggle your fingers, blink your eyes, and stamp your feet to see how different parts work together. Saint Paul explains that the church is like a human body with many different parts. Though we are many separate people, we form one single body united in Christ.",
+   "ex": "A eleven-player football team in a local match where defenders, midfielders, and strikers work as one team to win.",
+   "slip": "Many think every church member must have the exact same role. In fact, we are many different parts forming one body.",
+   "key": "We are many parts forming one body in Christ.",
+   "show": {
+    "k": "compare",
+    "title": "Human Body | Church Body",
+    "a": [
+     "Eyes and hands",
+     "Many distinct organs",
+     "Working together"
+    ],
+    "b": [
+     "See and touch",
+     "Different body parts",
+     "One living person"
+    ],
+    "c": [
+     "Different believers",
+     "Various roles",
+     "One body in Christ"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "We are all baptized by one Spirit into one body",
+   "t": "Dip different cloth items into a basin filled with the same clean blue dye until they all share the color. No matter our background or language, every believer undergoes baptism. We are all baptized by one and the same Holy Spirit into one united body.",
+   "ex": "Children from different families in a neighborhood wearing the exact same school uniform to class every morning.",
+   "slip": "Some believe different groups have different Holy Spirits. In truth, all believers are baptized by one single Spirit.",
+   "key": "We are all baptized by one Spirit.",
+   "p": 10
+  },
+  {
+   "h": "The seven gifts of the Holy Spirit guide our character",
+   "t": "Think of a student learning important virtues to become a good person and make wise choices in life. God gives us special inner strengths to help us choose right from wrong every day. These are called the seven gifts of the Holy Spirit, which include wisdom, understanding, conscience, fortitude, knowledge, piety, and fear of the Lord. They guide our character so we can live according to God's will.",
+   "ex": "A student in Dhaka uses fortitude to stand up for truth when pressured to cheat on a class test.",
+   "slip": "Some confuse these spiritual gifts with physical talents like singing. In fact, the seven gifts are spiritual strengths given by God.",
+   "key": "The seven gifts are wisdom, understanding, conscience, fortitude, knowledge, piety, and fear of the Lord.",
+   "show": {
+    "k": "bars",
+    "title": "Seven Gifts of the Holy Spirit",
+    "a": [
+     "Wisdom",
+     "Understanding",
+     "Conscience",
+     "Fortitude",
+     "Knowledge",
+     "Piety",
+     "Fear of the Lord"
+    ],
+    "b": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The fruits of the Holy Spirit show in our daily actions",
+   "t": "Look at a healthy tree producing sweet and useful mangoes in an orchard. When the Holy Spirit works in our lives, we produce good character traits. The twelve fruits of the Holy Spirit include love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. These traits show clearly in how we treat our family and neighbors.",
+   "ex": "A Christian farmer in Dinajpur shares his harvest with a hungry neighbor, showing kindness and generosity.",
+   "slip": "Some think we can build a good character entirely on our own. True character grows by letting the Holy Spirit work in us.",
+   "key": "The fruits of the Holy Spirit are love, joy, peace, patience, and other virtues.",
+   "show": {
+    "k": "flow",
+    "title": "How the Spirit works in us",
+    "a": [
+     "Allowing Spirit to work",
+     "Growing character",
+     "Bearing fruits"
+    ],
+    "b": [
+     "Opening our hearts to God",
+     "Developing inner strength",
+     "Showing love, peace, and patience"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Saint Peter encourages adding goodness, knowledge, self-control, endurance, religiousness, brotherly affection, and love to our faith",
+   "t": "Stack building blocks one on top of another to make a tall and sturdy tower. Saint Peter encourages us not to stop at basic belief, but to keep adding good qualities to our faith step by step. We must add goodness, knowledge, self-control, endurance, religiousness, brotherly affection, and love.",
+   "ex": "A farmer adding rich compost, water, and sunlight to a growing rice plant day by day until it produces full grain.",
+   "slip": "Some think having initial faith is enough without practicing any virtues. In fact, Peter urges us to actively add seven virtues to our faith.",
+   "key": "Add goodness, knowledge, self-control, and love to your faith.",
+   "show": {
+    "k": "parts",
+    "title": "Qualities to add to faith",
+    "a": [
+     "Goodness",
+     "Knowledge",
+     "Self-control",
+     "Endurance",
+     "Religiousness",
+     "Brotherly affection",
+     "Love"
+    ],
+    "b": [
+     "Doing right acts",
+     "Understanding God",
+     "Managing desires",
+     "Staying firm in trials",
+     "Devotion to God",
+     "Caring for peers",
+     "The greatest bond"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The Holy Spirit is our Helper and Consoler",
+   "t": "Think of a kind guide helping a lost traveler find the correct path in the dark. Jesus called the Holy Spirit 'The Helper' and 'The Consoler'. The Holy Spirit guides us to truth, comforts us in sorrow, and gives us courage.",
+   "ex": "An elderly Christian widow in Sylhet feels comforted and peaceful during a difficult illness.",
+   "slip": "Some think we are left alone to face life's troubles. The Holy Spirit is always with us as our Helper.",
+   "key": "The Holy Spirit is our Helper and Consoler who guides us to truth.",
+   "p": 12
+  },
+  {
+   "h": "Twelve special qualities show the work of the Holy Spirit in us",
+   "t": "Look at a basket filled with twelve different ripe mangoes from a garden. Each fruit grows from the tree, and these twelve actions grow from the Spirit. They are love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control, generosity, modesty, and chastity. When these twelve fruits fill your life, people see the twelve fruits of the Holy Spirit.",
+   "ex": "Share your tiffin box with a hungry classmate in Dhaka to show love and kindness.",
+   "slip": "Some think only adults can show these fruits. In fact, children show them daily.",
+   "key": "Twelve fruits of the Holy Spirit make our daily actions good.",
+   "show": {
+    "k": "parts",
+    "title": "Twelve fruits of the Holy Spirit",
+    "a": [
+     "Love",
+     "Joy",
+     "Peace",
+     "Patience",
+     "Kindness",
+     "Goodness",
+     "Faithfulness",
+     "Gentleness",
+     "Self-control"
+    ],
+    "b": [
+     "Caring for others",
+     "Glad heart",
+     "Calm mind",
+     "Waiting well",
+     "Being sweet",
+     "Doing right",
+     "Being true",
+     "Soft speech",
+     "Holding back"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Sacraments use plain visible things to show unseen holy gifts",
+   "t": "Pour cool water over dusty hands to wash them clean. In church, special holy rites use simple earthly elements to touch our souls. Water cleanses, oil heals, fire warms, and the cross saves us from sin. We experience the Holy Spirit in sacraments through signs like water, oil, fire, and the cross.",
+   "ex": "During baptism at a church in Barishal, water is poured on the head as a sacred sign.",
+   "slip": "Many think the water itself saves the person. In fact, it is a visible sign of the unseen Holy Spirit.",
+   "key": "Sacraments use water, oil, fire, and the cross as signs.",
+   "show": {
+    "k": "compare",
+    "title": "Visible signs | Unseen holy gifts",
+    "a": [
+     "Water",
+     "Oil",
+     "Fire",
+     "Cross"
+    ],
+    "b": [
+     "Washing dirt",
+     "Healing skin",
+     "Giving warmth",
+     "Marking faith"
+    ],
+    "c": [
+     "Washing sin",
+     "Healing soul",
+     "Warming faith",
+     "Saving life"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The Holy Spirit gave the Apostles power to correct mistakes",
+   "t": "Imagine a teacher gently pointing out an error in your math homework. Long ago, the early followers made wrong choices and strayed from the truth. The breath of God filled the leaders with divine wisdom and bold words. The Apostles were able to correct people's mistakes through the inspiration of the Holy Spirit.",
+   "ex": "Peter spoke to the crowd in Jerusalem and corrected their wrong ways with brave words.",
+   "slip": "Some think the Apostles used angry shouts to fix errors. In fact, they used loving inspiration from the Spirit.",
+   "key": "The Holy Spirit inspired Apostles to correct people's mistakes.",
+   "show": {
+    "k": "flow",
+    "title": "How the Apostles corrected people",
+    "a": [
+     "People make mistakes",
+     "Apostles pray",
+     "Spirit inspires",
+     "Apostles speak truth"
+    ],
+    "b": [
+     "They stray from God",
+     "They ask for help",
+     "Wisdom fills them",
+     "People turn back"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "God's inner guidance makes us strong, kind, and close to Him",
+   "t": "Stand firm against a strong wind blowing across an open field in Pabna. When you let God lead your daily steps, your inner soul grows tough and brave. You treat every person with deep care and feel your heart draw closer to your Creator. Following the guidance of the Holy Spirit strengthens people spiritually, helps them become more humane, and brings them closer to God.",
+   "ex": "Forgive a friend who broke your pen instead of fighting.",
+   "slip": "Many think going to church is enough without inner growth. In fact, true guidance changes how we live.",
+   "key": "Following the Spirit strengthens us and brings us close to God.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of spiritual growth",
+    "a": [
+     "Guidance followed",
+     "Spirit strength",
+     "More humane",
+     "Close to God"
+    ],
+    "b": [
+     "Listen to God",
+     "Soul grows strong",
+     "Love all people",
+     "Walk with God"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "The Holy Spirit gives courage to accept heavy duties and pray",
+   "t": "Feel your heart beat fast when the school headmaster gives you a hard job to lead. When duties feel too big, bow your head and ask God for inner power. The breath of God fills your chest with bravery to finish the task without fear. The Holy Spirit inspires individuals to take on responsibilities, pray for strength, and find courage.",
+   "ex": "A student in Khulna leads the morning prayer assembly with a loud, steady voice.",
+   "slip": "Some think courage comes from our own proud strength. In fact, prayer brings true courage from the Holy Spirit.",
+   "key": "The Holy Spirit inspires us to take duties and find courage.",
+   "show": {
+    "k": "tree",
+    "title": "Gifts for duties",
+    "a": [
+     "Responsibilities",
+     "Prayer",
+     "Courage"
+    ],
+    "b": [
+     "Doing class work",
+     "Asking God in quiet",
+     "Standing up brave"
+    ]
+   },
+   "p": 14
+  }
+ ],
+ "words": [
+  {
+   "w": "Holy Trinity",
+   "m": "One God in three persons: Father, Son, and Holy Spirit."
+  },
+  {
+   "w": "Pentecost",
+   "m": "The day the Holy Spirit descended on the Apostles fifty days after Easter."
+  },
+  {
+   "w": "Sacraments",
+   "m": "Holy rites through which believers receive God's grace."
+  },
+  {
+   "w": "Fortitude",
+   "m": "Spiritual strength and courage to face difficulties."
+  },
+  {
+   "w": "Consoler",
+   "m": "One who comforts those who are sad or troubled."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who is the third person of the Holy Trinity?",
+   "a": "The Holy Spirit."
+  },
+  {
+   "q": "When did the Holy Spirit descend on the Apostles?",
+   "a": "On the day of Pentecost, fifty days after Jesus rose from the dead."
+  },
+  {
+   "q": "What sounds and sights accompanied the descent of the Holy Spirit?",
+   "a": "A strong wind and tongues of fire on their heads."
+  },
+  {
+   "q": "Through which sacrament do we first receive the Holy Spirit?",
+   "a": "Baptism."
+  },
+  {
+   "q": "What did Jesus call the Holy Spirit?",
+   "a": "The Helper and the Consoler."
+  },
+  {
+   "q": "How many fruits of the Holy Spirit are listed in the text?",
+   "a": "Twelve fruits."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which person of the Holy Trinity is the Holy Spirit?",
+   "o": [
+    "First person",
+    "Second person",
+    "Third person",
+    "Fourth person"
+   ],
+   "a": 2,
+   "why": "The text states the Holy Spirit is the third person of the Holy Trinity. Some might mistakenly think He is the first.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "How many days after Jesus rose from the dead did the Apostles receive the Holy Spirit?",
+   "o": [
+    "10 days",
+    "40 days",
+    "50 days",
+    "100 days"
+   ],
+   "a": 2,
+   "why": "Fifty days after Jesus rose, the Apostles received the Spirit on Pentecost. 10 days refers to the time after His ascension.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What did the disciples hear and see when the Holy Spirit descended on Pentecost?",
+   "o": [
+    "Rain and lightning",
+    "Strong wind and tongues of fire",
+    "Thunder and bright stars",
+    "A dove and a loud voice"
+   ],
+   "a": 1,
+   "why": "Notes mention they heard a strong wind and saw tongues of fire on their heads.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What happened to the disciples' fear after the Holy Spirit came upon them?",
+   "o": [
+    "It increased",
+    "It disappeared",
+    "They stayed hidden",
+    "They ran away"
+   ],
+   "a": 1,
+   "why": "Enlightened by the Spirit, their fear disappeared and Peter spoke loudly.",
+   "p": 8,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Through which sacrament do we first receive the Holy Spirit?",
+   "o": [
+    "Confirmation",
+    "Holy Communion",
+    "Baptism",
+    "Marriage"
+   ],
+   "a": 2,
+   "why": "We receive the Holy Spirit first through Baptism, which washes away original sin.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "Which sacrament gives us the Holy Spirit in fullness?",
+   "o": [
+    "Baptism",
+    "Confirmation",
+    "Ordination",
+    "Penance"
+   ],
+   "a": 1,
+   "why": "Through Confirmation, we receive the Holy Spirit in fullness. Baptism is the first reception.",
+   "p": 9,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Why does God give different gifts through the Holy Spirit to people?",
+   "o": [
+    "For personal glory",
+    "For the common good",
+    "To become wealthy",
+    "To rule over others"
+   ],
+   "a": 1,
+   "why": "God gives gifts through the Holy Spirit for the common good, as the church is one body.",
+   "p": 10,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "Which of the following is one of the seven gifts of the Holy Spirit?",
+   "o": [
+    "Fortitude",
+    "Anger",
+    "Pride",
+    "Jealousy"
+   ],
+   "a": 0,
+   "why": "Fortitude is listed as one of the seven gifts, along with wisdom, understanding, and others.",
+   "p": 11,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "How many fruits of the Holy Spirit are mentioned in the detailed chapter notes?",
+   "o": [
+    "Seven",
+    "Ten",
+    "Twelve",
+    "Three"
+   ],
+   "a": 2,
+   "why": "There are twelve fruits listed, including love, joy, peace, and patience.",
+   "p": 12,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "If a Christian student feels weak in faith during a tough trial, what does the Holy Spirit provide?",
+   "o": [
+    "Financial wealth",
+    "Strength and inspiration",
+    "Physical shelter",
+    "Good exam grades"
+   ],
+   "a": 1,
+   "why": "The Holy Spirit strengthens our hearts, deepens faith, and gives strength to face tests.",
+   "p": 9,
+   "lv": 3,
+   "s": 23
+  },
+  {
+   "q": "What was the crowd's reaction when the disciples spoke in foreign languages on Pentecost?",
+   "o": [
+    "They were angry",
+    "They were amazed",
+    "They fell asleep",
+    "They ran away"
+   ],
+   "a": 1,
+   "why": "A large crowd of Jews from many nations gathered in Jerusalem and were amazed to hear their own languages.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What did Peter explain to the crowd when people accused the disciples of being drunk?",
+   "o": [
+    "They had drunk sweet wine",
+    "It was the fulfillment of Joel's words",
+    "They were tired from traveling",
+    "It was a magic trick"
+   ],
+   "a": 1,
+   "why": "Peter explained they were not drunk, but this was the fulfillment of the prophet Joel's words.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "According to St. Paul, what is necessary to be able to say 'Jesus is Lord'?",
+   "o": [
+    "High education",
+    "The Holy Spirit",
+    "Wealthy parents",
+    "Living in Jerusalem"
+   ],
+   "a": 1,
+   "why": "St. Paul says no one can say 'Jesus is Lord' except by the Holy Spirit.",
+   "p": 9,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "How is the church compared in relation to the Holy Spirit's gifts?",
+   "o": [
+    "Like a school with many classes",
+    "Like a body with many parts",
+    "Like a tree with many roots",
+    "Like a house with many rooms"
+   ],
+   "a": 1,
+   "why": "The church is like a body with many parts; though we are many, we form one body in Christ.",
+   "p": 10,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "Why is the Holy Spirit described as the Consoler?",
+   "o": [
+    "He gives us prizes",
+    "He guides us to truth and comforts us",
+    "He builds houses for us",
+    "He fights our enemies"
+   ],
+   "a": 1,
+   "why": "The Consoler guides us to truth and comforts us through difficult times.",
+   "p": 12,
+   "lv": 2,
+   "s": 23
+  }
+ ],
+ "fill": [],
+ "match": [
+  [
+   "Pentecost",
+   "Descent of the Holy Spirit on Apostles"
+  ],
+  [
+   "Baptism",
+   "Washes away original sin"
+  ],
+  [
+   "Fortitude",
+   "One of the seven gifts"
+  ],
+  [
+   "Consoler",
+   "Guides us to truth and comforts us"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Gifts of the Spirit",
+   "Fruits of the Spirit"
+  ],
+  "items": [
+   [
+    "Wisdom",
+    0
+   ],
+   [
+    "Knowledge",
+    0
+   ],
+   [
+    "Fortitude",
+    0
+   ],
+   [
+    "Love",
+    1
+   ],
+   [
+    "Joy",
+    1
+   ],
+   [
+    "Patience",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of receiving and experiencing the Holy Spirit",
+  "items": [
+   "Creation and presence of the Holy Spirit from the beginning",
+   "Descent of the Holy Spirit on the day of Pentecost",
+   "Receiving the Holy Spirit through Baptism",
+   "Receiving the Holy Spirit in fullness through Confirmation",
+   "Bearing fruits of the Spirit in daily life"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rony is a Christian student in Class 8 in Bangladesh. Sometimes he feels afraid to speak about his faith to his friends, and he wonders how the early disciples overcame their fear.",
+   "parts": [
+    {
+     "q": "What event caused the disciples to lose their fear and start preaching boldly?",
+     "m": 1,
+     "a": "The descent of the Holy Spirit on the day of Pentecost."
+    },
+    {
+     "q": "Describe two physical signs that occurred when the Holy Spirit descended on the disciples.",
+     "m": 2,
+     "a": "They heard a strong wind and saw tongues of fire on their heads."
+    },
+    {
+     "q": "Explain how the Holy Spirit helps believers like Rony today when they face difficulties or sorrows.",
+     "m": 3,
+     "a": "The Holy Spirit strengthens our hearts, gives us courage, and provides the strength to face pain, sorrows, and tests."
+    },
+    {
+     "q": "Name four fruits of the Holy Spirit that should be visible in Rony's daily behavior as he interacts with others.",
+     "m": 4,
+     "a": "Love, joy, peace, and patience (or any four from the twelve fruits listed in the text)."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you show kindness and patience to your classmates at school this week?",
+  "When you feel afraid or worried about an exam, how does prayer to the Holy Spirit help you find courage?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What do you do?",
+   "text": "You are asked to talk about your faith in front of your class, but you feel very shy and afraid.",
+   "options": [
+    {
+     "t": "Stay silent and refuse to speak",
+     "ok": false,
+     "say": "You miss the chance to share your faith because of fear."
+    },
+    {
+     "t": "Pray for courage and speak with boldness",
+     "ok": true,
+     "say": "The Holy Spirit fills you with courage just like the Apostles on Pentecost."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 20,
+   "title": "tap everything that is one of the seven gifts of the Holy Spirit",
+   "text": "Select all options that belong to the seven special gifts.",
+   "options": [
+    {
+     "t": "Wisdom",
+     "ok": true,
+     "say": "Wisdom is one of the seven gifts."
+    },
+    {
+     "t": "Singing",
+     "ok": false,
+     "say": "Singing is a talent, not one of the seven gifts."
+    },
+    {
+     "t": "Fortitude",
+     "ok": true,
+     "say": "Fortitude is courage given by the Holy Spirit."
+    },
+    {
+     "t": "Piety",
+     "ok": true,
+     "say": "Piety helps us love and honor God."
+    },
+    {
+     "t": "Painting",
+     "ok": false,
+     "say": "Painting is an art skill, not a spiritual gift."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 6
+  }
+ ]
+}

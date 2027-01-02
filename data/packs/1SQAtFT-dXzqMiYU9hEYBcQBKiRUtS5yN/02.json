@@ -1,0 +1,1318 @@
+{
+ "book": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN",
+ "no": 2,
+ "title": "Modals",
+ "lang": "en",
+ "from": 58,
+ "to": 74,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T11:06:49.377Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you add an s or ed to words like can, must or should when talking about the past or third person?",
+ "goal": "You can correctly identify and use modal auxiliary verbs to express ability, permission, advice, and possibility in English.",
+ "summary": [
+  {
+   "h": "Modals are special auxiliary verbs that do not change form",
+   "t": "Look at ordinary verbs like work which change to works or worked depending on who does the action. Modal auxiliary verbs like can, must and should never take s, ed or ing endings. They always stay in the exact same form for every single subject because they are irregular.",
+   "ex": "You say he can play cricket in Sylhet, never he cans play cricket.",
+   "slip": "Many students add an s to modals for he or she. In fact, modals never change their form.",
+   "key": "Modals never change their form with s, ed or ing.",
+   "show": {
+    "k": "compare",
+    "title": "Normal verb | Modal verb",
+    "a": [
+     "Changes for he or she",
+     "Takes ed for past tense",
+     "Takes ing for continuous"
+    ],
+    "b": [
+     "works / worked / working",
+     "worked",
+     "working"
+    ],
+    "c": [
+     "can / can / can",
+     "can",
+     "can"
+    ]
+   },
+   "p": 59
+  },
+  {
+   "h": "Modals are followed by a bare infinitive without to",
+   "t": "When you put a main verb after a modal, you do not add the word to. You say you must go instead of you must to go. The only common exception is the modal phrase ought to.",
+   "ex": "We can swim in the pond, without putting the word to before swim.",
+   "slip": "Students often add to after modals by mistake like after want. Modals take a bare infinitive.",
+   "key": "Modals take the main verb without the word to.",
+   "show": {
+    "k": "parts",
+    "title": "You should visit Dhaka",
+    "a": [
+     "You",
+     "should",
+     "visit",
+     "Dhaka"
+    ],
+    "b": [
+     "Subject",
+     "Modal verb",
+     "Bare infinitive without to",
+     "Object"
+    ]
+   },
+   "p": 60,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-1-302faaae.jpg",
+    "p": 60,
+    "w": 573,
+    "h": 620,
+    "cap": "A person using a smartphone map"
+   }
+  },
+  {
+   "h": "Can expresses present ability and knowing how to do something",
+   "t": "Think about what you are able to do right now, like speaking English or typing fast on a phone. When you have the personal skill, physical power or capacity to complete an action, we use the modal verb can. This helps show that someone knows how to do a specific task successfully.",
+   "ex": "Our school cricket team can play very well on the field.",
+   "slip": "Some confuse ability with permission. Can for ability means having the skill or physical power.",
+   "key": "Can expresses present ability and skills.",
+   "show": {
+    "k": "parts",
+    "title": "Our school team can play football",
+    "a": [
+     "Our school team",
+     "can",
+     "play",
+     "football"
+    ],
+    "b": [
+     "Subject",
+     "Modal of ability",
+     "Bare infinitive",
+     "Object"
+    ]
+   },
+   "p": 63,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-2-b1fbd392.jpg",
+    "p": 63,
+    "w": 339,
+    "h": 620,
+    "cap": "A modern mobile phone"
+   }
+  },
+  {
+   "h": "Could expresses past ability and polite requests",
+   "t": "Look back at what you were able to do two years ago when you were much younger and smaller. For past abilities that you had then, or for asking polite questions when requesting a favour, we use the past modal form could. This allows us to talk about previous skills or speak very politely.",
+   "ex": "When I was six years old in primary school, I could ride a small bicycle.",
+   "slip": "Students think could is only the past tense of can. It is also used for polite requests and conditional possibilities.",
+   "key": "Could describes past abilities and polite requests.",
+   "show": {
+    "k": "flow",
+    "title": "Using Could for Past Ability",
+    "a": [
+     "Two years ago",
+     "Past ability",
+     "Polite request"
+    ],
+    "b": [
+     "I could not type in Bangla",
+     "I could run five miles when young",
+     "Could I borrow your pen?"
+    ]
+   },
+   "p": 64
+  },
+  {
+   "h": "Must expresses strong obligation and necessity",
+   "t": "Think of important school rules that you cannot break, such as wearing a clean uniform or paying attention in class. When something is absolutely necessary or required by law or duty, we use the strong modal verb must. This tells everyone that an action is strictly required.",
+   "ex": "Students must wear clean school uniforms every day in Dhaka.",
+   "slip": "Students confuse must with should. Must is a strict obligation while should is friendly advice.",
+   "key": "Must shows strong obligation or necessity.",
+   "show": {
+    "k": "bars",
+    "title": "Level of requirement",
+    "a": [
+     "Must",
+     "Should"
+    ],
+    "b": [
+     "100",
+     "50"
+    ]
+   },
+   "p": 58
+  },
+  {
+   "h": "A girl named Helen Keller lived a life of struggle.",
+   "t": "Imagine a girl who cannot see or hear anything. She feels the darkness and the silence around her. This girl was Helen Keller. She could not see, hear, or speak. Because of her illness, she was permanently unable to use her senses.",
+   "ex": "Helen Keller was a brilliant girl. She could not see or hear.",
+   "slip": "Some think she was born that way. Actually, a high fever made her unable to see and hear.",
+   "key": "Helen Keller's story shows us strength.",
+   "show": {
+    "k": "parts",
+    "title": "Helen Keller's life",
+    "a": [
+     "Helen Keller",
+     "Illness at 19 months",
+     "Resulting condition",
+     "Her life",
+     "Her life",
+     "Her life"
+    ],
+    "b": [
+     "A brilliant girl",
+     "High fever at 19 months",
+     "Cannot see, hear, or speak",
+     "A useful citizen",
+     "A useful citizen",
+     "A useful citizen"
+    ]
+   },
+   "p": 58,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-5-5c10a35f.jpg",
+    "p": 58,
+    "w": 538,
+    "h": 620,
+    "cap": "Helen Keller with Anne Sullivan"
+   }
+  },
+  {
+   "h": "Should and ought to give advice and recommendations",
+   "t": "When a friend looks tired or needs guidance with their studies, you suggest what is good for them to do. To offer friendly advice or state what is the right and proper thing to do, we use the modals should or ought to. This helps us guide others toward making good choices.",
+   "ex": "You should study hard before the final examination at school.",
+   "slip": "Students forget that ought needs the preposition to before the main verb.",
+   "key": "Should and ought to are used for giving advice.",
+   "show": {
+    "k": "compare",
+    "title": "Advice modal | Example",
+    "a": [
+     "Should",
+     "Ought to"
+    ],
+    "b": [
+     "You should study hard",
+     "You ought to respect elders"
+    ],
+    "c": [
+     "Direct advice without to",
+     "Advice with preposition to"
+    ]
+   },
+   "p": 59,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-6-a8431124.jpg",
+    "p": 59,
+    "w": 720,
+    "h": 518,
+    "cap": "Tower Bridge in London"
+   }
+  },
+  {
+   "h": "May and can express permission",
+   "t": "Raise your hand in class when you want to ask your teacher for leave to go outside. When asking or giving formal or informal permission to do something, we use the modal verbs may and can. This allows us to know when we are officially allowed to take an action.",
+   "ex": "May I come into the classroom, sir?",
+   "slip": "Some think can is only for ability. Can is also widely used for asking informal permission.",
+   "key": "May and can are used to ask for and give permission.",
+   "show": {
+    "k": "flow",
+    "title": "Asking and granting permission",
+    "a": [
+     "Ask formally",
+     "Ask informally",
+     "Grant permission"
+    ],
+    "b": [
+     "May I come in?",
+     "Can I use your pen?",
+     "Yes, you may."
+    ]
+   },
+   "p": 62,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-7-6102993a.jpg",
+    "p": 62,
+    "w": 663,
+    "h": 620,
+    "cap": "Balloons and Happy Birthday sign"
+   }
+  },
+  {
+   "h": "May and might express uncertainty and permission",
+   "t": "Look at the sky when clouds gather and you say it may rain. If you are even less sure, you say it might rain. Might is also the past tense of may when asking for permission. Use may for a real chance and might for a smaller chance.",
+   "ex": "You might win the prize if you study hard, but it is uncertain.",
+   "slip": "Many think might and may mean the exact same thing, but might shows much lower certainty.",
+   "key": "May is possible; might is less certain.",
+   "show": {
+    "k": "compare",
+    "title": "May | Might",
+    "a": [
+     "Certainty level",
+     "Permission example",
+     "Weather example"
+    ],
+    "b": [
+     "More certain possibility",
+     "May I leave class early?",
+     "It may rain today"
+    ],
+    "c": [
+     "Less certain possibility",
+     "If I finish, I might leave",
+     "It might rain if clouds grow"
+    ]
+   },
+   "p": 66,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-8-43b9f8c8.jpg",
+    "p": 68,
+    "w": 465,
+    "h": 591,
+    "cap": "Cloud with lightning and rain"
+   }
+  },
+  {
+   "h": "Tohin hears his mother give rules for the day",
+   "t": "Listen to your mother telling you to hurry to class before the gate closes. She wants you to be safe and punctual every single morning. When someone in authority tells you what is necessary, we use special helper words. This duty and firm rule is known as obligation.",
+   "ex": "Tohin must submit his math homework to the teacher before the first bell rings.",
+   "slip": "Some think advice and strict rules are the same thing. Rules are mandatory while advice is just helpful.",
+   "key": "Firm rules and duties require strong helper words.",
+   "show": {
+    "k": "flow",
+    "title": "Tohin's morning routine",
+    "a": [
+     "Mother speaks",
+     "Must is used",
+     "School gate",
+     "Class begins"
+    ],
+    "b": [
+     "Tohin must hurry",
+     "Shows strong rule",
+     "Arrive on time",
+     "Ready to learn"
+    ]
+   },
+   "p": 67
+  },
+  {
+   "h": "Must shows strong certainty and necessity",
+   "t": "Feel the heavy traffic rules or school regulations that you cannot break. When something is definitely true or totally necessary, you use must. Students must pass an admission test to study at this school, and you must have a passport to travel.",
+   "ex": "You must wear your school uniform every single morning.",
+   "slip": "Some think must is just a suggestion, but it shows strict necessity or certainty.",
+   "key": "Must means it is required or certainly true.",
+   "show": {
+    "k": "tree",
+    "title": "Uses of Must",
+    "a": [
+     "Certainty",
+     "Necessity",
+     "Strong Recommendation"
+    ],
+    "b": [
+     "This must be the right address",
+     "Students must pass an admission test",
+     "You must take medicine for that cough"
+    ]
+   },
+   "p": 68,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-10-48d8d099.jpg",
+    "p": 68,
+    "w": 465,
+    "h": 501,
+    "cap": "Ratan looking tired and worried"
+   }
+  },
+  {
+   "h": "Practise choosing the correct modal verb in sentences",
+   "t": "Look at an incomplete sentence in your exercise book with a missing helper word. You read the whole sentence to understand the meaning before writing. Selecting the right word for the blank space is called gap filling.",
+   "ex": "You must wear your school uniform properly during assembly at your Dhaka school.",
+   "slip": "Students often guess the missing word without reading the full sentence. Always read the whole context first.",
+   "key": "Read the context carefully before filling in any gap.",
+   "show": {
+    "k": "compare",
+    "title": "obligation | advice",
+    "a": [
+     "Which word fits best",
+     "Rule to follow"
+    ],
+    "b": [
+     "You must study hard",
+     "You should sleep early"
+    ],
+    "c": [
+     "You have to obey",
+     "You ought to rest"
+    ]
+   },
+   "p": 68
+  },
+  {
+   "h": "Must not forbids while do not have to shows no need",
+   "t": "Look at a warning sign that says no smoking allowed. You use must not when an action is strictly forbidden and prohibited. When an action is optional and not required, you use do not have to.",
+   "ex": "You must not touch exposed electric wires, but you do not have to wear shoes indoors.",
+   "slip": "People mix up must not and do not have to, thinking both mean you cannot do it.",
+   "key": "Must not is forbidden; do not have to is optional.",
+   "show": {
+    "k": "compare",
+    "title": "Must not | Do not have to",
+    "a": [
+     "Meaning",
+     "Rule type",
+     "Example"
+    ],
+    "b": [
+     "Forbidden and not allowed",
+     "Strict rule",
+     "You must not eat that"
+    ],
+    "c": [
+     "Not necessary, but allowed",
+     "Personal choice",
+     "You don't have to eat that"
+    ]
+   },
+   "p": 69
+  },
+  {
+   "h": "Should and ought to give advice and recommendations (2)",
+   "t": "Listen to a teacher giving friendly guidance on how to improve your grades. You use should or ought to when suggesting the best thing to do or giving a recommendation. Ought to also expresses strong probability and expectation.",
+   "ex": "You should drink plenty of safe water during hot summer days in Dhaka.",
+   "slip": "Some treat should as an absolute command like must, but it is only advice.",
+   "key": "Should and ought to suggest good advice.",
+   "show": {
+    "k": "flow",
+    "title": "Giving Advice with Should",
+    "a": [
+     "Identify a problem",
+     "Choose best action",
+     "Formulate advice",
+     "Result"
+    ],
+    "b": [
+     "Terrible headache",
+     "See a doctor",
+     "You should see a doctor",
+     "Get proper treatment"
+    ]
+   },
+   "p": 69,
+   "pic": {
+    "f": "1SQAtFT-dXzqMiYU9hEYBcQBKiRUtS5yN/p/2-13-5ad1d967.jpg",
+    "p": 61,
+    "w": 676,
+    "h": 620,
+    "cap": "Family having lunch together"
+   }
+  },
+  {
+   "h": "Have to expresses obligation and certainty",
+   "t": "Think of rules imposed by external authorities like school boards or laws. You use have to to express clear obligation, necessity, and certainty based on facts. The milk has to be stirred continuously so it does not burn on the stove.",
+   "ex": "We have to submit our English assignment by tomorrow morning.",
+   "slip": "Students think have to is past tense, but it is used across tenses with auxiliary verbs.",
+   "key": "Have to shows external necessity.",
+   "p": 69
+  },
+  {
+   "h": "Ought not tells you what is wrong to do",
+   "t": "Imagine running across a busy road in Dhaka while heavy traffic is passing by. Your elder brother warns you that doing this action is harmful and incorrect. Advising someone against a bad choice is called ought not.",
+   "ex": "You ought not to pluck flowers from the garden at Ramna Park.",
+   "slip": "People sometimes write ought to not instead of ought not to. The correct order is always ought not to.",
+   "key": "Ought not advises you against doing a bad action.",
+   "show": {
+    "k": "parts",
+    "title": "You ought not to waste water",
+    "a": [
+     "You",
+     "ought not to",
+     "waste",
+     "water"
+    ],
+    "b": [
+     "Subject",
+     "Advice against",
+     "Action",
+     "Object"
+    ]
+   },
+   "p": 70
+  },
+  {
+   "h": "Will and shall express willingness and prediction",
+   "t": "Make a strong promise to your friend about helping them tomorrow. You use shall and will to show determination, willingness, or future predictions. Will uses the short contracted form 'll very frequently in speech.",
+   "ex": "I will never be late for school again.",
+   "slip": "Some think will only shows future time, but it primarily expresses willingness and intent.",
+   "key": "Will shows willingness, intention, and prediction.",
+   "show": {
+    "k": "tree",
+    "title": "Uses of Will",
+    "a": [
+     "Willingness",
+     "Intention",
+     "Prediction"
+    ],
+    "b": [
+     "I'll wash the dishes",
+     "I'll do my exercises later",
+     "Too much rain will destroy crops"
+    ]
+   },
+   "p": 71
+  },
+  {
+   "h": "Would expresses polite willingness in a kind request",
+   "t": "Think of asking a shopkeeper in New Market very politely for a glass of water. Your voice is soft and respectful because you want to sound very kind. Showing this gentle readiness to do something is called would.",
+   "ex": "Would you lend me your English grammar book for today's class?",
+   "slip": "Learners often use will for polite requests instead of would. Will is too direct and less polite.",
+   "key": "Would shows polite willingness when making requests.",
+   "show": {
+    "k": "parts",
+    "title": "Would you help me please",
+    "a": [
+     "Would",
+     "you",
+     "help",
+     "me"
+    ],
+    "b": [
+     "Polite helper",
+     "Person asked",
+     "Action",
+     "Receiver"
+    ]
+   },
+   "p": 71
+  },
+  {
+   "h": "Can and could show ability and polite permission",
+   "t": "Test your physical strength by seeing if you can swim across a pool. You use can for present ability, permission, and possibility. You use could for past ability, polite permission, and weaker possibilities like rain tomorrow.",
+   "ex": "Could you please lend me your red pen for a moment?",
+   "slip": "Students confuse could as only past tense, forgetting its use in polite requests.",
+   "key": "Can is present ability; could is past or polite.",
+   "show": {
+    "k": "compare",
+    "title": "Can | Could",
+    "a": [
+     "Time frame",
+     "Permission tone",
+     "Example"
+    ],
+    "b": [
+     "Present ability",
+     "Direct permission",
+     "I can swim"
+    ],
+    "c": [
+     "Past ability",
+     "Polite permission",
+     "When younger, I could run fast"
+    ]
+   },
+   "p": 72
+  },
+  {
+   "h": "Must shows strong obligation or a logical conclusion",
+   "t": "See dark clouds gathering quickly over the Padma river before a heavy summer storm. You know for sure that rain is coming very soon based on what you see. This certain fact and strict duty is called must.",
+   "ex": "The teacher's desk is locked, so she must have the key with her.",
+   "slip": "Some think must only talks about rules. It also shows a logical conclusion when facts prove it.",
+   "key": "Must shows strong obligation or certain logical conclusions.",
+   "show": {
+    "k": "compare",
+    "title": "strict rule | certain fact",
+    "a": [
+     "Meaning",
+     "Example sentence",
+     "Key feeling"
+    ],
+    "b": [
+     "Strong obligation",
+     "You must obey safety rules",
+     "It is required"
+    ],
+    "c": [
+     "Logical conclusion",
+     "It must rain today",
+     "It is certain"
+    ]
+   },
+   "p": 72
+  },
+  {
+   "h": "Need and need not express necessity and absence of it",
+   "t": "Check your kitchen basket to see if you have enough potatoes before cooking. When you require something to finish a task, you use need. If the task is already done and you can stop, you use need not so you do not waste effort.",
+   "ex": "You need not buy extra rice because the sack at home is already full.",
+   "slip": "Some use need not with to, saying you need not to go, but it takes no to.",
+   "key": "Need means necessary; need not means no necessity exists.",
+   "show": {
+    "k": "flow",
+    "title": "Checking Kitchen Supplies",
+    "a": [
+     "Check basket",
+     "Find enough food",
+     "Determine necessity",
+     "Action"
+    ],
+    "b": [
+     "Look at potatoes",
+     "Plenty of potatoes",
+     "Not necessary",
+     "You need not buy more"
+    ]
+   },
+   "p": 73
+  },
+  {
+   "h": "Need, need not, should, and ought to express different levels of necessity and advice",
+   "t": "Think of buying extra notebooks when your bag is already full of books. You check if the action is required or if it is just a gentle suggestion. These different shades of duty and advice are called need, need not, should, and ought to.",
+   "ex": "You need not carry your umbrella today because the sky is completely clear.",
+   "slip": "Students often mix up need not with must not. Need not means no obligation, while must not means forbidden.",
+   "key": "Need shows necessity, need not shows absence, and should or ought to gives advice.",
+   "show": {
+    "k": "tree",
+    "title": "Levels of obligation and advice",
+    "a": [
+     "Need",
+     "Need not",
+     "Should",
+     "Ought to"
+    ],
+    "b": [
+     "You need a pen",
+     "You need not run",
+     "You should read",
+     "You ought to rest"
+    ]
+   },
+   "p": 73
+  }
+ ],
+ "words": [
+  {
+   "w": "Modal",
+   "m": "A helping verb expressing necessity, possibility, permission, or advice"
+  },
+  {
+   "w": "Ability",
+   "m": "Possessing the skill, power, or means to do something."
+  },
+  {
+   "w": "Obligation",
+   "m": "An action that is legally or morally required"
+  },
+  {
+   "w": "Permission",
+   "m": "Consent or authorization given to do something."
+  },
+  {
+   "w": "Advice",
+   "m": "An opinion or recommendation offered as a guide to action."
+  },
+  {
+   "w": "Infinitive",
+   "m": "The basic dictionary form of a verb."
+  },
+  {
+   "w": "Prohibition",
+   "m": "The action of forbidding something strictly"
+  },
+  {
+   "w": "Recommendation",
+   "m": "A suggestion or advice about the best course of action"
+  },
+  {
+   "w": "Deduction",
+   "m": "A conclusion reached using available evidence and logical reasoning"
+  },
+  {
+   "w": "Probability",
+   "m": "The extent to which something is likely to happen"
+  }
+ ],
+ "cards": [
+  {
+   "q": "Do modal verbs change their form with s or ed?",
+   "a": "No, modal verbs never change their form."
+  },
+  {
+   "q": "What kind of verb form follows a modal?",
+   "a": "A bare infinitive without the word to (except ought to)."
+  },
+  {
+   "q": "Which modal is used to express past ability?",
+   "a": "Could."
+  },
+  {
+   "q": "What function do should and ought to express?",
+   "a": "Advice."
+  },
+  {
+   "q": "Which modal expresses strong obligation?",
+   "a": "Must."
+  },
+  {
+   "q": "What is the difference between may and might?",
+   "a": "Might expresses a much lower degree of certainty than may."
+  },
+  {
+   "q": "What does must not mean?",
+   "a": "It means an action is strictly forbidden and not allowed."
+  },
+  {
+   "q": "What is the difference between must not and do not have to?",
+   "a": "Must not means forbidden; do not have to means it is not necessary."
+  },
+  {
+   "q": "Which modal verbs are best for giving advice?",
+   "a": "Should and ought to are used to give recommendations and advice."
+  },
+  {
+   "q": "What does need not express?",
+   "a": "It expresses a lack of necessity or absence of obligation."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which sentence shows the correct use of a modal verb with a subject?",
+   "o": [
+    "He cans swim very fast",
+    "He can swims very fast",
+    "He can swim very fast",
+    "He can swimming fast"
+   ],
+   "a": 2,
+   "why": "Modal verbs never change their form or take s or ing suffixes.",
+   "p": 60,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What follows directly after a modal verb in a sentence?",
+   "o": [
+    "An infinitive with to",
+    "A bare infinitive without to",
+    "A past participle",
+    "An adverb"
+   ],
+   "a": 1,
+   "why": "Modals are followed by an infinitive without to, such as must go instead of must to go.",
+   "p": 60,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which modal verb best expresses a strong obligation or rule?",
+   "o": [
+    "Might",
+    "Can",
+    "Must",
+    "May"
+   ],
+   "a": 2,
+   "why": "Must is used to express strong obligation or necessity.",
+   "p": 61,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "If you want to give friendly advice to a tired friend, which modal should you use?",
+   "o": [
+    "Must",
+    "Should",
+    "Can",
+    "Could"
+   ],
+   "a": 1,
+   "why": "Should is used to give recommendations and advice.",
+   "p": 61,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which sentence correctly describes a past ability?",
+   "o": [
+    "I can run five miles when I was young",
+    "I could run five miles when I was young",
+    "I must run five miles when I was young",
+    "I should run five miles when I was young"
+   ],
+   "a": 1,
+   "why": "Could is the correct modal to express an ability in the past.",
+   "p": 65,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which modal verb can be used to make a polite request when borrowing something?",
+   "o": [
+    "Must",
+    "Could",
+    "Should",
+    "Ought"
+   ],
+   "a": 1,
+   "why": "Could is commonly used to ask for permission politely.",
+   "p": 65,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Identify the incorrect sentence among the following options:",
+   "o": [
+    "You should visit the museum",
+    "She musts finish her work",
+    "We can go by steamer",
+    "They may arrive tomorrow"
+   ],
+   "a": 1,
+   "why": "Must never takes an s ending because modal verbs do not change form.",
+   "p": 60,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Which phrase has a preposition to immediately following the modal?",
+   "o": [
+    "You must go",
+    "You should study",
+    "You ought to see",
+    "You can swim"
+   ],
+   "a": 2,
+   "why": "Ought is followed by to before the main verb.",
+   "p": 61,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What function is expressed in the sentence: Can I use your mobile phone?",
+   "o": [
+    "Ability",
+    "Permission",
+    "Past habit",
+    "Obligation"
+   ],
+   "a": 1,
+   "why": "Can is used to ask for permission.",
+   "p": 64,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Which sentence expresses present possibility?",
+   "o": [
+    "We could spend the afternoon just sitting around and talking",
+    "I can swim across the river",
+    "You must obey your parents",
+    "He should consult a doctor"
+   ],
+   "a": 0,
+   "why": "Could is used here to express present possibility.",
+   "p": 65,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Which modal expresses a weaker possibility than 'may'?",
+   "o": [
+    "must",
+    "might",
+    "shall",
+    "will"
+   ],
+   "a": 1,
+   "why": "Might is considerably more uncertain than may.",
+   "p": 66,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What is the past tense of 'may' when used for seeking permission?",
+   "o": [
+    "might",
+    "could",
+    "would",
+    "should"
+   ],
+   "a": 0,
+   "why": "Might is the past tense of may when used in the context of granting or seeking permission.",
+   "p": 66,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "Which sentence correctly shows strong obligation or necessity?",
+   "o": [
+    "Students must pass an admission test.",
+    "You might pass the test.",
+    "You could pass the test.",
+    "You may pass the test."
+   ],
+   "a": 0,
+   "why": "Must expresses necessity and obligation.",
+   "p": 69,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "What does 'You must not eat that' mean?",
+   "o": [
+    "It is optional.",
+    "It is forbidden and not allowed.",
+    "It is recommended.",
+    "It is delicious."
+   ],
+   "a": 1,
+   "why": "Must not indicates prohibition and that an action is forbidden.",
+   "p": 69,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "If something is not required, which phrase should you use?",
+   "o": [
+    "must not",
+    "don't have to",
+    "ought to",
+    "should"
+   ],
+   "a": 1,
+   "why": "Do not have to suggests that someone is not required to do something.",
+   "p": 69,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Which modal verb is best for giving advice or recommendations?",
+   "o": [
+    "must",
+    "should",
+    "might not",
+    "shall"
+   ],
+   "a": 1,
+   "why": "Should is most commonly used to make recommendations or give advice.",
+   "p": 69,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "Akram's flight took 11 hours. What modal fits: 'He ___ be exhausted'?",
+   "o": [
+    "can",
+    "must",
+    "shall",
+    "might not"
+   ],
+   "a": 1,
+   "why": "Must is used for logical conclusions and deductions based on strong evidence.",
+   "p": 73,
+   "lv": 3,
+   "s": 10
+  },
+  {
+   "q": "Which sentence expresses ability in the past?",
+   "o": [
+    "I can swim.",
+    "When I was younger, I could stay up all night.",
+    "I may swim tomorrow.",
+    "I must swim today."
+   ],
+   "a": 1,
+   "why": "Could is used to express ability in the past.",
+   "p": 72,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "What does 'need not' express?",
+   "o": [
+    "Strong obligation",
+    "Lack of necessity",
+    "Future prediction",
+    "Polite permission"
+   ],
+   "a": 1,
+   "why": "Need not expresses lack of necessity or absence of obligation.",
+   "p": 73,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "Which modal expresses a polite request?",
+   "o": [
+    "Must you open the window?",
+    "Could you open the window a bit, please?",
+    "You must open the window.",
+    "You will open the window."
+   ],
+   "a": 1,
+   "why": "Could is used for more polite permission and requests.",
+   "p": 66,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "Why is 'ought to' used in 'This piece of land ought to increase in value'?",
+   "o": [
+    "To show prohibition",
+    "To express probability",
+    "To show past ability",
+    "To give a negative command"
+   ],
+   "a": 1,
+   "why": "Ought to expresses strong probability and assumption.",
+   "p": 70,
+   "lv": 3,
+   "s": 13
+  }
+ ],
+ "fill": [
+  {
+   "t": "Modal verbs never take ___, ed, or ing endings.",
+   "o": [
+    "s",
+    "ly",
+    "es"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Modal verbs are followed by an infinitive without ___.",
+   "o": [
+    "to",
+    "ing",
+    "for"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "She ___ speak Spanish very well now.",
+   "o": [
+    "can",
+    "cans",
+    "canning"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "When I was young, I ___ run five miles.",
+   "o": [
+    "could",
+    "can",
+    "may"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "You ___ finish your homework before going out to play.",
+   "o": [
+    "must",
+    "might",
+    "may"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "You look tired; you ___ take a good rest.",
+   "o": [
+    "should",
+    "mustn't",
+    "can"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "___ I borrow your pen for a moment?",
+   "o": [
+    "Could",
+    "Must",
+    "Shouldn't"
+   ],
+   "a": 0,
+   "s": 7
+  }
+ ],
+ "match": [
+  [
+   "Can",
+   "Present ability"
+  ],
+  [
+   "Could",
+   "Past ability"
+  ],
+  [
+   "Must",
+   "Strong obligation"
+  ],
+  [
+   "Should",
+   "Advice"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Ability and Permission",
+   "Obligation and Advice"
+  ],
+  "items": [
+   [
+    "Can",
+    0
+   ],
+   [
+    "Could",
+    0
+   ],
+   [
+    "May",
+    0
+   ],
+   [
+    "Must",
+    1
+   ],
+   [
+    "Should",
+    1
+   ],
+   [
+    "Ought to",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Characteristics of Modal Verbs",
+  "items": [
+   "Identify the verb as a modal auxiliary",
+   "Check that it does not take s, ed or ing",
+   "Follow it with a bare infinitive without to",
+   "Assign the correct communicative function like ability or advice"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Read about modal verbs and answer the grammar questions based on your daily activities.",
+   "parts": [
+    {
+     "q": "What is a modal verb?",
+     "m": 1,
+     "a": "A special auxiliary verb that gives additional information about the function of the main verb."
+    },
+    {
+     "q": "Why do we say he can swim instead of he cans swim?",
+     "m": 2,
+     "a": "Modal verbs never change their form and do not take an s ending for the third person singular."
+    },
+    {
+     "q": "Give an example of a sentence using must to express obligation.",
+     "m": 3,
+     "a": "Students must wear their school uniforms every day."
+    },
+    {
+     "q": "Explain the difference between can and could with examples.",
+     "m": 4,
+     "a": "Can expresses present ability, such as 'I can type fast now', while could expresses past ability, such as 'I could not type well two years ago'."
+    }
+   ]
+  },
+  {
+   "stem": "Consider school rules and friendly advice given in classrooms in Bangladesh.",
+   "parts": [
+    {
+     "q": "Which modal verb is used to give advice?",
+     "m": 1,
+     "a": "Should or ought to."
+    },
+    {
+     "q": "Write a sentence giving advice to a student who feels tired before exams.",
+     "m": 2,
+     "a": "You should take a good rest during the weekend."
+    },
+    {
+     "q": "Formulate a polite request using a modal verb to borrow a book from a classmate.",
+     "m": 3,
+     "a": "Could I borrow your English grammar book for an hour?"
+    },
+    {
+     "q": "Distinguish between the functions of must and should using suitable examples.",
+     "m": 4,
+     "a": "Must expresses a strong obligation or strict rule, such as 'You must submit your homework on time', whereas should expresses friendly advice or recommendation, such as 'You should read storybooks to improve vocabulary'."
+    }
+   ]
+  },
+  {
+   "stem": "Read about modal verbs and complete the tasks on their usage in daily communication.",
+   "parts": [
+    {
+     "q": "Identify the modal verb in: 'Take your umbrella as it may rain today.'",
+     "m": 1,
+     "a": "may"
+    },
+    {
+     "q": "State the function of 'must' in: 'Students must pass an admission test.'",
+     "m": 2,
+     "a": "It expresses strict necessity and obligation."
+    },
+    {
+     "q": "Explain the difference in meaning between 'You must not park here' and 'You don't have to park here'.",
+     "m": 3,
+     "a": "'You must not park here' means parking is strictly forbidden and prohibited, whereas 'You don't have to park here' means parking is not necessary, but you can if you choose to."
+    },
+    {
+     "q": "Write three sentences using 'should', 'might', and 'have to' to describe rules and weather conditions for a school picnic in Bangladesh.",
+     "m": 4,
+     "a": "We have to get permission from the Headmaster before organizing the picnic. It might rain in the afternoon, so we should carry umbrellas."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What rules must you follow at your school every day?",
+  "What are three things you can do now that you could not do when you were five years old?",
+  "What rules at your school use the modal verb must?",
+  "When your friend asks to borrow your pen, what modal verb do you use to give polite permission?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What do you do?",
+   "text": "Your friend asks if you are able to solve a difficult math puzzle right now.",
+   "options": [
+    {
+     "t": "I can solve it easily.",
+     "ok": true,
+     "say": "Correct! You are showing your present ability."
+    },
+    {
+     "t": "I must solve it.",
+     "ok": false,
+     "say": "Not quite. That shows obligation, not ability."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 0,
+   "title": "tap everything that describes modal verbs",
+   "text": "Identify the true characteristics of modal auxiliary verbs.",
+   "options": [
+    {
+     "t": "They never change form with s",
+     "ok": true,
+     "say": "Correct, modals stay the same."
+    },
+    {
+     "t": "They take ed endings",
+     "ok": false,
+     "say": "Wrong, modals never take ed."
+    },
+    {
+     "t": "They are followed by a bare infinitive",
+     "ok": true,
+     "say": "Correct, no to is used except with ought."
+    },
+    {
+     "t": "They take ing endings",
+     "ok": false,
+     "say": "Wrong, modals never take ing."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 8,
+   "title": "What do you do?",
+   "text": "Dark clouds appear over your home in Dhaka before you walk to school, and you are unsure if rain is coming.",
+   "options": [
+    {
+     "t": "Take an umbrella because it may rain.",
+     "ok": true,
+     "say": "Correct! May shows a real chance of rain."
+    },
+    {
+     "t": "Leave everything behind without worry.",
+     "ok": false,
+     "say": "Incorrect. Clouds mean rain is possible."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 10,
+   "title": "Tap everything that shows strict necessity.",
+   "text": "Select the rules that leave no other choice.",
+   "options": [
+    {
+     "t": "Students must wear school uniform.",
+     "ok": true,
+     "say": "Correct, this is a strict rule."
+    },
+    {
+     "t": "You must breathe air to live.",
+     "ok": true,
+     "say": "Correct, this is a vital necessity."
+    },
+    {
+     "t": "You might read a book if bored.",
+     "ok": false,
+     "say": "Incorrect, this is just an option."
+    },
+    {
+     "t": "You can play outside later.",
+     "ok": false,
+     "say": "Incorrect, this is permission, not necessity."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 60,
+   "x": 0.7,
+   "y": 0.65,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 61,
+   "x": 0.75,
+   "y": 0.8,
+   "k": "q",
+   "i": 2
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Modals are special auxiliary verbs that do not change form",
+   "pages": [
+    58,
+    65
+   ]
+  },
+  {
+   "at": 8,
+   "h": "May and might express uncertainty and permission",
+   "pages": [
+    66,
+    74
+   ]
+  }
+ ]
+}

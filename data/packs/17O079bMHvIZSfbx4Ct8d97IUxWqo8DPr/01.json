@@ -1,0 +1,937 @@
+{
+ "book": "17O079bMHvIZSfbx4Ct8d97IUxWqo8DPr",
+ "no": 1,
+ "title": "Heritage and Art of Bangladesh",
+ "lang": "en",
+ "from": 6,
+ "to": 11,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T10:56:49.139Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You see a beautiful old mosque in your village. It looks very old, but it is still standing strong. How did people build such beautiful things so long ago without modern machines?",
+ "goal": "You can describe the ancient arts of Bangladesh, identify famous historical buildings, and explain how arts and crafts help people earn a living.",
+ "summary": [
+  {
+   "h": "Our study of heritage and art begins with Ahsan Manzil",
+   "t": "Look at the pink palace by the Buriganga river in Dhaka. This is Ahsan Manzil, the famous old home of the Nawabs. It stands as a proud symbol of our rich history. This chapter is titled Heritage and Art of Bangladesh.",
+   "ex": "You can visit Ahsan Manzil in Old Dhaka today to see its grand dome and wide stairs.",
+   "key": "Ahsan Manzil in Dhaka welcomes us into our heritage and art.",
+   "p": 6,
+   "pic": {
+    "f": "17O079bMHvIZSfbx4Ct8d97IUxWqo8DPr/p/1-0-46b48a5a.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 437,
+    "cap": "Ahsan Manzil, Dhaka"
+   }
+  },
+  {
+   "h": "We will learn what ancient and traditional arts can show us",
+   "t": "Think about the old clay dolls and kantha quilts made by your grandmother. We will describe these ancient and traditional fine arts and explain their construction. This helps us understand how art supports our livelihood and daily life.",
+   "ex": "Potters in Sonargaon shape soft river clay into beautiful bowls and horses.",
+   "key": "We learn to describe fine arts, their making, and their use in livelihood.",
+   "p": 6
+  },
+  {
+   "h": "We will identify practical aspects and surviving artworks",
+   "t": "Look around your house for cane stools and woven mats that people use every day. We will identify the practical aspects of these arts and name artworks that have survived over time. Learning this connects us to the skills of our ancestors.",
+   "ex": "Old stone pillars in Paharpur have lasted for centuries to show ancient skill.",
+   "key": "We identify practical art and name artworks that survive over time.",
+   "p": 6
+  },
+  {
+   "h": "Our land has a long and changing history.",
+   "t": "Look at the rivers and marshy lands around you. Many different kings and dynasties ruled this land over many centuries. Each group of rulers brought new styles of art and building. This long history is what we call our heritage.",
+   "ex": "The Maurjya dynasty ruled long ago, before the Pal dynasty and the Mughals.",
+   "slip": "Some think history is just dates. History is actually the story of how people lived and created things.",
+   "key": "Different rulers shaped our history and art.",
+   "show": {
+    "k": "time",
+    "title": "Rulers of Bengal",
+    "a": [
+     "Maurjya Dynasty",
+     "Pal Dynasty",
+     "Mughal Era",
+     "Bangladesh"
+    ],
+    "b": [
+     "King Ashoka",
+     "Gopal and others",
+     "Muslim Sultans",
+     "Liberated in 1971"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The land of Bangladesh is shaped by water and mud.",
+   "t": "Look at the map of our country. You see many rivers and wet, marshy land. This happens because rivers carry fine silt, which is a soft mud, to our plains. This unique land shape is called our geography.",
+   "ex": "The Padma and Jamuna rivers bring thick silt to the fields every year. This makes our soil very fertile for farming.",
+   "slip": "Some think the land is always the same. In fact, the rivers constantly reshape our geography through silt and floods.",
+   "key": "Rivers, silt, and marshes define our geography.",
+   "show": {
+    "k": "flow",
+    "title": "How our land is made",
+    "a": [
+     "Rivers flow down",
+     "Silt settles on land",
+     "Land grows wider",
+     "Geography of Bangladesh"
+    ],
+    "b": [
+     "Water carries mud",
+     "Mud makes soil rich",
+     "The plains expand",
+     "The land is shaped"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Powerful kings once ruled our land",
+   "t": "Look at old maps of our region. Long ago, different groups of kings ruled different times. These groups of rulers are called dynasties. One famous group was the Maurjya dynasty, led by King Ashoka. Then, the Gupta dynasty came with kings like Somudra, Kumar, and Banya Gupta. Finally, the Pal dynasty ruled with kings like Gopal, Dharmapal, Devpal, Mohipal, and Rampal.",
+   "ex": "You can see the names of these kings in many old history books. They built many things that still exist today.",
+   "key": "Dynasties are groups of kings who rule together.",
+   "show": {
+    "k": "tree",
+    "title": "Ancient Dynasties of the Region",
+    "a": [
+     "Maurjya Dynasty",
+     "Gupta Dynasty",
+     "Gupta Kings",
+     "Pal Dynasty",
+     "Pal Kings"
+    ],
+    "b": [
+     "The first group of rulers",
+     "Kings of the second group",
+     "Somudra, Kumar, Banya Gupta",
+     "The third group of rulers",
+     "Gopal, Dharmapal, Devpal, Mohipal, Rampal"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Ancient things are often hidden underground.",
+   "t": "Wars and natural disasters sometimes buried old cities. People dig into the earth to find these lost places. These digging sites are called excavation sites. We find amazing things like old weapons and statues there.",
+   "ex": "Paharpur and Mohasthangor are famous places where we find ancient treasures.",
+   "key": "Excavation helps us find our lost past.",
+   "p": 8,
+   "pic": {
+    "f": "17O079bMHvIZSfbx4Ct8d97IUxWqo8DPr/p/1-6-251b3921.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 552,
+    "cap": "Paharpur Bouddha Bihar"
+   }
+  },
+  {
+   "h": "Old buildings tell stories through clay.",
+   "t": "Look closely at the walls of very old mosques. You might see beautiful patterns made of baked clay. These patterns are called terracotta plaques. They make even simple buildings look like royal palaces.",
+   "ex": "The Shatgombuj Mosque uses beautiful terracotta work.",
+   "slip": "People think terracotta is just mud. It is actually clay that has been hardened by fire.",
+   "key": "Terracotta plaques decorate ancient buildings.",
+   "show": {
+    "k": "parts",
+    "title": "Terracotta Wall",
+    "a": [
+     "Clay",
+     "Baked in fire",
+     "Pattern"
+    ],
+    "b": [
+     "The material",
+     "The process",
+     "The result"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Old items like iron weapons and stone inscriptions survive in museums",
+   "t": "Look at an old brass plate in your house that your grandmother keeps safe. Time passes, but metal weapons, pottery cups, clay statues, carved plaques, and written stones stay behind. These surviving ancient items are called artifacts, and we keep them safe in museums. When you visit a museum, you can touch the past through these objects.",
+   "ex": "The Varendra Research Museum in Rajshahi holds old stone inscriptions and copper weapons from ancient Bengal.",
+   "slip": "Some think artifacts are only things made of gold. In truth, even broken clay pots and iron tools tell us how ancestors lived.",
+   "key": "Artifacts are surviving ancient objects preserved in museums.",
+   "show": {
+    "k": "parts",
+    "title": "Surviving ancient artifacts",
+    "a": [
+     "Iron and copper weapons",
+     "Crockery",
+     "Statues",
+     "Terracotta plaques",
+     "Stone inscriptions",
+     "Royal decrees"
+    ],
+    "b": [
+     "Sharp tools for battle",
+     "Cups and plates for food",
+     "Figures of people or gods",
+     "Baked clay wall panels",
+     "Writing carved on stone",
+     "Official royal orders"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Old mosques and temples feature baked clay terracotta plaques",
+   "t": "Touch the baked brick wall of an old building near your village market and feel the rough patterns. Famous ancient buildings like the Choto Shona Mosque, Bagha Mosque, Kusumba Mosque, Puthia Rajbari Mosque, Shatgombuj Mosque, and Khan Jahan Ali Mosque have these special walls. Their outer surfaces are covered with carved baked clay panels known as terracotta plaques.",
+   "ex": "The Shatgombuj Mosque in Bagerhat uses decorated baked clay plaques around its arched doorways.",
+   "slip": "Many think these old walls were painted with colors. In fact, the designs are carved into wet clay and baked hard like bricks.",
+   "key": "Ancient mosques display detailed terracotta plaques on their brick walls.",
+   "show": {
+    "k": "tree",
+    "title": "Famous ancient buildings with terracotta",
+    "a": [
+     "Choto Shona Mosque",
+     "Bagha Mosque",
+     "Kusumba Mosque",
+     "Puthia Rajbari Mosque",
+     "Shatgombuj Mosque",
+     "Khan Jahan Ali Mosque"
+    ],
+    "b": [
+     "Historic mosque in Chapainawabganj",
+     "Historic mosque in Rajshahi",
+     "Historic mosque in Naogaon",
+     "Historic mosque in Rajshahi",
+     "Historic sixty dome mosque in Bagerhat",
+     "Historic mosque in Bagerhat"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Folk artists use nature to make beautiful things.",
+   "t": "Many people in our villages use art to earn money. They use wood, bamboo, and cane to make furniture. They also make clay pottery and beautiful Nokshikantha. These crafts are a way of life for many families.",
+   "ex": "Making jute bags and clay pitchers is a common craft in many areas.",
+   "key": "Arts and crafts are important for living.",
+   "show": {
+    "k": "tree",
+    "title": "Folk Crafts",
+    "a": [
+     "Clay",
+     "Wood/Cane",
+     "Textiles"
+    ],
+    "b": [
+     "Pottery and vases",
+     "Furniture",
+     "Nokshikantha and sarees"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Forts, temples, and caravanserais tell stories of ancient days",
+   "t": "Walk past the old brick walls of a ruined fort in your city and imagine guards standing there long ago. Many ancient structures still stand across our country, such as Boro Katra by the river, Lalbagh Fort in Dhaka, and the holy Dhakeswari Temple. These various old mosques and forts are our proud heritage buildings.",
+   "ex": "Lalbagh Fort in Dhaka has underground tunnels and watchtowers built during the Mughal period.",
+   "slip": "Some believe all old buildings are just pile of useless bricks. Actually, they are protected monuments showing our architectural history.",
+   "key": "Historic forts and temples like Lalbagh Fort preserve our ancient architecture.",
+   "show": {
+    "k": "parts",
+    "title": "Landmarks of ancient architecture",
+    "a": [
+     "Boro Katra",
+     "Lalbagh Fort",
+     "Dhakeswari Temple",
+     "Various mosques",
+     "Various forts"
+    ],
+    "b": [
+     "Old caravanserai by the Buriganga river",
+     "Mughal fort in Dhaka city",
+     "Ancient Hindu temple in Dhaka",
+     "Places of prayer across districts",
+     "Defensive structures across Bangladesh"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Village artists shape clay dolls and sew Nokshikantha",
+   "t": "Look at the colorful stitched quilt your grandmother uses on cold winter nights. Village folk artists use simple materials from their surroundings to create beautiful things like terracotta dolls, fancy crockery, wooden dolls, and stitched quilts known as Nokshikantha. These handmade items reflect the traditions of rural life.",
+   "ex": "Rural women in Mymensingh spend months stitching colorful floral patterns onto old cloth to make a Nokshikantha.",
+   "slip": "Many think folk crafts are made by big machines in factories. In truth, every doll and quilt is shaped by hand.",
+   "key": "Folk artists craft dolls, pottery, and Nokshikantha by hand.",
+   "show": {
+    "k": "parts",
+    "title": "Handmade creations of folk artists",
+    "a": [
+     "Terracotta dolls",
+     "Fancy crockery",
+     "Wooden dolls",
+     "Nokshikantha"
+    ],
+    "b": [
+     "Toys shaped from baked clay",
+     "Decorative plates and bowls",
+     "Carved toys made of wood",
+     "Traditional embroidered bed quilts"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "17O079bMHvIZSfbx4Ct8d97IUxWqo8DPr/p/1-12-096d2895.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 346,
+    "cap": "Terracotta Plaque on Moynamoti's Shalbon Bihar"
+   }
+  },
+  {
+   "h": "Jute and clay become useful bags, pottery, and vases",
+   "t": "Feel the strong rough fiber of a golden jute sack in your local market. Artisans twist and weave natural fibers and mud to produce jute bags, tablemats, clay pottery, water pitchers, flower vases, and clay sculptures. These everyday items blend usefulness with traditional artistry.",
+   "ex": "Potters in Dhamrai shape river clay on a spinning wheel to make water pitchers.",
+   "slip": "Some think jute is only useful for heavy rope. Actually, designers weave it into fine tablemats and stylish bags.",
+   "key": "Jute and clay are transformed into useful daily objects and art.",
+   "show": {
+    "k": "parts",
+    "title": "Crafted items from jute and clay",
+    "a": [
+     "Jute bags",
+     "Tablemats",
+     "Clay pottery",
+     "Pitchers",
+     "Flower vases",
+     "Sculptures"
+    ],
+    "b": [
+     "Strong bags from golden fiber",
+     "Woven mats for dining tables",
+     "Useful pots baked from mud",
+     "Water jars to keep drinks cool",
+     "Containers to hold fresh flowers",
+     "Artistic figures shaped from clay"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Famous fabrics are known all over the world.",
+   "t": "You might see beautiful sarees at a local market in Bangladesh. Some are famous for their bright colors and fine weaving. Tangail and Jamdani sarees are two special kinds that show great skill. When weavers make these patterns by hand, we call it traditional weaving.",
+   "ex": "A Jamdani saree takes many weeks of careful hand work by skilled artisans.",
+   "slip": "Some think machine-made cloth is the same as handloom sarees. Handloom fabrics have unique textures and traditional patterns made by hand.",
+   "key": "Tangail and Jamdani are our famous handloom fabrics.",
+   "show": {
+    "k": "compare",
+    "title": "Tangail | Jamdani",
+    "a": [
+     "Location",
+     "Design style",
+     "Fame"
+    ],
+    "b": [
+     "Tangail region",
+     "Classic checks and stripes",
+     "Everyday and festive wear"
+    ],
+    "c": [
+     "Sonargaon area",
+     "Intricate floral motifs",
+     "Royal heritage wear"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Art helps build a great society.",
+   "t": "Learning art can lead to many jobs. You can work in advertising, cinema, or even interior design. Artists also sell their work in exhibitions to earn a living. Art makes our culture rich and sophisticated.",
+   "ex": "An artist can earn money by selling a painting at a gallery.",
+   "slip": "Some think art is just a hobby. For many, it is a professional career.",
+   "key": "Art is a way to live and a way to grow.",
+   "show": {
+    "k": "flow",
+    "title": "Career Paths in Art",
+    "a": [
+     "Study Art",
+     "Work in Industry",
+     "Sell Art"
+    ],
+    "b": [
+     "Learn skills",
+     "Work in cinema or design",
+     "Show in exhibitions"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Wood, bamboo, and cane make furniture and instruments",
+   "t": "Sit on a woven cane stool and tap its strong flexible frame with your fingers. Artisans use natural materials like wood, bamboo, and cane to build sturdy furniture and musical instruments. These craft items bring nature directly into our homes through skilled handwork.",
+   "ex": "A village flute player uses a hollow piece of bamboo with finger holes to play sweet melodies.",
+   "slip": "Many think all furniture must be made of iron or plastic. In reality, bamboo and cane furniture is durable and cool for our climate.",
+   "key": "Wood, bamboo, and cane are crafted into furniture and instruments.",
+   "show": {
+    "k": "compare",
+    "title": "Natural materials | Crafted items",
+    "a": [
+     "Wood",
+     "Bamboo",
+     "Cane"
+    ],
+    "b": [
+     "Beds and wooden tables",
+     "Flutes and woven baskets",
+     "Sitting stools and chairs"
+    ],
+    "c": [
+     "Solid carved furniture",
+     "Lightweight musical instruments",
+     "Flexible woven furniture"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Art schools connect student skills to professional industries",
+   "t": "Look at the colorful advertising posters and cinema billboards displayed on your town streets. Many educational institutions teach Arts and Crafts, helping students connect their creative skills to professional industries like advertising, cinema, and interior design. Studying art opens doors to exciting modern careers.",
+   "ex": "Students from the Faculty of Fine Art in Dhaka design film sets and modern company logos.",
+   "slip": "Some believe learning drawing is just a school pastime. In truth, it leads directly to jobs in cinema and design.",
+   "key": "Arts and Crafts education connects students to careers in design and media.",
+   "show": {
+    "k": "flow",
+    "title": "From art school to industry",
+    "a": [
+     "Art school learning",
+     "Developing skills",
+     "Professional industries",
+     "Career work"
+    ],
+    "b": [
+     "Studying drawing and design in class",
+     "Practicing painting and sculpture",
+     "Entering advertising, cinema, and interior design",
+     "Creating professional ads and decorated spaces"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "We test our knowledge with sample questions on stone and folk art",
+   "t": "Try to answer questions about things you see in museums and villages. We check where the Megalyth stone is found and name examples of folk art. This practice helps us remember the key facts from the chapter.",
+   "ex": "A painted terracotta plaque from Mainamati is a wonderful example of folk art.",
+   "slip": "Some think tests are only for grades, but they actually show what parts of our heritage we understand best.",
+   "key": "Sample questions check our knowledge of stones, folk art, and antique fine arts.",
+   "show": {
+    "k": "compare",
+    "title": "Question topics | What they test",
+    "a": [
+     "Megalyth stone",
+     "Folk art",
+     "Life-oriented art",
+     "Antique fine arts"
+    ],
+    "b": [
+     "Its location",
+     "Examples like nakshi kantha",
+     "Art linked to daily life",
+     "Why old art matters"
+    ],
+    "c": [
+     "Where to find it",
+     "Items made by village people",
+     "How people use it",
+     "Their importance today"
+    ]
+   },
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "Heritage",
+   "m": "Our history and traditions passed down."
+  },
+  {
+   "w": "Terracotta",
+   "m": "Beautiful patterns made of baked clay."
+  },
+  {
+   "w": "Excavation",
+   "m": "Digging to find ancient things."
+  },
+  {
+   "w": "Folk Art",
+   "m": "Art made by common people."
+  },
+  {
+   "w": "Nokshikantha",
+   "m": "Beautifully embroidered cloth."
+  },
+  {
+   "w": "Nokshikantha",
+   "m": "Beautifully embroidered cloth."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are some famous ancient buildings in Bangladesh?",
+   "a": "Mosques like Shatgombuj and Bagha Mosque."
+  },
+  {
+   "q": "Who were the rulers of the Pal dynasty?",
+   "a": "Gopal, Dharmapal, Devpal, Mohipal, and Rampal."
+  },
+  {
+   "q": "else",
+   "a": "Terracotta plaques."
+  },
+  {
+   "q": "else",
+   "a": "Paharpur and Mohasthangor."
+  },
+  {
+   "q": "else",
+   "a": "Tangail and Jamdani."
+  },
+  {
+   "q": "q",
+   "a": "Wood, bamboo, and cane."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If a historian wants to find a city buried by a natural disaster, which method should they use?",
+   "o": [
+    "Visit a museum to see artifacts",
+    "Dig into the earth at excavation sites",
+    "Study the patterns on terracotta plaques",
+    "Look at the map of the river silt"
+   ],
+   "a": 1,
+   "why": "Excavation is the process of digging into the earth to find lost places buried by disasters or wars. Visiting a museum shows items already found, but not the city itself.",
+   "p": 8,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "A student thinks terracotta is just wet mud. What is the correct way to explain the difference?",
+   "o": [
+    "Terracotta is mud mixed with paint",
+    "Terracotta is clay hardened by fire",
+    "Terracotta is stone carved into shapes",
+    "Terracotta is wood baked in a kiln"
+   ],
+   "a": 1,
+   "why": "Terracotta is baked clay, which makes it hard. Wet mud is soft and would not survive on walls.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Which of these items would most likely be classified as an artifact in a museum?",
+   "o": [
+    "A new plastic chair from a factory",
+    "A modern painting of a river",
+    "An ancient iron sword from a battle",
+    "A fresh jute bag from the market"
+   ],
+   "a": 2,
+   "why": "Artifacts are surviving ancient objects like iron weapons. A plastic chair is a modern mass-produced item.",
+   "p": 8,
+   "lv": 3,
+   "s": 8
+  },
+  {
+   "q": "Why are the walls of the Shatgombuj Mosque special compared to a modern painted wall?",
+   "o": [
+    "They use bright oil paints",
+    "They are made of smooth plastic",
+    "The designs are carved in baked clay",
+    "The walls are made of solid gold"
+   ],
+   "a": 2,
+   "why": "Ancient mosques use terracotta plaques, which are carved into wet clay and then baked. Modern walls are often painted on the surface.",
+   "p": 8,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "If a village artist wants to make a traditional bed quilt, which craft should they practice?",
+   "o": [
+    "Pottery",
+    "Nokshikantha",
+    "Jamdani weaving",
+    "Terracotta carving"
+   ],
+   "a": 1,
+   "why": "Nokshikantha is the traditional embroidered bed quilt. Jamdani is a type of saree fabric.",
+   "p": 9,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "How does the geography of Bangladesh directly affect the creation of pottery?",
+   "o": [
+    "Rivers bring silt that makes soft clay",
+    "Mountains provide hard stones for pots",
+    "Forests provide wood for the pots",
+    "The sea provides salt for the clay"
+   ],
+   "a": 0,
+   "why": "Rivers carry silt (soft mud) to the plains, which potters use as clay to shape bowls and vases. Mountains are not the primary source of pottery clay here.",
+   "p": 7,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "Which of these is a professional career path for someone who studies Arts and Crafts?",
+   "o": [
+    "Farming in the plains",
+    "Interior design for buildings",
+    "Fishing in the Buriganga",
+    "Cooking traditional foods"
+   ],
+   "a": 1,
+   "why": "Art school leads to careers in cinema, advertising, and interior design. Farming and fishing are not art-based professional industries.",
+   "p": 10,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "What is the main difference between a Jamdani saree and a machine-made cloth?",
+   "o": [
+    "Jamdani is made of plastic",
+    "Jamdani has hand-woven patterns",
+    "Jamdani is only made in factories",
+    "Jamdani is not used for clothing"
+   ],
+   "a": 1,
+   "why": "Jamdani is a traditional handloom fabric with intricate motifs. Machine-made cloth lacks the unique texture of hand-weaving.",
+   "p": 10,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "If you find a stone with writing carved into it from the Pal dynasty, what is it called?",
+   "o": [
+    "A terracotta plaque",
+    "A stone inscription",
+    "A clay sculpture",
+    "A woven tablemat"
+   ],
+   "a": 1,
+   "why": "Writing carved on stone is called a stone inscription. Terracotta is made of baked clay, not stone.",
+   "p": 8,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Which material is best for making a lightweight musical instrument like a flute?",
+   "o": [
+    "Iron",
+    "Bamboo",
+    "Stone",
+    "Clay"
+   ],
+   "a": 1,
+   "why": "Bamboo is a natural material used to make flutes. Iron and stone are too heavy and hard to carve into a hollow flute.",
+   "p": 10,
+   "lv": 3,
+   "s": 16
+  },
+  {
+   "q": "A person claims that all old buildings are just useless piles of bricks. How can you prove them wrong?",
+   "o": [
+    "By saying bricks are expensive",
+    "By showing they are protected monuments",
+    "By painting the bricks a new color",
+    "By replacing them with plastic"
+   ],
+   "a": 1,
+   "why": "Historic buildings like Lalbagh Fort are protected monuments that show our architectural history. Painting them doesn't prove their historical value.",
+   "p": 9,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Which dynasty was the first group of rulers mentioned in the region's history?",
+   "o": [
+    "Pal Dynasty",
+    "Gupta Dynasty",
+    "Maurjya Dynasty",
+    "Mughal Era"
+   ],
+   "a": 2,
+   "why": "The Maurjya dynasty is listed as the first group of rulers. The Pal dynasty came later.",
+   "p": 7,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "If you are visiting the Bagerhat district, which heritage building would you expect to see?",
+   "o": [
+    "Lalbagh Fort",
+    "Shatgombuj Mosque",
+    "Dhakeswari Temple",
+    "Boro Katra"
+   ],
+   "a": 1,
+   "why": "Shatgombuj Mosque and Khan Jahan Ali Mosque are located in Bagerhat. Lalbagh Fort is in Dhaka.",
+   "p": 8,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "What is the purpose of a caravanserai, such as the Boro Katra?",
+   "o": [
+    "To serve as a modern art gallery",
+    "To be an ancient heritage building",
+    "To act as a factory for sarees",
+    "To be a site for digging clay"
+   ],
+   "a": 1,
+   "why": "Boro Katra is an old caravanserai and a proud heritage building. It is not a factory for textiles.",
+   "p": 9,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Which of these is a product of traditional weaving?",
+   "o": [
+    "A clay pitcher",
+    "A Tangail saree",
+    "A wooden doll",
+    "A cane stool"
+   ],
+   "a": 1,
+   "why": "Tangail and Jamdani sarees are products of traditional handloom weaving. Pitchers are made of clay.",
+   "p": 10,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Why is the study of 'Heritage and Art' important for a student's future career?",
+   "o": [
+    "It teaches how to build houses",
+    "It connects skills to design industries",
+    "It helps in learning how to fish",
+    "It is only a hobby for free time"
+   ],
+   "a": 1,
+   "why": "Arts and Crafts education connects students to professional industries like advertising and cinema. It is a career path, not just a hobby.",
+   "p": 10,
+   "lv": 2,
+   "s": 17
+  }
+ ],
+ "fill": [
+  {
+   "t": "The patterns on old walls are called ___.",
+   "o": [
+    "terracotta plaques",
+    "clay walls",
+    "stone carvings"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "___ sarees are famous for their color and design.",
+   "o": [
+    "Tangail",
+    "Silk",
+    "Cotton"
+   ],
+   "a": 0,
+   "s": 14
+  }
+ ],
+ "match": [
+  [
+   "Ahsan Manzil",
+   "Pink palace in Dhaka"
+  ],
+  [
+   "Nokshikantha",
+   "Embroidered bed quilt"
+  ],
+  [
+   "Terracotta",
+   "Baked clay"
+  ],
+  [
+   "Jamdani",
+   "Royal heritage wear"
+  ],
+  [
+   "Excavation",
+   "Digging for lost cities"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Natural Materials",
+   "Handmade Crafts"
+  ],
+  "items": [
+   [
+    "Bamboo",
+    0
+   ],
+   [
+    "Cane",
+    0
+   ],
+   [
+    "Clay",
+    0
+   ],
+   [
+    "Nokshikantha",
+    1
+   ],
+   [
+    "Jamdani Saree",
+    1
+   ],
+   [
+    "Terracotta Doll",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Chronological Order of Dynasties",
+  "items": [
+   "Maurjya Dynasty",
+   "Gupta Dynasty",
+   "Pal Dynasty"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim visits a village in Sonargaon. He sees a potter shaping clay into a vase and a woman stitching a colorful quilt. He also notices an old mosque nearby with carved patterns on the walls.",
+   "parts": [
+    {
+     "q": "What is the process of making the carved patterns on the mosque walls called?",
+     "m": 1,
+     "a": "The process of making carved patterns on the walls using baked clay is called terracotta."
+    },
+    {
+     "q": "Explain how the potter's work is linked to the geography of Bangladesh.",
+     "m": 2,
+     "a": "Bangladesh has many rivers that carry fine silt (soft mud) to the plains. Potters use this silt/clay to shape items like vases and bowls."
+    },
+    {
+     "q": "Describe two different types of folk art mentioned in the stem and their materials.",
+     "m": 3,
+     "a": "1. Pottery: Made from river clay/silt to create vases. 2. Nokshikantha: A traditional embroidered bed quilt made by stitching patterns onto cloth."
+    },
+    {
+     "q": "Why are the mosque and the folk arts considered part of Bangladesh's heritage?",
+     "m": 4,
+     "a": "The mosque is a heritage building because it shows ancient architectural skill through terracotta. Folk arts like pottery and Nokshikantha are heritage because they reflect the traditions, skills of ancestors, and the livelihood of rural people over time."
+    }
+   ]
+  },
+  {
+   "stem": "Sumi is studying for her art exam. She reads about the Maurjya and Pal dynasties and looks at photos of iron weapons and stone inscriptions in a museum.",
+   "parts": [
+    {
+     "q": "What are the surviving ancient objects found in museums called?",
+     "m": 1,
+     "a": "The surviving ancient objects found in museums are called artifacts."
+    },
+    {
+     "q": "What is a dynasty?",
+     "m": 2,
+     "a": "A dynasty is a group of kings who rule together over a period of time, such as the Maurjya or Pal dynasties."
+    },
+    {
+     "q": "How does excavation help us learn about the past?",
+     "m": 3,
+     "a": "Excavation involves digging into the earth to find lost cities or places buried by wars and natural disasters. This allows us to find artifacts like weapons and statues that tell us how people lived."
+    },
+    {
+     "q": "How can Sumi's interest in art and history lead to a professional career in the future?",
+     "m": 4,
+     "a": "By studying Arts and Crafts, Sumi can develop creative skills. These skills can be applied to professional industries such as advertising, cinema, and interior design, allowing her to earn a living as a professional artist or designer."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Do you see any beautiful old patterns or crafts in your home or village?",
+  "What kind of art do you think people in your village make to earn money?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 7,
+   "title": "What do you do?",
+   "text": "You see an old brick wall with beautiful baked clay patterns on an ancient mosque.",
+   "options": [
+    {
+     "t": "Touch the terracotta plaque carefully and observe the design.",
+     "ok": true,
+     "say": "You appreciate the ancient art made by skilled hands long ago."
+    },
+    {
+     "t": "Try to pull off a piece of the old brick.",
+     "ok": false,
+     "say": "That can damage our precious historical heritage."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 10,
+   "title": "tap everything that is a traditional folk craft",
+   "text": "Choose the items made by local village artisans using natural materials.",
+   "options": [
+    {
+     "t": "Nokshikantha",
+     "ok": true,
+     "say": "Embroidered quilts are a famous folk art."
+    },
+    {
+     "t": "Plastic bucket",
+     "ok": false,
+     "say": "This is a modern factory-made plastic item."
+    },
+    {
+     "t": "Clay pottery",
+     "ok": true,
+     "say": "Potters shape wet clay into useful pitchers and vases."
+    },
+    {
+     "t": "Bamboo basket",
+     "ok": true,
+     "say": "Cane and bamboo are woven into practical items."
+    },
+    {
+     "t": "Steel spoon",
+     "ok": false,
+     "say": "This is made in a metal factory."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 8,
+   "x": 0.7,
+   "y": 0.15,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 4
+  }
+ ]
+}
