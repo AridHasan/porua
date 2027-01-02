@@ -1,5 +1,5 @@
 // "Start from the beginning" in the admin panel: takes away every lesson, its questions, its recordings and its record. Books, settings, students and the chosen voice stay.
-// Videos already on YouTube stay public until the new video of the same chapter is up. Only then does the robot make the old one private.
+// Videos already on YouTube stay public until the new video of the same chapter is up. Only then does the robot delete the old one.
 import fs from 'node:fs'; import { ROOT, read, write } from './lib.mjs';
 const at = p => new URL(p, ROOT), n = Object.values(read('packs/index.json', {})).reduce((a, b) => a + (b.chapters?.length || 0), 0), N = read('said/index.json', {}), V = read('videos.json', {}), S = read('settings.json', {});
 fs.rmSync(at('packs/'), { recursive: true, force: true }); write('packs/index.json', {}); write('packs/tests.json', {});

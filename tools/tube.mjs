@@ -26,9 +26,22 @@ export async function upload(file, { title, text, tags = [], lang = 'bn', kids, 
 }
 /** { id: { p: 'public' | 'private' | 'unlisted' | 'gone' | 'failed', n: times watched } } for videos this robot uploaded. */
 export async function numbers(ids) {
-  const out = {}; for (let i = 0; i < ids.length; i += 50) { const part = ids.slice(i, i + 50), j = await call(`${API}/youtube/v3/videos?part=status,statistics&id=${part.join(',')}`).then(r => r.json()); for (const id of part) out[id] = { p: 'gone' }; for (const v of j.items || []) out[v.id] = { p: ['failed', 'rejected', 'deleted'].includes(v.status.uploadStatus) ? 'failed' : v.status.privacyStatus, ...(v.statistics?.viewCount !== undefined ? { n: +v.statistics.viewCount } : {}) }; } return out;
+  const out = {}; for (let i = 0; i < ids.length; i += 50) { const part = ids.slice(i, i + 50), j = await call(`${API}/youtube/v3/videos?part=status,statistics&id=${part.join(',')}`).then(r => r.json()); for (const id of part) out[id] = { p: 'gone' }; for (const v of j.items || []) out[v.id] = { p: ['failed', 'rejected', 'deleted'].includes(v.status.uploadStatus) ? 'failed' : v.status.privacyStatus, ...(v.status.uploadStatus === 'processed' ? { done: 1 } : {}), ...(v.statistics?.viewCount !== undefined ? { n: +v.statistics.viewCount } : {}) }; } return out;
 }
 export const look = async ids => Object.fromEntries(Object.entries(await numbers(ids)).map(([id, x]) => [id, x.p]));
 export const retire = (id, kids) => send('videos?part=status', { id, status: { privacyStatus: 'private', selfDeclaredMadeForKids: !!kids } }, 'PUT');
-export const playlist = (title, text, lang, privacy = 'public') => send('playlists?part=snippet,status', { snippet: { title: cut(title, 140), description: cut(text, 1000), defaultLanguage: lang }, status: { privacyStatus: privacy } }).then(j => j.id);
+/** Deletes a video for good. One that is not there any more is fine too. */
+export const remove = id => call(`${API}/youtube/v3/videos?id=${id}`, { method: 'DELETE' }).catch(e => { if (e.status !== 404) throw e; });
+/** Every video on the channel that this robot made: [{ id, k, reel }]. It is known by the link to its lesson in the description, so videos of your own are never in this list. */
+export async function ours(site) {
+  const c = await call(`${API}/youtube/v3/channels?part=contentDetails&mine=true`).then(r => r.json()), list = c.items?.[0]?.contentDetails?.relatedPlaylists?.uploads, out = []; if (!list || !site) return out; let page = '';
+  for (let i = 0; i < 400; i++) { const j = await call(`${API}/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=${list}${page ? `&pageToken=${page}` : ''}`).then(r => r.json()); for (const x of j.items || []) { const t = x.snippet?.description || '', at = t.indexOf(`${site}#/l/`), m = at >= 0 && t.slice(at + site.length).match(/^#\/l\/([\w-]+)\/(\d+)/); if (m && /NCTB|এনসিটিবি/.test(t)) out.push({ id: x.snippet.resourceId.videoId, k: `${m[1]}:${m[2]}` }); } page = j.nextPageToken; if (!page) break; } return out;
+}
+/** Puts a new video where an older one stood in the playlist, and takes the older one out. */
+export async function takePlace(list, was, now) {
+  const find = id => call(`${API}/youtube/v3/playlistItems?part=id,snippet&playlistId=${list}&videoId=${id}`).then(r => r.json()).then(j => j.items?.[0]), o = await find(was); if (!o) return; const x = now && await find(now); if (x) await send('playlistItems?part=snippet', { id: x.id, snippet: { playlistId: list, position: o.snippet.position, resourceId: { kind: 'youtube#video', videoId: now } } }, 'PUT'); await call(`${API}/youtube/v3/playlistItems?id=${o.id}`, { method: 'DELETE' });
+}
+export const playlist = (title, text, lang, privacy = 'public') => send('playlists?part=snippet,status', { snippet: { title: cut(title, 140), description: cut(text, 4900), defaultLanguage: lang }, status: { privacyStatus: privacy } }).then(j => j.id);
+/** Gives a playlist another name and description. Its address and its videos stay. */
+export const renameList = (id, title, text, lang) => send('playlists?part=snippet', { id, snippet: { title: cut(title, 140), description: cut(text, 4900), defaultLanguage: lang } }, 'PUT');
 export const addTo = (list, id) => send('playlistItems?part=snippet', { snippet: { playlistId: list, resourceId: { kind: 'youtube#video', videoId: id } } });

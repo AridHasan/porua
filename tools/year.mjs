@@ -1,5 +1,5 @@
 // A new school year: which of last year's lessons still fit the new book? compare.mjs looks at the pages; where only little differs, a model says whether it matters for the lesson.
-import fs from 'node:fs'; import path from 'node:path'; import { execFile } from 'node:child_process'; import { promisify } from 'node:util'; import { PDFDocument } from 'pdf-lib'; import { S, I, A, B, O, E } from './ai.mjs'; import { near } from './twin.mjs';
+import { partOf } from './split.mjs'; import { inOrder } from '../js/step.js'; import fs from 'node:fs'; import path from 'node:path'; import { execFile } from 'node:child_process'; import { promisify } from 'node:util'; import { PDFDocument } from 'pdf-lib'; import { S, I, A, B, O, E } from './ai.mjs'; import { near } from './twin.mjs';
 const run = promisify(execFile), TOOL = new URL('./compare.mjs', import.meta.url).pathname; let turn = 0;
 /** At most three comparisons at a time, one for each processor that the robot can spare. */
 let busy = 0; const line = [];
@@ -51,6 +51,6 @@ export async function lastYear({ job, e, old, index, keep, dir, now, fetch, ask,
       if (x.is !== 'same') list.push({ no: c.no, t: c.title, kept: fits ? 1 : 0, n: x.n || 0, ...(read ? { read: 1 } : {}), ...(why ? { why } : {}), ...(what.length ? { what: what.sort((a, b) => (b.kind === 'content') - (a.kind === 'content')).slice(0, 4).map(p => [String(p.before).replace(/\s+/g, ' ').slice(0, 90), String(p.now).replace(/\s+/g, ' ').slice(0, 90)]) } : {}) });
       if (!fits) { fresh++; say(`  ${c.title}: what is taught has changed, so it gets a new lesson`); continue; }
       const h = c.have, root = h.of ? index[h.of]?.chapters.find(k => k.no === (h.on || h.no)) : null, of = root ? h.of : job.prev, from = root || h, by = c.from - from.from; same++; // a lesson that was itself shared points to where it was first written
-      e.chapters.push({ ...h, no: c.no, title: c.title, from: c.from, to: c.to, of, on: from.no, by, link: 1, file: `../${of}/${from.file.split('/').pop().split('#')[0]}#${by},${c.no}` }); }
-    e.chapters.sort((a, b) => a.no - b.no); e.skip = e.skip?.filter(n => !e.chapters.some(c => c.no === n)); gone -= pairs.length + already; /* chapters that are no longer there, or not in any recognisable form */ return { same: same + already, new: fresh + Math.max(0, gone), list: list.slice(0, 30) }; } finally { wipe(); } } };
+      const { cn, ct, pt, ps, lb, lead, stop, ...rest } = h; e.chapters.push({ ...rest, no: c.no, title: c.title, ...partOf(c), from: c.from, to: c.to, of, on: from.no, by, link: 1, file: `../${of}/${from.file.split('/').pop().split('#')[0]}#${by},${c.no}` }); }
+    e.chapters.sort(inOrder); e.skip = e.skip?.filter(n => !e.chapters.some(c => c.no === n)); gone -= pairs.length + already; /* chapters that are no longer there, or not in any recognisable form */ return { same: same + already, new: fresh + Math.max(0, gone), list: list.slice(0, 30) }; } finally { wipe(); } } };
 }

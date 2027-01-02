@@ -48,7 +48,7 @@ export async function mapBooks(now, old) { const [a, b] = await Promise.all([ren
 export function pairUp(map, m) { const o = [...map]; if (map.filter(Boolean).length < map.length * .25) return o; let p = -1; for (let i = 0; i <= o.length; i++) { if (i < o.length && !map[i]) continue; const q = i < o.length ? map[i] : m + 1, from = p < 0 ? 0 : map[p]; if (i - p === q - from) for (let k = p + 1; k < i; k++) o[k] = from + k - p; p = i; } return o; }
 /** The contents of the new book worked out from the old one: the same chapters, at the pages where they begin now. Null when that is not certain, for example because pages were added that may be a new chapter. */
 export function carry(toc, map) {
-  if (!toc?.length) return null; const at = new Map(map.map((o, i) => [o, i + 1]).filter(x => x[0])), n = map.length, out = []; for (const c of toc) { const f = at.get(c.from); if (!f) return null; out.push({ no: c.no, title: c.title, from: f, to: at.get(c.to) || 0 }); }
+  if (!toc?.length) return null; const at = new Map(map.map((o, i) => [o, i + 1]).filter(x => x[0])), n = map.length, out = []; for (const c of toc) { const f = at.get(c.from); if (!f) return null; out.push({ ...c, no: c.no, title: c.title, from: f, to: at.get(c.to) || 0 }); }
   out.forEach((c, i) => { const next = out.filter(x => x.from > c.from).reduce((a, x) => Math.min(a, x.from), n + 1); if (c.to < c.from) c.to = next - 1; }); const first = Math.min(...out.map(c => c.from)), last = Math.max(...out.map(c => c.to)); let run = 0; for (let p = first; p <= last; p++) { run = map[p - 1] ? 0 : run + 1; if (run >= 3) return null; } return out;
 }
 /** The last page before the first chapter is the table of contents. Is it still the same? */

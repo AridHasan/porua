@@ -25,3 +25,9 @@ export function extras(s) {
 }
 /** Everything a step says, for reading aloud and for the tutor. */
 export const words = (s, lang = 'bn') => { const T = (b, e) => lang === 'en' ? e : b; return [s.t, s.show && `${s.show.title.replace('|', T(' ও ', ' and '))}: ${s.show.a.map((a, i) => [a, s.show.b?.[i], s.show.c?.[i]].filter(Boolean).join(', ')).join('; ')}`, s.ex && `${T('উদাহরণ', 'Example')}: ${s.ex}`, s.slip && `${T('ভুল হয়', 'Common mistake')}: ${s.slip}`, s.key && `${T('মনে রেখো', 'Remember')}: ${s.key}`].filter(Boolean).join('\n'); };
+/** The number of a lesson as people see it: 3, or 3.2 for the second lesson of a long chapter. */
+export const noOf = c => c.lb || c.no;
+/** Lessons in the order of the book. */
+export const inOrder = (a, b) => (a.cn || a.no) - (b.cn || b.no) || (a.pt || 0) - (b.pt || 0);
+/** Under its number 3.2 a lesson needs only its topic, not the chapter's name as well. */
+export const shortOf = c => { const t = c.ct && c.title.startsWith(c.ct + ': ') ? c.title.slice(c.ct.length + 2) : ''; return t && !/^(পর্ব|Part) /.test(t) ? t : c.title; };

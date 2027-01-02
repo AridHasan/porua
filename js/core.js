@@ -1,4 +1,5 @@
 // Language, storage and small helpers shared by every screen.
+import { inOrder } from './step.js';
 const fresh = () => ({ me: null, lang: 'bn', sound: true, books: {}, days: {}, cards: {}, gone: {}, quiz: {}, learn: {}, q: {}, lv: {}, mocks: [], draft: null, wseen: {}, large: false, my: {}, made: {}, last: null, best: {}, zone: {}, daily: {}, found: {}, course: {}, want: {}, ok: 0, ava: 0, nick: null, auto: false, hush: 0, t: 0 });
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }, del: k => { try { localStorage.removeItem(k); } catch {} } };
 
@@ -189,7 +190,7 @@ export function chaptersOf(idx, book) {
   const show = (src, l) => (l || []).filter(c => !site.hide.includes(`${src}:${c.no}`));
   const now = show(book.id, idx[book.id]?.chapters).map(c => { if (c.link && S.learn && !S.learn[`${book.id}:${c.no}`]) for (const k of [`${book.prev}:${c.on}`, `${c.of}:${c.on}`]) if (S.learn[k]) { S.learn[`${book.id}:${c.no}`] = { ...S.learn[k] }; break; } /* done in last year's book, and the lesson is the same */ return { ...c, book, src: book.id }; }), key = t => t.replace(/[\s‘’'",.:;()-]/g, '');
   const old = show(book.prev, idx[book.prev]?.chapters).filter(c => !now.some(n => key(n.title) === key(c.title) || n.link && n.of === (c.of || book.prev) && n.on === (c.on || c.no))).map(c => ({ ...c, book, src: book.prev, old: true }));
-  return [...now, ...old].sort((a, b) => a.no - b.no);
+  return [...now, ...old].sort(inOrder);
 }
 export async function lessons(cls = S.me.cls, stream = S.me.stream) {
   const [cat, idx] = await Promise.all([catalog(), packIndex()]);

@@ -25,7 +25,7 @@ export async function narrate(set, { end, best = 75, say = console.log, each = (
   for (const l of jobs) l.sort((x, y) => Math.floor(x.n / 100) - Math.floor(y.n / 100) /* a lesson that is about to be written again waits, or its voice would be wasted */ || x.far - y.far || x.turn - y.turn || x.n - y.n); const todo = jobs.flat(); N.waiting = todo.length; say(`${todo.length} lessons still need a natural voice.`); let made = 0;
   /** Records one lesson. Returns '' or what went wrong. */
   async function one({ b, c, p, k }) {
-    const lang = p.lang || 'bn', voice = await voiceOf(b, lang), old = N.made[k], r = [], notes = [], far = roomy() && fs.mkdtempSync(path.join(os.tmpdir(), 'rec-')), home = f => far ? path.join(far, f.replace('/', '.')) : at(f) /* not in the site's folder while it is unfinished */, tag = { b: b.id, t: b.title, c: b.cls, ch: c.title, no: c.no }, id = 'voice'; let by = ''; T?.now(id, { ...tag, st: 'talk' }); await T?.tick();
+    const lang = p.lang || 'bn', voice = await voiceOf(b, lang), old = N.made[k], r = [], notes = [], far = roomy() && fs.mkdtempSync(path.join(os.tmpdir(), 'rec-')), home = f => far ? path.join(far, f.replace('/', '.')) : at(f) /* not in the site's folder while it is unfinished */, tag = { b: b.id, t: b.title, c: b.cls, ch: c.title, no: c.no, lb: c.lb }, id = 'voice'; let by = ''; T?.now(id, { ...tag, st: 'talk' }); await T?.tick();
     try {
       for (let i = 0; i < reels(p).length; i++) { const B = script(p, i), h = tally(B), t = await talk(bot, B, { cls: b.cls, title: p.title, lang, part: i, of: reels(p).length }); T?.now(id, { ...tag, st: 'voice' }); const parts = await speak(t.say, { voice, lang, share: N.share, cls: b.cls, how: x => { by = x; } }), f = `${b.id}/${c.no}-${i + 1}-${h}-${voice.replace(/\W/g, '').slice(-12)}.m4a`; r.push({ f, h, t: pack(parts, home(f)) }); notes.push(JSON.stringify({ voice, own: Math.round(t.share * 100), say: t.say }, null, 1)); keep(N); }
       const rel = shelve(N, r.map(x => ({ f: x.f, path: home(x.f) })), say); r.forEach((x, i) => { if (rel) return void (x.rel = rel); fs.mkdirSync(path.dirname(at(x.f)), { recursive: true }); if (far) fs.copyFileSync(home(x.f), at(x.f)); fs.writeFileSync(at(x.f.replace('.m4a', '.json')), notes[i]); });
@@ -35,7 +35,7 @@ export async function narrate(set, { end, best = 75, say = console.log, each = (
   let bad = 0; for (const job of todo) {
     if (Date.now() > end) return stop('time'); if (!roomy() && size() > MB) return stop('full', `The recordings have reached ${MB} MB, about as much as the site can hold.`);
     const e = await one(job), { b, c } = job; if (!e) { bad = 0; continue; } if (e.k === 'voice') return stop('limit', 'Google’s free voice is used up for today. The rest follows on the next days.'); if (['quota', 'badkey', 'model'].includes(e.k)) return stop(e.k === 'quota' ? 'limit' : 'error', e.message);
-    T?.error(e, { b: b.id, t: b.title, c: b.cls, ch: c.title, no: c.no }); say(`  ${b.title}, chapter ${c.no}: ${e.message}`); keep(N); if (++bad >= 3) return stop('error', e.message);
+    T?.error(e, { b: b.id, t: b.title, c: b.cls, ch: c.title, no: c.no, lb: c.lb }); say(`  ${b.title}, chapter ${c.no}: ${e.message}`); keep(N); if (++bad >= 3) return stop('error', e.message);
   }
   return stop('ok');
 }
