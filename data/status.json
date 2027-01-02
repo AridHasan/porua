@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-02T16:00:26.102Z",
+ "at": "2027-01-02T16:27:48.045Z",
  "running": true,
  "books": 461,
  "done": 254,
@@ -215,23 +215,23 @@
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
  "chapters": 254,
- "problems": 1,
+ "problems": 0,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 1269,
-   "tokens": 6412436
+   "calls": 1277,
+   "tokens": 6440597
   },
   "gemini-3.5-flash-lite": {
-   "calls": 1151,
-   "tokens": 6267383
+   "calls": 1156,
+   "tokens": 6284638
   },
   "gemma-4-31b-it": {
    "calls": 507,
    "tokens": 1378806
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1438,
-   "tokens": 3528756
+   "calls": 1439,
+   "tokens": 3532590
   },
   "gemini-4-hydrogen": {
    "calls": 19,
@@ -242,92 +242,17 @@
    "tokens": 204294
   },
   "gemini-decision-2": {
-   "calls": 862,
-   "tokens": 4882078
+   "calls": 866,
+   "tokens": 4902264
   },
   "gemini-decision-1": {
    "calls": 247,
    "tokens": 1605653
   },
   "gemini-3.6-flash": {
-   "calls": 21,
-   "tokens": 121887
-  },
-  "gemini-3.1-flash-lite (paid)": {
-   "calls": 17,
-   "tokens": 70089
-  },
-  "gemini-3.1-flash-lite (paid 2)": {
-   "calls": 21,
-   "tokens": 100952
-  },
-  "gemini-3.1-flash-lite (paid 3)": {
-   "calls": 0,
-   "tokens": 0
-  },
-  "gemini-3.1-flash-lite (paid 4)": {
    "calls": 22,
-   "tokens": 115173
-  },
-  "gemini-3.5-flash-lite (paid 3)": {
-   "calls": 0,
-   "tokens": 0
-  },
-  "gemini-3.5-flash-lite (paid)": {
-   "calls": 15,
-   "tokens": 61943
-  },
-  "gemini-3.5-flash-lite (paid 2)": {
-   "calls": 16,
-   "tokens": 82472
-  },
-  "gemini-3.5-flash-lite (paid 4)": {
-   "calls": 9,
-   "tokens": 51532
-  },
-  "gemini-decision-2 (paid 3)": {
-   "calls": 0,
-   "tokens": 0
-  },
-  "gemini-decision-2 (paid)": {
-   "calls": 1,
-   "tokens": 2055
-  },
-  "gemini-decision-2 (paid 2)": {
-   "calls": 3,
-   "tokens": 14636
+   "tokens": 126563
   }
- },
- "paid": {
-  "on": false,
-  "keys": [
-   {
-    "on": false,
-    "calls": 33,
-    "why": "free"
-   },
-   {
-    "on": false,
-    "calls": 40,
-    "why": "free"
-   },
-   {
-    "on": false,
-    "calls": 0,
-    "why": "limit"
-   },
-   {
-    "on": false,
-    "calls": 31,
-    "why": "free"
-   }
-  ],
-  "no": [
-   "ab901799",
-   "1df87fad",
-   "25c5aa2d"
-  ],
-  "why": "free"
  },
  "log": [
   {
