@@ -1,0 +1,909 @@
+{
+ "book": "1urp6lE14gGVFymSOZT1H03Esou8mfV85",
+ "no": 1,
+ "title": "Agriculture in Bangladesh and International Perspectives",
+ "lang": "en",
+ "from": 6,
+ "to": 21,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:35:35.251Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why can some rice plants survive underwater for days while others die quickly?",
+ "goal": "You can explain how agricultural science helps farmers grow more food and adapt to changing environments.",
+ "summary": [
+  {
+   "h": "Agriculture is the foundation of our economy.",
+   "t": "Think about the rice and fish you eat every day. These are our staple foods, the main foods we rely on. Agriculture is the backbone of Bangladesh, supporting our entire economy and people. We grow these foods on our land to feed everyone.",
+   "ex": "Most families in rural Bangladesh grow rice or raise chickens to eat and sell at the local market.",
+   "slip": "People often think agriculture is only about farming rice, but it includes fishing and raising animals too.",
+   "key": "Agriculture is the backbone of our economy.",
+   "show": {
+    "k": "tree",
+    "title": "Our Staple Foods",
+    "a": [
+     "Crops",
+     "Livestock",
+     "Fish"
+    ],
+    "b": [
+     "Rice and Jute",
+     "Poultry and Cattle",
+     "Pond and River fish"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Bangladesh has a rich history of agricultural production",
+   "t": "Look at the jute fields in your village. Bangladesh once produced 75 percent of the world's jute. It still brings in national income and foreign currency today. Our ancestors were the pioneers who started farming here long ago.",
+   "ex": "Many families in Faridpur still rely on jute sales to buy clothes and books.",
+   "slip": "Some think jute is only for sacks, but it is a vital economic pillar.",
+   "key": "Jute is a historic and economic treasure for Bangladesh.",
+   "p": 6
+  },
+  {
+   "h": "Agricultural scientists solve farming problems.",
+   "t": "Scientists study soil, water, and weather to improve how we grow crops. Farmers are also scientists because they watch their fields and test new ways to grow more. This research helps us create better tools and methods for higher production.",
+   "ex": "A farmer choosing the best seeds from a healthy plant to save for next year is doing the work of a scientist.",
+   "slip": "Some think only people in labs are scientists, but farmers who experiment in their fields are scientists too.",
+   "key": "Scientists and farmers work together to improve farming.",
+   "show": {
+    "k": "flow",
+    "title": "How we improve farming",
+    "a": [
+     "Observe",
+     "Research",
+     "Test",
+     "Improve"
+    ],
+    "b": [
+     "Watch the field",
+     "Study the soil",
+     "Try new seeds",
+     "Grow more food"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1urp6lE14gGVFymSOZT1H03Esou8mfV85/p/1-2-768ecb71.jpg",
+    "p": 7,
+    "w": 448,
+    "h": 620,
+    "cap": "Scientists conducting research in a laboratory."
+   }
+  },
+  {
+   "h": "Scientists develop special crop varieties.",
+   "t": "Floods and droughts can destroy a whole year of hard work. Scientists created flood-tolerant rice that stays alive underwater for 10-15 days. They also make varieties that grow well in salty soil or dry weather.",
+   "ex": "Farmers in coastal areas use salinity-tolerant rice to get a harvest even when the soil has salt in it.",
+   "slip": "Students often think all rice is the same, but different types are needed for different weather and soil.",
+   "key": "Special varieties help crops survive harsh weather.",
+   "show": {
+    "k": "compare",
+    "title": "Rice Varieties | Purpose",
+    "a": [
+     "BRRI Dhan 11",
+     "BRRI Dhan 56",
+     "BRRI Dhan 40"
+    ],
+    "b": [
+     "Flood-tolerant",
+     "Drought-tolerant",
+     "Salinity-tolerant"
+    ],
+    "c": [
+     "Survives floods",
+     "Needs little water",
+     "Grows in salt"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Scientists organize farming by studying the land",
+   "t": "Our country has different climates and soil types in various areas. Scientists divided Bangladesh into thirty ecological zones to solve nutritional problems. They study specific needs for each zone to ensure better food growth.",
+   "ex": "A farmer in the dry north needs different advice than one in the wet south.",
+   "slip": "People think all land is the same, but ecological zones prove otherwise.",
+   "key": "Thirty ecological zones help scientists solve local farming problems.",
+   "p": 8
+  },
+  {
+   "h": "Special rice varieties help farmers survive disasters",
+   "t": "Sometimes floods or droughts ruin crops. Scientists created BRRI Dhan 22, 23, 37, and 38 to grow after floods. BRRI Dhan 56 and 57 are special because they survive when water is scarce, which we call drought-tolerant.",
+   "ex": "After a heavy flood in Sylhet, farmers plant these special seeds to recover.",
+   "slip": "Farmers often fear all rice dies in floods, but these varieties are resilient.",
+   "key": "Scientists create rice varieties for specific disaster conditions.",
+   "show": {
+    "k": "tree",
+    "title": "Special Rice Varieties",
+    "a": [
+     "Post-flood varieties",
+     "Drought-tolerant varieties"
+    ],
+    "b": [
+     "BRRI Dhan 22, 23, 37, 38",
+     "BRRI Dhan 56, 57"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Plants can grow from parts of their parents",
+   "t": "Take a cutting from a rose bush and plant it in soil. It grows roots and becomes a new plant exactly like the parent. We call this vegetative propagation because we use a part of the plant instead of a seed. This method works well for banana, mango, litchi, orange, and rose.",
+   "ex": "If you plant a seed from a sweet mango, the new tree might produce sour fruit. Using a branch from the sweet tree ensures the fruit stays sweet.",
+   "slip": "Some think all plants grow best from seeds. Actually, vegetative parts keep the exact traits of the parent plant.",
+   "key": "Vegetative propagation clones the parent plant's best traits.",
+   "show": {
+    "k": "parts",
+    "title": "Plants using vegetative propagation",
+    "a": [
+     "Banana",
+     "Mango",
+     "Litchi",
+     "Orange",
+     "Rose"
+    ],
+    "b": [
+     "Stem or sucker",
+     "Grafted branch",
+     "Grafted branch",
+     "Grafted branch",
+     "Stem cutting"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Scientists study many fields to help our farms",
+   "t": "Think of a farm as a complex machine that needs many experts. Soil scientists study dirt, while entomologists track harmful insects. Genetics experts change plant DNA to make them stronger. These and other branches work together to improve our food supply.",
+   "ex": "When a new disease hits rice fields, plant pathologists identify the germ while breeders create a resistant variety.",
+   "slip": "People think agriculture is only about planting seeds. It is actually a science involving chemistry, biology, and engineering.",
+   "key": "Many scientific branches work together to grow more food.",
+   "show": {
+    "k": "tree",
+    "title": "Branches of Agricultural Science",
+    "a": [
+     "Soil Science",
+     "Genetics",
+     "Plant Breeding",
+     "Entomology",
+     "Plant Pathology"
+    ],
+    "b": [
+     "Checks soil health",
+     "Studies plant DNA",
+     "Creates better crops",
+     "Controls harmful insects",
+     "Treats plant diseases"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Agricultural research covers many different areas",
+   "t": "Scientists do not just look at seeds. They study Crop Botany, Horticulture, Farm Power, and Irrigation to improve our farms. They also research animal husbandry and fish farming to boost meat and protein production.",
+   "ex": "A scientist might test a new pump for irrigation or a new feed for poultry.",
+   "slip": "Many think agriculture is only about plants, but it includes animals and fish.",
+   "key": "Agriculture research includes plants, animals, machines, and water.",
+   "show": {
+    "k": "parts",
+    "title": "Fields of Agricultural Research",
+    "a": [
+     "Crop Botany",
+     "Horticulture",
+     "Farm Power",
+     "Irrigation",
+     "Animal Husbandry",
+     "Fish Farming"
+    ],
+    "b": [
+     "Plant science",
+     "Garden crops",
+     "Machinery",
+     "Water management",
+     "Livestock care",
+     "Fish breeding"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Modernization increases agricultural production.",
+   "t": "In the 1960s, we started using high-yielding varieties instead of old local ones. These new plants need more water and fertilizers to grow big. Today, we have many research institutes like BRRI that help us grow more food on the same land.",
+   "ex": "Using a power pump to irrigate a field allows a farmer to grow a second crop when there is no rain.",
+   "slip": "Many think modern farming just means more chemicals, but it is really about using science to get more food from the same space.",
+   "key": "Modern tools and seeds increase our food supply.",
+   "show": {
+    "k": "flow",
+    "title": "Modernizing Agriculture",
+    "a": [
+     "Old local seeds",
+     "New high-yield seeds",
+     "More water and food",
+     "Higher production"
+    ],
+    "b": [
+     "Low output",
+     "Need more care",
+     "Fertilizers and pumps",
+     "More food for people"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Education and training build our agricultural future",
+   "t": "We have many schools to teach farming skills. Bangladesh Agriculture University started in 1961 in Mymensingh. Institutes like AETI and VTI train field workers to help farmers directly in their villages.",
+   "ex": "A VTI graduate might visit your village to teach how to vaccinate chickens.",
+   "slip": "Some think farming is learned only by doing, but formal training speeds up progress.",
+   "key": "Education and training institutes bring modern science to the field.",
+   "show": {
+    "k": "flow",
+    "title": "Agricultural Training Path",
+    "a": [
+     "Universities",
+     "Training Institutes",
+     "Field Workers",
+     "Farmers"
+    ],
+    "b": [
+     "High-level research",
+     "Practical skills",
+     "Direct support",
+     "Better crops"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Universities lead the way in agricultural research",
+   "t": "Bangladesh has eight specialized universities dedicated to agriculture and veterinary science. These centers study how to make rice, wheat, and maize grow faster. They also test foreign plants and animals to see if they thrive in our climate.",
+   "ex": "Scientists at these universities brought new high-yield fish species that now support many rural families.",
+   "slip": "Some believe farming knowledge only comes from experience. Formal research is needed to solve modern challenges like climate change.",
+   "key": "Eight universities drive our agricultural progress through research.",
+   "p": 11
+  },
+  {
+   "h": "Research organizations keep our agriculture growing",
+   "t": "After independence, Bangladesh created many organizations to focus on specific crops. These include BINA, BARC, BADC, BRRI, BSRI, CDB, BFDC, BARI, AIS, SCA, NARS, and the Krishi Gobeshona Foundation. They handle everything from rice and jute to tea and sugarcane.",
+   "ex": "If you see a new sugarcane variety, BSRI likely developed it.",
+   "slip": "People think research is one big office, but it is many specialized groups.",
+   "key": "Specialized organizations research every crop to improve our production.",
+   "p": 11
+  },
+  {
+   "h": "Modern technology changes how we produce food",
+   "t": "Genetics is the study of how traits pass to offspring. Using genetics, we improved rice, wheat, and maize. We also imported foreign cattle and fish to increase production, making poultry and eggs an industrial-level success.",
+   "ex": "Your local poultry farm uses these modern methods to produce thousands of eggs.",
+   "slip": "Some think imported breeds are always better, but they must be adapted to our climate.",
+   "key": "Genetics and technology turn traditional farming into modern industry.",
+   "show": {
+    "k": "bars",
+    "title": "Growth in Production",
+    "a": [
+     "Rice",
+     "Wheat",
+     "Poultry",
+     "Fish"
+    ],
+    "b": [
+     "1",
+     "1",
+     "5",
+     "4"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "International perspectives help us learn new strategies",
+   "t": "Countries are classified as developed or developing, and industrialized or agro-based. China has no food crisis because it produces the highest yield per hectare. Vietnam is the world's largest rice exporter because of strong cooperative societies.",
+   "ex": "Vietnam's cooperatives provide 50% of government costs, helping research grow.",
+   "slip": "People think Bangladesh is the only country farming, but we can learn from others.",
+   "key": "Learning from global leaders helps us improve our own farming.",
+   "p": 12
+  },
+  {
+   "h": "Farmers use traditional and modern methods together",
+   "t": "Farmers have always developed varieties through observation and selection, which is the oldest method. Today, 85% of rice seeds in Bangladesh are still stored by farmers themselves. Programs like IPM and NATP help them use modern science alongside these old ways.",
+   "ex": "A farmer selects the best grains from his harvest to plant next year.",
+   "slip": "People think only scientists make new seeds, but farmers have done it for centuries.",
+   "key": "Farmers combine ancient selection methods with modern scientific support.",
+   "p": 12
+  },
+  {
+   "h": "We use natural ways to keep soil healthy",
+   "t": "Chemical fertilizers can harm soil if used too much. Farmers now use green manure, compost, and vermicompost to feed the earth. These natural materials add nutrients back into the soil safely. This helps us grow enough food for our large population.",
+   "ex": "Vermicompost uses special earthworms to turn kitchen waste into rich, dark fertilizer for your garden.",
+   "slip": "Farmers often think only factory-made fertilizer works. Natural compost is often better for long-term soil health.",
+   "key": "Natural compost keeps soil fertile without harsh chemicals.",
+   "show": {
+    "k": "flow",
+    "title": "Natural soil enrichment",
+    "a": [
+     "Collect waste",
+     "Add organic matter",
+     "Break down",
+     "Apply to soil"
+    ],
+    "b": [
+     "Gather plant scraps",
+     "Mix with manure",
+     "Worms or heat rot it",
+     "Soil becomes fertile"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Global examples help us improve our farming",
+   "t": "Dr. Maksudul Alam decoded the jute genetic map, helping us improve this golden fiber. We also look at India, which uses dairy cooperatives to help small farmers. By learning from others, we build better systems for our own country.",
+   "ex": "A dairy cooperative allows ten small farmers to pool their milk to sell to big cities together.",
+   "slip": "Some think we must work alone. Sharing ideas with neighbors and other countries speeds up our success.",
+   "key": "Learning from global science and neighbors improves our production.",
+   "p": 13,
+   "pic": {
+    "f": "1urp6lE14gGVFymSOZT1H03Esou8mfV85/p/1-17-35a7089e.jpg",
+    "p": 13,
+    "w": 704,
+    "h": 620,
+    "cap": "Dr. Maksudul Alam, inventor of jute genome."
+   }
+  },
+  {
+   "h": "Other countries use different agricultural strategies.",
+   "t": "Vietnam is a top rice exporter because they have strong groups of farmers working together. China uses super hybrid rice to get huge yields from small fields. India uses organized groups to manage dairy and many different crops.",
+   "ex": "China's hybrid rice yields much more than regular rice, but farmers must buy new seeds each year instead of saving them.",
+   "slip": "Some think one country's method works everywhere, but each country uses what fits their geography and society.",
+   "key": "Different countries have different strengths in farming.",
+   "show": {
+    "k": "bars",
+    "title": "Agricultural Focus",
+    "a": [
+     "Vietnam",
+     "China",
+     "India"
+    ],
+    "b": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Controlling light helps grow off-season crops.",
+   "t": "Photoperiodism is how plants react to the length of daylight. By using greenhouses, we control light and heat to grow crops out of their natural season. This helps farmers earn more money when food is hard to find.",
+   "ex": "Growing tomatoes in a greenhouse allows farmers to sell them in winter when they are usually not available.",
+   "slip": "Students often think greenhouses are just for heat, but they also help control how much light the plant gets.",
+   "key": "Greenhouses create artificial climates to grow food anytime.",
+   "p": 17,
+   "pic": {
+    "f": "1urp6lE14gGVFymSOZT1H03Esou8mfV85/p/1-19-d27a1a1a.jpg",
+    "p": 17,
+    "w": 720,
+    "h": 338,
+    "cap": "A greenhouse for controlled crop production."
+   }
+  },
+  {
+   "h": "Greenhouses and genetics help grow crops anytime",
+   "t": "Greenhouses are glass or plastic houses that control light and heat. They help grow off-season crops for higher prices, but they are expensive. Genetic manipulation creates GM crops, which are a cheaper, permanent way to grow food regardless of the season.",
+   "ex": "Farmers grow strawberries in greenhouses during summer for a high profit.",
+   "slip": "Some think greenhouses are for all crops, but they are best for expensive ones.",
+   "key": "Greenhouses and GM crops allow us to farm all year round.",
+   "p": 17
+  },
+  {
+   "h": "Farmers need support to manage modern crops",
+   "t": "New technology like GM crops requires careful handling. Agricultural officers visit villages to teach farmers how to save seeds and protect their rights. They ensure that farmers can keep growing food for the future.",
+   "ex": "An officer might help a village group buy a shared tractor to save money for everyone.",
+   "slip": "Farmers might think they have to face new technology alone. Officers exist to provide the training they need.",
+   "key": "Officers help farmers organize and master new technology.",
+   "show": {
+    "k": "flow",
+    "title": "Role of agricultural officers",
+    "a": [
+     "Visit village",
+     "Teach new methods",
+     "Organize groups",
+     "Protect rights"
+    ],
+    "b": [
+     "Meet the farmers",
+     "Explain GM crops",
+     "Form cooperatives",
+     "Ensure fair trade"
+    ]
+   },
+   "p": 20
+  }
+ ],
+ "words": [
+  {
+   "w": "Staple food",
+   "m": "The main food that a group of people eats regularly."
+  },
+  {
+   "w": "Salinity",
+   "m": "The amount of salt present in soil or water."
+  },
+  {
+   "w": "Photoperiodism",
+   "m": "How plants respond to the duration of daylight."
+  },
+  {
+   "w": "Greenhouse",
+   "m": "A structure that controls light and temperature for plants."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the backbone of Bangladesh's economy?",
+   "a": "Agriculture."
+  },
+  {
+   "q": "Why did scientists develop BRRI Dhan 40?",
+   "a": "To survive in salty soil."
+  },
+  {
+   "q": "What is the main advantage of a greenhouse?",
+   "a": "It allows growing crops out of season."
+  },
+  {
+   "q": "Which country is the world's largest rice exporter?",
+   "a": "Vietnam."
+  },
+  {
+   "q": "What does photoperiodism mean?",
+   "a": "The plant's reaction to daylight length."
+  },
+  {
+   "q": "Who are the pioneers of ancient agriculture?",
+   "a": "General people."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is considered a staple food in Bangladesh?",
+   "o": [
+    "Jute",
+    "Rice",
+    "Cotton",
+    "Flowers"
+   ],
+   "a": 1,
+   "why": "Rice is a staple food, whereas jute is a cash crop.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Why is a farmer who tests new seeds in their field considered a scientist?",
+   "o": [
+    "They have a university degree",
+    "They work in a laboratory",
+    "They observe and experiment",
+    "They only use chemical fertilizers"
+   ],
+   "a": 2,
+   "why": "Scientific work involves observation and testing, which farmers do when experimenting with seeds.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "A farmer in a coastal area experiences soil salinity. Which rice variety should they choose?",
+   "o": [
+    "BRRI Dhan 11",
+    "BRRI Dhan 56",
+    "BRRI Dhan 40",
+    "Local variety"
+   ],
+   "a": 2,
+   "why": "BRRI Dhan 40 is specifically salinity-tolerant, while BRRI Dhan 11 is for flood-prone areas.",
+   "p": 8,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Why is vegetative propagation preferred for mangoes over planting seeds?",
+   "o": [
+    "It is faster than seeds",
+    "It clones the parent's traits",
+    "It requires less water",
+    "It is cheaper to do"
+   ],
+   "a": 1,
+   "why": "Vegetative propagation ensures the offspring keeps the exact traits of the parent, unlike seeds which can vary.",
+   "p": 9,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which branch of agricultural science is responsible for identifying germs in sick plants?",
+   "o": [
+    "Soil Science",
+    "Plant Pathology",
+    "Genetics",
+    "Entomology"
+   ],
+   "a": 1,
+   "why": "Plant Pathology treats diseases, whereas Entomology focuses on insects.",
+   "p": 9,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "What is the primary reason for using high-yielding seeds in modern farming?",
+   "o": [
+    "They need no water",
+    "They grow in any soil",
+    "They increase food production",
+    "They do not need fertilizers"
+   ],
+   "a": 2,
+   "why": "High-yielding seeds are designed to increase food output, though they require more care and resources.",
+   "p": 10,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "What is the main role of the eight specialized agricultural universities in Bangladesh?",
+   "o": [
+    "Selling fertilizers",
+    "Researching new farming methods",
+    "Building tractors",
+    "Managing exports"
+   ],
+   "a": 1,
+   "why": "These universities focus on research to solve farming challenges, not commercial activities.",
+   "p": 11,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "How does vermicompost benefit the soil compared to chemical fertilizers?",
+   "o": [
+    "It is cheaper to buy",
+    "It adds nutrients safely",
+    "It works instantly",
+    "It kills all insects"
+   ],
+   "a": 1,
+   "why": "Vermicompost is an organic way to restore soil health, whereas chemicals can harm the soil long-term.",
+   "p": 13,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "What is the benefit of a dairy cooperative for small farmers?",
+   "o": [
+    "They can share equipment",
+    "They can sell milk together",
+    "They don't need to feed cows",
+    "They only sell to foreign countries"
+   ],
+   "a": 1,
+   "why": "Cooperatives allow small farmers to pool resources, such as milk, to reach larger markets.",
+   "p": 13,
+   "lv": 3,
+   "s": 17
+  },
+  {
+   "q": "Why do farmers using China's hybrid rice need to buy new seeds every year?",
+   "o": [
+    "The government forces them",
+    "The seeds lose their high yield",
+    "The plants die after one season",
+    "They are cheaper to buy"
+   ],
+   "a": 1,
+   "why": "Hybrid seeds do not retain their high-yield traits in the next generation, unlike traditional seeds.",
+   "p": 14,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "How does a greenhouse help a farmer earn more money?",
+   "o": [
+    "It makes plants grow faster",
+    "It allows off-season production",
+    "It protects crops from theft",
+    "It removes the need for water"
+   ],
+   "a": 1,
+   "why": "Greenhouses allow growing crops out of season, when supply is low and prices are high.",
+   "p": 17,
+   "lv": 3,
+   "s": 19
+  },
+  {
+   "q": "What is the primary duty of an agricultural officer when visiting a village?",
+   "o": [
+    "To buy the farmers' crops",
+    "To teach new farming methods",
+    "To build houses for farmers",
+    "To sell seeds to farmers"
+   ],
+   "a": 1,
+   "why": "Officers provide training and support for new technology, rather than commercial trading.",
+   "p": 20,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "If a farmer has 100 kg of rice and uses 20% for seeds, how many kg are left for sale?",
+   "o": [
+    "20 kg",
+    "80 kg",
+    "100 kg",
+    "120 kg"
+   ],
+   "a": 1,
+   "why": "100 minus 20% (20) equals 80 kg remaining.",
+   "p": 10,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "Which of these is a correct example of vegetative propagation?",
+   "o": [
+    "Planting a mango seed",
+    "Planting a rose stem cutting",
+    "Planting a rice grain",
+    "Planting a wheat seed"
+   ],
+   "a": 1,
+   "why": "Rose stem cuttings are a form of vegetative propagation, while seeds are sexual reproduction.",
+   "p": 9,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is the main difference between local seeds and high-yielding seeds?",
+   "o": [
+    "Local seeds grow faster",
+    "High-yielding seeds need more care",
+    "Local seeds need more water",
+    "High-yielding seeds are always cheaper"
+   ],
+   "a": 1,
+   "why": "High-yielding seeds produce more but require more inputs like water and fertilizer.",
+   "p": 10,
+   "lv": 2,
+   "s": 9
+  }
+ ],
+ "fill": [
+  {
+   "t": "Agriculture is the ___ of the economy in Bangladesh.",
+   "o": [
+    "backbone",
+    "burden",
+    "hobby"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "___-tolerant rice helps farmers in coastal areas.",
+   "o": [
+    "Salinity",
+    "Heat",
+    "Wind"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "___ create artificial environments for plants.",
+   "o": [
+    "Greenhouses",
+    "Factories",
+    "Warehouses"
+   ],
+   "a": 0,
+   "s": 19
+  }
+ ],
+ "match": [
+  [
+   "Soil Science",
+   "Checks soil health"
+  ],
+  [
+   "Entomology",
+   "Controls harmful insects"
+  ],
+  [
+   "Plant Pathology",
+   "Treats plant diseases"
+  ],
+  [
+   "Genetics",
+   "Studies plant DNA"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Crops",
+   "Propagation Methods"
+  ],
+  "items": [
+   [
+    "Rice",
+    0
+   ],
+   [
+    "Rose",
+    1
+   ],
+   [
+    "Jute",
+    0
+   ],
+   [
+    "Mango",
+    1
+   ],
+   [
+    "Banana",
+    1
+   ],
+   [
+    "Wheat",
+    0
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in making natural compost",
+  "items": [
+   "Collect waste",
+   "Add organic matter",
+   "Break down",
+   "Apply to soil"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim has a mango tree that produces very sweet fruit. He wants to plant more trees that produce the exact same sweet fruit.",
+   "parts": [
+    {
+     "q": "What is the name of the method Rahim should use?",
+     "m": 1,
+     "a": "Vegetative propagation (or grafting)."
+    },
+    {
+     "q": "Why is this method better than using seeds for his goal?",
+     "m": 2,
+     "a": "Seeds do not guarantee the same fruit quality as the parent, while vegetative propagation clones the parent's traits."
+    },
+    {
+     "q": "List two plants that can be grown using this method.",
+     "m": 3,
+     "a": "Mango and Litchi."
+    },
+    {
+     "q": "Explain how an agricultural officer could help Rahim with this process.",
+     "m": 4,
+     "a": "The officer can teach Rahim the correct grafting technique, ensure he uses healthy branches, and explain how to protect the new trees from diseases."
+    }
+   ]
+  },
+  {
+   "stem": "A village in Bangladesh wants to increase their rice production to feed more people.",
+   "parts": [
+    {
+     "q": "What is one type of rice variety they could use if their land is flood-prone?",
+     "m": 1,
+     "a": "BRRI Dhan 11."
+    },
+    {
+     "q": "How can modern agricultural science help the farmers here?",
+     "m": 2,
+     "a": "Science provides high-yielding seeds and research on soil health to grow more food on the same land."
+    },
+    {
+     "q": "Why should they consider using natural compost instead of only chemical fertilizers?",
+     "m": 3,
+     "a": "Natural compost maintains long-term soil fertility and is safer for the environment, whereas excessive chemicals can harm the soil."
+    },
+    {
+     "q": "Describe how organizing into a group or cooperative could benefit these farmers.",
+     "m": 4,
+     "a": "Groups allow farmers to share expensive equipment like tractors, buy supplies in bulk to save money, and share knowledge to solve common farming problems."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Can you name a crop grown in your village that is harvested at a specific time of year?",
+  "How could a greenhouse change the types of vegetables your family eats in winter?"
+ ],
+ "scenes": [
+  {
+   "m": "greenhouse",
+   "at": 19,
+   "say": "Notice how the glass walls trap heat and light to keep the plants warm inside."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "Your field is in a low area that floods every year. What kind of rice should you plant?",
+   "options": [
+    {
+     "t": "Local seeds",
+     "ok": false,
+     "say": "These might rot if the water stays for too long."
+    },
+    {
+     "t": "Flood-tolerant seeds",
+     "ok": true,
+     "say": "Correct! These can stay underwater for 10-15 days and survive."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 9,
+   "title": "tap everything that helps increase production",
+   "text": "Which of these help a farmer grow more rice?",
+   "options": [
+    {
+     "t": "High-yielding seeds",
+     "ok": true,
+     "say": "Yes, these are designed to produce more grain."
+    },
+    {
+     "t": "Using irrigation pumps",
+     "ok": true,
+     "say": "Yes, water helps crops grow when there is no rain."
+    },
+    {
+     "t": "Only using old local seeds",
+     "ok": false,
+     "say": "These often produce less than modern varieties."
+    },
+    {
+     "t": "Using proper fertilizers",
+     "ok": true,
+     "say": "Yes, plants need nutrients to grow large and healthy."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 13,
+   "x": 0.6,
+   "y": 0.65,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 17,
+   "x": 0.6,
+   "y": 0.8,
+   "k": "q",
+   "i": 10
+  }
+ ]
+}

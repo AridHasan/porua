@@ -1,0 +1,687 @@
+{
+ "book": "1Voy3Jh0feYZdmHEs3lgOo5k29Y77gv_f",
+ "no": 1,
+ "title": "Physical Exercise and Healthy Life",
+ "lang": "en",
+ "from": 6,
+ "to": 18,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:36:53.401Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do you feel tired after running, and how does sleeping help you feel strong again the next morning?",
+ "goal": "You can design a balanced daily routine including exercise, rest, and recreation to keep your body and mind healthy.",
+ "summary": [
+  {
+   "h": "Physical exercise makes your body and mind strong.",
+   "t": "Regular movement strengthens your muscles and improves your mood. It keeps you sturdy and helps you grow properly. Think of it as training your body for a happy life.",
+   "ex": "Playing football in your school field is a great way to exercise.",
+   "key": "Exercise builds a strong body and a healthy mind.",
+   "p": 6,
+   "pic": {
+    "f": "1Voy3Jh0feYZdmHEs3lgOo5k29Y77gv_f/p/1-0-3cafabfa.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 214,
+    "cap": "Group of people performing physical exercise"
+   }
+  },
+  {
+   "h": "You can build fitness using tools or just your body.",
+   "t": "Try lifting a heavy bag or just pushing against a wall. Both ways make your muscles work hard. Using tools or just your body to get fit is called physical fitness.",
+   "ex": "A boy in a village can do push-ups on the ground. He can also climb a thick tree branch to use it as a tool.",
+   "slip": "Some think fitness requires a gym. You can get fit anywhere with just your body weight.",
+   "key": "Use tools or your body to build fitness.",
+   "p": 6
+  },
+  {
+   "h": "Rest and sleep repair your body cells.",
+   "t": "After hard work, your body needs time to fix damaged cells. Sleep gives your brain a break and restores your energy. This keeps your mind fresh for the next day.",
+   "ex": "Children aged 12-14 need 8 to 9 hours of sleep every night.",
+   "slip": "Some think sleep is a waste of time, but it is when your body grows.",
+   "key": "Sleep repairs your body and restores your energy.",
+   "show": {
+    "k": "flow",
+    "title": "Why we need sleep",
+    "a": [
+     "Activity",
+     "Fatigue",
+     "Sleep",
+     "Repair"
+    ],
+    "b": [
+     "Exercise burns energy",
+     "Cells become tired",
+     "Brain and body rest",
+     "Cells are fixed"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Speed exercise trains your body to move quickly.",
+   "t": "Jogging makes your heart beat faster and warms your muscles. Then, run as fast as you can over a short distance. Repeat this several times without stopping to train your body for speed. This makes your legs and lungs work together efficiently.",
+   "ex": "Try sprinting from one side of your school field to the other three times in a row.",
+   "slip": "Some think you should stop and rest between each sprint, but speed exercise requires continuous effort.",
+   "key": "Run fast repeatedly without stopping to build speed.",
+   "show": {
+    "k": "bars",
+    "title": "Running distance in meters",
+    "a": [
+     "Warm up",
+     "Sprint 1",
+     "Sprint 2",
+     "Sprint 3"
+    ],
+    "b": [
+     "200",
+     "50",
+     "50",
+     "50"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1Voy3Jh0feYZdmHEs3lgOo5k29Y77gv_f/p/1-3-045ee22b.jpg",
+    "p": 8,
+    "w": 588,
+    "h": 327,
+    "cap": "Person performing a sit up exercise"
+   }
+  },
+  {
+   "h": "Abdominal exercises make your stomach muscles firm.",
+   "t": "Lie on your back and lift your upper body or legs to feel your stomach muscles tighten. These muscles are called abdominals. Strengthening them helps you stand straight and protects your spine. Always move slowly to keep control.",
+   "ex": "Lie on a mat at home and lift your legs 8 inches off the ground for 30 seconds.",
+   "slip": "Many think faster is better, but slow movements are safer for your back.",
+   "key": "Strong stomach muscles support your whole body.",
+   "p": 8
+  },
+  {
+   "h": "Gymnastics improves your balance and body control.",
+   "t": "Gymnastics uses your own weight to build strength. A handstand requires you to balance on your palms with straight arms. Use a wall to help you stay steady until you can balance alone. This teaches your brain how to control your body position.",
+   "ex": "Practice balancing against a wall in your room to gain confidence.",
+   "slip": "You do not need fancy equipment; your own body is the best tool.",
+   "key": "Balance helps you control your body movements.",
+   "show": {
+    "k": "tree",
+    "title": "Gymnastics movements",
+    "a": [
+     "Handstand",
+     "Headstand",
+     "Springs"
+    ],
+    "b": [
+     "Balance on hands",
+     "Balance on head",
+     "Jumping off boxes"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Recreation keeps you happy and healthy.",
+   "t": "Recreation is spending time joyfully to refresh your mind. You can read books, travel, or watch educational programmes. This helps you relax while you learn new things.",
+   "ex": "Visiting a historical site in Bangladesh is a form of educational recreation.",
+   "key": "Joyful activities refresh the mind.",
+   "p": 12
+  },
+  {
+   "h": "Bratachari is a traditional folk dance exercise.",
+   "t": "Bratachari is a popular dance in Bangladesh that acts as exercise. It uses rhythmic movements like the Lari dance with a bamboo stick. These dances keep you fit while you enjoy the music.",
+   "ex": "Using a bamboo stick helps you keep the rhythm during the Lari dance.",
+   "key": "Folk dance combines fitness with culture.",
+   "show": {
+    "k": "flow",
+    "title": "Lari dance stages",
+    "a": [
+     "Hushiar",
+     "Paytara",
+     "Nouka Baich",
+     "Bijoy"
+    ],
+    "b": [
+     "Ready position",
+     "Marching",
+     "Boat racing",
+     "Victory dance"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1Voy3Jh0feYZdmHEs3lgOo5k29Y77gv_f/p/1-7-cae73550.jpg",
+    "p": 10,
+    "w": 615,
+    "h": 396,
+    "cap": "Diagram showing head spring technique"
+   }
+  },
+  {
+   "h": "Your body and mind work together as one team.",
+   "t": "Think of how you feel when you are tired and sick. Your mind cannot study well because your body feels weak. They are connected like a pair of wheels on a rickshaw. When one is strong, the other works better too.",
+   "ex": "When you play a game of football in the field, your mind feels fresh and ready to read your books later.",
+   "slip": "Some think the mind works alone, but a tired body always makes a tired mind.",
+   "key": "A healthy body keeps the mind sharp and happy.",
+   "p": 18
+  },
+  {
+   "h": "A balanced routine keeps your life in rhythm.",
+   "t": "You need a plan to keep your day steady and calm. A good routine balances time for sports, study, and sleep. This prevents you from getting too tired or too bored.",
+   "ex": "If you study all day without playing, you will feel dull. If you play all day without studying, you will fall behind in school.",
+   "slip": "Some students think skipping sleep helps them study more, but it actually makes the brain forget what it learned.",
+   "key": "Balance your day with study, play, and rest.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of a Balanced Day",
+    "a": [
+     "Physical Exercise",
+     "Study Time",
+     "Proper Sleep"
+    ],
+    "b": [
+     "Keeps muscles strong",
+     "Grows your knowledge",
+     "Repairs your body"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Bratachari dance is a fun way to exercise.",
+   "t": "Have you seen people moving in rhythm to music? Bratachari dance is a special type of physical exercise from our culture. It moves your whole body and makes your heart beat faster. This is a great way to stay fit while having fun.",
+   "ex": "You can practice these rhythmic steps in your school playground during the physical education period.",
+   "slip": "People often think exercise must be heavy lifting, but rhythmic dance is just as good for your heart.",
+   "key": "Bratachari dance makes your body strong and your mind joyful.",
+   "show": {
+    "k": "flow",
+    "title": "Benefits of Bratachari Dance",
+    "a": [
+     "Music starts",
+     "Body moves",
+     "Heart beats faster",
+     "Body gets fit"
+    ],
+    "b": [
+     "You feel happy",
+     "Muscles get active",
+     "Blood flows better",
+     "You feel stronger"
+    ]
+   },
+   "p": 18
+  }
+ ],
+ "words": [
+  {
+   "w": "Physical fitness",
+   "m": "The ability of the body to perform daily activities without getting tired."
+  },
+  {
+   "w": "Abdominal exercise",
+   "m": "Movements that target the muscles in the stomach area."
+  },
+  {
+   "w": "Educational gymnastics",
+   "m": "Controlled physical movements that improve balance and strength."
+  },
+  {
+   "w": "Recreation",
+   "m": "Activities done for enjoyment and relaxation."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Why is rest important after exercise?",
+   "a": "To repair damaged cells and restore energy."
+  },
+  {
+   "q": "How many hours of sleep do 12-14 year olds need?",
+   "a": "8 to 9 hours."
+  },
+  {
+   "q": "What is the goal of speed exercise?",
+   "a": "To increase body speed through continuous running."
+  },
+  {
+   "q": "What does a headstand require?",
+   "a": "Balancing on the forehead and palms in a triangle shape."
+  },
+  {
+   "q": "What is Bratachari?",
+   "a": "A traditional folk dance used as physical exercise."
+  },
+  {
+   "q": "Why are folk songs used in dance?",
+   "a": "To help maintain the rhythm of the movements."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If you play football for an hour, what is the primary benefit to your body?",
+   "o": [
+    "It makes your muscles stronger.",
+    "It helps you sleep less at night.",
+    "It replaces the need for healthy food.",
+    "It makes your bones grow instantly."
+   ],
+   "a": 0,
+   "why": "Regular movement strengthens muscles. It does not replace the need for sleep or food.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Why is it important to sleep 8 to 9 hours as a teenager?",
+   "o": [
+    "To stop the brain from thinking.",
+    "To repair cells and restore energy.",
+    "To grow taller by avoiding exercise.",
+    "To waste time during the night."
+   ],
+   "a": 1,
+   "why": "Sleep is when the body fixes damaged cells. Some think it is a waste of time, but it is necessary for growth.",
+   "p": 12,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "You are doing speed exercises. Why should you not stop between sprints?",
+   "o": [
+    "Because stopping makes you run slower.",
+    "Because speed exercise requires continuous effort.",
+    "Because your heart needs to stop beating.",
+    "Because the distance is too long."
+   ],
+   "a": 1,
+   "why": "Continuous effort trains the body for speed. Many incorrectly think resting between sprints helps.",
+   "p": 7,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "What is the correct way to perform abdominal exercises?",
+   "o": [
+    "Moving as fast as possible.",
+    "Moving slowly to keep control.",
+    "Lifting your legs for 5 minutes.",
+    "Holding your breath while lifting."
+   ],
+   "a": 1,
+   "why": "Slow movements are safer for your spine. Faster movements are often wrongly assumed to be better.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "How does a handstand help you improve your gymnastics skills?",
+   "o": [
+    "It builds muscles in your legs.",
+    "It teaches your brain to control body position.",
+    "It requires expensive gym equipment.",
+    "It makes your arms move faster."
+   ],
+   "a": 1,
+   "why": "Gymnastics uses your own weight to improve balance and control. It does not require fancy equipment.",
+   "p": 9,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "Which activity is a form of educational recreation?",
+   "o": [
+    "Sleeping for 10 hours.",
+    "Watching educational programmes.",
+    "Running until you are exhausted.",
+    "Lifting heavy weights."
+   ],
+   "a": 1,
+   "why": "Recreation refreshes the mind, and educational programmes help you learn while relaxing.",
+   "p": 12,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What is the main purpose of the Lari dance in Bratachari?",
+   "o": [
+    "To compete in boat races.",
+    "To keep fit while enjoying music.",
+    "To practice standing still.",
+    "To replace physical education classes."
+   ],
+   "a": 1,
+   "why": "Bratachari combines fitness with culture and music. It is a form of exercise, not a replacement for all PE.",
+   "p": 14,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Why does a tired body affect your ability to study?",
+   "o": [
+    "Because the body and mind are connected.",
+    "Because the mind works better when tired.",
+    "Because you need to study while sleeping.",
+    "Because exercise is not good for the mind."
+   ],
+   "a": 0,
+   "why": "The body and mind work together; a weak body makes a weak mind. Some think the mind works alone.",
+   "p": 18,
+   "lv": 3,
+   "s": 8
+  },
+  {
+   "q": "What happens if you only study and never play?",
+   "o": [
+    "You will become very strong.",
+    "You will feel dull.",
+    "You will learn faster.",
+    "You will need less sleep."
+   ],
+   "a": 1,
+   "why": "A balanced routine prevents boredom and dullness. Skipping play makes you feel tired of studying.",
+   "p": 18,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "How does Bratachari dance benefit your heart?",
+   "o": [
+    "It makes the heart beat faster.",
+    "It stops the heart from beating.",
+    "It makes the heart beat slower.",
+    "It has no effect on the heart."
+   ],
+   "a": 0,
+   "why": "Rhythmic movement makes your heart beat faster, which improves blood flow. Some wrongly think only heavy lifting works.",
+   "p": 18,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "If you are 13 years old, how much sleep should you aim for?",
+   "o": [
+    "5-6 hours.",
+    "8-9 hours.",
+    "12-14 hours.",
+    "2-3 hours."
+   ],
+   "a": 1,
+   "why": "Children aged 12-14 need 8 to 9 hours of sleep. Less sleep hinders growth.",
+   "p": 12,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Why is a wall useful for learning a handstand?",
+   "o": [
+    "To make the movement faster.",
+    "To help you stay steady.",
+    "To replace your arm strength.",
+    "To hide your mistakes."
+   ],
+   "a": 1,
+   "why": "A wall provides support to help you balance until you can do it alone.",
+   "p": 9,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "What is the result of a balanced daily routine?",
+   "o": [
+    "You get more tired.",
+    "You keep your life steady and calm.",
+    "You do not need to study.",
+    "You only play sports."
+   ],
+   "a": 1,
+   "why": "A routine balances study, play, and sleep to prevent fatigue. It is not about avoiding work.",
+   "p": 18,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "What is the role of the bamboo stick in Lari dance?",
+   "o": [
+    "To hit other dancers.",
+    "To help keep the rhythm.",
+    "To make the dance look scary.",
+    "To use as a walking aid."
+   ],
+   "a": 1,
+   "why": "The stick is used to maintain the rhythm of the folk dance.",
+   "p": 14,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "If a student skips sleep to study, what is the likely outcome?",
+   "o": [
+    "They will remember everything better.",
+    "The brain will forget what it learned.",
+    "They will grow faster.",
+    "They will have more energy."
+   ],
+   "a": 1,
+   "why": "Sleep is necessary for memory and brain function. Skipping it makes the brain forget.",
+   "p": 18,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "What is the primary goal of abdominal exercises?",
+   "o": [
+    "To make stomach muscles firm.",
+    "To make your legs run faster.",
+    "To improve your balance on hands.",
+    "To help you sleep better."
+   ],
+   "a": 0,
+   "why": "These exercises specifically target and strengthen stomach muscles to protect the spine.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  }
+ ],
+ "fill": [
+  {
+   "t": "___ helps repair body cells after exercise.",
+   "o": [
+    "Sleep",
+    "Running",
+    "Eating"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Sit-ups are a type of ___ exercise.",
+   "o": [
+    "abdominal",
+    "speed",
+    "breathing"
+   ],
+   "a": 0,
+   "s": 4
+  }
+ ],
+ "match": [
+  [
+   "Handstand",
+   "Balance on hands"
+  ],
+  [
+   "Headstand",
+   "Balance on head"
+  ],
+  [
+   "Springs",
+   "Jumping off boxes"
+  ],
+  [
+   "Hushiar",
+   "Ready position"
+  ],
+  [
+   "Paytara",
+   "Marching"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Physical Activity",
+   "Resting"
+  ],
+  "items": [
+   [
+    "Football",
+    0
+   ],
+   [
+    "Sleeping",
+    1
+   ],
+   [
+    "Sprinting",
+    0
+   ],
+   [
+    "Relaxing",
+    1
+   ],
+   [
+    "Bratachari dance",
+    0
+   ],
+   [
+    "Brain break",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Lari dance stages",
+  "items": [
+   "Hushiar",
+   "Paytara",
+   "Nouka Baich",
+   "Bijoy"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is a student who plays football for two hours, studies for four hours, and sleeps for only four hours every night. He feels tired and forgets his lessons.",
+   "parts": [
+    {
+     "q": "Why is Rahim's routine not balanced?",
+     "m": 1,
+     "a": "He is not getting enough sleep for his age."
+    },
+    {
+     "q": "What happens to his body cells when he does not sleep enough?",
+     "m": 2,
+     "a": "His body cells do not get enough time to repair and restore energy."
+    },
+    {
+     "q": "How does his lack of sleep affect his mind?",
+     "m": 3,
+     "a": "His brain cannot rest, which makes it hard to remember lessons and stay sharp."
+    },
+    {
+     "q": "Suggest a better routine for Rahim.",
+     "m": 4,
+     "a": "He should sleep 8-9 hours, study for a set time, and include physical exercise, ensuring all three are balanced."
+    }
+   ]
+  },
+  {
+   "stem": "Karim wants to improve his speed and stomach strength. He tries to sprint and do abdominal exercises, but he feels pain and gets tired quickly.",
+   "parts": [
+    {
+     "q": "What mistake is Karim likely making in his speed training?",
+     "m": 1,
+     "a": "He is likely stopping to rest between sprints."
+    },
+    {
+     "q": "How should he perform his abdominal exercises?",
+     "m": 2,
+     "a": "He should move slowly to keep control and protect his spine."
+    },
+    {
+     "q": "Why is it important to move slowly during abdominal exercises?",
+     "m": 3,
+     "a": "It ensures the muscles are tightened safely without causing back injury."
+    },
+    {
+     "q": "Explain the benefit of his speed training if done correctly.",
+     "m": 4,
+     "a": "Running fast repeatedly without stopping makes his legs and lungs work together efficiently, building speed."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What kind of physical exercise do you enjoy doing in your village or school?",
+  "How can you change your daily routine to get enough sleep for your growth?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You have been playing football for two hours and feel very tired. What is the best thing to do next?",
+   "options": [
+    {
+     "t": "Keep playing until you drop.",
+     "ok": false,
+     "say": "Your body needs rest to repair itself."
+    },
+    {
+     "t": "Sit down, drink water, and rest.",
+     "ok": true,
+     "say": "Rest helps your body recover and grow stronger."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.25,
+   "y": 0.4,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 8,
+   "x": 0.75,
+   "y": 0.55,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 9,
+   "x": 0.75,
+   "y": 0.4,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.8,
+   "k": "q",
+   "i": 11
+  }
+ ]
+}

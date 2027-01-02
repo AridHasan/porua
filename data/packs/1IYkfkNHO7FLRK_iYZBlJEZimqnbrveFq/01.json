@@ -1,0 +1,1592 @@
+{
+ "book": "1IYkfkNHO7FLRK_iYZBlJEZimqnbrveFq",
+ "no": 1,
+ "title": "‘Aqaid",
+ "lang": "en",
+ "from": 6,
+ "to": 26,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:41:12.938Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do some people say they believe in Islam but act against it, and how can we be sure our own faith is true?",
+ "goal": "You can explain the core beliefs of Islam, identify the dangers of hypocrisy, and describe Allah's qualities to guide your daily actions.",
+ "summary": [
+  {
+   "h": "Aqaid is the foundation of faith.",
+   "t": "Think of the foundation of a house that holds everything else up. Aqaid is the plural of Aqidah, meaning firm belief in your heart. It is the core foundation that holds up your entire life as a Muslim.",
+   "ex": "Just as a house needs a strong base to stand, your faith needs belief in Allah and His messengers to be complete.",
+   "slip": "Some think Aqaid is just a list of rules to memorize, but it is actually the firm belief that guides your life.",
+   "key": "Aqaid is the firm belief that forms the foundation of Islam.",
+   "p": 6
+  },
+  {
+   "h": "A complete faith includes all core beliefs",
+   "t": "Think of a house built on several strong pillars. If you remove one, the house might fall down. To be a Muslim, you must believe in Allah, His Prophets, Angels, and the Afterlife. Missing even one belief means your faith is not complete.",
+   "ex": "Just as a bicycle needs two wheels to move, a Muslim needs all these beliefs to follow the path of Islam.",
+   "slip": "Some think you can pick and choose which parts of faith to follow. You must accept all of them.",
+   "key": "Faith is a whole; you cannot take only a part.",
+   "show": {
+    "k": "tree",
+    "title": "The Pillars of Faith",
+    "a": [
+     "Allah",
+     "Nabi and Rasul",
+     "Angels",
+     "Akhirat",
+     "Taqdir"
+    ],
+    "b": [
+     "The One Creator",
+     "Messengers of guidance",
+     "Beings of light",
+     "Life after death",
+     "Destiny from Allah"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "True faith requires heart, tongue, and action.",
+   "t": "Look at a tree with roots, a trunk, and fruit. Iman is your faith, and it needs three parts to be real. You must believe in your heart, say it with your tongue, and show it through your actions.",
+   "ex": "If you say you are honest but steal a pen from a classmate, your Iman is missing the action part.",
+   "slip": "Some think just believing in the heart is enough, but true Iman must also show in how you treat others.",
+   "key": "Iman is belief in the heart, confession by tongue, and action.",
+   "show": {
+    "k": "parts",
+    "title": "Three dimensions of Iman",
+    "a": [
+     "Heart",
+     "Tongue",
+     "Action"
+    ],
+    "b": [
+     "Sincere belief",
+     "Verbal confession",
+     "Good deeds"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Allah is the independent Creator and Protector",
+   "t": "Look at the sun rising and the rain falling on your crops. These things do not happen by themselves. Allah is the One who created everything and protects all life. He does not need anyone's help to exist or rule.",
+   "ex": "A farmer depends on the rain, but the rain depends on Allah's command.",
+   "slip": "Some think Allah needs others like a king needs ministers. Allah is independent of everyone.",
+   "key": "Allah is the One, independent Creator and Protector.",
+   "p": 7
+  },
+  {
+   "h": "We believe in Angels and revealed books.",
+   "t": "Think of a guide who shows you the right path in the dark. Angels are beings created from light who carry out Allah's commands. Asmani Kitabs are sacred books revealed by Allah to guide all of mankind.",
+   "ex": "When you read the Qur'an, you are reading the final Asmani Kitab meant for all people.",
+   "slip": "Some think Angels are like humans, but they are special beings made of light who never disobey Allah.",
+   "key": "Angels serve Allah, and Asmani Kitabs guide mankind.",
+   "show": {
+    "k": "compare",
+    "title": "Angels | Books",
+    "a": [
+     "Nature",
+     "Purpose",
+     "Examples"
+    ],
+    "b": [
+     "Created from light",
+     "Serve Allah",
+     "Jibrail and Mikail"
+    ],
+    "c": [
+     "Revealed words",
+     "Guide mankind",
+     "Qur'an and Tawrat"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Prophets were chosen to guide humanity.",
+   "t": "Think of a teacher who helps you understand what is right and wrong. Allah chose special men called Prophets to teach people how to live well. They are sinless and show us the path to please Allah.",
+   "ex": "Prophet Muhammad (SAW) taught us how to be kind to neighbors, which is a lesson from Allah.",
+   "slip": "Some think Prophets were ordinary people who just happened to be good, but they were chosen and protected by Allah.",
+   "key": "Prophets are the greatest teachers chosen by Allah.",
+   "p": 8
+  },
+  {
+   "h": "Angels and revealed books guide us",
+   "t": "Angels are beings of light who follow Allah's orders perfectly. Allah also sent books to guide us through His messengers. These books contain the truth for all humanity.",
+   "ex": "A Sahifah is a small book of guidance sent to a prophet, like a short letter of instruction.",
+   "slip": "People sometimes confuse the roles of angels. Each has a specific duty assigned by Allah.",
+   "key": "Angels serve Allah and books guide our lives.",
+   "p": 8
+  },
+  {
+   "h": "Prophets are the messengers of Allah",
+   "t": "Allah chose special men to teach us how to live. Hazrat Adam was the very first human and prophet. Hazrat Muhammad is the final messenger who completed this guidance for us.",
+   "ex": "Think of a long chain where Adam is the first link and Muhammad is the last.",
+   "slip": "Some think there are prophets after Muhammad. He is the last one.",
+   "key": "Adam was the first and Muhammad is the last.",
+   "show": {
+    "k": "time",
+    "title": "The Line of Prophets",
+    "a": [
+     "First",
+     "Final"
+    ],
+    "b": [
+     "Hazrat Adam",
+     "Hazrat Muhammad"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Some angels have special tasks to perform",
+   "t": "Imagine a busy market where everyone has a specific job. In the same way, Allah has assigned certain angels to carry out specific duties. These well-known angels are named Jibrail, Mikail, Azrail, and Israfil. Each one performs a unique role for the universe.",
+   "ex": "Just as a teacher manages a classroom, Jibrail brings the word of Allah to the messengers. This ensures order in the universe.",
+   "slip": "Some think all angels are made of light and just float around. In reality, they are powerful beings with specific duties assigned by Allah.",
+   "key": "Each well-known angel has a unique task.",
+   "show": {
+    "k": "tree",
+    "title": "Well-known Angels",
+    "a": [
+     "Jibrail",
+     "Mikail",
+     "Azrail",
+     "Israfil"
+    ],
+    "b": [
+     "Delivers messages",
+     "Controls nature",
+     "figsize-0",
+     "figsize-0"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Allah sent four major holy books to guide humanity",
+   "t": "Think of a teacher giving a student a clear instruction manual. Allah sent four great books to specific prophets to guide their people. These books contain the laws and messages for those nations. We call these revealed books.",
+   "ex": "Just as a map helps you find your way in Dhaka city, these books were maps for the followers of those prophets.",
+   "slip": "Some think only the Qur'an is a book from Allah. We believe Allah revealed all four of these books.",
+   "key": "Allah sent Tawrat, Jabur, Injil, and Qur'an to guide us.",
+   "show": {
+    "k": "parts",
+    "title": "The Four Famous Revealed Books",
+    "a": [
+     "Tawrat",
+     "Jabur",
+     "Injil",
+     "Qur'an"
+    ],
+    "b": [
+     "Given to Prophet Musa",
+     "Given to Prophet Dawud",
+     "Given to Prophet Isa",
+     "Given to Prophet Muhammad"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Akhirat is the life after death.",
+   "t": "Think of a long journey that ends at a final destination. After our life on earth ends, we enter Akhirat, the eternal life. There, Allah will judge our deeds and give us the reward or punishment we earned.",
+   "ex": "Just as you study hard for an exam to get a good grade, we do good deeds for our life in Akhirat.",
+   "slip": "Some think life ends completely at death, but Akhirat is the real, everlasting life that follows.",
+   "key": "Akhirat is the eternal life where we are judged.",
+   "show": {
+    "k": "flow",
+    "title": "Stages of Akhirat",
+    "a": [
+     "Death",
+     "Resurrection",
+     "Judgment",
+     "Final Home"
+    ],
+    "b": [
+     "Life ends",
+     "Brought back to life",
+     "Account of deeds",
+     "Jannah or Jahannam"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Taqdir is destiny determined by Allah.",
+   "t": "Think of the rain that falls whether we want it to or not. Taqdir is destiny, meaning everything happens by Allah's will. We must show patience in hard times and be grateful in good times.",
+   "ex": "If you do not get the marks you wanted, accept it with patience and keep trying your best.",
+   "slip": "Some think Taqdir means we have no choice, but we are still responsible for choosing to do right or wrong.",
+   "key": "Taqdir is Allah's will; we must act righteously and be patient.",
+   "p": 9
+  },
+  {
+   "h": "Life after death has many stages",
+   "t": "After we leave this world, we enter a new life. We will be questioned in the grave and then rise again. We will walk the path to see our deeds and reach our final home.",
+   "ex": "Imagine a long journey where you must pass through several checkpoints before reaching your destination.",
+   "slip": "Some think death is the end. It is actually the start of a new, eternal life.",
+   "key": "Life continues through stages after we die.",
+   "show": {
+    "k": "flow",
+    "title": "Stages of Akhirat",
+    "a": [
+     "Grave",
+     "Resurrection",
+     "Hashr",
+     "Mizan",
+     "Sirat"
+    ],
+    "b": [
+     "First questioning",
+     "Rising again",
+     "The gathering",
+     "Weighing deeds",
+     "Crossing the bridge"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Life after death follows a series of distinct stages",
+   "t": "Imagine a long journey with several checkpoints you must pass through. After we die, our souls move through specific stages toward our final home. Each stage is a step in the journey of the afterlife. We must prepare for these events.",
+   "ex": "Think of the school year stages: classes, exams, results, and graduation. Life after death has its own set of stages.",
+   "slip": "People often think death is the end of everything. It is actually the start of a new, eternal life.",
+   "key": "Akhirat is a journey through stages toward our final home.",
+   "show": {
+    "k": "flow",
+    "title": "The Journey of Akhirat",
+    "a": [
+     "Grave",
+     "Qiyamat",
+     "Resurrection",
+     "Hashr",
+     "Mizan",
+     "Sirat"
+    ],
+    "b": [
+     "First resting place",
+     "The end of the world",
+     "Rising from the dead",
+     "Gathering for judgment",
+     "Weighing of deeds",
+     "Crossing the bridge"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Iman is the foundation of a successful life",
+   "t": "Think of a house built on a strong, deep concrete base. Without that base, the walls would fall down during a storm. Iman is this firm belief in Allah that supports your whole life. It brings you true respect and honor in this world.",
+   "ex": "A student who trusts Allah remains calm during exam pressure. They know their hard work is guided by faith.",
+   "slip": "Some think Iman is just saying words. It is actually a deep belief that changes how you act.",
+   "key": "Iman is the firm belief that leads to success.",
+   "p": 10
+  },
+  {
+   "h": "Believing in Allah leads to Jannah",
+   "t": "When you follow the teachings of Iman, you live a life that pleases Allah. Allah loves those who hold this belief firmly in their hearts. This path of goodness leads a believer to Jannah, the eternal garden of peace.",
+   "ex": "Just as a farmer plants seeds to get a harvest, a believer does good deeds to reach Jannah.",
+   "slip": "Some think Jannah is only for the end of time. It is a goal that shapes your daily choices now.",
+   "key": "Firm belief and good deeds earn Allah's love.",
+   "show": {
+    "k": "flow",
+    "title": "The path of the believer",
+    "a": [
+     "Deep belief",
+     "Good actions",
+     "Allah's love",
+     "Jannah"
+    ],
+    "b": [
+     "Accepting Iman",
+     "Living by teachings",
+     "Allah is pleased",
+     "The eternal reward"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Hypocrisy (Nifaq) is a dangerous sin.",
+   "t": "Think of a person who smiles at you but speaks badly behind your back. Nifaq is hypocrisy, where someone says they believe but hides disbelief inside. This hurts trust and causes big problems in our society.",
+   "ex": "If you promise to return a borrowed book but keep it, you are betraying a trust.",
+   "slip": "Some think Nifaq is just a small lie, but it is a serious character flaw that destroys unity.",
+   "key": "Nifaq is hypocrisy; avoid it by being truthful and honest.",
+   "show": {
+    "k": "parts",
+    "title": "Signs of a Munafiq",
+    "a": [
+     "Lying",
+     "Breaking pledges",
+     "Betraying trust"
+    ],
+    "b": [
+     "Tells lies",
+     "Violates promises",
+     "Misuses what is kept with them"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Hypocrisy is a dangerous hidden sin",
+   "t": "A hypocrite says they are a believer but hides disbelief in their heart. They act this way to gain worldly benefits. This is a secret deception that hurts the community more than open enemies.",
+   "ex": "A person who promises to return a borrowed book but keeps it is breaking a trust.",
+   "slip": "Some think hypocrisy is just a small lie. It is a major sin because it deceives Allah and people.",
+   "key": "Nifaq is hiding disbelief to gain worldly things.",
+   "p": 11
+  },
+  {
+   "h": "We must be honest and keep our trusts",
+   "t": "To stay away from hypocrisy, always tell the truth. Keep your promises and protect the things people leave with you. This is called keeping your Amanat or trust.",
+   "ex": "If a friend gives you their pen to hold, returning it in good condition is an Amanat.",
+   "slip": "Some think you only need to be honest with friends. You must be honest with everyone.",
+   "key": "Truth and trust keep hypocrisy away.",
+   "p": 12
+  },
+  {
+   "h": "Hypocrites hide their true feelings and cause great harm",
+   "t": "Imagine someone smiling at you while planning to hurt you behind your back. A Munafiq is a person who pretends to be a believer but hides disbelief inside. They are secret enemies who cause more confusion than open enemies. Because they deceive others, they will face very painful punishment in Hell.",
+   "ex": "A wolf in sheep's clothing is like a Munafiq. They look safe but are actually very dangerous.",
+   "slip": "Some think being a hypocrite is a small mistake. It is a very serious sin that destroys trust.",
+   "key": "A Munafiq hides disbelief and is a dangerous secret enemy.",
+   "p": 12
+  },
+  {
+   "h": "Allah's names show His qualities.",
+   "t": "Think of how a name like 'Teacher' tells you what someone does. Al-Asmaul Husna are the beautiful names of Allah that show His power and love. Calling Him by these names helps us remember His greatness.",
+   "ex": "When you forgive a friend who broke your pencil, you are reflecting the quality of Allahu Gaffarun.",
+   "slip": "Some think these names are just words, but they are reminders of how Allah cares for us.",
+   "key": "Call Allah by His beautiful names to reflect His noble qualities.",
+   "show": {
+    "k": "tree",
+    "title": "Qualities of Allah",
+    "a": [
+     "Gaffarun",
+     "Samadun",
+     "Raufun",
+     "Hasibun"
+    ],
+    "b": [
+     "Most Forgiving",
+     "Independent",
+     "Very Kind",
+     "Judge of accounts"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Allah's names describe His perfect qualities",
+   "t": "Allah has beautiful names that show us who He is. For example, He is Al-Gaffar, which means He is the Most Forgiving. When we make a mistake and turn back to Him, He forgives us.",
+   "ex": "If you break a glass and say sorry, your parents might forgive you; Allah is even more forgiving.",
+   "slip": "Some think Allah is only a judge. He is also the most merciful and forgiving.",
+   "key": "Allah's names show His mercy and power.",
+   "show": {
+    "k": "parts",
+    "title": "Allah's Names",
+    "a": [
+     "Alim",
+     "Khabir",
+     "Razzak",
+     "Gaffar",
+     "Rahim",
+     "Rahman"
+    ],
+    "b": [
+     "All-Knowing",
+     "All-Aware",
+     "Provider",
+     "Forgiving",
+     "Merciful",
+     "Compassionate"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Allah is the only one who needs nothing",
+   "t": "Think of a farmer who needs rain and seeds to grow crops. Unlike the farmer, Allah does not need food, sleep, or help from anyone. He is the Creator of everything that exists. Because He sustains all, we call Him Allahu Samadun, meaning the Independent One.",
+   "ex": "Just as a house needs a builder to stand, the entire universe needs Allah to exist, but Allah needs no one to build Him.",
+   "slip": "Some think Allah needs our prayers to exist, but He is independent and our prayers only benefit us.",
+   "key": "Allahu Samadun: Allah is independent and depends on none.",
+   "p": 14
+  },
+  {
+   "h": "Allah shows deep kindness to all His creation",
+   "t": "Look at how a mother bird cares for her chicks in a nest. Allah is even more kind and affectionate toward us than any mother. He provides for our needs and shows mercy in every situation. We call Him Allahu Raufun, which means the Most Kind.",
+   "ex": "When you feel the warmth of the sun or drink cool water, remember these are signs of Allah's kindness to you.",
+   "slip": "Some think kindness is only for humans, but Allah's kindness reaches every living creature on earth.",
+   "key": "Allahu Raufun: Allah is the Most Kind and Affectionate.",
+   "show": {
+    "k": "parts",
+    "title": "Understanding Allahu Raufun",
+    "a": [
+     "Allahu",
+     "Raufun"
+    ],
+    "b": [
+     "The name of our Creator",
+     "The One who is very kind and affectionate"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Allah is our accurate reckoner and our protector.",
+   "t": "Imagine writing every word you say and do in a notebook from morning to night. Allah records every deed we do, whether small or big, secret or public, because He is Hasib, the accurate reckoner. When you are alone in your room and do a good or bad thing, He knows and records it. He is also Mohaiminun, our protector and shelter provider who guards us from dangers. That is why we should seek refuge in Him.",
+   "ex": "When you put a coin in a poor person's hand quietly on the street in Dhaka, remember that Hasib records it instantly.",
+   "slip": "Thinking Allah only sees public deeds done in front of people.",
+   "key": "Allah records all deeds and protects those who seek Him.",
+   "show": {
+    "k": "compare",
+    "title": "Names of Allah | What He does for us",
+    "a": [
+     "Hasib",
+     "Mohaiminun"
+    ],
+    "b": [
+     "Accurate reckoner of deeds",
+     "Protector and provider of shelter"
+    ],
+    "c": [
+     "Records all small and big deeds",
+     "Guards us from dangers and disasters"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "You can improve your life by checking your deeds every night.",
+   "t": "Think about your actions before you sleep at night. If you did wrong, ask Allah for forgiveness. Resolve not to repeat those mistakes the next day. This habit helps you become a better person.",
+   "ex": "If you were unkind to a classmate at school, decide to apologize tomorrow.",
+   "slip": "Thinking you can ignore your sins and just ask for forgiveness later without trying to change.",
+   "key": "Reflect, repent, and improve every single night.",
+   "show": {
+    "k": "flow",
+    "title": "Daily self-reflection",
+    "a": [
+     "End of day",
+     "Review deeds",
+     "Ask forgiveness",
+     "Make a plan"
+    ],
+    "b": [
+     "Sun sets",
+     "Think about actions",
+     "Pray to Allah",
+     "Avoid future sins"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Prophets and Messengers convey Allah's message to mankind.",
+   "t": "Think of a teacher bringing important school rules from the headmaster to every single classroom. Allah sent Prophets to guide mankind by conveying His divine messages. A Rasul is a Prophet who received a holy book or new Shariah, while a Nabi is a Prophet who did not receive a new book. Having faith in this duty, called Risalat, is a bounden duty for every believer.",
+   "ex": "Hazrat Adam (AS) was the first prophet sent to earth to guide his family.",
+   "slip": "Thinking that every single prophet received his own new holy book.",
+   "key": "Risalat is the duty of conveying divine messages.",
+   "show": {
+    "k": "compare",
+    "title": "Nabi | Rasul",
+    "a": [
+     "Received a new book",
+     "Conveyed Allah's message",
+     "Examples"
+    ],
+    "b": [
+     "Did not receive a new book or Shariah",
+     "Guided people with existing rules",
+     "Hazrat Harun (AS)"
+    ],
+    "c": [
+     "Received a holy book or new Shariah",
+     "Brought divine laws to people",
+     "Hazrat Muhammad (SAW)"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Allah sent many prophets to guide all nations.",
+   "t": "The Quran names twenty-five prophets, but Allah sent many more to humanity. Every nation received a messenger to guide them. These messengers taught people to worship only Allah and avoid Taguts, who are those who transgress against Allah's laws.",
+   "ex": "Just as a teacher is sent to every classroom, a messenger was sent to every people.",
+   "slip": "Thinking there were only 25 prophets in total.",
+   "key": "Allah sent messengers to every nation on earth.",
+   "show": {
+    "k": "parts",
+    "title": "The mission of messengers",
+    "a": [
+     "Number of prophets",
+     "Target audience",
+     "Core message",
+     "Warning"
+    ],
+    "b": [
+     "Many more than 25",
+     "Every single nation",
+     "Worship only Allah",
+     "Avoid all Taguts"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Prophets invite people to Tawhid and warn against disbelief.",
+   "t": "The main task of every prophet is to teach Tawhid, the oneness of Allah. They warn people against Shirk, which is associating partners with Allah. They also warn against Kufr, or disbelief, and Nifaq, which is hypocrisy. Their goal is to spread Allah's rules clearly.",
+   "ex": "Hazrat Nuh (AS) was a Rasul who taught the existing Shariah to his people.",
+   "slip": "Thinking prophets only taught new laws rather than the core message of Tawhid.",
+   "key": "Prophets call to Tawhid and warn against all forms of disbelief.",
+   "show": {
+    "k": "tree",
+    "title": "Prophetic teachings",
+    "a": [
+     "Tawhid",
+     "Shirk",
+     "Kufr",
+     "Nifaq"
+    ],
+    "b": [
+     "Oneness of Allah",
+     "Partnering with Allah",
+     "Rejecting the truth",
+     "Hiding disbelief"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Hazrat Muhammad (SAW) is the last and final Prophet.",
+   "t": "Imagine a long line of builders putting stones on a wall until the very last stone finishes the house. The process of sending Prophets started with Hazrat Adam (AS) and ended with Hazrat Muhammad (SAW). Because he is the greatest and last Prophet, he is known as Khatamun Nabiyyeen, meaning the closing of prophethood. No other prophet will come until Doomsday.",
+   "ex": "Millions of Muslims across Bangladesh celebrate his noble life as the final guide.",
+   "slip": "Thinking a new prophet might still come to fix modern problems.",
+   "key": "Muhammad (SAW) is the last Prophet.",
+   "show": {
+    "k": "flow",
+    "title": "The line of prophets",
+    "a": [
+     "First prophet",
+     "Many prophets in between",
+     "Final prophet"
+    ],
+    "b": [
+     "Hazrat Adam (AS)",
+     "Sent to every nation",
+     "Hazrat Muhammad (SAW)"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Belief in the finality of prophethood is required for faith.",
+   "t": "A believer must accept that Muhammad (SAW) is the last prophet. The Quran states this clearly in Surah Al-Ahzab, Ayat 40. Hadiths also confirm that no prophet will come after him. This belief is essential for every Muslim.",
+   "ex": "If a person claims to be a prophet today, a believer knows this is false.",
+   "slip": "Thinking that prophethood might continue after Muhammad (SAW).",
+   "key": "Muhammad (SAW) is the final prophet of Allah.",
+   "p": 19
+  },
+  {
+   "h": "Islam is complete so no new prophet is needed.",
+   "t": "Look at a completed puzzle where every single piece fits tightly and nothing is missing. The Prophet compared his prophethood to a building missing one brick, and he is that final brick that makes the wall complete. Logically, a new prophet is only needed if teachings are lost or broken. Since the Quran and Sunnah are fully preserved, Islam is complete and no new prophet is needed.",
+   "ex": "Surah Al-Ma'idah states that Allah has fulfilled and completed the religion of Islam for us.",
+   "slip": "Thinking we need new prophets because times have changed.",
+   "key": "Islam is complete and final.",
+   "p": 20
+  },
+  {
+   "h": "Islam is the complete religion for all time.",
+   "t": "Allah perfected Islam, so it needs no changes or new prophets. Surah Al-Ma'idah, Ayat 3, says Allah has fulfilled our religion. Muhammad (SAW) is the messenger for all mankind until the end of time. Surah As-Saba and Al-Aa'raf confirm he is a warner for everyone.",
+   "ex": "A finished house needs no more construction, just as a finished religion needs no new prophets.",
+   "slip": "Thinking Islam is only for a specific time or place.",
+   "key": "Islam is perfect and for all people forever.",
+   "show": {
+    "k": "parts",
+    "title": "Why Islam is final",
+    "a": [
+     "Perfection",
+     "Scope",
+     "Duration"
+    ],
+    "b": [
+     "Religion is complete",
+     "For all mankind",
+     "Until Doomsday"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Akhirat is the infinite life after death.",
+   "t": "Think of falling asleep in your bed and waking up in the morning in a completely different room. Death is not the end of existence, but the doorway to Akhirat, which is the permanent life after death. It begins with Barzakh, an intermediate stage in the grave. After that comes Qiyamat, where everyone rises to stand before Allah for judgment.",
+   "ex": "When an elderly relative passes away in the village, they enter the quiet stage of Barzakh.",
+   "slip": "Thinking that human existence stops completely when the body is buried.",
+   "key": "Akhirat is the eternal life after death.",
+   "show": {
+    "k": "flow",
+    "title": "Stages of the afterlife",
+    "a": [
+     "Death",
+     "Barzakh",
+     "Qiyamat",
+     "Final abode"
+    ],
+    "b": [
+     "Leaving this world",
+     "Waiting in the grave",
+     "Resurrection by Allah",
+     "Jannah or Jahannam"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Akhirat consists of Barzakh and Qiyamat.",
+   "t": "Life after death has two main phases. First is Barzakh, the period in the grave. Then comes Qiyamat, the Day of Judgment. Qiyamat begins with the world's destruction when the trumpet blows, followed by the Resurrection where all stand before Allah.",
+   "ex": "Just as a seed waits in the soil before sprouting, souls wait in Barzakh.",
+   "slip": "Thinking Qiyamat happens immediately after death without the phase of Barzakh.",
+   "key": "Life continues through Barzakh and ends at Qiyamat.",
+   "show": {
+    "k": "time",
+    "title": "Stages of Akhirat",
+    "a": [
+     "Barzakh",
+     "Trumpet",
+     "Resurrection"
+    ],
+    "b": [
+     "Life in grave",
+     "World ends",
+     "People rise"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "The final destination depends on our deeds.",
+   "t": "On the Day of Judgment, everyone will face their results. Those who were righteous and followed Allah's path will enter Jannah, or Paradise. Those who committed sins and rejected the truth will go to Jahannam, or Hell.",
+   "ex": "Like a student passing or failing an exam based on their hard work.",
+   "slip": "Thinking that everyone goes to the same place regardless of their actions.",
+   "key": "Righteousness leads to Jannah, while sin leads to Jahannam.",
+   "p": 22
+  },
+  {
+   "h": "Shafa'at is a special recommendation for forgiveness.",
+   "t": "Imagine a trusted teacher asking the headmaster to forgive a student who made a mistake. On the Day of Judgment, Prophets, angels, and virtuous souls will plead to Allah for the welfare and forgiveness of sinners. This special intercession is called Shafa'at. The highest kind, Shafa'at-e-Kubra, is when Prophet Muhammad (SAW) asks Allah to finally begin the day of judgment.",
+   "ex": "A Hafiz who memorized the Quran will be able to recommend forgiveness for his family members.",
+   "slip": "Thinking anyone can grant forgiveness without Allah's permission.",
+   "key": "Shafa'at is a special intercession.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Shafa'at",
+    "a": [
+     "Shafa'at-e-Kubra",
+     "Shafa'at-e-Sugra"
+    ],
+    "b": [
+     "Highest recommendation by Prophet Muhammad (SAW) to start judgment",
+     "Recommendation by pious souls and Quran to forgive sinners"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Believing in the life after death changes how you act",
+   "t": "Imagine a person who thinks no one is watching. They might cheat in a shop or lie to a friend. But if you believe in Akhirat, the life after death, you know Allah is watching. This belief makes you honest and keeps your heart pure. This is why faith in Akhirat is a guide for good behavior.",
+   "ex": "A student in a village market might find a lost wallet and return it to the owner. They do this because they know Allah sees everything.",
+   "slip": "Some think Akhirat is just a story. In fact, believing in it is a practical guide for life right now.",
+   "key": "Faith in Akhirat makes you honest and pure.",
+   "p": 23
+  },
+  {
+   "h": "Ignoring the afterlife makes people act selfishly today",
+   "t": "Think of a student who cheats because they fear no consequences later. When people do not believe in Akhirat, they forget that every action has a result. This lack of faith makes them commit injustice and immoral acts against others. They only care about their own gain in this short life.",
+   "ex": "A shopkeeper who believes in Akhirat will never use a fake weight on his scale. He knows he will answer for his cheating later.",
+   "slip": "Some think that without fear of earthly police, they are free to do wrong. In truth, the fear of Allah's judgment is the real guide for justice.",
+   "key": "Belief in Akhirat keeps our actions fair and honest.",
+   "p": 23
+  },
+  {
+   "h": "People will seek help from Prophets on the Day of Judgment",
+   "t": "Imagine a crowd waiting for a long time for a meeting to start. On the Day of Judgment, people will feel overwhelmed by the wait. They will go to various Prophets asking them to pray for the judgment to begin. This shows our deep need for guidance even on that final day.",
+   "ex": "Just as you might ask a respected elder to speak for you, people will look to the Prophets for help.",
+   "slip": "Some think the judgment starts instantly for everyone. It is a long process where people will first seek intercession to begin the proceedings.",
+   "key": "Prophets will be approached to start the final judgment.",
+   "p": 24
+  },
+  {
+   "h": "Shafa'at-e-Sugra helps believers find mercy and gain higher status",
+   "t": "Shafa'at-e-Sugra is a special recommendation to help people on the Day of Judgment. It helps forgive sinners and raises the status of the virtuous. Many righteous beings and even good deeds can offer this help. It is a sign of Allah's immense mercy toward His servants.",
+   "ex": "A Hafiz who truly lived by the Quran will have his recitation intercede for his family's forgiveness.",
+   "slip": "Some think only Prophets can intercede. Many righteous people and even our own good deeds like fasting can help us.",
+   "key": "Shafa'at-e-Sugra brings forgiveness and higher ranks to believers.",
+   "show": {
+    "k": "tree",
+    "title": "Who can offer Shafa'at-e-Sugra",
+    "a": [
+     "Prophets",
+     "Angels",
+     "Martyrs",
+     "Alims",
+     "Hafizs",
+     "Quran and Sawm"
+    ],
+    "b": [
+     "Messengers of Allah",
+     "Heavenly beings",
+     "Those who died for faith",
+     "Scholars of Islam",
+     "Those who memorized Quran",
+     "Holy book and fasting"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Jannah is the peaceful eternal reward for the virtuous.",
+   "t": "Think of a magnificent garden with cool streams, sweet fruits, and beautiful shade on a hot summer day. Jannah is an ever-peaceful dwelling place in the Akhirat decorated with gold, silver, and gems for those who did good. There are eight different levels of Jannah, and Jannatul Firdaus is the best and highest level of them all.",
+   "ex": "Believers work hard all their lives, fasting and praying, to reach Jannatul Firdaus.",
+   "slip": "Thinking Jannah is a normal garden you can visit on Earth.",
+   "key": "Jannah is the eternal reward for believers.",
+   "show": {
+    "k": "bars",
+    "title": "Levels of Jannah",
+    "a": [
+     "Firdaus",
+     "Ma'wa",
+     "Adn"
+    ],
+    "b": [
+     "8",
+     "2",
+     "8"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Jannah has eight beautiful levels for the righteous",
+   "t": "Think of a grand palace with many different rooms, each more beautiful than the last. Jannah is prepared with eight distinct levels for those who did good. These levels are places of eternal peace and reward. Each name reflects a different aspect of that perfect home.",
+   "ex": "Just as a student works hard to reach the top grade, a believer strives to reach the highest level of Jannah.",
+   "slip": "Some think Jannah is just one big garden. It is actually organized into different levels to honor the different deeds of the believers.",
+   "key": "There are eight levels of Jannah for the virtuous.",
+   "show": {
+    "k": "parts",
+    "title": "The eight levels of Jannah",
+    "a": [
+     "Jannatul Firdaus",
+     "Jannatul Ma'wa",
+     "Darul Maqam",
+     "Darul Qarar",
+     "Darun Nayeem",
+     "Darul khuld",
+     "Darus Salam",
+     "Jannatu Adn"
+    ],
+    "b": [
+     "Highest level",
+     "Place of refuge",
+     "Abode of peace",
+     "Place of rest",
+     "Abode of bliss",
+     "Abode of eternity",
+     "Home of safety",
+     "Garden of Eden"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Faith and good deeds open the doors to Jannah.",
+   "t": "Imagine climbing a staircase where each step brings you closer to a prize at the top. To gain Jannah, you must have firm faith in all aspects of Aqaid and perform good deeds. You must offer prayers five times a day, because Salat is the key to Jannah. You must also fast, pay Zakat, and keep your heart clean from sins.",
+   "ex": "Praying Fajr in the local mosque on a cold winter morning is a step towards Jannah.",
+   "slip": "Thinking saying you have faith is enough without doing any good deeds.",
+   "key": "Faith and good deeds are the path to Jannah.",
+   "show": {
+    "k": "flow",
+    "title": "Path to Jannah",
+    "a": [
+     "Faith in Aqaid",
+     "Daily Salat",
+     "Good character",
+     "Jannah"
+    ],
+    "b": [
+     "Believing in Allah and prophets",
+     "Praying five times a day",
+     "Avoiding sins and helping others",
+     "Eternal peace"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Fasting, Zakat, and Hajj are essential duties for a believer",
+   "t": "Look at your calendar during Ramadan when Muslims stop eating at dawn. Giving Zakat means sharing a portion of your wealth with the poor. Hajj is the journey to Makkah to worship Allah. These three acts are major obligations that every capable Muslim must perform.",
+   "ex": "In Dhaka, you see people preparing for Eid after a month of fasting. You also see people collecting Zakat to help neighbors buy food.",
+   "slip": "Some think these are optional acts of kindness. They are actually mandatory duties for those who meet the requirements.",
+   "key": "Fasting, Zakat, and Hajj are mandatory duties for every Muslim.",
+   "show": {
+    "k": "tree",
+    "title": "Essential Islamic Obligations",
+    "a": [
+     "Fasting",
+     "Zakat",
+     "Hajj"
+    ],
+    "b": [
+     "Not eating from dawn to sunset",
+     "Giving money to those in need",
+     "Visiting Makkah for worship"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Fearing Allah and controlling bad desires leads to Jannah",
+   "t": "Imagine standing before a judge who knows every secret thought you have. Fearing Allah means being mindful of His presence in every action. When you feel angry or greedy, choosing to stop is controlling your bad instincts. This self-discipline is the path that leads to the reward of Jannah.",
+   "ex": "If you are tempted to cheat on a test but choose to be honest, you are controlling your bad instinct. This act pleases Allah.",
+   "slip": "Some think fear of Allah means being afraid of a punishment. It actually means having deep respect and awareness of His authority.",
+   "key": "Respecting Allah and mastering your desires earns you Jannah.",
+   "show": {
+    "k": "flow",
+    "title": "The path to Jannah",
+    "a": [
+     "Mindfulness",
+     "Self-control",
+     "Righteous action",
+     "Jannah"
+    ],
+    "b": [
+     "Remembering Allah is watching",
+     "Stopping bad desires",
+     "Doing what is good",
+     "The eternal reward"
+    ]
+   },
+   "p": 26
+  }
+ ],
+ "words": [
+  {
+   "w": "Aqaid",
+   "m": "Firm beliefs or faith."
+  },
+  {
+   "w": "Iman",
+   "m": "Faith in the fundamental aspects of Islam."
+  },
+  {
+   "w": "Mu'min",
+   "m": "A true believer."
+  },
+  {
+   "w": "Munafiq",
+   "m": "A hypocrite who hides disbelief."
+  },
+  {
+   "w": "Akhirat",
+   "m": "The eternal life after death."
+  },
+  {
+   "w": "Taqdir",
+   "m": "Destiny determined by Allah."
+  },
+  {
+   "w": "Nifaq",
+   "m": "Hypocrisy or double standards."
+  },
+  {
+   "w": "Hasib",
+   "m": "The accurate reckoner who accounts for all deeds."
+  },
+  {
+   "w": "Risalat",
+   "m": "The duty of conveying Allah's divine messages."
+  },
+  {
+   "w": "Khatmun Nubuwwat",
+   "m": "The closing of prophethood."
+  },
+  {
+   "w": "Shafa'at",
+   "m": "Recommendation to Allah for welfare and forgiveness."
+  },
+  {
+   "w": "Jannah",
+   "m": "The ever-peaceful dwelling place for the virtuous."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the plural of Aqidah?",
+   "a": "Aqaid."
+  },
+  {
+   "q": "What are the three dimensions of Iman?",
+   "a": "Believing in heart, confessing verbally, and acting accordingly."
+  },
+  {
+   "q": "Who is the last Prophet?",
+   "a": "Hazrat Muhammad (SAW)."
+  },
+  {
+   "q": "What is the meaning of Munafiq?",
+   "a": "A hypocrite who publicly declares faith but secretly denies it."
+  },
+  {
+   "q": "What is the intermediate stage after death?",
+   "a": "Barzakh."
+  },
+  {
+   "q": "What is the key to Jannah?",
+   "a": "Salat."
+  },
+  {
+   "q": "What does Mohaiminun mean?",
+   "a": "Custodian, caretaker, and shelter provider."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the word 'Aqaid' mean?",
+   "o": [
+    "Firm belief",
+    "A type of prayer",
+    "A holy book",
+    "A good deed"
+   ],
+   "a": 0,
+   "why": "Aqaid is the plural of Aqidah, which means firm belief or faith.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these is NOT a dimension of Iman?",
+   "o": [
+    "Believing in the heart",
+    "Confessing verbally",
+    "Acting accordingly",
+    "Keeping secrets"
+   ],
+   "a": 3,
+   "why": "The three dimensions are heart, tongue, and action. Keeping secrets is not one of them.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Who was the first Prophet?",
+   "o": [
+    "Hazrat Muhammad (SAW)",
+    "Hazrat Adam (AS)",
+    "Hazrat Musa (AS)",
+    "Hazrat Isa (AS)"
+   ],
+   "a": 1,
+   "why": "Hazrat Adam (AS) is the first human and the first Prophet.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What is the meaning of Taqdir?",
+   "o": [
+    "Destiny",
+    "Prayer",
+    "Charity",
+    "Hypocrisy"
+   ],
+   "a": 0,
+   "why": "Taqdir means destiny determined by Allah.",
+   "p": 9,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "What is a Munafiq?",
+   "o": [
+    "A true believer",
+    "A hypocrite",
+    "A messenger",
+    "A judge"
+   ],
+   "a": 1,
+   "why": "A Munafiq is a hypocrite who says one thing but believes another.",
+   "p": 11,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "Which name of Allah means 'Most Forgiving'?",
+   "o": [
+    "Allahu Samadun",
+    "Allahu Gaffarun",
+    "Allahu Raufun",
+    "Allahu Hasibun"
+   ],
+   "a": 1,
+   "why": "Gaffarun comes from the root for forgiveness.",
+   "p": 14,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "Why is Nifaq considered dangerous?",
+   "o": [
+    "It is a small sin",
+    "It destroys human character",
+    "It is only for adults",
+    "It helps in business"
+   ],
+   "a": 1,
+   "why": "Nifaq is a heinous sin that degrades moral values and causes conflict.",
+   "p": 12,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "What should you do if you face a calamity?",
+   "o": [
+    "Become hopeless",
+    "Commit injustice",
+    "Show patience",
+    "Blame others"
+   ],
+   "a": 2,
+   "why": "We should show patience (Sabr) and seek help from Allah.",
+   "p": 9,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What does 'Allahu Samadun' imply?",
+   "o": [
+    "Allah is the judge",
+    "Allah is independent",
+    "Allah is kind",
+    "Allah is forgiving"
+   ],
+   "a": 1,
+   "why": "Samadun means independent or dependent on none.",
+   "p": 14,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "Which of these is a sign of a Munafiq?",
+   "o": [
+    "Telling the truth",
+    "Keeping promises",
+    "Telling lies",
+    "Helping the poor"
+   ],
+   "a": 2,
+   "why": "Telling lies is one of the three main characteristics of a Munafiq.",
+   "p": 11,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "What does the name 'Hasib' imply about Allah?",
+   "o": [
+    "He is merciful",
+    "He is the accurate reckoner",
+    "He is the creator",
+    "He is the protector"
+   ],
+   "a": 1,
+   "why": "Hasib specifically means the accurate reckoner who accounts for deeds.",
+   "p": 16,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "What is the main difference between a Nabi and a Rasul?",
+   "o": [
+    "A Rasul receives a new book or Shariah",
+    "A Nabi is always a Rasul",
+    "A Rasul is only for one nation",
+    "A Nabi is the last prophet"
+   ],
+   "a": 0,
+   "why": "A Rasul is defined as one who receives a new book or Shariah.",
+   "p": 17,
+   "lv": 2,
+   "s": 26
+  },
+  {
+   "q": "Why is Hazrat Muhammad (SAW) called Khatamun Nabiyyeen?",
+   "o": [
+    "He is the first prophet",
+    "He is the last prophet",
+    "He is the only prophet",
+    "He is the greatest teacher"
+   ],
+   "a": 1,
+   "why": "Khatamun Nabiyyeen means the last of the prophets.",
+   "p": 19,
+   "lv": 1,
+   "s": 29
+  },
+  {
+   "q": "What is the Barzakh stage?",
+   "o": [
+    "The day of judgment",
+    "The life in Jannah",
+    "The intermediate stage in the grave",
+    "The time before birth"
+   ],
+   "a": 2,
+   "why": "Barzakh is the stage between death and Qiyamat.",
+   "p": 22,
+   "lv": 1,
+   "s": 33
+  },
+  {
+   "q": "What is Shafa'at-e-Kubra?",
+   "o": [
+    "Forgiving minor sins",
+    "The highest recommendation for judgment to start",
+    "Raising the status of the virtuous",
+    "Helping the poor"
+   ],
+   "a": 1,
+   "why": "Shafa'at-e-Kubra is the highest recommendation for the judgment to begin.",
+   "p": 24,
+   "lv": 2,
+   "s": 36
+  },
+  {
+   "q": "Which of these is NOT a requirement to gain Jannah?",
+   "o": [
+    "Having faith",
+    "Performing good deeds",
+    "Offering Salat",
+    "Committing sins"
+   ],
+   "a": 3,
+   "why": "Committing sins is the opposite of what is required to gain Jannah.",
+   "p": 26,
+   "lv": 2,
+   "s": 43
+  },
+  {
+   "q": "Who can perform Shafa'at-e-Sugra?",
+   "o": [
+    "Only the Prophet",
+    "Only Angels",
+    "Prophets, Angels, Martyrs, and others",
+    "Only the Quran"
+   ],
+   "a": 2,
+   "why": "Many virtuous souls including Prophets, Angels, and Martyrs can perform Shafa'at-e-Sugra.",
+   "p": 24,
+   "lv": 1,
+   "s": 36
+  },
+  {
+   "q": "What happens when the trumpet is blown for the first time?",
+   "o": [
+    "People rise from graves",
+    "The world is destroyed",
+    "Judgment begins",
+    "Jannah is opened"
+   ],
+   "a": 1,
+   "why": "The first blow of the trumpet marks the destruction of the world.",
+   "p": 22,
+   "lv": 1,
+   "s": 33
+  },
+  {
+   "q": "Why is no new prophet needed after Muhammad (SAW)?",
+   "o": [
+    "Because people don't want one",
+    "Because Islam is complete and preserved",
+    "Because there are no more nations",
+    "Because the world is ending soon"
+   ],
+   "a": 1,
+   "why": "The completeness of Islam means no new prophet is required.",
+   "p": 21,
+   "lv": 2,
+   "s": 31
+  },
+  {
+   "q": "What is the best level of Jannah?",
+   "o": [
+    "Darul Maqam",
+    "Darul Qarar",
+    "Jannatul Firdaus",
+    "Darun Nayeem"
+   ],
+   "a": 2,
+   "why": "Jannatul Firdaus is explicitly mentioned as the best level.",
+   "p": 25,
+   "lv": 1,
+   "s": 41
+  }
+ ],
+ "fill": [
+  {
+   "t": "Aqaid is the ___ foundation of Islam.",
+   "o": [
+    "core",
+    "weak",
+    "small"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A person who sincerely believes in Islam is a ___.",
+   "o": [
+    "Mu'min",
+    "Munafiq",
+    "Kafir"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Allah is the ___ who accounts for all our deeds.",
+   "o": [
+    "Hasib",
+    "Rasul",
+    "Nabi"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "The duty of conveying Allah's message is called ___.",
+   "o": [
+    "Risalat",
+    "Akhirat",
+    "Jannah"
+   ],
+   "a": 0,
+   "s": 26
+  },
+  {
+   "t": "___ is the closing of prophethood.",
+   "o": [
+    "Khatmun Nubuwwat",
+    "Barzakh",
+    "Shafa'at"
+   ],
+   "a": 0,
+   "s": 29
+  },
+  {
+   "t": "The life after death is called ___.",
+   "o": [
+    "Akhirat",
+    "Barzakh",
+    "Jannah"
+   ],
+   "a": 0,
+   "s": 33
+  },
+  {
+   "t": "___ is the recommendation to Allah for forgiveness.",
+   "o": [
+    "Shafa'at",
+    "Tawhid",
+    "Risalat"
+   ],
+   "a": 0,
+   "s": 36
+  },
+  {
+   "t": "The key to Jannah is ___.",
+   "o": [
+    "Salat",
+    "Zakat",
+    "Hajj"
+   ],
+   "a": 0,
+   "s": 43
+  }
+ ],
+ "match": [
+  [
+   "Tawrat",
+   "Musa (AS)"
+  ],
+  [
+   "Jabur",
+   "Dawud (AS)"
+  ],
+  [
+   "Injil",
+   "Isa (AS)"
+  ],
+  [
+   "Qur'an",
+   "Muhammad (SAW)"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Good Qualities",
+   "Bad Qualities"
+  ],
+  "items": [
+   [
+    "Truthfulness",
+    0
+   ],
+   [
+    "Hypocrisy",
+    1
+   ],
+   [
+    "Patience",
+    0
+   ],
+   [
+    "Lying",
+    1
+   ],
+   [
+    "Keeping promises",
+    0
+   ],
+   [
+    "Violating pledges",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Stages of Akhirat",
+  "items": [
+   "Death",
+   "Resurrection",
+   "Judgment",
+   "Reward or Punishment"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Your friend promises to return your book tomorrow but keeps it for a week without telling you why.",
+   "parts": [
+    {
+     "q": "Is this behaviour acceptable in Islam?",
+     "m": 1,
+     "a": "No, it is not acceptable."
+    },
+    {
+     "q": "Which characteristic of a Munafiq does this relate to?",
+     "m": 2,
+     "a": "It relates to violating pledges or promises."
+    },
+    {
+     "q": "What should your friend have done instead?",
+     "m": 3,
+     "a": "They should have kept their word or informed me if they could not return it."
+    },
+    {
+     "q": "How does keeping promises build trust in society?",
+     "m": 4,
+     "a": "Keeping promises shows honesty, which prevents conflict and builds strong, respectful relationships among people."
+    }
+   ]
+  },
+  {
+   "stem": "You see a classmate being very kind to everyone, even those who are mean to them.",
+   "parts": [
+    {
+     "q": "Which quality of Allah does this classmate reflect?",
+     "m": 1,
+     "a": "They reflect the quality of Allahu Raufun (Very Kind)."
+    },
+    {
+     "q": "Why is it important to show kindness?",
+     "m": 2,
+     "a": "Kindness reflects Allah's grace and makes the world a more peaceful place."
+    },
+    {
+     "q": "What is the benefit of acting this way?",
+     "m": 3,
+     "a": "It earns respect from others and pleases Allah."
+    },
+    {
+     "q": "How can you practice this in your daily life?",
+     "m": 4,
+     "a": "I can practice this by being patient with others, helping those in need, and speaking kindly even when I am upset."
+    }
+   ]
+  },
+  {
+   "stem": "You have learned about the importance of accountability. Imagine you had a very busy day and forgot to pray one of your daily prayers.",
+   "parts": [
+    {
+     "q": "What is the first step you should take according to the lesson?",
+     "m": 1,
+     "a": "Beg forgiveness from Allah."
+    },
+    {
+     "q": "Why is it important to reflect on your deeds every night?",
+     "m": 2,
+     "a": "To realize the significance of our actions, seek forgiveness for sins, and try not to repeat them."
+    },
+    {
+     "q": "How does the belief in being accountable to Allah change your behavior?",
+     "m": 3,
+     "a": "It makes me more honest, careful about my actions, and motivated to perform good deeds."
+    },
+    {
+     "q": "Explain how the quality of 'Hasib' relates to your daily life.",
+     "m": 4,
+     "a": "Knowing Allah is Hasib reminds me that every small or big action is recorded, encouraging me to act righteously at all times."
+    }
+   ]
+  },
+  {
+   "stem": "Your friend says that because the Prophet Muhammad (SAW) was the last prophet, we no longer need to follow the rules of Islam.",
+   "parts": [
+    {
+     "q": "Is your friend correct? Why or why not?",
+     "m": 1,
+     "a": "No, because the teachings of Islam are complete and meant for all mankind until Doomsday."
+    },
+    {
+     "q": "What does 'Khatmun Nubuwwat' mean?",
+     "m": 2,
+     "a": "It means the closing of prophethood, with Muhammad (SAW) being the last prophet."
+    },
+    {
+     "q": "Why is it necessary to have faith in Khatmun Nubuwwat?",
+     "m": 3,
+     "a": "It is essential because no one can be a true believer without accepting that prophethood ended with Muhammad (SAW)."
+    },
+    {
+     "q": "How would you explain the completeness of Islam to your friend?",
+     "m": 4,
+     "a": "I would explain that Allah has fulfilled the religion of Islam, and since the teachings are preserved and perfect, no new prophet is needed to guide us."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you show patience when things do not go your way at school?",
+  "Why is it important to return things you borrow, like a pen or book, to your friends?",
+  "How can you examine your deeds every night before you sleep?",
+  "What good deeds can you do today to help you on the Day of Judgment?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What do you do?",
+   "text": "Your friend asks you to help them cheat on a test. You know this is wrong. What do you do?",
+   "options": [
+    {
+     "t": "Help them cheat to be a good friend.",
+     "ok": false,
+     "say": "This breaks the trust of your teacher and does not show true Iman."
+    },
+    {
+     "t": "Refuse and explain that honesty is part of your faith.",
+     "ok": true,
+     "say": "This is the right choice because your actions match your belief."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 16,
+   "title": "tap everything that shows Nifaq",
+   "text": "Which of these actions show the signs of a hypocrite?",
+   "options": [
+    {
+     "t": "Keeping a promise",
+     "ok": false,
+     "say": "This is a good trait, not Nifaq."
+    },
+    {
+     "t": "Telling a lie",
+     "ok": true,
+     "say": "Lying is a clear sign of a Munafiq."
+    },
+    {
+     "t": "Breaking a pledge",
+     "ok": true,
+     "say": "Violating a promise shows a lack of honesty."
+    },
+    {
+     "t": "Returning a borrowed item",
+     "ok": false,
+     "say": "This is being honest and trustworthy."
+    },
+    {
+     "t": "Betraying a trust",
+     "ok": true,
+     "say": "Misusing something kept with you is a sign of Nifaq."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 24,
+   "title": "What do you do?",
+   "text": "You find a lost wallet with money inside on the school playground. Nobody is watching you.",
+   "options": [
+    {
+     "t": "Keep the money quietly.",
+     "ok": false,
+     "say": "You think nobody sees you, but Hasib records everything you do."
+    },
+    {
+     "t": "Hand it over to the headmaster.",
+     "ok": true,
+     "say": "You remember that Allah records all deeds and protects the honest."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 43,
+   "title": "What do you do?",
+   "text": "It is time for Asr prayer, but an exciting cricket game with your friends is about to finish.",
+   "options": [
+    {
+     "t": "Leave the game to go wash up and pray.",
+     "ok": true,
+     "say": "You chose Salat, which is the key to Jannah."
+    },
+    {
+     "t": "Keep playing until the game is totally over.",
+     "ok": false,
+     "say": "You missed your prayer for a game that will soon be forgotten."
+    }
+   ]
+  }
+ ],
+ "spots": [],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Aqaid is the foundation of faith.",
+   "pages": [
+    6,
+    15
+   ]
+  },
+  {
+   "at": 24,
+   "h": "Allah is our accurate reckoner and our protector.",
+   "pages": [
+    16,
+    26
+   ]
+  }
+ ]
+}
