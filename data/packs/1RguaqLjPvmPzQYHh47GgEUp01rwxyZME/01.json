@@ -1,0 +1,1089 @@
+{
+ "book": "1RguaqLjPvmPzQYHh47GgEUp01rwxyZME",
+ "no": 1,
+ "title": "Introduction to Accounting",
+ "lang": "en",
+ "from": 6,
+ "to": 15,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:34:35.119Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If a shopkeeper buys rice for five hundred Taka and sells it for six hundred Taka, how do they know if the shop made an overall profit after paying the electricity bill and buying a new shelf?",
+ "goal": "You can explain the purpose of accounting, identify internal and external users, trace the history from cave knots to Luca Pacioli's Double Entry System, and describe how accounting builds social values and environmental responsibility.",
+ "summary": [
+  {
+   "h": "Accounting is the language of business that records financial events",
+   "t": "When a business runs every day, money comes in and goes out for buying goods, paying rent, and collecting income. Without a proper method, no one can know the final result of all these events. Accounting is the process that records, classifies, and summarizes these financial activities to determine actual results and financial position. Because it communicates financial health to everyone, accounting is called the language of business.",
+   "ex": "A grocery shop in Dhaka records every sale of rice and every payment for electricity to know its monthly gain.",
+   "slip": "Many think accounting is only counting physical money, but it records all financial transactions and events.",
+   "key": "Accounting records financial events to determine financial position.",
+   "show": {
+    "k": "flow",
+    "title": "Accounting process",
+    "a": [
+     "Identification",
+     "Recording",
+     "Classification",
+     "Summarization",
+     "Presentation"
+    ],
+    "b": [
+     "Find financial events",
+     "Enter in books",
+     "Group similar items",
+     "Calculate totals",
+     "Prepare statements"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Economic events happen in every sphere of society and daily life.",
+   "t": "Look at the busy kitchen of a Dhaka hotel buying rice, or a village school buying books. Money changes hands, materials move, and every such event changes wealth. When you spend taka at a local market or a factory pays wages, you see economic events everywhere in society. We call these money-measured happenings economic events.",
+   "ex": "When Rahim pays his college tuition fee in Rajshahi, that is an economic event.",
+   "key": "Every money-valued happening in life is an economic event.",
+   "show": {
+    "k": "tree",
+    "title": "Spheres of Economic Events",
+    "a": [
+     "Personal",
+     "Institutional",
+     "Society"
+    ],
+    "b": [
+     "Buying bus tickets in Sylhet",
+     "A factory paying electricity bills",
+     "Building community cyclone shelters"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Accounting moves in three clear stages from raw papers to final reports.",
+   "t": "Imagine sorting a pile of shop receipts into a ledger, then making a yearly profit sheet. First, you spot valid money events among many papers. Second, you write them down neatly in books. Third, you present them as clear summaries for the owner.",
+   "ex": "A grocer in Comilla finds a cash memo, writes it in his diary, and makes a monthly summary.",
+   "key": "Identify, record, present: the three steps of accounting.",
+   "show": {
+    "k": "flow",
+    "title": "Three Stages of Accounting",
+    "a": [
+     "Identification",
+     "Recording",
+     "Presentation"
+    ],
+    "b": [
+     "Spotting valid money transactions",
+     "Writing transactions in books",
+     "Preparing final reports"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1RguaqLjPvmPzQYHh47GgEUp01rwxyZME/p/1-2-4c3a5433.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 229,
+    "cap": "Identification, recording, and presentation in accounting"
+   }
+  },
+  {
+   "h": "Learning accounting means mastering concepts, history, and accountability.",
+   "t": "Think of studying how to build a sturdy bridge brick by brick. You must first learn what accounts mean and how they grew from ancient times. Then you study who uses them and how they build honesty and responsibility in society.",
+   "ex": "A student in Barisal reads about Luca Pacioli and why keeping honest records matters.",
+   "key": "Concept, history, users, and accountability build your accounting knowledge.",
+   "show": {
+    "k": "parts",
+    "title": "Core Chapter Learning Goals",
+    "a": [
+     "Concept and Objectives",
+     "History and Evolution",
+     "Users and Society",
+     "Values and Accountability"
+    ],
+    "b": [
+     "What accounting is and aims to do",
+     "How it started and grew",
+     "Who needs the reports",
+     "How it builds honesty"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The primary objectives of accounting are finding profit and controlling costs",
+   "t": "Every business owner needs to know if the venture is making money or losing money. The main objective of accounting is to record all revenues and expenses properly to ascertain financial results and position. It calculates assets, liabilities, and owner equity, helps control expenses for expected profit generation, and prevents fraud and forgery by keeping accurate records.",
+   "ex": "A school cooperative store records chalk purchases and book sales to ensure no money is lost.",
+   "slip": "Some believe accounting is only for paying taxes, but its main objective is ascertaining profit and financial position.",
+   "key": "Accounting records transactions to find profit and control expenses.",
+   "show": {
+    "k": "tree",
+    "title": "Objectives of Accounting",
+    "a": [
+     "Record Transactions",
+     "Ascertain Results",
+     "Control Expenses",
+     "Prevent Fraud"
+    ],
+    "b": [
+     "Proper books",
+     "Profit and loss",
+     "Cost management",
+     "Stop forgery"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Luca Pacioli introduced the Double Entry System in 1494",
+   "t": "In ancient times, people kept records of important events on tree bark and cave stones. They also tied knots in ropes to keep track of stocks. As society expanded and currency was introduced, trade and commerce began. In 1494, an Italian mathematician named Luca Pacioli wrote a book titled Summa de arithmetica and explained the Double Entry System.",
+   "ex": "Early traders in ancient Bengal tracked grain stocks using simple marks before formal account books existed.",
+   "slip": "Some think the Double Entry System started with computers, but Luca Pacioli published it in 1494.",
+   "key": "Luca Pacioli published the Double Entry System in 1494.",
+   "show": {
+    "k": "compare",
+    "title": "Ancient records | Modern system",
+    "a": [
+     "Method used",
+     "Storage material",
+     "Recording standard"
+    ],
+    "b": [
+     "Knots and marks",
+     "Tree bark and stone",
+     "Informal counting"
+    ],
+    "c": [
+     "Double Entry System",
+     "Paper and computer",
+     "Luca Pacioli book"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Financial statements compared over years show business growth clearly.",
+   "t": "Place last year's shop sales report beside this year's report on your desk. By matching the numbers line by line, you see if profit is rising or falling. This yearly comparison helps owners plan for the future.",
+   "ex": "Comparing a Khulna bookstore's profits in 2022 and 2023 reveals a steady growth.",
+   "key": "Compare statements across years to see business progress.",
+   "show": {
+    "k": "compare",
+    "title": "Year 2022 | Year 2023",
+    "a": [
+     "Sales Revenue",
+     "Rent Paid",
+     "Net Profit"
+    ],
+    "b": [
+     "Tk 50,000",
+     "Tk 10,000",
+     "Tk 5,000"
+    ],
+    "c": [
+     "Tk 70,000",
+     "Tk 12,000",
+     "Tk 15,000"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Non-profit organizations track fund flows to serve the public.",
+   "t": "Visit a local charitable hospital in Bogra that takes donations to treat the poor. Even though they do not seek profit, they must record every coin received and spent. Tracking this inflow and outflow keeps donors trustful.",
+   "ex": "A free Friday clinic in Chittagong records medicine purchases and donations carefully.",
+   "key": "Non-profit bodies track cash inflow and outflow carefully.",
+   "show": {
+    "k": "sum",
+    "title": "Trust Hospital Fund Flow",
+    "a": [
+     "Donations received Tk 20,000",
+     "Medicine bought Tk 8,000",
+     "Doctor salary paid Tk 10,000",
+     "Fund balance Tk 2,000"
+    ],
+    "b": [
+     "Inflow of funds",
+     "Outflow of funds",
+     "Outflow of funds",
+     "Remaining money"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Accurate accounting records help governments collect VAT, duties, and taxes.",
+   "t": "Look at a cash receipt from a superstore showing a 15 percent VAT charge. The government relies on these exact business records to collect fair taxes and duties. Without proper accounts, public revenue collection would fail.",
+   "ex": "A cloth merchant in Sylhet shows purchase books to the tax officer for VAT assessment.",
+   "key": "Good accounting records ensure correct government tax collection.",
+   "show": {
+    "k": "flow",
+    "title": "Tax Collection Chain",
+    "a": [
+     "Sales recorded",
+     "VAT calculated",
+     "Tax submitted",
+     "Public services built"
+    ],
+    "b": [
+     "Shop keeps accurate books",
+     "15 percent VAT is noted",
+     "Money paid to NBR",
+     "Government builds roads"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Internal users use accounting information directly for management",
+   "t": "Look inside a business where managers make daily choices about money. Internal users are individuals or groups within an organization who use accounting information directly for business management. Owners and managers find profit and loss to decide future actions. Employees and workers use accounting information to judge salary accuracy and job security.",
+   "ex": "The manager of a textile mill in Narayanganj checks monthly accounts to plan wage payments.",
+   "slip": "Many think workers have no use for accounts, but they check records for salary accuracy and job security.",
+   "key": "Internal users like managers and workers use accounts for business management and job security.",
+   "show": {
+    "k": "compare",
+    "title": "Owners | Workers",
+    "a": [
+     "Primary goal",
+     "Decision type",
+     "Focus area"
+    ],
+    "b": [
+     "Find total business profit",
+     "Plan future expansions",
+     "Overall financial health"
+    ],
+    "c": [
+     "Check salary accuracy",
+     "Ensure job security",
+     "Bonus verification"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "External users make financial decisions based on statements",
+   "t": "External users are individuals or organizations not directly involved in daily activities who use financial statements to make decisions. Loan providers analyze financial positions to decide if an organization can pay back loans. The government examines accounts to check tariff, taxes, and VAT. Accounts payable ensure credit buyers can pay due amounts, and investors evaluate profit potential before investing.",
+   "ex": "A commercial bank checks a company financial statement before approving a factory expansion loan.",
+   "slip": "Some believe only business owners read financial statements, but external banks and tax authorities rely heavily on them.",
+   "key": "External users like banks and tax authorities use statements to make lending and tax decisions.",
+   "show": {
+    "k": "tree",
+    "title": "External Users",
+    "a": [
+     "Loan Providers",
+     "Government",
+     "Accounts Payable",
+     "Investors"
+    ],
+    "b": [
+     "Check loan repayment ability",
+     "Ensure tax and VAT payment",
+     "Verify credit sales safety",
+     "Evaluate profit potential"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Accounting helps develop honesty, responsibility, and religious values",
+   "t": "Value is the combination of long-term beliefs that help people accept the right and ignore the wrong. Accounting helps create values by developing honesty and responsibility, raising debt repayment awareness to prevent loan default, and encouraging proper use of resources. This practices the concept of cut your coat according to your cloth in individual and institutional life.",
+   "ex": "A family keeps a monthly expense budget to avoid unnecessary debt and live within their earnings.",
+   "slip": "Some think accounting only deals with numbers, but it builds honesty, responsibility, and moral values.",
+   "key": "Proper accounting promotes honesty, transparency, and responsible resource use.",
+   "show": {
+    "k": "sum",
+    "title": "Sense of Value Creation",
+    "a": [
+     "Following rules properly",
+     "Raising debt awareness",
+     "Reducing unnecessary cost"
+    ],
+    "b": [
+     "Increases transparency and reduces corruption",
+     "Decreases loan default probability",
+     "Practices proper resource use"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Accounting establishes internal and external accountability",
+   "t": "Imagine having to explain every coin you spent to someone else. Remaining responsible to a third party means accountability. Internal accountability empowers people to deal with income and expenses while reporting to higher authorities. External accountability ensures that management provides clear statements to owners, accounts payable, and investors, and that taxes are paid properly.",
+   "ex": "A branch manager reports all daily cash collections and expenses to the head office accountant.",
+   "slip": "Many believe accountability only means doing your own job, but true accountability requires reporting to third parties.",
+   "key": "Accounting creates accountability to management, owners, and the government.",
+   "show": {
+    "k": "compare",
+    "title": "Internal accountability | External accountability",
+    "a": [
+     "Who reports",
+     "Who receives report",
+     "Main purpose"
+    ],
+    "b": [
+     "Staff and branch managers",
+     "Higher authority and head office",
+     "Control daily expenses"
+    ],
+    "c": [
+     "Management and owners",
+     "Government, banks, investors",
+     "Tax compliance and loan safety"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Accounting links business activity with environmental protection and social commitment",
+   "t": "Accounting is not merely used for obtaining profit; it also contributes towards society and environment. Accountants keep records of funds spent on preventing pollution, reducing factory smoke, using hygienic raw materials, controlling machine noise, and proper garbage disposal. Businesses also allocate funds for social commitments like scholarships for poor students.",
+   "ex": "An industrial factory allocates funds in its budget to install effluent treatment plants and records the expense.",
+   "slip": "Some think businesses ignore society, but accounting tracks funds spent on environmental protection and social welfare.",
+   "key": "Accounting records environmental protection expenses and social commitments.",
+   "show": {
+    "k": "flow",
+    "title": "Environmental Accounting Steps",
+    "a": [
+     "Identify environmental impact",
+     "Allocate protective funds",
+     "Record green expenses",
+     "Fulfill social commitment"
+    ],
+    "b": [
+     "Smoke, noise, waste",
+     "Budget for filters and sound limits",
+     "Keep proper accounting records",
+     "Provide student scholarships"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1RguaqLjPvmPzQYHh47GgEUp01rwxyZME/p/1-13-d6036ce7.jpg",
+    "p": 12,
+    "w": 477,
+    "h": 620,
+    "cap": "A small plant growing on coins"
+   }
+  },
+  {
+   "h": "Exam sample questions test ancient history, system definitions, and users.",
+   "t": "Test your exam readiness by answering targeted multiple choice questions. You must recall ancient rope knot records, Luca Pacioli's contributions, and external user groups. Practice these core items to secure top marks in your SSC test.",
+   "ex": "An SSC candidate in Comilla answers a question on Luca Pacioli and external users correctly.",
+   "key": "Master definitions, history, and users for exam success.",
+   "show": {
+    "k": "tree",
+    "title": "SSC Exam Core Topics",
+    "a": [
+     "Ancient history",
+     "Accounting definitions",
+     "User groups",
+     "Non-profit bodies"
+    ],
+    "b": [
+     "Rope knots and clay tablets",
+     "System of recording events",
+     "External and internal users",
+     "Schools and hospitals"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Accounting users are split into two groups who need financial facts.",
+   "t": "Think of a busy shop in Dhaka where the owner needs to know profits and the bank manager needs to see safety before giving a loan. Those inside the business making daily choices are internal users, while outsiders like tax officers and lenders are external users. When we group everyone who looks at money reports, we call them users of accounting information.",
+   "ex": "Mr. Rahim manages his grocery store himself, making him an internal user, but Agrani Bank checking his accounts is an external user.",
+   "slip": "Students often think tax officers work inside the company. They are external because they check from the outside.",
+   "key": "Internal users manage, external users check from outside.",
+   "show": {
+    "k": "compare",
+    "title": "Internal users | External users",
+    "a": [
+     "Who they are",
+     "What they need",
+     "Examples"
+    ],
+    "b": [
+     "Inside the business",
+     "Daily running and profit",
+     "Owners and managers"
+    ],
+    "c": [
+     "Outside the business",
+     "Safety of loans and taxes",
+     "Banks and government"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1RguaqLjPvmPzQYHh47GgEUp01rwxyZME/p/1-15-57185567.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 297,
+    "cap": "Chart of internal and external users"
+   }
+  },
+  {
+   "h": "Internal users manage daily operations using inside financial reports.",
+   "t": "Look at the manager of a garment factory in Gazipur deciding whether to buy new sewing machines based on cash reports. They need deep details that the public never sees to run the business smoothly every single day. This group of people relies on internal users in accounting.",
+   "ex": "The production head of a shoe factory checks cost sheets every morning to plan the day's work.",
+   "slip": "Some believe ordinary workers are internal accounting users. Only those who plan and control finances fit here.",
+   "key": "Internal users make daily business decisions.",
+   "show": {
+    "k": "tree",
+    "title": "Internal users of business",
+    "a": [
+     "Owners",
+     "Managers",
+     "Board of Directors"
+    ],
+    "b": [
+     "Invested money",
+     "Daily decisions",
+     "Overall policy"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Science and technology make modern accounting fast and accurate.",
+   "t": "Imagine writing every transaction in a heavy ledger by hand compared to tapping numbers into a computer in a Motijheel office. Computers and accounting software process thousands of records in seconds without human math errors. When technology improves how we record numbers, we gain science and technology benefits in accounting.",
+   "ex": "A super shop in Gulshan uses barcode scanners linked directly to stock accounts for instant updates.",
+   "slip": "Many think computers replace the accountant's thinking. Machines only calculate what humans enter correctly.",
+   "key": "Technology brings speed and accuracy to accounts.",
+   "show": {
+    "k": "compare",
+    "title": "Manual system | Computer system",
+    "a": [
+     "Speed",
+     "Errors",
+     "Storage"
+    ],
+    "b": [
+     "Slow entry by hand",
+     "High risk of slip",
+     "Large paper files"
+    ],
+    "c": [
+     "Instant calculations",
+     "Zero math mistakes",
+     "Safe cloud disks"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Accounting acts as the universal language of business.",
+   "t": "Listen to traders speaking different languages in Chawkbazar yet easily reading profit numbers on a balance sheet. Numbers communicate financial health across borders just like spoken words convey ideas between people. Because business facts are shared through money terms everywhere, accounting is called the language of business.",
+   "ex": "A buyer in London reads a factory's profit statement from Narayanganj and immediately understands its worth.",
+   "slip": "Some think accounting uses difficult foreign words. It only uses simple numbers and standard financial terms.",
+   "key": "Accounting is the universal language of business.",
+   "show": {
+    "k": "flow",
+    "title": "How accounting communicates",
+    "a": [
+     "Business events",
+     "Debit and credit",
+     "Financial reports",
+     "Global decisions"
+    ],
+    "b": [
+     "Buying and selling goods",
+     "Recording in standard terms",
+     "Summarizing profit or loss",
+     "Investors understand easily"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The main objective of accounting is finding true profit and financial position.",
+   "t": "Count the money in your pocket at the end of a school fair to see if you gained or lost. Businesses do the same on a massive scale to show owners and outsiders the exact financial results. Finding net profit and showing assets versus liabilities is the main objective.",
+   "ex": "A stationery shop in Sylhet tallies yearly sales and rent to prove it made a profit of two lakh taka.",
+   "slip": "People often confuse cash in hand with total profit. Profit includes unpaid sales and unsold goods too.",
+   "key": "Accounting finds true profit and financial position.",
+   "show": {
+    "k": "sum",
+    "title": "Calculating net profit",
+    "a": [
+     "Total Revenue: 50000 BDT",
+     "Total Expenses: 35000 BDT",
+     "Net Profit: 15000 BDT"
+    ],
+    "b": [
+     "Money earned from sales",
+     "Costs paid to run shop",
+     "Revenue minus expenses"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Accounting helps governments collect fair taxes and check laws.",
+   "t": "Watch tax inspectors review a company's ledger to ensure the correct VAT is paid to the National Board of Revenue. Governments rely on honest financial books to collect revenue and check if firms follow trade laws. Fulfilling this duty is the role of accounting towards government.",
+   "ex": "A pharmaceutical factory in Tongi submits certified profit statements to the tax office every fiscal year.",
+   "slip": "Some believe tax is paid on total sales money. Tax is paid strictly on net profit after valid expenses.",
+   "key": "Accounts prove fair tax payment to government.",
+   "show": {
+    "k": "flow",
+    "title": "Government tax collection",
+    "a": [
+     "Maintains accounts",
+     "Files tax return",
+     "Government checks",
+     "Revenue collected"
+    ],
+    "b": [
+     "Records all sales",
+     "Calculates owed tax",
+     "Ensures legal compliance",
+     "Funds public services"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Lenders depend on accounting reports to judge safety before lending money.",
+   "t": "Ask a village moneylender how they decide to trust a neighbor with cash, then look at Sonali Bank evaluating a corporate loan. Banks study balance sheets to ensure the business owns enough assets to repay debts safely. This trust is the importance of accounting for lenders.",
+   "ex": "Brac Bank checks a poultry farm's asset list before approving a loan for new feed machinery.",
+   "slip": "Lenders care only about how much cash is in the till today. They look at total assets and long-term stability.",
+   "key": "Lenders need accounts to judge loan safety.",
+   "show": {
+    "k": "compare",
+    "title": "Risky loan | Safe loan",
+    "a": [
+     "Assets value",
+     "Existing debt",
+     "Bank decision"
+    ],
+    "b": [
+     "Low equipment worth",
+     "High unpaid loans",
+     "Reject application"
+    ],
+    "c": [
+     "High property worth",
+     "Low debt amount",
+     "Approve loan"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Accounting builds honesty and ethical values in business operations.",
+   "t": "Think of a shopkeeper returning extra change dropped by a school child because honesty matters deeply in trade. Keeping clean records prevents fraud and teaches workers to handle money with strict integrity and fairness. Developing this moral foundation is the role of accounting in sense of values.",
+   "ex": "Manager Jamal refuses to alter expense receipts, proving how honest accounting maintains personal integrity.",
+   "slip": "Many think ethics have no link to numbers. False bookkeeping is a serious moral and legal dishonesty.",
+   "key": "Accurate books build honesty and ethical values.",
+   "show": {
+    "k": "tree",
+    "title": "Sense of values",
+    "a": [
+     "Honesty",
+     "Transparency",
+     "Accountability"
+    ],
+    "b": [
+     "Reporting true numbers",
+     "Hiding nothing from owners",
+     "Taking blame for mistakes"
+    ]
+   },
+   "p": 15
+  }
+ ],
+ "words": [
+  {
+   "w": "Accounting",
+   "m": "A process of recording, classifying, and summarizing financial transactions."
+  },
+  {
+   "w": "Internal User",
+   "m": "Individuals within an organization who use accounting information directly for management."
+  },
+  {
+   "w": "External User",
+   "m": "Parties outside an organization who use financial statements to make decisions."
+  },
+  {
+   "w": "Double Entry System",
+   "m": "A bookkeeping system introduced by Luca Pacioli where every transaction has dual aspects."
+  },
+  {
+   "w": "Accountability",
+   "m": "The obligation of an individual or organization to account for its activities to a third party."
+  },
+  {
+   "w": "Value",
+   "m": "Long-term beliefs and perceptions that help people accept right and ignore wrong."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is accounting called in business?",
+   "a": "The language of business."
+  },
+  {
+   "q": "Who wrote the book introducing the Double Entry System in 1494?",
+   "a": "Luca Pacioli."
+  },
+  {
+   "q": "What are the two main categories of accounting information users?",
+   "a": "Internal users and external users."
+  },
+  {
+   "q": "Give two examples of internal users.",
+   "a": "Owners and managers, employees and workers."
+  },
+  {
+   "q": "Give two examples of external users.",
+   "a": "Loan providers and tax authorities."
+  },
+  {
+   "q": "What is the foremost objective of accounting?",
+   "a": "To record transactions properly into books of accounts."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In ancient times, what did people keep track of by trying knots in ropes?",
+   "o": [
+    "Fruits",
+    "Hunted animals and birds",
+    "Stocks and goods",
+    "Debts and receivables"
+   ],
+   "a": 2,
+   "why": "The text mentions that people learned keeping accounts of stocks by making knots with ropes.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What was Luca Pacioli by profession or study?",
+   "o": [
+    "Mathematician",
+    "Accountant",
+    "Economist",
+    "Auditor"
+   ],
+   "a": 0,
+   "why": "The text specifically states that Luca Pacioli was an Italian mathematician.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Who among the following is an external user of accounting information?",
+   "o": [
+    "Owner",
+    "Manager",
+    "Tax authority",
+    "Internal auditor"
+   ],
+   "a": 2,
+   "why": "Tax authorities are external government bodies checking taxes, whereas owners and managers are internal users.",
+   "p": 10,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "Which of the following is the foremost and main objective of accounting?",
+   "o": [
+    "Determining financial results and financial position",
+    "Controlling costs",
+    "Preventing fraud and forgery",
+    "Comparative analysis of financial statements"
+   ],
+   "a": 0,
+   "why": "The primary goal is ascertaining financial results and position through proper transaction recording.",
+   "p": 7,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Into how many main categories can the users of accounting information be divided?",
+   "o": [
+    "Two",
+    "Four",
+    "Three",
+    "Five"
+   ],
+   "a": 0,
+   "why": "Users are divided into two main categories: internal users and external users.",
+   "p": 9,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "Internal users of accounting information include those who are —",
+   "o": [
+    "Officials employed within the organization",
+    "Working outside the organization",
+    "Suppliers providing raw materials",
+    "Tax collection officers"
+   ],
+   "a": 0,
+   "why": "Internal users are individuals or groups within an organization involved directly in management.",
+   "p": 9,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "How does accounting assist in creating a religious sense of value?",
+   "o": [
+    "By increasing tax rates",
+    "Through proper use of God-gifted resources and reducing unnecessary cost",
+    "By eliminating all expenses",
+    "By lending money to banks"
+   ],
+   "a": 1,
+   "why": "The text explains that proper use of resources and cutting unnecessary costs are part of religious values.",
+   "p": 11,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What is the benefit of computerizing accounts with the advancement of science and technology?",
+   "o": [
+    "Earning higher profit automatically",
+    "Saving time and labor while making quick decisions",
+    "Eliminating the need for accountants",
+    "Avoiding all government taxes"
+   ],
+   "a": 1,
+   "why": "Computers save time and labor and help organizations make desired decisions in a fast manner.",
+   "p": 9,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Why do loan providers examine an organization's accounting information before granting loans?",
+   "o": [
+    "To check whether it might be able to pay back the loan",
+    "To calculate employee salaries",
+    "To set product selling prices",
+    "To pay employee bonuses"
+   ],
+   "a": 0,
+   "why": "Loan providers analyze financial positions to determine loan repayment capability.",
+   "p": 10,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "What does internal accountability of a firm involve in a decentralized system?",
+   "o": [
+    "Ignoring all expenses",
+    "Empowering people to deal with income, expense, and investment and report to higher authority",
+    "Making workers pay taxes directly",
+    "Hiding financial statements from managers"
+   ],
+   "a": 1,
+   "why": "Decentralized staff manage income and expenses and accumulate results for higher authorities.",
+   "p": 11,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Which of the following describes the relationship of accounting with the environment?",
+   "o": [
+    "Accounting only calculates profit regardless of pollution",
+    "Accounting records funds spent on pollution control, smoke reduction, and waste disposal",
+    "Accounting forces factories to emit smoke",
+    "Accounting prevents companies from paying taxes"
+   ],
+   "a": 1,
+   "why": "Accountants record expenses allocated for protecting environment issues and resisting pollution.",
+   "p": 12,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "What is the primary role of accounting regarding tax payment to the government?",
+   "o": [
+    "Avoiding tax payment",
+    "Calculating profit properly so tax evasion is reduced and VAT is paid",
+    "Collecting taxes from other countries",
+    "Fixing bank interest rates"
+   ],
+   "a": 1,
+   "why": "Proper profit calculation through accounting reduces tax evasion and ensures correct duty and VAT payment.",
+   "p": 11,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Why do employees and workers use accounting information?",
+   "o": [
+    "To determine job security, prospects, and accuracy of salaries and bonuses",
+    "To grant loans to the business",
+    "To inspect factory machinery",
+    "To determine government tax rates"
+   ],
+   "a": 0,
+   "why": "Employees use accounts to judge salary accuracy and determine job security and future prospects.",
+   "p": 9,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "What book did Luca Pacioli publish in 1494?",
+   "o": [
+    "Summa de arithmetica",
+    "Principles of Economics",
+    "Modern Accounting",
+    "Elements of Bookkeeping"
+   ],
+   "a": 0,
+   "why": "Luca Pacioli wrote 'Summa de arithmetica, geometria, proportioniet proportionalita'.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "How does keeping proper accounts help prevent fraud and forgery in a firm?",
+   "o": [
+    "By increasing staff salaries",
+    "Through transparency, punishment, disrepute, and cautious fund management",
+    "By stopping all business transactions",
+    "By removing all managers"
+   ],
+   "a": 1,
+   "why": "Proper accounts and fear of punishment make staff cautious about misappropriation of funds.",
+   "p": 11,
+   "lv": 3,
+   "s": 11
+  }
+ ],
+ "fill": [
+  {
+   "t": "Accounting is called the ___ of business.",
+   "o": [
+    "language",
+    "science",
+    "system"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Luca Pacioli explained the Double Entry System in the year ___.",
+   "o": [
+    "1494",
+    "1849",
+    "1949"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Owners and managers are classified as ___ users of accounting information.",
+   "o": [
+    "internal",
+    "external",
+    "government"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "Loan providers and tax authorities are examples of ___ users.",
+   "o": [
+    "external",
+    "internal",
+    "managerial"
+   ],
+   "a": 0,
+   "s": 10
+  }
+ ],
+ "match": [
+  [
+   "Luca Pacioli",
+   "Double Entry System"
+  ],
+  [
+   "Loan Provider",
+   "External User"
+  ],
+  [
+   "Manager",
+   "Internal User"
+  ],
+  [
+   "Government",
+   "VAT and Tax Collection"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Internal User",
+   "External User"
+  ],
+  "items": [
+   [
+    "Owner",
+    0
+   ],
+   [
+    "Manager",
+    0
+   ],
+   [
+    "Worker",
+    0
+   ],
+   [
+    "Tax Authority",
+    1
+   ],
+   [
+    "Investor",
+    1
+   ],
+   [
+    "Loan Provider",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Evolution of Accounting Records",
+  "items": [
+   "Recording events on tree bark and cave stones",
+   "Making marks on walls and knots in ropes",
+   "Initiation of barter system and currency",
+   "Luca Pacioli publishing Double Entry System in 1494",
+   "Computerized accounting systems"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim runs a small grocery shop in Dhaka. He buys goods on credit, pays electricity bills, employs a shop assistant, and pays municipal taxes.",
+   "parts": [
+    {
+     "q": "What is accounting often called in business?",
+     "m": 1,
+     "a": "The language of business."
+    },
+    {
+     "q": "Why is the shop assistant considered an internal user of accounting?",
+     "m": 2,
+     "a": "Because the assistant works within the organization and uses accounting information to judge salary accuracy and job security."
+    },
+    {
+     "q": "Explain how accounting helps Rahim control expenses and ascertain profit.",
+     "m": 3,
+     "a": "By properly recording all revenues from sales and expenses like electricity and goods purchases, Rahim can calculate profit and loss and control unnecessary costs."
+    },
+    {
+     "q": "Discuss how Rahim's accounting records satisfy external users like tax authorities and accounts payable.",
+     "m": 4,
+     "a": "Tax authorities examine Rahim's accounts to ensure proper VAT and tax payments. Accounts payable check his financial records before allowing credit sales to ensure he is capable of paying back due amounts."
+    }
+   ]
+  },
+  {
+   "stem": "An industrial manufacturing company in Gazipur emits smoke and uses electricity while producing goods, and it also provides scholarships to poor students in the locality.",
+   "parts": [
+    {
+     "q": "Who introduced the Double Entry System in 1494?",
+     "m": 1,
+     "a": "Luca Pacioli."
+    },
+    {
+     "q": "Name two external users who analyze the company's financial statements.",
+     "m": 2,
+     "a": "Investors and loan providers."
+    },
+    {
+     "q": "Explain how accounting creates accountability towards the government.",
+     "m": 3,
+     "a": "By keeping proper books of account, the company ensures that government rules, taxes, VAT, and duties are paid accurately, fulfilling legal accountability."
+    },
+    {
+     "q": "Describe how accounting relates to environmental protection and social commitment for this company.",
+     "m": 4,
+     "a": "Accounting records expenses spent on pollution control, reducing smoke, proper garbage disposal, and social commitments such as funding student scholarships, proving the company's contribution to society and environment."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does your family use informal accounting when buying groceries or paying monthly utility bills?",
+  "Why should a local factory in your area keep records of money spent on waste management and pollution control?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You sell snacks at a school fair in Dhaka. At the end of the day, how do you know if you made a gain?",
+   "options": [
+    {
+     "t": "Count only the physical coins left in hand",
+     "ok": false,
+     "say": "You miss the money spent on buying ingredients!"
+    },
+    {
+     "t": "Record all money collected and all money spent on items",
+     "ok": true,
+     "say": "Correct! This recording process is basic accounting."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 9,
+   "title": "tap everything that describes internal users",
+   "text": "Identify who uses financial records from inside the business.",
+   "options": [
+    {
+     "t": "Business owner",
+     "ok": true,
+     "say": "Owners manage the business directly."
+    },
+    {
+     "t": "Factory manager",
+     "ok": true,
+     "say": "Managers use accounts for daily decisions."
+    },
+    {
+     "t": "Commercial bank loan officer",
+     "ok": false,
+     "say": "Banks are external users."
+    },
+    {
+     "t": "Mill worker checking salary bonus",
+     "ok": true,
+     "say": "Workers check records internally for job security."
+    },
+    {
+     "t": "National tax authority",
+     "ok": false,
+     "say": "Tax collectors are external users."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 9,
+   "x": 0.65,
+   "y": 0.42,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 12,
+   "x": 0.7,
+   "y": 0.35,
+   "k": "q",
+   "i": 10
+  }
+ ]
+}

@@ -22384,7 +22384,22 @@
  },
  "1ST0b1GIXvi4qGO-GvPdZkR8OoEIVQjsE": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "পৌরনীতি ও নাগরিকতা",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -22449,7 +22464,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1wdCpmaxIjoZUbmeKeNUgJ1NNRfqU5lB8": {
   "class": 9,
@@ -22885,7 +22904,20 @@
  },
  "1v97f0m7RsFowv-f62RprY7uiBSyUdwv2": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "পৌরনীতি ও নাগরিকতা",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -22895,7 +22927,11 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1e_xRAy_yGCYrvVefcr5C29Q6WSYtT1aA": {
   "class": 9,
@@ -23011,7 +23047,20 @@
  },
  "1RguaqLjPvmPzQYHh47GgEUp01rwxyZME": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Introduction to Accounting",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 3
+   }
+  ],
   "pages": 282,
   "toc": [
    {
@@ -23087,11 +23136,30 @@
     "to": 273
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1LHBm_I4kcN4f93OvS-u7j9MWaZ-5qK1z": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় : আল ইমান",
+    "from": 10,
+    "to": 47,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 0,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 262,
   "toc": [
    {
@@ -23131,7 +23199,11 @@
     "to": 262
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1U4T2YEftwnUN3VZzqipwhWjtZDao9VDM": {
   "class": 9,
@@ -23458,31 +23530,265 @@
  "1JsEU7hRiKw_At6IUeHgb5bB4SmjubdyV": {
   "class": 9,
   "chapters": [],
-  "pages": 262
+  "pages": 262,
+  "toc": [
+   {
+    "no": 1,
+    "title": "عِلْمُ الصَّرْفِ",
+    "from": 6,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "الْفِعْلُ وَأَقْسَامُهُ",
+    "from": 10,
+    "to": 15
+   },
+   {
+    "no": 3,
+    "title": "الْفِعْلُ اللَّازِمُ وَالْمُتَعَدِّي",
+    "from": 16,
+    "to": 19
+   }
+  ],
+  "tv": 2
  },
  "1N9aleKMT9ssxJ7NHX5Vjs51U8tyiXr5q": {
   "class": 9,
   "chapters": [],
-  "pages": 202
+  "pages": 202,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়: আকাইদ",
+    "from": 6,
+    "to": 39
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায়: ইসলামি শরিয়তের উৎস",
+    "from": 40,
+    "to": 95
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় অধ্যায়: ইবাদাত",
+    "from": 96,
+    "to": 122
+   },
+   {
+    "no": 4,
+    "title": "চতুর্থ অধ্যায়: আখলাক",
+    "from": 123,
+    "to": 169
+   },
+   {
+    "no": 5,
+    "title": "পঞ্চম অধ্যায়: আদর্শ জীবনচরিত",
+    "from": 170,
+    "to": 196
+   }
+  ],
+  "tv": 2
  },
  "11ycxEG7p2mmLOaJVRj9kzae0cZ9fZ03g": {
   "class": 9,
   "chapters": [],
-  "pages": 230
+  "pages": 230,
+  "toc": [
+   {
+    "no": 1,
+    "title": "‘AQAID",
+    "from": 6,
+    "to": 51
+   },
+   {
+    "no": 2,
+    "title": "SOURCES OF ISLAMIC SHARI‘AH",
+    "from": 52,
+    "to": 115
+   },
+   {
+    "no": 3,
+    "title": "‘IBADAT",
+    "from": 116,
+    "to": 144
+   },
+   {
+    "no": 4,
+    "title": "AKHLAQ",
+    "from": 145,
+    "to": 197
+   },
+   {
+    "no": 5,
+    "title": "MODEL LIVES",
+    "from": 198,
+    "to": 229
+   }
+  ],
+  "tv": 2
  },
  "1Xbh-cEIlIGZNr4Fjb70xQPUUB4slpHZK": {
   "class": 9,
   "chapters": [],
-  "pages": 370
+  "pages": 370,
+  "toc": [
+   {
+    "no": 1,
+    "title": "হাদিস পরিচিতি",
+    "from": 6,
+    "to": 20
+   }
+  ],
+  "tv": 2
  },
  "1ubf88EdZ7AGmkHswsqEonEjj5tlxnjmZ": {
   "class": 9,
   "chapters": [],
-  "pages": 146
+  "pages": 146,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা, সৃষ্টি ও তাঁর উপাসনা",
+    "from": 6,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "হিন্দুধর্মের উদ্ভব ও ক্রমবিকাশ",
+    "from": 23,
+    "to": 31
+   },
+   {
+    "no": 3,
+    "title": "হিন্দুধর্মের বৈশিষ্ট্য",
+    "from": 32,
+    "to": 43
+   },
+   {
+    "no": 4,
+    "title": "হিন্দুধর্মীয় আচার-অনুষ্ঠান",
+    "from": 44,
+    "to": 51
+   },
+   {
+    "no": 5,
+    "title": "হিন্দুধর্মে সংস্কার",
+    "from": 52,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "দেব-দেবী ও পূজা",
+    "from": 62,
+    "to": 76
+   },
+   {
+    "no": 7,
+    "title": "যোগসাধনা",
+    "from": 77,
+    "to": 88
+   },
+   {
+    "no": 8,
+    "title": "ধর্মগ্রন্থে নৈতিক শিক্ষা",
+    "from": 89,
+    "to": 97
+   },
+   {
+    "no": 9,
+    "title": "ধর্মীয় উপাখ্যান ও নৈতিক শিক্ষা",
+    "from": 98,
+    "to": 104
+   },
+   {
+    "no": 10,
+    "title": "ধর্মপথ ও আদর্শ জীবন",
+    "from": 105,
+    "to": 117
+   },
+   {
+    "no": 11,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 118,
+    "to": 143
+   }
+  ],
+  "tv": 2
  },
  "1YNU6zr-c4uwA_um2e2hwt6BfQg1A-B5m": {
   "class": 9,
   "chapters": [],
-  "pages": 174
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Creator, Creation and His Worship",
+    "from": 6,
+    "to": 24
+   },
+   {
+    "no": 2,
+    "title": "Origin and Evolution of Hindu Religion",
+    "from": 25,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "Tenets of Hindu Religion",
+    "from": 37,
+    "to": 50
+   },
+   {
+    "no": 4,
+    "title": "Customs and Ceremonies of Hindu Religion",
+    "from": 51,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "Sacred Rites in Hindu Religion",
+    "from": 60,
+    "to": 71
+   },
+   {
+    "no": 6,
+    "title": "Deities and Puja (Worship)",
+    "from": 72,
+    "to": 88
+   },
+   {
+    "no": 7,
+    "title": "Yogasadhana",
+    "from": 89,
+    "to": 102
+   },
+   {
+    "no": 8,
+    "title": "Moral Education in Religious Books",
+    "from": 103,
+    "to": 113
+   },
+   {
+    "no": 9,
+    "title": "Religious Episodes and Moral Education",
+    "from": 114,
+    "to": 122
+   },
+   {
+    "no": 10,
+    "title": "The Ways of Religion and Ideal Life",
+    "from": 123,
+    "to": 140
+   },
+   {
+    "no": 11,
+    "title": "Avatara and Ideal Lives",
+    "from": 141,
+    "to": 172
+   }
+  ],
+  "tv": 2
  }
 }

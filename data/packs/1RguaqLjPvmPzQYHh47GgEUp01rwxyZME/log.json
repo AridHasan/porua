@@ -1,0 +1,87 @@
+{
+ "1": {
+  "at": "2027-01-02T17:34:35.120Z",
+  "title": "Introduction to Accounting",
+  "from": 6,
+  "to": 15,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 15,
+    "steps": 23,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 23,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [
+   14,
+   15
+  ],
+  "facts": 35,
+  "added": 5,
+  "found": [
+   {
+    "p": 6,
+    "t": "Economic events are visible in personal, institutional and every sphere of society."
+   },
+   {
+    "p": 6,
+    "t": "The three main stages shown in accounting are Identification, Recording, and Presentation."
+   },
+   {
+    "p": 6,
+    "t": "Chapter objectives include describing the concept, objectives, history, users, sense of value, accountability, and relationship with society."
+   },
+   {
+    "p": 8,
+    "t": "Objectives of accounting also include comparative analysis of financial statements over years, recording inflow and outflow of funds for non-profit organizations like schools and hospitals, and helpin"
+   },
+   {
+    "p": 13,
+    "t": "Chapter sample questions include multiple choice questions covering accounting system definition, ancient rope knots, Luca Pacioli, external users, main objectives, and non-profit service organization"
+   }
+  ],
+  "left": [],
+  "readIn": 119,
+  "writtenIn": 477,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    18,
+    102
+   ],
+   "3d": [
+    1,
+    8,
+    115
+   ],
+   "add": [
+    2,
+    18,
+    51
+   ],
+   "check": [
+    3,
+    1,
+    5
+   ]
+  },
+  "score": 97,
+  "before": 84,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 23,
+  "ex": 23,
+  "v": 2
+ }
+}
