@@ -6,9 +6,9 @@
  "from": 6,
  "to": 10,
  "by": "gemini-3.5-flash-lite",
- "checkedBy": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemini-decision-2",
  "made": "2027-01-02",
- "at": "2027-01-02T11:40:26.526Z",
+ "at": "2027-01-02T14:25:16.039Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -17,75 +17,83 @@
  "goal": "You can understand social classes, family relationships, cultural symbols in Bangladeshi literature, and reflect on the meaning of life through poetry.",
  "summary": [
   {
-   "h": "Understanding our position and responsibilities as humans in society",
-   "t": "Look around your classroom and your family in Bangladesh. We grow up learning our place in the world and our duties towards society and culture. Economy and education often divide people into different social classes. We must also consider how humans interact with the natural world and animals.",
-   "ex": "In a Bangladeshi village, families rely on farming, markets, and community bonds to sustain their social roles.",
-   "slip": "Some think identity is fixed at birth; in truth, our responsibilities and self-awareness grow through life experiences.",
-   "key": "Our sense of self is shaped by society, family, and our actions.",
+   "h": "Our sense of self grows from our place in society and nature.",
+   "t": "Look in a mirror and ask yourself who you are beyond your name and face. Your family, your culture, and your daily duties shape the person you become. Money and schooling often divide people into rich and poor social groups. Yet every human shares this earth with animals, trees, and rivers that need our care. Knowing your place and duties toward people and nature builds your true sense of self.",
+   "ex": "In Bogura, a student who helps her farmer father and plants trees shows care for both family and nature.",
+   "slip": "Many students think identity is fixed at birth like eye colour. In truth, your choices, duties, and care for others shape who you become.",
+   "key": "Your sense of self links your own heart, your society, and the natural world.",
    "show": {
     "k": "tree",
-    "title": "Sense of Self",
+    "title": "What Shapes Sense of Self",
     "a": [
-     "Human Position",
-     "Social Duties",
-     "Natural World"
+     "Personal identity",
+     "Social duties",
+     "Natural world"
     ],
     "b": [
-     "Understanding ourselves",
-     "Responsibilities to society",
-     "Relationship with nature"
+     "Who you are inside",
+     "Care for family and culture",
+     "Respect for animals and land"
     ]
    },
    "p": 6
   },
   {
-   "h": "The unit name tells us the main theme",
-   "t": "Think about the question, 'Who am I?' and 'What makes me, me?' A unit title like 'Sense of Self' tells us we are looking at how a person's character, body, and history's traces are found within them. This unit explores how we understand ourselves and our place in the world. The title 'Sense of Self' means the study of how we form our own identity.",
-   "ex": "A student in Dhaka studying hard for exams shows a sense of self through their dedication. This shows their character.",
-   "slip": "Some students think a unit title is just a label. In reality, it is the key to the understanding all the content in the lesson. It tells you what to look for in the셈 (sense) and identity (self).",
-   "key": "The title is the compass for the whole lesson.",
+   "h": "The title tells us the main theme of the lesson.",
+   "t": "Look at the title of Unit One. It is called Sense of Self. This means the lesson explores how we understand who we are. We find our identity through our family, our work, and our surroundings.",
+   "ex": "A student's sense of self comes from being a son, a student, and a Bangladeshi.",
+   "slip": "Some think a title is just a name. A title actually tells you the soul of the story.",
+   "key": "Sense of Self is about finding who you are.",
+   "p": 6
+  },
+  {
+   "h": "A young man looks at himself in the mirror",
+   "t": "Look at a mirror and see your own face. You touch your chin and wonder who you are. This act of looking at oneself is how we begin to understand our identity. A person seeing their own reflection is a young man exploring his sense of self.",
+   "ex": "Ameen stands before a large mirror, studying his own features.",
+   "slip": "Students might think a mirror only shows physical looks. It actually helps a person reflect on their character and identity.",
+   "key": "Looking in a mirror is the first step to knowing yourself.",
    "p": 6,
    "pic": {
-    "f": "1Mlhf1YR1KwxzeRLA3JhphEaFl6KndawC/p/1-1-27b06add.jpg",
+    "f": "1Mlhf1YR1KwxzeRLA3JhphEaFl6KndawC/p/1-2-02dc44da.jpg",
     "p": 6,
     "w": 683,
     "h": 620,
-    "cap": "A man looking at himself in a mirror"
+    "cap": "A young man looking in a mirror"
    }
   },
   {
-   "h": "Ameen decides to go to war in the story Mr. Moti",
-   "t": "Imagine telling your mother a sudden and shocking piece of news after supper. Seventeen-year-old Ameen announces to his mother Sonabhan that he will leave for war. Sonabhan is shocked and worried because she raised him alone. Ameen reassures her that he will return soon after training.",
-   "ex": "Ameen prepares to leave his village home just as young men did during times of conflict in history.",
-   "slip": "Many think Ameen wanted to fight out of hatred; in reality, he was fascinated by excitement and action.",
-   "key": "Ameen's decision to go to war sets off a wave of sorrow and reflection for Sonabhan.",
+   "h": "Seventeen-year-old Ameen decides to leave his mother for war.",
+   "t": "Picture a quiet village evening after supper in Rahad Abir's story Mr. Moti. Suddenly, seventeen-year-old Ameen tells his mother Sonabhan that he is going away to war. Sonabhan cries out in fear because she raised her only son alone after his father died. Ameen is not driven by hatred, but by a thrill for action and training. He gently promises his worried mother that he will come back home soon.",
+   "ex": "Just like a teenager in Comilla leaving home for an army camp, Ameen sees adventure while his mother sees danger.",
+   "slip": "Many students think Ameen wanted to fight out of hatred. In fact, he was drawn by excitement and the urge for action.",
+   "key": "Ameen longs for adventure at war, while Sonabhan fears losing her only son.",
    "show": {
     "k": "flow",
-    "title": "Ameen's Announcement",
+    "title": "Ameen's Sudden Announcement",
     "a": [
      "After supper",
      "Ameen speaks",
-     "Sonabhan shrieks",
-     "Ameen reassures"
+     "Sonabhan cries out",
+     "Ameen promises"
     ],
     "b": [
-     "The family rests",
-     "He declares going to war",
-     "She worries for him",
-     "He promises a quick return"
+     "Mother and son rest",
+     "He will join the war",
+     "She fears losing him",
+     "Quick return after training"
     ]
    },
    "p": 7
   },
   {
-   "h": "Rural life and domestic routines in Sonabhan's household",
-   "t": "Think of the sounds and smells of an early morning in a village home. Morning begins with Sonabhan opening the duck coop to feed the flock with rice husks in an earthen bowl. Ameen lets out the chickens and holds his 12-week-old cockerel, Moti. Today is market day, haat bar, where Ameen takes eggs, areca nuts, and a bottle gourd to sell at the bazaar.",
-   "ex": "Sonabhan prepares goods for the local haat, a traditional weekly market in rural Bangladesh.",
-   "slip": "Some think chickens are fed cooked rice; actually, they eat rice husks mixed with water.",
-   "key": "Daily chores and market trips form the backbone of rural village life.",
+   "h": "Morning chores and weekly markets sustain Sonabhan's rural home.",
+   "t": "Early at dawn, you can hear ducks quacking as Sonabhan opens their wooden coop. She feeds them rice husks mixed with water in an earthen bowl. Ameen lets out the chickens and cradles Moti, his twelve-week-old young rooster or cockerel. Because it is haat bar, the weekly market day, Ameen prepares goods to sell. He carries eggs, areca nuts, and a bottle gourd in a woven rattan basket. These daily chores show how village families earn their living together.",
+   "ex": "Every Tuesday at the local haat in Tangail, village boys carry baskets of fresh gourds and farm eggs to sell for household money.",
+   "slip": "Some students think village poultry eat cooked white rice like people do. Actually, rural families usually feed ducks and hens rice husks mixed with water.",
+   "key": "Daily poultry chores and weekly haat trips keep a rural family running.",
    "show": {
     "k": "parts",
-    "title": "Market Day Items",
+    "title": "Ameen's Market Basket",
     "a": [
      "Two dozen eggs",
      "Sheaf of areca nuts",
@@ -93,88 +101,142 @@
      "Rattan basket"
     ],
     "b": [
-     "Sold at bazaar",
-     "Cultural item",
-     "Vegetable crop",
-     "Carried on head"
+     "Fresh farm protein",
+     "Popular betel-nut crop",
+     "Green vegetable to sell",
+     "Woven carrier on head"
     ]
    },
    "p": 7
   },
   {
-   "h": "Ameen's inherited traits and childhood mischief",
-   "t": "Think of how children often copy the stubborn habits of their parents. Sonabhan realizes Ameen inherited his dead father's passion for fighting, bullfighting, cockfighting, and boat racing. Growing up, Ameen was a handful, often stealing date juice from village trees. Sonabhan always apologized to neighbours and gifted eggs to make peace.",
-   "ex": "Children often display the exact habits and stubbornness of their parents as they grow up.",
-   "slip": "Some think children are born entirely different from parents; instead, family traits and stubbornness often pass down.",
-   "key": "Ameen carried his father's stubborn spirit and love for thrills.",
+   "h": "Ameen carries his late father's bold spirit and stubborn habits.",
+   "t": "Watch Ameen walk to the bazaar, and you see his dead father's tall frame and shoulders. Sonabhan notices he also inherited his father's craze for bullfighting, cockfighting, and boat racing. Once Ameen makes up his mind, nobody can stop his stubborn will. Growing up, he often climbed trees to steal sweet date juice from neighbours' hanging pots. Sonabhan always hid her pain, apologized for him, and gifted eggs to keep village peace.",
+   "ex": "In Barishal, Rafiq rows in river boat races just like his father once did, showing how family passions pass down.",
+   "slip": "Some think children grow up completely separate from their parents' nature. In reality, family traits, habits, and stubbornness often pass from parent to child.",
+   "key": "Ameen inherited his father's restless love for thrills and unbending will.",
    "show": {
     "k": "compare",
-    "title": "Father and Son | Traits",
+    "title": "Ameen's Father | Ameen",
     "a": [
-     "Passion",
-     "Stubbornness",
-     "Mischief"
+     "Body and look",
+     "Favourite thrills",
+     "Strong will"
     ],
     "b": [
-     "Fighting and racing",
-     "Unstoppable once decided",
-     "Stealing date juice"
+     "Tall, long neck, straight shoulders",
+     "Bullfighting, cockfighting, boat racing",
+     "Never changed his mind"
     ],
     "c": [
-     "Fighting and racing",
-     "Same blood flow",
-     "Neighbour complaints"
+     "Grew to same height",
+     "Loves fighting and thrills",
+     "Stole date juice, goes to war"
     ]
    },
    "p": 8
   },
   {
-   "h": "The tragic fate of Moti the cockerel and Sonabhan's grief",
-   "t": "Imagine the deep sorrow of losing something you loved and cared for daily. After a warning from neighbour Chowkidar's wife, Sonabhan briefly grounds Moti but soon sets him free. When boys offer money to use Moti for cockfighting, she refuses because he is her son. On Monday, Moti is found dead, leaving Sonabhan utterly desolate and closing her doors to the world.",
-   "ex": "Losing a beloved pet bird can crush a person's spirit just as much as losing a human companion.",
-   "slip": "Some think Moti died of old age; in truth, he was killed or harmed after neighbourhood threats.",
-   "key": "Moti's death shatters Sonabhan's quiet world and leaves her in deep isolation.",
+   "h": "Moti's cruel death breaks Sonabhan's heart and leaves her alone.",
+   "t": "Imagine losing the only creature that still keeps your empty house warm. When old Chowkidar's young wife threatens Ameen over Moti, Sonabhan locks the bird inside for a day. Feeling guilty for keeping Moti caged, she sets him free the very next morning. Boys offer money to borrow Moti for cockfighting, yet she refuses because he is her son. On Monday, Moti is found dead, and heartbroken Sonabhan shuts her doors to the world. To Sonabhan, Moti was not just a pet rooster, but a bridge to her absent son.",
+   "ex": "In Sylhet, old Mrs. Karima refused to sell her pet goat even when offered ten thousand taka, because she loved it like family.",
+   "slip": "Some students think Moti died of old age because he was weak. In truth, he was only twelve weeks old and died after neighbourhood threats.",
+   "key": "Moti was family to Sonabhan, so his death shattered her whole world.",
    "show": {
-    "k": "flow",
-    "title": "The Fate of Moti",
+    "k": "time",
+    "title": "How Sonabhan Lost Moti",
     "a": [
-     "Warning received",
-     "Brief grounding",
-     "Refusal of buyers",
-     "Tragic death"
+     "The threat",
+     "One day caged",
+     "Offer refused",
+     "Monday morning"
     ],
     "b": [
-     "Chowkidar's wife threatens",
-     "Moti is made sad",
-     "He is not for sale",
-     "Moti found dead on Monday"
+     "Chowkidar's wife warns Ameen",
+     "Sonabhan locks Moti inside",
+     "Boys ask to fight Moti",
+     "Moti lies dead outside"
     ]
    },
    "p": 8
   },
   {
-   "h": "Walt Whitman's poem O Me! O Life! and the search for purpose",
-   "t": "Think of times when you wonder about the purpose of studying hard amidst many struggles. The poem questions the endless struggle, foolish crowds, and useless years of human existence. The poet asks what good these are amidst such sadness. The answer reminds us that life exists, identity is real, the powerful play goes on, and we can contribute a verse.",
-   "ex": "Students studying for exams often wonder about their future until they realize they write their own destiny.",
-   "slip": "Some think the poem ends in complete despair; actually, the final lines offer an uplifting answer of personal contribution.",
-   "key": "Life may be difficult, but you have the power to contribute your own verse to the play.",
+   "h": "The story of Moti is from a special book.",
+   "t": "Imagine a book filled with many small stories from our country. This book is called When the Mango Tree Blossomed. It was put together by Niaz Zaman. It contains fifty short stories that show our life in our land.",
+   "ex": "You can find this story in a collection of books by Niaz Zaman. It is a very important collection for students.",
+   "slip": "Some students think this is a single storybook. It is actually a collection of an edited volume.",
+   "key": "Moti is from Niaz Zaman's collection.",
    "show": {
-    "k": "compare",
-    "title": "The Question | The Answer",
+    "k": "tree",
+    "title": "The Book's Content",
     "a": [
-     "Crowds and toil",
-     "Endless struggle",
-     "Core question"
+     "The Book",
+     "The Editor",
+     "The Stories"
     ],
     "b": [
-     "Faithless and foolish",
-     "Vainly craving light",
-     "What good amid these?"
+     "When the Mango Tree Blossomed",
+     "Niaz Zaman",
+     "Fifty short stories"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Walt Whitman's poem shows that every person can add meaning to life.",
+   "t": "Have you ever felt tired of daily struggles and wondered why your life matters? In O Me! O Life!, Walt Whitman voices that same ache about wasted years and noisy crowds. He asks what good can possibly come from a world full of sadness and failure. Then the poem gives a hopeful reply: you are alive, and your identity is real. The great story of the world keeps moving, and you can add your own special part. Even one kind or brave action makes your short time on earth meaningful.",
+   "ex": "A Class 9 student in Rajshahi who fails one math test may feel hopeless, until she realizes her hard work can still help others tomorrow.",
+   "slip": "Many think Whitman's poem ends in sadness and defeat. Actually, the final lines turn despair into hope by reminding you that your life counts.",
+   "key": "Life has dark days, yet your own actions can add beauty to the world.",
+   "show": {
+    "k": "compare",
+    "title": "The Poet's Doubt | The Poet's Hope",
+    "a": [
+     "People around",
+     "Daily effort",
+     "Your role"
+    ],
+    "b": [
+     "Crowds act unwise and cold",
+     "Hard work feels wasted",
+     "Why am I even here?"
     ],
     "c": [
-     "Life and identity",
-     "Powerful play goes on",
-     "Contribute a verse"
+     "You are real and alive",
+     "World's grand story continues",
+     "Add your own meaningful part"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "You can understand how poets use special words to create a rhythm-like feeling.",
+   "t": "Look at how some words in the poem end with a tiny, hidden 'd' or 't' sound. This is not a mistake in spelling. Poets use these short forms to keep the beat of the poem steady. We call these 'poetic contractions'. They help the rhythm flow smoothly without adding extra syllables.",
+   "ex": "In old poems, you might see 'lov'd' instead of 'loved'. This makes the word sound shorter and more musical.",
+   "slip": "Students often think these are spelling errors. They are actually intentional choices to control the poem's rhythm.",
+   "key": "Contractions in poetry control the rhythm.",
+   "p": 10
+  },
+  {
+   "h": "You can use short forms of words to make a poem's rhythm.",
+   "t": "When poets write, they sometimes cut a letter to keep the beat. They use an apostrophe to show where a letter is missing. These short forms are called contractions. They help the poem flow smoothly without extra sounds.",
+   "ex": "The poet uses fill'd to replace the original word filled. This makes the poem sound more musical.",
+   "slip": "Students often think contractions are only for speaking. In poetry, they're used to control the rhythm and sound.",
+   "key": "An apostrophe shows where a letter is missing.",
+   "show": {
+    "k": "parts",
+    "title": "How a contraction works",
+    "a": [
+     "fill'd",
+     "the beat",
+     "the apostrophe",
+     "the word"
+    ],
+    "b": [
+     "a short form",
+     "the rhythm of the poem",
+     "the mark that shows missing letters",
+     "the original word"
     ]
    },
    "p": 10
@@ -285,7 +347,7 @@
    "why": "Ameen is seventeen when the war breaks out.",
    "p": 7,
    "lv": 1,
-   "s": 2
+   "s": 3
   },
   {
    "q": "What does Sonabhan feed the ducks in the morning?",
@@ -299,7 +361,7 @@
    "why": "Sonabhan mixes water with rice husks in an earthen bowl for the ducks.",
    "p": 7,
    "lv": 1,
-   "s": 3
+   "s": 4
   },
   {
    "q": "What items does Ameen take to sell at the bazaar?",
@@ -313,7 +375,7 @@
    "why": "Sonabhan arranged two dozen eggs, a sheaf of areca nuts, and a bottle gourd for Ameen to sell.",
    "p": 7,
    "lv": 1,
-   "s": 3
+   "s": 4
   },
   {
    "q": "What is haat bar?",
@@ -327,21 +389,7 @@
    "why": "Haat bar translates to market day in rural settings.",
    "p": 7,
    "lv": 1,
-   "s": 3
-  },
-  {
-   "q": "What clothing does Ameen wear to the bazaar?",
-   "o": [
-    "A short-sleeved floral shirt over his lungi",
-    "A formal suit and tie",
-    "A winter jacket",
-    "A traditional kurta"
-   ],
-   "a": 0,
-   "why": "Ameen wears his short-sleeved floral shirt over his lungi.",
-   "p": 7,
-   "lv": 1,
-   "s": 3
+   "s": 4
   },
   {
    "q": "What was Ameen's childhood mischief that angered neighbours?",
@@ -355,7 +403,7 @@
    "why": "Neighbours complained that Ameen stole date juice from pots hanging on date trees.",
    "p": 8,
    "lv": 1,
-   "s": 4
+   "s": 5
   },
   {
    "q": "How does Sonabhan compensate neighbours for Ameen's mischief?",
@@ -369,7 +417,7 @@
    "why": "If she could spare them, Sonabhan would bring half a dozen eggs for the visitor's children.",
    "p": 8,
    "lv": 1,
-   "s": 4
+   "s": 5
   },
   {
    "q": "What animal is Moti?",
@@ -383,21 +431,21 @@
    "why": "Moti is Ameen's 12-week-old cockerel.",
    "p": 7,
    "lv": 1,
-   "s": 3
+   "s": 4
   },
   {
-   "q": "Where does Sonabhan put Moti to rest after he dies?",
+   "q": "Why does Sonabhan refuse to lend Moti to the boys?",
    "o": [
-    "Beside her husband's grave",
-    "In the duck coop",
-    "In the river",
-    "Under the date tree"
+    "Because he is her son",
+    "Because he is too old",
+    "Because he is sick",
+    "Because she wants to sell him"
    ],
    "a": 0,
-   "why": "She puts Moti to rest beside her husband's grave.",
-   "p": 9,
+   "why": "Sonabhan tells them 'Never. He is my son.'",
+   "p": 8,
    "lv": 1,
-   "s": 5
+   "s": 6
   },
   {
    "q": "Who edited the book When the Mango Tree Blossomed?",
@@ -425,7 +473,7 @@
    "why": "Walt Whitman is the poet of O Me! O Life!.",
    "p": 10,
    "lv": 1,
-   "s": 6
+   "s": 8
   },
   {
    "q": "What example of contractions is given from the poem?",
@@ -439,7 +487,7 @@
    "why": "Words like 'fill'd' and 'renew'd' are given as examples of contractions in the poem.",
    "p": 10,
    "lv": 1,
-   "s": 6
+   "s": 8
   },
   {
    "q": "What is the concluding message in the answer section of Whitman's poem?",
@@ -453,7 +501,7 @@
    "why": "The poem concludes that life exists and you may contribute a verse.",
    "p": 10,
    "lv": 2,
-   "s": 6
+   "s": 8
   }
  ],
  "fill": [],
@@ -579,59 +627,69 @@
  "scenes": [
   {
    "m": "boat",
-   "at": 3,
-   "say": "Look at the traditional country boat which represents village life and river transport."
+   "at": 0,
+   "say": "Observe the boat travelling along the river bank where Ameen walked."
   }
  ],
  "acts": [
   {
    "k": "story",
-   "at": 2,
+   "at": 0,
    "title": "What do you do?",
-   "text": "Your mother is worried when you tell her you want to travel far away for higher studies and a new life.",
+   "text": "During lunch break in your Khulna school, two classmates laugh at Rashed because his father pulls a rickshaw and cannot buy him new shoes.",
    "options": [
     {
-     "t": "Listen to her concerns and gently reassure her with your plans.",
-     "ok": true,
-     "say": "She feels comforted knowing you care and understand her worries."
+     "t": "Join the laugh so you fit in with the popular group.",
+     "ok": false,
+     "say": "Rashed feels small and alone, and you let unfair social division win."
     },
     {
-     "t": "Get angry and leave without speaking to her.",
+     "t": "Sit beside Rashed, share your tiffin, and remind others that all honest work deserves respect.",
+     "ok": true,
+     "say": "Rashed smiles with dignity, and your classmates learn that worth comes from character, not money."
+    },
+    {
+     "t": "Walk away quietly and tell Rashed later not to bring old shoes to school.",
      "ok": false,
-     "say": "This leaves her heartbroken and worried."
+     "say": "Avoiding the problem leaves Rashed hurt and suggests poverty is something to hide."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 3,
-   "title": "tap everything that Sonabhan prepares for the haat",
-   "text": "Identify the items Sonabhan gets ready for Ameen to sell at the market.",
+   "at": 4,
+   "title": "Tap everything Ameen carries to sell at the weekly haat",
+   "text": "Remember what Sonabhan packs into Ameen's rattan basket on market morning.",
    "options": [
     {
      "t": "Two dozen eggs",
      "ok": true,
-     "say": "Yes, she packs eggs for the bazaar."
+     "say": "Yes, Sonabhan arranges two dozen farm eggs for the bazaar."
     },
     {
-     "t": "Plastic toys",
-     "ok": false,
-     "say": "No, plastic toys are not mentioned."
-    },
-    {
-     "t": "Sheaf of areca nuts",
+     "t": "A sheaf of areca nuts",
      "ok": true,
-     "say": "Yes, areca nuts are part of the rural goods."
+     "say": "Yes, areca nuts are packed in his basket to sell."
     },
     {
-     "t": "Bottle gourd",
+     "t": "A bottle gourd",
      "ok": true,
-     "say": "Yes, she gives him a bottle gourd."
+     "say": "Yes, he takes a bottle gourd as a fresh vegetable crop."
     },
     {
-     "t": "Digital watch",
+     "t": "Cooked white rice",
      "ok": false,
-     "say": "No, digital watches do not belong in this rural scene."
+     "say": "No, cooked rice is not one of the goods taken to sell at the haat."
+    },
+    {
+     "t": "His pet cockerel Moti",
+     "ok": false,
+     "say": "No, Ameen only holds Moti on the veranda; he never sells him."
+    },
+    {
+     "t": "A pair of ducks",
+     "ok": false,
+     "say": "No, Sonabhan feeds the ducks at home in the morning."
     }
    ]
   }
