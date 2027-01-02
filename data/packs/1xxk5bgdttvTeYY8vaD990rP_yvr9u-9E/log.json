@@ -1,0 +1,307 @@
+{
+ "2": {
+  "at": "2027-01-02T02:15:13.940Z",
+  "title": "Introduction to Computers",
+  "from": 41,
+  "to": 62,
+  "pages": 22,
+  "read": 22,
+  "again": [
+   56
+  ],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 41,
+    "to": 51,
+    "steps": 29,
+    "q": 14,
+    "asked": 14,
+    "d3": 1
+   },
+   {
+    "from": 52,
+    "to": 62,
+    "steps": 55,
+    "q": 11,
+    "asked": 13,
+    "d3": 1
+   }
+  ],
+  "steps": 84,
+  "q": 25,
+  "d3": 2,
+  "pagesAdded": [
+   41
+  ],
+  "facts": 79,
+  "added": 69,
+  "found": [
+   {
+    "p": 41,
+    "t": "Chapter Two is an introduction to computers."
+   },
+   {
+    "p": 42,
+    "t": "A computer is a machine that has played a significant role in Information and Communication Technology (ICT) worldwide."
+   },
+   {
+    "p": 42,
+    "t": "Computers are classified by working principles, size, and processing ability."
+   },
+   {
+    "p": 42,
+    "t": "Analogue computers are used in scientific research and engineering."
+   },
+   {
+    "p": 42,
+    "t": "Hybrid computers are used in general medical services and scientific research."
+   },
+   {
+    "p": 43,
+    "t": "Supercomputers are used for weather forecasting, space research, and complex scientific problems."
+   },
+   {
+    "p": 43,
+    "t": "Mainframe computers are used by large organizations, banks, and government offices."
+   },
+   {
+    "p": 43,
+    "t": "Minicomputers are more powerful than personal computers."
+   },
+   {
+    "p": 44,
+    "t": "The processor takes data from memory, processes it, and stores the result back in memory."
+   },
+   {
+    "p": 45,
+    "t": "Memory and processors are installed inside the computer and cannot be seen from the outside."
+   },
+   {
+    "p": 45,
+    "t": "A baby's brain can be compared to hardware, while the things a baby learns are like software."
+   },
+   {
+    "p": 46,
+    "t": "Hardware is divided into input devices, which are used to enter data or instructions."
+   },
+   {
+    "p": 46,
+    "t": "The processor or CPU (Central Processing Unit) is the brain of the computer that processes data and follows instructions."
+   },
+   {
+    "p": 46,
+    "t": "There are two main types of software: system software and application software."
+   },
+   {
+    "p": 46,
+    "t": "System software controls the entire operation of the computer and is required to boot up and run the system."
+   },
+   {
+    "p": 46,
+    "t": "Application software is used to perform specific jobs."
+   },
+   {
+    "p": 47,
+    "t": "A user is a person who operates a computer to perform different kinds of work."
+   },
+   {
+    "p": 47,
+    "t": "Digital cameras, smartphones, and scanners are also input devices used to enter pictures into a computer."
+   },
+   {
+    "p": 48,
+    "t": "An OMR (Optical Mark Reader) reads infilled circles on answer sheets during examinations."
+   },
+   {
+    "p": 48,
+    "t": "Technology is changing quickly, and devices like voice commands for televisions can now be used as input."
+   },
+   {
+    "p": 49,
+    "t": "A keyboard was developed from the typewriter."
+   },
+   {
+    "p": 49,
+    "t": "A mouse usually has two buttons and a scroll wheel."
+   },
+   {
+    "p": 49,
+    "t": "A touchpad on a laptop performs the same functions as a mouse."
+   },
+   {
+    "p": 50,
+    "t": "A digitizer converts the movement of the hand or stylus into digital signals."
+   },
+   {
+    "p": 50,
+    "t": "A digitizer allows users to enter hand-drawn pictures or signatures directly into a computer."
+   },
+   {
+    "p": 51,
+    "t": "An SSD uses flash memory to store data."
+   },
+   {
+    "p": 51,
+    "t": "Common SSD storage capacities include 128 GB, 256 GB, 512 GB, 1 Terabyte (TB), and 2 TB."
+   },
+   {
+    "p": 52,
+    "t": "The motherboard, also known as the main circuit board, system board, or logic board, is a large board with many electronic devices attached to it that connects all parts of the computer."
+   },
+   {
+    "p": 52,
+    "t": "The motherboard diagram shows components like the CPU socket, power connector, RAM slots, 24-pin ATX power connector, SATA ports, chipset heatsink, CMOS battery, front panel connector, BIOS chip, expa"
+   },
+   {
+    "p": 53,
+    "t": "Several companies manufacture processors, including Intel, AMD, NVIDIA, Motorola, ARM, and Qualcomm."
+   },
+   {
+    "p": 54,
+    "t": "Power supply units for desktop computers come in capacities from 200 watts to 800 watts."
+   },
+   {
+    "p": 55,
+    "t": "A printer is used to keep information permanently, such as books, letters, and documents."
+   },
+   {
+    "p": 55,
+    "t": "Modern projectors can produce 3D images."
+   },
+   {
+    "p": 55,
+    "t": "Projectors used in large halls typically need a brightness of 1,000 to 4,000 lumens."
+   },
+   {
+    "p": 55,
+    "t": "LCD (Liquid Crystal Display) projectors use lamps that need replacement after about 4,000 hours of use."
+   },
+   {
+    "p": 56,
+    "t": "Because they are used by one person at a time, they do not disturb others."
+   },
+   {
+    "p": 56,
+    "t": "Using headphones too often or at high volumes can seriously damage hearing."
+   },
+   {
+    "p": 56,
+    "t": "Modern projectors can produce 3D images and are mainly used for presentations. They are modern versions of slide and overhead projectors."
+   },
+   {
+    "p": 56,
+    "t": "For use in a large hall, a projector usually needs a brightness of 1,000 to 4,000 lumens."
+   },
+   {
+    "p": 56,
+    "t": "A lumen is a unit used to measure the brightness of light, which depends on the power of the projector's lamp."
+   }
+  ],
+  "left": [
+   {
+    "p": 41,
+    "t": "Chapter Two is an introduction to computers."
+   },
+   {
+    "p": 52,
+    "t": "The motherboard diagram shows components like the CPU socket, power connector, RAM slots, 24-pin ATX power connector, SATA ports, chipset heatsink, CMOS battery, front panel connector, BIOS chip, expa"
+   },
+   {
+    "p": 53,
+    "t": "Several companies manufacture processors, including Intel, AMD, NVIDIA, Motorola, ARM, and Qualcomm."
+   },
+   {
+    "p": 54,
+    "t": "Power supply units for desktop computers come in capacities from 200 watts to 800 watts."
+   },
+   {
+    "p": 57,
+    "t": "Computer hardware includes input devices, output devices, memory, and the processor."
+   },
+   {
+    "p": 60,
+    "t": "Question 3 asks to identify system software among options like MS Word, MS Paint, MS Windows, and MS Excel."
+   },
+   {
+    "p": 60,
+    "t": "Question 4 asks which device enters voice or songs into a computer (Microphone)."
+   },
+   {
+    "p": 60,
+    "t": "Question 5 asks which memory stores data temporarily and loses it when powered off (RAM)."
+   },
+   {
+    "p": 61,
+    "t": "Sample multiple-choice questions continue."
+   },
+   {
+    "p": 61,
+    "t": "Question 6 asks for the most important part of a computer that processes data from memory (Processor)."
+   },
+   {
+    "p": 61,
+    "t": "Question 7 explains that the processor is the brain of the computer because it processes data."
+   },
+   {
+    "p": 61,
+    "t": "Question 8 asks which part converts AC electricity to DC electricity (Power Supply Unit or PSU)."
+   },
+   {
+    "p": 61,
+    "t": "Question 10 asks which device works as both input and output (Touchscreen)."
+   },
+   {
+    "p": 61,
+    "t": "Question 11 asks for the world's most widely used mobile OS (Android)."
+   },
+   {
+    "p": 62,
+    "t": "Question 13 asks which computer Mr."
+   }
+  ],
+  "readIn": 1297,
+  "writtenIn": 4382,
+  "by": "gemma-4-31b-it, gemma-4-26b-a4b-it",
+  "checkedBy": "gemma-4-26b-a4b-it, gemini-decision-2, gemma-4-31b-it",
+  "clock": {
+   "read": [
+    5,
+    246,
+    4004
+   ],
+   "write": [
+    2,
+    188,
+    108
+   ],
+   "3d": [
+    3,
+    456,
+    270
+   ],
+   "check": [
+    8,
+    47,
+    183
+   ],
+   "add": [
+    17,
+    400,
+    531
+   ],
+   "quiz": [
+    2,
+    130,
+    148
+   ]
+  },
+  "score": 100,
+  "before": 88,
+  "better": "gemma-4-26b-a4b-it, gemma-4-31b-it",
+  "pics": 65,
+  "ex": 82,
+  "v": 2
+ }
+}

@@ -9302,7 +9302,22 @@
  },
  "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "Introduction to Computers",
+    "from": 41,
+    "to": 62,
+    "file": "02.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 15,
+    "miss": 15,
+    "again": 0
+   }
+  ],
   "pages": 109,
   "toc": [
    {
@@ -9342,7 +9357,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1SXlP5Y-UoYPbMwyjQ8AsjQ8ymZVjaZQs": {
   "class": 6,
@@ -13731,7 +13750,21 @@
  },
  "1sExd0u3Bxia5uLbk4jgQIvycEdq6nQ8o": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনার স্তর ও গৃহসম্পদ",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 2,
+    "of": "1i6RWMHNC4qvUAewP0-UI6vg6San699Ds"
+   }
+  ],
   "pages": 146,
   "toc": [
    {
@@ -13743,7 +13776,11 @@
   ],
   "tv": 2,
   "same": "1i6RWMHNC4qvUAewP0-UI6vg6San699Ds",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW": {
   "class": 7,
@@ -13870,7 +13907,20 @@
  },
  "1i6RWMHNC4qvUAewP0-UI6vg6San699Ds": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনার স্তর ও গৃহসম্পদ",
+    "from": 7,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 2
+   }
+  ],
   "pages": 146,
   "toc": [
    {
@@ -13880,11 +13930,30 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Qtq0uKjH9LaMV7t8N-v8gGk6D0aTQCwu": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Steps of Home Management and Household Resources",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 5,
+    "miss": 19,
+    "again": 0
+   }
+  ],
   "pages": 174,
   "toc": [
    {
@@ -13978,7 +14047,11 @@
     "to": 172
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1e2v1xwOeHqWojEGm0p1_fHSi04U7IzOT": {
   "class": 7,
@@ -14008,6 +14081,170 @@
     "title": "৪র্থ অধ্যায় তাজভীদ শিক্ষা",
     "from": 11,
     "to": 11
+   }
+  ],
+  "tv": 2
+ },
+ "1PO7GUgR9Z-ktP3KalKJaqhNmULjMPWj7": {
+  "class": 7,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশে চারুকলা শিক্ষার ইতিহাস",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "চিত্রকলা সর্বকালে সব মানুষের ভাষা",
+    "from": 13,
+    "to": 21
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশের কারুশিল্প ও লোকশিল্প",
+    "from": 22,
+    "to": 31
+   },
+   {
+    "no": 4,
+    "title": "ছবি আঁকার বিভিন্ন মাধ্যম",
+    "from": 32,
+    "to": 35
+   },
+   {
+    "no": 5,
+    "title": "ছবি আঁকার নানারকম অনুশীলন",
+    "from": 36,
+    "to": 44
+   },
+   {
+    "no": 6,
+    "title": "বিভিন্ন মাধ্যমের শিল্পকর্ম",
+    "from": 45,
+    "to": 65
+   },
+   {
+    "no": 7,
+    "title": "রঙের ব্যবহার",
+    "from": 66,
+    "to": 73
+   }
+  ],
+  "tv": 2
+ },
+ "1Fz7QhkfhNQ7CcnhJUF56om153Rv2V2Yi": {
+  "class": 7,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "History of Fine Arts Education of Bangladesh",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "Fine Arts is the Language of All People of All Ages",
+    "from": 14,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "The Handicrafts and Folk Art of Bangladesh",
+    "from": 23,
+    "to": 33
+   },
+   {
+    "no": 4,
+    "title": "Different Media of Drawing Pictures",
+    "from": 34,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "Various Practices of Drawing Pictures",
+    "from": 39,
+    "to": 47
+   },
+   {
+    "no": 6,
+    "title": "Arts of Various Media",
+    "from": 48,
+    "to": 65
+   },
+   {
+    "no": 7,
+    "title": "Uses of Colour",
+    "from": 66,
+    "to": 73
+   }
+  ],
+  "tv": 2
+ },
+ "1Wc3i17pwPfvIFeok1kQ2nyFTXY2mC7Vs": {
+  "class": 7,
+  "chapters": [],
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আল আকাইদ",
+    "from": 5,
+    "to": 62
+   },
+   {
+    "no": 2,
+    "title": "আল ফিকহ",
+    "from": 63,
+    "to": 146
+   },
+   {
+    "no": 3,
+    "title": "আল আখলাক",
+    "from": 147,
+    "to": 174
+   }
+  ],
+  "tv": 2
+ },
+ "1ii0GgCElFWAqwzvpfg8LHd--T4nkGuO2": {
+  "class": 7,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ",
+    "from": 6,
+    "to": 27
+   },
+   {
+    "no": 2,
+    "title": "ইবাদাত",
+    "from": 28,
+    "to": 51
+   },
+   {
+    "no": 3,
+    "title": "কুরআন ও হাদিস শিক্ষা",
+    "from": 52,
+    "to": 81
+   },
+   {
+    "no": 4,
+    "title": "আখলাক",
+    "from": 82,
+    "to": 101
+   },
+   {
+    "no": 5,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 102,
+    "to": 116
    }
   ],
   "tv": 2

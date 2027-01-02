@@ -1,0 +1,2659 @@
+{
+ "book": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E",
+ "no": 2,
+ "title": "Introduction to Computers",
+ "lang": "en",
+ "from": 41,
+ "to": 62,
+ "by": "gemma-4-31b-it, gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-26b-a4b-it, gemini-decision-2, gemma-4-31b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T02:15:13.938Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You see a person using a calculator to add numbers. Then, you see them using a smartphone to send a photo. Is the smartphone just a big calculator, or is it something much more?",
+ "goal": "You can describe how computers work, identify their different types, and name their parts and functions.",
+ "summary": [
+  {
+   "h": "We can use machines to make our work easier and faster.",
+   "t": "Look at a heavy stone and a hand-held broom. A broom makes sweeping a floor very quick. These helpful machines are called tools. A computer is a special kind of tool. It helps us do many things very fast.",
+   "ex": "A farmer in Bogra uses a tractor instead of a bullock cart to plow a field. It is much faster.",
+   "slip": "Some think computers are only for games. In fact, they are tools for work, study, and communication.",
+   "key": "Machines make work easier and faster.",
+   "p": 41
+  },
+  {
+   "h": "The word computer comes from calculating.",
+   "t": "Long ago, people used the word 'compute' to mean 'calculate'. A computer is a machine that helps us do these calculations. Today, computers do much more than just math; they help us make logical decisions and solve problems.",
+   "ex": "In the past, a person might 'compute' the number of sacks of rice in a warehouse. Now, a computer does that and also plays music.",
+   "slip": "Some think computers only do math. Actually, they handle logic and decision-making too.",
+   "key": "Computer means to calculate, but it does much more.",
+   "show": {
+    "k": "flow",
+    "title": "From math to logic",
+    "a": [
+     "Compute",
+     "Calculate",
+     "Modern Computer"
+    ],
+    "b": [
+     "The original meaning",
+     "The action of math",
+     "Doing many tasks"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Computers work in different ways based on their data.",
+   "t": "Imagine a speedometer in a car that moves smoothly as you speed up. This is an analogue computer because it works with continuously changing data. Other computers, like your laptop, work with separate pieces of data called digital computers. If a machine combines both, we call it an hybrid computer.",
+   "ex": "A barometer measuring air pressure is an analogue device. A laptop is a digital device.",
+   "slip": "Some think computers only do math. Actually, they handle logic and decision-making too.",
+   "key": "Analogue is continuous; Digital is separate; Hybrid is both.",
+   "show": {
+    "k": "compare",
+    "title": "first | second",
+    "a": [
+     "Analogue",
+     "Digital",
+     "Hybrid"
+    ],
+    "b": [
+     "Continuous data",
+     "Separate data",
+     "Both types"
+    ],
+    "c": [
+     "Speedometer",
+     "Laptop",
+     "Medical machine"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Computers help us share and use information globally",
+   "t": "Think of how a message travels from Dhaka to New York in a second. This happens because of tools that handle information and communication. We call this whole field ICT. Computers are the main machines that make this global connection possible.",
+   "ex": "Using a smartphone to send a photo to a cousin in Sylhet is using ICT.",
+   "key": "ICT is the system of using technology to share information.",
+   "show": {
+    "k": "flow",
+    "title": "How ICT works",
+    "a": [
+     "Information",
+     "Communication",
+     "Technology",
+     "ICT"
+    ],
+    "b": [
+     "Data we want to share",
+     "Sending the data",
+     "The tools used to send it",
+     "The system that connects the world"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Computers are grouped by how they work and their size",
+   "t": "Some machines measure things like heat, while others count numbers. Some are small enough for a desk, and others fill a whole room. Because they differ so much, we group them by their working principles, size, and power.",
+   "ex": "A calculator is small and simple, but a weather machine is huge and powerful.",
+   "key": "Computers are sorted by how they work, how big they are, and their power.",
+   "show": {
+    "k": "tree",
+    "title": "Computer Classification",
+    "a": [
+     "Working Principle",
+     "Size",
+     "Processing Ability"
+    ],
+    "b": [
+     "How it handles data",
+     "Physical dimensions",
+     "How fast it thinks"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Analogue and Hybrid computers handle physical measurements",
+   "t": "A speedometer in a car shows speed using a moving needle. This is an analogue computer because it measures continuous physical changes. Some medical machines use both needles and numbers to be more accurate. We call these hybrid computers.",
+   "ex": "An old clock with hands is analogue; a modern hospital machine that tracks heartbeats and shows numbers is hybrid.",
+   "slip": "Students often think all computers use numbers. Analogue computers use physical measurements like voltage or pressure.",
+   "key": "Analogue measures; Hybrid does both.",
+   "show": {
+    "k": "compare",
+    "title": "Analogue | Hybrid",
+    "a": [
+     "What it does",
+     "Main use",
+     "Example"
+    ],
+    "b": [
+     "Measures continuous flow",
+     "Science and Engineering",
+     "Speedometer"
+    ],
+    "c": [
+     "Combines analogue and digital",
+     "Medical and Science",
+     "Heart rate monitor"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Computers come in many sizes and powers.",
+   "t": "Some computers are massive and can predict the weather. These are supercomputers, the fastest and most powerful. Large banks use mainframe computers to handle huge amounts of data. Minicomputers are smaller than mainframes but stronger than your PC. Finally, microcomputers are for personal use, like your phone or tablet.",
+   "ex": "The Frontier supercomputer in the USA is more powerful than one million ordinary processors.",
+   "slip": "Many think all computers are the same size. They range from giant supercomputers to tiny microcomputers.",
+   "key": "Super is fastest, Micro is for you.",
+   "show": {
+    "k": "tree",
+    "title": "Types by Size and Power",
+    "a": [
+     "Supercomputer",
+     "Mainframe",
+     "Minicomputer",
+     "Microcomputer"
+    ],
+    "b": [
+     "Weather research",
+     "Bank data",
+     "Medium power",
+     "Personal use"
+    ]
+   },
+   "p": 43,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-6-eb64a7ad.jpg",
+    "p": 43,
+    "w": 720,
+    "h": 342,
+    "cap": "Different types of computers shown"
+   }
+  },
+  {
+   "h": "Supercomputers and Mainframes handle massive tasks",
+   "t": "Some tasks are too big for one person. Predicting a cyclone requires billions of calculations every second, which only a supercomputer can do. Large banks need to store millions of accounts safely, so they use huge mainframe computers.",
+   "ex": "The Bangladesh Meteorological Department uses powerful systems to predict rain, similar to how supercomputers work.",
+   "key": "Supercomputers are for speed; Mainframes are for huge data storage.",
+   "show": {
+    "k": "compare",
+    "title": "Supercomputer | Mainframe",
+    "a": [
+     "Main Goal",
+     "Who uses it",
+     "Example"
+    ],
+    "b": [
+     "Extreme speed for complex math",
+     "Space agencies and scientists",
+     "Weather forecasting"
+    ],
+    "c": [
+     "Handling huge amounts of data",
+     "Banks and Governments",
+     "National tax records"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Minicomputers are the middle ground of power",
+   "t": "You might have a PC at home or school. A minicomputer is like a very strong PC that can support many users at once. It is much more powerful than a personal computer but smaller than a mainframe.",
+   "ex": "A small company might use one minicomputer to connect all its office staff.",
+   "key": "Minicomputers are more powerful than PCs.",
+   "show": {
+    "k": "bars",
+    "title": "Relative Power Level",
+    "a": [
+     "Personal Computer",
+     "Minicomputer",
+     "Mainframe"
+    ],
+    "b": [
+     "1",
+     "10",
+     "100"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "The computer follows a five-step process.",
+   "t": "First, you give the computer data through an input unit. Next, the computer stores it in the memory unit. Then, the processor unit works on the data. The control unit manages everything. Finally, the output unit shows you the result.",
+   "ex": "When you type '2 + 2' on a keyboard, that is input. The screen showing '4' is the output.",
+   "key": "Input, Memory, Processor, Control, Output.",
+   "show": {
+    "k": "flow",
+    "title": "The Working Process",
+    "a": [
+     "Input",
+     "Memory",
+     "Processor",
+     "Control",
+     "Output"
+    ],
+    "b": [
+     "Enter data",
+     "Store data",
+     "Work on data",
+     "Manage process",
+     "Show result"
+    ]
+   },
+   "p": 44,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-9-53d28efc.jpg",
+    "p": 44,
+    "w": 720,
+    "h": 322,
+    "cap": "Computer working process diagram"
+   }
+  },
+  {
+   "h": "The processor moves and changes data in memory",
+   "t": "Imagine a chef taking ingredients from a shelf, chopping them, and putting the dish back. The processor is the chef. It takes data from the memory, processes it, and stores the result back in the memory.",
+   "ex": "When you add 2 + 2, the processor takes the numbers from memory, adds them, and saves '4' back in memory.",
+   "key": "Processor: Memory -> Process -> Memory.",
+   "p": 44
+  },
+  {
+   "h": "Hardware is the physical part you can touch.",
+   "t": "Think of the parts of a computer you can actually see and feel. These are called hardware. This includes the keyboard, the mouse, and the screen. You cannot touch the software, which is the set of instructions inside.",
+   "ex": "The mouse in your hand is hardware. The game you play is software.",
+   "slip": "Some think software is a physical thing. Software is just data stored in memory.",
+   "key": "Hardware is touchable; Software is instructions.",
+   "show": {
+    "k": "compare",
+    "title": "first | second",
+    "a": [
+     "Hardware",
+     "Software"
+    ],
+    "b": [
+     "Physical parts",
+     "Instructions"
+    ],
+    "c": [
+     "Keyboard",
+     "Game code"
+    ]
+   },
+   "p": 45
+  },
+  {
+   "h": "The brain of the computer is hidden inside",
+   "t": "You can see the screen and the keyboard. But the processor and memory are tucked away inside the plastic or metal case. They are the internal parts that do the thinking, so they are protected from dust and touch.",
+   "ex": "It is like your brain; you can see your face, but your brain is safe inside your skull.",
+   "slip": "Students think the monitor is the brain. The monitor only shows what the hidden processor decided.",
+   "key": "Processors and memory are installed inside the computer.",
+   "p": 45
+  },
+  {
+   "h": "Hardware is the body and Software is the learning",
+   "t": "A baby is born with a brain and hands. This physical body is like hardware. As the baby learns to speak or walk, those skills are like software. Hardware is the machine, but software tells the machine what to do.",
+   "ex": "A phone's screen is hardware; the game you play on it is software.",
+   "key": "Hardware is the body; Software is the mind.",
+   "show": {
+    "k": "compare",
+    "title": "Hardware | Software",
+    "a": [
+     "Nature",
+     "Example",
+     "Analogy"
+    ],
+    "b": [
+     "Physical parts you can touch",
+     "Programs and instructions",
+     "The baby's body"
+    ],
+    "c": [
+     "Digital instructions",
+     "Apps and OS",
+     "The baby's knowledge"
+    ]
+   },
+   "p": 45
+  },
+  {
+   "h": "Data is raw, but information is useful.",
+   "t": "Imagine seeing the numbers '29' and '128' on a page. These are just raw facts called data. When you combine them into 'Ashim is 29 years old', it becomes information. Information is data that has been processed and makes sense.",
+   "ex": "The numbers '10' and 'Red' are data. 'The bus is red' is information.",
+   "key": "Data is raw; Information is processed.",
+   "show": {
+    "k": "parts",
+    "title": "Making Information",
+    "a": [
+     "29",
+     "is",
+     "Ashim",
+     "years old"
+    ],
+    "b": [
+     "Data",
+     "Connector",
+     "Data",
+     "Context"
+    ]
+   },
+   "p": 46
+  },
+  {
+   "h": "The CPU is the brain that follows orders",
+   "t": "Every action on a computer starts with an instruction. The Central Processing Unit, or CPU, receives these instructions. It processes the data and makes sure the computer does exactly what it is told.",
+   "ex": "When you click 'Print', the CPU tells the printer to start working.",
+   "key": "The CPU is the brain that processes data and follows instructions.",
+   "show": {
+    "k": "parts",
+    "title": "CPU (Central Processing Unit)",
+    "a": [
+     "Central",
+     "Processing",
+     "Unit"
+    ],
+    "b": [
+     "The main middle point",
+     "Changing data into results",
+     "A single working part"
+    ]
+   },
+   "p": 46
+  },
+  {
+   "h": "Input devices let you give the computer information",
+   "t": "A computer cannot think on its own. You must give it data or instructions first. Tools that let you put this information into the computer are called input devices.",
+   "ex": "Typing your name into a form is using an input device.",
+   "key": "Input devices enter data or instructions into the computer.",
+   "show": {
+    "k": "tree",
+    "title": "Input Devices",
+    "a": [
+     "Text",
+     "Images",
+     "Sound"
+    ],
+    "b": [
+     "Keyboard",
+     "Scanner",
+     "Microphone"
+    ]
+   },
+   "p": 46
+  },
+  {
+   "h": "Software is split into System and Application types",
+   "t": "Some software is like the foundation of a house; it must be there for anything else to work. This is system software. Other software is like furniture; you add it to do a specific job, like drawing or writing. This is application software.",
+   "ex": "Android is the system software on a phone; Facebook is an application software on that phone.",
+   "slip": "Students think any app is 'software'. System software is the boss that lets apps run.",
+   "key": "System software runs the machine; Application software does specific jobs.",
+   "show": {
+    "k": "compare",
+    "title": "System Software | Application Software",
+    "a": [
+     "Purpose",
+     "Necessity",
+     "Example"
+    ],
+    "b": [
+     "Controls the whole computer",
+     "Required to boot and run",
+     "Windows or Android"
+    ],
+    "c": [
+     "Performs specific jobs",
+     "Optional for the system",
+     "MS Word or Chrome"
+    ]
+   },
+   "p": 46
+  },
+  {
+   "h": "Input devices let you talk to the computer.",
+   "t": "You use a keyboard to type letters and numbers. A mouse helps you point and click on the screen. You can also use a microphone to send your voice into the computer. These are all input devices.",
+   "ex": "A student in Dhaka uses a keyboard to type a Bangla essay.",
+   "slip": "Some think a monitor is an input device. A monitor is actually an output device because it shows results.",
+   "key": "Input devices send data in.",
+   "show": {
+    "k": "tree",
+    "title": "Input Devices",
+    "a": [
+     "Keyboard",
+     "Mouse",
+     "Microphone",
+     "Scanner"
+    ],
+    "b": [
+     "Typing",
+     "Pointing",
+     "Voice",
+     "Pictures"
+    ]
+   },
+   "p": 47,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-18-2cff6047.jpg",
+    "p": 47,
+    "w": 720,
+    "h": 492,
+    "cap": "Various computer input devices"
+   }
+  },
+  {
+   "h": "A user is the person controlling the machine",
+   "t": "A computer is just a box of metal and silicon without a person. The person who operates the computer to get work done is called the user. The user provides the input and decides what the result should be.",
+   "ex": "When a student uses a computer to write an essay, the student is the user.",
+   "key": "The user is the person who operates the computer.",
+   "p": 47
+  },
+  {
+   "h": "Modern tools enter pictures and sounds into computers",
+   "t": "We don't just use text anymore. Digital cameras capture light, and scanners copy paper images. These tools turn real-world pictures into digital signals that the computer can understand.",
+   "ex": "Scanning a passport photo to upload it to a website is using an input device.",
+   "key": "Cameras and scanners are input devices for pictures.",
+   "show": {
+    "k": "tree",
+    "title": "Visual Input Devices",
+    "a": [
+     "Digital Camera",
+     "Smartphone",
+     "Scanner"
+    ],
+    "b": [
+     "Takes new photos",
+     "Takes photos and videos",
+     "Copies paper documents"
+    ]
+   },
+   "p": 47
+  },
+  {
+   "h": "Special tools help with art and gaming.",
+   "t": "Gamers use a joystick to send commands to a game. Artists use a digitizer, which is a pad and a pen-like stylus, to draw. A digitizer is more accurate than a mouse for detailed work. You can also use a webcam to send video.",
+   "ex": "An engineer in Chittagong uses a digitizer to create a building design.",
+   "key": "Joysticks for games; Digitizers for art.",
+   "show": {
+    "k": "tree",
+    "title": "Special Input Devices",
+    "a": [
+     "Joystick",
+     "Digitizer",
+     "Webcam"
+    ],
+    "b": [
+     "Gaming",
+     "Art",
+     "Video"
+    ]
+   },
+   "p": 48,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-21-df467d71.jpg",
+    "p": 48,
+    "w": 720,
+    "h": 174,
+    "cap": "Input devices like joystick and scanner"
+   }
+  },
+  {
+   "h": "Special readers and voice commands are new inputs",
+   "t": "Some machines read marks instead of letters. An OMR reads filled circles on test papers very quickly. Now, we can even talk to our TVs to change channels, which is a new way of giving input.",
+   "ex": "In a big national exam, an OMR machine checks thousands of bubble-sheets in minutes.",
+   "key": "OMR reads circles; Voice commands use sound as input.",
+   "show": {
+    "k": "compare",
+    "title": "OMR | Voice Command",
+    "a": [
+     "How it works",
+     "What it reads",
+     "Example"
+    ],
+    "b": [
+     "Senses dark marks",
+     "Filled circles",
+     "Exam answer sheets"
+    ],
+    "c": [
+     "Senses sound waves",
+     "Spoken words",
+     "Smart TV control"
+    ]
+   },
+   "p": 48
+  },
+  {
+   "h": "Keyboards and Mice help us point and type",
+   "t": "The keyboard grew from the old typewriter used in offices. The mouse lets us point at things on the screen. It usually has two buttons to click and a wheel in the middle to move the page up and down.",
+   "ex": "Using the scroll wheel to read a long news article on a website.",
+   "key": "Keyboard is for typing; Mouse is for pointing and scrolling.",
+   "show": {
+    "k": "parts",
+    "title": "Computer Mouse",
+    "a": [
+     "Left Button",
+     "Right Button",
+     "Scroll Wheel"
+    ],
+    "b": [
+     "Selects items",
+     "Opens options",
+     "Moves page up/down"
+    ]
+   },
+   "p": 49
+  },
+  {
+   "h": "Touchpads and Digitizers handle hand movements",
+   "t": "Laptops don't have room for a mouse, so they use a flat touchpad. For art, a digitizer is used. It turns the movement of a special pen, called a stylus, into a digital drawing on the screen.",
+   "ex": "An artist using a digitizer to draw a digital painting of the Sundarbans.",
+   "slip": "Students think a digitizer is just a touch screen. A digitizer specifically converts pen pressure and movement into signals.",
+   "key": "Touchpads replace mice; Digitizers turn pen strokes into digital art.",
+   "show": {
+    "k": "compare",
+    "title": "Touchpad | Digitizer",
+    "a": [
+     "Device",
+     "Input Method",
+     "Main Use"
+    ],
+    "b": [
+     "Flat surface",
+     "Finger slide",
+     "Laptop navigation"
+    ],
+    "c": [
+     "Tablet/Pad",
+     "Stylus pen",
+     "Drawing and Signatures"
+    ]
+   },
+   "p": 49
+  },
+  {
+   "h": "RAM is for short-term memory.",
+   "t": "Inside the computer, there is a place called RAM. RAM is Random Access Memory, and it stores data temporarily. When you turn off the computer, the data in RAM is lost. It is used for quick access while you are working.",
+   "ex": "While you are typing a letter, the words are held in RAM.",
+   "slip": "Many think RAM is where you save files permanently. RAM is only for temporary storage.",
+   "key": "RAM is temporary and fast.",
+   "show": {
+    "k": "flow",
+    "title": "How RAM works",
+    "a": [
+     "Data in RAM",
+     "Computer turns off",
+     "RAM is empty"
+    ],
+    "b": [
+     "Data is ready",
+     "Power is lost",
+     "Data is gone"
+    ]
+   },
+   "p": 50,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-25-d7a883de.jpg",
+    "p": 50,
+    "w": 720,
+    "h": 253,
+    "cap": "Computer RAM modules"
+   }
+  },
+  {
+   "h": "Hard disks and Pen Drives store things forever.",
+   "t": "To keep things permanently, we use storage devices. We keep data even after the power is off. A Hard Disk Drive (HDD) keeps data safely. A Pen Drive is a small, portable device you can carry in your pocket. There are also SSDs, which are fast and popular.",
+   "ex": "A Pen Drive can hold between ten thousand and twenty thousand books.",
+   "slip": "Many think RAM is where you save files permanently. RAM is only for temporary storage.",
+   "key": "HDD and SSD are permanent; RAM is temporary.",
+   "show": {
+    "k": "compare",
+    "title": "first | second",
+    "a": [
+     "HDD",
+     "Pen Drive",
+     "SSD"
+    ],
+    "b": [
+     "Large storage",
+     "Small/Portable",
+     "Very fast"
+    ],
+    "c": [
+     "Inside computer",
+     "In pocket",
+     "Inside computer"
+    ]
+   },
+   "p": 51,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-26-f9df4a9e.jpg",
+    "p": 51,
+    "w": 720,
+    "h": 620,
+    "cap": "USB Pen Drive"
+   }
+  },
+  {
+   "h": "SSD is a fast way to store data forever",
+   "t": "Old disks spun like records, but an SSD does not move. It uses flash memory, which is like a tiny electronic warehouse. This makes it much faster at opening files and starting the computer.",
+   "ex": "A laptop with an SSD boots up in 10 seconds, while an old HDD might take a minute.",
+   "slip": "Students think SSD is like RAM. RAM is temporary; SSD stores data even when the power is off.",
+   "key": "SSD uses flash memory for fast, permanent storage.",
+   "p": 51,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-27-a0b6422d.jpg",
+    "p": 51,
+    "w": 720,
+    "h": 406,
+    "cap": "Solid State Drive"
+   }
+  },
+  {
+   "h": "SSD storage is measured in GB and TB",
+   "t": "Data takes up space. A small amount is a Gigabyte (GB). When you have a huge amount of data, we use a Terabyte (TB). One Terabyte is equal to 1024 Gigabytes.",
+   "ex": "A student might have a 256 GB SSD for school work, but a movie studio uses 2 TB SSDs.",
+   "key": "SSD sizes range from 128 GB up to 2 TB and beyond.",
+   "show": {
+    "k": "bars",
+    "title": "SSD Capacity (Size)",
+    "a": [
+     "Small",
+     "Medium",
+     "Large",
+     "Very Large"
+    ],
+    "b": [
+     "128 GB",
+     "256 GB",
+     "512 GB",
+     "1 TB"
+    ]
+   },
+   "p": 51
+  },
+  {
+   "h": "The processor is the brain of the computer",
+   "t": "Inside your computer, there is a tiny chip that takes data and solves problems. It does billions of calculations every second to make everything work. Because it is so fast and uses much electricity, it gets very hot. This tiny brain is called the processor.",
+   "ex": "An Intel or AMD chip is like the engine of a car; it makes the computer go.",
+   "slip": "Many think the monitor is the brain. In fact, the processor inside the case is the one doing the thinking.",
+   "key": "Processor: the brain that processes data.",
+   "show": {
+    "k": "parts",
+    "title": "Inside a Computer Case",
+    "a": [
+     "Processor",
+     "Cooling Fan",
+     "Motherboard"
+    ],
+    "b": [
+     "The thinking chip",
+     "The air blower",
+     "The main circuit board"
+    ]
+   },
+   "p": 52
+  },
+  {
+   "h": "The processor needs a cooling fan",
+   "t": "When you run fast, you feel hot and need air. The processor does the same thing because electricity flows through it. To stop it from overheating, a fan is placed on top of it. This keeps the chip safe and working.",
+   "ex": "Just like a fan in your room keeps you cool in summer, this small fan keeps the processor cool.",
+   "key": "Cooling fan prevents the processor from overheating.",
+   "p": 53
+  },
+  {
+   "h": "The motherboard connects everything",
+   "t": "Think of a city with roads connecting every house. The motherboard is a large board with electronic paths. It connects the processor, memory, and all other parts. This main circuit board is what lets the computer's parts talk to each other.",
+   "ex": "If the motherboard is a broken, the whole computer cannot communicate.",
+   "key": "Motherboard: the main circuit board connecting all parts.",
+   "show": {
+    "k": "tree",
+    "title": "Motherboard Components",
+    "a": [
+     "CPU Socket",
+     "RAM Slots",
+     "Power Connector",
+     "SATA Ports"
+    ],
+    "b": [
+     "Where the processor goes",
+     "Where memory sticks go",
+     "Where electricity enters",
+     "Where hard disks connect"
+    ]
+   },
+   "p": 52
+  },
+  {
+   "h": "The Power Supply Unit converts electricity",
+   "t": "The electricity from your wall socket is AC, which is too strong for the computer. The Power Supply Unit, or PSU, changes this AC electricity into DC electricity. This DC power is lower and safer for the computer's parts. Different parts need different voltages, usually between 3 and 12 volts.",
+   "ex": "A poor quality PSU can damage your computer's hardware.",
+   "slip": "Some think the PSU just passes electricity through. It actually changes the type of electricity.",
+   "key": "PSU: converts AC to DC electricity.",
+   "show": {
+    "k": "flow",
+    "title": "Electricity Flow",
+    "a": [
+     "Wall Socket",
+     "PSU",
+     "Motherboard/Hard Disk"
+    ],
+    "b": [
+     "AC Electricity",
+     "Converts to DC Electricity",
+     "DC Electricity used by parts"
+    ]
+   },
+   "p": 54,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-32-c7ae081b.jpg",
+    "p": 54,
+    "w": 720,
+    "h": 508,
+    "cap": "Computer Power Supply Unit"
+   }
+  },
+  {
+   "h": "Output devices send information to you",
+   "t": "After the computer processes data, it needs a way to tell you the answer. It uses output devices to send information from the computer to the user. A monitor looks like a TV and shows you everything happening inside. A printer puts information on paper permanently.",
+   "ex": "Using a monitor to see a movie and a printer to print a school report.",
+   "slip": "Students often think any screen is an output device. A touchscreen is actually both input and output.",
+   "key": "Output devices: send data from computer to user.",
+   "show": {
+    "k": "compare",
+    "title": "Monitor | Printer",
+    "a": [
+     "Purpose",
+     "Display",
+     "Permanence"
+    ],
+    "b": [
+     "Shows images on screen",
+     "Temporary display",
+     "Not permanent"
+    ],
+    "c": [
+     "Prints on paper",
+     "Physical copy",
+     "Permanent copy"
+    ]
+   },
+   "p": 54,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-33-fe2c0cac.jpg",
+    "p": 54,
+    "w": 516,
+    "h": 303,
+    "cap": "Computer monitor displaying image"
+   }
+  },
+  {
+   "h": "Plooters print very large items",
+   "t": "Ordinary printers are small and can only print on small paper. For very large things like building plans or big advertisements, we use a plotter. This is a special kind of printer for huge designs.",
+   "ex": "An engineer in Dhaka uses a plotter to print a large map of a new bridge.",
+   "key": "Plotter: used for large-scale printing.",
+   "p": 54,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-34-a3ea7ac8.jpg",
+    "p": 54,
+    "w": 234,
+    "h": 620,
+    "cap": "Large format plotter printer"
+   }
+  },
+  {
+   "h": "The computer can make sound",
+   "t": "Electrical signals are converted into sound waves that you can hear. Speakers do this for everyone in the room to hear. Headphones, or headsets, let you listen closely without disturbing others. Wireless headphones use Bluetooth or Wi-Fi to send sound.",
+   "ex": "Using headphones to study English while your brother is sleeping.",
+   "key": "Speakers and headphones: convert electrical signals to sound.",
+   "show": {
+    "k": "compare",
+    "title": "Speakers | Headphones",
+    "a": [
+     "Who hears it",
+     "Volume",
+     "Usage"
+    ],
+    "b": [
+     "Everyone in the room",
+     "Loud",
+     "Common for music"
+    ],
+    "c": [
+     "One person",
+     "Quiet for others",
+     "Common for mobile phones"
+    ]
+   },
+   "p": 55
+  },
+  {
+   "h": "Projectors enlarge images on a wall",
+   "t": "A projector is an electro-optical device that uses lenses to make images bigger. It projects them onto a wall or screen. Brightness is measured in lumens. LCD projectors have lamps that last 4,000 hours, while LED projectors last 20,000 hours but cost more.",
+   "ex": "A teacher in a village school uses a projector to show a slide presentation to the whole class.",
+   "key": "Projector: enlarges images onto a wall or screen.",
+   "show": {
+    "k": "compare",
+    "title": "LCD Projector | LED Projector",
+    "a": [
+     "Lamp Life",
+     "Cost",
+     "Size"
+    ],
+    "b": [
+     "4,000 hours",
+     "Cheaper",
+     "Small and portable"
+    ],
+    "c": [
+     "20,000 hours",
+     "More expensive",
+     "Small and portable"
+    ]
+   },
+   "p": 55,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-36-3f45e9cb.jpg",
+    "p": 55,
+    "w": 245,
+    "h": 620,
+    "cap": "Multimedia projector"
+   }
+  },
+  {
+   "h": "Touchscreens act as both input and output",
+   "t": "Some devices have a screen that you can touch to send information. This screen works like a monitor to show you things, and like a keyboard to let you enter data. This is why a touchscreen is both an input and output device.",
+   "ex": "Almost all smartphones in Bangladesh use touchscreen technology.",
+   "key": "Touchscreen: both input and output device.",
+   "p": 55,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-37-30a0d54e.jpg",
+    "p": 55,
+    "w": 342,
+    "h": 318,
+    "cap": "Touchscreen device"
+   }
+  },
+  {
+   "h": "Software makes hardware useful",
+   "t": "Hardware is the physical part you can touch. Software is the set of instructions that tells the hardware what to do. Without software, a computer is just a box of metal and plastic. Software is divided into application software and operating system software.",
+   "ex": "A calculator app on a phone is application software.",
+   "slip": "Students often think software is the computer's 'brain'. The processor is the brain; software is the instructions.",
+   "key": "Software: instructions that make hardware functional.",
+   "show": {
+    "k": "tree",
+    "title": "Computer Software",
+    "a": [
+     "Application Software",
+     "Operating System (OS) Software"
+    ],
+    "b": [
+     "Word processor for writing",
+     "Windows for managing hardware"
+    ]
+   },
+   "p": 57
+  },
+  {
+   "h": "The Operating System is the boss",
+   "t": "The OS is the first software to start when you turn on the computer. It checks the hardware, connects the parts and manages storage. Application software cannot run without the OS. The OS is like the manager of a hotel.",
+   "ex": "Microsoft Windows, macOS, and Linux are popular OS for computers.",
+   "key": "Operating System: manages hardware and allows applications to run.",
+   "show": {
+    "k": "flow",
+    "title": "Computer Startup",
+    "a": [
+     "Power On",
+     "OS Starts",
+     "Hardware Check",
+     "Application Starts"
+    ],
+    "b": [
+     "Switch is flipped",
+     "OS loads into memory",
+     "OS connects parts",
+     "User opens a game or word processor"
+    ]
+   },
+   "p": 57
+  },
+  {
+   "h": "Different devices use different OS",
+   "t": "Not all devices use the same OS. Computers use Windows or macOS. Smartphones and tablets use Android or iOS. KaiOS is for affordable feature phones. ChromeOS is a cloud-based system. Android is the most widely used mobile OS in the world.",
+   "ex": "A student uses an Android phone to join an online class.",
+   "key": "Different devices need different OS based on their use.",
+   "show": {
+    "k": "tree",
+    "title": "Mobile OS",
+    "a": [
+     "Android",
+     "iOS",
+     "ChromeOS",
+     "KaiOS"
+    ],
+    "b": [
+     "Smartphones, Tablets, Smart TVs",
+     "iPhones",
+     "Cloud-based devices",
+     "Feature phones"
+    ]
+   },
+   "p": 58
+  },
+  {
+   "h": "Application software is for specific tasks",
+   "t": "You use application software to do a specific job, like drawing or browsing the internet. It is divided into package software and customised software. Package software is made for many people to use and sold for profit. Customised software is made for one specific customer's special needs.",
+   "ex": "A word processor for writing letters is package software. A special program for a shop's inventory is customised software.",
+   "slip": "Students think all software is the same. In reality, some are for everyone (package) and some are for one person (customised).",
+   "key": "Package software: for common tasks; Customised: for special needs.",
+   "show": {
+    "k": "compare",
+    "title": "Package | Customised Software",
+    "a": [
+     "Who it is for",
+     "Purpose",
+     "Creation",
+     "Cost"
+    ],
+    "b": [
+     "Many people",
+     "Common tasks",
+     "Developed by companies",
+     "Sold for profit"
+    ],
+    "c": [
+     "One customer",
+     "Special requirements",
+     "Developed using tools",
+     "Custom price a customer pays"
+    ]
+   },
+   "p": 59
+  },
+  {
+   "h": "The computer usage hierarchy",
+   "t": "To use a computer, there is a order of layers. The user is at the top. The user tells the application, the application tells the OS, and the OS tells the hardware. This is how you get a result.",
+   "ex": "When you type a letter, you use a word processor (App), which tells Windows (OS) to tell the printer (Hardware) to print.",
+   "key": "User -> Application -> OS -> Hardware.",
+   "show": {
+    "k": "flow",
+    "title": "Computer Usage Hierarchy",
+    "a": [
+     "User",
+     "Application",
+     "Operating System",
+     "Hardware"
+    ],
+    "b": [
+     "User clicks a button",
+     "App asks OS for a system call",
+     "OS manages hardware",
+     "Hardware performs the action"
+    ]
+   },
+   "p": 57,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-42-d69d8a78.jpg",
+    "p": 57,
+    "w": 520,
+    "h": 620,
+    "cap": "Computer usage process diagram"
+   }
+  },
+  {
+   "h": "Supercomputers are for complex work",
+   "t": "Some computers are used for scientific work that is too hard for a home computer. These are called supercomputers. They can predict the weather or research space. Your home computer is for simpler tasks like writing and printing.",
+   "ex": "A scientist in Dhaka uses a supercomputer to predict a storm coming from the Bay of Bengal.",
+   "key": "Supercomputer: used for complex scientific work.",
+   "show": {
+    "k": "compare",
+    "title": "Home Computer | Supercomputer",
+    "a": [
+     "Use",
+     "Power",
+     "User"
+    ],
+    "b": [
+     "Writing, Printing",
+     "Low",
+     "Student or Family"
+    ],
+    "c": [
+     "Weather forecasting, Space research",
+     "Extremely High",
+     "Scientists in labs"
+    ]
+   },
+   "p": 62
+  },
+  {
+   "h": "The computer's memory types",
+   "t": "The computer has two main types of memory. RAM is temporary memory that loses data when the power is off. ROM is permanent memory that keeps data even without power. This is how the computer remembers how to start up.",
+   "ex": "A letter you are typing but haven't saved yet is in RAM. A saved file is in permanent memory.",
+   "key": "RAM is temporary; ROM is permanent.",
+   "p": 60
+  },
+  {
+   "h": "The processor needs constant care to work",
+   "t": "The processor is the most important part because it receives data from memory and solves it. Because it handles billions of tasks, it uses a lot of electricity. This electricity creates heat that can melt the chip if it is not cooled. That is why a cooling fan is always placed on top of it.",
+   "ex": "It is like a hardworking student who needs a cool breeze to keep focusing during a hot Dhaka afternoon.",
+   "slip": "Some think the fan is to cool the whole computer. It is specifically there to stop the processor from burning out.",
+   "key": "Processor processes data; fan prevents overheating.",
+   "show": {
+    "k": "flow",
+    "title": "Why the Processor needs a Fan",
+    "a": [
+     "Data arrives",
+     "Electricity flows",
+     "Heat builds up",
+     "Fan blows air"
+    ],
+    "b": [
+     "Processor starts calculating",
+     "Chip gets very hot",
+     "Heat could damage the chip",
+     "Chip stays cool and works"
+    ]
+   },
+   "p": 52
+  },
+  {
+   "h": "The motherboard acts as the computer's nervous system",
+   "t": "A computer has many parts, like the processor, RAM, and hard disk. These parts cannot work alone; they must send signals to each other. The motherboard is a large board with electronic paths that connects every single part. Without this board, the parts would be like people in different rooms with no doors.",
+   "ex": "Think of the motherboard as the main road of a city that connects the market, the school, and the homes.",
+   "slip": "Students often confuse the motherboard with the processor. The processor is the 'brain', but the motherboard is the 'body' that connects everything.",
+   "key": "Motherboard: the main board connecting all computer parts.",
+   "show": {
+    "k": "tree",
+    "title": "Motherboard Connections",
+    "a": [
+     "CPU Socket",
+     "RAM Slots",
+     "SATA Ports",
+     "Power Connector"
+    ],
+    "b": [
+     "Holds the brain",
+     "Holds the short-term memory",
+     "Connects the hard disk",
+     "Brings in electricity"
+    ]
+   },
+   "p": 52
+  },
+  {
+   "h": "The motherboard is a busy city of tiny parts",
+   "t": "Look at the large green board inside a computer. Many small parts are soldered onto it to help it work. This main board is called the motherboard. It holds everything together like a city holds buildings.",
+   "ex": "A motherboard in a desktop computer in Dhaka might have many slots for extra parts.",
+   "slip": "Some think the motherboard is just a flat piece of plastic. It is actually a complex circuit board with many parts.",
+   "key": "The motherboard is the base for all computer parts.",
+   "show": {
+    "k": "tree",
+    "title": "Parts of a Motherboard",
+    "a": [
+     "CPU socket",
+     "RAM slots",
+     "SATA ports",
+     "Expansion slots",
+     "CMOS battery",
+     "I/O ports"
+    ],
+    "b": [
+     "Holds the brain",
+     "Stores memory",
+     "Connects drives",
+     "Adds features",
+     "Keeps time",
+     "Connects peripherals"
+    ]
+   },
+   "p": 52
+  },
+  {
+   "h": "The PSU changes electricity to a safe level",
+   "t": "The electricity from your wall socket is AC, which is too strong and unstable for a computer. The Power Supply Unit, or PSU, takes this strong AC power and changes it into DC electricity. This DC power is lower and steady, which keeps the delicate chips from burning. It provides different voltages, like 3 or 12 volts, depending on what the part needs.",
+   "ex": "It is like a water filter that takes dirty river water and makes it clean and safe to drink.",
+   "slip": "Many think the PSU is just a plug. It is actually a converter that changes the type of electricity.",
+   "key": "PSU: converts strong AC electricity to safe DC electricity.",
+   "show": {
+    "k": "flow",
+    "title": "The Power Journey",
+    "a": [
+     "Wall Socket",
+     "PSU",
+     "Computer Parts"
+    ],
+    "b": [
+     "Strong AC electricity enters",
+     "Converts AC to safe DC",
+     "Steady power reaches the chips"
+    ]
+   },
+   "p": 54
+  },
+  {
+   "h": "Projectors need strong light to be seen in big rooms",
+   "t": "Look at a screen in a dark room and it is clear. Now imagine a large hall with many lights on. To make the image bright enough for everyone, the projector needs a very strong light. This strength of light is measured in lumens.",
+   "ex": "A projector in a small village classroom might use 1,000 lumens. A big seminar hall in Dhaka needs 4,000 lumens.",
+   "key": "More lumens mean a brighter image for larger rooms.",
+   "show": {
+    "k": "bars",
+    "title": "Light strength in lumens",
+    "a": [
+     "Small Room",
+     "Large Hall"
+    ],
+    "b": [
+     "500",
+     "4000"
+    ]
+   },
+   "p": 55
+  },
+  {
+   "h": "Projector lamps wear out over time",
+   "t": "A lamp in a projector glows hot to make light. Over time, the gas and metal inside the lamp slowly break down. After a few thousand hours of use, the light becomes dim. We must then put in a new lamp to keep the image clear.",
+   "ex": "If a school uses a projector for 4 hours every day, the lamp will last about 3 years before it needs replacing.",
+   "slip": "Some think the whole projector breaks. Only the lamp inside needs to be changed.",
+   "key": "LCD projector lamps usually last about 4,000 hours.",
+   "show": {
+    "k": "time",
+    "title": "Life of an LCD Projector Lamp",
+    "a": [
+     "0 hours",
+     "2,000 hours",
+     "4,000 hours"
+    ],
+    "b": [
+     "Lamp is bright and new",
+     "Lamp starts to dim",
+     "Lamp needs replacement"
+    ]
+   },
+   "p": 55
+  },
+  {
+   "h": "Headphones let you listen without bothering others",
+   "t": "Imagine a quiet library where everyone is studying. You want to listen to a lesson, but you do not want to wake your friend. You put small speakers over your ears. Now only you hear the sound, and the room stays silent.",
+   "ex": "A student in a Dhaka cafe uses headphones to watch a video. The people at the next table cannot hear the video sound.",
+   "key": "Headphones keep sound private and the room quiet.",
+   "show": {
+    "k": "compare",
+    "title": "Speakers | Headphones",
+    "a": [
+     "Who hears it",
+     "Noise in room",
+     "Privacy"
+    ],
+    "b": [
+     "Everyone nearby",
+     "Loud and noisy",
+     "None"
+    ],
+    "c": [
+     "Only the wearer",
+     "Quiet",
+     "High"
+    ]
+   },
+   "p": 56
+  },
+  {
+   "h": "Loud sounds can hurt your ears forever",
+   "t": "Inside your ear, a thin skin called the eardrum vibrates to hear. Very loud sounds hit this skin like a hard hammer. If this happens too often, the skin can tear or wear out. Once damaged, your hearing may never return to normal.",
+   "ex": "Listening to loud music for three hours every day can make a teenager lose their hearing by the time they are adults.",
+   "slip": "Many think ears just 'get used' to loud noise. Actually, the ear is being damaged even if it feels okay.",
+   "key": "High volume or long use of headphones damages hearing.",
+   "show": {
+    "k": "flow",
+    "title": "How loud sound damages hearing",
+    "a": [
+     "High volume",
+     "Strong vibrations",
+     "Eardrum stress",
+     "Hearing loss"
+    ],
+    "b": [
+     "Sound is too loud",
+     "Vibrations hit the ear hard",
+     "The eardrum gets damaged",
+     "You cannot hear well"
+    ]
+   },
+   "p": 56
+  },
+  {
+   "h": "Modern projectors show images that look real and deep",
+   "t": "Look at a screen where a person seems to jump out. This 3D image looks very deep and real. Modern projectors are tools that show these special images. They are mostly used for presentations, which means showing information to a group.",
+   "ex": "A teacher in Dhaka uses a modern projector to show a 3D model of a heart. The class watches it in awe.",
+   "slip": "Many think all projectors are the same. In fact, modern ones are much better than old slide projectors.",
+   "key": "Modern projectors show 3D images for presentations.",
+   "p": 56
+  },
+  {
+   "h": "Bright light is needed to see the image on a big wall",
+   "t": "Imagine a dark room with a tiny, dim light. You cannot see the image clearly on the wall. For a large hall, you need a very bright light. This brightness is measured in lumens. A lumen is a unit for light brightness. The brightness depends on the lamp's power.",
+   "ex": "A school assembly hall in Chittagong needs a projector with at least 1000 lumens. A dim projector will look blurry.",
+   "slip": "Many think lumens measure the length of the light beam. Actually, lumens measure how bright the light is.",
+   "key": "Lumens measure brightness; more lumens for bigger rooms.",
+   "show": {
+    "k": "bars",
+    "title": "Brightness in Lumens",
+    "a": [
+     "Small Room",
+     "Large Hall",
+     "Big Stadium"
+    ],
+    "b": [
+     "500",
+     "1000",
+     "4000"
+    ]
+   },
+   "p": 56
+  },
+  {
+   "h": "The projector lamp has a limited life",
+   "t": "Inside the projector, a bright lamp shines light through the images. This lamp is very powerful. Because it works so hard, it eventually wears out. In LCD projectors, the lamp usually needs replacement after 4,000 hours of use. This means you must buy a new one.",
+   "ex": "A computer lab in a village school might use a projector for five hours every day. The lamp will last about 800 days.",
+   "slip": "Many think the lamp lasts forever. In fact, you must replace it after about 4,000 hours.",
+   "key": "LCD projector lamps last about 4,000 hours.",
+   "show": {
+    "k": "time",
+    "title": "Lamp Life",
+    "a": [
+     "Start using",
+     "3,000 hours",
+     "4,000 hours",
+     "End of life"
+    ],
+    "b": [
+     "Lamp is new",
+     "Lamp is old",
+     "Lamp needs change",
+     "Lamp is dead"
+    ]
+   },
+   "p": 56
+  },
+  {
+   "h": "Small projectors are easy to carry around",
+   "t": "Imagine a tiny box that shows a movie on a wall. This small device is a projector. Some are LCD or LED, which are types of light technology. You can carry these small projectors in your bag. They work with computers, tablets, or even your mobile phones.",
+   "ex": "A student in Dhaka can use a pocket projector to show a presentation to friends. It is very small and light.",
+   "slip": "Some think only big machines can project images. Actually, tiny pocket projectors exist for mobile phones.",
+   "key": "Small projectors like LCD, LED, or pocket types are portable.",
+   "p": 56
+  },
+  {
+   "h": "You can see different brands of computer bosses.",
+   "t": "Look at a computer screen and see how it looks. Different companies make different bosses, or Operating Systems, to run the machines. Microsoft Windows, macOS, and UNIX are common names for these bosses.",
+   "ex": "A student in Dhaka uses a Windows PC for schoolwork. Their friend uses a MacBook with macOS to edit videos.",
+   "slip": "Some think all computers use Windows. Actually, every brand of computer needs its own boss, like Windows, macOS, or UNIX.",
+   "key": "Windows, macOS, and UNIX run personal computers.",
+   "p": 57
+  },
+  {
+   "h": "Some computer bosses are free to change and share",
+   "t": "Imagine a group of people building a shared garden. Everyone can see the seeds and improve the soil together. Some computer bosses, called open-source operating systems, work exactly like this. You can see their code and change it to make it better. Examples include Ubuntu, Debian, and Fedora. These are used for research and making new software.",
+   "ex": "A student in Dhaka uses Ubuntu on a laptop to learn coding. It is safe and stable for long tasks.",
+   "slip": "Some think open-source means it is free of cost only. Actually, it means the code is open for anyone to inspect and fix.",
+   "key": "Open-source means anyone can see and change the code.",
+   "show": {
+    "k": "tree",
+    "title": "Open-source OS types",
+    "a": [
+     "Ubuntu",
+     "Debian",
+     "Fedora"
+    ],
+    "b": [
+     "Commonly used in schools",
+     "Used for servers",
+     "Widely used in development"
+    ]
+   },
+   "p": 57
+  },
+  {
+   "h": "Android is the brain of many smart gadgets",
+   "t": "Hold your smartphone or a tablet in your hand. A special software brain is running inside to make it work. Android is the most popular mobile operating system. It is used in smartphones, tablets, and smart TVs. It even runs tiny devices like Internet of Things (IoT) gadgets. IoT devices are small smart objects connected to the internet.",
+   "ex": "Your uncle's new smart TV in Sylhet uses Android to run apps. It can connect to the internet easily.",
+   "slip": "Many think Android is just for phones. It actually runs on many different smart devices.",
+   "key": "Android is the most popular mobile OS for many devices.",
+   "show": {
+    "k": "tree",
+    "title": "Android uses",
+    "a": [
+     "Smartphones",
+     "Tablets",
+     "Smart TVs",
+     "IoT devices"
+    ],
+    "b": [
+     "Used for calling",
+     "Used for browsing",
+     "Used for watching",
+     "Used for sensing"
+    ]
+   },
+   "p": 58,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-59-543b70df.jpg",
+    "p": 58,
+    "w": 474,
+    "h": 504,
+    "cap": "Android operating system logo"
+   }
+  },
+  {
+   "h": "iOS is a very strong and reliable boss",
+   "t": "Look at the phone of a friend who uses an iPhone. That phone uses a special boss called iOS. It is known for being very secure and reliable. This means it rarely crashes and keeps your data safe. It also has very high performance, so it feels very fast.",
+   "ex": "An iPhone user in Chittagong can trust their apps won't suddenly stop. The system is smooth and fast.",
+   "key": "iOS is known for security and speed.",
+   "p": 58
+  },
+  {
+   "h": "ChromeOS lives in the cloud",
+   "t": "Imagine a computer that does not store much on its own. Instead, it keeps everything on the internet, which we call the cloud. ChromeOS is a popular operating system that works this way. It is a cloud-based system. It is perfect for when you want to work online.",
+   "ex": "A student in Rajshahi uses a Chromebook to do schoolwork online. Everything is saved to Google Drive automatically.",
+   "key": "ChromeOS is a cloud-based OS.",
+   "show": {
+    "k": "flow",
+    "title": "How ChromeOS works",
+    "a": [
+     "User logs in",
+     "Files are in the cloud",
+     "Internet connects everything",
+     "Work is saved"
+    ],
+    "b": [
+     "[",
+     "[",
+     "[",
+     "["
+    ]
+   },
+   "p": 58
+  },
+  {
+   "h": "We have learned many important computer terms",
+   "t": "Let's review the big names we have seen. We have learned about the Operating System, which is the boss. boss, Application Software, which is for specific tasks. We also saw Microsoft Windows, macOS, macOS, UNIX, Open-source OS, Android, iOS, and ChromeOS. These are all types of different computer bosses.",
+   "ex": "If you ask a friend, hardware is hardware and software is instructions. Knowing these names helps you to you know which boss is the            'Operating System.",
+   "key": "Knowing the names of the names is the first step to computer science.",
+   "show": {
+    "k": "parts",
+    "title": "Key Concepts",
+    "a": [
+     "Operating System",
+     "Application Software",
+     "Microsoft Windows",
+     "macOS",
+     "UNIX",
+     "Open-source",
+     "Android",
+     "iOS",
+     "ChromeOS"
+    ],
+    "b": [
+     "The boss software",
+     "Software for tasks",
+     "Common Windows boss",
+     "Apple's boss",
+     "A powerful UNIX boss",
+     "Free to change",
+     "Mobile boss",
+     "Apple's mobile boss",
+     "Cloud boss"
+    ]
+   },
+   "p": 58
+  },
+  {
+   "h": "Drawing and playing games are software tasks",
+   "t": "Imagine you want to draw a beautiful picture. You need a specific tool for that. Drawing software allows you to create images on a screen. If you want to play a game like chess, you need gaming software. This software provides interactive entertainment. This means you can interact with the computer to play.",
+   "ex": "A、​a student in Khulna uses a drawing app to help with their art project. They use it to play chess online.",
+   "key": "Application software is for specific tasks.",
+   "show": {
+    "k": "tree",
+    "title": "Application Software examples",
+    "a": [
+     "Drawing software",
+     "Gaming software"
+    ],
+    "b": [
+     "Create images",
+     "Play games"
+    ]
+   },
+   "p": 59,
+   "pic": {
+    "f": "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E/p/2-63-db955f0e.jpg",
+    "p": 59,
+    "w": 720,
+    "h": 460,
+    "cap": "Drawing software on screen"
+   }
+  },
+  {
+   "h": "Computers can be grouped by how they work",
+   "t": "Question one asks about the types of computers based on their working principles. This means we look at how they process information. We can group them by how they handle data. This can be based on how they handle numbers and signs.",
+   "ex": "A teacher asks a student in Comilla: 'What kind of computer is it based on its working principle?'",
+   "key": "Computers are grouped by how they work.",
+   "p": 60
+  },
+  {
+   "h": "The main parts of a computer are easy to find",
+   "t": "Question two asks about the main parts of a computer. A computer is made of several parts working together. These parts must work as a team. They are the main parts that make it function.",
+   "ex": "A student in Barisal asks: 'What are the main parts of a computer?'. The answer is the parts that allow us to use it.",
+   "key": "The main parts work together as a team.",
+   "show": {
+    "k": "parts",
+    "title": "Main parts of a computer",
+    "a": [
+     "Input",
+     "Output",
+     "Storage",
+     "Processing"
+    ],
+    "b": [
+     "[",
+     "[",
+     "[",
+     "["
+    ]
+   },
+   "p": 60
+  },
+  {
+   "h": "You can hear your own voice in a computer",
+   "t": "Sing a song into a small device. This device catches your voice and turns it into data. We call this device a microphone.",
+   "ex": "A student in Dhaka sings a song into a microphone to record it.",
+   "slip": "Some think a microphone only works for talking. It actually records any sound or music.",
+   "key": "A microphone turns sound into computer data.",
+   "show": {
+    "k": "flow",
+    "title": "How a voice enters a computer",
+    "a": [
+     "Sing a song",
+     "Microphone catches sound",
+     "Sound becomes data",
+     "Computer plays it back"
+    ],
+    "b": [
+     "Your voice travels through air",
+     "The device turns sound to signals",
+     "The computer stores the signal",
+     "The sound is heard again"
+    ]
+   },
+   "p": 60
+  },
+  {
+   "h": "The computer's memory can be forgotten",
+   "t": "Imagine you are trying to hold many things in your hands at once. If you drop them, they are gone forever. Temporary memory is like your hands. It holds data while the computer is working. This memory is called RAM. When you turn the power off, RAM loses everything.",
+   "ex": "If you are typing a letter in MS Word and the power goes out, your unsaved work in RAM is lost.",
+   "slip": "Many think all computer memory is the same. Only RAM is temporary and loses data without power.",
+   "key": "RAM is temporary memory that loses data is lost when power is off.",
+   "p": 60
+  },
+  {
+   "h": "The computer needs a place to hold data for a short time",
+   "t": "Imagine you are doing a math problem on a blackboard. You write a number, use it, and then wipe it clean. The computer does this too. It uses a special memory to hold data while it works. This temporary storage is called RAM.",
+   "ex": "If you are typing a letter in a Word file but have not saved it, that text is sitting in the RAM.",
+   "slip": "Students often think RAM is where files are saved forever. RAM only holds things the computer is currently using.",
+   "key": "RAM is temporary memory that vanishes when power is gone.",
+   "show": {
+    "k": "flow",
+    "title": "How RAM works",
+    "a": [
+     "Data enters",
+     "RAM holds it",
+     "Processor uses it",
+     "Power off"
+    ],
+    "b": [
+     "Information comes in",
+     "Data stays for a short time",
+     "The brain uses the data",
+     "RAM is wiped clean"
+    ]
+   },
+   "p": 60
+  },
+  {
+   "h": "The power from the wall socket changes form to protect the computer",
+   "t": "Plug a charger into a wall socket to see the electricity flow. The electricity from the wall is AC, which means Alternating Current. Computers need DC, or Direct Current, to work safely. The Power Supply Unit, or PSU, changes AC to DC.",
+   "ex": "A desktop computer in a Dhaka home uses a PSU to run. It converts the electricity from the the wall to safe DC.",
+   "slip": "Students often think the PSU is just a power cord. In fact, the PSU is a box inside the computer that changes the electricity type.",
+   "key": "PSU changes AC to DC.",
+   "show": {
+    "k": "flow",
+    "title": "How the PSU works",
+    "a": [
+     "AC from wall",
+     "PSU receives it",
+     "PSU changes it",
+     "Computer parts use it"
+    ],
+    "b": [
+     "High voltage AC",
+     "The power unit works",
+     "It becomes DC",
+     "Safe DC power"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "A plotter prints very large and detailed drawings",
+   "t": "Imagine a large banner for a festival in your village. A normal printer cannot print such a huge design. A Plotter is a machine that uses pens to draw large maps or building plans. It is great for very big advertisements.",
+   "ex": "An architect in Chittagong designing a skyscraper uses a plotter to print the plans.",
+   "slip": "Many think all printers are the same. A plotter is special because it can draw very large, precise lines.",
+   "key": "Plotter prints large designs.",
+   "p": 61
+  },
+  {
+   "h": "A touchscreen lets you talk to the computer with your fingers",
+   "t": "Look at your mobile phone screen to see how it works. You touch the glass to tell the computer what to do. This device is both an input and an output device. You give input by touching, and you see output on the screen.",
+   "ex": "A student in a school in Sylhet using a tablet to play a game. The screen is both input and output.",
+   "slip": "Students often think a touchscreen is only for seeing. It is actually a dual-purpose device.",
+   "key": "Touchscreen is input and output.",
+   "show": {
+    "k": "parts",
+    "title": "A Touchscreen",
+    "a": [
+     "Glass surface",
+     "Sensor layer",
+     "Display layer"
+    ],
+    "b": [
+     "You touch it",
+     "It feels your finger",
+     "It shows the image"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "Android is the brain of most mobile phones",
+   "t": "Pick up a mobile phone and look at its settings. Most phones in the world use a system called Android. This is an Operating System, or OS, which manages the phone. Android is the most widely used mobile OS.",
+   "ex": "A shopkeeper in aza in a local bazaar using an Android phone to make a mobile banking transfer.",
+   "slip": "Many think a phone's software is all the same. Android is just one type of mobile OS.",
+   "key": "Android is the most used mobile OS OS.",
+   "show": {
+    "k": "tree",
+    "title": "Mobile Operating Systems",
+    "a": [
+     "Most used",
+     "Others"
+    ],
+    "b": [
+     "Android",
+     "iOS"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "The processor is the brain of the computer (more)",
+   "t": "Think about your brain when you solve a math problem. Your brain takes information and thinks about it. A computer does the same thing. The processor is the part that processes all data. It is the brain of the computer.",
+   "ex": "When you click a mouse, the processor decides what to happen next.",
+   "key": "The processor is the brain that processes data.",
+   "show": {
+    "k": "parts",
+    "title": "The Processor's Job",
+    "a": [
+     "Input",
+     "Processing",
+     "Output"
+    ],
+    "b": [
+     "Data enters from memory",
+     "The processor thinks",
+     "Results are shown"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "Electricity changes form to help the computer",
+   "t": "The wall socket gives a strong, shaking flow of electricity. This is called AC electricity. Computers need a smooth, steady flow. This is called DC electricity. The Power Supply Unit, or PSU, changes AC to DC. It protects the computer from damage.",
+   "ex": "A computer in a school lab in Chittagong uses a PSU to turn AC into DC.",
+   "slip": "Some think the computer uses electricity directly from the wall. It needs the PSU to change it first.",
+   "key": "The PSU changes AC electricity to DC.",
+   "show": {
+    "k": "flow",
+    "title": "How electricity changes",
+    "a": [
+     "Wall socket (AC)",
+     "Power Supply Unit",
+     "Computer parts (DC)"
+    ],
+    "b": [
+     "Strong, shaking electricity",
+     "The PSU converts it",
+     "Steady, gentle electricity"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "A plotter prints very large pictures",
+   "t": "Imagine you want to print a giant poster for a street sign. A regular printer is too small. A plotter is a special machine. It uses pens to draw very large and detailed designs. It is used for building plans or big ads.",
+   "key": "A plotter prints large, detailed drawings.",
+   "p": 61
+  },
+  {
+   "h": "The processor is the part that actually does the work",
+   "t": "Think of a chef in a kitchen. The ingredients are on the table, but the chef is the one who chops and cooks. The computer has a processor that takes data from memory and changes it. This part is the boss that manages everything.",
+   "ex": "When you click a button to add 2 + 2, the processor is the part that calculates the answer 4.",
+   "slip": "Many think the screen or the keyboard is the main part. The processor is the real brain that makes the computer work.",
+   "key": "The processor is the brain that processes data from memory.",
+   "show": {
+    "k": "compare",
+    "title": "RAM | Processor",
+    "a": [
+     "Role",
+     "What it does",
+     "Analogy"
+    ],
+    "b": [
+     "The table where ingredients sit",
+     "Holds data temporarily",
+     "The kitchen table"
+    ],
+    "c": [
+     "The chef who cooks",
+     "Processes the data",
+     "The chef's hands and brain"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "The power supply changes the type of electricity",
+   "t": "The electricity from your wall socket is like a wave that changes direction. Your computer needs a steady flow of power to work safely. A box inside the computer changes this wave into a steady stream. This box is the Power Supply Unit or PSU.",
+   "ex": "A phone charger is like a small PSU. It changes the high voltage from the wall to a low voltage for the battery.",
+   "slip": "Students often think the computer uses electricity exactly as it comes from the wall. Actually, the PSU must change it first or the parts would burn.",
+   "key": "The PSU converts AC electricity to DC electricity.",
+   "show": {
+    "k": "flow",
+    "title": "How the PSU works",
+    "a": [
+     "Wall Socket",
+     "PSU",
+     "Computer Parts"
+    ],
+    "b": [
+     "AC electricity flows in",
+     "Changes AC to DC",
+     "DC electricity powers the system"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "Some screens let you both give and get information",
+   "t": "Touch a photo on a phone to zoom in. You are giving a command with your finger. Then the screen shows you the larger photo. Because it takes your touch and shows a picture, it does two jobs at once. This is a touchscreen.",
+   "ex": "An ATM machine in a bank has a touchscreen. You press a button to withdraw money, and the screen tells you the balance.",
+   "slip": "Many think a screen is only for seeing. A touchscreen is actually a sensor and a display combined.",
+   "key": "A touchscreen is both an input and an output device.",
+   "show": {
+    "k": "compare",
+    "title": "Keyboard | Touchscreen",
+    "a": [
+     "Job 1",
+     "Job 2"
+    ],
+    "b": [
+     "Input only",
+     "None"
+    ],
+    "c": [
+     "Input (Touch)",
+     "Output (Display)"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "Android is the most popular system for mobile phones",
+   "t": "Every phone needs a set of rules to manage its apps and screen. This main system is called an Operating System or OS. Most phones in Bangladesh use one specific system made by Google. This system is called Android.",
+   "ex": "If you buy a Samsung or Xiaomi phone, it will run on Android. You can download apps from the Play Store because of this system.",
+   "slip": "Students often confuse the phone brand with the OS. Samsung is the brand, but Android is the system inside it.",
+   "key": "Android is the world's most widely used mobile OS.",
+   "show": {
+    "k": "tree",
+    "title": "Mobile Operating Systems",
+    "a": [
+     "Android",
+     "iOS"
+    ],
+    "b": [
+     "Used by most phones worldwide",
+     "Used only by Apple iPhones"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "Some software is made for one specific person or business",
+   "t": "A shopkeeper might need a program that only tracks his specific types of rice and oil. A general program from a store might not have these exact options. A programmer can build a tool that fits these exact needs. This is called Customised Software.",
+   "ex": "A school in Dhaka might pay a developer to make a special app for their own student IDs and grades. This app is customised for that school.",
+   "slip": "Students think all software is the same once it is installed. Customised software is different because it was designed for one specific purpose.",
+   "key": "Customised software is developed for specific user requirements.",
+   "show": {
+    "k": "compare",
+    "title": "General Software | Customised Software",
+    "a": [
+     "Who is it for?",
+     "How is it made?"
+    ],
+    "b": [
+     "Everyone",
+     "Built for any user"
+    ],
+    "c": [
+     "One specific user",
+     "Built for exact requirements"
+    ]
+   },
+   "p": 61
+  },
+  {
+   "h": "Software can be made just for one person or shop",
+   "t": "Imagine a shopkeeper needs a special way to count his stock. A normal program like Word cannot do this. Customised Software is made for a specific user's needs. It is follows specific requirements.",
+   "slip": "Many think all software is the same. Customised software is built specifically for one person or a business.",
+   "key": "Customised software meets specific needs.",
+   "p": 62
+  },
+  {
+   "h": "Supercomputers do the hardest scientific work",
+   "t": "Mr. Hasan talks about computers that are extremely powerful. These are called Supercomputers. They do complex work like weather forecasting. They also help with space research.",
+   "ex": "A scientist in a weather station in Dhaka predicting a cyclone to warn people. They use a supercomputer.",
+   "slip": "Many think all computers are the same. Supercomputers are much faster and more powerful than home computers.",
+   "key": "Supercomputer for complex work.",
+   "show": {
+    "k": "tree",
+    "title": "Supercomputer Tasks",
+    "a": [
+     "Weather",
+     "Space"
+    ],
+    "b": [
+     "[\"Predicting storms\",\"Predicting rain patterns\"],[\"Calculating orbits\",\"Studying stars\"]",
+     ""
+    ]
+   },
+   "p": 62
+  },
+  {
+   "h": "Rumi uses a home computer for simple tasks",
+   "t": "Rumi uses a home computer for a student. She uses word processing software to write her school reports. She can also print her work using a separate device. She uses the computer for everyday tasks.",
+   "ex": "A student in Rajshahi using a home computer to write a letter. The computer is the outputting the text through a printer.",
+   "slip": "Many think a computer must be huge to be useful. Rumi's home computer is perfect for her school work.",
+   "key": "Home computer for everyday tasks.",
+   "p": 62
+  }
+ ],
+ "words": [
+  {
+   "w": "Hardware",
+   "m": "Physical parts you can touch."
+  },
+  {
+   "w": "Software",
+   "m": "Instructions that tell hardware what to do."
+  },
+  {
+   "w": "Input",
+   "m": "Entering data into the computer."
+  },
+  {
+   "w": "Output",
+   "m": "Showing the results of the computer's work."
+  },
+  {
+   "w": "Data",
+   "m": "Raw facts like numbers or colors."
+  },
+  {
+   "w": "Information",
+   "m": "Processed data that makes sense."
+  },
+  {
+   "w": "RAM",
+   "m": "Temporary memory used for quick access."
+  },
+  {
+   "w": "HDD",
+   "m": "A device for permanent storage."
+  },
+  {
+   "w": "Processor",
+   "m": "The chip that processes data and acts as the brain of the computer."
+  },
+  {
+   "w": "Motherboard",
+   "m": "The main circuit board that connects all computer parts."
+  },
+  {
+   "w": "Operating System",
+   "m": "The software that manages hardware and allows applications to run."
+  },
+  {
+   "w": "Application Software",
+   "m": "The software used for specific tasks like drawing or writing."
+  },
+  {
+   "w": "{",
+   "m": "The software made for a specific customer's needs."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the difference between data and information?",
+   "a": "Data is raw facts; information is processed data."
+  },
+  {
+   "q": "What is an example of an analogue computer?",
+   "a": "A speedometer or a barometer."
+  },
+  {
+   "q": "What happens to data in RAM when the computer is turned off?",
+   "a": "The data is lost."
+  },
+  {
+   "q": "Is a mouse an input or output device?",
+   "a": "An input device."
+  },
+  {
+   "q": "What is the most important part of a computer that processes data?",
+   "a": "The processor."
+  },
+  {
+   "q": "What does the PSU do?",
+   "a": "The PSU converts AC electricity to DC electricity."
+  },
+  {
+   "q": "Hw is a device that works as both input and output?",
+   "a": "The touchscreen."
+  },
+  {
+   "q": "What is the most widely used mobile OS in the world?",
+   "a": "Android."
+  },
+  {
+   "q": "{",
+   "a": "Customised software."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A farmer uses a tractor to plow a field instead of using a bullock cart. Why is the tractor a better tool in this case?",
+   "o": [
+    "It is a special kind of computer",
+    "It makes the work faster",
+    "It is a physical part of a machine",
+    "It can store data permanently"
+   ],
+   "a": 1,
+   "why": "The text states that machines like tractors make work easier and faster.",
+   "p": 41,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "If a computer only performed mathematical calculations, how would it differ from a modern computer?",
+   "o": [
+    "It would not be able to store data",
+    "It would not be able to show output",
+    "It could not make logical decisions",
+    "It would not have any hardware"
+   ],
+   "a": 2,
+   "why": "Modern computers do more than just math; they help make logical decisions and solve problems.",
+   "p": 42,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "A car's speedometer moves smoothly as the speed changes. What type of computer is it?",
+   "o": [
+    "Digital computer",
+    "Hybrid computer",
+    "Analogue computer",
+    "Supercomputer"
+   ],
+   "a": 2,
+   "why": "Analogue computers work with continuously changing data, like a speedometer.",
+   "p": 42,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "A bank needs a computer that can handle huge amounts of data for millions of customers. Which one should they use?",
+   "o": [
+    "Microcomputer",
+    "Minicomputer",
+    "Mainframe computer",
+    "Supercomputer"
+   ],
+   "a": 2,
+   "why": "Large banks use mainframe computers to handle huge amounts of data.",
+   "p": 43,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "You type '5 + 5' on a keyboard and the screen shows '10'. Which part of the process is the screen showing the result?",
+   "o": [
+    "Input unit",
+    "Memory unit",
+    "Processor unit",
+    "Output unit"
+   ],
+   "a": 3,
+   "why": "The output unit shows the result of the process.",
+   "p": 44,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "Sami is playing a game on his laptop. He can touch the screen and the keyboard, but he cannot touch the game itself. Why?",
+   "o": [
+    "The game is software, which is a set of instructions",
+    "The game is hardware, but it is hidden inside",
+    "The screen is software and the game is hardware",
+    "The software is stored in the RAM"
+   ],
+   "a": 0,
+   "why": "Hardware is the physical part you can touch; software is the set of instructions inside.",
+   "p": 45,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "If you see the word 'Red' and the number '10' on a piece of paper, why is this considered data and not information?",
+   "o": [
+    "Because it is not stored in a computer",
+    "Because it is raw facts and does not make sense",
+    "Because it is not a physical part of the computer",
+    "Because it is not a processed result"
+   ],
+   "a": 1,
+   "why": "Data are raw facts; information is data that has been processed and makes sense.",
+   "p": 46,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "A student wants to send their voice into the computer to record a lesson. Which device should they use?",
+   "o": [
+    "Scanner",
+    "Monitor",
+    "Microphone",
+    "Digitizer"
+   ],
+   "a": 2,
+   "why": "A microphone is an input device used to send voice into the computer.",
+   "p": 47,
+   "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "An artist wants to draw a detailed building design. Why would a digitizer be better than a mouse?",
+   "o": [
+    "It is a faster input device",
+    "It is more accurate for detailed work",
+    "It is a portable storage device",
+    "It is used for gaming"
+   ],
+   "a": 1,
+   "why": "A digitizer is more accurate than a mouse for detailed work.",
+   "p": 48,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "You are typing a letter and suddenly the power goes out. You did not save the file. What happens to the words you were typing?",
+   "o": [
+    "They are saved in the HDD",
+    "They are stored in the RAM",
+    "They are lost because RAM is temporary",
+    "They are moved to a Pen Drive"
+   ],
+   "a": 2,
+   "why": "Data in RAM is lost when the computer turns off.",
+   "p": 51,
+   "lv": 3,
+   "s": 25
+  },
+  {
+   "q": "Which of the following is a permanent storage device?",
+   "o": [
+    "RAM",
+    "Processor",
+    "SSD",
+    "Control Unit"
+   ],
+   "a": 2,
+   "why": "SSDs, HDDs, and Pen Drives store data permanently, while RAM is temporary.",
+   "p": 51,
+   "lv": 1,
+   "s": 26
+  },
+  {
+   "q": "A medical machine combines continuous data and separate data. What is this called?",
+   "o": [
+    "Analogue computer",
+    "Digital computer",
+    "Hybrid computer",
+    "Microcomputer"
+   ],
+   "a": 2,
+   "why": "A machine that combines both analogue and digital is a hybrid computer.",
+   "p": 42,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "What is the mistake in the sentence: 'The monitor is an input device because it shows results'?",
+   "o": [
+    "The monitor is actually an output device",
+    "The monitor is not a computer",
+    "The monitor is not a physical part",
+    "The monitor is an analogue device"
+   ],
+   "a": 0,
+   "why": "A monitor is an output device because it shows results, not an input device.",
+   "p": 47,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "If a person in the past 'computed' the number of sacks of rice, what were they doing?",
+   "o": [
+    "They were using a laptop",
+    "They were calculating",
+    "They were playing music",
+    "They were using a digitizer"
+   ],
+   "a": 1,
+   "why": "Long ago, the word 'compute' meant 'calculate'.",
+   "p": 42,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "If a computer's processor is working very hard, what will most likely happen to it?",
+   "o": [
+    "It will get faster.",
+    "It will get very hot.",
+    "It will turn off automatically.",
+    "It will use less electricity."
+   ],
+   "a": 1,
+   "why": "The processor uses electricity and does billions of calculations, which makes it get very hot. Using less electricity is the opposite of what happens when it works hard.",
+   "p": 52,
+   "lv": 3,
+   "s": 29
+  },
+  {
+   "q": "A student forgot to put a cooling fan on top of the processor. What is the risk?",
+   "o": [
+    "The processor will work too slow.",
+    "The processor will stop communicating.",
+    "The processor might melt or get damaged.",
+    "The processor will become a supercomputer."
+   ],
+   "a": 2,
+   "why": "The processor gets very hot from electricity, so a fan is needed to prevent it from overheating or melting. A fan doesn't control speed, it controls temperature.",
+   "p": 52,
+   "lv": 2,
+   "s": 45
+  },
+  {
+   "q": "Which part of the motherboard is responsible for holding the 'brain' of the computer?",
+   "o": [
+    "RAM Slots",
+    "SATA Ports",
+    "CPU Socket",
+    "Power Connector"
+   ],
+   "a": 2,
+   "why": "The CPU socket is where the processor (the brain) goes. RAM slots are for memory, and SATA ports are for hard disks.",
+   "p": 52,
+   "lv": 1,
+   "s": 31
+  },
+  {
+   "q": "What happens to the electricity from your wall socket before it reaches the computer's parts?",
+   "o": [
+    "It stays as AC electricity.",
+    "It is changed to DC electricity by the PSU.",
+    "It is changed to a higher voltage by the motherboard.",
+    "It is changed to sound waves by the speakers."
+   ],
+   "a": 1,
+   "why": "The PSU converts strong AC electricity from the wall into safer, lower DC electricity. The motherboard does not change electricity types.",
+   "p": 54,
+   "lv": 2,
+   "s": 32
+  },
+  {
+   "q": "If a teacher wants to show a large map to a whole class in a big hall, which device is best?",
+   "o": [
+    "A printer",
+    "A plotter",
+    "A monitor",
+    "A projector"
+   ],
+   "a": 3,
+   "why": "A projector enlarges images onto a wall or screen for a group to see. A plotter is for printing large items on paper, not showing them on a wall.",
+   "p": 55,
+   "lv": 3,
+   "s": 34
+  },
+  {
+   "q": "A student touches a smartphone screen to open an app. What is the touchscreen doing?",
+   "o": [
+    "It is only acting as an input device.",
+    "It is only acting as an output device.",
+    "It is acting as both an input and an output device.",
+    "It is acting as a processor."
+   ],
+   "a": 2,
+   "why": "A touchscreen allows you to enter data (input) and shows you the result (output) at the same time. It is not a processor.",
+   "p": 55,
+   "lv": 2,
+   "s": 37
+  },
+  {
+   "q": "What is the difference between RAM and ROM?",
+   "o": [
+    "RAM is for specific tasks, ROM is for the boss.",
+    "RAM is temporary and loses data without power, ROM is permanent.",
+    "RAM is the brain, ROM is the instructions.",
+    "RAM is for large printing, ROM is for sound."
+   ],
+   "a": 1,
+   "why": "RAM is temporary memory that is wiped when power is off. ROM is permanent memory that keeps data even without power. The processor is the brain.",
+   "p": 60,
+   "lv": 2,
+   "s": 44
+  },
+  {
+   "q": "If a company needs a special program to track their specific inventory of rice and oil, what should they buy?",
+   "o": [
+    "Package software",
+    "Customised software",
+    "Operating System",
+    "Application software"
+   ],
+   "a": 1,
+   "why": "Customised software is made for one specific customer's special needs. Package software is made for many people to use.",
+   "p": 59,
+   "lv": 2,
+   "s": 41
+  },
+  {
+   "q": "A scientist in a lab is studying stars and predicting weather. What kind of computer is being used?",
+   "o": [
+    "A home computer",
+    "A tablet",
+    "A supercomputer",
+    "A mobile phone"
+   ],
+   "a": 2,
+   "why": "Supercomputers are used for complex scientific work like space research and weather forecasting. Home computers are for simpler tasks.",
+   "p": 62,
+   "lv": 1,
+   "s": 43
+  },
+  {
+   "q": "In the computer usage hierarchy, who is the one who tells the application what to do?",
+   "o": [
+    "The Hardware",
+    "The Operating System",
+    "The Application",
+    "The User"
+   ],
+   "a": 3,
+   "why": "The hierarchy is User -> Application -> OS -> Hardware. The user is at the top and gives commands to the application.",
+   "p": 57,
+   "lv": 2,
+   "s": 42
+  },
+  {
+   "q": "If a phone's operating system is Android, what is the most likely brand of the phone?",
+   "o": [
+    "An iPhone",
+    "A Samsung phone",
+    "A MacBook",
+    "A Linux computer"
+   ],
+   "a": 1,
+   "why": "Android is a very popular mobile OS used in many brands like Samsung. iOS is used only for Apple iPhones.",
+   "p": 61,
+   "lv": 3,
+   "s": 40
+  }
+ ],
+ "fill": [
+  {
+   "t": "A machine that calculates is called a ___.",
+   "o": [
+    "computer",
+    "calculator",
+    "phone"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "The physical parts of a computer are called ___.",
+   "o": [
+    "hardware",
+    "software",
+    "data"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "___ is used for short-term storage.",
+   "o": [
+    "RAM",
+    "HDD",
+    "SSD"
+   ],
+   "a": 0,
+   "s": 25
+  }
+ ],
+ "match": [
+  [
+   "Supercomputer",
+   "Weather research"
+  ],
+  [
+   "Mainframe",
+   "Bank data"
+  ],
+  [
+   "Microcomputer",
+   "Personal use"
+  ],
+  [
+   "Digitizer",
+   "Art"
+  ],
+  [
+   "Joystick",
+   "Gaming"
+  ],
+  [
+   "RAM",
+   "Temporary storage"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Input Devices",
+   "Storage Devices"
+  ],
+  "items": [
+   [
+    "Keyboard",
+    0
+   ],
+   [
+    "Mouse",
+    0
+   ],
+   [
+    "Microphone",
+    0
+   ],
+   [
+    "Scanner",
+    0
+   ],
+   [
+    "Pen Drive",
+    1
+   ],
+   [
+    "SSD",
+    1
+   ],
+   [
+    "HDD",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "The Computer Working Process",
+  "items": [
+   "Input",
+   "Memory",
+   "Processor",
+   "Control",
+   "Output"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is a student of Class 6. He uses a laptop to type his English essay and save it for tomorrow. He also uses a mouse to move the cursor on the screen.",
+   "parts": [
+    {
+     "q": "What is the laptop called in terms of size and power?",
+     "m": 1,
+     "a": "The laptop is a microcomputer because it is for personal use."
+    }
+   ]
+  },
+  {
+   "stem": "Sami is using a computer to enter some numbers and names. He sees the numbers '50' and '100' on the screen, then the computer processes them and shows 'Total = 150'.",
+   "parts": [
+    {
+     "q": "What are the numbers '50' and '100' called before they are processed?",
+     "m": 1,
+     "a": "The numbers '50' and '100' are called data because they are raw facts."
+    }
+   ]
+  },
+  {
+   "stem": "Karim is a student in Dhaka. He wants to use his computer to write a school report and then show it to his whole class using a projector.",
+   "parts": [
+    {
+     "q": "Which part of the computer is the 'brain' that will process his writing?",
+     "m": 1,
+     "a": "The processor is the brain of the computer."
+    },
+    {
+     "q": "If Karim's computer loses power while he is typing, what will happen to his unsaved work?",
+     "m": 2,
+     "a": "The unsaved work will be lost because it was stored in the temporary memory called RAM."
+    },
+    {
+     "q": "Explain the difference between a monitor and a projector.",
+     "m": 3,
+     "a": "A monitor is an output device that shows images on a screen for one person to see. A projector is an electro-optical device that uses lenses to make images much larger and project them onto a wall or screen so a whole group can see them."
+    },
+    {
+     "q": "Describe the steps the computer takes to work when Karim opens his word processor.",
+     "m": 4,
+     "a": "First, the user (Karim) interacts with the application (Word Processor). The application then tells the Operating System (OS) to make a system call. The OS manages the hardware and tells the hardware to perform the action, such as displaying text on the screen."
+    }
+   ]
+  },
+  {
+   "stem": "A local shopkeeper in a village needs a special computer program to manage his stock of rice, lentils, and oil.",
+   "parts": [
+    {
+     "q": "What type of software should the shopkeeper use for this specific task?",
+     "m": 1,
+     "a": "He should use customised software."
+    },
+    {
+     "q": "What is the difference between package software and customised software?",
+     "m": 2,
+     "a": "Package software is made for many people to use and is sold for profit. Customised software is made for one specific customer to meet their exact needs."
+    },
+    {
+     "q": "Why does the shopkeeper's computer need a Power Supply Unit (PSU)?",
+     "m": 3,
+     "a": "The electricity from the wall socket is AC, which is too strong for the computer. The PSU converts this AC electricity into safer, lower DC electricity that the computer parts can use."
+    },
+    {
+     "q": "What is the main job of the Operating System in the shopkeeper's computer?",
+     "m": 4,
+     "a": "The Operating System is the 'boss' software. It is the first to start when the computer is turned on. It checks the hardware, connects the parts, and manages storage so that application software can run."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Do you use any input devices at home, like a smartphone or a mouse?",
+  "If you had to store 10,000 books, would you use a Pen Drive or a hard disk?",
+  "Look at your phone. Which operating system does it use? How do you know?",
+  "If you have a computer at school, what parts of the output devices do you use most often?"
+ ],
+ "scenes": [
+  {
+   "m": "computer",
+   "at": 9,
+   "say": "Look at how the input, memory, processor, and output work together."
+  },
+  {
+   "m": "computer",
+   "at": 29,
+   "say": "Look at the system unit to see where the processor and motherboard are hidden."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 9,
+   "title": "What do you do?",
+   "text": "You are playing a game on your laptop. Suddenly, the screen freezes and nothing happens. What is the problem?",
+   "options": [
+    {
+     "t": "The software is stuck.",
+     "ok": false,
+     "say": "That is a common problem! Software is the set of instructions. If the instructions get stuck, the game stops working."
+    },
+    {
+     "t": "The hardware is broken.",
+     "ok": true,
+     "say": "Correct! If the physical parts like the mouse or screen cannot work, it is a hardware problem."
+    },
+    {
+     "t": "You are using a digital computer.",
+     "ok": false,
+     "say": "say it is a digital computer doesn't explain the why. It's about whether the machine is a physical part or instruction set."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 26,
+   "title": "Tap everything that is hardware.",
+   "text": "Look at the list below and tap every item that you can actually touch and feel.",
+   "options": [
+    {
+     "t": "Keyboard",
+     "ok": true,
+     "say": "Yes! You can feel the plastic keys."
+    },
+    {
+     "t": "Software",
+     "ok": false,
+     "say": "No, software is just instructions inside the memory."
+    },
+    {
+     "t": "Mouse",
+     "ok": true,
+     "say": "Yes! You can hold it in your hand."
+    },
+    {
+     "t": "process data",
+     "ok": false,
+     "say": "t is an action, an action is not hardware."
+    },
+    {
+     "t": "Monitor",
+     "ok": true,
+     "say": "Yes! You can see and touch the screen."
+    },
+    {
+     "t": "Windows 10",
+     "ok": false,
+     "say": "No, that is system software."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 29,
+   "title": "The Slow Computer",
+   "text": "Your computer is turning on, but it feels very hot and starts to shut down by itself. What part is likely failing?",
+   "options": [
+    {
+     "t": "The Monitor",
+     "ok": false,
+     "say": "The monitor only shows the picture; it doesn't make the computer hot."
+    },
+    {
+     "t": "The Cooling Fan",
+     "ok": true,
+     "say": "Correct! If the fan stops, the processor overheats and the computer shuts down to save itself."
+    },
+    {
+     "t": "The Keyboard",
+     "ok": false,
+     "say": "The keyboard only sends letters; it doesn't control the heat."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 33,
+   "title": "tap everything that is an output device",
+   "text": "Which of these send information FROM the computer TO you?",
+   "options": [
+    {
+     "t": "Monitor",
+     "ok": true,
+     "say": "Yes, it shows you the image."
+    },
+    {
+     "t": "Printer",
+     "ok": true,
+     "say": "Yes, it gives you a paper copy."
+    },
+    {
+     "t": "Keyboard",
+     "ok": false,
+     "say": "No, that is an input device."
+    },
+    {
+     "t": "Speaker",
+     "ok": true,
+     "say": "Yes, it lets you hear sound."
+    },
+    {
+     "t": "Mouse",
+     "ok": false,
+     "say": "No, that is an input device."
+    },
+    {
+     "t": "Projector",
+     "ok": true,
+     "say": "Yes, it projects images on a wall."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 41,
+   "x": 0.5,
+   "y": 0.425,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 43,
+   "x": 0.5,
+   "y": 0.24,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 44,
+   "x": 0.5,
+   "y": 0.82,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 48,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 51,
+   "x": 0.7,
+   "y": 0.31,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 51,
+   "x": 0.3,
+   "y": 0.55,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 52,
+   "x": 0.5,
+   "y": 0.66,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 54,
+   "x": 0.7,
+   "y": 0.26,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 55,
+   "x": 0.5,
+   "y": 0.615,
+   "k": "3d",
+   "i": 1
+  },
+  {
+   "p": 57,
+   "x": 0.72,
+   "y": 0.548,
+   "k": "q",
+   "i": 23
+  },
+  {
+   "p": 59,
+   "x": 0.3,
+   "y": 0.825,
+   "k": "q",
+   "i": 21
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "We can use machines to make our work easier and faster.",
+   "pages": [
+    41,
+    51
+   ]
+  },
+  {
+   "at": 29,
+   "h": "The processor is the brain of the computer",
+   "pages": [
+    52,
+    62
+   ]
+  }
+ ]
+}
