@@ -6,9 +6,9 @@
  "from": 7,
  "to": 13,
  "by": "gemini-3.1-flash-lite",
- "checkedBy": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemini-decision-2",
  "made": "2027-01-02",
- "at": "2027-01-02T09:37:02.255Z",
+ "at": "2027-01-02T16:29:08.357Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -17,34 +17,191 @@
  "goal": "You can manage your time, energy, and money to achieve your family goals.",
  "summary": [
   {
-   "h": "Resources are tools used to reach your goals.",
-   "t": "Anything you use to satisfy a need is a resource. You use money to buy food, but you also use your own energy and skill to cook it. You must plan how to use these limited things to reach your goals. We call this process managing your household resources.",
-   "ex": "Your ability to study is a human resource. Your textbook is a material resource.",
-   "slip": "People think only money is a resource, but your time and energy are equally important.",
-   "key": "Resources are limited, so use them wisely.",
+   "h": "Everything you use to meet a family need is a resource.",
+   "t": "Look at your notebook, the rice pot, and your own two strong hands. Anything you use to meet a daily need is called a resource. Qualities inside you, like skill and energy, are called human resources. Visible things around you, like money and land, are called material resources. Because every resource is limited, you must plan carefully to reach your goals.",
+   "ex": "In Bogura, Rina uses 50 taka for sewing thread, which is a material resource. Her stitching skill is a human resource that turns the cloth into a bag.",
+   "slip": "Many students think only money is a resource. In fact, your time, knowledge, and energy are also resources you use every day.",
+   "key": "Human and material resources are both limited, so plan how to use them.",
    "show": {
     "k": "tree",
-    "title": "Types of Household Resources",
+    "title": "Two Kinds of Household Resources",
     "a": [
-     "Human Resources",
-     "Material Resources"
+     "Human resources",
+     "Material resources"
     ],
     "b": [
-     "Skill, Knowledge, Energy",
-     "Money, Land, Furniture"
+     "Skill, knowledge, energy",
+     "Money, land, furniture"
     ]
    },
    "p": 7
   },
   {
-   "h": "Time planning helps you finish your tasks.",
-   "t": "Everyone has only 24 hours in a day. If you write down what to do in a time-table, you waste less time. This list helps you see which tasks are most important to finish first. Planning ensures you have time for both work and rest.",
-   "ex": "Make a list of your school homework and chores to finish them before playing.",
-   "slip": "Some think a schedule is rigid, but it should be flexible to allow for changes.",
-   "key": "A stitch in time saves nine.",
+   "h": "Resources are tools that help you meet your daily needs.",
+   "t": "Look around your home at the chairs, money, or your own skills. Anything you use to reach a goal is a resource. These include things you own and your own personal abilities. We call these resources because they help us get things done.",
+   "ex": "Your school bag is a material resource, while your ability to read is a human resource.",
+   "slip": "Some think only money is a resource. In fact, your time and skill are just as important.",
+   "key": "A resource is anything used to reach a goal.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Household Resources",
+    "a": [
+     "Material Resources",
+     "Human Resources"
+    ],
+    "b": [
+     "Houses, land, jewelry",
+     "Energy, skill, knowledge"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Every resource has the power to meet a specific demand.",
+   "t": "Think of a hammer; it is useful because it can drive a nail. This ability to satisfy a need is called utility. Every resource you have, like a broom or your knowledge, has this special power. You use them because they solve a problem for you.",
+   "ex": "A bucket has the utility to hold water for your bath.",
+   "slip": "People think resources are just objects. Utility shows that it is the function that matters.",
+   "key": "Utility is the power of a resource to meet a need.",
+   "p": 7
+  },
+  {
+   "h": "Resources work best when used together.",
+   "t": "To cook a meal, you need money for food, time to prepare, and energy. These resources depend on each other to finish the job. This connection is called interdependence. You cannot reach your goal if one of these is missing.",
+   "ex": "Studying for an exam requires your time, your energy, and your textbooks.",
+   "slip": "Some think you can use one resource alone. Usually, you need a mix of several.",
+   "key": "Interdependence means resources work together to reach a goal.",
    "show": {
     "k": "flow",
-    "title": "Steps to Time Planning",
+    "title": "Interdependence in Cooking",
+    "a": [
+     "Money",
+     "Time",
+     "Energy",
+     "Meal"
+    ],
+    "b": [
+     "Buy ingredients",
+     "Prepare vegetables",
+     "Cook on stove",
+     "Goal achieved"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Managing resources requires a clear cycle of actions.",
+   "t": "To use resources well, you must follow a path. First, you plan what to do. Then you organize the work, control the process, and finally evaluate the result. This cycle ensures you do not waste anything.",
+   "ex": "When planning a party, you list tasks, buy food, cook, and check if guests are happy.",
+   "slip": "People often start working without a plan. Planning is the first step to success.",
+   "key": "Plan, organize, control, and evaluate for success.",
+   "show": {
+    "k": "cycle",
+    "title": "Resource Management Cycle",
+    "a": [
+     "Plan",
+     "Organize",
+     "Control",
+     "Evaluate"
+    ],
+    "b": [
+     "Set goals",
+     "Gather tools",
+     "Do the work",
+     "Check the result"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Resources are split into human and material types",
+   "t": "Look at your house and your own mind to find resources. Things you can touch like buildings or jewelry are material resources. Things inside you like your skills or energy are human resources. Both help you reach your goals every single day.",
+   "ex": "Your bicycle is a material resource, but your ability to ride it is a human resource.",
+   "slip": "People think only money is a resource. In fact, your own knowledge is a valuable resource too.",
+   "key": "Resources are either things you own or qualities you possess.",
+   "p": 7,
+   "pic": {
+    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-5-169d23bd.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 178,
+    "cap": "Diagram showing human and material resource categories"
+   }
+  },
+  {
+   "h": "A resource must be under your control to be used.",
+   "t": "If you need a pen but it is locked in a neighbor's house, you cannot use it. Accessibility means the resource is within your reach and control. If you cannot access it, it cannot help you meet your needs right now.",
+   "ex": "A public library book is accessible when you borrow it, but not when it stays on the shelf.",
+   "slip": "People think owning something is enough. You must also be able to reach and use it.",
+   "key": "Accessibility means you have control over the resource.",
+   "p": 8
+  },
+  {
+   "h": "Some resources can be given away, but others stay with you.",
+   "t": "You can give money or land to another person, so these are transferable. However, your intelligence or your skill cannot be moved to someone else. These human qualities stay with you forever. You must develop them yourself.",
+   "ex": "You can lend a friend your bicycle, but you cannot lend them your ability to ride it.",
+   "slip": "Some think all resources can be shared. Skills must be learned by each person.",
+   "key": "Material things move; human qualities stay with the person.",
+   "p": 8
+  },
+  {
+   "h": "You can grow your human resources through practice.",
+   "t": "If you practice reading, your knowledge grows. If you exercise, your strength increases. Unlike money that gets spent, time, energy, and knowledge can expand. The more you use these human resources, the better they become.",
+   "ex": "The more you practice drawing, the faster and better your skills will be.",
+   "slip": "People think resources are fixed amounts. Human resources grow with use.",
+   "key": "Use your skills to make them grow.",
+   "show": {
+    "k": "cycle",
+    "title": "Expanding Resources",
+    "a": [
+     "Practice",
+     "Use",
+     "Growth"
+    ],
+    "b": [
+     "Study or work",
+     "Apply the skill",
+     "More knowledge gained"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Your internal qualities are your human resources",
+   "t": "Think about what you do well and how you think. Your knowledge, skills, and intelligence help you solve problems. Your strength, interest, and attitude decide how hard you work. These human resources are yours to use and grow.",
+   "ex": "Having a positive attitude helps you finish your homework even when it is difficult.",
+   "slip": "Some think skills are only for adults. You have many skills already, like reading or cooking.",
+   "key": "Human resources are the internal powers that drive your actions.",
+   "show": {
+    "k": "parts",
+    "title": "Your Human Resources",
+    "a": [
+     "Knowledge",
+     "Skill",
+     "Intellect",
+     "Strength",
+     "Interest",
+     "Attitude"
+    ],
+    "b": [
+     "What you know",
+     "Ability to do",
+     "Thinking power",
+     "Physical power",
+     "What you like",
+     "Your mindset"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "A written daily plan stops you from wasting your 24 hours.",
+   "t": "Think of a school morning when you rush and still forget your notebook. Everyone gets only 24 hours a day, so guessing wastes precious minutes. Writing a time-table, a clear daily schedule, shows which jobs come first. You list tasks, put urgent ones first, set hours, and leave rest time. Reviewing the plan keeps it flexible so you can handle sudden changes.",
+   "ex": "Farid in Sylhet writes a schedule: 2 hours for homework at 5 pm, then 30 minutes of football. When rain delays his walk home, he shifts play to tomorrow.",
+   "slip": "Some students think a time-table is a strict cage that never changes. In truth, a good schedule stays flexible so sudden guests or rain do not ruin your day.",
+   "key": "List tasks, do urgent ones first, set hours, and keep your plan flexible.",
+   "show": {
+    "k": "flow",
+    "title": "Four Steps to Plan Your Time",
     "a": [
      "Identify tasks",
      "Prioritize",
@@ -52,70 +209,285 @@
      "Review"
     ],
     "b": [
-     "List all work",
-     "Pick most important",
-     "Set hours",
-     "Make changes"
+     "List daily work and rest",
+     "Put urgent jobs first",
+     "Set hours for each job",
+     "Adjust if plans change"
     ]
    },
    "p": 9
   },
   {
-   "h": "Energy management saves your strength.",
-   "t": "Do not do everything at once or you will feel very tired. Use machines like a pressure cooker to help you work faster. This is called work simplification. It keeps you from feeling exhausted while doing your daily chores.",
-   "ex": "Using a rice cooker instead of a pot on a stove saves your energy.",
-   "slip": "People think working faster is better, but working smarter with less labor is better.",
-   "key": "Work step by step to keep quality high.",
+   "h": "Money is the most flexible material resource.",
+   "t": "You can trade money for almost anything else, like food or clothes. This makes it the most effective material resource. Because it is easily exchanged, it helps you get other resources quickly. It is a bridge to other needs.",
+   "ex": "You can exchange money for a pen, a notebook, or a bus ticket.",
+   "slip": "Some think money is the only resource. It is just the most exchangeable one.",
+   "key": "Money is effective because it is easily exchanged.",
+   "p": 9
+  },
+  {
+   "h": "A time-table helps you manage your day effectively.",
+   "t": "A time-table is a list of your tasks and when to do them. It helps you identify important work and estimates how long tasks take. It builds good habits and ensures you have time for rest.",
+   "ex": "A student's time-table includes school hours, study time, and play time.",
+   "slip": "Some think a schedule is too rigid. A good schedule allows for flexibility.",
+   "key": "A time-table turns time into a useful tool.",
    "show": {
     "k": "parts",
-    "title": "Ways to Simplify Work",
+    "title": "Benefits of a Time-table",
     "a": [
-     "Time planning",
-     "House plan",
-     "Division of labour"
+     "Identify tasks",
+     "Build habits",
+     "Estimate duration",
+     "Allow rest"
     ],
     "b": [
-     "Schedule tasks",
+     "Know what to do",
+     "Be consistent",
+     "Know how long",
+     "Stay healthy"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Manage energy by matching tasks to the person.",
+   "t": "Everyone has a different amount of energy. To manage it, assign duties based on age and capacity. Also, use machines like washing machines to do heavy work. This saves your energy for other important tasks.",
+   "ex": "An adult can carry heavy water buckets, while a child can help by dusting.",
+   "slip": "Some think everyone should do the same work. Match the task to the person's strength.",
+   "key": "Use machines and match tasks to save energy.",
+   "show": {
+    "k": "bars",
+    "title": "Energy Capacity",
+    "a": [
+     "Child",
+     "Adult",
+     "Machine"
+    ],
+    "b": [
+     "20",
+     "80",
+     "100"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "A time schedule makes your work better",
+   "t": "When you list your tasks, you work faster and with more skill. A schedule gives you time for rest and fun too. It stops you from feeling rushed or tired all day. You gain control over your 24 hours.",
+   "ex": "A student in Dhaka uses a schedule to finish school lessons before playing football.",
+   "slip": "Some think a schedule is a cage. It is actually a tool to give you more freedom.",
+   "key": "A schedule turns busy hours into organized, productive time.",
+   "show": {
+    "k": "flow",
+    "title": "Benefits of a Schedule",
+    "a": [
+     "List tasks",
+     "Work faster",
+     "Gain skill",
+     "Rest well"
+    ],
+    "b": [
+     "Know what to do",
+     "Less time wasted",
+     "Practice makes perfect",
+     "Time for yourself"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Plan your day by choosing what matters most",
+   "t": "First, write down everything you must do today. Pick the most important tasks to finish first. Think about your family so your plan brings them comfort. Always keep your plan flexible for unexpected changes.",
+   "ex": "If a guest arrives suddenly, a flexible schedule lets you move your study time.",
+   "slip": "People try to do everything at once. Prioritizing helps you focus on one thing at a time.",
+   "key": "List, prioritize, care for others, and stay flexible.",
+   "show": {
+    "k": "tree",
+    "title": "Steps to Create a Schedule",
+    "a": [
+     "Identify",
+     "Prioritize",
+     "Comfort",
+     "Flexibility"
+    ],
+    "b": [
+     "List all chores",
+     "Do hard work first",
+     "Help your family",
+     "Allow for changes"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Planning how you work saves energy and keeps quality high.",
+   "t": "Carry ten heavy books at once and your arms soon ache and slow down. Doing hard chores nonstop burns up your energy, leaving you tired and bored. To save strength, work step by step, take short breaks, and share chores. Doing tasks in easier steps, called work simplification, uses tools and smart room layouts. Placing the kitchen near the dining room and using machines cuts wasted walking.",
+   "ex": "In Rajshahi, Salma cooks 1 kilogram of lentils in a pressure cooker in 12 minutes instead of 40 minutes on an open pot. Her brother sets the table next to the kitchen, saving her 10 trips.",
+   "slip": "Many people think rushing faster finishes work best. In fact, working smarter with breaks, shared chores, and simple tools saves energy and improves quality.",
+   "key": "Work step by step, share chores, and use smart tools to save energy.",
+   "show": {
+    "k": "compare",
+    "title": "Random Work | Smart Energy Plan",
+    "a": [
+     "Pace of work",
+     "Chores at home",
+     "Room layout",
+     "Cooking tools"
+    ],
+    "b": [
+     "Rush nonstop",
+     "One person does all",
+     "Kitchen far from dining",
+     "Slow open pot"
+    ],
+    "c": [
+     "Step by step with breaks",
+     "Division of labour",
      "Kitchen near dining",
-     "Share chores"
+     "Labour-saving cooker"
     ]
    },
    "p": 11,
    "pic": {
-    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-2-9f5b8d9c.jpg",
+    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-16-64872398.jpg",
     "p": 11,
-    "w": 329,
+    "w": 364,
     "h": 620,
-    "cap": "Steps for energy management"
+    "cap": "Steps of energy management diagram"
    }
   },
   {
-   "h": "Budgeting helps you manage money.",
-   "t": "Money is limited, so you must plan how to spend it. A budget is a plan showing your income and your expenses. It helps you save money for future needs. This keeps your family financially stable.",
-   "ex": "If you get pocket money, set aside a small amount before spending the rest.",
-   "slip": "Some think budgeting is only for rich people, but it is for everyone.",
-   "key": "Budgeting brings solvency to the family.",
+   "h": "You can save energy by skipping tasks or taking short breaks.",
+   "t": "Sometimes you feel tired because you do too many chores at once. If you skip a task that is not really needed, you save effort. Taking a short break helps your body recover its lost strength. This smart way of managing your work is called avoidance.",
+   "ex": "Instead of cleaning the whole house floor every single day, you can sweep only the dusty areas today and mop tomorrow.",
+   "slip": "Some think taking a break is laziness. In fact, resting allows you to finish your work better and faster.",
+   "key": "Avoidance means skipping extra work and resting to keep your energy.",
+   "p": 11
+  },
+  {
+   "h": "Keeping your belongings in assigned places saves you time.",
+   "t": "Look at your school bag; if your books are everywhere, you waste time searching. When you give every item a specific spot, you find it instantly. This habit helps children stay organized and reduces frustration at home. Always return your things to their home after you use them.",
+   "ex": "Keep your school uniform on a specific hanger so you do not have to look for it every morning.",
+   "slip": "People think tidying is just for looks. It is actually a tool to save your energy and time.",
+   "key": "A place for everything means no time wasted searching.",
    "show": {
-    "k": "sum",
-    "title": "Simple Budgeting",
+    "k": "parts",
+    "title": "Organizing your desk",
     "a": [
-     "Income: 1000",
-     "Needs: 700",
-     "Savings: 300"
+     "Books",
+     "Pens",
+     "Notebooks",
+     "Bag"
     ],
     "b": [
-     "Total money",
-     "Essential costs",
-     "Money kept for later"
+     "Top shelf",
+     "Pencil case",
+     "Bottom drawer",
+     "Hook on wall"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-18-965ff6fe.jpg",
+    "p": 12,
+    "w": 323,
+    "h": 620,
+    "cap": "Children keeping things in proper place"
+   }
+  },
+  {
+   "h": "Organizing kitchen tools makes cooking faster and easier.",
+   "t": "Think about your mother cooking; if the spoon is far away, she walks more. By keeping knives, pots, and spices near the stove, she saves steps. This reduces the labor needed to prepare a meal. A well-arranged kitchen lets you cook without feeling tired.",
+   "ex": "Hang your frying pan on a hook right next to the gas burner instead of inside a deep cupboard.",
+   "slip": "Some believe the kitchen must look beautiful. It is more important that it is set up to save effort.",
+   "key": "Keep tools near where you use them to save labor.",
+   "show": {
+    "k": "flow",
+    "title": "Efficient kitchen layout",
+    "a": [
+     "Stove area",
+     "Tool storage",
+     "Ingredient shelf",
+     "Cooking"
+    ],
+    "b": [
+     "Center of work",
+     "Within arm reach",
+     "Next to stove",
+     "Less walking needed"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-19-9e3f3edb.jpg",
+    "p": 12,
+    "w": 365,
+    "h": 620,
+    "cap": "Kitchen accessories kept in proper place"
+   }
+  },
+  {
+   "h": "Modern machines help us do heavy work with less effort.",
+   "t": "Some chores like washing clothes or cooking rice take a long time. Machines like pressure cookers or washing machines do the heavy work for us. They use electricity or gas to save our human energy and time. These are called labour-saving equipment.",
+   "ex": "Using a pressure cooker to boil chickpeas saves an hour compared to using a regular pot on a low flame.",
+   "slip": "People think machines are only for rich homes. They are actually investments that save your health and time.",
+   "key": "Machines do the hard work so you do not have to.",
+   "show": {
+    "k": "tree",
+    "title": "Labour-saving equipment",
+    "a": [
+     "Washing machine",
+     "Pressure cooker",
+     "Rice cooker",
+     "Microwave oven",
+     "Electric iron"
+    ],
+    "b": [
+     "Cleans clothes fast",
+     "Cooks food quickly",
+     "Boils rice alone",
+     "Heats food instantly",
+     "Smooths clothes easily"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-20-8279f2fe.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 348,
+    "cap": "Various labour saving household equipment"
+   }
+  },
+  {
+   "h": "A budget plans your spending so your income covers needs and savings.",
+   "t": "Suppose you get 200 taka for the week and spend it all on snacks. On Friday you will have zero taka left when you urgently need a pen. A budget is a written plan showing the money coming in and going out. You pay for essential needs first, avoid waste, and save some for later. Spending within your budget brings solvency, meaning you can pay bills without debt.",
+   "ex": "In Khulna, Tariq earns 300 taka tutoring a younger neighbour. He puts 100 taka in his clay bank first and uses 200 taka for notebooks and bus fare.",
+   "slip": "Some people think budgeting is only for rich families with lots of cash. Actually, tight incomes need a budget most so essential needs are met without borrowing.",
+   "key": "Plan your income, pay needs first, and save a part to stay debt-free.",
+   "show": {
+    "k": "sum",
+    "title": "Find savings from 1000 taka income and 700 taka needs",
+    "a": [
+     "Income = 1000 taka",
+     "Essential needs = 700 taka",
+     "Savings = 1000 − 700",
+     "Savings = 300 taka"
+    ],
+    "b": [
+     "Total money received",
+     "Important costs paid first",
+     "Subtract spending from income",
+     "Money saved for later"
     ]
    },
    "p": 13,
    "pic": {
-    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-3-50e561b2.jpg",
+    "f": "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz/p/1-21-ee485fbe.jpg",
     "p": 13,
     "w": 720,
-    "h": 220,
-    "cap": "Money and calculator for budgeting"
+    "h": 253,
+    "cap": "Money and calculator for budget planning"
    }
   }
  ],
@@ -204,7 +576,7 @@
    "why": "You must know what needs to be done before you can plan it.",
    "p": 10,
    "lv": 1,
-   "s": 1
+   "s": 10
   },
   {
    "q": "What happens if you do not plan your energy use?",
@@ -218,7 +590,7 @@
    "why": "Random use of energy leads to apathy and fatigue.",
    "p": 10,
    "lv": 2,
-   "s": 2
+   "s": 16
   },
   {
    "q": "Which is a labour-saving device?",
@@ -232,7 +604,7 @@
    "why": "A washing machine automates work, saving human effort.",
    "p": 12,
    "lv": 1,
-   "s": 2
+   "s": 16
   },
   {
    "q": "What is the main purpose of a budget?",
@@ -246,7 +618,7 @@
    "why": "Budgeting balances income and spending to reach goals.",
    "p": 13,
    "lv": 2,
-   "s": 3
+   "s": 21
   }
  ],
  "fill": [
@@ -268,7 +640,7 @@
     "waste"
    ],
    "a": 0,
-   "s": 1
+   "s": 10
   },
   {
    "t": "Using a ___ saves energy in the kitchen.",
@@ -278,7 +650,7 @@
     "knife"
    ],
    "a": 0,
-   "s": 2
+   "s": 16
   },
   {
    "t": "A budget helps us avoid ___.",
@@ -288,7 +660,7 @@
     "income"
    ],
    "a": 0,
-   "s": 3
+   "s": 21
   }
  ],
  "match": [
@@ -409,20 +781,63 @@
  "scenes": [],
  "acts": [
   {
-   "k": "story",
-   "at": 1,
-   "title": "What do you do?",
-   "text": "You have a math test tomorrow and a cricket match today. What is your plan?",
+   "k": "pickall",
+   "at": 0,
+   "title": "Tap everything that is a human resource",
+   "text": "Remember: human resources live inside a person, while material resources are visible objects.",
    "options": [
     {
-     "t": "Play cricket all day.",
-     "ok": false,
-     "say": "You will not have time to study for your test."
+     "t": "Your cooking skill",
+     "ok": true,
+     "say": "Yes! Skill is a quality inside you."
     },
     {
-     "t": "Study for two hours then play.",
+     "t": "A sewing machine",
+     "ok": false,
+     "say": "A sewing machine is a visible object, so it is a material resource."
+    },
+    {
+     "t": "Your physical energy",
      "ok": true,
-     "say": "Great, you used a time-table to balance work and fun."
+     "say": "Yes! Strength and energy belong to your body."
+    },
+    {
+     "t": "500 taka cash",
+     "ok": false,
+     "say": "Money is a material resource you can hold and spend."
+    },
+    {
+     "t": "Knowledge of math",
+     "ok": true,
+     "say": "Yes! Knowledge stays in your mind as a human resource."
+    },
+    {
+     "t": "A wooden bookshelf",
+     "ok": false,
+     "say": "Furniture is a material resource in the house."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 16,
+   "title": "What do you do?",
+   "text": "Your mother is tired from washing clothes, and guests are coming for lunch in one hour. Dirty dishes sit in the sink and the dining table is messy.",
+   "options": [
+    {
+     "t": "Let your mother finish everything alone while you watch TV.",
+     "ok": false,
+     "say": "One person doing all the chores nonstop wastes energy and causes exhaustion."
+    },
+    {
+     "t": "Share the chores: you set the dining table while your brother washes the dishes.",
+     "ok": true,
+     "say": "Division of labour saves everyone's energy and gets lunch ready calmly on time."
+    },
+    {
+     "t": "Run around trying to wash dishes, sweep, and cook all at the exact same minute.",
+     "ok": false,
+     "say": "Rushing everything at once causes mistakes, fatigue, and wasted trips."
     }
    ]
   }

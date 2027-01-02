@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-02T09:37:02.256Z",
+  "at": "2027-01-02T16:29:08.358Z",
   "title": "Proper Use of Household Resources",
   "from": 7,
   "to": 13,
@@ -13,30 +13,22 @@
    {
     "from": 7,
     "to": 13,
-    "steps": 4,
+    "steps": 22,
     "q": 6,
     "asked": 6,
     "d3": 0
    }
   ],
-  "steps": 4,
+  "steps": 22,
   "q": 6,
   "d3": 0,
   "pagesAdded": [],
-  "facts": 0,
-  "added": 36,
+  "facts": 34,
+  "added": 20,
   "found": [
    {
     "p": 7,
-    "t": "Resources are elements used to satisfy needs and reach family goals."
-   },
-   {
-    "p": 7,
-    "t": "Household resources include money, property, buildings, and jewelry."
-   },
-   {
-    "p": 7,
-    "t": "Household resources also include human qualities like energy, skill, knowledge, intelligence, and attitude."
+    "t": "Household resources include money, property, buildings, and jewelry. They also include human qualities like energy, skill, knowledge, intelligence, and attitude."
    },
    {
     "p": 7,
@@ -45,10 +37,6 @@
    {
     "p": 7,
     "t": "Utility means every resource has the ability to meet demands."
-   },
-   {
-    "p": 7,
-    "t": "Limitation means all resources are finite, like 24 hours in a day or limited family income."
    },
    {
     "p": 7,
@@ -68,15 +56,7 @@
    },
    {
     "p": 8,
-    "t": "Household resources are classified into two categories: Human resources and Material resources."
-   },
-   {
-    "p": 8,
     "t": "Human resources include knowledge, skill, intellect, strength, interest, and attitude."
-   },
-   {
-    "p": 8,
-    "t": "Material resources include money, land, and home objects."
    },
    {
     "p": 9,
@@ -85,14 +65,6 @@
    {
     "p": 9,
     "t": "Money is the most effective material resource because it can be exchanged for other things."
-   },
-   {
-    "p": 9,
-    "t": "Time is a limited resource equal for everyone."
-   },
-   {
-    "p": 9,
-    "t": "Planning time involves a written schedule for what, when, and how much time is needed for specific tasks."
    },
    {
     "p": 9,
@@ -111,14 +83,6 @@
     "t": "Energy is a human resource that varies by person."
    },
    {
-    "p": 10,
-    "t": "Random use of energy leads to fatigue and apathy."
-   },
-   {
-    "p": 10,
-    "t": "Energy planning helps control wastage and allows more work to be done with limited energy."
-   },
-   {
     "p": 11,
     "t": "Energy management involves assigning duties based on age and capacity."
    },
@@ -128,19 +92,7 @@
    },
    {
     "p": 11,
-    "t": "Simplification means doing tasks step-by-step to improve quality."
-   },
-   {
-    "p": 11,
     "t": "Avoidance means taking breaks and skipping unnecessary tasks."
-   },
-   {
-    "p": 11,
-    "t": "Work simplification methods include time planning, appropriate house plans like adjacent kitchens, and division of labor among family members."
-   },
-   {
-    "p": 12,
-    "t": "Right placement of furniture and equipment saves energy and labor."
    },
    {
     "p": 12,
@@ -153,201 +105,35 @@
    {
     "p": 12,
     "t": "Labour-saving equipment includes washing machines, pressure cookers, rice cookers, microwave ovens, and electric irons, which save time and energy."
-   },
-   {
-    "p": 13,
-    "t": "Money is a limited material resource."
-   },
-   {
-    "p": 13,
-    "t": "Budgeting is the preplanning of spending money based on total income and expenditure."
-   },
-   {
-    "p": 13,
-    "t": "A budget helps maintain balance, prevents wastage, brings solvency, and encourages frugality."
-   },
-   {
-    "p": 13,
-    "t": "It ensures essential needs are met on a priority basis."
    }
   ],
-  "left": [
-   {
-    "p": 7,
-    "t": "Resources are elements used to satisfy needs and reach family goals."
-   },
-   {
-    "p": 7,
-    "t": "Household resources include money, property, buildings, and jewelry."
-   },
-   {
-    "p": 7,
-    "t": "Household resources also include human qualities like energy, skill, knowledge, intelligence, and attitude."
-   },
-   {
-    "p": 7,
-    "t": "Proper use of resources requires planning, organizing, controlling, and evaluation."
-   },
-   {
-    "p": 7,
-    "t": "Utility means every resource has the ability to meet demands."
-   },
-   {
-    "p": 7,
-    "t": "Limitation means all resources are finite, like 24 hours in a day or limited family income."
-   },
-   {
-    "p": 7,
-    "t": "Interdependence means resources are often used together, such as money, time, and energy, to achieve a goal."
-   },
-   {
-    "p": 8,
-    "t": "Accessibility means a resource must be under the owner's control to be used."
-   },
-   {
-    "p": 8,
-    "t": "Some resources like money and property are transferable, while human qualities like intelligence and skill are not."
-   },
-   {
-    "p": 8,
-    "t": "Knowledge, time, and energy can be expanded through exercise."
-   },
-   {
-    "p": 8,
-    "t": "Household resources are classified into two categories: Human resources and Material resources."
-   },
-   {
-    "p": 8,
-    "t": "Human resources include knowledge, skill, intellect, strength, interest, and attitude."
-   },
-   {
-    "p": 8,
-    "t": "Material resources include money, land, and home objects."
-   },
-   {
-    "p": 9,
-    "t": "Material resources are visible and measurable, such as houses, land, wealth, and furniture."
-   },
-   {
-    "p": 9,
-    "t": "Money is the most effective material resource because it can be exchanged for other things."
-   },
-   {
-    "p": 9,
-    "t": "Time is a limited resource equal for everyone."
-   },
-   {
-    "p": 9,
-    "t": "Planning time involves a written schedule for what, when, and how much time is needed for specific tasks."
-   },
-   {
-    "p": 9,
-    "t": "A time-table helps identify important work, builds work habits, and estimates duration."
-   },
-   {
-    "p": 10,
-    "t": "Time schedules increase working skill and speed, and allow for rest and entertainment."
-   },
-   {
-    "p": 10,
-    "t": "Points to consider for a schedule include identifying daily tasks, prioritizing, ensuring comfort for others, and allowing for flexibility."
-   },
-   {
-    "p": 10,
-    "t": "Energy is a human resource that varies by person."
-   },
-   {
-    "p": 10,
-    "t": "Random use of energy leads to fatigue and apathy."
-   },
-   {
-    "p": 10,
-    "t": "Energy planning helps control wastage and allows more work to be done with limited energy."
-   },
-   {
-    "p": 11,
-    "t": "Energy management involves assigning duties based on age and capacity."
-   },
-   {
-    "p": 11,
-    "t": "Automated work, like using a washing machine, reduces labor."
-   },
-   {
-    "p": 11,
-    "t": "Simplification means doing tasks step-by-step to improve quality."
-   },
-   {
-    "p": 11,
-    "t": "Avoidance means taking breaks and skipping unnecessary tasks."
-   },
-   {
-    "p": 11,
-    "t": "Work simplification methods include time planning, appropriate house plans like adjacent kitchens, and division of labor among family members."
-   },
-   {
-    "p": 12,
-    "t": "Right placement of furniture and equipment saves energy and labor."
-   },
-   {
-    "p": 12,
-    "t": "Children should keep their things in proper places."
-   },
-   {
-    "p": 12,
-    "t": "Kitchen accessories should be organized to save labor."
-   },
-   {
-    "p": 12,
-    "t": "Labour-saving equipment includes washing machines, pressure cookers, rice cookers, microwave ovens, and electric irons, which save time and energy."
-   },
-   {
-    "p": 13,
-    "t": "Money is a limited material resource."
-   },
-   {
-    "p": 13,
-    "t": "Budgeting is the preplanning of spending money based on total income and expenditure."
-   },
-   {
-    "p": 13,
-    "t": "A budget helps maintain balance, prevents wastage, brings solvency, and encourages frugality."
-   },
-   {
-    "p": 13,
-    "t": "It ensures essential needs are met on a priority basis."
-   }
-  ],
-  "readIn": 165,
-  "writtenIn": 150,
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 190,
   "by": "gemini-3.1-flash-lite",
-  "checkedBy": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2",
   "clock": {
-   "read": [
-    1,
-    8,
-    157
-   ],
    "3d": [
     1,
-    3,
-    17
+    150,
+    0
    ],
    "check": [
-    2,
-    20,
+    4,
+    1,
     0
    ],
    "add": [
-    1,
-    0,
-    0
+    3,
+    15,
+    12
    ]
   },
   "score": 100,
   "before": 100,
-  "better": "gemini-3.1-flash-lite",
-  "pics": 4,
-  "ex": 4,
+  "better": "gemini-4-hydrogen",
+  "pics": 16,
+  "ex": 22,
   "v": 2
  }
 }

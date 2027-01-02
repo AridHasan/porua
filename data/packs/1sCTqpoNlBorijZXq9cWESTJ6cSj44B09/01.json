@@ -6,9 +6,9 @@
  "from": 6,
  "to": 17,
  "by": "gemini-3.5-flash-lite",
- "checkedBy": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemini-decision-2",
  "made": "2027-01-02",
- "at": "2027-01-02T09:15:49.662Z",
+ "at": "2027-01-02T16:30:04.915Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -17,56 +17,102 @@
  "goal": "You can describe Bangladeshi folk music, traditional crafts like Nakshi Kantha, ethnic communities, culinary traditions, and appreciate cultural poetry.",
  "summary": [
   {
-   "h": "You will explore Bangladeshi culture and learn to talk about its traditions",
-   "t": "Look at the colorful rural art and crafts displayed in your classroom. These items show our history, lifestyle, and how our people express joy. We call this rich collection of traditions and arts our culture. You will learn to read about them, ask questions, and write your own ideas.",
-   "ex": "Think of the colorful Nakshi Kantha your grandmother stitched with floral patterns and village scenes.",
-   "slip": "Some think culture is only about high literature. In truth, it includes our everyday food, dress, and music.",
-   "key": "Culture is the living story of our people and traditions.",
+   "h": "You will learn to understand our culture through reading",
+   "t": "Look at the flute and kantha in your book. These things show how we live and what we value. By reading silently, you will learn to find meaning in words. You will be able to describe our traditions and write about them.",
+   "ex": "Try to read one paragraph about a village fair without moving your lips. This is silent reading.",
+   "slip": "Some think reading aloud is the only way to learn. Silent reading helps your brain process ideas faster.",
+   "key": "Silent reading helps you understand culture deeply.",
    "show": {
     "k": "tree",
-    "title": "Elements of Bangladeshi Culture",
+    "title": "Goals for this unit",
     "a": [
-     "Traditional Music",
-     "Local Food",
-     "Art and Craft"
+     "Reading",
+     "Understanding",
+     "Describing",
+     "Writing"
     ],
     "b": [
-     "Songs of the soil",
-     "Pitha and biryani",
-     "Kantha and pottery"
+     "Read texts silently",
+     "Infer meaning from context",
+     "Talk about our culture",
+     "Write short compositions"
     ]
    },
    "p": 6
   },
   {
-   "h": "Look at the pictures to see our culture.",
-   "t": "Open your book to the first page. You see a flute, a drum, a food platter, and an embroidered quilt. These items show the beauty of our life. This unit is called A Glimpse of Our Culture.",
-   "ex": "A flute player sits by a river in the village. He plays a melody that sounds like the wind.",
-   "slip": "Some think culture is only about big festivals. In fact, it is found in small things like a drum or a quilt.",
-   "key": "Culture is the beautiful things we make and use every day.",
+   "h": "You will explore the beauty of Bangladeshi culture.",
+   "t": "Look at a flute or an embroidered quilt in your home. These items tell stories about our history and daily lives. In this unit, you will learn to read about these traditions. You will also practice writing and talking about our culture.",
+   "ex": "Think about the last time you saw a traditional item at a village fair. What did it tell you about the person who made it?",
+   "slip": "Some think culture is only about old things. It is actually how we live now too.",
+   "key": "Culture is the story of how we live.",
+   "show": {
+    "k": "tree",
+    "title": "What you will learn",
+    "a": [
+     "Reading",
+     "Writing",
+     "Speaking"
+    ],
+    "b": [
+     "Understand texts silently",
+     "Write short compositions",
+     "Ask and answer questions"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Traditional items represent our shared heritage",
+   "t": "Look at a flute or a hand-stitched quilt in your home. These items are not just tools but symbols of our history. They show us how our ancestors lived and what they valued. We call these objects our traditional culture.",
+   "ex": "Think of the clay pot your mother uses to store water. It is a traditional item that keeps water cool naturally.",
+   "slip": "Some think tradition is only about old things. It is actually about things we still use today.",
+   "key": "Traditional items tell the story of our past.",
    "show": {
     "k": "tree",
     "title": "Traditional items in our culture",
     "a": [
-     "Flute",
-     "Drum-like instrument",
-     "Food platter",
-     "Embroidered quilt"
+     "Musical instruments",
+     "Food serving items",
+     "Textile art"
     ],
     "b": [
-     "Music",
-     "Rhythm",
-     "Eating",
-     "Art"
+     "Flute and drum",
+     "Traditional food platter",
+     "Embroidered kantha"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Traditional items tell us about our heritage",
+   "t": "Look at the cover of your book to see our history. You see a flute, a drum, a food platter, and a kantha. These items show how our ancestors lived and celebrated their daily lives.",
+   "ex": "Think of the clay pots your mother uses to cook pitha. They are also traditional items that carry our culture.",
+   "slip": "Some think culture is only about books. It is also about the tools we use every day.",
+   "key": "Traditional items are the physical stories of our past.",
+   "show": {
+    "k": "tree",
+    "title": "Traditional Bangladeshi items",
+    "a": [
+     "Flute",
+     "Drum",
+     "Food platter",
+     "Embroidered kantha"
+    ],
+    "b": [
+     "Bamboo music tool",
+     "Rhythmic beat instrument",
+     "Serving traditional meals",
+     "Stitched cloth art"
     ]
    },
    "p": 6,
    "pic": {
-    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-1-ebe2b5e6.jpg",
+    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-3-0fc250a9.jpg",
     "p": 6,
-    "w": 720,
-    "h": 260,
-    "cap": "Traditional cultural items including a flute, drum, and quilt"
+    "w": 643,
+    "h": 620,
+    "cap": "Traditional items like flute, drum, and kantha"
    }
   },
   {
@@ -97,12 +143,78 @@
    },
    "p": 7,
    "pic": {
-    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-2-f8735f69.jpg",
+    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-4-05d9be6d.jpg",
     "p": 7,
     "w": 720,
-    "h": 584,
-    "cap": "Stamps depicting traditional musical instruments of Bangladesh"
+    "h": 553,
+    "cap": "Four stamps showing traditional musical instruments"
    }
+  },
+  {
+   "h": "Folk music expresses the soul of our people.",
+   "t": "Folk music is the music of common people, passed down by mouth. It uses instruments like the flute to show our feelings. Genres like Palligiti, Bhatiwali, Jari, Sari, Gambhira, Lalon Giti, Paalagan, and Hason Raja songs are our heritage.",
+   "ex": "Listen to a Lalon Giti song on the radio. Notice how it talks about life and truth.",
+   "slip": "People think folk music is just for old people. It is actually about human feelings that never get old.",
+   "key": "Folk music is the voice of the people.",
+   "show": {
+    "k": "parts",
+    "title": "Folk music genres",
+    "a": [
+     "Palligiti",
+     "Bhatiwali",
+     "Jari",
+     "Sari",
+     "Gambhira",
+     "Lalon Giti",
+     "Paalagan",
+     "Hason Raja"
+    ],
+    "b": [
+     "Rural song",
+     "Boatman song",
+     "Religious song",
+     "Work song",
+     "Social song",
+     "Spiritual song",
+     "Narrative song",
+     "Mystic song"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Key terms help us talk about culture",
+   "t": "Culture is the way we live, sing, and eat together. We use specific words to describe these parts of our lives. Learning these words helps us explain our identity to others.",
+   "ex": "When your grandfather tells you a story from his childhood, that is part of our oral tradition.",
+   "slip": "People often think migration is only about birds. It also means humans moving to new lands.",
+   "key": "Keywords unlock the meaning of our cultural life.",
+   "p": 7
+  },
+  {
+   "h": "Key words help us discuss our cultural roots",
+   "t": "To talk about culture, we need special words. People's music is songs from common people. Oral tradition means stories passed by speaking, not writing. Self-expression is showing your feelings. Instruments are tools for music. Migration is moving to a new home.",
+   "ex": "When your grandmother tells you a story from her childhood, she is keeping an oral tradition alive.",
+   "slip": "People think migration is only about birds. Humans also migrate for work or safety.",
+   "key": "Use these words to describe how our culture travels.",
+   "show": {
+    "k": "parts",
+    "title": "Important cultural words",
+    "a": [
+     "People's music",
+     "Oral tradition",
+     "Self-expression",
+     "Instruments",
+     "Migration"
+    ],
+    "b": [
+     "Songs of the common folk",
+     "Stories told by mouth",
+     "Showing inner thoughts",
+     "Tools to make music",
+     "Moving to new lands"
+    ]
+   },
+   "p": 7
   },
   {
    "h": "Materials and Evolution of Folk Music",
@@ -126,6 +238,44 @@
      "Traditional tunes slowly fade away"
     ]
    },
+   "p": 8
+  },
+  {
+   "h": "Modern life changes how we hear folk music.",
+   "t": "Many people move from villages to big cities for work. This migration makes traditional tunes fade in their original homes. However, these songs still live on in modern films and music albums.",
+   "ex": "Think of a song from a movie you saw recently. Was it a folk song with a new beat?",
+   "slip": "Some fear folk music is dying. It is just changing its home from the field to the screen.",
+   "key": "Folk music changes but stays alive.",
+   "p": 8
+  },
+  {
+   "h": "Folk songs reveal deep human feelings",
+   "t": "Listen to a song about life and death. Songs like Hason Raja's or Bhawaiya music speak to our souls. They remind us that life is short and emotions are deep.",
+   "ex": "The film Asiya uses Bhawaiya songs to show the sadness of people living near the river.",
+   "slip": "Some think folk songs are just for fun. They are actually deep lessons about life.",
+   "key": "Folk songs express the truth of our existence.",
+   "show": {
+    "k": "parts",
+    "title": "Themes in folk songs",
+    "a": [
+     "Mortality",
+     "Transience",
+     "Emotional depth"
+    ],
+    "b": [
+     "The fact that we will die",
+     "Life passes away like a river",
+     "The strength of our feelings"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Folk songs reflect deep human emotions",
+   "t": "Hason Raja's songs and Bhawaiya music speak to our souls. They talk about mortality, which is the fact that we die. They show transience, meaning nothing lasts forever. These songs capture the deep emotional depth of our people.",
+   "ex": "Listen to a song from the film Asiya. It tells a story of love and loss that feels very real.",
+   "slip": "Some think old songs are just sad. They are actually honest reflections on the beauty of life.",
+   "key": "Folk songs turn our life experiences into beautiful art.",
    "p": 8
   },
   {
@@ -174,24 +324,41 @@
      "Field of the embroidered quilt poem"
     ]
    },
-   "p": 10,
-   "pic": {
-    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-5-e8d011d7.jpg",
-    "p": 9,
-    "w": 720,
-    "h": 496,
-    "cap": "A traditional embroidered Nakshi Kantha quilt"
-   }
+   "p": 10
   },
   {
-   "h": "Commercial production of Nakshi Kantha",
-   "t": "Traditional kanthas were made for family use at home. Now, they are produced in large numbers for sale. You can find them in city shops in Mymensingh, Jamalpur, Rajshahi, Faridpur, Bogura, and Jashore.",
-   "ex": "A quilt maker in Jamalpur now sells her work to shops in Dhaka to earn money.",
-   "slip": "Some think Nakshi Kanthas are only made for family use today. They are now produced commercially for city shops.",
-   "key": "Nakshi Kanthas are now made for sale in many regions.",
+   "h": "Nakshi Kantha is a story stitched in cloth.",
+   "t": "A Nakshi Kantha is a quilt with beautiful patterns. A woman stitches her joy and sorrow into the cloth all night. This craft became famous after a poem by Jasimuddin in 1929.",
+   "ex": "Look at an old quilt at home. Can you see the lines that look like flowers or birds?",
+   "slip": "People think it is just a blanket. It is actually a piece of art that tells a life story.",
+   "key": "Every stitch tells a story.",
    "show": {
-    "k": "bars",
-    "title": "Famous Craft Regions",
+    "k": "flow",
+    "title": "Making a Nakshi Kantha",
+    "a": [
+     "Old cloth",
+     "Stitching",
+     "Patterns",
+     "Story"
+    ],
+    "b": [
+     "Gathering fabric",
+     "Working all night",
+     "Adding colors",
+     "Life story told"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Nakshi Kantha is made in many regions of Bangladesh.",
+   "t": "Many districts create these quilts using colorful thread. You can find them in Mymensingh, Jamalpur, Rajshahi, Faridpur, Bogura, and Jashore. Today, they are sold in expensive city shops as special art.",
+   "ex": "If you visit a handicraft shop in Dhaka, look for the price of a handmade quilt.",
+   "slip": "Some think all kanthas are the same. Each region has its own special style.",
+   "key": "Regional art is our national pride.",
+   "show": {
+    "k": "parts",
+    "title": "Where Kanthas are made",
     "a": [
      "Mymensingh",
      "Jamalpur",
@@ -201,46 +368,178 @@
      "Jashore"
     ],
     "b": [
-     "1",
-     "1",
-     "1",
-     "1",
-     "1",
-     "1"
+     "North",
+     "North",
+     "West",
+     "Central",
+     "North",
+     "Southwest"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Nakshi Kantha captures personal life stories",
+   "t": "Imagine a woman stitching her life story into a piece of cloth. She uses thread to show her joy and her sorrow. This quilt becomes a record of her personal journey.",
+   "ex": "A mother might stitch a bird on a quilt to represent her child's happiness.",
+   "slip": "People think kanthas are just blankets. They are actually artistic books made of cloth.",
+   "key": "Every stitch in a kantha tells a story.",
+   "show": {
+    "k": "flow",
+    "title": "The story in the stitches",
+    "a": [
+     "Night work",
+     "Stitching",
+     "Capturing",
+     "Result"
+    ],
+    "b": [
+     "Working while others sleep",
+     "Using needle and thread",
+     "Joy, sorrow, and life events",
+     "A finished life story quilt"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Nakshi Kantha is made across many regions",
+   "t": "Different parts of Bangladesh have their own style of making these quilts. They use old or new cloth to create beautiful patterns. These regions keep our embroidery tradition alive today.",
+   "ex": "A kantha from Jashore might look different from one made in Mymensingh.",
+   "slip": "One might think all kanthas look the same. Every region adds its own special touch.",
+   "key": "Our embroidery tradition spans the whole country.",
+   "show": {
+    "k": "tree",
+    "title": "Regions famous for Kanthas",
+    "a": [
+     "Northern",
+     "Central",
+     "Western",
+     "Southern"
+    ],
+    "b": [
+     "Mymensingh, Jamalpur, Bogura",
+     "Faridpur",
+     "Rajshahi",
+     "Jashore"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The kantha captures a person's life story",
+   "t": "Imagine a woman stitching a quilt through the dark night. She uses her needle to record joy and sorrow. She stitches the life story of someone like Rupai into the cloth. The quilt becomes a living memory of a person's journey.",
+   "ex": "If you were to stitch a quilt about your life, what color thread would you use for your happiest day?",
+   "slip": "People think a kantha is just a blanket. It is actually a diary made of thread.",
+   "key": "Every stitch in a kantha represents a human moment.",
+   "show": {
+    "k": "flow",
+    "title": "Stitching a life story",
+    "a": [
+     "Night time",
+     "Needle work",
+     "Joy and sorrow",
+     "Rupai's story"
+    ],
+    "b": [
+     "Quiet hours for focus",
+     "Stitching thread into cloth",
+     "Adding feelings to art",
+     "Preserving a memory forever"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Commercial Production of Nakshi Kantha",
+   "t": "Observe the colorful patterns on traditional quilts. Women once made kanthas only for family use. Now, artisans produce them commercially in many districts. These include Mymensingh, Rajshahi, Bogura, and Jashore. You can buy them in city handicraft shops.",
+   "ex": "Tourists buy Nakshi Kanthas from handicraft shops in Dhaka because of their colorful patterns.",
+   "slip": "Some think Nakshi Kanthas are only made for family use today. They are now produced commercially for city shops.",
+   "key": "Nakshi Kanthas are produced commercially in several regions and sold in city shops.",
+   "show": {
+    "k": "bars",
+    "title": "Famous craft regions",
+    "a": [
+     "Mymensingh",
+     "Jamalpur",
+     "Rajshahi",
+     "Faridpur",
+     "Bogura",
+     "Jashore"
+    ],
+    "b": [
+     "10",
+     "10",
+     "10",
+     "10",
+     "10",
+     "10"
     ]
    },
    "p": 11
   },
   {
-   "h": "Ethnic communities and language death",
-   "t": "Bangladesh has over 50 ethnic groups like the Chakma and Marma. They speak 35 different languages. Many of these languages are disappearing because people move to cities. This loss of a language is called language death.",
-   "ex": "A Marma student learns to speak their native language at home to keep it alive.",
+   "h": "Ethnic Communities and Language Death",
+   "t": "Look at the vibrant clothing of different ethnic groups. Bangladesh has over fifty ethnic groups like Chakma and Marma. They speak at least thirty-five distinct languages. Moving to cities makes young people forget their mother tongues. The UN warns that one language dies every two weeks.",
+   "ex": "A Marma student preserves their cultural heritage by speaking their native language.",
    "slip": "Many think ethnic communities live only in cities. Most live in flatlands and the Chittagong Hill Tracts.",
-   "key": "Ethnic languages are at risk when communities move to cities.",
+   "key": "Ethnic communities have distinct languages facing the threat of language death.",
    "show": {
     "k": "compare",
-    "title": "Language Change | Reason",
+    "title": "Village heritage | City migration",
     "a": [
-     "Living in original areas",
-     "Moving to cities"
+     "Language use",
+     "Culture status"
     ],
     "b": [
-     "Languages stay strong",
-     "Languages face death"
+     "Spoken at home",
+     "Preserved by elders"
     ],
     "c": [
-     "Traditional life continues",
-     "Culture and language fade"
+     "Replaced by city speech",
+     "Risk of language death"
     ]
    },
    "p": 12,
    "pic": {
-    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-7-2483a08b.jpg",
+    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-20-57b6e5bd.jpg",
     "p": 12,
     "w": 720,
-    "h": 499,
-    "cap": "Ethnic women in traditional attire carrying offerings"
+    "h": 566,
+    "cap": "Ethnic women in traditional clothing"
    }
+  },
+  {
+   "h": "Ethnic groups add to our cultural richness.",
+   "t": "Bangladesh has over 50 ethnic groups like the Chakma, Marma, and Tripura. They live in different areas and speak 35 distinct languages. The government now helps them learn in their own languages at school.",
+   "ex": "Try to learn one word in a language spoken by an ethnic group near you.",
+   "slip": "People think everyone in Bangladesh speaks the same way. We have many beautiful languages.",
+   "key": "Many groups, one Bangladesh.",
+   "show": {
+    "k": "tree",
+    "title": "Our ethnic diversity",
+    "a": [
+     "Chakma",
+     "Marma",
+     "Tripura",
+     "Others"
+    ],
+    "b": [
+     "Hill tracts",
+     "Hill tracts",
+     "Flatlands",
+     "50+ groups total"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The government protects ethnic languages",
+   "t": "Our country has many groups with their own unique languages. To keep these languages alive, the government teaches them in schools. This helps children learn in their own mother tongue.",
+   "ex": "A child in a tribal area now learns reading in their own language first.",
+   "slip": "Some think only the main language matters. All languages are part of our national wealth.",
+   "key": "Learning in our own language preserves our identity.",
+   "p": 12
   },
   {
    "h": "Historical Resistance and Modern Hurdles",
@@ -294,12 +593,48 @@
    },
    "p": 14,
    "pic": {
-    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-9-99e6e661.jpg",
+    "f": "1sCTqpoNlBorijZXq9cWESTJ6cSj44B09/p/1-24-80e861ad.jpg",
     "p": 14,
     "w": 720,
-    "h": 134,
-    "cap": "Platters with traditional food and ingredients"
+    "h": 123,
+    "cap": "Traditional Bangladeshi food items and fruits"
    }
+  },
+  {
+   "h": "Our food reflects our land and resources.",
+   "t": "Fish is our main protein, like carp, rui, or hilsha. We also love milk-based sweets like roshogolla and shondesh. These foods are part of every celebration in our country.",
+   "ex": "Ask your mother which fish is the most common in your local market today.",
+   "slip": "Some think food is just for hunger. It is a way to share our culture with guests.",
+   "key": "Fish and sweets define our table.",
+   "p": 14
+  },
+  {
+   "h": "Fish is our main source of protein",
+   "t": "We eat many types of fish from our rivers and ponds. Fish gives our bodies the protein needed to grow strong. We have over forty common types that we enjoy daily.",
+   "ex": "Eating hilsha during the rainy season is a favorite tradition for many families.",
+   "slip": "Some think protein only comes from meat. Fish is a much more common source for us.",
+   "key": "Fish is the heart of our healthy diet.",
+   "show": {
+    "k": "bars",
+    "title": "Common fish types",
+    "a": [
+     "Rui",
+     "Katla",
+     "Magur",
+     "Chingri",
+     "Hilsha",
+     "Shutki"
+    ],
+    "b": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "p": 14
   },
   {
    "h": "Traditional Platters and Sweets",
@@ -332,14 +667,66 @@
    "p": 15
   },
   {
-   "h": "The Children's Songs poem",
-   "t": "This poem is a prayer written by Rudyard Kipling. Children make a promise to love and serve their country. They ask for the strength to do their duty and keep their heritage pure.",
-   "ex": "Just as you help your parents at home, the poem asks children to help their motherland.",
-   "slip": "Some think the poem is about adult labor. It is a prayer and pledge by children for their country's future.",
-   "key": "The poem is a child's promise to love and serve their country.",
+   "h": "Checking what we know through class activities",
+   "t": "We show our learning by answering questions about the text. We compare food in cities and villages to see differences. Talking with a partner helps us share our own food likes. This helps us understand our culture better.",
+   "ex": "In Dhaka, people eat fast food often. In a village, people eat fresh vegetables from their own garden.",
+   "slip": "Thinking there is only one right answer. Your own opinion is part of the discussion.",
+   "key": "Discussing ideas helps us learn more than reading alone.",
+   "show": {
+    "k": "flow",
+    "title": "How to master the lesson",
+    "a": [
+     "Read",
+     "Discuss",
+     "Compare",
+     "Answer"
+    ],
+    "b": [
+     "Read the text carefully",
+     "Talk with a partner",
+     "Look at city vs village",
+     "Write true or false"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Milk-based sweets are our traditional desserts",
+   "t": "After a meal, we often enjoy sweet treats. Most of these are made from milk. They are famous for their taste and are served during festivals.",
+   "ex": "We offer sweets to guests to show our hospitality and love.",
+   "slip": "People think sweets are only for birthdays. In our culture, they are for any happy gathering.",
+   "key": "Milk sweets are the pride of our cuisine.",
    "show": {
     "k": "parts",
-    "title": "The Poem's Meaning",
+    "title": "Popular milk sweets",
+    "a": [
+     "Roshogolla",
+     "Shondesh",
+     "Roshmalai",
+     "Gulab jam",
+     "Kalo jam",
+     "Chomchom"
+    ],
+    "b": [
+     "Soft white ball",
+     "Firm milk sweet",
+     "Small balls in milk",
+     "Fried brown sweet",
+     "Dark fried sweet",
+     "Elongated sweet"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The Children's Songs Poem",
+   "t": "Listen to children singing a poem by Rudyard Kipling. They promise to work hard and serve their motherland. They pray for pure history and strength to bear duty. Loving their nation makes them want to protect everyone. This promise is called a solemn pledge of loyalty.",
+   "ex": "Students promise to serve their motherland with head, heart, and hand.",
+   "slip": "Some think the poem is about adult labor. It is a prayer and pledge by children for their country's future.",
+   "key": "The Children's Songs express a solemn pledge of love, duty, and purity to the motherland.",
+   "show": {
+    "k": "parts",
+    "title": "Poem Themes",
     "a": [
      "Pledge",
      "Heritage",
@@ -347,13 +734,45 @@
      "Mirth"
     ],
     "b": [
-     "A serious promise",
-     "History and traditions",
-     "A heavy responsibility",
-     "Simple happiness"
+     "Promise of love and toil to the motherland",
+     "Pure history and traditions passed down",
+     "Burden or responsibility to bear",
+     "Happiness and laughter with no bitter springs"
     ]
    },
    "p": 16
+  },
+  {
+   "h": "Understanding the deep meaning of words in our poem",
+   "t": "When we read poems, some words have special, older meanings. A pledge is a serious promise you make to someone. Toil means doing very hard work for a long time. When a poet says lovest, they simply mean love. Thy is an old way of saying your.",
+   "ex": "You might pledge to study hard to help your village. Your toil in the fields will bring a good harvest.",
+   "slip": "Students often think thy means they. It actually means your.",
+   "key": "Poetic words often have simple meanings hidden inside.",
+   "p": 17
+  },
+  {
+   "h": "Learning about heritage and responsibility",
+   "t": "Heritage is the history and traditions passed down to us. Undefiled means something is pure and not spoiled by anything bad. A yoke is a wooden bar used to join oxen together. To bear the yoke means to take on a great responsibility.",
+   "ex": "We must protect our heritage of kindness. We bear the yoke of building a better future for Bangladesh.",
+   "slip": "Some think a yoke is just a tool. It represents the weight of duty.",
+   "key": "Our heritage is a treasure we must keep pure.",
+   "show": {
+    "k": "parts",
+    "title": "Understanding heavy words",
+    "a": [
+     "Heritage",
+     "Undefiled",
+     "Yoke",
+     "Bear the yoke"
+    ],
+    "b": [
+     "History and traditions",
+     "Pure and clean",
+     "Wooden ox-bar",
+     "Shouldering responsibility"
+    ]
+   },
+   "p": 17
   }
  ],
  "words": [
@@ -437,7 +856,7 @@
    "why": "Folk music consists of tunes, lyrics, and knowledge passed down orally for generations.",
    "p": 7,
    "lv": 1,
-   "s": 2
+   "s": 4
   },
   {
    "q": "Which materials are commonly used to craft traditional folk instruments?",
@@ -451,7 +870,7 @@
    "why": "Instruments are crafted from surrounding materials like animal skin, bamboo, and calabash.",
    "p": 8,
    "lv": 1,
-   "s": 3
+   "s": 8
   },
   {
    "q": "In which district was Dewan Hason Raja born?",
@@ -465,7 +884,7 @@
    "why": "Hason Raja was born in Teghoriya village of Lakshmansree Parghana, now Sunamganj.",
    "p": 9,
    "lv": 1,
-   "s": 4
+   "s": 12
   },
   {
    "q": "What does the Bangla word 'naksha' mean?",
@@ -479,7 +898,7 @@
    "why": "The name Nakshi Kantha was taken from the Bangla word naksha which means artistic pattern.",
    "p": 10,
    "lv": 1,
-   "s": 5
+   "s": 13
   },
   {
    "q": "Which book by Jasimuddin made Nakshi Kantha extremely popular?",
@@ -493,7 +912,7 @@
    "why": "The name became popular after Jasimuddin's poem 'Nakshi Kanthar Math' was published in 1929.",
    "p": 10,
    "lv": 1,
-   "s": 5
+   "s": 13
   },
   {
    "q": "Where can you primarily find Nakshi Kanthas produced commercially today?",
@@ -507,7 +926,7 @@
    "why": "They are produced commercially and can be found in many expensive handicraft shops in cities.",
    "p": 10,
    "lv": 2,
-   "s": 6
+   "s": 19
   },
   {
    "q": "Approximately how many small ethnic groups live in Bangladesh?",
@@ -521,7 +940,7 @@
    "why": "Bangladesh is home to more than 50 small ethnic groups including Chakma, Marma, and Tripura.",
    "p": 12,
    "lv": 1,
-   "s": 7
+   "s": 20
   },
   {
    "q": "What global issue threatens many ethnic languages in Bangladesh?",
@@ -535,7 +954,7 @@
    "why": "This global issue is known as language death, where languages disappear at an alarming rate.",
    "p": 12,
    "lv": 1,
-   "s": 7
+   "s": 20
   },
   {
    "q": "Who led the Santhal Rebellion during British colonial rule?",
@@ -549,7 +968,7 @@
    "why": "Leaders like Sidhu and Kanu led uprisings such as the Santhal Rebellion.",
    "p": 12,
    "lv": 1,
-   "s": 8
+   "s": 23
   },
   {
    "q": "What major dam construction in 1957 relocated surrounding ethnic residents?",
@@ -563,7 +982,7 @@
    "why": "Due to the construction of Kaptai Dam in 1957, people living in surrounding areas were relocated.",
    "p": 13,
    "lv": 1,
-   "s": 8
+   "s": 23
   },
   {
    "q": "What is the main source of protein in Bangladeshi cuisine?",
@@ -577,7 +996,7 @@
    "why": "Fish is the main source of protein, with more than 40 types commonly available.",
    "p": 14,
    "lv": 1,
-   "s": 9
+   "s": 24
   },
   {
    "q": "When is panta ilish traditionally eaten in Bangladesh?",
@@ -591,7 +1010,7 @@
    "why": "Panta ilish is a popular dish on Pohela Boishakh, served with fried hilsha and accompaniments.",
    "p": 14,
    "lv": 1,
-   "s": 10
+   "s": 27
   },
   {
    "q": "What are traditional Bangladeshi sweets mostly based on?",
@@ -605,7 +1024,7 @@
    "why": "Sweets of Bangladesh are mostly milk-based, such as roshogolla, shondesh, and roshmalai.",
    "p": 15,
    "lv": 1,
-   "s": 10
+   "s": 27
   },
   {
    "q": "What festival celebrates traditional cakes (pithas) in winter?",
@@ -619,7 +1038,7 @@
    "why": "During winter Pitha Utsab, meaning pitha festival, events are organized by different groups.",
    "p": 14,
    "lv": 1,
-   "s": 10
+   "s": 27
   },
   {
    "q": "Who wrote the poem 'The Children’s Songs'?",
@@ -633,7 +1052,7 @@
    "why": "The poem 'The Children’s Songs' is authored by Rudyard Kipling.",
    "p": 17,
    "lv": 1,
-   "s": 11
+   "s": 30
   },
   {
    "q": "In the poem 'The Children’s Songs', what does 'yoke' symbolise?",
@@ -647,7 +1066,7 @@
    "why": "Word notes define yoke as a piece of wood holding oxen together, and bear the yoke as shouldering responsibility.",
    "p": 17,
    "lv": 2,
-   "s": 11
+   "s": 30
   },
   {
    "q": "What does 'undefiled' mean in the context of the poem?",
@@ -661,7 +1080,7 @@
    "why": "Word notes explicitly define undefiled as pure.",
    "p": 17,
    "lv": 1,
-   "s": 11
+   "s": 30
   }
  ],
  "fill": [],
@@ -787,53 +1206,53 @@
  "scenes": [],
  "acts": [
   {
-   "k": "story",
-   "at": 6,
-   "title": "What do you do?",
-   "text": "Your aunt wants a special gift for her friend in the city. What should you suggest?",
-   "options": [
-    {
-     "t": "Buy a factory-made blanket",
-     "ok": false,
-     "say": "That is not a traditional gift."
-    },
-    {
-     "t": "Buy a handmade Nakshi Kantha",
-     "ok": true,
-     "say": "Correct, it supports local craft and is a beautiful gift."
-    }
-   ]
-  },
-  {
    "k": "pickall",
-   "at": 9,
-   "title": "Tap everything that is a common fish in Bangladesh",
-   "text": "Which of these are common sources of protein in our country?",
+   "at": 24,
+   "title": "Tap all common Bangladeshi fish mentioned in the text",
+   "text": "Identify which of these fish are mentioned in traditional Bangladeshi cuisine.",
    "options": [
     {
-     "t": "Carp",
+     "t": "Hilsha",
      "ok": true,
-     "say": "Yes, this is a common fish."
+     "say": "Hilsha is very popular and widely eaten in Bangladesh."
     },
     {
      "t": "Rui",
      "ok": true,
-     "say": "Yes, this is a common fish."
+     "say": "Rui is a very common freshwater carp."
     },
     {
-     "t": "Pizza",
+     "t": "Salmon",
      "ok": false,
-     "say": "No, that is not a traditional fish."
+     "say": "Salmon is not a traditional local fish mentioned in the lesson."
     },
     {
-     "t": "Hilsha",
+     "t": "Katla",
      "ok": true,
-     "say": "Yes, this is a very popular fish."
+     "say": "Katla is a common freshwater fish in Bangladesh."
     },
     {
-     "t": "Magur",
+     "t": "Tuna",
+     "ok": false,
+     "say": "Tuna is not one of the traditional freshwater fish featured in the lesson."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 19,
+   "title": "Buying a Nakshi Kantha",
+   "text": "Anika wants to buy a traditional Nakshi Kantha for her grandmother. Where should she look?",
+   "options": [
+    {
+     "t": "In an expensive city handicraft shop",
      "ok": true,
-     "say": "Yes, this is a common fish."
+     "say": "Correct! Nakshi Kanthas are produced commercially and sold in city handicraft shops."
+    },
+    {
+     "t": "In a modern plastic toy shop",
+     "ok": false,
+     "say": "Incorrect. Nakshi Kanthas are textile crafts sold in handicraft markets."
     }
    ]
   }

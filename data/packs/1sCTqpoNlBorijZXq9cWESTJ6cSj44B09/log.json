@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-02T09:15:49.662Z",
+  "at": "2027-01-02T16:30:04.916Z",
   "title": "A Glimpse of Our Culture",
   "from": 6,
   "to": 17,
@@ -13,28 +13,40 @@
    {
     "from": 6,
     "to": 17,
-    "steps": 12,
+    "steps": 33,
     "q": 17,
     "asked": 18,
     "d3": 0
    }
   ],
-  "steps": 12,
+  "steps": 33,
   "q": 17,
   "d3": 0,
   "pagesAdded": [
    6
   ],
-  "facts": 0,
-  "added": 10,
+  "facts": 31,
+  "added": 18,
   "found": [
    {
     "p": 6,
     "t": "Unit One is titled A Glimpse of Our Culture and features illustrations of traditional items including a flute, a drum-like instrument, a food platter, and an embroidered kantha."
    },
    {
+    "p": 6,
+    "t": "The unit learning outcomes are to read and understand texts through silent reading, infer meaning from context, describe Bangladeshi culture, ask and answer questions, write answers to questions, and "
+   },
+   {
+    "p": 7,
+    "t": "Keywords include people's music, oral tradition, self-expression, instruments, and migration."
+   },
+   {
     "p": 7,
     "t": "Mentioned genres include Palligiti, Bhatiwali, Jari, Sari, Gambhira, Lalon Giti, Paalagan, and the songs of Hason Raja."
+   },
+   {
+    "p": 8,
+    "t": "Gambhira, Lalon Giti, Paalagan, and Hason Raja songs embody the self-expression of the people."
    },
    {
     "p": 8,
@@ -46,15 +58,31 @@
    },
    {
     "p": 10,
-    "t": "An excerpt from The Field of the Embroidered Quilt (Nakshi Kanthar Math) by Jasimuddin, translated by E.M. Milford, describes a woman working through the night on an embroidered quilt capturing joy, s"
+    "t": "Milford, describes a woman working through the night on an embroidered quilt capturing joy, sorrow, and Rupai's life story."
+   },
+   {
+    "p": 10,
+    "t": "The indigenous craft of rural Bangladesh gained popularity after Jasimuddin's 1929 poem."
+   },
+   {
+    "p": 10,
+    "t": "Traditional kanthas use old or new cloth and thread in regions like Mymensingh, Jamalpur, Rajshahi, Faridpur, Bogura, and Jashore."
+   },
+   {
+    "p": 11,
+    "t": "Nakshi Kanthas are produced commercially and sold in expensive city handicraft shops due to colorful patterns and designs."
+   },
+   {
+    "p": 12,
+    "t": "Bangladesh is home to over 50 small ethnic groups including the Chakma, Marma, and Tripura, living in northern/southeastern flatlands and the Chittagong Hill Tracts. These groups have distinct lifesty"
    },
    {
     "p": 12,
     "t": "The government includes ethnic languages in pre-primary and primary education."
    },
    {
-    "p": 12,
-    "t": "The UN warning one language dies every two weeks."
+    "p": 13,
+    "t": "Educational efforts face hurdles like a shortage of trained teachers and resources for higher education in ethnic languages."
    },
    {
     "p": 14,
@@ -65,8 +93,12 @@
     "t": "Sweets in Bangladesh are mostly milk-based, including roshogolla, shondesh, roshmalai, gulab jam, kalo jam, and chomchom."
    },
    {
+    "p": 15,
+    "t": "Activities include True/False questions, pair discussions on food preferences, urban versus rural food differences, and text comprehension questions."
+   },
+   {
     "p": 17,
-    "t": "Yoke as a piece of wood holding oxen together during ploughing or pulling a cart, and bear the yoke as shoulder the great responsibility."
+    "t": "Word notes for the poem define pledge as make a promise, toil as hard work, lovest as love, thy as your, undefiled as pure, heritage as history, traditions and qualities of a country, yoke as a piece "
    }
   ],
   "left": [
@@ -75,69 +107,36 @@
     "t": "Unit One is titled A Glimpse of Our Culture and features illustrations of traditional items including a flute, a drum-like instrument, a food platter, and an embroidered kantha."
    },
    {
-    "p": 8,
-    "t": "Traditional tunes are fading due to migration to cities, but still survive in mainstream films and music albums."
-   },
-   {
-    "p": 8,
-    "t": "Translations of Hason Raja's song Loke Bole Bole Re and a Bhawaiya song featured in the film Asiya by Fateh Lohani reflect themes of mortality, transience, and emotional depth."
-   },
-   {
     "p": 10,
-    "t": "An excerpt from The Field of the Embroidered Quilt (Nakshi Kanthar Math) by Jasimuddin, translated by E.M. Milford, describes a woman working through the night on an embroidered quilt capturing joy, s"
-   },
-   {
-    "p": 12,
-    "t": "The government includes ethnic languages in pre-primary and primary education."
-   },
-   {
-    "p": 12,
-    "t": "The UN warning one language dies every two weeks."
-   },
-   {
-    "p": 14,
-    "t": "Fish is the main protein source with over 40 common types including carp, rui, katla, magur, chingri, hilsha, and dried fish (shutki)."
-   },
-   {
-    "p": 15,
-    "t": "Sweets in Bangladesh are mostly milk-based, including roshogolla, shondesh, roshmalai, gulab jam, kalo jam, and chomchom."
-   },
-   {
-    "p": 17,
-    "t": "Yoke as a piece of wood holding oxen together during ploughing or pulling a cart, and bear the yoke as shoulder the great responsibility."
+    "t": "Milford, describes a woman working through the night on an embroidered quilt capturing joy, sorrow, and Rupai's life story."
    }
   ],
-  "readIn": 19,
-  "writtenIn": 491,
+  "readIn": 0,
+  "writtenIn": 101,
   "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2",
   "clock": {
-   "read": [
-    1,
-    18,
-    1
-   ],
    "3d": [
     1,
-    3,
-    0
+    39,
+    11
    ],
    "add": [
-    2,
-    22,
-    0
+    5,
+    34,
+    11
    ],
    "check": [
+    5,
     2,
-    17,
-    431
+    0
    ]
   },
   "score": 100,
   "before": 90,
-  "better": "gemini-3.1-flash-lite",
-  "pics": 12,
-  "ex": 12,
+  "better": "gemini-3.6-flash",
+  "pics": 27,
+  "ex": 33,
   "v": 2
  }
 }
