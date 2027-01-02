@@ -1,0 +1,1361 @@
+{
+ "book": "1WoWmdTrTjHUmb6kgm8CS42QdskyZEjHq",
+ "no": 1,
+ "title": "Lower Organisms",
+ "lang": "en",
+ "from": 6,
+ "to": 16,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:44:58.046Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You wash your hands before eating, but can you see the tiny germs living on your fingers without special tools?",
+ "goal": "You will be able to identify lower organisms, understand their helpful and harmful roles, and name ways to prevent infectious diseases.",
+ "summary": [
+  {
+   "h": "Lower organisms include tiny and larger living things like viruses, bacteria, fungi, algae, and amoeba.",
+   "t": "Look at pond water under a powerful microscope to see things moving that your eyes miss. Some of these are tiny and invisible to the naked eye. Certain fungi and algae are large enough to see without a lens. Because they are simple and ancient, we call them lower organisms.",
+   "ex": "Green patches floating on a village pond in Bangladesh contain algae that you can see without a microscope.",
+   "slip": "Many think all lower organisms are bad. In fact, many are helpful to the environment.",
+   "key": "Lower organisms include both microscopic and visible simple living things.",
+   "show": {
+    "k": "tree",
+    "title": "Lower Organisms",
+    "a": [
+     "Invisible Microorganisms",
+     "Visible and Microscopic"
+    ],
+    "b": [
+     "Virus, Bacteria, Amoeba",
+     "Algae, Fungi"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Some lower organisms can be seen with your eyes while others need a microscope",
+   "t": "Look at the green scum on a pond or mold on old bread. You can see these patches with your eyes. But the single tiny cells inside them are too small, so we use a microscope to see them. Because they are so small and simple, we call them lower organisms.",
+   "ex": "In a village pond in Sylhet, you can see green algae floating on top without any lens.",
+   "slip": "Many think all lower organisms are microscopic. In fact, some fungi and algae grow large enough to see easily.",
+   "key": "Some lower organisms are visible, while others need a microscope.",
+   "show": {
+    "k": "compare",
+    "title": "Visible lower organisms | Microscopic lower organisms",
+    "a": [
+     "How to see them",
+     "Example",
+     "Where to find them"
+    ],
+    "b": [
+     "With your eyes",
+     "Green pond scum",
+     "Surface of water and food"
+    ],
+    "c": [
+     "With a microscope",
+     "Single tiny cells",
+     "Hidden deep inside"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Microbiologists classify lower organisms into three kingdoms based on cell structure.",
+   "t": "Examine how cells are built inside these tiny forms. Scientists divide them into three kingdoms called Akaryota, Prokaryota, and Eukaryota. This classification depends on whether they lack cells entirely, lack an organized nucleus, or possess a true cell structure.",
+   "ex": "Viruses belong to Akaryota because they do not have a standard cell structure.",
+   "slip": "Students often think all germs have normal cell parts. Viruses are acellular and lack cell walls and organized nuclei.",
+   "key": "Microorganisms are grouped into Akaryota, Prokaryota, and Eukaryota kingdoms.",
+   "show": {
+    "k": "flow",
+    "title": "The Three Kingdoms",
+    "a": [
+     "Akaryota",
+     "Prokaryota",
+     "Eukaryota"
+    ],
+    "b": [
+     "Acellular, like viruses",
+     "Primitive cell without organized nucleus",
+     "True cell like algae and fungi"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Fungi damage crops and cause ringworm on skin",
+   "t": "Notice how damp wood rots and round itchy patches appear on skin during summer. Fungi grow on these surfaces and eat the materials. They spoil our stored crops and cause skin diseases like ringworm because they love warm and wet places.",
+   "ex": "A wooden bench left out in the monsoon rains in Dhaka gets covered in soft, damaging fungal patches.",
+   "slip": "Some think fungi only live on dead bread. In fact, they also attack living skin and healthy wood.",
+   "key": "Fungi cause ringworm and damage wood and crops.",
+   "show": {
+    "k": "parts",
+    "title": "Harmful effects of fungi",
+    "a": [
+     "Wood rot",
+     "Crop damage",
+     "Ringworm"
+    ],
+    "b": [
+     "Fungi break down wooden structures",
+     "Fungi spoil stored food grains",
+     "Fungi cause itchy skin patches"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Microorganisms have a simple cell structure without a true nucleus",
+   "t": "Look at pond water under a microscope to see tiny life forms. Their cells lack a defined nucleus inside a membrane. Because they are ancient and simple, we call them primitive microorganisms.",
+   "ex": "Bacteria in your yogurt are primitive organisms like this.",
+   "slip": "Some think all tiny cells have a proper nucleus. In fact, primitive microorganisms keep their genetic material free in the cell.",
+   "key": "Primitive microorganisms have no true nuclear membrane.",
+   "show": {
+    "k": "compare",
+    "title": "Primitive cell | Normal cell",
+    "a": [
+     "Nucleus",
+     "Age on earth",
+     "Structure"
+    ],
+    "b": [
+     "No membrane around it",
+     "Created very early",
+     "Simple and basic"
+    ],
+    "c": [
+     "Has a clear membrane",
+     "Evolved much later",
+     "Complex and organized"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Viruses are simple acellular parasites made only of protein and nucleic acid.",
+   "t": "Imagine a tiny particle that is completely inactive outside a living body. Inside a host cell, it comes alive and multiplies. It has no cell wall or organized nucleus. Because it is made only of protein and nucleic acid, we call it a virus.",
+   "ex": "A bacteriophage is a common virus that infects bacteria in water bodies.",
+   "slip": "Some think viruses live independently like plants. They are true parasites showing life properties only inside a host.",
+   "key": "Viruses are acellular parasites made of protein and nucleic acid.",
+   "p": 8
+  },
+  {
+   "h": "Bacteria are unicellular microscopic organisms classified by their shapes.",
+   "t": "Look at single-celled germs under a high-power lens to see their different forms. Some are round, some are rod-shaped, some bend, and others are spiral. Because they are single-celled and have a primitive nucleus, we call them bacteria.",
+   "ex": "Bacillus bacteria have a rod shape and can be found in soil and water.",
+   "slip": "People think all bacteria look the same. They are classified by shape into coccus, bacillus, comma, and spirillum.",
+   "key": "Bacteria are unicellular microorganisms with primitive nuclei classified by shape.",
+   "show": {
+    "k": "tree",
+    "title": "Bacteria Shapes",
+    "a": [
+     "Coccus",
+     "Bacillus",
+     "Comma",
+     "Spirillum"
+    ],
+    "b": [
+     "Round",
+     "Rod",
+     "Bend rod",
+     "Spiral"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Bacteria help the environment and industry but also cause serious human diseases.",
+   "t": "Think about how milk turns into curd or how jute fibres are separated in water. Helpful bacteria do this work, along with decomposition and nitrogen fixation. However, other harmful bacteria cause diseases like tuberculosis, cholera, and typhoid.",
+   "ex": "Farmers in Bangladesh rely on helpful soil bacteria for nitrogen fixation in paddy fields.",
+   "slip": "Some believe bacteria only cause illness. Many are essential for making curds and genetic engineering.",
+   "key": "Bacteria perform useful tasks like decomposition while also causing diseases.",
+   "show": {
+    "k": "compare",
+    "title": "Helpful | Harmful Bacteria",
+    "a": [
+     "Role",
+     "Examples"
+    ],
+    "b": [
+     "Curd making, nitrogen fixation",
+     "Decomposition, jute separation"
+    ],
+    "c": [
+     "Tuberculosis, cholera",
+     "Typhoid"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Fungi are non-green plants used in food and medicine that can also cause infections.",
+   "t": "Observe bread left in a damp place until a fuzzy growth appears on it. This non-green plant lacks chlorophyll and takes food from dead matter or hosts. We call it fungus, which gives us medicine like penicillin, bread yeast, and mushrooms, but also causes ringworm.",
+   "ex": "Mushrooms bought at a local market in Dhaka are edible fungi.",
+   "slip": "Students often think fungi make their own food. They are non-green and heterotrophic or saprophytic.",
+   "key": "Fungi are non-green plants used in food and medicine that can cause skin infections.",
+   "show": {
+    "k": "flow",
+    "title": "Uses and Effects of Fungi",
+    "a": [
+     "Penicillin",
+     "Yeast",
+     "Mushrooms",
+     "Ringworm"
+    ],
+    "b": [
+     "Medicine",
+     "Bread making",
+     "Food source",
+     "Skin infection"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Some algae cause Red Rust disease in tea plants",
+   "t": "Look at the orange patches on tea leaves in a garden. Certain algae grow on these leaves and take their nutrients. This spoils the leaves and causes a plant sickness known as Red Rust.",
+   "ex": "Tea gardens in Srimangal must be checked regularly for orange algal spots on the leaves.",
+   "slip": "Some think all algae live only in water and help plants. In fact, some land algae attack crops and cause diseases.",
+   "key": "Some algae cause diseases like Red Rust in tea.",
+   "show": {
+    "k": "flow",
+    "title": "Red Rust in tea",
+    "a": [
+     "Algae spores",
+     "Leaf surface",
+     "Nutrient loss",
+     "Red Rust"
+    ],
+    "b": [
+     "Land on tea leaves",
+     "Grow in damp weather",
+     "Algae take plant food",
+     "Orange patches appear"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Algae are chlorophillous plants, and amoeba are single-celled protists using pseudopodia.",
+   "t": "Look at pond scum that feels slippery and green in the sunlight. These chlorophillous, autophytic plants are algae, used to make products like algin for ice cream. In the same water, watch microscopic amoeba move and feed by extending finger-like parts called pseudopodia.",
+   "ex": "Algin extracted from marine algae is used to thicken ice cream in factories.",
+   "slip": "Some think amoeba have permanent legs. They move and catch food using temporary finger-like pseudopodia.",
+   "key": "Algae are green aquatic plants, while amoeba move using pseudopodia.",
+   "show": {
+    "k": "compare",
+    "title": "Algae | Amoeba",
+    "a": [
+     "Type",
+     "Feature",
+     "Use or Action"
+    ],
+    "b": [
+     "Algae",
+     "Chlorophillous plant",
+     "Makes food, used for algin"
+    ],
+    "c": [
+     "Amoeba",
+     "Protist cell",
+     "Moves using pseudopodia"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Fungal infections spread easily from person to person",
+   "t": "Touch someone who has an itchy ringworm patch and you might get it too. The tiny fungal spores pass from their skin or clothes to yours. We call an infection contagious when it spreads by direct touch or shared items.",
+   "ex": "Sharing a school uniform towel with a friend can pass a skin infection to you.",
+   "slip": "Many think skin diseases stay only on one person. In fact, they jump easily through shared clothes and towels.",
+   "key": "Fungal infections are contagious; avoid contact with infected persons or their belongings.",
+   "show": {
+    "k": "flow",
+    "title": "How a fungal infection spreads",
+    "a": [
+     "Infected person",
+     "Shared items",
+     "Direct touch",
+     "New infection"
+    ],
+    "b": [
+     "Has active ringworm spores",
+     "Clothes or towels carry spores",
+     "Healthy skin touches spores",
+     "New itchy patch starts"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Entamoeba is an intestinal parasite that causes amoebic dysentery.",
+   "t": "Consider tiny organisms living inside human intestines. When conditions get harsh, they form hard cysts to survive. Because this single-celled parasite invades the gut and causes painful stomach illness, we call it Entamoeba.",
+   "ex": "Drinking untreated pond water can transfer Entamoeba cysts into the human digestive tract.",
+   "slip": "People think dysentery always comes from heavy food. It can be caused by Entamoeba parasites spreading through contaminated water.",
+   "key": "Entamoeba is an intestinal parasite forming cysts that cause amoebic dysentery.",
+   "p": 11
+  },
+  {
+   "h": "Entamoeba lives in human intestines and causes dysentery",
+   "t": "Feel a sharp pain in your belly with bloody stool when you are sick. A tiny single-celled parasite called Entamoeba lives inside your gut. It divides to make more cells or forms tough coats called cysts when conditions turn bad, causing amoebic dysentery.",
+   "ex": "Drinking tube-well water polluted with waste can introduce Entamoeba into your stomach in rural areas.",
+   "slip": "Many think stomach pain always comes from bad food. In fact, tiny parasites like Entamoeba cause amoebic dysentery.",
+   "key": "Entamoeba is a unicellular parasite causing amoebic dysentery.",
+   "show": {
+    "k": "parts",
+    "title": "Entamoeba survival and disease",
+    "a": [
+     "Intestine home",
+     "Cell division",
+     "Cyst formation",
+     "Dysentery"
+    ],
+    "b": [
+     "Lives inside human gut",
+     "Multiplies rapidly",
+     "Survives hard times",
+     "Causes bloody stool"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Bacteria enter our body through dirty hands and bad food",
+   "t": "Eat street food without washing your hands after playing outside. Tiny bacteria stick to your fingers and enter your mouth with the food. Air-borne bacterial spores also float into your nose, bringing sickness inside.",
+   "ex": "Eating fuchka with unwashed hands after a football match in the village field transfers bacteria.",
+   "slip": "Some think germs only live in dirty water. In fact, they hide on your unwashed hands and in the air.",
+   "key": "Bacteria enter the body through dirty hands, contaminated food, or air-borne spores.",
+   "show": {
+    "k": "flow",
+    "title": "How bacteria enter the body",
+    "a": [
+     "Dirty hands",
+     "Bad food",
+     "Air spores",
+     "Body entry"
+    ],
+    "b": [
+     "Hold mud and germs",
+     "Carries hidden bacteria",
+     "Float into the nose",
+     "Infection starts inside"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Entamoeba survives tough conditions by forming protective cysts",
+   "t": "When food or water is scarce, this parasite builds a hard shell. This resting stage is a cyst that protects it from harm. Inside the human intestine, it grows and divides rapidly.",
+   "ex": "Cysts can stay alive in dry soil near ponds in Dhaka for many days.",
+   "slip": "Many think parasites die quickly outside the body. In reality, encysted forms stay safe for a long time.",
+   "key": "Cysts protect parasites in harsh conditions.",
+   "show": {
+    "k": "flow",
+    "title": "Cyst formation stages",
+    "a": [
+     "Active cell",
+     "Hard shell forms",
+     "Resting cyst",
+     "New growth"
+    ],
+    "b": [
+     "Lives in gut",
+     "Prepares for harsh times",
+     "Survives outside body",
+     "Infects new host"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Entamoeba lives inside the human large intestine",
+   "t": "Look at how food digests inside your belly every day. Sometimes tiny single-celled creatures enter this warm place with bad water. They stay in the large intestine and feed on food there. This tiny animal is called Entamoeba.",
+   "ex": "Drinking tube-well water that has not been boiled can carry these tiny parasites into your stomach.",
+   "slip": "Students often think all germs live only on the skin. In fact, Entamoeba lives deep inside the warm moist human gut.",
+   "key": "Entamoeba is a tiny gut parasite.",
+   "show": {
+    "k": "flow",
+    "title": "How Entamoeba reaches the intestine",
+    "a": [
+     "Unclean water",
+     "Mouth and throat",
+     "Stomach digestion",
+     "Large intestine"
+    ],
+    "b": [
+     "Germs enter inside drops",
+     "Swallowed down the neck",
+     "Passes the acid bath",
+     "Settles in the lower gut"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Entamoeba makes people sick with dysentery",
+   "t": "When you eat spoiled food, your tummy hurts and going to the toilet hurts too. Entamoeba damages the walls of your large intestine. This illness makes watery and bloody stool, which is called dysentery.",
+   "ex": "A child in a village near Dhaka gets severe tummy cramps and frequent runny stool after eating unwashed street food.",
+   "slip": "Some think all bellyaches mean you ate too much rice. Sharp pain with blood comes from parasites like Entamoeba.",
+   "key": "Entamoeba causes painful amoebic dysentery.",
+   "show": {
+    "k": "flow",
+    "title": "How Entamoeba causes sickness",
+    "a": [
+     "Parasite enters gut",
+     "Attacks gut wall",
+     "Pain and bleeding",
+     "Amoebic dysentery"
+    ],
+    "b": [
+     "It settles inside",
+     "It digs into tissue",
+     "Your belly hurts a lot",
+     "The sickness starts fully"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Entamoeba multiplies by splitting in two",
+   "t": "Watch how a drop of water spreads out when it hits the floor. Inside the human body, one single Entamoeba cell grows larger. Then it pinches in the middle and separates into two new cells. This quick way of making more of itself is called cell division.",
+   "ex": "Within one day in a warm intestine, one single parasite can divide many times to form a large group.",
+   "slip": "People think tiny germs lay eggs like birds do. In fact, single-celled animals simply split their own bodies in half.",
+   "key": "Entamoeba multiplies fast through cell division.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of cell division",
+    "a": [
+     "Growing cell",
+     "Nucleus splits",
+     "Body pinches",
+     "Two new cells"
+    ],
+    "b": [
+     "Gets bigger inside",
+     "The center divides",
+     "Middle narrows down",
+     "Ready to eat more"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Entamoeba forms hard cysts when conditions are bad",
+   "t": "Feel how hard a dry seed feels before the monsoon rain arrives. When the human body gets too dry or cold for comfort, Entamoeba stops moving. It wraps itself in a thick round wall to stay safe. This hard resting ball is called a cyst.",
+   "ex": "A cyst can float in dry dust outside a tea stall in Sylhet for days until someone drinks it.",
+   "slip": "Some think germs die immediately outside the body. In fact, cysts protect them in harsh dry air.",
+   "key": "Cysts protect Entamoeba in adverse conditions.",
+   "show": {
+    "k": "flow",
+    "title": "How a cyst protects the parasite",
+    "a": [
+     "Harsh dry weather",
+     "Parasite shrinks",
+     "Hard wall forms",
+     "Resting cyst"
+    ],
+    "b": [
+     "Food starts to run low",
+     "It pulls its arms in",
+     "A thick cover grows",
+     "Safe from drying out"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Entamoeba creates many spores inside cysts",
+   "t": "Look at a dry puffball mushroom bursting into green dust in the yard. Inside its hard protective shell, the resting Entamoeba divides its center into tiny pieces. These small resting bits are called spores. This clever trick of making many tiny seeds inside a shell is sporulation.",
+   "ex": "Thousands of tiny spores wait inside one single cyst washed into a pond in Rajshahi.",
+   "slip": "Students think spores only grow on plants like ferns. Tiny animal parasites like Entamoeba use sporulation too.",
+   "key": "Sporulation creates many tiny spores inside cysts.",
+   "show": {
+    "k": "flow",
+    "title": "Process of sporulation",
+    "a": [
+     "Hard cyst formed",
+     "Inside splits",
+     "Many small spores",
+     "Ready to spread"
+    ],
+    "b": [
+     "Outer wall locks",
+     "Nucleus copies fast",
+     "Tiny specks form",
+     "Waiting for water"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Germs spread through dirty hands, contaminated water, air droplets, and direct contact.",
+   "t": "Notice how a cold passes from person to person when someone coughs without covering their mouth. Germs also travel on unwashed hands, stale food, and unclean drinking water. AIDS spreads through blood, needles, and unsafe contact.",
+   "ex": "Common colds spread quickly in crowded classrooms during winter in Bangladesh.",
+   "slip": "Some think germs only spread through air. They also spread through shaking hands and contaminated water.",
+   "key": "Germs spread via water, food, air droplets, and bodily contact.",
+   "show": {
+    "k": "tree",
+    "title": "Spread of Germs",
+    "a": [
+     "Water and Food",
+     "Air Droplets",
+     "Direct Contact"
+    ],
+    "b": [
+     "Contaminated water, stale food",
+     "Sneezing, coughing",
+     "Shaking hands, unsafe needles"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "AIDS is a fatal disease spread through blood and needles",
+   "t": "Notice how some serious illnesses cannot be cured easily. AIDS is a deadly disease that passes when infected blood enters a healthy body. It also spreads through dirty medical needles or unsafe personal relations.",
+   "ex": "Hospitals in Dhaka always use fresh disposable syringes to stop the spread of fatal blood diseases.",
+   "slip": "Many think AIDS spreads by sitting near a sick person. In fact, it only spreads through blood, needles, and body fluids.",
+   "key": "AIDS is a fatal disease spread through blood, needles, and immoral relationships.",
+   "show": {
+    "k": "parts",
+    "title": "How AIDS spreads",
+    "a": [
+     "Infected blood",
+     "Dirty needles",
+     "Unsafe relations"
+    ],
+    "b": [
+     "Transfusion of bad blood",
+     "Reusing unsterilized syringes",
+     "Immoral personal contact"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Healthy living practices and sanitary latrines prevent disease and germ contamination.",
+   "t": "Think about why we wash hands before eating and boil drinking water from ponds. Using sanitary latrines stops fecal matter from polluting soil and water. Keeping a balanced diet, trimming nails, and burying sick animals protect our health.",
+   "ex": "Tube-well water in rural Bangladesh should be tested or boiled if taken from open surface sources.",
+   "slip": "Some rely on village quacks when sick. One must always seek advice from a qualified doctor.",
+   "key": "Hygiene, safe water, balanced diet, and sanitary habits prevent diseases.",
+   "show": {
+    "k": "flow",
+    "title": "Disease Prevention",
+    "a": [
+     "Sanitary Latrines",
+     "Boiling Water",
+     "Hand Washing",
+     "Balanced Diet"
+    ],
+    "b": [
+     "Stop fecal contamination",
+     "Kill water germs",
+     "Remove surface bacteria",
+     "Build body immunity"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Wash hands and cover coughs to stop germs",
+   "t": "Rub soap on your hands and clean under your fingernails before eating. When you cough or sneeze, cover your mouth with a handkerchief or mask. This stops germs from flying out into the air or onto your food.",
+   "ex": "Before eating rice at home in Rajshahi, always wash your hands thoroughly with soap.",
+   "slip": "Some think water alone cleans dirty hands. In fact, you need soap to wash away invisible germs.",
+   "key": "Wash hands, trim nails, and use masks or handkerchiefs when coughing.",
+   "show": {
+    "k": "flow",
+    "title": "Stopping germ spread",
+    "a": [
+     "Wash hands",
+     "Trim nails",
+     "Cover cough"
+    ],
+    "b": [
+     "Soap removes germs",
+     "Dirt cannot hide",
+     "Stops germs in air"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Viruses have no cells and need another living body to grow",
+   "t": "Look at a tiny speck of dust dancing in a beam of sunlight. Viruses are even smaller than that and have no cells at all, so they cannot live on their own. They must enter a plant, animal, or human body to feed and multiply. When these tiny germs enter us, they cause sickness like the common cold.",
+   "ex": "When someone coughs in a crowded classroom in Dhaka, millions of invisible virus particles float through the air.",
+   "slip": "Some think a virus is a tiny animal. It is actually not a complete cell at all, but just a tiny packet of instructions.",
+   "key": "Viruses have no cells and must live inside other bodies.",
+   "show": {
+    "k": "flow",
+    "title": "How a virus attacks",
+    "a": [
+     "Floating germ",
+     "Entering the body",
+     "Finding a cell",
+     "Making more germs"
+    ],
+    "b": [
+     "Virus travels in the air",
+     "It enters through the nose or mouth",
+     "It attaches to a healthy living cell",
+     "It takes over the cell to multiply"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Bacteria, fungi, and amoeba are tiny living organisms all around us",
+   "t": "Touch the back of your hand and you touch millions of invisible living beings. Bacteria are tiny single-celled germs, fungi grow as soft threads like green mold on food, and amoeba is a shifting jelly-like creature in pond water. They are called lower organisms because their bodies are very simple compared to plants and animals.",
+   "ex": "Leave a piece of boiled rice in a warm bowl overnight, and white fungal threads will grow on it by morning.",
+   "slip": "Many believe all bacteria cause sickness. Most bacteria are actually harmless or even helpful to our world.",
+   "key": "Bacteria, fungi, and amoeba are simple lower organisms.",
+   "p": 14
+  },
+  {
+   "h": "Germs travel through water, air, and dirty hands to spread disease",
+   "t": "Touch a dusty desk and then rub your eye, and you might move invisible hitchhikers. Germs travel easily when carried by the wind, mixed in drinking water, or transferred from unwashed fingers to food. Once inside our body, they grow quickly and make us sick.",
+   "ex": "Drinking untreated tubewell water during flood season in a village often spreads waterborne diseases quickly.",
+   "slip": "Some think dirty water looks foul if it has germs. Clear pond water can still hide millions of harmful bacteria.",
+   "key": "Germs spread through air, water, and unwashed hands.",
+   "show": {
+    "k": "flow",
+    "title": "How germs travel to our body",
+    "a": [
+     "Dirty surface",
+     "Unwashed hands",
+     "Eating food",
+     "Getting sick"
+    ],
+    "b": [
+     "Germs rest on tables or pond water",
+     "Your fingers pick up the tiny germs",
+     "Germs enter your mouth with snacks",
+     "Germs multiply inside and cause fever"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Treat or bury sick animals to protect our health",
+   "t": "See a cow or chicken falling sick with a bad disease in the yard. If it dies, do not leave it in the open air. Treat it quickly or bury deep in the ground so germs do not spread to other animals and humans.",
+   "ex": "Farmers in rural Bangladesh bury dead poultry deep in the soil during bird flu outbreaks.",
+   "slip": "Many think dead animal bodies just rot away safely. In fact, open carcasses spread dangerous germs everywhere.",
+   "key": "Sick animals and birds should be treated or buried to prevent contamination.",
+   "show": {
+    "k": "flow",
+    "title": "Handling sick animals",
+    "a": [
+     "Sick animal",
+     "Vet treatment",
+     "Safe burial"
+    ],
+    "b": [
+     "Shows signs of disease",
+     "Medicine cures the sickness",
+     "Deep hole stops germs"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Fungi act as saprophytes by feeding on dead and rotting matter",
+   "t": "Look at an old piece of bread left in a damp corner until it turns fuzzy and black. Fungi cannot make their own food using sunlight, so they grow on dead plants and animals to absorb nutrients. Because they feed on decaying matter, we call them saprophytes.",
+   "ex": "Mushrooms sprouting on a rotting log in a shaded garden patch during the rainy season feed on the dead wood.",
+   "slip": "Some think fungi are plants that hunt for food. They do not hunt or make food, but absorb nutrients from dead material.",
+   "key": "Saprophytic fungi get their food from rotting dead matter.",
+   "p": 15
+  },
+  {
+   "h": "Algae are simple green organisms that make their own food in water",
+   "t": "Look at the green slippery layer floating on the surface of a village pond. That is algae, a simple lower organism with no true roots or leaves. Because it contains green pigment, it uses sunlight to make its own food just like plants do.",
+   "ex": "Green patches form on damp bricks near the tubewell in your courtyard after heavy monsoon rains.",
+   "slip": "Many think algae are slimy green moss. Moss has tiny leaves and stems, while algae are much simpler without true parts.",
+   "key": "Algae are simple green organisms that make food in water.",
+   "p": 15
+  },
+  {
+   "h": "Test your knowledge on lower organisms and disease control",
+   "t": "Answer questions about how algae and fungi live, and explain why germs can be both helpful and harmful. Write short answers about microbes and true parasites to prove you understand.",
+   "ex": "Students in Class 7 write answers about bread mold and bacteria tests in their science notebook.",
+   "slip": "Some think science is only for reading books. In fact, you must answer creative questions to check your learning.",
+   "key": "Creative questions test understanding of algae, fungi, and disease prevention.",
+   "show": {
+    "k": "parts",
+    "title": "Chapter Review Topics",
+    "a": [
+     "Algae and Fungi",
+     "Saprophytes",
+     "Disease Prevention",
+     "Dual Germs"
+    ],
+    "b": [
+     "Roles in nature",
+     "Feeding on dead matter",
+     "Keeping clean",
+     "Helpful vs harmful"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Identify bacterial diseases and observe mold under a microscope",
+   "t": "Look at exercises that ask you to name bacterial diseases and list virus parts. Take a piece of spoiled bread with mold and place it under a microscope to see the tiny threads.",
+   "ex": "Students in a Dhaka school lab look at black bread mold through a school microscope.",
+   "slip": "Many think practical tasks are too hard to do. In fact, looking at bread mold is simple and shows real fungi.",
+   "key": "Practical tasks include observing mold on bread under a microscope.",
+   "show": {
+    "k": "flow",
+    "title": "Practical microscope task",
+    "a": [
+     "Get moldy bread",
+     "Place on glass slide",
+     "Focus microscope",
+     "Observe threads"
+    ],
+    "b": [
+     "Find fuzzy green patch",
+     "Put sample under lens",
+     "Turn adjustment knob",
+     "See fungal hyphae"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Observe bread mold and plant leaves under a microscope",
+   "t": "Place a fuzzy green bread mold on a glass slide to view tiny threads. Next, look at a wrinkled plant leaf to see damaged cells. Through magnification, you discover hidden microscopic structures.",
+   "ex": "You can use a school microscope in your science lab in Rajshahi.",
+   "slip": "Some think you can see all mold details with bare eyes. In truth, lenses reveal the tiny threads clearly.",
+   "key": "Microscopes reveal hidden details of mold and leaves.",
+   "show": {
+    "k": "parts",
+    "title": "Practical microscope view",
+    "a": [
+     "Glass slide",
+     "Bread mold",
+     "Magnification",
+     "Cell details"
+    ],
+    "b": [
+     "Holds the specimen flat",
+     "Shows thread-like hyphae",
+     "Makes tiny things visible",
+     "Reveals damage and disease"
+    ]
+   },
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Microorganism",
+   "m": "A living thing too small to be seen without a microscope."
+  },
+  {
+   "w": "Akaryota",
+   "m": "Kingdom of acellular organisms like viruses."
+  },
+  {
+   "w": "Prokaryota",
+   "m": "Kingdom of primitive cells without an organized nucleus like bacteria."
+  },
+  {
+   "w": "Pseudopodia",
+   "m": "Finger-like extensions used by amoeba to move and feed."
+  },
+  {
+   "w": "Parasite",
+   "m": "An organism that lives in or on another living host."
+  },
+  {
+   "w": "Sanitary latrine",
+   "m": "A toilet facility that prevents waste from contaminating soil and water."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a virus made of?",
+   "a": "Protein and nucleic acid."
+  },
+  {
+   "q": "What are the shapes of bacteria?",
+   "a": "Coccus, bacillus, comma, and spirillum."
+  },
+  {
+   "q": "How does an amoeba move?",
+   "a": "Using pseudopodia."
+  },
+  {
+   "q": "Which parasite causes amoebic dysentery?",
+   "a": "Entamoeba."
+  },
+  {
+   "q": "What kingdom do bacteria belong to?",
+   "a": "Prokaryota."
+  },
+  {
+   "q": "Why are sanitary latrines important?",
+   "a": "To prevent fecal matter from contaminating soil and water."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which lower organism belongs to kingdom Akaryota?",
+   "o": [
+    "Virus",
+    "Bacterium",
+    "Amoeba",
+    "Alga"
+   ],
+   "a": 0,
+   "why": "Viruses are acellular and classified under Akaryota. Bacteria belong to Prokaryota.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What components make up a virus?",
+   "o": [
+    "Cell wall and nucleus",
+    "Protein and nucleic acid",
+    "Chlorophyll and cytoplasm",
+    "Cytoplasm and cell membrane"
+   ],
+   "a": 1,
+   "why": "Viruses consist only of protein and nucleic acid without cell walls.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What shape is a Coccus bacterium?",
+   "o": [
+    "Rod",
+    "Round",
+    "Spiral",
+    "Bend rod"
+   ],
+   "a": 1,
+   "why": "Coccus bacteria are spherical or round in shape.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which disease is caused by bacteria?",
+   "o": [
+    "Common cold",
+    "Ringworm",
+    "Cholera",
+    "Amoebic dysentery"
+   ],
+   "a": 2,
+   "why": "Cholera is caused by bacteria, while ringworm is fungal and colds are viral.",
+   "p": 9,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Which fungus is used to make bread?",
+   "o": [
+    "Mushroom",
+    "Yeast",
+    "Penicillium",
+    "Ringworm fungus"
+   ],
+   "a": 1,
+   "why": "Yeast is a fungus used in baking bread. Penicillium provides medicine.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "How does an amoeba move and capture food?",
+   "o": [
+    "Using flagella",
+    "Using cilia",
+    "Using pseudopodia",
+    "Using root hairs"
+   ],
+   "a": 2,
+   "why": "Amoeba use finger-like pseudopodia extensions to move and feed.",
+   "p": 10,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Where does Entamoeba live inside the human body?",
+   "o": [
+    "Lungs",
+    "Intestines",
+    "Blood vessels",
+    "Kidneys"
+   ],
+   "a": 1,
+   "why": "Entamoeba is an intestinal parasite residing in the digestive tract.",
+   "p": 11,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "How does AIDS spread?",
+   "o": [
+    "Coughing in air",
+    "Shaking hands",
+    "Blood and contaminated needles",
+    "Drinking pond water"
+   ],
+   "a": 2,
+   "why": "AIDS spreads through blood, needles, and unsafe sexual relationships, not air.",
+   "p": 12,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "What is the main purpose of a sanitary latrine?",
+   "o": [
+    "To make fertilizer",
+    "To prevent fecal contamination of soil and water",
+    "To generate biogas",
+    "To filter pond water"
+   ],
+   "a": 1,
+   "why": "Sanitary latrines keep human waste from polluting local water sources and soil.",
+   "p": 12,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "Which plant group contains chlorophyll and is autophytic?",
+   "o": [
+    "Fungi",
+    "Algae",
+    "Viruses",
+    "Bacteria"
+   ],
+   "a": 1,
+   "why": "Algae are chlorophillous and autophytic plants, unlike non-green fungi.",
+   "p": 10,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "What is a bacteriophage?",
+   "o": [
+    "A helpful bacterium",
+    "A virus that infects bacteria",
+    "A fungal spore",
+    "An algal cell"
+   ],
+   "a": 1,
+   "why": "Bacteriophage is a type of virus that attacks bacterial cells.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Which organism kingdom includes true cells like fungi and protozoa?",
+   "o": [
+    "Akaryota",
+    "Prokaryota",
+    "Eukaryota",
+    "Monera"
+   ],
+   "a": 2,
+   "why": "Eukaryota comprises true cell organisms such as algae, fungi, and protozoa.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What substance is extracted from marine algae to make ice cream?",
+   "o": [
+    "Penicillin",
+    "Algin",
+    "Yeast",
+    "Cellulose"
+   ],
+   "a": 1,
+   "why": "Algin is extracted from marine algae for commercial products like ice cream.",
+   "p": 10,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "What should be done with sick animals and birds to prevent disease spread?",
+   "o": [
+    "Ignore them",
+    "Treat or bury them",
+    "Sell them at the market",
+    "Release them in ponds"
+   ],
+   "a": 1,
+   "why": "Sick animals should be treated or buried safely to stop contamination.",
+   "p": 13,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "Which bacteria help in agriculture by fixing nitrogen?",
+   "o": [
+    "Typhoid bacteria",
+    "Cholera bacteria",
+    "Nitrogen fixing soil bacteria",
+    "Tuberculosis bacteria"
+   ],
+   "a": 2,
+   "why": "Beneficial soil bacteria perform nitrogen fixation to enrich soil fertility.",
+   "p": 9,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Why is boiling water from ponds recommended?",
+   "o": [
+    "To add minerals",
+    "To kill harmful germs and parasites",
+    "To make it cold",
+    "To remove salt"
+   ],
+   "a": 1,
+   "why": "Boiling destroys harmful microorganisms present in untreated surface water.",
+   "p": 13,
+   "lv": 2,
+   "s": 23
+  }
+ ],
+ "fill": [
+  {
+   "t": "Lower organisms include virus, bacteria, fungi, algae, and ___.",
+   "o": [
+    "amoeba",
+    "insects",
+    "plants"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Viruses are acellular organisms needing an electron ___.",
+   "o": [
+    "microscope",
+    "telescope",
+    "glass"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "A ___ is a common virus that infects bacteria.",
+   "o": [
+    "bacteriophage",
+    "coccus",
+    "yeast"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Rod-shaped bacteria are known as ___.",
+   "o": [
+    "Bacillus",
+    "Coccus",
+    "Spirillum"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Bacteria help in making curds and ___ fixation.",
+   "o": [
+    "nitrogen",
+    "oxygen",
+    "carbon"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Fungi lack chlorophyll and are heterotrophic or ___ plants.",
+   "o": [
+    "saprophytic",
+    "autophytic",
+    "chlorophillous"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Algin from marine algae is used in making ___.",
+   "o": [
+    "ice cream",
+    "bread",
+    "curd"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "Entamoeba lives in the intestines of humans and causes ___ dysentery.",
+   "o": [
+    "amoebic",
+    "bacillary",
+    "viral"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "Viral illnesses like common cold spread through sneezing and ___.",
+   "o": [
+    "coughing",
+    "shaking hands",
+    "sweating"
+   ],
+   "a": 0,
+   "s": 21
+  },
+  {
+   "t": "Boil water taken from ___ or rivers before drinking.",
+   "o": [
+    "ponds",
+    "tubewells",
+    "taps"
+   ],
+   "a": 0,
+   "s": 23
+  }
+ ],
+ "match": [
+  [
+   "Virus",
+   "Acellular parasite"
+  ],
+  [
+   "Coccus",
+   "Round bacterium"
+  ],
+  [
+   "Algae",
+   "Chlorophillous plant"
+  ],
+  [
+   "Entamoeba",
+   "Causes amoebic dysentery"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Helpful Organisms",
+   "Harmful Organisms"
+  ],
+  "items": [
+   [
+    "Nitrogen-fixing bacteria",
+    0
+   ],
+   [
+    "Yeast for bread",
+    0
+   ],
+   [
+    "Penicillin fungus",
+    0
+   ],
+   [
+    "Cholera bacteria",
+    1
+   ],
+   [
+    "Entamoeba parasite",
+    1
+   ],
+   [
+    "Ringworm fungus",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Kingdoms from simplest structure to true cell",
+  "items": [
+   "Akaryota (Viruses)",
+   "Prokaryota (Bacteria)",
+   "Eukaryota (Algae and Fungi)"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rimi noticed that a piece of moist bread left on the kitchen table for a few days developed a greyish-white powdery patch. Her younger brother touched it and later ate snacks without washing his hands.",
+   "parts": [
+    {
+     "q": "What kind of organism caused the patch on the bread?",
+     "m": 1,
+     "a": "Fungus."
+    },
+    {
+     "q": "Give two uses of this type of organism.",
+     "m": 2,
+     "a": "It is used to make medicine like penicillin and bread yeast."
+    },
+    {
+     "q": "Explain why this organism is classified as non-green.",
+     "m": 3,
+     "a": "It lacks chlorophyll, meaning it cannot make its own food through photosynthesis and is heterotrophic or saprophytic."
+    },
+    {
+     "q": "Describe four health precautions Rimi's brother should take to avoid germ-related illnesses.",
+     "m": 4,
+     "a": "He should wash his hands thoroughly with soap, trim his nails regularly, eat a balanced diet, and avoid touching infected materials."
+    }
+   ]
+  },
+  {
+   "stem": "During summer in a rural village in Bangladesh, water from open ponds was used for drinking when tubewells failed. Soon, several villagers suffered from stomach cramps and severe diarrhea.",
+   "parts": [
+    {
+     "q": "Name the microscopic parasite that often causes dysentery in such conditions.",
+     "m": 1,
+     "a": "Entamoeba."
+    },
+    {
+     "q": "How do germs usually enter the human body from contaminated water?",
+     "m": 2,
+     "a": "Through unwashed hands and contaminated food or water."
+    },
+    {
+     "q": "Explain why boiling pond water prevents these infections.",
+     "m": 3,
+     "a": "Boiling subjects the water to high heat, which kills harmful bacteria, viruses, and parasite cysts present in the pond."
+    },
+    {
+     "q": "Describe four ways villagers can prevent the spread of water-borne and germ-based diseases.",
+     "m": 4,
+     "a": "Use sanitary latrines to protect soil and water, boil drinking water, maintain personal hygiene like washing hands, and consult qualified doctors instead of quacks when ill."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Why should drinking water from a village pond in Bangladesh be boiled before consumption?",
+  "How can proper hand washing before meals prevent stomach infections in your home?"
+ ],
+ "scenes": [
+  {
+   "m": "bacteria",
+   "at": 6,
+   "say": "Look at the shape and cell wall of this bacterium."
+  },
+  {
+   "m": "virus",
+   "at": 5,
+   "say": "Observe the protein coat and genetic material inside the virus."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You see green floating patches on a pond near your house and wonder what they are.",
+   "options": [
+    {
+     "t": "Ignore it completely",
+     "ok": false,
+     "say": "You miss learning about simple algae and lower organisms."
+    },
+    {
+     "t": "Collect a drop to look at under a microscope",
+     "ok": true,
+     "say": "You discover tiny living algae and microorganisms in the water."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 7,
+   "title": "tap everything that bacteria do",
+   "text": "Select the tasks and effects caused by bacteria.",
+   "options": [
+    {
+     "t": "Make curds from milk",
+     "ok": true,
+     "say": "Helpful bacteria ferment milk into curd."
+    },
+    {
+     "t": "Cause tuberculosis",
+     "ok": true,
+     "say": "Harmful bacteria cause diseases like TB."
+    },
+    {
+     "t": "Perform nitrogen fixation",
+     "ok": true,
+     "say": "Soil bacteria fix nitrogen for plants."
+    },
+    {
+     "t": "Produce chlorophyll",
+     "ok": false,
+     "say": "Bacteria do not make chlorophyll; plants and algae do."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.8,
+   "y": 0.8,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 8,
+   "x": 0.8,
+   "y": 0.6,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 9,
+   "x": 0.8,
+   "y": 0.2,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 9,
+   "x": 0.8,
+   "y": 0.4,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 10,
+   "x": 0.7,
+   "y": 0.6,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 11,
+   "x": 0.3,
+   "y": 0.4,
+   "k": "q",
+   "i": 6
+  }
+ ]
+}

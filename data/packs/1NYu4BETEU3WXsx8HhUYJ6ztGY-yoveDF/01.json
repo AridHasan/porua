@@ -1,0 +1,2067 @@
+{
+ "book": "1NYu4BETEU3WXsx8HhUYJ6ztGY-yoveDF",
+ "no": 1,
+ "title": "Struggle for Liberation and Mass Movements of Bangladesh",
+ "lang": "en",
+ "from": 6,
+ "to": 28,
+ "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it, gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:48:56.182Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do we celebrate 21st February every year, and what does it have to do with our independence?",
+ "goal": "You can explain the key movements and events that led to the independence of Bangladesh.",
+ "summary": [
+  {
+   "h": "Bangladesh fought a long struggle for rights and freedom",
+   "t": "Look at the map of Bangladesh and think about the freedom we enjoy today. Our people faced many years of unfair political and economic control by West Pakistan. They stood up bravely to demand their rights and protect their identity through historic protests. This journey of courage and sacrifice is known as the struggle for liberation.",
+   "ex": "People in Dhaka gathered at Shaheed Minar to remember those who fought for freedom.",
+   "slip": "Some think our independence happened overnight. In truth, it was built on decades of continuous struggle.",
+   "key": "The struggle for liberation is the history of our fight for rights and freedom.",
+   "show": {
+    "k": "time",
+    "title": "Milestones of our struggle",
+    "a": [
+     "1952",
+     "1954",
+     "1958",
+     "1962",
+     "1969",
+     "1970",
+     "1971"
+    ],
+    "b": [
+     "Language Movement",
+     "General Election",
+     "Anti-military movement",
+     "Education Movement",
+     "Mass uprising",
+     "General elections",
+     "Liberation War"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The Language Movement established our right to our mother tongue.",
+   "t": "After 1947, Pakistan tried to impose Urdu on the majority Bangalee population. Students and intellectuals protested, leading to the sacrifice of martyrs on 21st February 1952. This struggle eventually forced the government to recognize Bangla as a state language.",
+   "ex": "Think of how you feel when you speak your mother tongue; it is part of your identity.",
+   "slip": "Some think the movement was only about language, but it was also about identity and rights.",
+   "key": "The Language Movement was the first step in our struggle for rights.",
+   "show": {
+    "k": "time",
+    "title": "Language Movement Timeline",
+    "a": [
+     "1947",
+     "1948",
+     "1952",
+     "1956"
+    ],
+    "b": [
+     "Tamaddun Majlish formed",
+     "Jinnah declares Urdu",
+     "21st February martyrs",
+     "Bangla recognized"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The United Front election victory was a 'Ballot Revolution'.",
+   "t": "In 1954, political parties formed the United Front to defeat the oppressive Muslim League. Leaders like A.K. Fazlul Huq promised autonomy and development in a 21-point manifesto. The people voted overwhelmingly for them, showing they rejected the ruling party. This peaceful voting victory was called a 'Ballot Revolution'.",
+   "ex": "Voting with a ballot paper is like choosing a class captain by putting a paper in a box instead of fighting.",
+   "slip": "People often think this was a national election, but it was only for the East Bengal Provincial Assembly.",
+   "key": "The 1954 election proved that the people rejected the Muslim League through a ballot revolution.",
+   "show": {
+    "k": "compare",
+    "title": "Muslim League | United Front",
+    "a": [
+     "Seats won in 1954",
+     "Main promise",
+     "Leader type"
+    ],
+    "b": [
+     "9 seats",
+     "Maintain central rule",
+     "Ruling party"
+    ],
+    "c": [
+     "223 seats",
+     "21-point manifesto",
+     "People's alliance"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The Six-Point Movement demanded autonomy for East Pakistan.",
+   "t": "Sheikh Mujibur Rahman proposed six points in 1966 to regain rights for Bangalees. These points demanded a federal government where the province had control over its affairs. This was a direct challenge to the central government's exploitation.",
+   "ex": "Imagine your family having control over its own money instead of someone else taking it.",
+   "slip": "Some think the points were for independence, but they were for autonomy within Pakistan.",
+   "key": "The Six Points were the blueprint for our provincial autonomy.",
+   "show": {
+    "k": "tree",
+    "title": "Six-Point Demands",
+    "a": [
+     "Government",
+     "Currency",
+     "Taxation",
+     "Defense"
+    ],
+    "b": [
+     "Parliamentary democracy",
+     "Separate or controlled",
+     "State control",
+     "Provincial force"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "The 1969 Mass Uprising forced the government to resign.",
+   "t": "Students and the public protested against the Agartala Conspiracy Case and military rule. The killing of students like Asad turned the protest into a massive uprising. General Ayub Khan was forced to resign in 1969.",
+   "ex": "When many people stand together for a cause, they become unstoppable.",
+   "slip": "People often confuse the 1969 uprising with the 1971 war; 1969 led to the war.",
+   "key": "The 1969 uprising showed the power of united mass action.",
+   "show": {
+    "k": "flow",
+    "title": "Path to 1969 Uprising",
+    "a": [
+     "Agartala Case",
+     "Student protests",
+     "Martyrdom of Asad",
+     "Ayub resigns"
+    ],
+    "b": [
+     "False accusations",
+     "11-point demands",
+     "Mass uprising begins",
+     "Success for people"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The 1970 election was a step toward independence.",
+   "t": "The 1970 general election allowed the people to vote for their own rights. The Awami League won a landslide victory, proving the desire for autonomy. This result gave international legitimacy to the struggle for independence.",
+   "ex": "The election was like a national referendum on the future of the country.",
+   "slip": "Some think the election was for the whole of Pakistan, but it was for the National Assembly.",
+   "key": "The 1970 election was the final democratic step before the Liberation War.",
+   "show": {
+    "k": "bars",
+    "title": "1970 National Assembly Seats in East Pakistan",
+    "a": [
+     "Awami League",
+     "Other parties"
+    ],
+    "b": [
+     "167",
+     "2"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Establishment of Pakistan and political disparity from the start",
+   "t": "Look at the map of 1947 where East and West Pakistan were separated by one thousand miles of Indian territory. The ruling class in West Pakistan held all political power from the beginning. They made Karachi the capital instead of Dhaka and kept all prime minister and cabinet posts for themselves. This unfair political control is called political disparity.",
+   "ex": "Out of 211 central ministers between 1947 and 1971, only 95 were Bangalees.",
+   "slip": "Many think East Pakistanis shared equal power because both regions formed one country. In fact, West Pakistan concentrated all political power in its own hands.",
+   "key": "Though the Bangalees were the majority population, West Pakistan took all political power.",
+   "show": {
+    "k": "compare",
+    "title": "East Pakistan | West Pakistan",
+    "a": [
+     "Capital city",
+     "Cabinet posts",
+     "Political power"
+    ],
+    "b": [
+     "Dhaka",
+     "Very few",
+     "None"
+    ],
+    "c": [
+     "Karachi",
+     "Almost all",
+     "Total control"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Economic exploitation and transfer of wealth to West Pakistan",
+   "t": "Imagine working hard in the fields to grow valuable jute while someone else takes all the money. Most foreign exchange came from East Pakistan's jute exports. But the money funded West Pakistan's development while eastern farmers suffered. Head offices of banks and industries were in the west. Two thousand million dollars of export income were transferred there, showing economic disparity.",
+   "ex": "A famous symbolic poster showed a cow grazing in East Pakistan while being milked by a person from West Pakistan.",
+   "slip": "Some think foreign aid was shared equally. In fact, East Pakistan received only 34 percent of foreign aid and bore the burden of foreign loans.",
+   "key": "East Pakistan produced the wealth through jute exports, but West Pakistan enjoyed the profits.",
+   "show": {
+    "k": "flow",
+    "title": "How wealth flowed from East to West",
+    "a": [
+     "Production",
+     "Export earnings",
+     "Fund allocation",
+     "Development result"
+    ],
+    "b": [
+     "Jute grown by East farmers",
+     "Lion share earned in the east",
+     "Money spent in West Pakistan",
+     "Mills and factories built in the west"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Administrative and defence discrimination against East Pakistanis",
+   "t": "Think about qualified people wanting government jobs and finding every door shut because of where they were born. Despite having qualifications, Bangalees were deprived of higher administrative posts. They formed only 23 percent of first class job holders. In the army, navy, and air force, all headquarters were in West Pakistan. Only 5 percent of officers were Bangalees, and 60 percent of the defence budget was spent in the west.",
+   "ex": "The borders of East Pakistan were left completely unprotected due to this central government neglect.",
+   "slip": "Many believe recruitment in defence forces was fair. In fact, only four percent of army personnel were Bangalees.",
+   "key": "Bangalees faced severe discrimination in administration and defence jobs.",
+   "show": {
+    "k": "bars",
+    "title": "Defence and administration share in percentage",
+    "a": [
+     "First class job holders",
+     "Defence officers",
+     "Army personnel"
+    ],
+    "b": [
+     "23 percent",
+     "5 percent",
+     "4 percent"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Bangalees were sidelined in the central government and cabinet positions",
+   "t": "Imagine running a big country where people from one side are never allowed to hold top leadership roles. Between 1947 and 1971, out of 211 central cabinet ministers, only 95 were Bangalees. During the Ayub regime from 1958 to 1969, only 22 out of 62 ministers were Bangalees, and they never received important portfolios like finance or defense.",
+   "ex": "In a school committee of twenty members, if nineteen are from one class and only one from another, the smaller group cannot make any decisions.",
+   "slip": "Some think Bangalees shared equal power from the start, but they were kept away from major decision-making positions.",
+   "key": "Out of 211 central ministers, only 95 were Bangalees.",
+   "show": {
+    "k": "compare",
+    "title": "Total Cabinet Ministers | Bangalee Ministers",
+    "a": [
+     "Overall Central Cabinet (1947-1971)",
+     "Ayub Regime Cabinet (1958-1969)"
+    ],
+    "b": [
+     "211 total ministers",
+     "62 total ministers"
+    ],
+    "c": [
+     "95 Bangalee ministers",
+     "22 Bangalee ministers"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "The Ayub regime used martial law and arrests to crush democracy",
+   "t": "When rulers are afraid of losing elections, they often use harsh rules to silence the voters. The Ayub regime used martial law orders, imprisonment, and financial penalties to disqualify people in elections. They overthrew the elected United Front government in 1954, blocked democracy with military rule in 1958, and conspiratorially filed the Agartala Case against 35 people including Sheikh Mujibur Rahman.",
+   "ex": "A referee changing the rules mid-game so the winning team cannot take the trophy home.",
+   "slip": "People sometimes think the Agartala Case was a fair trial, but it was a false conspiracy charge against leaders like Sheikh Mujibur Rahman.",
+   "key": "Martial law, overthrown governments, and false cases blocked democracy.",
+   "show": {
+    "k": "flow",
+    "title": "Methods used by the Ayub regime to stop democracy",
+    "a": [
+     "Martial law and penalties",
+     "1954 United Front government",
+     "1958 military rule",
+     "Agartala Conspiracy Case"
+    ],
+    "b": [
+     "Disqualified people in elections",
+     "Overthrew the elected government",
+     "Blocked democracy completely",
+     "Filed false case against 35 people"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Denying the 1970 election victory turned autonomy into freedom",
+   "t": "When you win a fair election but the rulers refuse to hand over power, you realize staying together is no longer possible. Although the Awami League won the 1970 election with an absolute majority, they were never invited to form the government. This betrayal transformed the demand for regional autonomy into the demand for complete freedom of Bengal.",
+   "ex": "If a student wins the class captain vote but the teacher tears up the result, the class will demand a new school system.",
+   "slip": "Some think the fight for freedom started without any provocation, but it only began after winning a legal election was denied.",
+   "key": "Denial of the 1970 election win turned autonomy into freedom.",
+   "show": {
+    "k": "flow",
+    "title": "How the demand for freedom grew",
+    "a": [
+     "1970 Election",
+     "Election Result",
+     "Rulers' Reaction",
+     "Final Result"
+    ],
+    "b": [
+     "Awami League participated",
+     "Won absolute majority",
+     "Refused to invite Awami League",
+     "Autonomy demand became complete freedom"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Defense forces and the national budget were entirely controlled by West Pakistan",
+   "t": "Imagine a shared family budget where one brother keeps all the money and leaves the other defenseless. In the defense forces, all three headquarters and ordnance factories were in West Pakistan. Only 5 percent of officers and 4 percent of army personnel were Bangalees, while 60 percent of Pakistan's total budget went to defense, with the maximum portion spent in West Pakistan.",
+   "ex": "In a joint business, if one partner takes ninety coins out of every hundred, the other partner cannot buy tools to protect the shop.",
+   "slip": "People sometimes think defense jobs were shared equally, but 95 percent of officers were from West Pakistan.",
+   "key": "All defense headquarters were in West Pakistan, leaving East Pakistan defenseless.",
+   "show": {
+    "k": "bars",
+    "title": "Defense Share Percentages in East Pakistan",
+    "a": [
+     "Army Officers",
+     "Army Personnel",
+     "Total Defense Budget Spent in West Pakistan"
+    ],
+    "b": [
+     "5",
+     "4",
+     "60"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Cultural suppression and resistance through language and arts",
+   "t": "Imagine someone telling you that you cannot speak or write in your mother tongue. Pakistani rulers tried to impose Urdu as the state language in 1947, leading to supreme sacrifices in 1952. They even tried writing Bangla in Urdu alphabet and banned Rabindra Sangeet on radio and television. Cultural movements like Chhayanaut and Tagore's birth centenary in 1961 fought back against this cultural discrimination.",
+   "ex": "Publishing books, plays, and movies in Bangla faced endless government restrictions.",
+   "slip": "Some think cultural rules stopped after 1956. In fact, conspiracies continued with attempts to change Bangla alphabet and ban festivals.",
+   "key": "Pakistani rulers tried to suppress Bangla language and culture, but Bangalees resisted bravely.",
+   "show": {
+    "k": "time",
+    "title": "Milestones of cultural resistance",
+    "a": [
+     "1947",
+     "1952",
+     "1956",
+     "1961"
+    ],
+    "b": [
+     "Attempt to impose Urdu",
+     "Language movement sacrifices",
+     "Bangla recognized as second state language",
+     "Birth centenary and Chhayanaut established"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Central government neglect left East Pakistan vulnerable in the 1965 war",
+   "t": "When rulers ignore the security of one province, that region becomes an easy target during conflicts. Because of central government neglect, East Pakistan's border was left totally unprotected. This dangerous military weakness was clearly exposed during the India-Pakistan war of 1965.",
+   "ex": "Leaving the front door unlocked while guarding the back door makes the whole house unsafe.",
+   "slip": "Some assume East Pakistan had strong military protection during 1965, but it was left completely isolated and unprotected.",
+   "key": "Central neglect left East Pakistan unprotected during the 1965 war.",
+   "p": 19
+  },
+  {
+   "h": "All major financial institutions and bank headquarters were in West Pakistan",
+   "t": "Picture a big company where the cash box is kept in a different city, so local workers never touch the earnings. In the economy of Pakistan, the head offices of all banks, the central bank, insurance companies, and industrial enterprises were located in West Pakistan.",
+   "ex": "A tea garden in Sylhet sending all its daily earnings to a safe in Islamabad while workers starve.",
+   "slip": "Some think financial offices were split equally between both wings, but every single head office was in West Pakistan.",
+   "key": "All bank and industrial head offices were placed in West Pakistan.",
+   "show": {
+    "k": "tree",
+    "title": "Head offices located in West Pakistan",
+    "a": [
+     "Banks",
+     "Central Bank",
+     "Insurances",
+     "Industrial Enterprises"
+    ],
+    "b": [
+     "All commercial banks",
+     "The main national bank",
+     "All insurance companies",
+     "All major factories"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "East Pakistan earned most foreign exchange but received only a fraction back",
+   "t": "When you work hard to earn foreign money by selling jute and goods, but someone else spends it all, you lose your wealth. East Pakistan earned the lion's share of foreign exchange through exports, but never got more than 21 percent of its share back. It received only 34 percent of foreign aid while bearing the burden of foreign loans, and received only 31 percent of imports.",
+   "ex": "A farmer growing hundred sacks of rice but being allowed to keep only twenty sacks to feed his family.",
+   "slip": "Many believe East Pakistan received equal foreign aid, but it got only 34 percent while carrying the loan burden.",
+   "key": "East Pakistan earned the most foreign exchange but received only 21 percent back.",
+   "show": {
+    "k": "bars",
+    "title": "East Pakistan share of economic resources in percent",
+    "a": [
+     "Foreign Exchange Return",
+     "Foreign Aid Received",
+     "Imports Received"
+    ],
+    "b": [
+     "21",
+     "34",
+     "31"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Cultural suppression through language and conspiracies continued despite protests",
+   "t": "When rulers try to erase your mother tongue, people fight back to protect their identity. Pakistani rulers tried to impose Urdu as the sole state language starting in 1947, forcing Bangalees to sacrifice their lives in 1952. Although the 1956 constitution recognized Bangla as the second state language, conspiracies continued by changing the country's name to East Pakistan.",
+   "ex": "Someone telling you that you cannot speak your family language at home, forcing you to speak a stranger's language.",
+   "slip": "Some think the language issue ended completely in 1952, but cultural conspiracies continued afterwards.",
+   "key": "Urdu was imposed in 1947, leading to the 1952 sacrifices and ongoing conspiracies.",
+   "show": {
+    "k": "flow",
+    "title": "Stages of language and cultural suppression",
+    "a": [
+     "1947 Imposition",
+     "1952 Sacrifice",
+     "1956 Constitution",
+     "Ongoing Conspiracies"
+    ],
+    "b": [
+     "Urdu declared sole state language",
+     "Bangalees sacrificed lives for Bangla",
+     "Bangla recognized as second state language",
+     "Rulers changed name to East Pakistan"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Mass movements leading to the 1970 election and 1971 genocide",
+   "t": "When peaceful demands are ignored by rulers, people unite in massive political campaigns. The six-point demand of 1966 aimed to stop all discrimination, and the 1969 mass uprising forced Ayub Khan to resign. The Awami League won an absolute majority in the 1970 election, but the Yahya government refused to hand over power. On 25th March 1971 at midnight, the Pakistani military launched a sudden genocide against unarmed Bangalees.",
+   "ex": "Sheikh Mujibur Rahman was arrested on the night of the attack after the police lines broadcasted the news.",
+   "slip": "Many think power was handed over peacefully after the 1970 election. In fact, the military government refused to transfer power to elected representatives.",
+   "key": "Denial of election results and midnight genocide on 25th March 1971 sparked the final struggle.",
+   "show": {
+    "k": "flow",
+    "title": "From election victory to military attack",
+    "a": [
+     "1966",
+     "1969",
+     "1970",
+     "25 March 1971"
+    ],
+    "b": [
+     "Six-point demand launched",
+     "Mass uprising forces Ayub to resign",
+     "Awami League wins absolute majority",
+     "Pakistan military starts sudden genocide"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The Language Movement sparked student agitations against martial law",
+   "t": "One successful protest inspires people to stand up against the next injustice. The Language Movement initiated anti-Pakistan agitation among the public. This was soon followed by strong student agitations against the Sharif Commission and against Ayub Khan's harsh martial law.",
+   "ex": "When one student stands up against an unfair school rule, other classes join in to protest.",
+   "slip": "People sometimes think student protests happened randomly, but they grew directly from the Language Movement.",
+   "key": "The Language Movement sparked continuous student agitations against martial law.",
+   "show": {
+    "k": "flow",
+    "title": "Spread of student agitations",
+    "a": [
+     "Language Movement",
+     "Public Agitation",
+     "Sharif Commission",
+     "Ayub's Martial Law"
+    ],
+    "b": [
+     "Fought for mother tongue",
+     "Started anti-Pakistan protests",
+     "Students protested education policies",
+     "Mass student agitations against military rule"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "A cultural renaissance blossomed during Tagore's birth centenary and Chhayanaut's birth",
+   "t": "Art and music can become a powerful shield to protect national heritage against foreign attacks. A vibrant cultural renaissance occurred during Rabindranath Tagore's birth centenary in 1961. This artistic awakening was greatly stimulated by the birth of Chhayanaut, a cultural organization, in the same year.",
+   "ex": "Singing traditional songs together in a neighborhood club to keep local festivals alive.",
+   "slip": "Some think cultural organizations started only after 1971, but Chhayanaut was born in 1961 during the cultural renaissance.",
+   "key": "Tagore's centenary in 1961 and Chhayanaut stimulated a cultural renaissance.",
+   "show": {
+    "k": "tree",
+    "title": "Cultural renaissance in 1961",
+    "a": [
+     "Tagore's Birth Centenary",
+     "Birth of Chhayanaut"
+    ],
+    "b": [
+     "Celebrated poet's heritage",
+     "Cultural institution established"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The 6-point proposal led to mass movements when it was rejected by rulers",
+   "t": "When peaceful proposals to stop discrimination are thrown away, people take to the streets in massive protests. In 1966, the six points' proposal was made to get rid of discriminations between the two wings. When the rulers rejected these demands, it triggered massive 6-point and 11-point movements across the country.",
+   "ex": "Giving a list of fair demands to a school headmaster, and when he tears it up, all students walk out.",
+   "slip": "Some think the 6-point demand was accepted peacefully, but its rejection caused widespread mass movements.",
+   "key": "Rejection of the 1966 six points led to powerful 6-point and 11-point movements.",
+   "show": {
+    "k": "flow",
+    "title": "From 6-point proposal to mass movement",
+    "a": [
+     "1966 Proposal",
+     "Rulers' Action",
+     "Public Reaction"
+    ],
+    "b": [
+     "Six points presented to end discrimination",
+     "Rulers rejected the demands",
+     "Ignited 6-point and 11-point mass movements"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The mass uprising forced Ayub Khan to resign before the 1970 election denial",
+   "t": "When millions of ordinary people flood the streets in unity, even powerful dictators are forced to step down. The mass uprising forced the withdrawal of the Agartala conspiracy case and caused Ayub Khan's resignation. Soon after, the Awami League won an absolute majority in the 1970 election, but the Yahya government denied them power.",
+   "ex": "A stubborn playground bully stepping down when the whole school surrounds him, only for a new bully to take his place.",
+   "slip": "People sometimes confuse Ayub's resignation with the end of all troubles, but the Yahya government followed and denied the 1970 election.",
+   "key": "The mass uprising forced Ayub to resign, but the 1970 election win was denied.",
+   "show": {
+    "k": "flow",
+    "title": "Downfall of Ayub and election betrayal",
+    "a": [
+     "Mass Uprising",
+     "Ayub Resigns",
+     "1970 Election",
+     "Yahya Government"
+    ],
+    "b": [
+     "Withdrew Agartala case",
+     "Dictator stepped down",
+     "Awami League won absolute majority",
+     "Denied power to winners"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The Pakistani military launched a sudden genocide and arrested Sheikh Mujibur Rahman",
+   "t": "When dictators refuse political solutions, they resort to sudden violence and bloodshed in the dark of night. On 25th March 1971 at midnight, the Pakistani military launched a sudden attack and genocide on unarmed Bangalees. They attacked the Rajarbagh Police Line, arrested Sheikh Mujibur Rahman, and left the country without central direction.",
+   "ex": "An unexpected storm striking a peaceful village at midnight, cutting off all communication lines.",
+   "slip": "Some think the military attack happened during daytime after a warning, but it was a sudden midnight genocide.",
+   "key": "On 25th March 1971 at midnight, genocide began and Sheikh Mujib was arrested.",
+   "show": {
+    "k": "flow",
+    "title": "Events of 25th March 1971 midnight",
+    "a": [
+     "Midnight Attack",
+     "Genocide",
+     "Rajarbagh Police Line",
+     "Sheikh Mujibur Rahman"
+    ],
+    "b": [
+     "Sudden military assault",
+     "Killed unarmed Bangalees",
+     "Attacked and destroyed",
+     "Arrested by occupation forces"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Declaration of independence and victory in the Liberation War",
+   "t": "Listen to the radio broadcast in Chattogram on 26th March 1971. Being informed of the genocide, Major Ziaur Rahman declared We Revolt and proclaimed independence. Later he broadcasted it from Kalurghat Radio Centre on 27th March on behalf of Sheikh Mujibur Rahman. This inspired the whole nation to take up arms. After nine months of sacrifice by three million martyrs, final victory was achieved on 16th December 1971.",
+   "ex": "The broadcast spread the message of Bangladesh's Liberation War both nationally and internationally.",
+   "slip": "Some think independence was declared only at the end of the war. In fact, it was proclaimed immediately on 26th March 1971.",
+   "key": "Major Ziaur Rahman's declaration of independence inspired the nation to fight until victory on 16th December 1971.",
+   "show": {
+    "k": "time",
+    "title": "Key moments of independence in March 1971",
+    "a": [
+     "25 March night",
+     "26 March 02:15 am",
+     "27 March 06:30 pm",
+     "16 December 1971"
+    ],
+    "b": [
+     "Pakistani army starts genocide",
+     "Major Ziaur Rahman declares independence",
+     "Broadcast from Kalurghat Radio Centre",
+     "Final victory achieved after Liberation War"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Major Ziaur Rahman declared independence on behalf of Bangladesh and Sheikh Mujib",
+   "t": "When a leader is arrested, someone must step forward to announce the call for freedom to the world. On 27th March at 6:30 p.m., at the Independent Bangladesh Radio Centre at Kalurghat, Major Ziaur Rahman declared the independence of Bangladesh as commander of the Liberation Army. He spread the message nationally and internationally, and later made another declaration on behalf of Sheikh Mujibur Rahman as Provisional Commander-in-Chief.",
+   "ex": "When the captain is sidelined, the vice-captain blows the whistle to rally the team for victory.",
+   "slip": "Some think independence was declared only once, but Major Ziaur Rahman made a primary declaration and another on behalf of Sheikh Mujib.",
+   "key": "Major Ziaur Rahman declared independence on 27th March 1971 at Kalurghat.",
+   "show": {
+    "k": "flow",
+    "title": "Declaration of Independence",
+    "a": [
+     "Date and Time",
+     "Location",
+     "First Declaration",
+     "Second Declaration"
+    ],
+    "b": [
+     "27th March at 6:30 p.m.",
+     "Kalurghat Radio Centre",
+     "Declared independence as Liberation Army commander",
+     "Declared on behalf of Sheikh Mujib as Provisional Commander-in-Chief"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "The Liberation War ended 24 years of exploitation through the sacrifice of three million martyrs",
+   "t": "Freedom is never given for free; it is won through immense courage and supreme sacrifices. This declaration inspired the people to fight for freedom, leading to ultimate victory on 16th December 1971. This historic triumph ended 24 years of Pakistani exploitation and discrimination through the supreme sacrifice of three million martyrs.",
+   "ex": "A long-suffering village breaking down chains after a united struggle, remembering those who fell.",
+   "slip": "Many think freedom was achieved without bloodshed, but it cost the lives of three million martyrs over 24 years of struggle.",
+   "key": "Victory on 16th December 1971 ended 24 years of exploitation.",
+   "show": {
+    "k": "flow",
+    "title": "Path to victory in 1971",
+    "a": [
+     "Inspiration",
+     "Liberation War",
+     "Victory Date",
+     "End Result"
+    ],
+    "b": [
+     "People inspired to fight",
+     "Fought with supreme sacrifice",
+     "16th December 1971",
+     "Ended 24 years of exploitation with 3 million martyrs"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "The Sepoy-People's Revolution of 7th November 1975",
+   "t": "Picture a country facing severe economic crisis, corruption, and political instability after 1972. Following Sheikh Mujibur Rahman's death in August 1975, a military coup placed Army Chief Ziaur Rahman under house arrest. On 7th November 1975, soldiers and citizens united with the slogan Sipahi Janata Bhai Bhai. They freed Ziaur Rahman and restored order, a day now celebrated as National Revolution and Solidarity Day.",
+   "ex": "Thousands of common people took to the streets shouting soldiers and people are brothers.",
+   "slip": "Many think 7th November was only an army action. In fact, it was a joint revolution of soldiers and the general public.",
+   "key": "On 7th November 1975, soldiers and public united to free Ziaur Rahman and restore stability.",
+   "show": {
+    "k": "flow",
+    "title": "Events of November 1975",
+    "a": [
+     "August 1975",
+     "3 November",
+     "7 November",
+     "Result"
+    ],
+    "b": [
+     "Political change and Khondaker Mostaq takes over",
+     "Khaled Mosharraf stages coup and arrests Ziaur Rahman",
+     "Sepoys and public stage counter coup and free Ziaur Rahman",
+     "Peace restored and day celebrated as Solidarity Day"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "The Sepoy-People's Revolution of 7th November 1975 followed democratic collapse and crisis",
+   "t": "When a democratic system collapses due to severe crises, sudden political uprisings reshape the nation. The Sepoy-People's Revolution, known as Sipahi-Janata Biplob, occurred on 7th November 1975. This uprising happened after the democratic system collapsed during 1972 to 1975 due to economic crisis, corruption, famine, Rakkshibahini activities, and Bakshal.",
+   "ex": "A household falling apart due to empty food stores, arguments, and broken rules until everyone demands a fresh start.",
+   "slip": "Some think the 1975 revolution happened without background causes, but it stemmed from the collapse of democracy and severe economic crises.",
+   "key": "The Sepoy-People's Revolution on 7th November 1975 followed democratic collapse.",
+   "show": {
+    "k": "tree",
+    "title": "Causes of the collapse during 1972-1975",
+    "a": [
+     "Economic Crisis",
+     "Corruption and Famine",
+     "Rakkshibahini Activities",
+     "Bakshal"
+    ],
+    "b": [
+     "Severe financial shortage",
+     "Widespread hunger and dishonesty",
+     "Controversial force actions",
+     "Single-party system introduction"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Khondaker Mostaq Ahmad became President after the killing of Sheikh Mujibur Rahman",
+   "t": "Think of a sudden change in leadership when a country faces a great shock. After Sheikh Mujibur Rahman was killed on 15th August 1975, Khondaker Mostaq Ahmad took over power. This event marked a major political shift in Bangladesh. We call this sudden takeover a change in the presidency.",
+   "ex": "In many countries, when a leader is suddenly removed, another official steps in immediately to take control of the government.",
+   "slip": "Some think the transition happened through an election, but it was actually a sudden political takeover.",
+   "key": "Khondaker Mostaq Ahmad became President on 15th August 1975.",
+   "show": {
+    "k": "time",
+    "title": "Leadership change in 1975",
+    "a": [
+     "15th August 1975",
+     "Following the killing"
+    ],
+    "b": [
+     "Sheikh Mujibur Rahman was killed",
+     "Khondaker Mostaq Ahmad took over as President"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "The Mass Uprising of 1990 against military autocracy",
+   "t": "Think about standing up against military rule for years until freedom returns. After General Ershad seized power in 1982, students and citizens launched anti-autocracy protests. When Dr. Shamsul Alam Khan Milon was martyred on 27th November 1990 during a state of emergency, the movement intensified into a mass uprising. This forced Ershad to resign on 6th December 1990 and restored parliamentary democracy.",
+   "ex": "Begum Khaleda Zia earned the title Uncompromising Leader for leading the movement against Ershad's dictatorship.",
+   "slip": "Some think the 1990 uprising was led only by political parties. In fact, university students played the leading role alongside professionals and the general public.",
+   "key": "The 1990 mass uprising united students and citizens to defeat Ershad's military rule and restore democracy.",
+   "show": {
+    "k": "time",
+    "title": "The 1990 uprising timeline",
+    "a": [
+     "1982",
+     "Late 1980s",
+     "27 November 1990",
+     "6 December 1990"
+    ],
+    "b": [
+     "General Ershad imposes military rule",
+     "Student-led protest movements grow",
+     "Dr. Milon martyred and emergency defied",
+     "Ershad forced to resign and democracy restored"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "General Ershad imposed military rule in 1982 after ousting President Abdus Sattar",
+   "t": "Look at how a government can change when the army takes control of the country. Chief of Army Staff Hussain Muhammad Ershad removed President Abdus Sattar from power in 1982. He then established military rule, which started the political crisis that led to the Mass Uprising of 1990.",
+   "ex": "During military rule, army generals hold the highest political offices instead of elected civilian leaders.",
+   "slip": "People sometimes confuse military rule with a democracy, but military rulers are not chosen by public voting.",
+   "key": "Ershad ousted Sattar in 1982 and started military rule.",
+   "show": {
+    "k": "flow",
+    "title": "Rise of military rule in 1982",
+    "a": [
+     "Abdus Sattar as President",
+     "Hussain Muhammad Ershad intervenes",
+     "Removal of President",
+     "Imposition of military rule"
+    ],
+    "b": [
+     "The civilian government is in office",
+     "Chief of Army Staff makes a move",
+     "President Abdus Sattar is ousted",
+     "Military rule begins in Bangladesh"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "The martyrdom of Shamsul Alam Khan Milon turned the 1990 movement violent",
+   "t": "Imagine a peaceful protest that suddenly turns fierce when someone gets hurt. When pro-Ershad gunmen killed Shamsul Alam Khan Milon in 1990, the public anger boiled over. The anti-autocracy movement turned violent as angry citizens took to the streets to demand justice.",
+   "ex": "When a popular protester is harmed by authorities, the crowd usually grows much larger and more determined.",
+   "slip": "Some believe the 1990 movement was violent from the very start, but it escalated sharply only after Milon was martyred.",
+   "key": "Milon's martyrdom made the 1990 movement violent.",
+   "p": 23
+  },
+  {
+   "h": "Begum Khaleda Zia earned the title Uncompromising Leader during the 1990 movement",
+   "t": "Think of a captain who refuses to give up during a hard storm. BNP Chairperson Begum Khaleda Zia stood firm against military rule without accepting any unfair compromises. Her steadfast leadership helped unite the people in restoring parliamentary democracy, earning her the title Uncompromising Leader.",
+   "ex": "Politicians who refuse to negotiate with dictators are often given special titles of honor by the public.",
+   "slip": "People sometimes think she compromised with the military regime, but she remained completely steadfast.",
+   "key": "Khaleda Zia became known as the Uncompromising Leader.",
+   "p": 23
+  },
+  {
+   "h": "Causes and background of the July Mass Uprising of 2024",
+   "t": "Look at how fifteen years of suppressing democratic rights can build up public anger. The Sheikh Hasina government abolished the caretaker government system in 2011, rigged elections, used detention centres like Aynaghar, and suppressed political opposition. When the High Court restored the quota system in June 2024, students at Dhaka University started protests. These protests grew into a nationwide movement against fascism.",
+   "ex": "Protesters faced severe police crackdowns, but public frustration had reached its absolute limit.",
+   "slip": "Many think the 2024 uprising started overnight. In fact, it was the final explosion of anger after fifteen years of oppression.",
+   "key": "Suppression of rights and political oppression over fifteen years caused the July Mass Uprising.",
+   "show": {
+    "k": "tree",
+    "title": "Causes of the 2024 Uprising",
+    "a": [
+     "Political repression",
+     "Abolition of caretaker system",
+     "Quota system disputes"
+    ],
+    "b": [
+     "Enforced disappearances and Aynaghar",
+     "Removal of fair election system in 2011",
+     "Student protests in June 2024"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "The background of the 2024 uprising included the abolition of the caretaker government and severe repression",
+   "t": "Look at how unfair laws and hidden prisons can make people angry over many years. The background of the 2024 movement included the 2011 abolition of the caretaker government system and harsh constitutional changes. It also involved the suppression of the 2018 quota reform movement, enforced disappearances, killings, abductions, and the secret detention centre known as Aynaghar.",
+   "ex": "Citizens cannot trust a government that uses secret prisons and illegal abductions to silence critics.",
+   "slip": "Some think the 2024 protests started out of nowhere, but they built up from years of deep oppression.",
+   "key": "Abolition of caretaker government and Aynaghar fueled anger.",
+   "show": {
+    "k": "parts",
+    "title": "Causes behind the 2024 uprising",
+    "a": [
+     "2011 Abolition",
+     "2018 Suppression",
+     "Enforced Disappearances",
+     "Aynaghar"
+    ],
+    "b": [
+     "Removal of caretaker government system",
+     "Crushing of the quota reform movement",
+     "Killings and secret abductions of citizens",
+     "Secret detention centre used by authorities"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Dhaka University students started protests after the High Court restored the quota system in June 2024",
+   "t": "Watch what happens when a court brings back a rule that students fought against before. Following the High Court's 5th June 2024 decision to restore the government job quota system, Dhaka University students immediately started protests to demand fair recruitment.",
+   "ex": "University students often lead public movements when job policies threaten their future careers.",
+   "slip": "Many think the protests were about university fees, but they were actually about government job quotas.",
+   "key": "High Court restored quotas on 5th June 2024, sparking student protests.",
+   "show": {
+    "k": "flow",
+    "title": "Trigger of the 2024 student protests",
+    "a": [
+     "5th June 2024",
+     "Court decision",
+     "Student reaction"
+    ],
+    "b": [
+     "High Court gives a ruling",
+     "Quota system is restored in jobs",
+     "Dhaka University students start protests"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Abu Sayed and others were martyred by police gunfire, causing the 2024 movement to spread nationwide",
+   "t": "Picture a brave student standing tall against armed police to defend his rights. On 16th July, Abu Sayed of Begum Rokeya University in Rangpur was martyred by police gunfire while standing fearlessly with his chest open, along with six others including Wasim Akram in Chattogram. Despite brutal government crackdowns including helicopter shooting, this tragedy caused the movement to spread nationwide.",
+   "ex": "When security forces shoot peaceful protesters, citizens across the entire country rise up in anger.",
+   "slip": "Some believe the protests stayed confined to Dhaka, but Abu Sayed's martyrdom made it a nationwide movement.",
+   "key": "Abu Sayed's martyrdom on 16th July made the movement spread nationwide.",
+   "p": 24
+  },
+  {
+   "h": "The final victory of the July Mass Uprising and resignation of Sheikh Hasina",
+   "t": "Imagine an entire nation taking to the streets with graffiti, social media campaigns, and slogans until tyranny falls. On 16th July 2024, student Abu Sayed was martyred by police gunfire in Rangpur, followed by the deaths of around 1,500 people. Led by Students Against Discrimination, the March to Dhaka programme on 5th August forced Prime Minister Sheikh Hasina to resign and flee to India. This ended her regime.",
+   "ex": "Over 1,500 people, including at least 133 children, sacrificed their lives during this historic uprising.",
+   "slip": "Some think the government stepped down voluntarily. In fact, it was forced to resign by the relentless mass pressure of students and citizens.",
+   "key": "The July Mass Uprising forced Sheikh Hasina to resign on 5th August 2024, ending fifteen years of autocratic rule.",
+   "show": {
+    "k": "flow",
+    "title": "Path to the 5th August victory",
+    "a": [
+     "16 July 2024",
+     "July-August protests",
+     "5 August 2024",
+     "Result"
+    ],
+    "b": [
+     "Abu Sayed martyred by police gunfire",
+     "March for Justice and women participation",
+     "March to Dhaka towards Ganabhaban",
+     "Sheikh Hasina resigns and flees to India"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "People from all walks of life joined the 2024 movement against the government",
+   "t": "Imagine a river that grows stronger as many smaller streams flow into it. As the protests grew, the BNP, other opposition parties, teachers, professionals, and working-class people all joined together. This massive unity turned the student protest into a full national uprising.",
+   "ex": "Doctors set up free medical camps for injured protesters while lawyers defended arrested students in court.",
+   "slip": "Some think only university students fought in 2024, but working people and professionals joined them.",
+   "key": "Parties, teachers, professionals, and workers united in the uprising.",
+   "show": {
+    "k": "tree",
+    "title": "Participants in the 2024 uprising",
+    "a": [
+     "Political Parties",
+     "Educators",
+     "Professionals",
+     "Workers"
+    ],
+    "b": [
+     "BNP and other opposition groups",
+     "Teachers from schools and universities",
+     "Doctors, lawyers, and office workers",
+     "Working-class people from all sectors"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Chapter tasks ask students to analyze past revolutions and government actions",
+   "t": "Think of how a teacher gives you homework to check if you understood the lesson. Chapter tasks ask students to write about the 1975 revolution, discuss the 1990 uprising role in parliamentary democracy, and create a poster on government aspects revealed by killing children.",
+   "ex": "Drawing a poster helps you express the deep sorrow and anger caused by violence against children.",
+   "slip": "Some students think writing exercises are just for grades, but they help you understand real history.",
+   "key": "Tasks cover the 1975 revolution, 1990 uprising, and poster creation.",
+   "show": {
+    "k": "parts",
+    "title": "Tasks in the chapter",
+    "a": [
+     "1975 Revolution",
+     "1990 Uprising",
+     "Poster Assignment"
+    ],
+    "b": [
+     "Write about the revolution of 1975",
+     "Discuss its role in parliamentary democracy",
+     "Create a poster on government aspects revealed by killing children"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Dhirendranath Datta proposed Bangla as a state language",
+   "t": "Look at the Pakistan Constituent Assembly where leaders from East and West Pakistan met. Most people in East Pakistan spoke Bangla, but leaders wanted Urdu for the whole country. In 1948, Dhirendranath Datta bravely demanded that Bangla also be made a state language. This courageous step sparked the language movement to protect our mother tongue.",
+   "ex": "Think of how you feel when someone ignores your voice in class. Datta spoke for millions who wanted their language respected.",
+   "slip": "Some think only students started the language struggle. In fact, political leaders also fought for it inside official assemblies.",
+   "key": "Dhirendranath Datta demanded Bangla as a state language in 1948.",
+   "show": {
+    "k": "flow",
+    "title": "Language demand in the assembly",
+    "a": [
+     "Constituent Assembly meets",
+     "Urdu proposed alone",
+     "Datta demands Bangla",
+     "Protests begin"
+    ],
+    "b": [
+     "Leaders gather to make laws",
+     "Only one language is chosen",
+     "Datta insists Bangla be included",
+     "People unite for their rights"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Inequitable resource distribution caused a lack of unity",
+   "t": "Imagine working hard in your garden while someone else takes all the fruits. West Pakistan took most of the funds and resources earned from jute and tea in East Pakistan. This unfair sharing of wealth created anger and division. We call this inequitable resource distribution, and it destroyed the unity of Pakistan.",
+   "ex": "If a family earns money together but one person spends it all on themselves, the others will soon walk away.",
+   "slip": "Many think unity failed only due to distance. In truth, unfair money sharing and broken promises caused the split.",
+   "key": "Unfair resources and ignored autonomy broke Pakistan apart.",
+   "show": {
+    "k": "flow",
+    "title": "How unfair wealth sharing broke unity",
+    "a": [
+     "East Pakistan earns wealth",
+     "West Pakistan takes funds",
+     "Neglected autonomy demand",
+     "Disrespect for language"
+    ],
+    "b": [
+     "Jute and tea bring money",
+     "Money goes to the west",
+     "Local rule is denied",
+     "Culture and tongue are mocked"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "A historic political speech revived the Non-Cooperation Movement",
+   "t": "Stand before a quiet crowd and listen to a leader call for freedom. A powerful political speech reminded people of the past Non-Cooperation Movement. Citizens stopped paying taxes and closed offices to protest unfair rule. This unity built strong national consciousness and forced recognition of our rights.",
+   "ex": "When Bangabandhu spoke on 7th March 1971, the entire nation stopped obeying the rulers in Islamabad.",
+   "slip": "Some think speeches alone win freedom. In fact, speeches only work when people act together on them.",
+   "key": "A great speech revived non-cooperation and built national unity.",
+   "show": {
+    "k": "compare",
+    "title": "Before speech | After speech",
+    "a": [
+     "Public mood",
+     "Government control",
+     "National unity"
+    ],
+    "b": [
+     "Quiet and divided",
+     "Strong and strict",
+     "Low awareness"
+    ],
+    "c": [
+     "Brave and active",
+     "Challenged by masses",
+     "High national consciousness"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Economic crisis and corruption created chaos during 1972 to 1975",
+   "t": "Look at a newly independent country trying to stand on its feet after a war. Factories were ruined, food was scarce, and prices rose very high. During 1972 to 1975, severe economic crisis, growing corruption, and rising criminalisation created a chaotic socio-economic situation. The government struggled hard to feed the people and keep order.",
+   "ex": "After a big flood destroys a village, getting food and stopping thieves becomes the hardest daily job.",
+   "slip": "Many think rebuilding a country takes only a few weeks. In reality, post-war years bring deep poverty and crime.",
+   "key": "Crisis, corruption, and crime marked the years 1972 to 1975.",
+   "show": {
+    "k": "flow",
+    "title": "Chaos of 1972 to 1975",
+    "a": [
+     "War destruction",
+     "Severe economic crisis",
+     "Corruption grows",
+     "Criminalisation rises"
+    ],
+    "b": [
+     "Factories and farms ruined",
+     "Food and money run short",
+     "Some steal public relief",
+     "Law and order breaks down"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Event 1 shows how linguistic protests force recognition",
+   "t": "Imagine a country where rulers force everyone to speak only one language. People who love their mother tongue take to the streets in anger. These linguistic protests grow so strong that the government must finally give official recognition. This teaches us that people always defend their native tongue.",
+   "ex": "Just like the Language Movement of 1952 in Dhaka, where students shed blood for Bangla.",
+   "slip": "Some think language laws cannot be changed by protests. In truth, united people always win language rights.",
+   "key": "Linguistic protests in Event 1 forced the rulers to yield.",
+   "show": {
+    "k": "flow",
+    "title": "The path of language protest",
+    "a": [
+     "One language forced",
+     "People protest",
+     "Government resists",
+     "Final recognition"
+    ],
+    "b": [
+     "Culture is threatened",
+     "Masses march in streets",
+     "Authorities try to stop them",
+     "Language wins official status"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Event 2 shows turmoil when election winners are denied power",
+   "t": "Think of a political party winning 99 percent of seats in a national election. The voters celebrate their big democratic victory. But the authorities hesitate to hand over power to the elected leaders. This betrayal causes massive turmoil and anger across the land.",
+   "ex": "This mirrors the 1970 election in Pakistan where Awami League won big, but power was withheld.",
+   "slip": "Many think elections solve everything instantly. In fact, rulers sometimes refuse to respect election results.",
+   "key": "Refusing to hand over power after a landslide election causes turmoil.",
+   "show": {
+    "k": "compare",
+    "title": "Election Result | Authority Reaction",
+    "a": [
+     "Votes won",
+     "People's expectation",
+     "Ruler's action"
+    ],
+    "b": [
+     "99 percent of seats",
+     "Immediate transfer of power",
+     "Willing to share power"
+    ],
+    "c": [
+     "99 percent of seats",
+     "Immediate transfer of power",
+     "Hesitation and delay"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Portugal's 1974 Carnation Revolution ended autocratic rule",
+   "t": "Picture a country ruled by a strict dictator for many years with no freedom. In Portugal in 1974, young military officers and ordinary citizens rebelled together. They placed carnation flowers in gun barrels to show peace and end autocratic rule. We call this peaceful uprising the Carnation Revolution.",
+   "ex": "People in Dhaka also joined hands with soldiers in 1990 to overthrow Ershad's dictatorship.",
+   "slip": "Some think revolutions always involve heavy bloodshed. The Carnation Revolution proved change can be peaceful.",
+   "key": "Young officers and citizens ended Portugal's autocracy in 1974.",
+   "show": {
+    "k": "flow",
+    "title": "Carnation Revolution steps",
+    "a": [
+     "Autocratic rule",
+     "Young officers rebel",
+     "Citizens join",
+     "Carnations in guns"
+    ],
+    "b": [
+     "Strict dictator controls all",
+     "Military decides to help people",
+     "Masses flood the streets",
+     "Peaceful end to dictatorship"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Scenario 2 shows army coups and freeing a popular Army Chief",
+   "t": "Imagine a newly independent country where government collapses due to widespread corruption. Army coups take over, leading to chaos and the house arrest of a popular Army Chief. Millions of citizens march out and free him to restore peace, order, and sovereignty. This shows how people trust leaders who protect the nation.",
+   "ex": "Similar to November 1975 events in Bangladesh where soldiers and citizens united amid political turmoil.",
+   "slip": "Many think coups always solve state crises. Often they bring more confusion until the masses intervene.",
+   "key": "Citizens freed their detained Army Chief to restore sovereignty.",
+   "show": {
+    "k": "flow",
+    "title": "Restoring order in Scenario 2",
+    "a": [
+     "Government collapses",
+     "Army coups happen",
+     "Chief under house arrest",
+     "Millions free him"
+    ],
+    "b": [
+     "Corruption ruins state",
+     "Generals seize control",
+     "Popular leader is trapped",
+     "Masses rescue him for peace"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "The 1990 mass uprising overthrew autocratic rule",
+   "t": "Think back to streets filled with students, workers, and political parties marching together. In 1990, the opponents of autocracy united to demand free elections. Their combined protests forced the dictator to resign. This mass uprising restored democracy to Bangladesh.",
+   "ex": "The All-Party Student Unity led protests across Dhaka University campus until democracy returned.",
+   "slip": "Some think one party alone won the 1990 uprising. In truth, all political parties and students fought together.",
+   "key": "The 1990 mass uprising united all opponents to restore democracy.",
+   "show": {
+    "k": "tree",
+    "title": "Forces in 1990 uprising",
+    "a": [
+     "Students",
+     "Political parties",
+     "Workers and masses"
+    ],
+    "b": [
+     "Campus protests",
+     "United alliance",
+     "General strikes"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "The March to Dhaka showed united mass power",
+   "t": "Picture thousands of people walking from different districts towards the capital city. The March to Dhaka was a massive campaign where citizens surrounded the seat of power. This showed the rulers that the entire country rejected their unfair laws. Such marches demonstrate unstoppable public strength.",
+   "ex": "During the 2024 uprising, students and citizens marched towards Dhaka to demand government resignation.",
+   "slip": "Many think protests stay only in local towns. A march to the capital targets the head of government directly.",
+   "key": "The March to Dhaka brought the entire nation to the capital.",
+   "show": {
+    "k": "flow",
+    "title": "The March to Dhaka",
+    "a": [
+     "People gather",
+     "Walking to capital",
+     "Surrounding power",
+     "Rulers surrender"
+    ],
+    "b": [
+     "Villages mobilize",
+     "Moving towards Dhaka",
+     "Demanding resignation",
+     "Government falls"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Mohammad Ali Jinnah proposed the Two-Nation Theory",
+   "t": "Look at the map of British India before 1947 with diverse communities living side by side. Mohammad Ali Jinnah argued that Hindus and Muslims were two separate nations with different cultures. Based on this Two-Nation Theory, he demanded a separate homeland for Muslims. This idea led to the creation of Pakistan in 1947.",
+   "ex": "Families had to pack up and cross new borders in 1947 because of this two-nation division.",
+   "slip": "Some think the Two-Nation Theory united all Indians. In fact, it divided the subcontinent into two states.",
+   "key": "Jinnah's Two-Nation Theory claimed Muslims and Hindus were separate nations.",
+   "show": {
+    "k": "compare",
+    "title": "Hindu Nation | Muslim Nation",
+    "a": [
+     "Culture",
+     "Religion",
+     "Homeland demand"
+    ],
+    "b": [
+     "Hindu traditions",
+     "Majority Hindu",
+     "India"
+    ],
+    "c": [
+     "Muslim traditions",
+     "Majority Muslim",
+     "Pakistan"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Reasons for Muslim League's defeat in the 1954 election",
+   "t": "Imagine a ruling party that ignores the language and food needs of common people. In the 1954 provincial election, voters punished the Muslim League for neglecting Bangla and the economy. The United Front coalition won a landslide victory. This defeat proved that voters reject leaders who disrespect their culture.",
+   "ex": "Huseyn Shaheed Suhrawardy and Maulana Bhashani united parties to defeat the ruling league.",
+   "slip": "Many think the Muslim League lost because of foreign interference. In truth, local voters rejected their unfair policies.",
+   "key": "Ignoring Bangla and poor governance caused Muslim League's 1954 defeat.",
+   "show": {
+    "k": "flow",
+    "title": "Why Muslim League lost in 1954",
+    "a": [
+     "Language ignored",
+     "Poverty grows",
+     "United Front forms",
+     "Landslide defeat"
+    ],
+    "b": [
+     "Urdu forced over Bangla",
+     "Economic hardship rises",
+     "Opposition parties unite",
+     "Muslim League loses power"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "7th November is National Revolution and Solidarity Day",
+   "t": "Think of a time when soldiers and citizens stood shoulder to shoulder in the streets. On 7th November 1975, a historic uprising of soldiers and people saved national sovereignty from chaos. We call this National Revolution and Solidarity Day. It marked unity between the armed forces and the public.",
+   "ex": "People in Dhaka handed sweets to soldiers on the streets to celebrate unity and peace.",
+   "slip": "Some think 7th November was just a military coup. In fact, it was a day of solidarity between soldiers and citizens.",
+   "key": "7th November 1975 is celebrated as National Revolution and Solidarity Day.",
+   "show": {
+    "k": "compare",
+    "title": "Before 7th November | After 7th November",
+    "a": [
+     "State condition",
+     "Army status",
+     "Public role"
+    ],
+    "b": [
+     "Political confusion",
+     "Divided by coups",
+     "Stuck at home"
+    ],
+    "c": [
+     "Solidarity restored",
+     "United with people",
+     "Marching in streets"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Main causes of the July Mass Uprising",
+   "t": "Look at students protesting peacefully for fair jobs and rights on university campuses. When authorities used harsh force and denied basic democratic freedoms, public anger exploded. Unemployment, corruption, and suppression of rights became the main causes of the July Mass Uprising. Millions rose up to demand a corruption-free, democratic Bangladesh.",
+   "ex": "University students across Bangladesh camped outside gates until their demands for equality were met.",
+   "slip": "Many think the July uprising started overnight. It grew from years of denied rights and unfair treatment.",
+   "key": "Denied rights, corruption, and police force caused the July Mass Uprising.",
+   "show": {
+    "k": "flow",
+    "title": "Causes of July Mass Uprising",
+    "a": [
+     "Unfair job quota",
+     "Harsh police force",
+     "Suppressed rights",
+     "Mass uprising"
+    ],
+    "b": [
+     "Youth demand fairness",
+     "Protesters get hurt",
+     "Freedom is locked down",
+     "Entire nation demands change"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Creative questions test understanding of the 1990 uprising, March to Dhaka, and democratic heads of state",
+   "t": "Look at how test questions check if you can connect different historical events together. Creative question follow-ups ask about the 1990 mass uprising opponents, the March to Dhaka explanation, historical revolution resemblances to Scenario 1, and Bangladeshi heads of state restoring democracy.",
+   "ex": "Answering creative questions requires you to think about why people rebel against autocrats.",
+   "slip": "Students sometimes memorize answers without thinking, but creative questions need actual understanding.",
+   "key": "Creative questions cover 1990 opponents, March to Dhaka, and democratic leaders.",
+   "show": {
+    "k": "parts",
+    "title": "Creative question topics",
+    "a": [
+     "1990 Opponents",
+     "March to Dhaka",
+     "Scenario 1",
+     "Heads of State"
+    ],
+    "b": [
+     "Identify who opposed the 1990 mass uprising",
+     "Explain the historical importance of the March to Dhaka",
+     "Compare historical revolutions to Scenario 1",
+     "Name Bangladeshi heads of state who restored democracy"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Short answer questions review Jinnah's Two-Nation Theory, the 1954 election, 7th November, and the July uprising",
+   "t": "Picture preparing for a quiz by reviewing the most important facts you learned. Short answer questions cover Mohammad Ali Jinnah's Two-Nation Theory, reasons for Muslim League's defeat in the 1954 election, why 7th November is called National Revolution and Solidarity Day, and the main causes of the July Mass Uprising.",
+   "ex": "Writing short answers helps you remember key dates and reasons clearly for exams.",
+   "slip": "Some think short answers do not matter, but they test your grasp of the core historical facts.",
+   "key": "Short answers review Jinnah, 1954, 7th November, and July uprising.",
+   "show": {
+    "k": "parts",
+    "title": "Short answer review topics",
+    "a": [
+     "Two-Nation Theory",
+     "1954 Election",
+     "7th November",
+     "July Uprising"
+    ],
+    "b": [
+     "Mohammad Ali Jinnah's proposal",
+     "Reasons for Muslim League's defeat",
+     "National Revolution and Solidarity Day",
+     "Main causes of the July Mass Uprising"
+    ]
+   },
+   "p": 28
+  }
+ ],
+ "words": [
+  {
+   "w": "Autonomy",
+   "m": "The right or condition of self-government."
+  },
+  {
+   "w": "Manifesto",
+   "m": "A public declaration of policy and aims."
+  },
+  {
+   "w": "Martyr",
+   "m": "A person who is killed because of their beliefs or actions."
+  },
+  {
+   "w": "Sovereignty",
+   "m": "The authority of a state to govern itself."
+  },
+  {
+   "w": "Uprising",
+   "m": "An act of resistance or rebellion against a government."
+  },
+  {
+   "w": "Disparity",
+   "m": "A great difference or inequality in treatment and resources."
+  },
+  {
+   "w": "Genocide",
+   "m": "The deliberate killing of a large group of people from a particular nation or ethnic group."
+  },
+  {
+   "w": "Mass Uprising",
+   "m": "A large-scale public revolt or rebellion against a government or ruling authority."
+  },
+  {
+   "w": "Quota System",
+   "m": "A system reserving a certain percentage of jobs or admissions for specific groups."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What was the main demand of the Language Movement?",
+   "a": "Recognition of Bangla as a state language."
+  },
+  {
+   "q": "Who were the three leaders of the United Front?",
+   "a": "A.K. Fazlul Huq, Maulana Bhashani, and H.S. Suhrawardi."
+  },
+  {
+   "q": "What was the Agartala Conspiracy Case?",
+   "a": "A false case filed by the government to stop the Six-Point movement."
+  },
+  {
+   "q": "When did Ayub Khan resign?",
+   "a": "25th March 1969."
+  },
+  {
+   "q": "What distance separated East and West Pakistan?",
+   "a": "Approximately one thousand miles."
+  },
+  {
+   "q": "Who declared the independence of Bangladesh on 26th March 1971?",
+   "a": "Major Ziaur Rahman."
+  },
+  {
+   "q": "When is National Revolution and Solidarity Day celebrated?",
+   "a": "7th November every year."
+  },
+  {
+   "q": "Who was martyred on 16th July 2024 in Rangpur?",
+   "a": "Abu Sayed."
+  },
+  {
+   "q": "When did Sheikh Hasina resign and flee to India?",
+   "a": "5th August 2024."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was the main reason for the Language Movement?",
+   "o": [
+    "To make Urdu the only language",
+    "To protect Bangla as a state language",
+    "To change the constitution",
+    "To remove the Prime Minister"
+   ],
+   "a": 1,
+   "why": "The movement was about protecting the dignity and rights of the Bangla language.",
+   "p": 8,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What was the 'Ballot Revolution'?",
+   "o": [
+    "The 1969 uprising",
+    "The 1954 election victory",
+    "The 1971 war",
+    "The 1975 revolution"
+   ],
+   "a": 1,
+   "why": "The landslide victory of the United Front in 1954 was termed a Ballot Revolution.",
+   "p": 11,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which of these was NOT a demand in the Six Points?",
+   "o": [
+    "Provincial autonomy",
+    "Separate currencies",
+    "Abolishing the army",
+    "State control of taxation"
+   ],
+   "a": 2,
+   "why": "The Six Points did not demand abolishing the army, but a separate paramilitary force.",
+   "p": 13,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Who was killed on 20th January 1969, sparking the mass uprising?",
+   "o": [
+    "Asaduzzaman",
+    "Zahurul Huq",
+    "Shamsuzzoha",
+    "Sheikh Mujib"
+   ],
+   "a": 0,
+   "why": "Asaduzzaman's death transformed the student agitation into a mass uprising.",
+   "p": 15,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "What was the significance of the 1970 election?",
+   "o": [
+    "It ended the war",
+    "It was a step toward independence",
+    "It was a local election",
+    "It was ignored by the world"
+   ],
+   "a": 1,
+   "why": "It proved the people's desire for rights and gave international legitimacy to the struggle.",
+   "p": 16,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "What was the main reason for political disparity right after the creation of Pakistan in 1947?",
+   "o": [
+    "Concentration of all power in West Pakistan",
+    "Equal distribution of cabinet posts",
+    "Selection of Dhaka as the first capital",
+    "Equal population size in both regions"
+   ],
+   "a": 0,
+   "why": "The ruling class concentrated all power in West Pakistan while ignoring East Pakistan, creating political disparity.",
+   "p": 17,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which agricultural product provided most of East Pakistan's foreign exchange earnings?",
+   "o": [
+    "Rice",
+    "Jute",
+    "Tea",
+    "Wheat"
+   ],
+   "a": 1,
+   "why": "Most foreign exchange earnings came from exporting jute produced in East Pakistan.",
+   "p": 17,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "What percentage of first class government jobs were held by Bangalees?",
+   "o": [
+    "5 percent",
+    "23 percent",
+    "50 percent",
+    "60 percent"
+   ],
+   "a": 1,
+   "why": "Bangalees constituted only 23 percent of first class job holders due to administrative discrimination.",
+   "p": 18,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "When did Bangalees sacrifice their lives to establish the right of their mother tongue?",
+   "o": [
+    "1947",
+    "1952",
+    "1956",
+    "1966"
+   ],
+   "a": 1,
+   "why": "The Bangalees had to sacrifice valuable lives in 1952 to establish Bangla as their mother tongue.",
+   "p": 19,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "Which party won absolute majority in the general election of 1970 but was denied power?",
+   "o": [
+    "Muslim League",
+    "Awami League",
+    "United Front",
+    "BNP"
+   ],
+   "a": 1,
+   "why": "The Awami League won absolute majority in 1970, but the Yahya government was reluctant to hand over power.",
+   "p": 20,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "Who declared the independence of Bangladesh from Chattogram on 26th March 1971?",
+   "o": [
+    "Sheikh Mujibur Rahman",
+    "Major Ziaur Rahman",
+    "Khondaker Mostaq Ahmad",
+    "General Ershad"
+   ],
+   "a": 1,
+   "why": "Major Ziaur Rahman declared independence and the beginning of the war in Chattogram.",
+   "p": 21,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "What historic event is commemorated on 7th November every year?",
+   "o": [
+    "Language Movement Day",
+    "National Revolution and Solidarity Day",
+    "Independence Day",
+    "Victory Day"
+   ],
+   "a": 1,
+   "why": "7th November is celebrated as National Revolution and Solidarity Day to commemorate the historic role of soldiers and common people.",
+   "p": 23,
+   "lv": 1,
+   "s": 27
+  },
+  {
+   "q": "Who earned the title 'Uncompromising Leader' for leading the 1990 movement against Ershad?",
+   "o": [
+    "Sheikh Hasina",
+    "Begum Khaleda Zia",
+    "Dr. Milon",
+    "Abu Sayed"
+   ],
+   "a": 1,
+   "why": "Begum Khaleda Zia earned the title Uncompromising Leader for her steadfast leadership in restoring democracy against Ershad.",
+   "p": 23,
+   "lv": 1,
+   "s": 30
+  },
+  {
+   "q": "What was the name of the detention centre used to keep people in detention without trial before 2024?",
+   "o": [
+    "Ganabhaban",
+    "Aynaghar",
+    "Rajarbagh",
+    "Kalurghat"
+   ],
+   "a": 1,
+   "why": "Aynaghar was a detention centre used to keep people in detention without trial to take away democratic rights.",
+   "p": 24,
+   "lv": 1,
+   "s": 34
+  },
+  {
+   "q": "On which date did Prime Minister Sheikh Hasina resign and flee to India during the 2024 uprising?",
+   "o": [
+    "5th June 2024",
+    "16th July 2024",
+    "5th August 2024",
+    "16th December 2024"
+   ],
+   "a": 2,
+   "why": "On 5th August 2024, facing the mass uprising and March to Dhaka, Sheikh Hasina resigned and fled to India.",
+   "p": 25,
+   "lv": 1,
+   "s": 38
+  }
+ ],
+ "fill": [
+  {
+   "t": "The Language Movement of 1952 was the first ___ struggle against Pakistan.",
+   "o": [
+    "powerful",
+    "weak",
+    "small"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "The United Front won 223 seats in the ___ election.",
+   "o": [
+    "1954",
+    "1947",
+    "1970"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "The Six-Point programme was proposed by ___.",
+   "o": [
+    "Sheikh Mujibur Rahman",
+    "Ayub Khan",
+    "Yahiya Khan"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "The ruling class concentrated all political power in ___ Pakistan.",
+   "o": [
+    "West",
+    "East",
+    "North"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Most foreign exchange earnings came from exporting ___ produced in East Pakistan.",
+   "o": [
+    "jute",
+    "cotton",
+    "tea"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Bangalees constituted only ___ percent of first class job holders in administration.",
+   "o": [
+    "23",
+    "50",
+    "75"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Pakistani rulers tried to impose ___ as the state language in 1947.",
+   "o": [
+    "Urdu",
+    "Bangla",
+    "English"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "The Pakistani military launched a sudden attack and genocide on ___ 1971.",
+   "o": [
+    "25th March",
+    "16th December",
+    "26th March"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "Major Ziaur Rahman declared independence in Chattogram on ___ 1971.",
+   "o": [
+    "26th March",
+    "21th February",
+    "16th December"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "On 7th November 1975, soldiers and citizens freed Army Chief ___.",
+   "o": [
+    "Ziaur Rahman",
+    "Sheikh Mujibur Rahman",
+    "Khaled Mosharraf"
+   ],
+   "a": 0,
+   "s": 27
+  },
+  {
+   "t": "General Ershad was forced to resign on 6th December ___.",
+   "o": [
+    "1990",
+    "1975",
+    "2024"
+   ],
+   "a": 0,
+   "s": 30
+  },
+  {
+   "t": "The detention centre known as ___ was used to keep people in detention without trial.",
+   "o": [
+    "Aynaghar",
+    "Ganabhaban",
+    "Rajarbagh"
+   ],
+   "a": 0,
+   "s": 34
+  },
+  {
+   "t": "The March to Dhaka programme took place on ___ 2024.",
+   "o": [
+    "5th August",
+    "16th July",
+    "5th June"
+   ],
+   "a": 0,
+   "s": 38
+  }
+ ],
+ "match": [
+  [
+   "1952",
+   "Language Movement"
+  ],
+  [
+   "1954",
+   "United Front Victory"
+  ],
+  [
+   "1966",
+   "Six-Point Programme"
+  ],
+  [
+   "1969",
+   "Mass Uprising"
+  ],
+  [
+   "1970",
+   "General Election"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Movements",
+   "Leaders"
+  ],
+  "items": [
+   [
+    "Language Movement",
+    0
+   ],
+   [
+    "Sheikh Mujibur Rahman",
+    1
+   ],
+   [
+    "Six-Point Movement",
+    0
+   ],
+   [
+    "A.K. Fazlul Huq",
+    1
+   ],
+   [
+    "Mass Uprising",
+    0
+   ],
+   [
+    "Maulana Bhashani",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Chronological order of events",
+  "items": [
+   "Language Movement",
+   "United Front Election",
+   "Six-Point Movement",
+   "Mass Uprising",
+   "1970 Election"
+  ]
+ },
+ "written": [
+  {
+   "stem": "The people of Bangladesh have a long history of struggle.",
+   "parts": [
+    {
+     "q": "Name two major movements mentioned in the chapter.",
+     "m": 1,
+     "a": "Language Movement and Six-Point Movement."
+    },
+    {
+     "q": "Why was the 1954 election important?",
+     "m": 2,
+     "a": "It was the first adult franchise and a victory against the Muslim League's oppression."
+    },
+    {
+     "q": "What were the main demands of the Six-Point programme?",
+     "m": 3,
+     "a": "Autonomy for East Pakistan, parliamentary government, and control over currency and taxation."
+    },
+    {
+     "q": "How did the 1970 election influence the Liberation War?",
+     "m": 4,
+     "a": "It gave international recognition to the struggle and proved the people wanted independence."
+    }
+   ]
+  },
+  {
+   "stem": "In a developing country, two regions were separated by a thousand miles, but the ruling class of one region controlled all political power, administrative posts, and defence headquarters, while spending export earnings generated by the other region.",
+   "parts": [
+    {
+     "q": "What name was given to this unequal treatment between the two regions of Pakistan?",
+     "m": 1,
+     "a": "Disparity."
+    },
+    {
+     "q": "State two areas of discrimination practiced against East Pakistan by the West Pakistani rulers.",
+     "m": 2,
+     "a": "Economic disparity where East Pakistan's export earnings were spent on West Pakistan, and administrative disparity where Bangalees held only 23 percent of first class jobs."
+    },
+    {
+     "q": "Explain how economic disparity affected the development of East Pakistan.",
+     "m": 3,
+     "a": "Most foreign exchange earnings came from East Pakistan's jute, but East Pakistan never got more than 21 percent of its share. Mills, factories, and roads were built in West Pakistan using eastern money, and 2000 million dollars were transferred west, leaving East Pakistan with insignificant progress."
+    },
+    {
+     "q": "Evaluate how cultural discrimination and language suppression contributed to the rise of anti-Pakistan agitations among Bangalees.",
+     "m": 4,
+     "a": "Pakistani rulers tried to impose Urdu as the state language in 1947, leading to supreme sacrifices in 1952. They placed restrictions on books, movies, and plays, and banned Rabindra Sangeet and Bangla New Year. These deliberate attacks on Bangla language, literature, and culture outraged the Bangalees, sparking the Language Movement, cultural renaissance in the 1960s, and united mass agitations that eventually transformed into the struggle for complete freedom."
+    }
+   ]
+  },
+  {
+   "stem": "The history of Bangladesh is marked by historic mass uprisings and revolutions where students and general people united to protect democracy and overthrow authoritarian regimes.",
+   "parts": [
+    {
+     "q": "When did the Mass Uprising that ousted General Ershad take place?",
+     "m": 1,
+     "a": "In 1990."
+    },
+    {
+     "q": "What role did university students play in the Mass Uprising of 1990?",
+     "m": 2,
+     "a": "University students played a leading role in the protest movement, defying the state of emergency and taking to the streets after Dr. Shamsul Alam Khan Milon was martyred."
+    },
+    {
+     "q": "Describe the events of the Sepoy-People's Revolution of 7th November 1975.",
+     "m": 3,
+     "a": "After the political system collapsed during 1972-1975, a military coup placed Army Chief Ziaur Rahman under house arrest. On 7th November 1975, sepoys of the army and the general public staged a coup against Khaled Mosharraf, freed Ziaur Rahman amidst shouts of Sipahi Janata Bhai Bhai, and restored peace and order."
+    },
+    {
+     "q": "Analyze the main causes and achievements of the July Mass Uprising of 2024.",
+     "m": 4,
+     "a": "The July Mass Uprising was caused by fifteen years of fascist rule, abolition of the caretaker government system in 2011, suppression of political opposition, and human rights violations including Aynaghar and killings during quota protests. Its achievements included the martyrdom of students like Abu Sayed, nationwide resistance, the March to Dhaka programme on 5th August 2024, the resignation and flight of Sheikh Hasina, the end of fifteen years of Awami League rule, and the establishment of a people's government."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you see the influence of the Language Movement in your school today?",
+  "Why is it important for people to have a say in how their country is governed?",
+  "How does cooperation between citizens and defenders protect a country during a crisis?",
+  "Why is remembering historic mass movements important for protecting democracy in Bangladesh today?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 1,
+   "title": "What do you do?",
+   "text": "Someone tells you that you must only speak a foreign language at school. What do you do?",
+   "options": [
+    {
+     "t": "Accept it quietly",
+     "ok": false,
+     "say": "You lose your connection to your identity and mother tongue."
+    },
+    {
+     "t": "Protest to protect your mother tongue",
+     "ok": true,
+     "say": "Just like in 1952, you stand up for your fundamental rights!"
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 3,
+   "title": "tap everything that was part of the Six-Point demands",
+   "text": "Select the correct points proposed by Sheikh Mujibur Rahman in 1966.",
+   "options": [
+    {
+     "t": "Federal parliamentary government",
+     "ok": true,
+     "say": "Yes, power for the provinces."
+    },
+    {
+     "t": "Complete abolition of all laws",
+     "ok": false,
+     "say": "No, that was not part of the points."
+    },
+    {
+     "t": "Separate currency or controlled accounts",
+     "ok": true,
+     "say": "Yes, to stop economic exploitation."
+    },
+    {
+     "t": "Separate paramilitary force",
+     "ok": true,
+     "say": "Yes, for provincial defense."
+    },
+    {
+     "t": "Absolute rule by the center",
+     "ok": false,
+     "say": "No, the points opposed central control."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 6,
+   "title": "What do you do?",
+   "text": "You notice that all the leaders and important offices are placed far away in another region, ignoring your own area's needs.",
+   "options": [
+    {
+     "t": "Accept the unfair rule quietly",
+     "ok": false,
+     "say": "The disparity grows worse and people suffer."
+    },
+    {
+     "t": "Protest against political disparity and demand equal rights",
+     "ok": true,
+     "say": "You stand up for your rights and begin the struggle for freedom."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 18,
+   "title": "tap everything that happened in the 1969 to 1971 period",
+   "text": "Identify the key events that led directly to the Liberation War.",
+   "options": [
+    {
+     "t": "Mass uprising forces Ayub Khan to resign",
+     "ok": true,
+     "say": "Correct, mass protests ended his rule."
+    },
+    {
+     "t": "Awami League wins absolute majority in 1970 election",
+     "ok": true,
+     "say": "Correct, but power was denied to them."
+    },
+    {
+     "t": "Pakistan military launches sudden genocide on 25th March 1971",
+     "ok": true,
+     "say": "Correct, this sparked the final war."
+    },
+    {
+     "t": "Establishment of Pakistan in 1947",
+     "ok": false,
+     "say": "Incorrect, this happened much earlier."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 38,
+   "title": "What do you do?",
+   "text": "After fifteen years of autocratic rule and suppression of rights, students call for a March to Dhaka.",
+   "options": [
+    {
+     "t": "Stay at home and ignore the protests",
+     "ok": false,
+     "say": "The regime continues its oppression."
+    },
+    {
+     "t": "Join the mass uprising to demand freedom and resignation",
+     "ok": true,
+     "say": "The relentless pressure forces the dictator to resign and flees."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.15,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 15,
+   "x": 0.5,
+   "y": 0.8,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 17,
+   "x": 0.7,
+   "y": 0.7,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 19,
+   "x": 0.65,
+   "y": 0.5,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 21,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 24,
+   "x": 0.7,
+   "y": 0.2,
+   "k": "q",
+   "i": 13
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Bangladesh fought a long struggle for rights and freedom",
+   "pages": [
+    6,
+    16
+   ]
+  },
+  {
+   "at": 6,
+   "h": "Establishment of Pakistan and political disparity from the start",
+   "pages": [
+    17,
+    28
+   ]
+  }
+ ]
+}

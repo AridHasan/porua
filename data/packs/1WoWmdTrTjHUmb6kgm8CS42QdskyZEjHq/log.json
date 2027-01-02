@@ -1,0 +1,129 @@
+{
+ "1": {
+  "at": "2027-01-02T00:44:58.046Z",
+  "title": "Lower Organisms",
+  "from": 6,
+  "to": 16,
+  "pages": 11,
+  "read": 11,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 16,
+    "steps": 34,
+    "q": 16,
+    "asked": 16,
+    "d3": 2
+   }
+  ],
+  "steps": 34,
+  "q": 16,
+  "d3": 2,
+  "pagesAdded": [
+   14,
+   15,
+   16
+  ],
+  "facts": 35,
+  "added": 14,
+  "found": [
+   {
+    "p": 6,
+    "t": "Some fungi and algae are visible, while others need a microscope. These organisms can cause diseases in humans, animals, birds, and plants, but some are beneficial to the environment."
+   },
+   {
+    "p": 7,
+    "t": "Microorganisms are primitive organisms created during the early stages of life. They lack a well-organized nucleus."
+   },
+   {
+    "p": 9,
+    "t": "Fungi cause diseases like ringworm and damage wood and crops."
+   },
+   {
+    "p": 10,
+    "t": "Fungal infections are contagious; avoid contact with infected persons or their belongings."
+   },
+   {
+    "p": 10,
+    "t": "Some algae cause diseases like Red Rust in tea."
+   },
+   {
+    "p": 11,
+    "t": "Entamoeba is a unicellular parasite in the kingdom Protista that lives in the intestines of humans and animals. It reproduces by cell division and sporulation, forming cysts in adverse conditions. It "
+   },
+   {
+    "p": 11,
+    "t": "Bacteria enter the body through dirty hands, contaminated food, or air-borne spores."
+   },
+   {
+    "p": 12,
+    "t": "AIDS is a fatal disease spread through blood, needles, and immoral relationships."
+   },
+   {
+    "p": 13,
+    "t": "Wash hands, trim nails, and use masks or handkerchiefs when coughing."
+   },
+   {
+    "p": 13,
+    "t": "Sick animals and birds should be treated or buried to prevent contamination."
+   },
+   {
+    "p": 15,
+    "t": "Creative questions test understanding of algae, fungi as saprophytes, disease prevention, and the dual nature of germs (harmful vs beneficial)."
+   },
+   {
+    "p": 15,
+    "t": "Short answer questions ask about microbes and true parasites."
+   },
+   {
+    "p": 16,
+    "t": "Exercises include identifying bacterial diseases and virus composition."
+   },
+   {
+    "p": 16,
+    "t": "Practical tasks: observe mold on bread under a microscope and investigate wrinkled plant leaves."
+   }
+  ],
+  "left": [],
+  "readIn": 16,
+  "writtenIn": 71,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    10,
+    6
+   ],
+   "write": [
+    1,
+    15,
+    4
+   ],
+   "3d": [
+    1,
+    5,
+    3
+   ],
+   "add": [
+    4,
+    18,
+    19
+   ],
+   "check": [
+    5,
+    2,
+    0
+   ]
+  },
+  "score": 97,
+  "before": 90,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 29,
+  "ex": 34,
+  "v": 2
+ }
+}
