@@ -7836,7 +7836,22 @@
  },
  "119tYqWp_VvwpP-WlSAre410FhK-267pe": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Creed and the Life of a Christian",
+    "from": 9,
+    "to": 34,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 90,
+    "pic": 2,
+    "miss": 11,
+    "again": 0
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -7871,7 +7886,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1nXq4NjK9e8wGRD2zzPpy-iLRbVgTpW82": {
   "class": 6,
