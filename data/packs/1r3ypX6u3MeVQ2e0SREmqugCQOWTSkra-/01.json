@@ -1,0 +1,1012 @@
+{
+ "book": "1r3ypX6u3MeVQ2e0SREmqugCQOWTSkra-",
+ "no": 1,
+ "title": "Physical Exercise and Healthy Life",
+ "lang": "en",
+ "from": 6,
+ "to": 17,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T01:04:28.805Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why does running without warming up first cause muscle pulls and pain in your abdomen?",
+ "goal": "You can plan a safe daily exercise routine, follow school assembly rules, and describe free hand exercises, equipment workouts, and gymnastics.",
+ "summary": [
+  {
+   "h": "Moving your body helps your mind grow",
+   "t": "Run in a field and you will feel your heart beat fast and your mind feel fresh. This happens because movement sends more oxygen to your brain. When your body stays fit, your mind stays sharp and happy. This link between body and mind is called physical exercise and healthy life.",
+   "ex": "A student who plays football in the afternoon often finds it easier to focus on their homework at night.",
+   "slip": "Some think only studying makes the mind grow. Actually, a healthy body is needed for the mind to work its best.",
+   "key": "Healthy body, healthy mind.",
+   "show": {
+    "k": "flow",
+    "title": "How exercise helps the mind",
+    "a": [
+     "Body moves",
+     "Heart beats faster",
+     "More oxygen to brain",
+     "Mind feels fresh"
+    ],
+    "b": [
+     "You run or jump",
+     "Blood flows faster",
+     "Brain gets more fuel",
+     "You feel happy and alert"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Sports teach you how to lead and follow",
+   "t": "Play a game of Kabaddi with your friends. You must follow the rules and work together to win. This teaches you discipline, which means following a set of rules. It also teaches leadership, which is the knowing how to guide a team to success.",
+   "ex": "The captain of a cricket team in a village match decides who bowls first, showing leadership.",
+   "slip": "Many think sports are just for fun. They are actually lessons in how to behave and lead others.",
+   "key": "Sports build character and leadership.",
+   "show": {
+    "k": "tree",
+    "title": "Benefits of Sports",
+    "a": [
+     "Mental Recreation",
+     "Discipline",
+     "Leadership"
+    ],
+    "b": [
+     "Feeling happy and relaxed",
+     "Following game rules",
+     "Guiding the team"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Daily assembly rules at school",
+   "t": "When you gather in the school yard, stand in lines by your class with shorter students in front. During assembly, hoist the flag at attention, salute together, recite scripture, sing the national anthem, and take an oath before ending with five minutes of light physical exercise.",
+   "ex": "At your school in Dhaka, lining up by height ensures everyone can see the flag clearly.",
+   "slip": "Some think assembly is just standing quietly; it includes flag hoisting, singing, and physical exercise.",
+   "key": "Stand by height in assembly, hoist the flag, and finish with light exercise.",
+   "show": {
+    "k": "flow",
+    "title": "Daily assembly steps",
+    "a": [
+     "Gathering",
+     "National flag",
+     "Scripture and Anthem",
+     "Oath and Speech",
+     "Light exercise"
+    ],
+    "b": [
+     "Stand by height in rows",
+     "Hoist and salute together",
+     "Listen and sing in chorus",
+     "Take oath and hear headmaster",
+     "Do five minutes of simple exercise"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The school assembly follows a strict order",
+   "t": "Stand in line at school and watch the flag go up. Every action happens in a specific order so everyone does the same thing at once. This order creates a sense of unity and respect. We follow these steps every morning to start the day with a focused mind.",
+   "ex": "If the anthem starts before the flag is up, the assembly feels messy and confused.",
+   "slip": "Students might think the order does not matter. The order is what makes the assembly a formal ceremony.",
+   "key": "Assembly steps must follow a set sequence.",
+   "show": {
+    "k": "flow",
+    "title": "Morning Assembly Order",
+    "a": [
+     "Flag Hoisting",
+     "Saluting",
+     "Scripture",
+     "Anthem",
+     "Oath",
+     "Speech"
+    ],
+    "b": [
+     "National flag goes up",
+     "Right hand to forehead",
+     "Reading holy books",
+     "Singing together",
+     "Joined fingers",
+     "Headmaster speaks"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Impact of exercise on physical fitness",
+   "t": "When you move your body regularly, your organs grow stronger and digestion and immunity improve. Moderate exercise builds firm bones and muscles without any need for rushing. Always progress from simple movements to harder ones gradually.",
+   "ex": "Playing football regularly helps build strong leg muscles and steady breathing.",
+   "slip": "Many think more intense exercise is always better; moderate and gradual exercise is what builds true fitness.",
+   "key": "Regular moderate exercise strengthens bones, muscles, and internal organs.",
+   "show": {
+    "k": "flow",
+    "title": "Benefits of regular exercise",
+    "a": [
+     "Movement",
+     "Strong organs",
+     "Bone growth",
+     "Fitness"
+    ],
+    "b": [
+     "Engage in moderate exercise",
+     "Heart and digestion improve",
+     "Bones and muscles develop firmly",
+     "Achieve overall physical fitness"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Exercise is a planned movement of the body",
+   "t": "Stretch your arms and legs every morning. This is not just random movement, but a regular habit to keep your organs working well. When you move your muscles and joints regularly, you maintain your health. This planned body movement is called exercise.",
+   "ex": "Walking to school every day is a form of regular body movement that keeps the heart healthy.",
+   "slip": "Some think only hard gym work is exercise. Any regular movement that keeps you healthy is exercise.",
+   "key": "Exercise is regular movement for health.",
+   "p": 8
+  },
+  {
+   "h": "Move from the head down to the toes",
+   "t": "Start your morning stretch with your neck and shoulders. Then move to your waist and finally your legs. Moving from top to bottom ensures no part of the body is forgotten. Do not rush these movements, as the body needs time to wake up.",
+   "ex": "If you start with your legs and then your head, you might miss stretching your waist.",
+   "slip": "Many students jump straight to the hardest move. It is better to go sequentially from top to bottom.",
+   "key": "Exercise from upper limbs downwards.",
+   "show": {
+    "k": "flow",
+    "title": "Order of Exercise",
+    "a": [
+     "Upper Limbs",
+     "Mid-body",
+     "Lower Limbs"
+    ],
+    "b": [
+     "Neck and Arms",
+     "Waist and Back",
+     "Legs and Feet"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Too much exercise can hurt your body",
+   "t": "Eat too much rice and you will feel sick. Exercise is the same; doing too much makes your muscles tired and weak. This is called fatigue, which is when the body cannot move properly anymore. To avoid this, exercise only at fixed times in the morning or evening.",
+   "ex": "A child who runs for three hours without resting may feel dizzy and unable to walk.",
+   "slip": "Some believe more exercise always means more health. Too much actually causes injury and slows growth.",
+   "key": "Avoid excessive exercise to prevent fatigue.",
+   "show": {
+    "k": "compare",
+    "title": "Overeating | Over-exercising",
+    "a": [
+     "Cause",
+     "Result",
+     "Solution"
+    ],
+    "b": [
+     "Too much food",
+     "Stomach pain/Sickness",
+     "Eat a balanced meal"
+    ],
+    "c": [
+     "Too much movement",
+     "Muscle fatigue/Injury",
+     "Fixed exercise times"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Bad effects of excessive physical exercise",
+   "t": "If you exercise past your body's limits or right after eating, you feel fatigued and get abdominal pain. Working out on a full stomach or without warming up injures your limbs and causes muscle pulls. Always select exercises suited to your age and capability.",
+   "ex": "A runner in Chittagong running a full sprint immediately after eating lunch causes sharp stomach cramps.",
+   "slip": "Too much exercise is always good; in fact, too much exercise without rest harms health.",
+   "key": "Avoid exercising on a full stomach or without warming up to prevent injury.",
+   "show": {
+    "k": "flow",
+    "title": "Risks of improper exercise",
+    "a": [
+     "Full stomach",
+     "No warm-up",
+     "Overexertion",
+     "Wrong timing"
+    ],
+    "b": [
+     "Causes abdominal pain and vomiting",
+     "Leads to muscle pulls and accidents",
+     "Makes child limbs injured and tired",
+     "Harms overall body development"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Prepare your body before you start",
+   "t": "Try to run fast immediately after waking up, and you might feel a sharp pain in your leg. This happens because your muscles are cold and stiff. You must do a warm-up, which is light movement to make muscles flexible. Also, never exercise on a full stomach to avoid abdominal pain.",
+   "ex": "Rubbing your arms and doing slow neck rotations for five minutes is a good warm-up.",
+   "slip": "Many think a full stomach gives more energy for exercise. It actually diverts blood to the stomach, causing pain.",
+   "key": "Warm up first and exercise on an empty stomach.",
+   "show": {
+    "k": "flow",
+    "title": "Common Exercise Mistakes",
+    "a": [
+     "No warm-up",
+     "Full stomach",
+     "Irregular timing"
+    ],
+    "b": [
+     "Muscle pulls",
+     "Abdominal pain",
+     "Lack of progress"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Working out too hard can stop your bones from growing",
+   "t": "Imagine a child who lifts very heavy stones every day. Their bones are soft and still growing. Too much pressure pushes down on the growth areas of the bone. This can stop the limb from growing to its full length. This is called injury to limb development.",
+   "ex": "A 12-year-old boy lifting heavy cement bags at a site may find his arms stop growing normally.",
+   "slip": "Some think lifting weights makes you grow taller. Actually, too much heavy weight can stunt a child's growth.",
+   "key": "Too much heavy exercise can stop a child's limbs from growing.",
+   "show": {
+    "k": "flow",
+    "title": "How heavy weights hurt growth",
+    "a": [
+     "Heavy weight",
+     "Pressure on bone",
+     "Growth stops",
+     "Short limbs"
+    ],
+    "b": [
+     "Lifting too much",
+     "Bones are soft in children",
+     "Growth plates are damaged",
+     "The arm or leg stays short"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Your body feels tired after a short time of hard work",
+   "t": "Run fast for 30 minutes and your legs will feel heavy. Your muscles use up energy and create waste. This waste builds up and makes the muscles slow down. This feeling of being worn out is called fatigue.",
+   "ex": "After playing a football match for 40 minutes in the heat, you may feel too tired to walk home.",
+   "slip": "Some think fatigue is just in the mind. It is actually a chemical change in the body cells.",
+   "key": "Hard work for 30 to 40 minutes causes body fatigue.",
+   "show": {
+    "k": "bars",
+    "title": "Energy levels during a run",
+    "a": [
+     "Start",
+     "20 Minutes",
+     "40 Minutes"
+    ],
+    "b": [
+     "100",
+     "60",
+     "20"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Free hand exercise without equipment",
+   "t": "When you jump, run, or do headstands without tools, you are doing free hand exercise. Breathing exercises like slow running increase your lung endurance and stamina. Wrist and waist movements build the strength needed for games like badminton and cricket.",
+   "ex": "Doing push-ups in your yard strengthens your wrists and arms for throwing a cricket ball.",
+   "slip": "Many believe you always need gym tools; free hand exercises need only your own body weight.",
+   "key": "Free hand exercises use body weight to build breathing power, wrists, and waist strength.",
+   "show": {
+    "k": "tree",
+    "title": "Free hand exercises",
+    "a": [
+     "Breathing",
+     "Wrist and waist",
+     "Folded elbow"
+    ],
+    "b": [
+     "Running slowly for breathing power",
+     "Push-ups for strong hands",
+     "Lifting body weight on hands"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Breathing exercises strengthen your lungs",
+   "t": "Run slowly on a flat road for an hour, then try running on a bumpy, uneven field. You will notice you breathe harder on the uneven field. This forces your lungs to work more and take in more air. This process increases your breathing power.",
+   "ex": "Running through a village path with mud and stones helps a student build more stamina than running on a paved street.",
+   "slip": "Some think breathing exercises only mean sitting still and breathing. Active movement like slow runs also trains the lungs.",
+   "key": "Uneven field runs increase breathing power.",
+   "show": {
+    "k": "compare",
+    "title": "Flat Road | Uneven Field",
+    "a": [
+     "Effort",
+     "Breathing",
+     "Result"
+    ],
+    "b": [
+     "Easy movement",
+     "Steady breath",
+     "Basic fitness"
+    ],
+    "c": [
+     "Harder movement",
+     "Deep, heavy breath",
+     "Increased lung power"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Exercise with skipping rope",
+   "t": "When you use a skipping rope, you jump over it individually or in coordinated team rows. Skipping ropes help increase the flexibility and agility of your entire body. Crossing ropes in a shorter time during group drills improves your coordination.",
+   "ex": "Skipping rope for five minutes every morning gets your heart pumping and legs nimble.",
+   "slip": "Some think skipping is just child play; it is a structured exercise improving body flexibility.",
+   "key": "Skipping rope exercises build body flexibility and coordination.",
+   "show": {
+    "k": "flow",
+    "title": "Skipping rope drill",
+    "a": [
+     "Single skip",
+     "Standing skip",
+     "Group relay"
+    ],
+    "b": [
+     "Run forward and back while skipping",
+     "Skip in place for five minutes",
+     "Jump over ropes held at different heights"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Exercise with Roman rings and Frisbee",
+   "t": "When you hold onto hanging Roman rings, you swing and raise your body into an L-position or handstand. When you throw a round plastic disc called a frisbee to friends, you improve your wrist power. These equipment exercises require balance and upper body strength.",
+   "ex": "Playing frisbee in an open school field in Sylhet trains your eyes and wrist to catch the disc smoothly.",
+   "slip": "Many confuse sports equipment with exercise equipment; Roman rings and skipping ropes are specifically for physical training.",
+   "key": "Roman rings build upper body strength, while frisbees build wrist power. $^{}$",
+   "show": {
+    "k": "compare",
+    "title": "Roman ring | Frisbee",
+    "a": [
+     "Equipment type",
+     "Main action",
+     "Body benefit"
+    ],
+    "b": [
+     "Hanging rings",
+     "Swing and raise body to L-position",
+     "Upper body and arm strength"
+    ],
+    "c": [
+     "Round plastic disc",
+     "Throw and catch between students",
+     "Wrist power and hand coordination"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Roman rings build upper body strength",
+   "t": "Imagine two ropes hanging from a tall tree with rings at the bottom. Grab the rings and pull your body up until your legs and back form a straight line. This L-position or handstand uses your arm and core muscles. This equipment is called the Roman ring.",
+   "ex": "A student in a school gym uses Roman rings to hold a handstand for ten seconds to strengthen their shoulders.",
+   "slip": "Students often think they just hang from the rings. The goal is to lift the body into specific shapes like the L-position.",
+   "key": "Roman rings use hanging ropes for strength.",
+   "p": 11
+  },
+  {
+   "h": "Brotochari and Jhumoor dance",
+   "t": "A Brotochari dance is a regional folk dance. When you perform these dances, you get mental recreation and physical training. The Jhumoor dance is a traditional folk dance performed in lines to drum beats and folk songs. Students form circles, step to the rhythm, and move their hands in coordinated sequences.",
+   "ex": "Dancing Jhumoor to the sound of a madal drum in a village cultural program connects you with local heritage.",
+   "slip": "Some think folk dances are only for entertainment; Brotochari dances are designed for physical fitness and cultural education.",
+   "key": "Brotochari and Jhumoor dances combine regional culture with physical exercise.",
+   "show": {
+    "k": "flow",
+    "title": "Jhumoor dance steps",
+    "a": [
+     "Line formation",
+     "First signal",
+     "Drum rhythm",
+     "Hand movements"
+    ],
+    "b": [
+     "Stand in two lines by size",
+     "Small jump and feet together",
+     "Mark time following madal drum beats",
+     "Move hands sideways in seven steps"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Brotochari dance blends culture and fitness",
+   "t": "Listen to a folk song from your village and move your body to the rhythm. This is not just dancing, but a way to train the body and relax the mind. It uses stories and songs from regional culture. This traditional training is called Brotochari dance.",
+   "ex": "During a village fair, a group performs a stick dance to a local folk tune to show their strength and coordination.",
+   "slip": "Some think Brotochari is just for entertainment. It is actually a method for physical and mental training.",
+   "key": "Brotochari uses folk culture for fitness.",
+   "show": {
+    "k": "tree",
+    "title": "Brotochari Dance Types",
+    "a": [
+     "Stick Dance",
+     "Jhumoor Dance",
+     "Lari Dance"
+    ],
+    "b": [
+     "Using sticks in rhythm",
+     "Circle dancing to drums",
+     "Traditional folk movement"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Jhumoor dance follows a rhythmic pattern",
+   "t": "Stand in two lines with your classmates and then form a circle. Move your feet to the beat of a Madal drum while spreading your arms wide. You move your arms in seven specific steps while singing songs like 'Aga dale bosha kokil'. This coordinated movement is Jhumoor dance.",
+   "ex": "A class of students performs Jhumoor in the school courtyard, moving in a circle to the sound of a drum.",
+   "slip": "Many think any circle dance is Jhumoor. Jhumoor specifically requires the Madal drum and seven arm steps.",
+   "key": "Jhumoor uses Madal drums and seven arm steps.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of Jhumoor Dance",
+    "a": [
+     "Formation",
+     "Rhythm",
+     "Arm Movement",
+     "Song"
+    ],
+    "b": [
+     "Two lines become a circle",
+     "Step to Madal drum beats",
+     "Arms spread in seven steps",
+     "Singing folk songs"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Educational gymnastics and front roll",
+   "t": "To perform a front roll, fold your knees, place your hands and back of your head on the mat. Roll forward smoothly. Stand up immediately without letting the crown of your head touch the ground. This practice helps you develop agility and body control.",
+   "ex": "Practicing front rolls on a gym mat at school teaches you how to safely tumble.",
+   "slip": "Many think you roll on the top of your head; you must roll on your neck and upper back to protect your skull.",
+   "key": "Educational gymnastics builds agility through controlled rolls without touching the head crown.",
+   "show": {
+    "k": "flow",
+    "title": "Front roll technique",
+    "a": [
+     "Starting position",
+     "Placing hands",
+     "Rolling forward",
+     "Standing up"
+    ],
+    "b": [
+     "Squat with knees folded and weight on feet",
+     "Place palms and back of head on mat",
+     "Roll over neck and upper back",
+     "Stand straight immediately on feet"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Gymnastics balances the body and mind",
+   "t": "Try to balance on one leg or bend your body into a curve. These moves require you to concentrate hard while controlling every muscle. This balance between physical control and mental focus helps you grow harmoniously. This is called educational gymnastics.",
+   "ex": "A student practicing a hand-balance move must keep their mind calm to avoid falling.",
+   "slip": "Some think gymnastics is only for circus performers. Educational gymnastics is for students to develop their bodies and minds together.",
+   "key": "Gymnastics develops body and mind harmoniously.",
+   "p": 14
+  },
+  {
+   "h": "Back roll and side roll gymnastics",
+   "t": "When you perform a back roll, stand with your back to the mat, bring your body down, and push off the ground with your palms. To perform a side roll, bend your body to one side supporting your weight on your shoulder and turn carefully. These gymnastics exercises teach body control and safe landing.",
+   "ex": "Doing back rolls on a mat trains your spatial awareness when moving backward.",
+   "slip": "Some think you just drop backward in a roll; you must use your palms to push and guide your weight.",
+   "key": "Back and side rolls develop balance, agility, and safe tumbling skills.",
+   "show": {
+    "k": "compare",
+    "title": "Back roll | Side roll",
+    "a": [
+     "Starting posture",
+     "Action",
+     "Safety focus"
+    ],
+    "b": [
+     "Back facing the mat",
+     "Lower hips, push with palms, roll backwards",
+     "Land on feet erect"
+    ],
+    "c": [
+     "Stand at mat edge",
+     "Bend body to one side, support weight on shoulder",
+     "Protect head and roll on side"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Culture and clothing help you exercise comfortably",
+   "t": "Think of a dancer in a traditional dress from your village. The dress is light and lets the skin breathe. This reflects the regional culture, which is the way people live in a place. Wearing the right clothes for the time and weather keeps you cool. This comfort helps you move your body better.",
+   "ex": "Wearing a loose cotton t-shirt and shorts during a hot afternoon in Dhaka is better than wearing a heavy shirt.",
+   "slip": "Many think any sports clothes are fine. But clothes must fit the local weather and the specific activity to be comfortable.",
+   "key": "Right clothes for the weather and culture make exercise comfortable.",
+   "show": {
+    "k": "compare",
+    "title": "Tight clothes | Light clothes",
+    "a": [
+     "Movement",
+     "Air flow",
+     "Feeling"
+    ],
+    "b": [
+     "Hard to bend",
+     "Traps heat",
+     "Sweaty and hot"
+    ],
+    "c": [
+     "Easy to move",
+     "Skin breathes",
+     "Cool and fresh"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Some exercises need no tools at all",
+   "t": "Stand in your yard and stretch your arms high. You are using your own body weight to move. You do not need a ball, a bat, or a gym machine. This is called physical exercise without equipment.",
+   "ex": "Doing push-ups on the floor of your room is an exercise that needs no equipment.",
+   "slip": "Students often think you need a gym to be fit. You can get fit just by moving your body in an open field.",
+   "key": "Equipment-free exercise uses only your body weight.",
+   "show": {
+    "k": "tree",
+    "title": "Exercises without equipment",
+    "a": [
+     "Stretching",
+     "Running",
+     "Jumping"
+    ],
+    "b": [
+     "Touching toes",
+     "Sprinting in a field",
+     "Star jumps"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Preparing your body prevents injuries",
+   "t": "Touch your cold muscles and they feel stiff. Rub them or move slowly to make them warm. Warm muscles stretch easily like a rubber band. This preparation is called a warm-up, and it stops your muscles from tearing during a hard workout.",
+   "ex": "Walking and rotating your ankles for five minutes before a sprint prevents a sudden muscle pull.",
+   "slip": "Some think you can start a fast run immediately. Starting without a warm-up often leads to pain or injury.",
+   "key": "Warm up first to make muscles flexible and safe.",
+   "show": {
+    "k": "flow",
+    "title": "The Warm-up Process",
+    "a": [
+     "Cold muscle",
+     "Slow movement",
+     "Blood flows",
+     "Ready to work"
+    ],
+    "b": [
+     "Stiff and tight",
+     "Rubbing and stretching",
+     "Muscle gets warm",
+     "Safe for intense exercise"
+    ]
+   },
+   "p": 17
+  }
+ ],
+ "words": [
+  {
+   "w": "Assembly",
+   "m": "A daily gathering of students and teachers in front of the school."
+  },
+  {
+   "w": "Exercise",
+   "m": "Regular movement of body organs maintaining physical and mental health."
+  },
+  {
+   "w": "Free Hand Exercise",
+   "m": "Physical exercise performed without any equipment."
+  },
+  {
+   "w": "Skipping",
+   "m": "An exercise done with the help of a skipping rope."
+  },
+  {
+   "w": "Roman Ring",
+   "m": "Two hanging rings used for swinging and body-raising exercises."
+  },
+  {
+   "w": "Frisbee",
+   "m": "A round disc made of synthetic plastic thrown between students."
+  },
+  {
+   "w": "Brotochari Dance",
+   "m": "Folk dances based on regional tales used for physical training."
+  },
+  {
+   "w": "Educational Gymnastics",
+   "m": "Exercises designed for harmonious development of body and mind."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What position do students stand in during assembly?",
+   "a": "According to houses or classes with shorter students in front and taller ones behind."
+  },
+  {
+   "q": "What is exercise?",
+   "a": "The regular movement of body organs for maintaining physical and mental health."
+  },
+  {
+   "q": "What is exercise without equipment called?",
+   "a": "Free hand exercise."
+  },
+  {
+   "q": "What equipment is used in skipping?",
+   "a": "A skipping rope."
+  },
+  {
+   "q": "What is a frisbee made of?",
+   "a": "Synthetic plastic like a plate."
+  },
+  {
+   "q": "What is the main aim of educational gymnastics?",
+   "a": "Harmonious development of body and mind."
+  },
+  {
+   "q": "Which part of the head touches the mat during a front roll?",
+   "a": "Only the neck and back portion of the head, never the crown."
+  },
+  {
+   "q": "What instrument provides the musical note for Jhumoor dance?",
+   "a": "Madal."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where do shorter students stand during school assembly?",
+   "o": [
+    "At the back",
+    "In front",
+    "In the middle",
+    "To the side"
+   ],
+   "a": 1,
+   "why": "Shorter students stand in front so they can see clearly, while taller ones stand behind.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What action follows hoisting the national flag in assembly?",
+   "o": [
+    "Saluting the flag",
+    "Running around the field",
+    "Eating lunch",
+    "Sitting in class"
+   ],
+   "a": 0,
+   "why": "Students salute the flag by raising their right hands to their forehead together after it is hoisted.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What happens to the body when you practice moderate regular exercise?",
+   "o": [
+    "Bones and muscles grow harmoniously",
+    "Body cells lose their ability to work",
+    "Bones become brittle",
+    "Digestion stops completely"
+   ],
+   "a": 0,
+   "why": "Moderate exercise strengthens organs, bones, and muscles, improving digestion and immunity.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Why should exercise be avoided immediately after eating a full meal?",
+   "o": [
+    "It improves digestion",
+    "It may cause abdominal pain and vomiting",
+    "It builds extra muscle strength",
+    "It increases breathing power"
+   ],
+   "a": 1,
+   "why": "Exercising on a full stomach strains the body and causes abdominal pain and vomiting.",
+   "p": 9,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What is an exercise performed without any equipment called?",
+   "o": [
+    "Roman ring exercise",
+    "Free hand exercise",
+    "Frisbee throwing",
+    "Skipping drill"
+   ],
+   "a": 1,
+   "why": "Exercises done without equipment like jumping or running are termed free hand exercises.",
+   "p": 9,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "Which activity helps increase breathing power for sports?",
+   "o": [
+    "Sitting quietly all day",
+    "Running slowly for one hour without break",
+    "Eating heavy food",
+    "Sleeping in class"
+   ],
+   "a": 1,
+   "why": "Running without break or on uneven fields builds proper breathing power and endurance.",
+   "p": 10,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Which sport requires powerful wrists for smashing and ball control?",
+   "o": [
+    "Badminton and cricket",
+    "Running in a straight line",
+    "Standing at attention",
+    "Sleeping"
+   ],
+   "a": 0,
+   "why": "Badminton and cricket require strong wrists to direct the shuttlecock or cricket ball.",
+   "p": 10,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "What is the main benefit of skipping rope exercises?",
+   "o": [
+    "Increasing body flexibility",
+    "Improving singing voice",
+    "Increasing body height instantly",
+    "Slowing down heart rate"
+   ],
+   "a": 0,
+   "why": "Skipping rope exercises help increase the flexibility of the body through jumping drills.",
+   "p": 11,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "What material is a frisbee made of?",
+   "o": [
+    "Solid iron",
+    "Synthetic plastic like a plate",
+    "Woven cotton fabric",
+    "Heavy wood"
+   ],
+   "a": 1,
+   "why": "A frisbee is a round disc made of synthetic plastic, light in weight and rubbery.",
+   "p": 12,
+   "lv": 1,
+   "s": 15
+  },
+  {
+   "q": "What is a key characteristic of Brotochari dance?",
+   "o": [
+    "Reflection of the culture of different regions and mental recreation",
+    "Only increasing leg length",
+    "Lifting heavy iron weights",
+    "Running marathons without stopping"
+   ],
+   "a": 0,
+   "why": "Brotochari dances reflect regional customs and provide mental recreation and physical training.",
+   "p": 12,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "What musical instrument accompanies the Jhumoor dance song?",
+   "o": [
+    "Flute",
+    "Madal",
+    "Guitar",
+    "Piano"
+   ],
+   "a": 1,
+   "why": "The Jhumoor dance is performed to the rhythmic beats of the madal drum.",
+   "p": 13,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "During a front roll, what must touch the mat?",
+   "o": [
+    "The crown of the head",
+    "Only the neck and back portion of the head",
+    "The nose and teeth",
+    "The face flat down"
+   ],
+   "a": 1,
+   "why": "During a front roll, the head crown must not touch the ground; only the neck and back portion touch the mat.",
+   "p": 14,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "How do you start a back roll exercise?",
+   "o": [
+    "Standing straight with your back towards the mat",
+    "Lying flat on your stomach",
+    "Running forward across the field",
+    "Sitting cross-legged"
+   ],
+   "a": 0,
+   "why": "Back rolls begin by standing straight with your back towards the mat before bringing the body down.",
+   "p": 15,
+   "lv": 1,
+   "s": 22
+  },
+  {
+   "q": "Why is a warm-up necessary before doing strenuous exercise?",
+   "o": [
+    "To prevent muscle pulls and accidents",
+    "To make you feel tired immediately",
+    "To increase stomach pain",
+    "To cool down your body temperature"
+   ],
+   "a": 0,
+   "why": "Warming up prepares the muscles and prevents muscle pulls and accidents during exercise.",
+   "p": 9,
+   "lv": 3,
+   "s": 8
+  }
+ ],
+ "fill": [],
+ "match": [
+  [
+   "Skipping rope",
+   "Jumping over ropes to increase body flexibility"
+  ],
+  [
+   "Frisbee",
+   "Throwing a round plastic disc to increase wrist power"
+  ],
+  [
+   "Roman ring",
+   "Swinging and raising body into an L-position"
+  ],
+  [
+   "Jhumoor dance",
+   "Dancing in circles to madal drum rhythms"
+  ],
+  [
+   "Front roll",
+   "Rolling forward over neck and back on a mat"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Free Hand Exercise",
+   "Exercise with Equipment"
+  ],
+  "items": [
+   [
+    "Running slowly",
+    0
+   ],
+   [
+    "Push-ups",
+    0
+   ],
+   [
+    "Skipping rope",
+    1
+   ],
+   [
+    "Roman ring",
+    1
+   ],
+   [
+    "Headstands",
+    0
+   ],
+   [
+    "Frisbee disc",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of performing a Front Roll in gymnastics",
+  "items": [
+   "Squat down by folding knees and placing body weight on feet and palms",
+   "Place your waist and roll forward placing your shoulder and back of head on the mat",
+   "Ensure the crown of the head does not touch the ground",
+   "Stand straight immediately on your feet"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rana is a class seven student who wants to stay fit. Every morning he rushes outside and starts heavy sprinting and push-ups immediately after waking up, without any warm-up or breathing exercises. Sometimes he does this right after eating breakfast.",
+   "parts": [
+    {
+     "q": "What is exercise without equipment called?",
+     "m": 1,
+     "a": "Free hand exercise."
+    },
+    {
+     "q": "Why is it important to do breathing exercises?",
+     "m": 2,
+     "a": "Breathing exercises increase breathing power, lung endurance, and physical stamina required for games and sports."
+    },
+    {
+     "q": "Explain why Rana's habit of exercising right after eating breakfast is harmful.",
+     "m": 3,
+     "a": "Physical exercise must be avoided on a full stomach because exercising immediately after taking food can cause abdominal pain and vomiting."
+    },
+    {
+     "q": "Analyse the impact of Rana's sudden intense workouts without a warm-up on his body.",
+     "m": 4,
+     "a": "Starting intense workouts without preparation or warm-up can injure limb development, cause extreme fatigue, and lead to muscle pulls and accidents. Exercises should start easy and progress gradually."
+    }
+   ]
+  },
+  {
+   "stem": "During school assembly in Bangladesh, students gather in the open yard. Following the daily assembly rules, students stand by their classes, participate in flag hoisting, take an oath, listen to the headmaster, and finish with light physical exercise.",
+   "parts": [
+    {
+     "q": "Where do students who are short in height stand during assembly?",
+     "m": 1,
+     "a": "In front."
+    },
+    {
+     "q": "Describe the student posture during the national anthem in assembly.",
+     "m": 2,
+     "a": "All the teachers and students will be at 'attention position' and will sing the national anthem in chorus."
+    },
+    {
+     "q": "Explain the rules followed when taking the oath during assembly.",
+     "m": 3,
+     "a": "Students stand at attention position with palms opened and fingers joined together while a student reads the oath aloud for others to follow."
+    },
+    {
+     "q": "Discuss the purpose and final activity of the daily school assembly.",
+     "m": 4,
+     "a": "Daily assembly builds discipline, unity, and respect for national symbols through flag hoisting, oaths, and speeches, ending with five minutes of simple physical exercise to energize students before classes."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does standing in order of height during your school assembly help everyone see the national flag?",
+  "Why is it harmful to play a heavy game of football immediately after eating a large meal?"
+ ],
+ "scenes": [],
+ "acts": [],
+ "spots": [
+  {
+   "p": 12,
+   "x": 0.75,
+   "y": 0.24,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 14,
+   "x": 0.5,
+   "y": 0.83,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 15,
+   "x": 0.5,
+   "y": 0.38,
+   "k": "q",
+   "i": 12
+  }
+ ]
+}

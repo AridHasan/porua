@@ -9338,8 +9338,11 @@
   ],
   "tv": 2,
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1SXlP5Y-UoYPbMwyjQ8AsjQ8ymZVjaZQs": {
   "class": 6,
@@ -12882,7 +12885,10 @@
     "to": 98
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "tries": {
+   "1": 1
+  }
  },
  "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q": {
   "class": 7,
@@ -12963,7 +12969,20 @@
  },
  "1-KIEuaFNbibURwG7UjhnDA-L1PEjou_7": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশের মুক্তিসংগ্রাম ও গণ-আন্দোলন",
+    "from": 6,
+    "to": 22,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "of": "1W0YMi6QJqTzJbynWVT_eOj9uzC6_VIV9"
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -13035,11 +13054,27 @@
   ],
   "tv": 2,
   "same": "1W0YMi6QJqTzJbynWVT_eOj9uzC6_VIV9",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1W0YMi6QJqTzJbynWVT_eOj9uzC6_VIV9": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশের মুক্তিসংগ্রাম ও গণ-আন্দোলন",
+    "from": 6,
+    "to": 22,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -13109,7 +13144,11 @@
     "to": 113
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1NYu4BETEU3WXsx8HhUYJ6ztGY-yoveDF": {
   "class": 7,
@@ -13375,7 +13414,9 @@
     "to": 56
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "same": "1MwrNpRJi5YjCF48_NJ-B8I2EoDbHghpG",
+  "by": 0
  },
  "1bCYxL8UgkvvxSBJ8pmiX6quQL2PSLSOJ": {
   "class": 7,
@@ -13417,7 +13458,21 @@
  },
  "1r3ypX6u3MeVQ2e0SREmqugCQOWTSkra-": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy Life",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 90,
   "toc": [
    {
@@ -13451,7 +13506,11 @@
     "to": 89
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1c2RUKsUlA_VmabbWS7l5zBZXfrB1QOH5": {
   "class": 7,
@@ -13544,7 +13603,29 @@
  },
  "1MwrNpRJi5YjCF48_NJ-B8I2EoDbHghpG": {
   "class": 7,
-  "chapters": []
+  "chapters": [],
+  "pages": 58,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কর্ম ও মানবিকতা",
+    "from": 5,
+    "to": 25
+   },
+   {
+    "no": 2,
+    "title": "পারিবারিক কাজ ও পেশা",
+    "from": 26,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "শিক্ষা পরিকল্পনা ও কর্মক্ষেত্রে সফলতা",
+    "from": 41,
+    "to": 56
+   }
+  ],
+  "tv": 2
  },
  "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj": {
   "class": 7,
