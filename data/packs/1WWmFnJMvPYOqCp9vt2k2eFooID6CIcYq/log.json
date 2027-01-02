@@ -64,5 +64,73 @@
   "pics": 5,
   "ex": 6,
   "v": 2
+ },
+ "2": {
+  "at": "2027-01-02T17:47:40.879Z",
+  "title": "নবি-রাসুল, ইসলাম ও কুরআন মাজিদ",
+  "from": 11,
+  "to": 15,
+  "pages": 5,
+  "read": 5,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 11,
+    "to": 15,
+    "steps": 7,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 7,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [
+   15
+  ],
+  "facts": 7,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 34,
+  "writtenIn": 653,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    6,
+    28
+   ],
+   "write": [
+    1,
+    13,
+    0
+   ],
+   "3d": [
+    1,
+    131,
+    0
+   ],
+   "add": [
+    1,
+    1,
+    62
+   ],
+   "check": [
+    2,
+    0,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 58,
+  "better": "gemini-4-hydrogen",
+  "pics": 7,
+  "ex": 7,
+  "v": 2
  }
 }

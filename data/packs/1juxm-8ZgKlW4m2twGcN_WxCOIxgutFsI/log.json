@@ -68,5 +68,76 @@
   "pics": 3,
   "ex": 5,
   "v": 2
+ },
+ "2": {
+  "at": "2027-01-02T17:49:07.131Z",
+  "title": "এসো রং করি ও আঁকি",
+  "from": 11,
+  "to": 11,
+  "pages": 1,
+  "read": 1,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 11,
+    "to": 11,
+    "steps": 5,
+    "q": 14,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 5,
+  "q": 14,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 4,
+  "added": 1,
+  "found": [
+   {
+    "p": 11,
+    "t": "পাঠ ২ এ এসো রং করি ও আঁকি শিরোনামে ছবি আঁকা ও রঙের কাজ রয়েছে।"
+   }
+  ],
+  "left": [
+   {
+    "p": 11,
+    "t": "পাঠ ২ এ এসো রং করি ও আঁকি শিরোনামে ছবি আঁকা ও রঙের কাজ রয়েছে।"
+   }
+  ],
+  "readIn": 57,
+  "writtenIn": 707,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    15,
+    41
+   ],
+   "3d": [
+    2,
+    79,
+    0
+   ],
+   "check": [
+    4,
+    1,
+    0
+   ],
+   "add": [
+    2,
+    104,
+    8
+   ]
+  },
+  "score": 72,
+  "before": 65,
+  "better": "gemini-4-hydrogen, gemini-3.6-flash",
+  "pics": 4,
+  "ex": 5,
+  "v": 2
  }
 }
