@@ -1,9 +1,9 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-02T06:56:18.871Z",
+ "at": "2027-01-02T07:20:42.605Z",
  "running": true,
  "books": 461,
- "done": 165,
+ "done": 168,
  "whole": 5,
  "waiting": [
   "1eoAX_RkCjVTIwQ4hHjRLeP-Kc0MMCekm",
@@ -36,7 +36,6 @@
   "1GoZZKpO2awT5-GEwhrfXTMz0uV4kUyyi",
   "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8",
   "1HN78dpD_Py-FDV70bGL-HkAP1cRQf9rC",
-  "1NycD8CpYmAbs3XAuE8KStcbGonkT2fd8",
   "1fqJ62oObHJri25lPrMjCp8z7bOdbzeZb",
   "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_",
   "1v-ree92XYULYdmt4soX37jpT_h9DkI-A",
@@ -44,7 +43,6 @@
   "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S",
   "1ZZQ-5noOn1tMnOIObuDQ0fySKSddp2b8",
   "1Ka4FVdhdz57D238ggZntQS7U32HYuclR",
-  "1eOqH4n5aTV8o6_m3BLP1spQjvuOHPFsv",
   "1G6ieMncRu7UEs8Oz8vkGfDkV3cs0Vor_",
   "1rmsTfcPyJcdaQs1Gm5rgfzkR_lSnRb3k",
   "1BqvFF2IHgq0TcJ5xrGOm7LbXRYqRq57w",
@@ -78,7 +76,6 @@
   "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN",
   "1-ZOC9095bvvISqBEqH47MPM12_40pWEy",
   "1A0k0agTjSRvHvhnMiqYjToeaACV_O1rL",
-  "1e2v1xwOeHqWojEGm0p1_fHSi04U7IzOT",
   "1adFsjVsfHu3bhMIq-Hdu8wKxh4QgRx5R",
   "1_a-A-6hu0cpB3Ked3RnNLmS5Izmy_Kdz",
   "1SR50Ry_fNpEDsFL0MD5_aX_E_V2NcJRV",
@@ -303,8 +300,8 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 165,
- "problems": 9,
+ "chapters": 168,
+ "problems": 10,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 790,
@@ -315,12 +312,12 @@
    "tokens": 4131873
   },
   "gemma-4-31b-it": {
-   "calls": 303,
-   "tokens": 911598
+   "calls": 308,
+   "tokens": 931227
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 630,
-   "tokens": 1896429
+   "calls": 676,
+   "tokens": 1981125
   },
   "gemini-4-hydrogen": {
    "calls": 10,
@@ -331,8 +328,8 @@
    "tokens": 118797
   },
   "gemini-decision-2": {
-   "calls": 493,
-   "tokens": 2822017
+   "calls": 497,
+   "tokens": 2847098
   },
   "gemini-decision-1": {
    "calls": 166,
@@ -352,13 +349,13 @@
  "log": [
   {
    "d": "2027-01-02",
-   "books": 165,
+   "books": 168,
    "of": 456,
-   "chapters": 165
+   "chapters": 168
   }
  ],
  "pace": {
-  "each": 829,
-  "took": 2021
+  "each": 818,
+  "took": 2401
  }
 }

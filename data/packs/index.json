@@ -12907,7 +12907,22 @@
  },
  "1NycD8CpYmAbs3XAuE8KStcbGonkT2fd8": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 6,
+    "to": 32,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 86,
+    "pic": 14,
+    "miss": 43,
+    "again": 0
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -12944,6 +12959,10 @@
   "tv": 2,
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
   }
  },
  "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q": {
@@ -13321,7 +13340,23 @@
  },
  "1eOqH4n5aTV8o6_m3BLP1spQjvuOHPFsv": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি",
+    "from": 7,
+    "to": 33,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 86,
+    "pic": 14,
+    "miss": 43,
+    "again": 0,
+    "of": "1NycD8CpYmAbs3XAuE8KStcbGonkT2fd8"
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -13357,7 +13392,11 @@
   ],
   "tv": 2,
   "same": "1NycD8CpYmAbs3XAuE8KStcbGonkT2fd8",
-  "by": 1
+  "by": 1,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1WoWmdTrTjHUmb6kgm8CS42QdskyZEjHq": {
   "class": 7,
@@ -14094,7 +14133,22 @@
  },
  "1e2v1xwOeHqWojEGm0p1_fHSi04U7IzOT": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় আল কুরআনের পরিচয় ও ইতিহাস",
+    "from": 5,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0,
+    "miss": 16,
+    "again": 0
+   }
+  ],
   "pages": 146,
   "toc": [
    {
@@ -14122,7 +14176,11 @@
     "to": 11
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1PO7GUgR9Z-ktP3KalKJaqhNmULjMPWj7": {
   "class": 7,
@@ -14509,5 +14567,10 @@
    }
   ],
   "tv": 2
+ },
+ "1khuqqP88CVExrd9ZxB0d7G1th1_GRptF": {
+  "class": 7,
+  "chapters": [],
+  "pages": 98
  }
 }
