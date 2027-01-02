@@ -1,0 +1,801 @@
+{
+ "book": "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ",
+ "no": 1,
+ "title": "Creator and Creation",
+ "lang": "en",
+ "from": 6,
+ "to": 13,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:19:21.360Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Look at a wooden chair in your room. You made the chair from wood, but who made the tree that gave the wood?",
+ "goal": "You can explain the connection between the Creator and His creations, understand the nature of the soul, and know how to serve the Creator by helping living beings.",
+ "summary": [
+  {
+   "h": "Everything in the universe is a creation made by a Creator",
+   "t": "Look around you at the sun, stars, animals, and human beings. None of these made themselves, so a Creator is required to bring them into existence. We call the Creator Iswara, who also has names like Brahma, Parameshwara, and Soul.",
+   "ex": "The big banyan tree beside your school field and the bright stars in the night sky are both creations.",
+   "slip": "Some think things appear by themselves. In fact, everything in the universe has a Creator.",
+   "key": "A Creator is required to create anything in the universe.",
+   "show": {
+    "k": "tree",
+    "title": "Creations of the Creator",
+    "a": [
+     "Living Beings",
+     "Natural Features",
+     "Human Beings"
+    ],
+    "b": [
+     "Animals and plants",
+     "Hills and stars",
+     "Men and women"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ/p/1-0-42a06555.jpg",
+    "p": 6,
+    "w": 584,
+    "h": 620,
+    "cap": "Sun rising over mountains and a boat"
+   }
+  },
+  {
+   "h": "Man is the best creature because of his ability to create",
+   "t": "Look at a wooden boat on the river or a chair in your house. Man made these things using wood from trees, and trees are creations of the Creator. Because man can make things from natural materials, man is the best creature, but man's ability depends on the Creator.",
+   "ex": "A carpenter in Bangladesh makes a wooden table from timber, using his skill given by the Creator.",
+   "slip": "Some think human creation is totally independent. In fact, man's creation depends on the Creator's original creation.",
+   "key": "Man is the best creature because he can make things from nature.",
+   "show": {
+    "k": "flow",
+    "title": "How man creates things",
+    "a": [
+     "Tree grows",
+     "Wood taken",
+     "Man builds",
+     "Chair made"
+    ],
+    "b": [
+     "Made by Creator",
+     "Cut from tree",
+     "Using skill",
+     "Ready to use"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ/p/1-1-71ed8063.jpg",
+    "p": 7,
+    "w": 684,
+    "h": 620,
+    "cap": "Natural landscape with trees and mountains"
+   }
+  },
+  {
+   "h": "Ishwara is formless and creates the world for His own pleasure.",
+   "t": "Think of the wind blowing against your face. You cannot see it, yet you know it is there. Ishwara is the supreme Creator who is formless and has no shape. We perceive Him through the things He has created. He creates all this for His own pleasure, which is called His playfulness.",
+   "ex": "Just as the wind cools the air without having a body, Ishwara sustains the world without having a physical form.",
+   "slip": "Some think Ishwara must have a human shape to be real. In fact, He is formless and felt through His works.",
+   "key": "Ishwara is formless and creates for His own pleasure.",
+   "show": {
+    "k": "compare",
+    "title": "Wind | Ishwara",
+    "a": [
+     "Can we see it?",
+     "How do we know it exists?"
+    ],
+    "b": [
+     "No",
+     "By feeling it"
+    ],
+    "c": [
+     "No",
+     "By seeing His creations"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Serving living beings is a way to serve the Creator.",
+   "t": "Look at a stray animal or a person in need. The Creator exists in every creature as a soul. We should not search for God only in distant places. He is right in front of us. Loving and serving living beings is the same as serving Ishwara.",
+   "ex": "Giving water to a thirsty bird in your yard is a way of serving the Creator.",
+   "slip": "Some think worship only happens inside a temple. In fact, helping any living creature is also a form of worship.",
+   "key": "Serving creatures is a way to serve the Creator.",
+   "p": 6,
+   "pic": {
+    "f": "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ/p/1-3-75755440.jpg",
+    "p": 6,
+    "w": 653,
+    "h": 620,
+    "cap": "Children feeding birds in nature"
+   }
+  },
+  {
+   "h": "Ishwara is the source of all existence",
+   "t": "Look at the vast sky and the earth beneath your feet. Everything you see exists because Ishwara, the supreme Creator, willed it to be. He is the original source of all things in our universe. In Hindu religion, we call this supreme Creator Ishwara.",
+   "ex": "Just as a potter shapes clay into a pot by his will, Ishwara creates the world according to His desire.",
+   "slip": "Some think the world appeared by accident, but it is created by the divine will of Ishwara.",
+   "key": "Ishwara is the supreme Creator of everything.",
+   "p": 8
+  },
+  {
+   "h": "The Paramatma lives within every creature",
+   "t": "The supreme soul, known as Paramatma, is the divine essence of Ishwara. When this Paramatma exists inside a living creature, we call it an embodied soul. This means every living being carries a spark of the divine within them.",
+   "ex": "Think of the sun reflecting in many pots of water; the light is the same, even if the pots are different.",
+   "slip": "People often think the soul is different for every being, but the essence is the one Paramatma.",
+   "key": "The embodied soul is the Paramatma residing within a living being.",
+   "show": {
+    "k": "parts",
+    "title": "The Soul in a Creature",
+    "a": [
+     "Paramatma",
+     "Embodied Soul"
+    ],
+    "b": [
+     "The supreme divine soul",
+     "The soul inside a living body"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Nature and life depend on each other",
+   "t": "Observe how the trees give us air and the rain gives us water. There is a reciprocal relationship between the Creator and His creations. Nature provides what life needs to survive, showing the Creator's care for all.",
+   "ex": "A farmer cares for his field, and in return, the field provides the rice for his family to eat.",
+   "slip": "We might think we own nature, but we are part of a cycle where we must respect what supports us.",
+   "key": "Nature and life support each other through the Creator's plan.",
+   "show": {
+    "k": "cycle",
+    "title": "The Cycle of Support",
+    "a": [
+     "Creator",
+     "Nature",
+     "Living Beings"
+    ],
+    "b": [
+     "Creates the world",
+     "Provides food and shelter",
+     "Depends on nature to live"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The soul is immortal and moves between bodies.",
+   "t": "Touch your chest and feel your heartbeat. Your body has a life force called the soul. When the soul leaves the body, it is called death. The soul is immortal and does not die. It moves from one body to another in a cycle.",
+   "ex": "A seed falls from a tree, rests, and grows into a new sapling, just as the soul finds a new body.",
+   "slip": "Some think the soul dies when the body dies. In fact, the soul is immortal and continues to live.",
+   "key": "The soul is immortal and moves from one body to another.",
+   "show": {
+    "k": "cycle",
+    "title": "Journey of the Soul",
+    "a": [
+     "Birth",
+     "Life",
+     "Death",
+     "New Life"
+    ],
+    "b": [
+     "Soul enters body",
+     "Soul acts",
+     "Soul leaves body",
+     "Soul enters new body"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "We find God in the living beings around us",
+   "t": "Swami Vivekananda taught us a very important lesson about where to find the divine. He said we should not search for God only in distant places. Instead, look at the people and animals in front of us, for God is present in all these forms.",
+   "ex": "When you help a hungry person or care for a sick animal, you are serving the God who lives within them.",
+   "slip": "Many believe God is only in a temple, but He is also present in every living creature.",
+   "key": "God is present in all forms of life around us.",
+   "p": 9
+  },
+  {
+   "h": "We praise Ishwara using mantras and shlokas.",
+   "t": "Listen to a rhythmic prayer chanted in the morning. Ishwara is the supreme Brahma with infinite power. We use hymns called stuti to praise Him. Verses from the Veda and Upanishada are called mantras. Later poems written in Sanskrit to praise God are called shlokas.",
+   "ex": "You might hear a priest chant a mantra from the Vedas during a morning puja.",
+   "slip": "Some think all religious verses are the same. In fact, mantras are ancient Vedic verses while shlokas are later Sanskrit poetry.",
+   "key": "Verses from Vedas are mantras, and later Sanskrit poems are shlokas.",
+   "show": {
+    "k": "compare",
+    "title": "Mantras | Shlokas",
+    "a": [
+     "Source",
+     "Time"
+    ],
+    "b": [
+     "Veda and Upanishada",
+     "Ancient"
+    ],
+    "c": [
+     "Later Sanskrit poems",
+     "More recent"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Mantras help us praise the greatness of Ishwara",
+   "t": "A mantra is a special verse that expresses the greatness of Ishwara. By reciting these words, we focus our minds on His divine nature. One such mantra is 'Namaste Paramang Brahman', which honors the supreme reality.",
+   "ex": "Repeating a mantra during your morning prayer helps you feel calm and connected to the Creator.",
+   "slip": "Some think a mantra is just a poem, but it is a sacred sound that connects us to Ishwara.",
+   "key": "A mantra is a verse that honors the greatness of Ishwara.",
+   "p": 10,
+   "pic": {
+    "f": "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ/p/1-10-091148bb.jpg",
+    "p": 10,
+    "w": 570,
+    "h": 620,
+    "cap": "A sage meditating in nature"
+   }
+  },
+  {
+   "h": "Ishwara takes form as incarnations to protect the good.",
+   "t": "Think of how a guardian protects children from danger. Ishwara is the supreme Brahma. Although He is formless, He can take any form to help us. These forms are called incarnations. He appears as figures like Lord Krishna to protect the good and punish evil.",
+   "ex": "Lord Krishna took birth in human form to establish righteousness and guide people on the right path.",
+   "slip": "Some think Ishwara can never take a physical form. In fact, He takes forms like incarnations to protect the world.",
+   "key": "Ishwara takes form as incarnations to protect the good.",
+   "p": 11
+  },
+  {
+   "h": "You can test your knowledge about the Creator and His creation.",
+   "t": "Look at the world around you, like the trees and the rivers. These exist because of the Creator. You can now answer questions to show how you understand this link. This helps you see your role in caring for the world.",
+   "ex": "Try to explain to a friend why planting a tree is a way to serve the Creator.",
+   "slip": "Some think serving the Creator only means prayer. It also means caring for all living things.",
+   "key": "Serving creation is serving the Creator.",
+   "show": {
+    "k": "parts",
+    "title": "Topics for your review",
+    "a": [
+     "The Creator",
+     "Purpose of creation",
+     "Human actions",
+     "Serving creation"
+    ],
+    "b": [
+     "The source of all life",
+     "Why the world exists",
+     "How we treat others",
+     "Helping all living beings"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "You can express your own thoughts on the nature of life.",
+   "t": "Think about the soul inside you that makes you alive. The Creator is present in all of nature. You can now write answers to explain these deep ideas. This shows how you connect your daily life to the divine.",
+   "ex": "Write a short note on why you feel happy when you help a hungry animal.",
+   "slip": "Some think the soul is just the body. The soul is the eternal part that comes from the Creator.",
+   "key": "The Creator lives within all creation.",
+   "show": {
+    "k": "tree",
+    "title": "Understanding our connection",
+    "a": [
+     "The Creator",
+     "The Soul",
+     "Nature"
+    ],
+    "b": [
+     "The source of all",
+     "The spark of life",
+     "The home of the divine"
+    ]
+   },
+   "p": 13
+  }
+ ],
+ "words": [
+  {
+   "w": "Iswara",
+   "m": "The supreme Creator with many names."
+  },
+  {
+   "w": "Soul",
+   "m": "The life force of the body."
+  },
+  {
+   "w": "Mantra",
+   "m": "A verse expressing the greatness of Ishwara."
+  },
+  {
+   "w": "Shloka",
+   "m": "A poem written later in Sanskrit."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who is the Creator of everything in the universe?",
+   "a": "Iswara."
+  },
+  {
+   "q": "Why is man considered the best creature?",
+   "a": "Because he can make things like chairs and boats from wood."
+  },
+  {
+   "q": "What is Ishwara's shape?",
+   "a": "He is formless and has no shape."
+  },
+  {
+   "q": "What is the life force of the body called?",
+   "a": "The soul."
+  },
+  {
+   "q": "What happens when the soul leaves the body?",
+   "a": "Death."
+  },
+  {
+   "q": "What are verses from the Veda called?",
+   "a": "Mantras."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If a person builds a wooden chair, where did the wood come from?",
+   "o": [
+    "The person created it from nothing",
+    "The Creator created the tree",
+    "The person's skill alone",
+    "The wood appeared by itself"
+   ],
+   "a": 1,
+   "why": "The wood comes from a tree, which is a creation of the Creator. Option 0 is wrong because humans create things from existing materials, not from nothing.",
+   "p": 7,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Why is a human being considered the best creature?",
+   "o": [
+    "Because humans can fly",
+    "Because humans can create things from nature",
+    "Because humans are stronger than animals",
+    "Because humans live longer than animals"
+   ],
+   "a": 1,
+   "why": "Humans use natural materials to make things like chairs or boats. Option 2 is a common mistake, but strength is not the reason given in the text.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "If you cannot see the wind, how do you know it exists?",
+   "o": [
+    "By looking at its shape",
+    "By hearing its sound",
+    "By feeling its movement",
+    "By reading about it"
+   ],
+   "a": 2,
+   "why": "The text compares Ishwara to wind; we feel His presence through His creations. Option 0 is wrong because wind is formless.",
+   "p": 8,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What happens to the soul when a person dies?",
+   "o": [
+    "It disappears forever",
+    "It is destroyed",
+    "It moves to a new body",
+    "It stays in the old body"
+   ],
+   "a": 2,
+   "why": "The soul is immortal and moves from one body to another. Option 0 is a mistake because the soul never dies.",
+   "p": 9,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "A student sees a thirsty bird and gives it water. How is this an act of worship?",
+   "o": [
+    "It is just being kind",
+    "It is a way to serve the Creator",
+    "It is a way to show off",
+    "It is only worship if done in a temple"
+   ],
+   "a": 1,
+   "why": "Serving living beings is serving the Creator because He exists in them as a soul. Option 3 is a common mistake mentioned in the text.",
+   "p": 6,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "If a carpenter uses timber to make a table, what is the relationship between the materials and the Creator?",
+   "o": [
+    "The materials are independent",
+    "The materials are the Creator's creation",
+    "The materials are the Creator himself",
+    "The materials have no link to the Creator"
+   ],
+   "a": 1,
+   "why": "The timber comes from a tree, which is a creation of the Creator. Option 0 is a mistake because human creation depends on nature.",
+   "p": 7,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What is the primary reason Ishwara creates the world?",
+   "o": [
+    "To test humans",
+    "For His own pleasure and playfulness",
+    "To punish people",
+    "To build a universe"
+   ],
+   "a": 1,
+   "why": "The text states Ishwara creates for His own pleasure. Option 3 is a general idea but not the specific reason mentioned.",
+   "p": 8,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which of these is an ancient verse from the Vedas used to praise Ishwara?",
+   "o": [
+    "Shloka",
+    "Stuti",
+    "Mantra",
+    "Song"
+   ],
+   "a": 2,
+   "why": "Verses from the Veda and Upanishada are called mantras. Option 0 is a mistake because shlokas are later Sanskrit poems.",
+   "p": 10,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "If Ishwara takes the form of Lord Krishna, what is the purpose of this incarnation?",
+   "o": [
+    "To show His power",
+    "To protect the good and punish evil",
+    "To travel the world",
+    "To enjoy the scenery"
+   ],
+   "a": 1,
+   "why": "Incarnations are taken to protect the good and punish evil. Option 0 is a true statement but not the specific purpose mentioned.",
+   "p": 11,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "If a person is very angry, which part of them is the eternal, unchanging essence?",
+   "o": [
+    "The body",
+    "The emotions",
+    "The soul",
+    "The thoughts"
+   ],
+   "a": 2,
+   "why": "The soul is immortal and does not change. Option 0 is a mistake because the body dies.",
+   "p": 9,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "Q: A girl sees a beautiful star. She thinks it is just a natural object. What is the real reason it exists?",
+   "o": [
+    "It is a natural object",
+    "It exists because of Ishwara's will",
+    "It is a coincidence",
+    "It was made by humans"
+   ],
+   "a": 1,
+   "why": "Everything exists because Ishwara willed it to be. Option 0 is a common mistake.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Q: A person is praying in a temple, only praying. They forget to help others. Is this complete service to the Creator?",
+   "o": [
+    "Yes, prayer is enough",
+    "No, because helping living beings is also worship",
+    "No, because they are not praying enough",
+    "No, because they are not in a temple"
+   ],
+   "a": 1,
+   "why": "Serving living beings is a way to serve the Creator. Option 0 is a mistake mentioned in the text.",
+   "p": 6,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "Q: A student is studying Vedas. They call a poem written in later Sanskrit 'a mantra'. What is the mistake?",
+   "o": [
+    "It is a shloka",
+    "It is a stuti",
+    "It is a song",
+    "It is a hymn"
+   ],
+   "a": 0,
+   "why": "Later Sanskrit poems are called shlokas. Option 1 is a mistake because stuti refers to hymns used for praise.",
+   "p": 10,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Q: A farmer's field provides rice. How does this show the Creator's care?",
+   "o": [
+    "It shows the Creator's power",
+    "It shows the Creator's care through nature",
+    "It shows the Creator's plan for humans",
+    "It shows the Creator's plan for animals"
+   ],
+   "a": 1,
+   "why": "Nature provides what life needs, showing the Creator's care. Option 0 is too broad.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Q: A person is feeling very calm during prayer. Why does a mantra help?",
+   "o": [
+    "Because it is a sacred sound",
+    "Because it makes you loud",
+    "Because it is a poem",
+    "o Because it is a song"
+   ],
+   "a": 0,
+   "why": "A mantra is a sacred sound that connects us to Ishwara. Option 2 is a mistake because a mantra is more than just a poem.",
+   "p": 10,
+   "lv": 2,
+   "s": 10
+  }
+ ],
+ "fill": [
+  {
+   "t": "A ___ is required to create anything in the universe.",
+   "o": [
+    "Creator",
+    "machine",
+    "human"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Man's ability to create depends on the Creator's original ___.",
+   "o": [
+    "creation",
+    "thought",
+    "building"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Ishwara is formless and creates for His own ___.",
+   "o": [
+    "pleasure",
+    "anger",
+    "sorrow"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Serving creatures is a way to serve the ___.",
+   "o": [
+    "Creator",
+    "king",
+    "neighbor"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "The soul is immortal and does not ___.",
+   "o": [
+    "die",
+    "sleep",
+    "change"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Verses from the Veda and Upanishada are called ___.",
+   "o": [
+    "mantras",
+    "stories",
+    "letters"
+   ],
+   "a": 0,
+   "s": 9
+  }
+ ],
+ "match": [
+  [
+   "Mantra",
+   "Veda and Upanishada"
+  ],
+  [
+   "Shloka",
+   "Later Sanskrit poems"
+  ],
+  [
+   "Token of Ishwara",
+   "Soul"
+  ],
+  [
+   "Incarnation",
+   "Protector of good"
+  ],
+  [
+   "Paramatma",
+   "Supreme divine soul"
+  ],
+  [
+   "Eswara",
+   "Brahma or Soul"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Living Beings",
+   "Non-living/Natural Features"
+  ],
+  "items": [
+   [
+    "Human Beings",
+    0
+   ],
+   [
+    "Animals",
+    0
+   ],
+   [
+    "t",
+    1
+   ],
+   [
+    "Hills",
+    1
+   ],
+   [
+    "stars",
+    1
+   ],
+   [
+    "plants",
+    1
+   ],
+   [
+    "Trees",
+    1
+   ],
+   [
+    "Animals",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "The Journey of the Soul",
+  "items": [
+   "Birth",
+   "Life",
+   "Death",
+   "New Life"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rina is a student who loves to nature. One day, he sees a thirsty stray dog in the sun. He decides to give it some water and food.",
+   "parts": [
+    {
+     "q": "What can Rina's action tell us about serving the Creator?",
+     "m": 1,
+     "a": "Rina's action of helping the dog is a way of serving the Creator because the Creator exists in every creature as a soul."
+    },
+    {
+     "q": "How is the soul different from the body?",
+     "m": 2,
+     "a": "The body is the physical part that can die, but the soul is immortal and does not die. It moves from one body to another."
+    },
+    {
+     "q": "Explain why man is the best creature according to the text.",
+     "m": 3,
+     "a": "Man is the best creature because he has the ability to create things from natural materials provided by the Creator, such as making a chair from wood."
+    },
+    {
+     "q": "What is the connection between nature and life?",
+     "m": 4,
+     "a": "The connection is reciprocal; nature provides what life needs to survive, like air and water, and life depends on nature to survive. This shows the Creator's care for all through a cycle of support."
+    }
+   ]
+  },
+  {
+   "stem": "Ananya is reading a book about the divine. She learns that Ishwara is formless, like the wind, and that He can take forms like incarnations to protect the world.",
+   "parts": [
+    {
+     "q": "Who is the supreme Creator in Hindu religion?",
+     "m": 1,
+     "a": "The supreme Creator is called Ishwara."
+    },
+    {
+     "q": "What does it mean when we say Ishwara is formless?",
+     "m": 2,
+     "a": "It means Ishwara has no physical shape or body, just like the wind which we can feel but cannot see."
+    },
+    {
+     "q": "How do we perceive Ishwara if He is formless?",
+     "m": 3,
+     "a": "We perceive Him through the things He has created, such as the sun, stars, and living beings."
+    },
+    {
+     "q": "Explain the concept of 'Paramatma' and how it lives within us.",
+     "m": 4,
+     "a": "It is the divine essence of Ishwara, the supreme soul. When it resides within a living creature, it is called an embodied soul, meaning every living being carries a spark of the divine within them."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you show kindness to animals in your village to serve the Creator?",
+  "Why do you think trees and nature are important creations in our daily life in Bangladesh?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "You see a hungry kitten shivering in the rain outside your house. What do you do?",
+   "options": [
+    {
+     "t": "Ignore it and go to pray in the temple.",
+     "ok": false,
+     "say": "The Creator is present in the kitten too."
+    },
+    {
+     "t": "Give the kitten food and shelter first.",
+     "ok": true,
+     "say": "By serving the creature, you are serving the Creator."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.7,
+   "y": 0.25,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 6,
+   "x": 0.7,
+   "y": 0.55,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 7,
+   "x": 0.3,
+   "y": 0.45,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.7,
+   "y": 0.45,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 10,
+   "x": 0.65,
+   "y": 0.65,
+   "k": "q",
+   "i": 7
+  }
+ ]
+}

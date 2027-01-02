@@ -1,0 +1,101 @@
+{
+ "1": {
+  "at": "2027-01-02T00:19:21.360Z",
+  "title": "Creator and Creation",
+  "from": 6,
+  "to": 13,
+  "pages": 8,
+  "read": 8,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 13,
+    "steps": 14,
+    "q": 15,
+    "asked": 18,
+    "d3": 0
+   }
+  ],
+  "steps": 14,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [
+   12,
+   13
+  ],
+  "facts": 28,
+  "added": 6,
+  "found": [
+   {
+    "p": 7,
+    "t": "The Creator creates everything according to His own will."
+   },
+   {
+    "p": 8,
+    "t": "Ishwara is the Creator in Hindu religion."
+   },
+   {
+    "p": 8,
+    "t": "When the supreme soul, Paramatma, exists in a creature, it is called an embodied soul."
+   },
+   {
+    "p": 8,
+    "t": "There is a reciprocal relationship between the Creator and His creations, where nature supports life."
+   },
+   {
+    "p": 9,
+    "t": "Swami Vivekananda said that we should not search for God outside when He is in front of us in various forms."
+   },
+   {
+    "p": 10,
+    "t": "A mantra is a verse expressing the greatness of Ishwara, such as 'Namaste Paramang Brahman'."
+   }
+  ],
+  "left": [],
+  "readIn": 13,
+  "writtenIn": 155,
+  "by": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    10,
+    3
+   ],
+   "write": [
+    2,
+    11,
+    3
+   ],
+   "3d": [
+    1,
+    3,
+    3
+   ],
+   "add": [
+    2,
+    5,
+    4
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "quiz": [
+    1,
+    58,
+    31
+   ]
+  },
+  "score": 98,
+  "before": 71,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 9,
+  "ex": 14,
+  "v": 2
+ }
+}

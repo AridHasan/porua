@@ -1,0 +1,80 @@
+{
+ "1": {
+  "at": "2027-01-02T00:19:05.268Z",
+  "title": "Gautama Buddha's Love for All Living Beings",
+  "from": 6,
+  "to": 18,
+  "pages": 13,
+  "read": 13,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 18,
+    "steps": 22,
+    "q": 17,
+    "asked": 18,
+    "d3": 0
+   }
+  ],
+  "steps": 22,
+  "q": 17,
+  "d3": 0,
+  "pagesAdded": [
+   17,
+   18
+  ],
+  "facts": 26,
+  "added": 2,
+  "found": [
+   {
+    "p": 12,
+    "t": "Buddha taught to win anger through benevolence, dishonesty through honesty, and lies through truthfulness. He compared love for all beings to a mother protecting her son's life."
+   },
+   {
+    "p": 17,
+    "t": "The exercises test understanding of Buddha's principles. They compare different behaviors, such as Vijay Chakma's compassion versus Bimal Barua's anger. They also reflect on the impermanence of life a"
+   }
+  ],
+  "left": [],
+  "readIn": 11,
+  "writtenIn": 124,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    11,
+    0
+   ],
+   "write": [
+    1,
+    15,
+    25
+   ],
+   "3d": [
+    1,
+    5,
+    15
+   ],
+   "add": [
+    2,
+    6,
+    6
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 78,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 18,
+  "ex": 22,
+  "v": 2
+ }
+}

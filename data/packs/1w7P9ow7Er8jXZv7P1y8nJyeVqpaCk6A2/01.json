@@ -1,0 +1,1429 @@
+{
+ "book": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2",
+ "no": 1,
+ "title": "Agriculture in our life",
+ "lang": "en",
+ "from": 6,
+ "to": 14,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:15:40.025Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You eat rice every day, wear cotton clothes, and live in a house made of wood or bamboo. Where do all these things come from?",
+ "goal": "You can identify the different sectors of agriculture and explain how farmers get the information they need to succeed.",
+ "summary": [
+  {
+   "h": "Agriculture provides our basic needs.",
+   "t": "Look at your plate, your clothes, and your house. We need food to eat, fibers to make clothes, and wood for shelter. Agriculture provides these things and also gives money to buy other goods. This whole system of providing life's needs is called agriculture.",
+   "ex": "A farmer in Bogra sells jute to buy a new shirt. The jute provides the fiber, and the money helps him buy clothes.",
+   "key": "Agriculture meets our basic needs and provides income.",
+   "show": {
+    "k": "tree",
+    "title": "What Agriculture Provides",
+    "a": [
+     "Food",
+     "Clothes",
+     "Shelter",
+     "Money"
+    ],
+    "b": [
+     "Rice and fish",
+     "Cotton and jute",
+     "Wood and bamboo",
+     "Income for goods"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-0-9972ee74.jpg",
+    "p": 6,
+    "w": 612,
+    "h": 450,
+    "cap": "Field crop"
+   }
+  },
+  {
+   "h": "Agriculture is divided into different sectors.",
+   "t": "Think about a farm with rice, cows, and fish. Some people only grow plants, while others raise animals or fish. We group these different activities into sectors. The main sectors are crop production, animal rearing, poultry rearing, fish culture, and afforestation.",
+   "ex": "A village in Sylhet might have many people doing fish culture in ponds and others doing afforestation by planting trees.",
+   "slip": "Some think agriculture is only about growing crops. In fact, it includes animals, birds, fish, and forests too.",
+   "key": "Agriculture includes plants, animals, fish, and forests.",
+   "show": {
+    "k": "tree",
+    "title": "Agricultural Sectors",
+    "a": [
+     "Crops",
+     "Animals",
+     "Poultry",
+     "Fish",
+     "Forestry"
+    ],
+    "b": [
+     "Rice and jute",
+     "Cattle and buffalo",
+     "Chicken and quail",
+     "Rui and katla",
+     "Creating forests"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-1-125694bf.jpg",
+    "p": 7,
+    "w": 579,
+    "h": 429,
+    "cap": "Rice field"
+   }
+  },
+  {
+   "h": "Agriculture meets our basic human needs",
+   "t": "Think of your lunch, your cotton shirt, and your wooden desk. These come from farms, which provide our food, clothes, and shelter. Agriculture is the work of growing these plants and raising animals. It is the foundation for our health and daily life.",
+   "ex": "In your village, farmers grow jute for fibers and rice for food. Both are essential products from our fields.",
+   "key": "Agriculture provides everything we need to live and grow.",
+   "show": {
+    "k": "tree",
+    "title": "What we get from agriculture",
+    "a": [
+     "Food",
+     "Fibers",
+     "Building materials",
+     "Fuel",
+     "Paper",
+     "Medicine"
+    ],
+    "b": [
+     "Rice and fish",
+     "Cotton for clothes",
+     "Wood for houses",
+     "Dried stalks",
+     "From bamboo",
+     "Herbal plants"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Agriculture builds our country's economy",
+   "t": "When farmers sell their extra rice or fish, they earn money. This money helps them buy things they cannot grow, like tools or medicine. As farmers earn more, the whole country becomes richer and more developed. Agriculture is an honorable profession that supports our nation.",
+   "ex": "A farmer in Bogra selling potatoes earns cash to pay for his child's school books.",
+   "slip": "Some think farming is only for poor people, but it is actually the backbone of our economy.",
+   "key": "Agricultural growth leads to national economic development.",
+   "show": {
+    "k": "flow",
+    "title": "How agriculture helps the country",
+    "a": [
+     "Farmers grow crops",
+     "Sell extra produce",
+     "Earn money",
+     "Buy other goods"
+    ],
+    "b": [
+     "High yield harvests",
+     "Market trade",
+     "Income growth",
+     "Economic development"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Field crops provide our main food",
+   "t": "Field crops are plants grown in large open spaces to feed many people. They include grains like rice, pulses like lentils, and oil seeds. We also grow fiber plants and beverage crops like tea in these fields. These crops are the main source of our daily energy.",
+   "ex": "The vast green paddy fields you see in Sylhet are classic examples of grain field crops.",
+   "key": "Field crops are grown in large areas for our main needs.",
+   "show": {
+    "k": "parts",
+    "title": "Types of field crops",
+    "a": [
+     "Grains",
+     "Oil seeds",
+     "Fiber",
+     "Pulses",
+     "Beverages"
+    ],
+    "b": [
+     "Rice and wheat",
+     "Mustard seeds",
+     "Jute",
+     "Lentils",
+     "Tea leaves"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-4-20854543.jpg",
+    "p": 13,
+    "w": 513,
+    "h": 336,
+    "cap": "Picture: B"
+   }
+  },
+  {
+   "h": "Livestock and fish culture provide protein",
+   "t": "Livestock rearing means raising cattle, goats, or chickens for meat, milk, and eggs. Fish culture is raising fish in ponds or rivers for food. We need 60 grams of fish daily to stay strong and healthy. New technology helps farmers produce much more fish than before.",
+   "ex": "Many farmers in Mymensingh now use modern nets to catch more fish from their ponds.",
+   "slip": "People think fish just appear in rivers, but we must actively culture them to meet our needs.",
+   "key": "Livestock and fish are vital sources of protein.",
+   "show": {
+    "k": "sum",
+    "title": "Daily fish requirement",
+    "a": [
+     "60 grams per person",
+     "100 people in village",
+     "60 x 100 = 6000 grams"
+    ],
+    "b": [
+     "Daily need",
+     "Number of people",
+     "Total fish needed"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Field crops are grown in large areas to meet main food needs.",
+   "t": "Look at a vast field of green paddy stretching to the horizon. These crops grown on large land areas are called field crops. We group them by the nutrients they provide us. Cereals like paddy give us energy, pulses like lentils give us protein, oil seeds like mustard give us fat, and fiber crops like jute give us material for clothes.",
+   "ex": "A farmer in Mymensingh plants a whole field with only mustard to sell the seeds for oil. This is a field crop because it covers a large area.",
+   "slip": "Some think any plant in a field is a field crop. Actually, field crops are those grown on a large scale for mass consumption or industry.",
+   "key": "Field crops are large-scale plants that provide our daily energy, protein, fat, and fiber.",
+   "show": {
+    "k": "compare",
+    "title": "Field Crops | Nutrients",
+    "a": [
+     "Cereals",
+     "Pulses",
+     "Oil crops",
+     "Fiber crops"
+    ],
+    "b": [
+     "Paddy and wheat",
+     "Lentils and mung beans",
+     "Mustard and sesame",
+     "Jute and cotton"
+    ],
+    "c": [
+     "Energy",
+     "Protein",
+     "Fat",
+     "Cloth material"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Horticultural crops are grown in smaller, managed areas.",
+   "t": "Think of a small kitchen garden behind your house with a few cabbage plants and a mango tree. Crops grown in these smaller, managed spaces are called horticultural crops. They are often more delicate and include vegetables, fruits, flowers, and spices. Unlike field crops, we often pick these one by one as they ripen.",
+   "ex": "A family in Rajshahi grows papaya and chili in their yard. These are horticultural crops because they are grown in a small, specific space.",
+   "slip": "Some think fruit trees are not crops. In fact, all plants grown for human use, including fruits and flowers, are horticultural crops.",
+   "key": "Horticulture focuses on smaller, diverse crops like vegetables, fruits, and flowers.",
+   "show": {
+    "k": "compare",
+    "title": "Field Crops | Horticultural Crops",
+    "a": [
+     "Area size",
+     "Type of care",
+     "Examples"
+    ],
+    "b": [
+     "Very large fields",
+     "General farm machinery",
+     "Paddy, wheat, jute"
+    ],
+    "c": [
+     "Small gardens or orchards",
+     "Individual plant care",
+     "Mango, cabbage, flowers"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Fish is a major source of protein.",
+   "t": "Think about the fish you eat for lunch. Fish is the main source of animal protein for Bengalis. Most people in Bangladesh get 60% of their animal protein from fish. Common fish include rui, katla, and shrimp.",
+   "ex": "A family in a river village eats rui fish almost every day because it is rich in protein.",
+   "key": "Fish provides 60% of animal protein for Bengalis.",
+   "show": {
+    "k": "bars",
+    "title": "Protein Source in Bangladesh",
+    "a": [
+     "Fish",
+     "Other Animal Protein"
+    ],
+    "b": [
+     "60",
+     "40"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Horticultural crops include vegetables and fruits",
+   "t": "Horticultural crops are grown in smaller, managed gardens near our homes. We have winter vegetables like cauliflower and summer ones like gourds. Some fruits like mangoes only grow in seasons, while papayas grow all year. These plants keep our diet healthy and varied.",
+   "ex": "Your home garden might have a papaya tree that gives fruit even when mangoes are gone.",
+   "key": "Horticulture provides us with fresh vegetables and fruits.",
+   "p": 8,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-9-08fad77c.jpg",
+    "p": 8,
+    "w": 507,
+    "h": 381,
+    "cap": "A basket of fruits"
+   }
+  },
+  {
+   "h": "Fruits grow at different times of the year",
+   "t": "Look at the baskets of fruit in your village market during different months. Some sweet fruits like mangoes and jackfruit appear only in the hot summer months because they need that specific weather to ripen. Other plants like papaya and banana keep producing fruit across all twelve months because they are not limited by a single season. When fruits grow only during specific months, we call them seasonal fruits.",
+   "ex": "Try to buy a fresh mango in December and you will not find any on the trees in Bangladesh. But you can easily buy a ripe banana from the same tree in both summer and winter.",
+   "slip": "Some think all trees bear fruit all year round. In truth, plants need specific seasonal warmth and rain.",
+   "key": "Some fruits are seasonal while others grow all year.",
+   "show": {
+    "k": "compare",
+    "title": "Mango and Jackfruit | Papaya and Banana",
+    "a": [
+     "When they grow",
+     "Weather needed",
+     "Availability"
+    ],
+    "b": [
+     "Summer months",
+     "Hot and sunny",
+     "Only for a few weeks"
+    ],
+    "c": [
+     "All year round",
+     "Mild weather",
+     "Available in every month"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Animals and birds provide meat, eggs, and milk.",
+   "t": "Look at a cow or a chicken. These animals provide us with milk, eggs, and meat. Cows and buffaloes are also very helpful for farmers because they can plough the land and carry heavy goods.",
+   "ex": "A farmer uses a buffalo to pull a plough through the mud to prepare the field for planting.",
+   "key": "Animals provide food and help with farm work.",
+   "p": 9
+  },
+  {
+   "h": "Forests keep the air clean and provide resources.",
+   "t": "Step into the shade of a big tree and feel the cooler air. A forest is a large area covered with many such trees. These trees take in carbon dioxide and release the oxygen we need to breathe. They also provide us with wood for building houses and fuel for cooking our meals.",
+   "ex": "The Sundarbans is a massive forest in Bangladesh that protects our land and provides wood. Without it, our air would have more carbon dioxide.",
+   "slip": "Some think trees only provide wood. Actually, their most important job is cleaning the air by producing oxygen.",
+   "key": "Forests are essential for fresh air, building materials, and protecting wildlife.",
+   "show": {
+    "k": "tree",
+    "title": "Why we need forests",
+    "a": [
+     "Air quality",
+     "Building materials",
+     "Energy",
+     "Wildlife homes"
+    ],
+    "b": [
+     "Produces oxygen",
+     "Provides timber",
+     "Provides firewood",
+     "Shelters animals"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Forests keep our environment healthy",
+   "t": "Trees take in carbon dioxide and release oxygen for us to breathe. Without enough trees, the air becomes dirty and hard to breathe. A country needs 25% of its land covered in forests to stay balanced. Protecting forests is a key part of agriculture.",
+   "ex": "The Sundarbans acts as a giant filter, cleaning the air for the whole country.",
+   "slip": "Some think forests are just for wood, but they are actually essential for the air we breathe.",
+   "key": "Forests are necessary for clean air and ecological balance.",
+   "p": 9
+  },
+  {
+   "h": "Plants give us the air we breathe",
+   "t": "Stand under a large banyan tree on a hot day and take a deep breath of fresh air. Green leaves take in carbon dioxide gas from the air and use sunlight to make food for the plant. During this work, the leaves push out pure oxygen gas into the air. Animals and humans must breathe this oxygen gas to stay alive every single minute.",
+   "ex": "Animals kept in a sealed glass box without plants would soon run out of fresh air. Plants keep the air breathable across the countryside of Bangladesh.",
+   "slip": "Many think plants only take things from the soil. In fact, their leaves take in and release gases constantly.",
+   "key": "Plants take in carbon dioxide and release life-giving oxygen.",
+   "show": {
+    "k": "flow",
+    "title": "How plants clean the air",
+    "a": [
+     "Leaves take gas",
+     "Sunlight helps",
+     "Leaves push gas out"
+    ],
+    "b": [
+     "Absorbing carbon dioxide from the air",
+     "The plant makes its own food",
+     "Releasing fresh oxygen for animals"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Farmers get information from many sources.",
+   "t": "A farmer might have a problem with his crops. He can get help from extension officers, mass media, and local offices. Extension officers visit farms, hold meetings, and show new technology. They also use posters, leaflets, and radio/TV to share information.",
+   "ex": "An experienced farmer in a village acts as a local adviser to his neighbors.",
+   "key": "Extension workers and media help farmers learn.",
+   "show": {
+    "k": "flow",
+    "title": "How Information Flows to Farmers",
+    "a": [
+     "Extension Officers",
+     "Mass Media",
+     "Local Offices",
+     "Farmers' Field Schools"
+    ],
+    "b": [
+     "Meetings and demos",
+     "Radio, TV, and posters",
+     "Upazila offices",
+     "Training on crops"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-15-ff9b561f.jpg",
+    "p": 10,
+    "w": 633,
+    "h": 408,
+    "cap": "Farmers meeting"
+   }
+  },
+  {
+   "h": "The Agriculture Information Service shares farming knowledge",
+   "t": "Have you seen posters or heard radio tips about better farming? The Agriculture Information Service gathers new facts and sends them to farmers everywhere. They use these messages to help you grow more food successfully.",
+   "ex": "You might hear a radio program about how to protect your rice from pests.",
+   "key": "The Agriculture Information Service spreads useful farming knowledge.",
+   "show": {
+    "k": "flow",
+    "title": "How information reaches farmers",
+    "a": [
+     "Research",
+     "Information Service",
+     "Circulation",
+     "Farmer"
+    ],
+    "b": [
+     "Scientists find new ways",
+     "They collect the data",
+     "They send it out",
+     "Farmer uses the tip"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Extension workers bring new skills to your village",
+   "t": "Extension workers are experts who leave their offices to visit your farm. They hold meetings to show you new tools or better planting methods. They also run fairs where you can see these tools working yourself.",
+   "ex": "An extension worker might show you how to use a new seed drill in your field.",
+   "key": "Extension workers teach farmers through direct practice and meetings.",
+   "show": {
+    "k": "tree",
+    "title": "What extension workers do",
+    "a": [
+     "Meetings",
+     "Demonstrations",
+     "Fairs"
+    ],
+    "b": [
+     "Talking about crops",
+     "Showing new tools",
+     "Displaying farm products"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Local offices and schools solve your specific farming problems",
+   "t": "Do you have a sick cow or a dying crop? Go to your local upazila office where skilled agriculturists work to help you. Farmers' field schools also train you on integrated crop management to handle pests and soil together.",
+   "ex": "If your fish are not growing, the local fishery office can check your pond water.",
+   "key": "Local offices and field schools provide expert help for your farm.",
+   "p": 10
+  },
+  {
+   "h": "There are many places to study agriculture.",
+   "t": "Imagine a student studying to become a scientist or an expert. They can study at secondary schools, colleges, or universities. There are 18 public Agricultural Training Institutes (ATIs) and 8 government agricultural universities. These places provide the diploma and degrees needed to work in agriculture.",
+   "ex": "A student in Rajshahi might attend an Agricultural University to learn how to grow better crops.",
+   "key": "Education and training institutes help experts grow.",
+   "show": {
+    "k": "tree",
+    "title": "Agricultural Education",
+    "a": [
+     "Secondary/Madrasha",
+     "ATIs",
+     "Universities"
+    ],
+    "b": [
+     "Basic education",
+     "4-year Diploma",
+     "Degrees and research"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Agricultural fairs inspire and display new technology",
+   "t": "Walk through an agricultural fair and you will see amazing new machines and crops. These fairs display modern tools that make your work easier and faster. They inspire people to start farming by showing how profitable it can be.",
+   "ex": "At a fair in your district, you might see a machine that harvests jute quickly.",
+   "key": "Fairs show new technology to inspire better farming.",
+   "show": {
+    "k": "parts",
+    "title": "What you see at a fair",
+    "a": [
+     "Modern technology",
+     "New tools",
+     "Better products"
+    ],
+    "b": [
+     "New ways to farm",
+     "Machines for planting",
+     "High quality harvests"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-20-c828cba3.jpg",
+    "p": 11,
+    "w": 624,
+    "h": 540,
+    "cap": "Agricultural Fair"
+   }
+  },
+  {
+   "h": "You can study agriculture at many levels",
+   "t": "You can learn about farming in your own school right now. If you want to go further, you can study at a college or university. These schools teach you the science behind why plants and animals grow.",
+   "ex": "Khulna and Rajshahi Universities have special departments just for studying agriculture.",
+   "key": "Agricultural education is available from school up to university level.",
+   "show": {
+    "k": "flow",
+    "title": "Levels of agriculture study",
+    "a": [
+     "Secondary school",
+     "Diploma",
+     "University"
+    ],
+    "b": [
+     "Basic farming facts",
+     "4-year technical training",
+     "Advanced agricultural science"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "You can study agriculture as you grow older",
+   "t": "Think about the farming lessons you read in your classroom right now. As you finish class ten, you can choose agricultural education in secondary schools, Higher Secondary classes, or Madrasha levels. These classes teach you scientific farming methods instead of only old habits. This schooling helps you understand how to grow more food for our country.",
+   "ex": "A student in Dhaka can study plant science in college just like a student in a rural village school.",
+   "slip": "Some believe farming is learned only by working in mud. In fact, formal classrooms teach modern science.",
+   "key": "Agricultural education is taught at school, college, and Madrasha levels.",
+   "show": {
+    "k": "tree",
+    "title": "Levels of agricultural education",
+    "a": [
+     "Secondary schools",
+     "Higher Secondary",
+     "Madrasha level"
+    ],
+    "b": [
+     "Class nine and ten",
+     "Class eleven and twelve",
+     "Islamic education system"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "ATIs teach practical farming skills over four years",
+   "t": "Imagine finishing your school exams and joining a special college called an Agricultural Training Institute, known as an ATI. Here, students spend four long years studying soil, crops, and machines. When they pass their final tests under the Technical Education Board, they receive an Agriculture Diploma. This training prepares them to help farmers grow better crops.",
+   "ex": "An ATI graduate can manage a large seed farm or guide local farmers in Gopalganj.",
+   "slip": "Some think diplomas take only a few weeks. In truth, deep farming knowledge requires four years of study.",
+   "key": "ATIs offer a four-year diploma under the Technical Education Board.",
+   "show": {
+    "k": "flow",
+    "title": "The ATI diploma path",
+    "a": [
+     "Join institute",
+     "Study four years",
+     "Pass board tests"
+    ],
+    "b": [
+     "Enter an Agricultural Training Institute",
+     "Learn crop science and field methods",
+     "Get your Agriculture Diploma certificate"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Research institutes invent better ways to grow food.",
+   "t": "Imagine a scientist testing different rice seeds to see which grows best in salty water. These experts work at research institutes like the Bangladesh Rice Research Institute. They study how to make plants grow faster, resist diseases, and produce more food. They then share these better methods with farmers across the country.",
+   "ex": "Scientists at the Jute Research Institute developed a way to make jute plants grow taller and stronger. This helps farmers sell more jute.",
+   "slip": "Some think research is only for factories. In fact, most agricultural research happens to help farmers grow more food on the same land.",
+   "key": "Research institutes create better seeds and methods to increase our food supply.",
+   "show": {
+    "k": "compare",
+    "title": "Research | Farming",
+    "a": [
+     "Who does it",
+     "The goal",
+     "The result"
+    ],
+    "b": [
+     "Scientists in labs",
+     "Finding new methods",
+     "Better seeds and tools"
+    ],
+    "c": [
+     "Farmers in fields",
+     "Growing the food",
+     "More harvest for everyone"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-24-75288d24.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 484,
+    "cap": "Research institute"
+   }
+  },
+  {
+   "h": "Research institutes create better ways to farm",
+   "t": "Scientists at research institutes work hard to make your life better. They invent stronger crop varieties and healthier animal breeds that grow faster. They also find ways to store food so it does not rot.",
+   "ex": "The Bangladesh Rice Research Institute creates rice that can grow in salty water.",
+   "key": "Scientists research better crops, animals, and storage to help farmers.",
+   "show": {
+    "k": "tree",
+    "title": "Types of research",
+    "a": [
+     "Crops",
+     "Animals",
+     "Fish",
+     "Preservation"
+    ],
+    "b": [
+     "Rice, Jute, Sugarcane",
+     "Better cattle breeds",
+     "Healthier pond fish",
+     "Storing food safely"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Special institutes study our main crops",
+   "t": "Think of the plate of rice you ate for lunch today. Scientists work every day in special buildings to make that food better and stronger. The Bangladesh Rice Research Institute creates new rice seeds that survive floods. Similar groups like the Bangladesh Jute Research Institute and the Bangladesh Sugarcane Research Institute study other important plants.",
+   "ex": "If a pest attacks the jute plants in Faridpur, scientists test new remedies in their laboratories.",
+   "slip": "Some believe seeds just happen by themselves. In fact, scientists breed better seeds in research stations.",
+   "key": "Special institutes research rice, jute, and sugarcane.",
+   "show": {
+    "k": "tree",
+    "title": "Crop research institutes",
+    "a": [
+     "Rice research",
+     "Jute research",
+     "Sugarcane research"
+    ],
+    "b": [
+     "Bangladesh Rice Research Institute",
+     "Bangladesh Jute Research Institute",
+     "Bangladesh Sugarcane Research Institute"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Research institutes improve general crops and nuclear farming",
+   "t": "Look at the big vegetables and sweet corn in the market. The Bangladesh Agricultural Research Institute tests many different food crops to find the strongest ones. Another group, the Bangladesh Institute of Nuclear Agriculture, uses safe atomic rays to change seed genes. This creates plant varieties that grow faster and resist diseases.",
+   "ex": "Farmers in Rajshahi plant BARI-approved tomato seeds to get a larger harvest.",
+   "slip": "Some fear nuclear science in farming is dangerous. In fact, scientists use safe rays only to improve seed traits.",
+   "key": "BARI and BINA use science to improve various crops.",
+   "show": {
+    "k": "compare",
+    "title": "BARI | BINA",
+    "a": [
+     "Full name",
+     "Main work",
+     "Method used"
+    ],
+    "b": [
+     "Bangladesh Agricultural Research Institute",
+     "Tests various food crops",
+     "Field trials and breeding"
+    ],
+    "c": [
+     "Bangladesh Institute of Nuclear Agriculture",
+     "Improves crop varieties",
+     "Nuclear science and radiation"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Specialists study farm animals and fish",
+   "t": "Look at the fish swimming in your village pond and the cows eating grass nearby. Dedicated Livestock and Fish Research Institutes study how to keep these animals healthy and growing fast. They find medicines for animal diseases and discover the best food for fish ponds. This research helps farmers get more meat, milk, and fish.",
+   "ex": "Scientists at these institutes test new vaccines for cows in Mymensingh to stop deadly fevers.",
+   "slip": "Some think animals need no care beyond simple feeding. In fact, scientific breeding prevents many diseases.",
+   "key": "Livestock and Fish Research Institutes improve animal and fish rearing.",
+   "show": {
+    "k": "tree",
+    "title": "Animal and fish research",
+    "a": [
+     "Livestock research",
+     "Fish research"
+    ],
+    "b": [
+     "Studies cattle, goats, and poultry health",
+     "Studies fish breeding and pond care"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Agricultural scientists create new crop varieties and animal breeds",
+   "t": "Look at the big tomatoes in your local market compared to old small ones. Scientists work in laboratories to breed plants and animals with better traits. They do this to give farmers higher yields and better food for our country. This work of making improved plants and animals is called agricultural innovation.",
+   "ex": "Scientists at BARI in Gazipur developed a high-yield mustard seed that grows faster.",
+   "slip": "Some think farmers find new seeds by chance in the field. In fact, scientists breed them carefully over many years.",
+   "key": "Scientists innovate crops and animals for better food and higher yields.",
+   "show": {
+    "k": "compare",
+    "title": "Old Varieties | New Varieties",
+    "a": [
+     "Tomato size",
+     "Cow milk amount",
+     "Rice resistance"
+    ],
+    "b": [
+     "Small local fruits",
+     "Lower daily milk",
+     "Weak against pests"
+    ],
+    "c": [
+     "Large improved fruits",
+     "Higher daily milk",
+     "Strong against pests"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Scientists find safe ways to store food and explain crop life cycles",
+   "t": "Touch a cold metal tin of fish or a sealed bag of dried lentils in your kitchen. Scientists study how to keep harvested food fresh without spoiling so it lasts all year. They also map every stage of how a plant grows from a tiny seed to a full harvest. Understanding these growth stages and preservation methods helps us prevent food waste.",
+   "ex": "Cold storage warehouses in Bogura keep potatoes fresh for months after the harvest season ends.",
+   "slip": "Many believe crops can just be left in a pile after harvest. In fact, scientific preservation stops insects and rotting.",
+   "key": "Scientists preserve food and map crop life cycles to prevent waste.",
+   "show": {
+    "k": "flow",
+    "title": "Stages of Food Preservation",
+    "a": [
+     "Fresh Harvest",
+     "Scientific Testing",
+     "Proper Sealing",
+     "Safe Storage"
+    ],
+    "b": [
+     "Crop is gathered from the field",
+     "Experts check for moisture and pests",
+     "Food is packed to stop air and bacteria",
+     "Stored food stays good for months"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Scientists work to improve our farming methods",
+   "t": "Look at the rice in your bowl and the fish in the pond. Scientists study how these grow to find ways to make them grow faster or stronger. They create new types of seeds and better ways to keep food safe. This work helps farmers grow more food for everyone in Bangladesh.",
+   "ex": "In Gazipur, scientists test new wheat seeds that can survive in very dry weather. These seeds help farmers get a good harvest even when there is little rain.",
+   "slip": "Some think farming is only about hard work in the field. Science is also needed to solve problems like pests and low harvests.",
+   "key": "Scientists use research to help farmers grow more and better food.",
+   "show": {
+    "k": "tree",
+    "title": "What scientists improve",
+    "a": [
+     "Crop varieties",
+     "Animal breeds",
+     "Food preservation"
+    ],
+    "b": [
+     "High-yield rice seeds",
+     "Faster growing chickens",
+     "Better grain storage"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Scientists track how crops grow and save knowledge",
+   "t": "Every plant has a life cycle from seed to harvest. Scientists write down exactly how long each stage takes and what the plant needs. They store this information in books and digital files for all to use. This way, new farmers can learn from the discoveries made by those before them.",
+   "ex": "The Bangladesh Rice Research Institute keeps records of when to plant different rice varieties. Farmers check these records to know the best time for their fields.",
+   "slip": "People think knowledge is just passed by talking. Written records are vital so information is not lost or changed over time.",
+   "key": "Recording life cycles helps us grow crops more effectively.",
+   "show": {
+    "k": "cycle",
+    "title": "The crop life cycle",
+    "a": [
+     "Seed planting",
+     "Seedling growth",
+     "Flowering stage",
+     "Fruit development",
+     "Harvesting"
+    ],
+    "b": [
+     "Put seed in soil",
+     "First green leaves",
+     "Flowers appear",
+     "Fruit starts forming",
+     "Collect the crop"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Horticultural crops grow in gardens near your home",
+   "t": "Look at the small garden near your house where you grow chilies or papayas. These are horticultural crops, which are plants grown in small plots for daily use. Unlike large field crops like rice, these need special care and daily attention. We grow them to have fresh food right outside our doors.",
+   "ex": "In a village in Gazipur, a family grows bitter gourd on their roof. This is a horticultural crop because it is a small, managed garden.",
+   "slip": "Some think all plants are field crops. Actually, crops near the house needing daily care are horticultural.",
+   "key": "Horticultural crops are garden plants grown for daily needs.",
+   "show": {
+    "k": "tree",
+    "title": "Types of horticultural crops",
+    "a": [
+     "Vegetables",
+     "Fruits",
+     "Flowers"
+    ],
+    "b": [
+     "Brinjal and ladyfinger",
+     "Banana and papaya",
+     "Marigold and rose"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Agriculture provides the basic needs for our survival",
+   "t": "Think about what you ate today and the clothes you are wearing. All these come from plants or animals raised by farmers. Agriculture is the science of growing these things to meet our basic needs for food and fiber. Without this work, we would have nothing to eat or wear.",
+   "ex": "Your school uniform is made of cotton, which is a plant fiber grown by a farmer. Agriculture connects the field to your classroom.",
+   "slip": "People think agriculture is only about rice. It is actually everything we use to live.",
+   "key": "Agriculture is the foundation of our food and clothing.",
+   "p": 13
+  },
+  {
+   "h": "Forestry protects our land and gives us wood",
+   "t": "Look at the tall trees in your village that provide shade and timber. Forestry is the practice of planting and caring for these large tree groups. These forests keep our soil strong and provide wood for our houses and furniture. They are a vital part of our agricultural landscape.",
+   "ex": "The Sundarbans is a massive forest in Bangladesh that protects our coast from storms. It is a natural example of forestry.",
+   "slip": "Some think trees just grow by themselves. Forestry is the active management and planting of these trees.",
+   "key": "Forestry manages trees to protect soil and provide wood.",
+   "show": {
+    "k": "parts",
+    "title": "Benefits of forestry",
+    "a": [
+     "Timber",
+     "Soil protection",
+     "Oxygen"
+    ],
+    "b": [
+     "Wood for building homes",
+     "Roots hold the earth steady",
+     "Trees clean the air we breathe"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2/p/1-35-cdfba586.jpg",
+    "p": 13,
+    "w": 366,
+    "h": 429,
+    "cap": "Picture: A"
+   }
+  },
+  {
+   "h": "Sharing knowledge helps every farmer grow more food",
+   "t": "Imagine a farmer who learns a new trick at a fair and tells his neighbors. When farmers share what they know, the whole village produces more food. This cooperation turns individual success into community growth. Helping others is as important as the farming itself.",
+   "ex": "Mr. Mir learned to use organic compost at a fair. By teaching his neighbors, he helped them stop using expensive chemicals.",
+   "slip": "Some think farmers work alone. Real success comes from sharing ideas with the whole village.",
+   "key": "Sharing agricultural knowledge makes the whole community stronger.",
+   "show": {
+    "k": "flow",
+    "title": "How knowledge spreads",
+    "a": [
+     "Farmer visits fair",
+     "New method learned",
+     "Farmer tells neighbors",
+     "Village yields increase"
+    ],
+    "b": [
+     "Sees new tools",
+     "Better ways to plant",
+     "Sharing the secret",
+     "More food for everyone"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Learning from others helps everyone succeed",
+   "t": "Look at Mir, a farmer who visited a fair and learned new tricks. He used that knowledge to grow more food and then taught his neighbors too. When everyone shares what they know, the whole village prospers.",
+   "ex": "If you learn how to compost, show your friend how to do it in their garden.",
+   "key": "Sharing knowledge helps every farmer grow more food.",
+   "show": {
+    "k": "cycle",
+    "title": "The cycle of sharing",
+    "a": [
+     "Visit fair",
+     "Learn method",
+     "Improve yield",
+     "Teach neighbor"
+    ],
+    "b": [
+     "See new tools",
+     "Try it at home",
+     "Get more harvest",
+     "Village grows together"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Farmer Mir improved his farm by visiting a fair and helping neighbors",
+   "t": "Think about how your neighbors share tools and tips over the village fence. Farmer Mir went to a local agricultural fair and saw new seed types that grew much better. He brought those seeds home and then shared his new knowledge with the people living next to him. When farmers learn from fairs and cooperate with neighbors, the whole village grows more food.",
+   "ex": "In a village in Rajshahi, Mir helped five neighboring farmers plant the new high-yield paddy.",
+   "slip": "Some think farmers should keep good farming secrets only to themselves. In fact, helping neighbors makes the entire community stronger.",
+   "key": "Fairs and neighborly help bring better harvests to the whole village.",
+   "show": {
+    "k": "flow",
+    "title": "Mir's Success Path",
+    "a": [
+     "Visit Fair",
+     "See New Seeds",
+     "Grow Crops",
+     "Help Neighbors"
+    ],
+    "b": [
+     "Mir goes to the agricultural exhibition",
+     "He discovers better crop varieties",
+     "He plants them and gets higher yields",
+     "He shares tips with nearby farmers"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Research assignments help us understand agricultural improvements",
+   "t": "Open your notebook and write down what different agricultural research centers do for our farms. When you investigate how scientists test new seeds and help farmers, you learn how our food is secured. Doing a research assignment teaches you to observe farm work and value science. This written study of agricultural research connects classroom lessons to real fields.",
+   "ex": "You can write a short school report about how BRRI scientists test new rice in Joydebpur.",
+   "slip": "Many think school writing about farming is just copying words. In fact, research assignments connect you with real farming solutions.",
+   "key": "Research assignments teach us how science improves our daily food.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of an Agricultural Research Assignment",
+    "a": [
+     "Research Topic",
+     "Field Observation",
+     "Farmer Interview",
+     "Final Summary"
+    ],
+    "b": [
+     "The main question about crop science",
+     "What you see growing in local fields",
+     "Asking a local grower about their seeds",
+     "Writing down what you learned"
+    ]
+   },
+   "p": 14
+  }
+ ],
+ "words": [
+  {
+   "w": "Agriculture",
+   "m": "The system of providing food, clothes, and shelter."
+  },
+  {
+   "w": "Field Crops",
+   "m": "Crops grown in large areas like paddy or jute."
+  },
+  {
+   "w": "Horticulture",
+   "m": "Growing vegetables, fruits, flowers, and spices in gardens."
+  },
+  {
+   "w": "Fish Culture",
+   "m": "The practice of raising fish in water."
+  },
+  {
+   "w": "Afforestation",
+   "m": "The method of creating a forest."
+  },
+  {
+   "w": "W}{x}tension Workers",
+   "m": "People who visit farms to show new technology."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are the main agricultural sectors?",
+   "a": "Crop production, animal rearing, poultry rearing, fish culture, and afforestation."
+  },
+  {
+   "q": "What percentage of animal protein for Bengalis comes from fish?",
+   "a": "60%"
+  },
+  {
+   "q": "qWhat is the difference between field crops and horticultural crops?",
+   "a": "Field crops are large scale, while horticultural crops are small scale/gardens."
+  },
+  {
+   "q": "What is a single source of fiber for clothes?",
+   "a": "Shrimp"
+  },
+  {
+   "q": "qWhat is afforestation?",
+   "a": "The method of creating a forest."
+  },
+  {
+   "q": "qWhat is the main purpose of research institutes?",
+   "a": "To invent new crop varieties and better animal breeds."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A student is looking at a small garden behind a house with cabbage and mango trees. What type of crop is this?",
+   "o": [
+    "Field crop",
+    "Horticultural crop",
+    "Forestry crop",
+    "Beverage crop"
+   ],
+   "a": 1,
+   "why": "Small, managed gardens are horticultural crops. Field crops are grown in large open spaces.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "A person eats a lot of rice but very little fish or meat. What nutrient might they be lacking if they want more protein?",
+   "o": [
+    "Energy",
+    "Fat",
+    "Protein",
+    "Fiber"
+   ],
+   "a": 2,
+   "why": "Fish and meat provide protein. Rice provides energy (cereals).",
+   "p": 8,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "A farmer wants to plant a crop that provides fat. Which should he choose?",
+   "o": [
+    "Lentils",
+    "Rice",
+    "Mustard",
+    "Jute"
+   ],
+   "a": 2,
+   "why": "Mustard is an oil seed providing fat. Lentils provide protein, rice provides energy, and jute provides fiber.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "If a forest is removed, what will happen to the air quality?",
+   "o": [
+    "It will become cleaner",
+    "It will have more oxygen",
+    "It will have more carbon dioxide",
+    "It will stay the same"
+   ],
+   "a": 2,
+   "why": "Trees take in carbon dioxide and release oxygen; without them, carbon dioxide increases.",
+   "p": 9,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "A student wants to study to become an agricultural expert with a 4-year diploma. Where should they go?",
+   "o": [
+    "Secondary school",
+    "University",
+    "Agricultural Training Institute",
+    "Local office"
+   ],
+   "a": 2,
+   "why": "ATIs offer a 4-year diploma. Universities offer degrees.",
+   "p": 11,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "What happens to a plant's leaves during the process of making food?",
+   "o": [
+    "They release carbon dioxide",
+    "They release oxygen",
+    "They take in oxygen",
+    "They take in only sunlight"
+   ],
+   "a": 1,
+   "why": "Leaves take in carbon dioxide and release oxygen during photosynthesis.",
+   "p": 9,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "A farmer uses a new machine from a fair to harvest jute quickly. This is an example of what?",
+   "o": [
+    "Research",
+    "Agricultural innovation",
+    "Field observation",
+    "Traditional farming"
+   ],
+   "a": 1,
+   "why": "Using new technology/machines to make work easier is part of agricultural innovation and modern technology.",
+   "p": 11,
+   "lv": 3,
+   "s": 20
+  },
+  {
+   "q": "If a scientist at BINA uses atomic rays to improve a seed, what is the method being used?",
+   "o": [
+    "Field trials",
+    "Nuclear science",
+    "Manual breeding",
+    "Soil testing"
+   ],
+   "a": 1,
+   "why": "BINA uses nuclear science and radiation to improve crop varieties.",
+   "p": 12,
+   "lv": 2,
+   "s": 27
+  },
+  {
+   "q": "A farmer is trying to store his lentils to keep them fresh for months. What should he do?",
+   "o": [
+    "Leave them in a pile",
+    "Keep them in an open bag",
+    "Seal them properly",
+    "Use more water"
+   ],
+   "a": 2,
+   "why": "Proper sealing stops air and bacteria, which prevents spoiling.",
+   "p": 12,
+   "lv": 3,
+   "s": 30
+  },
+  {
+   "q": "A farmer's neighbor saw a new way to plant crops at a fair and told him about it. This helps the village by:",
+   "o": [
+    "Keeping secrets",
+    "Increasing competition",
+    "Increasing village yields",
+    "Making work harder"
+   ],
+   "a": 2,
+   "why": "Sharing knowledge leads to community growth and higher yields for everyone.",
+   "p": 14,
+   "lv": 2,
+   "s": 36
+  },
+  {
+   "q": "A student is writing a research assignment. Which part involves asking a farmer about his seeds?",
+   "o": [
+    "Field observation",
+    "Farmer interview",
+    "Research topic",
+    "Final summary"
+   ],
+   "a": 1,
+   "why": "Asking a person is an interview. Field observation is watching, and summary is writing the result.",
+   "p": 14,
+   "lv": 2,
+   "s": 39
+  },
+  {
+   "q": "A person needs fiber for clothes. Which of these is a source of fiber?",
+   "o": [
+    "Rice",
+    "Mustard",
+    "Cotton",
+    "Lentils"
+   ],
+   "a": 2,
+   "why": "Cotton is a fiber crop used for clothes. Rice is a grain, mustard is an oil seed, and lentils are pulses.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "A person needs shelter. Which of these is a source of building material?",
+   "o": [
+    "Rice",
+    "Bamboo",
+    "Cotton",
+    "Fish"
+   ],
+   "a": 1,
+   "why": "Bamboo is used for shelter/building. Rice is food, cotton is fiber, and fish is protein.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "If a scientist at BARI tests many different food crops, what is the main goal?",
+   "o": [
+    "To make them grow faster",
+    "To find the strongest ones",
+    "To sell them in markets",
+    "To study the soil only"
+   ],
+   "a": 1,
+   "why": "BARI tests various food crops to find the strongest ones for farmers.",
+   "p": 12,
+   "lv": 2,
+   "s": 27
+  },
+  {
+   "q": "If a farmer's cow is sick, where is the best place to go for help?",
+   "o": [
+    "Research institute",
+    "Local upazila office",
+    "Agricultural fair",
+    "Secondary school"
+   ],
+   "a": 1,
+   "why": "Local upazila offices have skilled agriculturists to help with specific problems like a sick animal.",
+   "p": 10,
+   "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "A farmer's child needs school books. How does agriculture help the family?",
+   "o": [
+    "By providing food only",
+    "By providing income to buy goods",
+    "By providing shelter",
+    "By providing fiber"
+   ],
+   "a": 1,
+   "why": "Selling extra crops provides income, which allows families to buy things like books.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  }
+ ],
+ "fill": [
+  {
+   "t": "The main sectors of agriculture are crops, animals, poultry, fish, and ___.",
+   "o": [
+    "afforestation",
+    "mining",
+    "industry"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Fish provides ___ percent of animal protein for Bengalis.",
+   "o": [
+    "60",
+    "40",
+    "50"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "A forest is an area covered with ___.",
+   "o": [
+    "trees",
+    "sand",
+    "rocks"
+   ],
+   "a": 0,
+   "s": 12
+  }
+ ],
+ "match": [
+  [
+   "Rice",
+   "Grain"
+  ],
+  [
+   "Lentils",
+   "Pulse"
+  ],
+  [
+   "Mustard",
+   "Oil seed"
+  ],
+  [
+   "Jute",
+   "Fiber"
+  ],
+  [
+   "Detergent",
+   "Chemical"
+  ],
+  [
+   "Mango",
+   "Fruit"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Field Crops",
+   "Horticultural Crops"
+  ],
+  "items": [
+   [
+    "Paddy",
+    0
+   ],
+   [
+    "Wheat",
+    0
+   ],
+   [
+    "Jute",
+    0
+   ],
+   [
+    "Mango",
+    1
+   ],
+   [
+    "Cabbage",
+    1
+   ],
+   [
+    "Rose",
+    1
+   ],
+   [
+    "Papaya",
+    1
+   ],
+   [
+    "Chili",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Stages of a Crop Life Cycle",
+  "items": [
+   "Seed planting",
+   "Seedling growth",
+   "Flowering stage",
+   "Fruit development",
+   "Harvesting"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Farmer Mir lives in a village where most people only grow rice. He wants to improve his farm and help his community.",
+   "parts": [
+    {
+     "q": "What are two sectors of agriculture that Mir could explore besides growing crops?",
+     "m": 1,
+     "a": "Poultry rearing and fish culture."
+    },
+    {
+     "q": "Why is it important for Mir to visit an agricultural fair to see new tools and seeds?",
+     "m": 2,
+     "a": "An agricultural fair shows modern technology and new seeds, which can make his work easier, faster, and more profitable."
+    },
+    {
+     "q": "Explain how sharing agricultural knowledge with his neighbors can help the whole village prosper.",
+     "m": 3,
+     "a": "When farmers share new methods and seeds, the whole village produces more food, turning individual success into community growth."
+    },
+    {
+     "q": "How can research institutes like BARI or BRRI help a farmer like Mir in the long run?",
+     "m": 4,
+     "a": "Scientists at these institutes research better seeds and methods, such as rice that survives floods or stronger crops, which gives farmers like Mir more food and higher yields."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Do you see any plants or animals on a farm near your home?",
+  "Where can you find information about how to grow better crops in your village?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "Your family wants to grow food for the whole year. What should you consider?",
+   "options": [
+    {
+     "t": "Grow only flowers.",
+     "ok": false,
+     "say": "Flowers are pretty, but they do not provide the energy we need to eat."
+    },
+    {
+     "t": "Grow rice and vegetables.",
+     "ok": true,
+     "say": "Correct! Rice provides energy and vegetables provide vitamins for health."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.25,
+   "y": 0.4,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 6,
+   "x": 0.75,
+   "y": 0.4,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.75,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 8,
+   "x": 0.75,
+   "y": 0.3,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 10,
+   "x": 0.75,
+   "y": 0.15,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 11,
+   "x": 0.75,
+   "y": 0.15,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 12,
+   "x": 0.75,
+   "y": 0.15,
+   "k": "q",
+   "i": 7
+  }
+ ]
+}

@@ -1,0 +1,1073 @@
+{
+ "book": "1YvVDFGd1--7u9FNk5HS1qmqbLmiFGpb_",
+ "no": 1,
+ "title": "Introduction to Arts and Crafts",
+ "lang": "en",
+ "from": 6,
+ "to": 13,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:08:25.183Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you understand a drawing made by a child in Africa even if you do not speak their language?",
+ "goal": "You can explain what arts and crafts are, describe the history of fine arts, and understand why primitive people created cave paintings.",
+ "summary": [
+  {
+   "h": "Chapter one starts with a picture called Bidraha by Zainul Abedin",
+   "t": "Open your book to page one and look at the dramatic lines of Bidraha drawn by Shilpacharya Zainul Abedin. Notice how the powerful strokes capture struggle and human spirit without using any spoken words. This famous artwork opens chapter one titled Introduction to Arts and Crafts. By finishing this chapter, you will explain arts and crafts, describe fine arts history, and tell how primitive people started crafts.",
+   "ex": "Shilpacharya Zainul Abedin painted the historic sketches of the 1943 famine in Bengal using simple ink on cheap packing paper.",
+   "slip": "Some think chapter titles are just decoration. In fact they guide your whole learning journey step by step.",
+   "key": "Chapter one introduces arts, crafts, and their history.",
+   "show": {
+    "k": "flow",
+    "title": "Journey through chapter one",
+    "a": [
+     "Look at Bidraha",
+     "Explain arts and crafts",
+     "Trace fine arts history",
+     "Discover primitive crafts"
+    ],
+    "b": [
+     "See Zainul Abedin work",
+     "Understand definitions",
+     "Learn past background",
+     "Find out early human roles"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1YvVDFGd1--7u9FNk5HS1qmqbLmiFGpb_/p/1-0-bb6ba999.jpg",
+    "p": 6,
+    "w": 699,
+    "h": 620,
+    "cap": "Bidraha drawing by Zainul Abedin"
+   }
+  },
+  {
+   "h": "Daily activities and creative expression are known as the arts",
+   "t": "We do many different activities in our daily lives like eating and playing. Some activities help develop our minds and creativity through singing, dancing, and drawing. Together, these creative activities are known as the arts. People have practised arts since the beginning of human civilization.",
+   "ex": "Singing a song at school or dancing during a cultural program is part of performing arts.",
+   "slip": "Many think art is only painting on paper, but it includes music, dance, and crafts too.",
+   "key": "Creative activities for aesthetic enrichment are called the arts.",
+   "show": {
+    "k": "flow",
+    "title": "Division of Arts",
+    "a": [
+     "Daily activities",
+     "Creative activities",
+     "Visual Arts",
+     "Performing Arts"
+    ],
+    "b": [
+     "Eating and sleeping",
+     "Singing and drawing",
+     "Painting and sculpture",
+     "Music and dance"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Visual arts are divided into fine arts and crafts",
+   "t": "In the modern world, arts are divided into Visual Arts and Performing Arts. Visual Arts include painting, sculpture, crafts, and similar art forms. Visual Arts are again divided into two categories called Fine Arts and Crafts.",
+   "ex": "A painted picture on canvas is a visual art, while a drama on stage is a performing art.",
+   "slip": "Some think performing arts and visual arts are the same, but one is live action and the other is seen objects.",
+   "key": "Visual arts include fine arts and crafts.",
+   "show": {
+    "k": "tree",
+    "title": "Branches of Arts",
+    "a": [
+     "Visual Arts",
+     "Performing Arts"
+    ],
+    "b": [
+     "Fine Arts and Crafts",
+     "Music, dance, drama"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Fine arts express beauty and feelings through drawing and sculpture",
+   "t": "Fine Arts are creative practices through which people express their sense of beauty and subtle feelings. Children and adults draw pictures and create sculptures by carving woods or stones. Drawing and sculpture are the main forms of Fine Arts.",
+   "ex": "Carving a shape out of wood creates a sculpture, which is a fine art.",
+   "slip": "People sometimes think writing is fine art, but fine art expresses beauty and subtle feelings through visual forms.",
+   "key": "Fine arts express beauty through drawing and sculpture.",
+   "show": {
+    "k": "compare",
+    "title": "Main forms of Fine Arts | Description",
+    "a": [
+     "Drawing",
+     "Sculpture"
+    ],
+    "b": [
+     "Pictures drawn on paper or canvas",
+     "Carving woods or stones"
+    ],
+    "c": [
+     "Pictures drawn on paper or canvas",
+     "Carving woods or stones"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Performing Arts use sound and movement to tell stories on stage",
+   "t": "Listen to a song or watch dancers move together on a stage. They use their voices and bodies to share feelings and stories with you. When people sing, dance, act, recite poems, or perform live on stage, we call these performing arts.",
+   "ex": "Your school annual day program where friends sing and dance together is a live performing art.",
+   "slip": "Many think arts only mean pictures you hang on a wall, but performing arts happen live using voice and body.",
+   "key": "Performing arts use voice and body for live shows on stage.",
+   "show": {
+    "k": "parts",
+    "title": "Performing Arts",
+    "a": [
+     "Music",
+     "Dance",
+     "Drama",
+     "Recitation",
+     "Live performances"
+    ],
+    "b": [
+     "Singing with voice",
+     "Moving bodies in time",
+     "Acting out a story",
+     "Speaking poems aloud",
+     "Shows on a real stage"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Artists draw on many different solid surfaces to share their ideas",
+   "t": "Look at a smooth clay brick or a clean sheet of paper in your room. You can make marks on both of them with a pencil. Painters draw and paint on paper, cloth, canvas, wet clay slabs, cement slabs, hard walls, and flat wooden planks.",
+   "ex": "A village artist in Sylhet paints bright flowers on the mud wall of a house.",
+   "slip": "Some think drawing only happens on paper, but artists use any flat surface like cloth or wood.",
+   "key": "Artists draw on paper, cloth, walls, wood, and clay.",
+   "show": {
+    "k": "tree",
+    "title": "Surfaces for Drawing",
+    "a": [
+     "Paper and Cloth",
+     "Clay and Cement",
+     "Walls and Wood"
+    ],
+    "b": [
+     "Exercise book and cotton shirt",
+     "Soft clay slab and hard floor",
+     "Brick wall and wooden plank"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Long ago, people drew and wrote on large tree leaves",
+   "t": "Touch the wide green leaf of a banana tree in your yard. Before paper was made in factories, people used nature. They collected smooth palm leaves and wide tree leaves to write messages and draw pictures.",
+   "ex": "Ancient scholars in old Bengal wrote sacred poems on dried palm leaves using sharp iron needles.",
+   "slip": "Many think books and paper always existed, but long ago people used tree leaves.",
+   "key": "In the past, people used large palm and tree leaves for writing and drawing.",
+   "show": {
+    "k": "flow",
+    "title": "Writing on Leaves in the Past",
+    "a": [
+     "Find large leaves",
+     "Dry the leaves",
+     "Draw and write"
+    ],
+    "b": [
+     "Pick palm or tree leaves",
+     "Make the leaf flat and dry",
+     "Scratch or ink words on it"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Various materials and colours are used for fine arts",
+   "t": "Pictures are drawn on paper, canvas, metal plates, glass, and clay slabs. The colour mixed with water is called water colour, while wax colour sticks are pastel colour. Famous artists use oil colour mixed with oil or turpentine, and acrylic colour is used for fast painting.",
+   "ex": "Painting a poster with colours mixed in water uses water colour.",
+   "slip": "Some think all paints are the same, but water colour needs water while oil colour needs oil or turpentine.",
+   "key": "Water colour, pastel, oil colour, and acrylic are used for painting.",
+   "show": {
+    "k": "flow",
+    "title": "Colours for Painting",
+    "a": [
+     "Water colour",
+     "Pastel colour",
+     "Oil colour",
+     "Acrylic colour"
+    ],
+    "b": [
+     "Mixed with water",
+     "Made of wax",
+     "Mixed with oil or turpentine",
+     "Used for fast painting"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Artists use special tools and materials to create their work",
+   "t": "Pick up your pencil and a pair of scissors to cut craft paper. To make art, you need different instruments to cut, draw, and shape things. Artists use pencils, pens, ink, sharp knives, scissors, heavy hammers, hard chisels, and small brushes.",
+   "ex": "A sculptor in Kushtia uses a heavy hammer and a sharp chisel to shape a hard stone.",
+   "slip": "Some think you only need a pencil to make art, but artists use hammers, chisels, and scissors too.",
+   "key": "Artists use pencils, knives, hammers, chisels, and brushes.",
+   "show": {
+    "k": "parts",
+    "title": "Tools for Art",
+    "a": [
+     "Pencils and pens",
+     "Knives and scissors",
+     "Hammers and chisels",
+     "Brushes and ink"
+    ],
+    "b": [
+     "For drawing lines",
+     "For cutting materials",
+     "For carving hard wood",
+     "For painting with color"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Art exhibitions display wonderful creations in galleries and museums",
+   "t": "Walk into a large quiet room filled with framed paintings on every wall. People come from all over the city to look at these special works together. Art exhibitions are held in public galleries, the Bangladesh Shilpakala Academy, and big museums.",
+   "ex": "Every year, children visit the Bangladesh Shilpakala Academy in Dhaka to see national art shows.",
+   "slip": "Many think art is only kept in private homes, but public galleries show art to everyone.",
+   "key": "Art exhibitions take place in galleries, Shilpakala Academy, and museums.",
+   "show": {
+    "k": "flow",
+    "title": "Visiting an Art Exhibition",
+    "a": [
+     "Prepare artwork",
+     "Display in hall",
+     "Public visits"
+    ],
+    "b": [
+     "Artists finish their paintings",
+     "Hang frames in Shilpakala Academy",
+     "People walk around and look"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The National Museum keeps a permanent collection of Bangladeshi art",
+   "t": "Imagine a huge building where precious historical treasures are kept safe forever. Nothing inside is ever thrown away or sold. The National Museum of Bangladesh has a permanent collection of important works of Bangladeshi art for everyone to see.",
+   "ex": "You can visit the National Museum in Dhaka today to see paintings made many years ago.",
+   "slip": "Some think museum displays change every week, but permanent collections stay safe forever.",
+   "key": "The National Museum holds a permanent collection of Bangladeshi art.",
+   "p": 8
+  },
+  {
+   "h": "Crafts involve making beautiful and useful items",
+   "t": "Crafts involve making beautiful and useful items using manual skills and creativity. Clay pots, handwoven fabrics, bamboo baskets, and musical instruments are examples of crafts. Craft products are made for everyday use or commercial purposes and reflect people's taste.",
+   "ex": "A woven bamboo basket used in the kitchen is a practical craft item.",
+   "slip": "Many think crafts are only for decoration, but they are useful everyday items made with skill.",
+   "key": "Crafts are beautiful and useful items made with manual skill.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of Crafts",
+    "a": [
+     "Clay pots",
+     "Handwoven fabrics",
+     "Bamboo baskets",
+     "Musical instruments"
+    ],
+    "b": [
+     "Made of clay",
+     "Made by weaving",
+     "Made of bamboo",
+     "Made for playing music"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Folk art is made by ordinary people and passed down generations",
+   "t": "Besides crafts, there are other arts made by ordinary people called folk art. Ornaments of gold and silver, nakshikantha, earthen dolls, and painted wooden dolls are symbols of folk art. Folk art is usually practised from one generation to another generation.",
+   "ex": "A traditional embroidered quilt stitched by mothers and grandmothers is a nakshikantha folk art.",
+   "slip": "Some confuse folk art with modern factory items, but folk art is handmade by ordinary people across generations.",
+   "key": "Folk art is made by ordinary people from generation to generation.",
+   "show": {
+    "k": "flow",
+    "title": "Folk Art Examples",
+    "a": [
+     "Nakshikantha",
+     "Earthen dolls",
+     "Gold ornaments",
+     "Wooden dolls"
+    ],
+    "b": [
+     "Embroidered quilt",
+     "Made of clay",
+     "Made of precious metal",
+     "Painted toy figures"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Crafts include metal tools and jewelry made for daily use",
+   "t": "Look at a shining silver ring or a strong iron spade used by a farmer. Skilled workers make these useful items by hand for everyday work or to sell in shops. These handmade metal tools and jewelry are wonderful examples of crafts.",
+   "ex": "A blacksmith in a village market makes iron daos and hammers for farmers.",
+   "slip": "Many think crafts are only decorative things, but metal tools for farming are also crafts.",
+   "key": "Crafts include metal tools and jewelry for daily use or sale.",
+   "p": 9,
+   "pic": {
+    "f": "1YvVDFGd1--7u9FNk5HS1qmqbLmiFGpb_/p/1-13-e8588bfe.jpg",
+    "p": 9,
+    "w": 414,
+    "h": 489,
+    "cap": "Handmade metal tools and jewelry"
+   }
+  },
+  {
+   "h": "Bamboo and cane crafts of Bangladesh are famous everywhere",
+   "t": "Feel the hard, smooth surface of a split bamboo basket in your kitchen. Bangladeshi craft makers bend and weave strong natural grasses into wonderful shapes. Because of their beauty and strength, our bamboo and cane crafts have earned great recognition worldwide.",
+   "ex": "A shop in New Market Dhaka sells strong woven bamboo fish traps and fruit baskets.",
+   "slip": "Some think plastic is the only material for containers, but bamboo and cane are traditional and strong.",
+   "key": "Bangladesh bamboo and cane crafts have earned great recognition.",
+   "p": 9,
+   "pic": {
+    "f": "1YvVDFGd1--7u9FNk5HS1qmqbLmiFGpb_/p/1-14-08f2e596.jpg",
+    "p": 9,
+    "w": 435,
+    "h": 620,
+    "cap": "Bamboo and cane crafts"
+   }
+  },
+  {
+   "h": "Cane furniture is used in homes, hotels, and offices",
+   "t": "Sit down on a light, woven chair made from bendable stems of forest cane. It is cool to sit on and looks very neat in a room. Cane-made furniture is used by art-loving families, hotels, restaurants, and busy offices.",
+   "ex": "A restaurant in Cox's Bazar uses lightweight cane chairs and tables on the veranda.",
+   "slip": "Many think heavy wood is the only choice for furniture, but cane is light and stylish.",
+   "key": "Cane furniture is used in homes, hotels, and offices.",
+   "show": {
+    "k": "parts",
+    "title": "Places Using Cane Furniture",
+    "a": [
+     "Homes",
+     "Hotels",
+     "Restaurants",
+     "Offices"
+    ],
+    "b": [
+     "Art-loving family living rooms",
+     "Guest rooms for visitors",
+     "Dining areas for guests",
+     "Waiting rooms for workers"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Carvers engrave pictures and flowers on wooden furniture",
+   "t": "Run your fingers over the raised wooden flowers on the headboard of a heavy bed. Woodcarvers use small chisels to cut beautiful patterns into solid wood. Pictures, designs, flowers, leaves, birds, and animals are engraved on large doors, cots, palanks, and beds.",
+   "ex": "An old wooden palank in a Rajshahi home has carved birds and blooming lotus flowers on its posts.",
+   "slip": "Some think furniture must be completely plain, but traditional craft beds have carved animals and flowers.",
+   "key": "Designs of leaves and birds are engraved on large wooden beds and doors.",
+   "show": {
+    "k": "flow",
+    "title": "Engraving Wooden Furniture",
+    "a": [
+     "Select wood",
+     "Draw pattern",
+     "Carve details"
+    ],
+    "b": [
+     "Take a heavy wooden bed",
+     "Draw leaves and birds on wood",
+     "Cut out shapes with chisel"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Fairs feature traditional crafts and folk musical instruments",
+   "t": "Go to a noisy village fair during the Bengali New Year celebration. You can see colorful displays and hear loud music playing all around. Fairs are held on New Year, Eid, Puja, Buddha Purnima, or Christmas with crafts, folk art, and musical instruments like Ektara, Dotara, Tabla, Baya, Sarengi, Sitar, Dugdugi, flutes, and Dhol.",
+   "ex": "At the Boishakhi Mela in Ramna Park, musicians play the Dhol and flute near craft stalls.",
+   "slip": "Many think fairs are only for buying sweets, but they are major places to find folk instruments and crafts.",
+   "key": "Fairs feature crafts and folk instruments like Ektara, Dotara, and Dhol.",
+   "show": {
+    "k": "parts",
+    "title": "Instruments at Fairs",
+    "a": [
+     "Ektara and Dotara",
+     "Tabla and Baya",
+     "Flute and Dhol",
+     "Sitar and Sarengi"
+    ],
+    "b": [
+     "Single and double string instruments",
+     "Pair of hand drums",
+     "Bamboo flute and big drum",
+     "Multi-string classical instruments"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Earthen and metal items are essential traditional crafts",
+   "t": "Touch a cool clay water pitcher in your courtyard or a shining brass bowl. Potters bake wet clay in fire, and metalworkers beat hot metal into shape. Earthen pots, pans, and bronze and brass items are important everyday crafts.",
+   "ex": "A potter in Comilla makes round clay cooking pans for village kitchens.",
+   "slip": "Some think metal plates are factory products only, but brass and bronze shaping is a traditional craft.",
+   "key": "Earthen pots and brass items are traditional crafts.",
+   "p": 9
+  },
+  {
+   "h": "Local plants like murta and jute are used to make traditional crafts",
+   "t": "Look around your village and see how everyday items are made from plants. Shital pati are cool mats made by weaving thin strips from the bark of murta, mostak, or paitra plants. Village women also twist jute fibre into hanging rope shelves called shika and strong shopping bags.",
+   "ex": "Sitting on a cool shital pati mat on a hot summer afternoon in a Sylhet village.",
+   "slip": "Some think craft materials come from foreign factories, but they grow right in local Bangladeshi fields and swamps.",
+   "key": "Local plants like murta and jute give us traditional crafts.",
+   "show": {
+    "k": "compare",
+    "title": "Craft Item | Plant Material",
+    "a": [
+     "Shital pati",
+     "Jute shika"
+    ],
+    "b": [
+     "Murta plant bark",
+     "Jute fibre"
+    ],
+    "c": [
+     "Murta plant bark",
+     "Jute fibre"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Primitive people created the first paintings in caves",
+   "t": "Primitive people lived in caves of hills and mountains and made the first known paintings on cave walls. They survived by hunting animals for food and lived in groups. They drew animals like bisons and mammoths, along with arrows and spears, believing it would bring success in hunting.",
+   "ex": "Early humans drawing a wild bison on a stone cave wall before going out to hunt.",
+   "slip": "Some think primitive people drew to decorate houses, but they did not know how to build houses and drew for beliefs in hunting.",
+   "key": "Primitive people drew animals on cave walls for hunting beliefs.",
+   "show": {
+    "k": "flow",
+    "title": "Primitive Cave Painting",
+    "a": [
+     "Lived in caves",
+     "Hunted animals",
+     "Drew hunted animals",
+     "Believed in hunting success"
+    ],
+    "b": [
+     "Sheltered in hills",
+     "Survived on food",
+     "Painted bisons and mammoths",
+     "Drew weapons on animal body"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Shital pati are traditional woven mats made from murta bark",
+   "t": "Lie down on a smooth, cool woven mat on a hot summer afternoon. Village artisans make these special mats by hand. Shital pati are traditional woven mats made by weaving thin strips taken from the bark of a special cane-like plant known as murta, mostak, or paitra.",
+   "ex": "Artisans in Sylhet weave green and yellow murta strips into smooth sleeping mats.",
+   "slip": "Many think all mats are made of plastic or cloth, but Shital pati uses natural murta bark.",
+   "key": "Shital pati are cool woven mats made from murta plant bark strips.",
+   "show": {
+    "k": "flow",
+    "title": "Making Shital Pati",
+    "a": [
+     "Cut murta plant",
+     "Peel bark strips",
+     "Weave cool mat"
+    ],
+    "b": [
+     "Gather murta stems from bushes",
+     "Take thin strips from the bark",
+     "Interlace strips into a cool mat"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Village women make hanging Shika and fancy jute goods",
+   "t": "Look at a decorative rope hanger holding a clay pot safely in the air. Rural women twist natural plant fibers into strong cords and pretty patterns. Village women make Shika hangers with jute, along with fancy goods, bags, tablemats, shoes, sandals, files, and boxes.",
+   "ex": "A woman in Faridpur twists golden jute fibers into a strong hanging Shika for milk bowls.",
+   "slip": "Some think jute is only for heavy sacks, but women make fine shoes and bags from it.",
+   "key": "Village women make Shika hangers and fancy jute goods.",
+   "show": {
+    "k": "parts",
+    "title": "Jute Craft Items",
+    "a": [
+     "Shika hangers",
+     "Bags and mats",
+     "Shoes and sandals",
+     "Files and boxes"
+    ],
+    "b": [
+     "Hanging ropes for pots",
+     "Tablemats and carry bags",
+     "Footwear from jute fiber",
+     "Stationery files and small boxes"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Primitive people used animal hair and soil for painting and started crafts",
+   "t": "Primitive people made brushes by tying animal fur and made colours with animal fat mixed with colourful soil. They used stone-made weapons and made necklaces with bones and spines of fishes and animals. That was the beginning of crafts and arts.",
+   "ex": "Tying deer hair to a stick to make a brush for painting with soil colour.",
+   "slip": "Many think primitive people had modern paint boxes, but they used soil and animal fat.",
+   "key": "Primitive people used animal fur brushes and soil colours.",
+   "show": {
+    "k": "flow",
+    "title": "Primitive Tools and Colours",
+    "a": [
+     "Animal fur",
+     "Animal fat and soil",
+     "Stone weapons",
+     "Bone necklaces"
+    ],
+    "b": [
+     "Used for brushes",
+     "Used for colours",
+     "Used for hunting",
+     "Beginning of crafts"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1YvVDFGd1--7u9FNk5HS1qmqbLmiFGpb_/p/1-23-246418f2.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 609,
+    "cap": "A picture drawn by the primitive people"
+   }
+  },
+  {
+   "h": "Ancient cave paintings were discovered in four major countries",
+   "t": "Picture dark underground stone caves where early humans lived long ago. They painted animals on the rocky walls using natural colors. These ancient cave paintings were discovered deep inside countries like France, Spain, China, and Indonesia.",
+   "ex": "Scientists found old painted hand marks and running deer on dark cave walls in France.",
+   "slip": "Many think cave art only exists in one place, but it was found in France, Spain, China, and Indonesia.",
+   "key": "Cave paintings were discovered in France, Spain, China, and Indonesia.",
+   "show": {
+    "k": "parts",
+    "title": "Cave Painting Countries",
+    "a": [
+     "France",
+     "Spain",
+     "China",
+     "Indonesia"
+    ],
+    "b": [
+     "Europe cave walls",
+     "Europe rock shelters",
+     "Asia ancient caves",
+     "Island cave art"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Art is an international language that everyone can understand",
+   "t": "Look at a drawing of a smiling child from anywhere in the world. You do not need to learn their spoken words to feel their happiness. Art speaks directly to our eyes and hearts across all borders. Because pictures need no translation, we call art an international language.",
+   "ex": "Enjoying a colorful painting made by an artist in Japan without knowing a single word of Japanese.",
+   "slip": "Many think you must study foreign words to understand foreign art, but visual beauty is understood by all humans.",
+   "key": "Art is an international language understood without words.",
+   "show": {
+    "k": "compare",
+    "title": "Spoken Language | Art Language",
+    "a": [
+     "Needs learning words",
+     "Needs no translation"
+    ],
+    "b": [
+     "Only understood by locals",
+     "Understood by all people"
+    ],
+    "c": [
+     "Only understood by locals",
+     "Understood by all people"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Old relics help us learn about ancient civilizations",
+   "t": "Look at an old broken clay pot or a carved stone from thousands of years ago. These surviving objects tell us how people lived long ago. Our source of knowledge about ancient civilizations is their paintings, sculptures, architectures, and crafts from relics, such as the Assyrians, Babylonians, Mayas, Egyptians, and Indus civilization.",
+   "ex": "Archeologists study old Egyptian stone tombs and pottery to understand their ancient daily life.",
+   "slip": "Some think we can only guess about the past, but ancient relics and crafts tell us exact stories.",
+   "key": "Old paintings, sculptures, and crafts from relics teach us about ancient civilizations.",
+   "show": {
+    "k": "parts",
+    "title": "Ancient Civilizations",
+    "a": [
+     "Assyrians and Babylonians",
+     "Mayas and Egyptians",
+     "Indus civilization"
+    ],
+    "b": [
+     "Relics from old Mesopotamia",
+     "Pyramids and stone carvings",
+     "Old city ruins in South Asia"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Review questions test why early humans drew and what folk art is",
+   "t": "Think about why ancient humans scratched figures on dark cave walls before writing existed. Look at page eight where sample questions ask you to explain why primitive people drew pictures and name the famous folk art of Bangladesh. These multiple choice and short answer questions test if you truly understand art and cave paintings.",
+   "ex": "At Sonargaon folk art museum near Dhaka, you can see colorful wooden dolls and hand-stitched quilts made by village artisans.",
+   "slip": "Many think review questions are only tests to be memorized. In fact they check if you can explain ideas in your own words.",
+   "key": "Review questions help you check your understanding of art.",
+   "show": {
+    "k": "compare",
+    "title": "Sample Questions | Question Types",
+    "a": [
+     "Primitive drawings",
+     "Folk art of Bangladesh",
+     "Art definition",
+     "International language"
+    ],
+    "b": [
+     "Multiple choice questions",
+     "Nakshi Kantha and pottery",
+     "What is art",
+     "Why art connects all"
+    ],
+    "c": [
+     "Short answer questions",
+     "Rickshaw paint and terracotta",
+     "What are arts and crafts",
+     "How everyone understands"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Review questions cover clay pot makers and Zai Namaz designs",
+   "t": "Observe a smooth clay pitcher cooling drinking water in a village courtyard on a hot day. Turn to page eight to answer who makes these clay pots and describe the geometric patterns found on a prayer rug. These questions connect your daily surroundings like pottery and Zai Namaz designs to the study of crafts.",
+   "ex": "Kumartuli in Dhaka is famous for potters shaping soft wet clay into beautiful earthen vessels on spinning wooden wheels.",
+   "slip": "Many think crafts are made by heavy machines in factories. In fact traditional crafts are shaped by human hands using local materials.",
+   "key": "Potters shape clay and Zai Namaz displays lovely designs.",
+   "show": {
+    "k": "tree",
+    "title": "Craft topics in review questions",
+    "a": [
+     "Clay pots",
+     "Zai Namaz designs",
+     "Cave art"
+    ],
+    "b": [
+     "Made by village potters",
+     "Geometric and floral prayer rug patterns",
+     "Drawn by early humans"
+    ]
+   },
+   "p": 13
+  }
+ ],
+ "words": [
+  {
+   "w": "Visual Arts",
+   "m": "Arts including painting, sculpture, and crafts seen by the eye"
+  },
+  {
+   "w": "Fine Arts",
+   "m": "Creative practices expressing beauty through drawing and sculpture"
+  },
+  {
+   "w": "Crafts",
+   "m": "Beautiful and useful items made using manual skills"
+  },
+  {
+   "w": "Folk Art",
+   "m": "Art made by ordinary people and passed down generations"
+  },
+  {
+   "w": "Shital pati",
+   "m": "Traditional woven mats made from murta cane plant"
+  },
+  {
+   "w": "Bison",
+   "m": "A large wild animal hunted by primitive people"
+  },
+  {
+   "w": "Mammoth",
+   "m": "An extinct large hairy elephant-like animal"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are the two main branches of arts in the modern world?",
+   "a": "Visual Arts and Performing Arts"
+  },
+  {
+   "q": "What are the two categories of Visual Arts?",
+   "a": "Fine Arts and Crafts"
+  },
+  {
+   "q": "What are the main forms of Fine Arts?",
+   "a": "Drawing and sculpture"
+  },
+  {
+   "q": "What is water colour mixed with?",
+   "a": "Water"
+  },
+  {
+   "q": "What plant is used to make shital pati?",
+   "a": "Murta, mostak, or paitra"
+  },
+  {
+   "q": "Where did primitive people live and draw first paintings?",
+   "a": "In caves of hills and mountains"
+  },
+  {
+   "q": "Why did primitive people draw pictures of animals?",
+   "a": "For beliefs in successful animal hunting"
+  },
+  {
+   "q": "Why is art called an international language?",
+   "a": "Because people of any country can understand it without knowing the spoken language"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is part of Performing Arts?",
+   "o": [
+    "Painting",
+    "Sculpture",
+    "Dance",
+    "Crafts"
+   ],
+   "a": 2,
+   "why": "Dance is a live performance, whereas painting, sculpture, and crafts are visual arts.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Into how many branches are arts mainly divided in the modern world?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "a": 0,
+   "why": "Arts are divided into two branches: Visual Arts and Performing Arts.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What are the two main forms of Fine Arts mentioned in the text?",
+   "o": [
+    "Singing and dancing",
+    "Drawing and sculpture",
+    "Weaving and pottery",
+    "Painting and writing"
+   ],
+   "a": 1,
+   "why": "Drawing and sculpture are stated as the main forms of Fine Arts.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which paint is made of a colour stick made of wax?",
+   "o": [
+    "Water colour",
+    "Pastel colour",
+    "Oil colour",
+    "Acrylic colour"
+   ],
+   "a": 1,
+   "why": "Pastel colour is a colour stick made of wax.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which of these is an example of a craft product?",
+   "o": [
+    "Bamboo basket",
+    "Stage drama",
+    "Classical song",
+    "Poetry recitation"
+   ],
+   "a": 0,
+   "why": "Bamboo basket is a craft item made using manual skills.",
+   "p": 9,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What is nakshikantha an example of?",
+   "o": [
+    "Fine art",
+    "Folk art",
+    "Performing art",
+    "Western art"
+   ],
+   "a": 1,
+   "why": "Nakshikantha is a symbol and example of our folk art.",
+   "p": 9,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "What plant is used to weave traditional shital pati mats?",
+   "o": [
+    "Jute",
+    "Murta",
+    "Bamboo",
+    "Cotton"
+   ],
+   "a": 1,
+   "why": "Shital pati are made from murta, mostak, or paitra cane-like plants.",
+   "p": 10,
+   "lv": 1,
+   "s": 19
+  },
+  {
+   "q": "Where did primitive people make their first known paintings?",
+   "o": [
+    "On paper books",
+    "On cave walls",
+    "On metal plates",
+    "On glass windows"
+   ],
+   "a": 1,
+   "why": "Primitive people painted on the rough walls of their caves.",
+   "p": 10,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "What did primitive people mix with colourful soil to make colours?",
+   "o": [
+    "Water",
+    "Animal fat",
+    "Plant juice",
+    "Oil"
+   ],
+   "a": 1,
+   "why": "They made colour with animal fat mixing with colourful soil.",
+   "p": 11,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "Why is art called an international language?",
+   "o": [
+    "It uses English words",
+    "It is understood without knowing spoken language",
+    "It is taught in all schools",
+    "It is written in books"
+   ],
+   "a": 1,
+   "why": "Art is an international language because people can understand paintings without knowing the language.",
+   "p": 12,
+   "lv": 2,
+   "s": 25
+  },
+  {
+   "q": "If a student creates a clay pot for daily kitchen use, what is it classified as?",
+   "o": [
+    "Fine art",
+    "Craft",
+    "Performing art",
+    "Music"
+   ],
+   "a": 1,
+   "why": "Clay pots made for everyday use are crafts.",
+   "p": 9,
+   "lv": 3,
+   "s": 11
+  },
+  {
+   "q": "Why did primitive people draw arrows and spears on animal bodies in cave paintings?",
+   "o": [
+    "To decorate the cave",
+    "For success in animal hunting",
+    "To teach children writing",
+    "To sell the painting"
+   ],
+   "a": 1,
+   "why": "They believed drawing weapons on animals would bring success in hunting.",
+   "p": 11,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "Which of these materials was used by primitive people to make paintbrushes?",
+   "o": [
+    "Plastic bristles",
+    "Animal fur",
+    "Metal wires",
+    "Cotton threads"
+   ],
+   "a": 1,
+   "why": "They made brushes by tying animal fur.",
+   "p": 11,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "What type of colour is popular with Bangladeshi artists for fast painting?",
+   "o": [
+    "Water colour",
+    "Acrylic colour",
+    "Wax pastel",
+    "Dry chalk"
+   ],
+   "a": 1,
+   "why": "Acrylic colour is used for fast painting and is very popular with Bangladeshi artists.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which civilization is NOT mentioned among ancient sources of art history?",
+   "o": [
+    "Assyrians",
+    "Mayas",
+    "Romans",
+    "Egyptians"
+   ],
+   "a": 2,
+   "why": "The text mentions Assyrians, Babylonians, Mayas, Egyptians, and Indus civilization.",
+   "p": 12,
+   "lv": 2,
+   "s": 25
+  },
+  {
+   "q": "What items did primitive people make that marked the beginning of crafts?",
+   "o": [
+    "Plastic toys",
+    "Necklaces with bones and spines of fishes and animals",
+    "Glass bottles",
+    "Paper books"
+   ],
+   "a": 1,
+   "why": "They made necklaces with bones and spines of fishes and animals, which was the beginning of crafts.",
+   "p": 11,
+   "lv": 2,
+   "s": 23
+  }
+ ],
+ "fill": [],
+ "match": [
+  [
+   "Visual Arts",
+   "Fine arts and crafts"
+  ],
+  [
+   "Performing Arts",
+   "Music and dance"
+  ],
+  [
+   "Pastel colour",
+   "Colour stick made of wax"
+  ],
+  [
+   "Shital pati",
+   "Woven mats from murta plant"
+  ],
+  [
+   "Nakshikantha",
+   "Folk art embroidery"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Visual Arts",
+   "Performing Arts"
+  ],
+  "items": [
+   [
+    "Painting",
+    0
+   ],
+   [
+    "Sculpture",
+    0
+   ],
+   [
+    "Crafts",
+    0
+   ],
+   [
+    "Music",
+    1
+   ],
+   [
+    "Dance",
+    1
+   ],
+   [
+    "Drama",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Evolution of Early Human Art and Crafts",
+  "items": [
+   "Living in caves of hills and mountains",
+   "Hunting animals for survival",
+   "Painting animals and weapons on cave walls",
+   "Making necklaces with fish bones and animal spines"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rina visits a museum in Dhaka and sees ancient clay pots, woven nakshikanthas, and cave paintings drawn by primitive people.",
+   "parts": [
+    {
+     "q": "What are visual arts divided into?",
+     "m": 1,
+     "a": "Visual arts are divided into Fine Arts and Crafts."
+    },
+    {
+     "q": "What materials are used to make shital pati?",
+     "m": 2,
+     "a": "Shital pati are made by weaving thin strips taken from the bark of murta, mostak, or paitra plants."
+    },
+    {
+     "q": "Why did primitive people draw pictures of animals on cave walls?",
+     "m": 3,
+     "a": "Primitive people drew animals they hunted, like bisons and mammoths, because drawing was linked to their beliefs and they believed it would bring success in hunting."
+    },
+    {
+     "q": "Explain why art is called an international language with an example.",
+     "m": 4,
+     "a": "Art is called an international language because people of other countries can understand paintings without knowing the spoken language. For example, a picture drawn by a boy in Africa can be easily understood by someone in another country without knowing his language."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your house and name two craft items made by hand.",
+  "Why do you think early humans drew animals on cave walls instead of writing text?"
+ ],
+ "scenes": [],
+ "acts": [],
+ "spots": [
+  {
+   "p": 9,
+   "x": 0.75,
+   "y": 0.38,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.68,
+   "k": "q",
+   "i": 8
+  }
+ ]
+}

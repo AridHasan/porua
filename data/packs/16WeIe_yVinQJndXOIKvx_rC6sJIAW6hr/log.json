@@ -1,0 +1,58 @@
+{
+ "1": {
+  "at": "2027-01-02T00:08:29.070Z",
+  "title": "اَلْوَحْدَةُ الْأُوْلَى | قِسْمُ عِلْمِ الصَّرْفِ",
+  "from": 6,
+  "to": 7,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 7,
+    "steps": 4,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 4,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 6,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 38,
+  "writtenIn": 15,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    11,
+    28
+   ],
+   "3d": [
+    1,
+    4,
+    4
+   ],
+   "check": [
+    2,
+    0,
+    0
+   ]
+  },
+  "score": 100,
+  "before": 65,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 4,
+  "ex": 4,
+  "v": 2
+ }
+}
