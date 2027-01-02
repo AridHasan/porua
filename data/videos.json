@@ -100,8 +100,8 @@
   },
   "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh:1": {
    "s": "5ef0ac291f:Sulafat2:1440p",
-   "d": "2027-01-02",
-   "at": "2027-01-01T21:02:26.417Z",
+   "d": "2027-01-03",
+   "at": "2027-01-02T18:13:26.469Z",
    "v": [
     {
      "id": "zjhAztTqS5s",
@@ -109,9 +109,14 @@
      "p": "public",
      "n": 0,
      "t": "ec18aeab"
+    },
+    {
+     "id": "9OW5gQDau28",
+     "sec": 339,
+     "p": "public",
+     "t": "623aa2f1"
     }
-   ],
-   "part": true
+   ]
   }
  },
  "lists": {
@@ -132,9 +137,9 @@
  },
  "day": {
   "d": "2027-01-03",
-  "n": 0
+  "n": 1
  },
- "waiting": 102,
+ "waiting": 101,
  "skipped": {
   "en": 0,
   "weak": 2,
@@ -143,7 +148,7 @@
   "soon": 51
  },
  "state": "limit",
- "at": "2027-01-02T18:11:16.798Z",
+ "at": "2027-01-02T18:13:29.413Z",
  "locked": false,
  "past": {
   "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG:1": [
@@ -938,15 +943,6 @@
    "took": 285,
    "cores": 4
   },
-  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh:1": {
-   "at": "2027-01-01T21:00:46.639Z",
-   "sec": [
-    277,
-    339
-   ],
-   "took": 65,
-   "cores": 4
-  },
   "1WWpLlAkrcUsg8LuOBtmUsoGluIiQTwKo:1": {
    "at": "2027-01-02T04:23:33.956Z",
    "sec": [
@@ -1098,7 +1094,7 @@
    "cores": 4
   }
  },
- "tried": "2027-01-02T17:22:49.370Z",
+ "tried": "2027-01-02T18:13:22.787Z",
  "say": "YouTube answered 400: uploadLimitExceeded The user has exceeded the number of videos they may upload.",
  "named": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy": "b5c8e9e3",
