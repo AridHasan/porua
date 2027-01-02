@@ -1,0 +1,563 @@
+{
+ "book": "1tFAU6lsRrx3fWlXtYGn7tJ17el6_S2B5",
+ "no": 1,
+ "title": "Parts of Speech",
+ "lang": "en",
+ "from": 6,
+ "to": 11,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:35:36.792Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you say 'I have two childs' or 'I have two children'? Why is one correct and the other wrong?",
+ "goal": "You can identify nouns, pronouns, and adjectives, use correct plural forms, and choose the right pronoun or verb to make sentences clear.",
+ "summary": [
+  {
+   "h": "Nouns name people, places, or things and can be counted or not.",
+   "t": "Look around your classroom. Everything you see, like books, pens, or students, is a noun. If you can count them, like one book or two books, they are countable. If you cannot count them, like water or news, they are uncountable.",
+   "ex": "You can count your friends, but you cannot count the air in the room.",
+   "slip": "Some think 'news' is plural because it ends in 's', but it is uncountable.",
+   "key": "Nouns name things; some you count, some you measure.",
+   "show": {
+    "k": "compare",
+    "title": "Countable | Uncountable",
+    "a": [
+     "Can be counted",
+     "Cannot be counted"
+    ],
+    "b": [
+     "Books, Pens",
+     "Water, News"
+    ],
+    "c": [
+     "One, Two, Three",
+     "Cannot use numbers"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Make singular nouns plural by changing their endings.",
+   "t": "To turn one thing into many, we change the word. Most words just need an 's'. If a word ends in 'ch' or 'x', add 'es'. If it ends in a consonant and 'y', change 'y' to 'ies'.",
+   "ex": "A single lady becomes two ladies, but a single boy becomes two boys.",
+   "slip": "People often add 'es' to everything, but only use it for specific endings.",
+   "key": "Change the ending to show there is more than one.",
+   "show": {
+    "k": "tree",
+    "title": "Rules for Plurals",
+    "a": [
+     "Add -s",
+     "Add -es",
+     "Change -y to -ies"
+    ],
+    "b": [
+     "Book to books",
+     "Watch to watches",
+     "Country to countries"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Pronouns replace nouns to make sentences flow better.",
+   "t": "Instead of saying 'Anika is a student, Anika is smart', we say 'Anika is a student, she is smart'. 'She' is a pronoun. It takes the place of the noun 'Anika'.",
+   "ex": "If you talk about your brother, use 'he' instead of saying his name again.",
+   "slip": "Using the same noun over and over makes your writing sound repetitive.",
+   "key": "Pronouns are shortcuts for nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Pronoun usage",
+    "a": [
+     "Anika is smart",
+     "She is smart"
+    ],
+    "b": [
+     "Noun used",
+     "Pronoun replaces noun"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Possessive pronouns show who owns something.",
+   "t": "When something belongs to you, you use a possessive form. Say 'This is my book' or 'This book is mine'. Both show the book belongs to you, but 'mine' stands alone.",
+   "ex": "If you find a pen, ask 'Is this yours?' instead of 'Is this your pen?'",
+   "slip": "Do not add an apostrophe to possessive pronouns like 'yours' or 'hers'.",
+   "key": "Possessives show ownership.",
+   "show": {
+    "k": "compare",
+    "title": "Before noun | Stands alone",
+    "a": [
+     "My",
+     "Mine"
+    ],
+    "b": [
+     "My book",
+     "This book is mine"
+    ],
+    "c": [
+     "Used with noun",
+     "Replaces the noun"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Adjectives describe nouns to give more detail.",
+   "t": "A noun is just a thing, but an adjective makes it special. 'A girl' is plain, but 'a pretty girl' tells us more. Adjectives describe size, quality, or appearance.",
+   "ex": "Use 'big' to describe your school or 'skilled' to describe your teacher.",
+   "slip": "Adjectives do not change for plural nouns; we say 'big books', not 'bigs books'.",
+   "key": "Adjectives add colour to your sentences.",
+   "show": {
+    "k": "parts",
+    "title": "Adjective function",
+    "a": [
+     "Pretty",
+     "girl"
+    ],
+    "b": [
+     "Adjective",
+     "Noun described"
+    ]
+   },
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "Noun",
+   "m": "A word that names a person, place, or thing."
+  },
+  {
+   "w": "Countable",
+   "m": "Nouns that can be counted as individual items."
+  },
+  {
+   "w": "Pronoun",
+   "m": "A word used instead of a noun."
+  },
+  {
+   "w": "Possessive",
+   "m": "A word showing that something belongs to someone."
+  },
+  {
+   "w": "Adjective",
+   "m": "A word that describes or modifies a noun."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a noun?",
+   "a": "A word for people, animals, objects, or ideas."
+  },
+  {
+   "q": "Is 'water' countable?",
+   "a": "No, it is uncountable."
+  },
+  {
+   "q": "What is the plural of 'watch'?",
+   "a": "Watches."
+  },
+  {
+   "q": "What is the plural of 'child'?",
+   "a": "Children."
+  },
+  {
+   "q": "What is a pronoun?",
+   "a": "A word used instead of a noun."
+  },
+  {
+   "q": "What does an adjective do?",
+   "a": "It describes a noun."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a noun?",
+   "o": [
+    "Run",
+    "Beautiful",
+    "Table",
+    "Quickly"
+   ],
+   "a": 2,
+   "why": "A table is an object, which is a noun. Run is a verb, and beautiful is an adjective.",
+   "p": 6,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which noun is uncountable?",
+   "o": [
+    "Friend",
+    "Book",
+    "Water",
+    "Teacher"
+   ],
+   "a": 2,
+   "why": "You cannot count water as individual units like books or friends.",
+   "p": 6,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "What is the correct plural of 'box'?",
+   "o": [
+    "Boxs",
+    "Boxes",
+    "Boxies",
+    "Boxen"
+   ],
+   "a": 1,
+   "why": "Nouns ending in 'x' take 'es' to form the plural.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which is the correct plural of 'lady'?",
+   "o": [
+    "Ladys",
+    "Ladyes",
+    "Ladies",
+    "Ladyies"
+   ],
+   "a": 2,
+   "why": "Nouns ending in a consonant plus 'y' change 'y' to 'ies'.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Choose the correct pronoun: 'Anika is reading. ___ likes books.'",
+   "o": [
+    "He",
+    "She",
+    "It",
+    "They"
+   ],
+   "a": 1,
+   "why": "Anika is a girl, so we use 'she'.",
+   "p": 9,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which sentence uses the possessive correctly?",
+   "o": [
+    "This is my.",
+    "This is mine.",
+    "This is me.",
+    "This is I."
+   ],
+   "a": 1,
+   "why": "Mine is the possessive pronoun used when the noun is not mentioned.",
+   "p": 10,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which word is an adjective?",
+   "o": [
+    "Big",
+    "Eat",
+    "School",
+    "Happily"
+   ],
+   "a": 0,
+   "why": "Big describes the size of a noun. Eat is a verb.",
+   "p": 11,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is the plural of 'mouse'?",
+   "o": [
+    "Mouses",
+    "Mousies",
+    "Mice",
+    "Mices"
+   ],
+   "a": 2,
+   "why": "Mouse is an irregular noun; its plural is mice.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Complete: 'The ___ are playing in the field.'",
+   "o": [
+    "child",
+    "children",
+    "childs",
+    "childes"
+   ],
+   "a": 1,
+   "why": "Children is the correct plural of child.",
+   "p": 8,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Which pronoun replaces 'the students'?",
+   "o": [
+    "He",
+    "She",
+    "It",
+    "They"
+   ],
+   "a": 3,
+   "why": "They is the plural pronoun for people.",
+   "p": 9,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which adjective describes a feeling?",
+   "o": [
+    "Boring",
+    "Table",
+    "Run",
+    "Quickly"
+   ],
+   "a": 0,
+   "why": "Boring describes the effect something has on feelings.",
+   "p": 11,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What is the plural of 'city'?",
+   "o": [
+    "Citys",
+    "Cities",
+    "Cityes",
+    "Cityies"
+   ],
+   "a": 1,
+   "why": "City ends in a consonant and 'y', so it becomes cities.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which sentence is correct?",
+   "o": [
+    "She is a skilled teacher.",
+    "She is a skill teacher.",
+    "She is a skilling teacher.",
+    "She is a skilledly teacher."
+   ],
+   "a": 0,
+   "why": "Skilled is the correct adjective form to describe the teacher.",
+   "p": 11,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "Complete: 'The ___ is very tall.'",
+   "o": [
+    "tree",
+    "trees",
+    "treeies",
+    "treeses"
+   ],
+   "a": 0,
+   "why": "The verb 'is' shows we need a singular noun.",
+   "p": 8,
+   "lv": 2,
+   "s": 1
+  },
+  {
+   "q": "Which noun is countable?",
+   "o": [
+    "Bread",
+    "Sugar",
+    "Pen",
+    "Milk"
+   ],
+   "a": 2,
+   "why": "You can count pens, but not bread, sugar, or milk in standard grammar.",
+   "p": 6,
+   "lv": 2,
+   "s": 1
+  }
+ ],
+ "fill": [],
+ "match": [
+  [
+   "Singular",
+   "One person or thing"
+  ],
+  [
+   "Plural",
+   "More than one"
+  ],
+  [
+   "Noun",
+   "Naming word"
+  ],
+  [
+   "Adjective",
+   "Describing word"
+  ],
+  [
+   "Pronoun",
+   "Replaces a noun"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Countable",
+   "Uncountable"
+  ],
+  "items": [
+   [
+    "Book",
+    0
+   ],
+   [
+    "Water",
+    1
+   ],
+   [
+    "Friend",
+    0
+   ],
+   [
+    "News",
+    1
+   ],
+   [
+    "Teacher",
+    0
+   ],
+   [
+    "Bread",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to identify parts of speech",
+  "items": [
+   "Find the naming word",
+   "Decide if it is countable",
+   "Check if it is singular or plural",
+   "Replace with a pronoun if needed",
+   "Add an adjective to describe it"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim is a student in class seven. He has a big bag with many books.",
+   "parts": [
+    {
+     "q": "Identify one noun from the stem.",
+     "m": 1,
+     "a": "Rahim (or student, class, bag, books)."
+    },
+    {
+     "q": "Is 'books' countable or uncountable?",
+     "m": 2,
+     "a": "Countable, because you can count individual books."
+    },
+    {
+     "q": "Which word is an adjective in the stem?",
+     "m": 3,
+     "a": "Big, because it describes the size of the bag."
+    },
+    {
+     "q": "Replace 'Rahim' with the correct pronoun.",
+     "m": 4,
+     "a": "He."
+    }
+   ]
+  },
+  {
+   "stem": "My mother bought two apples. They are very sweet.",
+   "parts": [
+    {
+     "q": "Identify the pronoun in the second sentence.",
+     "m": 1,
+     "a": "They."
+    },
+    {
+     "q": "What noun does 'They' replace?",
+     "m": 2,
+     "a": "Apples."
+    },
+    {
+     "q": "Is 'apples' singular or plural?",
+     "m": 3,
+     "a": "Plural."
+    },
+    {
+     "q": "Write a sentence using the adjective 'sweet'.",
+     "m": 4,
+     "a": "The mango is sweet."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your house and list three countable nouns and two uncountable nouns.",
+  "Can you describe your favourite teacher using three different adjectives?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "pickall",
+   "at": 0,
+   "title": "tap everything that is a noun",
+   "text": "Identify the nouns in this list.",
+   "options": [
+    {
+     "t": "Pen",
+     "ok": true,
+     "say": "Correct, a pen is an object."
+    },
+    {
+     "t": "Run",
+     "ok": false,
+     "say": "No, that is an action."
+    },
+    {
+     "t": "Student",
+     "ok": true,
+     "say": "Correct, a student is a person."
+    },
+    {
+     "t": "Happy",
+     "ok": false,
+     "say": "No, that describes a feeling."
+    },
+    {
+     "t": "Dhaka",
+     "ok": true,
+     "say": "Correct, that is a place."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.7,
+   "k": "q",
+   "i": 4
+  }
+ ]
+}

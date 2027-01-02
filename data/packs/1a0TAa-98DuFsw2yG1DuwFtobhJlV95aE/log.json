@@ -1,0 +1,94 @@
+{
+ "1": {
+  "at": "2027-01-02T00:35:12.270Z",
+  "title": "Attention, Please",
+  "from": 6,
+  "to": 14,
+  "pages": 9,
+  "read": 9,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 14,
+    "steps": 17,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 17,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [
+   6
+  ],
+  "facts": 0,
+  "added": 7,
+  "found": [
+   {
+    "p": 6,
+    "t": "Unit one is titled Attention, Please."
+   },
+   {
+    "p": 6,
+    "t": "The learning outcomes are to follow instructions, commands, requests, announcements and act accordingly, use sounds, stress and intonation, and ask and answer questions."
+   },
+   {
+    "p": 8,
+    "t": "Exercises ask to complete dialogues and make requests using clues like washing, change, wait, carry, and call a rickshaw."
+   },
+   {
+    "p": 11,
+    "t": "Students practice looking at a map of Park Road, Mosque Road, and Zila School to give directions."
+   },
+   {
+    "p": 13,
+    "t": "Students arrange a scrambled dialogue between a customer and a shop assistant buying an eraser and pencil."
+   },
+   {
+    "p": 14,
+    "t": "Listening text 3 involves a station announcement for Subarna Express train and ticket buying."
+   },
+   {
+    "p": 14,
+    "t": "Exercise B asks to write a similar announcement for passengers of a luxury bus at a bus station including departure times, arrival times, lunch break, and instructions."
+   }
+  ],
+  "left": [],
+  "readIn": 38,
+  "writtenIn": 424,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    1,
+    17,
+    22
+   ],
+   "3d": [
+    1,
+    2,
+    1
+   ],
+   "add": [
+    2,
+    8,
+    3
+   ],
+   "check": [
+    2,
+    16,
+    301
+   ]
+  },
+  "score": 92,
+  "before": 77,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 16,
+  "ex": 17,
+  "v": 2
+ }
+}

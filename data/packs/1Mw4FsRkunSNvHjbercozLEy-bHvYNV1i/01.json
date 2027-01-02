@@ -1,0 +1,628 @@
+{
+ "book": "1Mw4FsRkunSNvHjbercozLEy-bHvYNV1i",
+ "no": 1,
+ "title": "Parts of Speech",
+ "lang": "en",
+ "from": 6,
+ "to": 16,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:35:40.251Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you spot the difference between saying 'I have two books' and 'I have some water'? Both are things, but one can be counted and the other cannot.",
+ "goal": "You can identify and correctly use nouns, pronouns, adjectives, adverbs, prepositions, conjunctions, and interjections in your writing.",
+ "summary": [
+  {
+   "h": "Nouns name people, places, and things.",
+   "t": "Look around your classroom. Everything you see, like a desk, a student, or a book, is a noun. Nouns can be countable, like books, or uncountable, like water.",
+   "ex": "In your school bag, your pens are countable, but the ink inside them is uncountable.",
+   "slip": "Thinking all things must be countable.",
+   "key": "Nouns name things; some you count, some you measure.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Nouns",
+    "a": [
+     "Countable",
+     "Uncountable"
+    ],
+    "b": [
+     "Books",
+     "Water"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Nouns change form when they become plural.",
+   "t": "When you hold one mango in your hand, it is singular. When you have two mangoes in a basket, you change the word to show there is more than one. Usually you add 's' at the end, but words ending in 'ch' need 'es'. We call this plural form.",
+   "ex": "In Dhaka markets, you buy one potato or many potatoes.",
+   "slip": "Adding 's' to every word, forgetting that 'child' becomes 'children'.",
+   "key": "Singular is one, plural is more than one.",
+   "show": {
+    "k": "compare",
+    "title": "singular | plural",
+    "a": [
+     "Mango",
+     "Box",
+     "Baby",
+     "Child"
+    ],
+    "b": [
+     "One mango",
+     "One box",
+     "One baby",
+     "One child"
+    ],
+    "c": [
+     "Two mangoes",
+     "Two boxes",
+     "Two babies",
+     "Two children"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Pronouns replace nouns to avoid repetition.",
+   "t": "Instead of saying 'Anika is a student. Anika is smart', we say 'Anika is a student. She is smart'. 'She' is a pronoun. It takes the place of the noun 'Anika'.",
+   "ex": "If you talk about your father, use 'he'. If you talk about your friends, use 'they'.",
+   "slip": "Using a pronoun without knowing which noun it replaces.",
+   "key": "Pronouns stand in for nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Pronoun usage",
+    "a": [
+     "Anika is smart.",
+     "She is smart."
+    ],
+    "b": [
+     "Noun used",
+     "Pronoun replaces noun"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Adjectives describe nouns.",
+   "t": "Touch your school uniform and feel its texture. The word 'blue' tells us the color of your shirt. Words that tell us more about a noun are called adjectives.",
+   "ex": "A 'tall' tree grows near the pond in your village.",
+   "slip": "Thinking adjectives are only about colors, when they also tell size and feeling.",
+   "key": "Adjectives add detail to nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Adjective in a sentence",
+    "a": [
+     "The",
+     "red",
+     "rose"
+    ],
+    "b": [
+     "Article",
+     "Adjective",
+     "Noun"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Verbs in past participle form describe feelings like tired or amazed",
+   "t": "Think of how you feel after running long distances in the school yard. Words formed from action words can describe these inner states. When verbs take their past participle form, they become adjectives expressing feelings.",
+   "ex": "The student was exhausted after playing cricket in the hot sun.",
+   "slip": "Students often treat these only as past actions instead of descriptive words.",
+   "key": "Past participles of verbs can describe human feelings.",
+   "show": {
+    "k": "parts",
+    "title": "Feelings as adjectives",
+    "a": [
+     "delighted",
+     "interested",
+     "frustrated",
+     "worried",
+     "depressed",
+     "pleased",
+     "surprised",
+     "tired",
+     "amazed"
+    ],
+    "b": [
+     "Feeling",
+     "Feeling",
+     "Feeling",
+     "Feeling",
+     "Feeling",
+     "Feeling",
+     "Feeling",
+     "Feeling",
+     "Feeling"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Adverbs describe how, when, or where actions happen.",
+   "t": "Adverbs tell us more about verbs. If you run, you might run 'quickly'. 'Quickly' is the adverb. It tells us how you run.",
+   "ex": "You visit your grandma 'frequently'. 'Frequently' tells us how often.",
+   "slip": "Thinking all words ending in 'ly' are adverbs.",
+   "key": "Adverbs tell us how, when, or where.",
+   "show": {
+    "k": "parts",
+    "title": "Adverb function",
+    "a": [
+     "He runs.",
+     "He runs quickly."
+    ],
+    "b": [
+     "Action",
+     "Action + how it happens"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Prepositions show position or relationship.",
+   "t": "A preposition links a noun to the rest of the sentence. It often shows where something is. For example, the book is 'on' the table.",
+   "ex": "My aunt lives 'in' Mogbazar. 'In' shows the location.",
+   "slip": "Using the wrong preposition for time or place.",
+   "key": "Prepositions link nouns to context.",
+   "p": 15
+  },
+  {
+   "h": "Conjunctions join words and sentences.",
+   "t": "Look at two separate bamboo sticks lying on the ground. If you tie them together with rope, they become connected. Words like 'and' or 'but' act like that rope to join two ideas together, and we call them conjunctions.",
+   "ex": "You eat rice 'and' fish for lunch every single day.",
+   "slip": "Using 'and' when you want to show a contrast with 'but'.",
+   "key": "Conjunctions connect ideas like a bridge.",
+   "show": {
+    "k": "compare",
+    "title": "Joining words | Conjunction used",
+    "a": [
+     "Similar ideas",
+     "Opposite ideas",
+     "Choices"
+    ],
+    "b": [
+     "and",
+     "but",
+     "or"
+    ],
+    "c": [
+     "also",
+     "yet",
+     "either"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Interjections express strong feelings.",
+   "t": "When you are surprised or hurt, you make a sound. 'Wow' or 'Oops' are interjections. They show your emotion immediately.",
+   "ex": "Alas! We lost the game. 'Alas' shows sadness.",
+   "slip": "Using interjections in formal writing.",
+   "key": "Interjections show sudden feelings.",
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Noun",
+   "m": "A word naming a person, place, or thing."
+  },
+  {
+   "w": "Pronoun",
+   "m": "A word used instead of a noun."
+  },
+  {
+   "w": "Adjective",
+   "m": "A word that describes a noun."
+  },
+  {
+   "w": "Adverb",
+   "m": "A word that describes how, when, or where an action happens."
+  },
+  {
+   "w": "Preposition",
+   "m": "A word showing the relationship between a noun and other words."
+  },
+  {
+   "w": "Conjunction",
+   "m": "A word that joins words or sentences."
+  },
+  {
+   "w": "Interjection",
+   "m": "A word expressing strong emotion."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a noun?",
+   "a": "A word for a person, place, or thing."
+  },
+  {
+   "q": "Give an example of an uncountable noun.",
+   "a": "Water or milk."
+  },
+  {
+   "q": "What is a pronoun?",
+   "a": "A word that replaces a noun."
+  },
+  {
+   "q": "What does an adjective do?",
+   "a": "It describes a noun."
+  },
+  {
+   "q": "What does an adverb modify?",
+   "a": "A verb, adjective, or another adverb."
+  },
+  {
+   "q": "What is a conjunction?",
+   "a": "A word that joins words or sentences."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a countable noun?",
+   "o": [
+    "Water",
+    "Book",
+    "Sugar",
+    "Air"
+   ],
+   "a": 1,
+   "why": "A book can be counted, while water, sugar, and air are uncountable.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What is the plural of 'box'?",
+   "o": [
+    "boxs",
+    "boxes",
+    "boxies",
+    "boxen"
+   ],
+   "a": 1,
+   "why": "Nouns ending in 'x' form plurals by adding 'es'.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which word is a pronoun?",
+   "o": [
+    "Table",
+    "She",
+    "Run",
+    "Fast"
+   ],
+   "a": 1,
+   "why": "'She' replaces a noun, while the others are a noun, verb, and adjective.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Identify the adjective in: 'The red car is fast.'",
+   "o": [
+    "The",
+    "red",
+    "car",
+    "fast"
+   ],
+   "a": 1,
+   "why": "'Red' describes the car, which is a noun.",
+   "p": 11,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which word is an adverb?",
+   "o": [
+    "Happy",
+    "Slowly",
+    "Table",
+    "And"
+   ],
+   "a": 1,
+   "why": "'Slowly' describes how an action is done, making it an adverb.",
+   "p": 13,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "Which is a preposition?",
+   "o": [
+    "In",
+    "Run",
+    "Big",
+    "But"
+   ],
+   "a": 0,
+   "why": "'In' shows location, while the others are a verb, adjective, and conjunction.",
+   "p": 15,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which is a conjunction?",
+   "o": [
+    "Wow",
+    "But",
+    "He",
+    "Fast"
+   ],
+   "a": 1,
+   "why": "'But' joins two ideas, while the others are an interjection, pronoun, and adjective.",
+   "p": 16,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which is an interjection?",
+   "o": [
+    "Wow",
+    "And",
+    "She",
+    "Big"
+   ],
+   "a": 0,
+   "why": "'Wow' expresses a strong feeling, while the others are a conjunction, pronoun, and adjective.",
+   "p": 16,
+   "lv": 1,
+   "s": 8
+  }
+ ],
+ "fill": [
+  {
+   "t": "A ___ is a word used to refer to people or objects.",
+   "o": [
+    "noun",
+    "verb",
+    "adjective"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The plural of child is ___.",
+   "o": [
+    "children",
+    "childs",
+    "childes"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "She is a good student. ___ is very smart.",
+   "o": [
+    "She",
+    "He",
+    "They"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "The ___ library has many books.",
+   "o": [
+    "big",
+    "quickly",
+    "and"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "He runs ___.",
+   "o": [
+    "quickly",
+    "quick",
+    "quickest"
+   ],
+   "a": 0,
+   "s": 5
+  }
+ ],
+ "match": [
+  [
+   "Noun",
+   "Names a thing"
+  ],
+  [
+   "Pronoun",
+   "Replaces a noun"
+  ],
+  [
+   "Adjective",
+   "Describes a noun"
+  ],
+  [
+   "Adverb",
+   "Describes an action"
+  ],
+  [
+   "Conjunction",
+   "Joins sentences"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Countable",
+   "Uncountable"
+  ],
+  "items": [
+   [
+    "Pen",
+    0
+   ],
+   [
+    "Water",
+    1
+   ],
+   [
+    "Book",
+    0
+   ],
+   [
+    "Milk",
+    1
+   ],
+   [
+    "Chair",
+    0
+   ],
+   [
+    "Sugar",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to identify parts of speech in a sentence",
+  "items": [
+   "Find the nouns",
+   "Find the verbs",
+   "Look for adjectives describing nouns",
+   "Look for adverbs describing verbs",
+   "Find joining words"
+  ]
+ },
+ "written": [
+  {
+   "stem": "You are writing a story about your school day.",
+   "parts": [
+    {
+     "q": "Write a sentence using a noun and an adjective.",
+     "m": 1,
+     "a": "The big school is beautiful."
+    },
+    {
+     "q": "Rewrite your sentence using a pronoun.",
+     "m": 2,
+     "a": "It is beautiful."
+    },
+    {
+     "q": "Add an adverb to describe the action in your sentence.",
+     "m": 3,
+     "a": "It stands proudly."
+    },
+    {
+     "q": "Join two sentences using a conjunction.",
+     "m": 4,
+     "a": "The school is big, and it is beautiful."
+    }
+   ]
+  },
+  {
+   "stem": "Your friend is telling you about their pet.",
+   "parts": [
+    {
+     "q": "Name the pet using a noun.",
+     "m": 1,
+     "a": "My cat is white."
+    },
+    {
+     "q": "Use a pronoun to refer to the cat.",
+     "m": 2,
+     "a": "She likes milk."
+    },
+    {
+     "q": "Describe the cat with an adjective.",
+     "m": 3,
+     "a": "The small cat is soft."
+    },
+    {
+     "q": "Describe how the cat moves with an adverb.",
+     "m": 4,
+     "a": "She moves quietly."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your room. Can you list five nouns you see and say if they are countable or uncountable?",
+  "Think of a sentence you said today. Can you replace a noun in it with a pronoun?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You go to the local shop in Sylhet to buy school supplies.",
+   "options": [
+    {
+     "t": "Ask for one pencil and three exercise books.",
+     "ok": true,
+     "say": "Correct, you used countable nouns properly."
+    },
+    {
+     "t": "Ask for three waters.",
+     "ok": false,
+     "say": "Water is uncountable, you must ask for three bottles of water."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 3,
+   "title": "tap everything that is an adjective",
+   "text": "Find the words that describe a noun in the sentence.",
+   "options": [
+    {
+     "t": "bright",
+     "ok": true,
+     "say": "Yes, bright describes the sun."
+    },
+    {
+     "t": "table",
+     "ok": false,
+     "say": "No, table is a noun."
+    },
+    {
+     "t": "run",
+     "ok": false,
+     "say": "No, run is a verb."
+    },
+    {
+     "t": "sweet",
+     "ok": true,
+     "say": "Yes, sweet describes the mango."
+    },
+    {
+     "t": "quickly",
+     "ok": false,
+     "say": "No, quickly is an adverb."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.7,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 4
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "1": {
+  "at": "2027-01-02T00:27:52.783Z",
+  "title": "Me and Us",
+  "from": 6,
+  "to": 12,
+  "pages": 7,
+  "read": 7,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 12,
+    "steps": 16,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 16,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [],
+  "facts": 29,
+  "added": 9,
+  "found": [
+   {
+    "p": 6,
+    "t": "Loving ourselves, others, and nature makes us good citizens and true patriots."
+   },
+   {
+    "p": 6,
+    "t": "The chapter goals are to understand our identity, realize the importance of self-development, build positive relationships, develop empathy, and enjoy learning."
+   },
+   {
+    "p": 8,
+    "t": "Students can learn about each other by collecting information like names, addresses, and hobbies, and presenting it through rhymes or songs."
+   },
+   {
+    "p": 9,
+    "t": "A wall magazine on 'Bangladesh Before All' helps build a happy community."
+   },
+   {
+    "p": 10,
+    "t": "Self-assessment helps us understand our attitude."
+   },
+   {
+    "p": 10,
+    "t": "We should respect elders, not feel sad about what we lack, and avoid mocking others' appearances or belongings."
+   },
+   {
+    "p": 11,
+    "t": "'Honesty Pledges' involve writing and expressing a commitment to act with honesty in real life."
+   },
+   {
+    "p": 12,
+    "t": "Self-confidence, tolerance, and empathy are key traits."
+   },
+   {
+    "p": 12,
+    "t": "By cooperating with others, we help Bangladesh move forward, keeping the motto 'Bangladesh Before All' in mind."
+   }
+  ],
+  "left": [],
+  "readIn": 14,
+  "writtenIn": 119,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    14,
+    0
+   ],
+   "write": [
+    1,
+    12,
+    34
+   ],
+   "3d": [
+    1,
+    3,
+    4
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "add": [
+    1,
+    7,
+    2
+   ]
+  },
+  "score": 91,
+  "before": 89,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 16,
+  "ex": 16,
+  "v": 2
+ }
+}

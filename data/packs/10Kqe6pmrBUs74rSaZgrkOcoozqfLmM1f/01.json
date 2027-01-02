@@ -1,0 +1,1362 @@
+{
+ "book": "10Kqe6pmrBUs74rSaZgrkOcoozqfLmM1f",
+ "no": 1,
+ "title": "An Introduction to Technical Education",
+ "lang": "en",
+ "from": 6,
+ "to": 15,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:27:26.556Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Have you ever wondered how an electrician fixes wiring or how a computer technician repairs a broken computer without guessing?",
+ "goal": "You can explain technical education, identify trades and tools in Bangladesh, and apply safety rules in daily tasks.",
+ "summary": [
+  {
+   "h": "Technical education needs four key parts to work well",
+   "t": "Think about building a wooden stool in your school workshop. You need facts in your head, the right steps to follow, using your hands with tools, and keeping safe. We call these four parts work-related knowledge, appropriate methodology, hands-on practice, and safety rules.",
+   "ex": "When fixing a bicycle chain in Dhaka, you must know the parts, follow the correct order, use a wrench yourself, and wear safety goggles.",
+   "slip": "Some think reading a book alone makes you skilled. In reality, you must practice with tools using proper methods and safety.",
+   "key": "Knowledge, methods, practice and safety build true technical skills.",
+   "show": {
+    "k": "parts",
+    "title": "Four parts of technical learning",
+    "a": [
+     "Work-related knowledge",
+     "Appropriate methodology",
+     "Hands-on practice",
+     "Safety rules"
+    ],
+    "b": [
+     "Facts you must know",
+     "The right steps",
+     "Using your hands",
+     "Keeping safe"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Six major fields of technical education in Bangladesh",
+   "t": "Look around your home, hospital, tailor shop, office, and building site. People are fixing wires, nursing the sick, sewing garments, typing on computers, building brick walls, and cooking food. These form the major areas of technical education.",
+   "ex": "At a local hospital in Sylhet, trained technicians wire rooms, care for patients, and use computers to manage medicine records.",
+   "slip": "Many believe technical education is only about fixing machines. Actually, it covers food, clothes, health, and buildings too.",
+   "key": "Technical training shapes electricity, health, clothes, computers, buildings, and food.",
+   "show": {
+    "k": "parts",
+    "title": "Major technical fields",
+    "a": [
+     "Electrical wiring",
+     "Patient care",
+     "Making clothes",
+     "Working on computers",
+     "Building houses",
+     "Preparing food"
+    ],
+    "b": [
+     "Fixing lights and fans",
+     "Nursing the sick",
+     "Sewing garments at factories",
+     "Using office software",
+     "Constructing brick walls",
+     "Cooking in restaurants"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "10Kqe6pmrBUs74rSaZgrkOcoozqfLmM1f/p/1-1-77db8012.jpg",
+    "p": 6,
+    "w": 552,
+    "h": 576,
+    "cap": "Electrician performing electrical wiring"
+   }
+  },
+  {
+   "h": "Six main aims of the technical education chapter",
+   "t": "Open your textbook and look at what you will soon do. You will explain technical education, use new skills at home, name fields in Bangladesh, show how it brings success, know your tools, and feel proud of work. These are the main goals of this chapter.",
+   "ex": "You can explain mobile phone repair, use your tools properly, and respect the technician working at the market in Rajshahi.",
+   "slip": "Some think reading a chapter is just memorizing definitions. In truth, it means knowing how to apply and respect the work.",
+   "key": "Explain, apply, identify, succeed, use tools, and respect all work.",
+   "show": {
+    "k": "flow",
+    "title": "What you will learn to do",
+    "a": [
+     "Explain education",
+     "Apply skills",
+     "Identify fields",
+     "Achieve success",
+     "Identify tools",
+     "Show positive attitude"
+    ],
+    "b": [
+     "Tell what it means",
+     "Use skills in daily life",
+     "Find local job areas",
+     "Succeed through work",
+     "Name instruments used",
+     "Respect all trades"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Technical work happens all around us in our daily lives",
+   "t": "Look at a house being built or a meal being cooked. These jobs use special knowledge to turn materials into useful things. We call this technical work. It keeps our country running smoothly every single day.",
+   "ex": "Notice the electrician fixing a fan or a tailor stitching your school uniform.",
+   "key": "Technical work uses special skills to solve real problems.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of technical work",
+    "a": [
+     "Electrical wiring",
+     "Patient care",
+     "Making clothes",
+     "Computer work",
+     "Building houses",
+     "Preparing food"
+    ],
+    "b": [
+     "Powering lights",
+     "Helping sick people",
+     "Sewing fabrics",
+     "Managing data",
+     "Constructing homes",
+     "Cooking meals"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Technical work involves many different practical tasks",
+   "t": "Look at the world around you to see people working. You might see someone wiring a house or fixing a computer. Others are sewing clothes, building homes, or cooking food for others. These tasks all require special technical skills to complete correctly.",
+   "ex": "In your neighborhood, you might see a tailor sewing a shirt or a cook preparing lunch at a local stall.",
+   "key": "Technical work is the practical application of skills to complete a task.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of technical work",
+    "a": [
+     "Electrical wiring",
+     "Patient care",
+     "Making clothes",
+     "Computer work",
+     "Building houses",
+     "Preparing food"
+    ],
+    "b": [
+     "Powering homes",
+     "Helping the sick",
+     "Creating garments",
+     "Managing data",
+     "Constructing shelters",
+     "Making meals"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Technical work includes many different jobs",
+   "t": "Look at the world around you. People are busy building houses, fixing wires, or cooking food. These tasks help us live better every day. We call this type of work technical work.",
+   "ex": "Your mother cooking rice or your father fixing a broken chair is technical work. Every task that solves a problem is technical.",
+   "key": "Technical work is any task that uses skills to solve problems.",
+   "show": {
+    "k": "parts",
+    "title": "Technical work examples",
+    "a": [
+     "Electrical wiring",
+     "Patient care",
+     "Making clothes",
+     "Computer work",
+     "Building houses",
+     "Preparing food"
+    ],
+    "b": [
+     "Powering homes",
+     "Helping the sick",
+     "Sewing garments",
+     "Processing data",
+     "Constructing homes",
+     "Cooking meals"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Technical education gives hands-on skills for specific jobs",
+   "t": "When you want to learn how things work, simply reading is not enough. You need practical work to gain knowledge and build real skills. This system is known as Technical and Vocational Education and Training, or TVET.",
+   "ex": "Rimi watched an auto mechanic examine vehicle engines in Dhaka and learned that doing requires hands-on practice.",
+   "slip": "Many think technical education is only reading books, but it is actually learning by doing practical work.",
+   "key": "Technical education teaches what to do and how to do it through practice.",
+   "show": {
+    "k": "flow",
+    "title": "Learning technical skills",
+    "a": [
+     "Curiosity",
+     "Practical work",
+     "Real-life experience",
+     "Skilled profession"
+    ],
+    "b": [
+     "Wondering how things are made",
+     "Doing hands-on practice",
+     "Gaining actual skills",
+     "Working as a trained technician"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Technical skills are essential in daily life",
+   "t": "Technical education is not limited to institutions because we use its skills every day at home. You can prepare food with rice cookers, tend gardens, and fix electric bulbs using technical knowledge. When you apply these skills at home, you solve daily problems easily.",
+   "ex": "Mubin's father safely replaced a broken kitchen bulb after switching off the power supply in their Sylhet home.",
+   "slip": "Some believe technical skills are only for big factories, but we use them daily at home.",
+   "key": "Everyday tasks at home rely on basic technical skills.",
+   "show": {
+    "k": "tree",
+    "title": "Technical tasks at home",
+    "a": [
+     "Kitchen",
+     "Garden",
+     "Electrical"
+    ],
+    "b": [
+     "Preparing food",
+     "Tending plants",
+     "Fixing electric bulbs"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Many different professionals use technical skills in Bangladesh",
+   "t": "Walk through a local market and you will see many skilled workers. An electrician fixes wires while an auto mechanic repairs engines. Computer technicians handle software and plumbers fix leaking water pipes. Solar technicians install panels to catch the sun's energy.",
+   "ex": "When your home lights go out, the person who restores power is an electrician.",
+   "key": "Skilled workers keep our modern world functioning.",
+   "show": {
+    "k": "tree",
+    "title": "Skilled workers we see",
+    "a": [
+     "Electrician",
+     "Auto mechanic",
+     "Computer technician",
+     "Solar technician",
+     "Plumber"
+    ],
+    "b": [
+     "Fixes wires",
+     "Repairs engines",
+     "Manages software",
+     "Installs panels",
+     "Fixes pipes"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Many professionals use technical skills in our daily lives",
+   "t": "When something breaks, we call a person with the right training. You might see an electrician fixing lights or a plumber repairing a leaking pipe. Auto mechanics fix engines, while computer technicians solve software problems. Solar technicians also help keep our homes powered using sunlight.",
+   "ex": "If your fan stops spinning, an electrician or a repair person uses their skills to find the fault.",
+   "key": "Professionals use specific technical skills to solve everyday problems.",
+   "show": {
+    "k": "tree",
+    "title": "Technical professionals",
+    "a": [
+     "Electrician",
+     "Auto mechanic",
+     "Computer technician",
+     "Solar technician",
+     "Plumber"
+    ],
+    "b": [
+     "Fixes wires",
+     "Repairs cars",
+     "Fixes computers",
+     "Installs panels",
+     "Fixes pipes"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "You can see technical professionals everywhere in Bangladesh",
+   "t": "Walk through your local market or town. You will see people using special tools to fix things. These workers are experts who learned a specific trade. They keep our community running smoothly.",
+   "ex": "An auto mechanic in Dhaka uses tools to fix a bus engine. A plumber in your village fixes a leaking water pipe.",
+   "slip": "Some think technical work is only for big factories. It is actually done by people in every small shop.",
+   "key": "Professionals use technical skills to fix and maintain our tools.",
+   "show": {
+    "k": "tree",
+    "title": "Professionals in our community",
+    "a": [
+     "Electricians",
+     "Auto mechanics",
+     "Computer technicians",
+     "Solar technicians",
+     "Plumbers"
+    ],
+    "b": [
+     "Fixing lights",
+     "Repairing cars",
+     "Fixing laptops",
+     "Installing panels",
+     "Fixing pipes"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Safety precautions prevent accidents during technical work",
+   "t": "While performing any task, safety must always be kept in mind to avoid injuries. You must never touch electric switches with wet hands. You must always use necessary protective equipment and handle sharp tools carefully so you stay safe.",
+   "ex": "Always keep tools organized on your work table in the school workshop after finishing a repair task.",
+   "slip": "Some think safety rules take too much time, but they protect you from serious injuries.",
+   "key": "Always follow safety rules and keep tools organized.",
+   "show": {
+    "k": "flow",
+    "title": "Safe working rules",
+    "a": [
+     "Before work",
+     "During work",
+     "After work"
+    ],
+    "b": [
+     "Switch off power and check tools",
+     "Wear protective gear and follow instructions",
+     "Keep tools organised"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Bangladesh offers diverse fields of technical education",
+   "t": "There are many opportunities across various fields of technical education in Bangladesh. These fields include construction technology, electrical and electronics, mechanical and automobile, information technology, and agriculture. Each field gives you specific training for national development.",
+   "ex": "Students visited a construction site in Chittagong with Ms. Sharmin to see engineers and masons building structures.",
+   "slip": "People sometimes think education is only general studies, ignoring technical fields.",
+   "key": "Technical fields match the diverse workplace needs of Bangladesh.",
+   "show": {
+    "k": "tree",
+    "title": "Technical fields in Bangladesh",
+    "a": [
+     "Construction",
+     "Electrical",
+     "Information Technology"
+    ],
+    "b": [
+     "Building roads and plumbing",
+     "Wiring and motor repair",
+     "Computer networking and software"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "10Kqe6pmrBUs74rSaZgrkOcoozqfLmM1f/p/1-12-80be7761.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 543,
+    "cap": "Students visiting a construction site"
+   }
+  },
+  {
+   "h": "Technical education covers many important fields in our country",
+   "t": "Our country offers training in many areas to help us build a better future. You can study construction, electronics, or even modern farming and food processing. These fields turn your interests into a real career path.",
+   "ex": "A student interested in computers might choose Information and Communication Technology.",
+   "key": "Choose a field that matches your personal interests.",
+   "show": {
+    "k": "parts",
+    "title": "Technical fields in Bangladesh",
+    "a": [
+     "Construction",
+     "Electrical",
+     "Mechanical",
+     "ICT",
+     "Agriculture",
+     "Healthcare",
+     "Textiles",
+     "Tourism"
+    ],
+    "b": [
+     "Buildings",
+     "Appliances",
+     "Vehicles",
+     "Computers",
+     "Farming",
+     "Labs",
+     "Fashion",
+     "Hospitality"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "A trade provides specialized training for a specific job",
+   "t": "A trade is a specialized education or training field for acquiring necessary knowledge and skills for a specific job or profession. Different fields have specific trades like civil construction, general electrical works, and IT support. When you choose a trade, you focus on mastering one exact career path.",
+   "ex": "A student interested in computers can choose the Information Technology trade in Rajshahi for IT support and IoT basics.",
+   "slip": "Some confuse a broad field with a specific trade; a trade is a specialized branch within a field.",
+   "key": "A trade is specialized training for a specific profession.",
+   "show": {
+    "k": "compare",
+    "title": "Field | Trade",
+    "a": [
+     "Construction",
+     "Electrical",
+     "Agriculture"
+    ],
+    "b": [
+     "Civil construction and plumbing",
+     "General electrical maintenance",
+     "Farm machinery and fish culture"
+    ],
+    "c": [
+     "CAD drafting",
+     "General electronics",
+     "Poultry rearing"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Exploring your interests helps you choose a future trade",
+   "t": "Think about what you enjoy doing when you are at home. Do you like opening broken toys or looking inside an old radio? Exploring these interests early helps you decide which technical field you like best. This makes it easier to pick the right trade for your future career.",
+   "ex": "You might enjoy opening a small fan to see how the motor turns the blades.",
+   "slip": "Some think you must wait until you are an adult to learn skills, but starting early builds confidence.",
+   "key": "Follow your curiosity to find the technical trade that fits you.",
+   "show": {
+    "k": "flow",
+    "title": "From curiosity to a career",
+    "a": [
+     "Curiosity",
+     "Hands-on practice",
+     "Choosing a trade",
+     "Professional training"
+    ],
+    "b": [
+     "You wonder how things work",
+     "You try fixing small items",
+     "You pick a field you like",
+     "You learn at an institute"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Curiosity leads to skill and successful life",
+   "t": "When you explore how broken things are made instead of throwing them away, your curiosity builds your skills. Through continuous practice, you learn how to fix complex machines and devices. This is how Rimon skilled himself in solar power and built a successful life.",
+   "ex": "Rimon opened an old radio in his village to see what was inside before learning technical skills at school.",
+   "slip": "Many throw away broken toys, but exploring them sparks the beginning of technical learning.",
+   "key": "Curiosity and hands-on practice turn interests into successful careers.",
+   "show": {
+    "k": "flow",
+    "title": "From curiosity to success",
+    "a": [
+     "Curiosity",
+     "Exploration",
+     "Practice",
+     "Success"
+    ],
+    "b": [
+     "Wanting to know how toys work",
+     "Opening and examining parts",
+     "Enrolling in technical education",
+     "Working as a solar technologist"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "10Kqe6pmrBUs74rSaZgrkOcoozqfLmM1f/p/1-16-842b10e3.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 402,
+    "cap": "Making a bag on a sewing machine"
+   }
+  },
+  {
+   "h": "Curiosity about how things work leads to great skills",
+   "t": "Rimon loved opening old radios and fixing broken toys to see inside. This curiosity helped him learn how solar panels work at school. By exploring how things function, you build the foundation for your future career.",
+   "ex": "Try to look at the gears inside a broken clock to understand its movement.",
+   "slip": "Some think you must be born smart to do technical work. Actually, you become smart by practicing and being curious.",
+   "key": "Curiosity is the first step to becoming an expert.",
+   "show": {
+    "k": "flow",
+    "title": "From curiosity to career",
+    "a": [
+     "Curiosity",
+     "Exploring",
+     "Learning",
+     "Mastery"
+    ],
+    "b": [
+     "Ask how it works",
+     "Open broken items",
+     "Study at school",
+     "Become a technician"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "10Kqe6pmrBUs74rSaZgrkOcoozqfLmM1f/p/1-17-67353637.jpg",
+    "p": 11,
+    "w": 549,
+    "h": 453,
+    "cap": "Looking inside an old radio"
+   }
+  },
+  {
+   "h": "Learning how things work starts with curiosity",
+   "t": "Have you ever wondered what is inside your broken toy? Taking things apart helps you see how parts fit together. This is the first step to becoming a skilled worker. You learn by doing.",
+   "ex": "Opening an old radio helps you see wires and circuits. Using a sewing machine teaches you how fabric becomes a bag.",
+   "slip": "Some think you only learn in a classroom. You learn best by opening things and trying to fix them.",
+   "key": "Curiosity and practice are the keys to technical skill.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to learn a skill",
+    "a": [
+     "Curiosity",
+     "Observation",
+     "Hands-on practice",
+     "Training"
+    ],
+    "b": [
+     "Asking how it works",
+     "Watching others work",
+     "Opening broken items",
+     "Learning at an institute"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "10Kqe6pmrBUs74rSaZgrkOcoozqfLmM1f/p/1-18-1cecd299.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 377,
+    "cap": "Opening a broken toy"
+   }
+  },
+  {
+   "h": "Technical skills create opportunities and self-confidence",
+   "t": "Acquiring technical skills creates opportunities for creativity and innovation, employment, and self-confidence. The dignity of a profession depends on how honestly and skillfully the work is done. Because no useful work is small, every skilled worker is important for the country.",
+   "ex": "A carpenter taking pride in building a wooden flower stand in Khulna demonstrates the dignity of skilled work.",
+   "slip": "Some judge a job by its title, but true dignity comes from honest and skillful work.",
+   "key": "Technical skills bring self-confidence and national development.",
+   "show": {
+    "k": "tree",
+    "title": "Benefits of technical skills",
+    "a": [
+     "Creativity",
+     "Employment",
+     "Confidence"
+    ],
+    "b": [
+     "Innovation in work",
+     "Jobs in various sectors",
+     "Problem-solving ability"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Selecting the right tools makes work easy and safe",
+   "t": "Selecting the right tools is a vital technical skill for every project. Mahir and Mahiya selected rulers, saws, and screwdrivers to make a wooden stand. When you use the correct tool, it makes your work beautiful, easy, and safe.",
+   "ex": "Using a heavy hammer requires wearing protective gloves and driving nails securely into wood.",
+   "slip": "Using the wrong tool can damage materials and cause injuries.",
+   "key": "The right tool used correctly ensures safe and beautiful work.",
+   "show": {
+    "k": "compare",
+    "title": "Tool | Function",
+    "a": [
+     "Screwdriver",
+     "Pliers",
+     "Hammer"
+    ],
+    "b": [
+     "Loosening and tightening screws",
+     "Holding and cutting wires",
+     "Driving nails"
+    ],
+    "c": [
+     "Use right size",
+     "Keep hands protected",
+     "Use gloves"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Specialized instruments measure and connect accurately",
+   "t": "Advanced technical work requires precise instruments like multimeters, soldering irons, and digital vernier calipers. Each tool has specific safety precautions, such as ensuring correct probe connections or keeping jaws clean. When you follow these steps, you get accurate measurements every time.",
+   "ex": "A technician uses a multimeter in a Dhaka electronics shop to measure electrical voltage before repairing an appliance.",
+   "slip": "Some think precision instruments do not need calibration, but correct settings are essential.",
+   "key": "Precise instruments require careful handling and correct settings.",
+   "show": {
+    "k": "compare",
+    "title": "Instrument | Function",
+    "a": [
+     "Multimeter",
+     "Soldering iron",
+     "Vernier caliper"
+    ],
+    "b": [
+     "Measuring current and voltage",
+     "Melting solder for components",
+     "Measuring outer and inner diameter"
+    ],
+    "c": [
+     "Ensure correct mode",
+     "Be careful of hot parts",
+     "Keep jaw clean"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Every tool has a specific purpose and needs careful handling",
+   "t": "Tools make difficult tasks easy if you use the right one. A multimeter measures electricity, while a soldering iron melts metal to join wires. Always keep sharp edges away from your body to stay safe.",
+   "ex": "Use a digital vernier caliper to measure the exact depth of a small hole.",
+   "slip": "Using a tool for the wrong job can break it or hurt you.",
+   "key": "The right tool, used safely, makes work perfect.",
+   "p": 13
+  },
+  {
+   "h": "Every tool has a specific purpose for technical work",
+   "t": "To do a job well, you must use the right tool for the task. Scissors cut cloth, while a wrench turns nuts and bolts. A utility knife cuts wire, and a multimeter measures electricity. Using the correct tool ensures your work is neat and safe.",
+   "ex": "A cable stripper removes the plastic cover from a wire without cutting the metal inside.",
+   "slip": "Using a knife to turn a screw is dangerous and can damage both the tool and the screw.",
+   "key": "The right tool for the right job makes work easy.",
+   "p": 13
+  },
+  {
+   "h": "Tools are helpers that make specific technical tasks possible",
+   "t": "Look at your hands; they can do much, but some tasks need more. A tool is a device designed to perform a specific action easily. Using the right tool turns a hard job into a simple one.",
+   "ex": "A tailor in Dhaka uses scissors to cut cloth, not a knife, because scissors give a clean edge.",
+   "slip": "Thinking any tool can do any job. Each tool is shaped for one specific action.",
+   "key": "A tool is a helper designed for one specific task.",
+   "show": {
+    "k": "tree",
+    "title": "Common technical tools",
+    "a": [
+     "Cutting tools",
+     "Fastening tools",
+     "Measuring tools",
+     "Joining tools"
+    ],
+    "b": [
+     "Scissors and utility knives",
+     "Wrench",
+     "Multimeter and tape",
+     "Soldering iron and glue gun"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Cutting tools shape and separate materials",
+   "t": "When you need to divide materials, you use a cutting tool. Scissors are perfect for soft items like thread and cloth. A utility knife has a sharp blade for slicing through tough wire or tape.",
+   "ex": "You use a utility knife to strip the plastic cover off an electric wire safely.",
+   "key": "Scissors for soft cloth, utility knives for tough wire.",
+   "p": 13
+  },
+  {
+   "h": "Measuring and connecting tools ensure accuracy and function",
+   "t": "To build something right, you must know the exact size or connection. A measuring tape gives you the length of a board. A multimeter checks the invisible flow of current and voltage in circuits.",
+   "ex": "A mechanic uses a wrench to tighten a loose bolt on a bicycle so it stays safe.",
+   "slip": "Thinking you can guess measurements. Always measure to avoid wasting materials.",
+   "key": "Measure to be accurate, connect to make it work.",
+   "show": {
+    "k": "parts",
+    "title": "Measuring and connecting",
+    "a": [
+     "Measuring tape",
+     "Multimeter",
+     "Wrench",
+     "Stripper",
+     "Soldering iron",
+     "Glue gun"
+    ],
+    "b": [
+     "Finds distance",
+     "Checks electricity",
+     "Tightens nuts",
+     "Prepares wires",
+     "Melts metal",
+     "Joins wood"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Specialized instruments provide accurate measurements",
+   "t": "Some jobs need very precise numbers to work correctly. A digital vernier caliper measures how deep or wide a hole is. A cordless screwdriver helps you tighten screws quickly without using your hands. A digital weight machine tells you exactly how heavy an object is.",
+   "ex": "A shopkeeper uses a digital weight machine to ensure you get the correct amount of rice.",
+   "key": "Precision tools ensure accuracy in technical projects.",
+   "show": {
+    "k": "parts",
+    "title": "Precision instruments",
+    "a": [
+     "Vernier caliper",
+     "Cordless screwdriver",
+     "Digital weight machine"
+    ],
+    "b": [
+     "Measures diameter and depth",
+     "Quickly tightens screws",
+     "Measures object weight"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Testing your knowledge with multiple choice and short answers",
+   "t": "Imagine sitting in your classroom taking a test about your new skills. You pick the right choice among four options for the main goal, answer short questions about national contributions, and solve creative problems. This is how you prove your technical understanding.",
+   "ex": "A test question asks you to explain how Shahin repairs a mobile phone in his shop and contributes to Bangladesh.",
+   "slip": "Some students think exams only test memorized words. Actually, creative questions test how you apply skills to real shops like mobile repair.",
+   "key": "Tests use multiple choice, creative stories, and short answers.",
+   "show": {
+    "k": "parts",
+    "title": "Types of test questions",
+    "a": [
+     "Multiple choice",
+     "Creative questions",
+     "Short-answer questions"
+    ],
+    "b": [
+     "Choose the main objective",
+     "Solve a story about Shahin's studies",
+     "Mention fields and national contributions"
+    ]
+   },
+   "p": 15
+  }
+ ],
+ "words": [
+  {
+   "w": "Technical Education",
+   "m": "Education system through which necessary knowledge and hands-on skills for a specific task are acquired."
+  },
+  {
+   "w": "TVET",
+   "m": "Technical and Vocational Education and Training."
+  },
+  {
+   "w": "Trade",
+   "m": "A specialized education or training field for a specific job or profession."
+  },
+  {
+   "w": "Safety Precaution",
+   "m": "Rules followed to prevent accidents during work."
+  },
+  {
+   "w": "Multimeter",
+   "m": "An instrument for measuring current, voltage, and resistance."
+  },
+  {
+   "w": "Vernier Caliper",
+   "m": "A precision instrument used to measure outer and inner diameters and depth."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is TVET?",
+   "a": "Technical and Vocational Education and Training."
+  },
+  {
+   "q": "What is a trade?",
+   "a": "A specialized training field for acquiring skills for a specific profession."
+  },
+  {
+   "q": "Why is safety important?",
+   "a": "To prevent accidents and injuries while using tools and electricity."
+  },
+  {
+   "q": "What is the function of pliers?",
+   "a": "Holding, bending, and cutting wires and small metal parts."
+  },
+  {
+   "q": "What does a multimeter measure?",
+   "a": "Current, voltage, and resistance."
+  },
+  {
+   "q": "How should you treat a broken toy according to Rimon's story?",
+   "a": "Explore how it was made instead of throwing it away."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the main objective of technical education?",
+   "o": [
+    "Reading books related to technology",
+    "Memorising textbooks",
+    "Learning hands-on skills",
+    "Reading technical books"
+   ],
+   "a": 2,
+   "why": "Technical education focuses primarily on practical, hands-on learning rather than just reading books.",
+   "p": 15,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What is meant by 'hands-on skill' in technical education?",
+   "o": [
+    "Memorising theoretical rules",
+    "Learning how to do a task",
+    "Understanding reasons why tasks are done",
+    "Evaluating overall results"
+   ],
+   "a": 1,
+   "why": "Hands-on skill means actively learning how to perform a task through practice.",
+   "p": 15,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which safety precaution should be taken when using electricity?",
+   "o": [
+    "Touch switches with wet hands",
+    "Never touch electric switches with wet hands",
+    "Work barefoot on wet floors",
+    "Ignore power supply switches"
+   ],
+   "a": 1,
+   "why": "Water conducts electricity, so wet hands can cause severe electric shocks.",
+   "p": 8,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Which tool should be used for driving nails?",
+   "o": [
+    "Pliers",
+    "Screwdriver",
+    "Hammer",
+    "Scissors"
+   ],
+   "a": 2,
+   "why": "A hammer is specifically designed for driving nails into wood or surfaces.",
+   "p": 12,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "What does TVET stand for?",
+   "o": [
+    "Technical and Vocational Education and Training",
+    "Technology and Vocational Electronic Training",
+    "Technical and Vocational Examination Time",
+    "Trade and Vocational Education Technology"
+   ],
+   "a": 0,
+   "why": "TVET is the global term for Technical and Vocational Education and Training.",
+   "p": 7,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Which tool is best suited for measuring electrical voltage?",
+   "o": [
+    "Measuring tape",
+    "Multimeter",
+    "Vernier caliper",
+    "Wrench"
+   ],
+   "a": 1,
+   "why": "A multimeter measures electrical properties like current, voltage, and resistance.",
+   "p": 13,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "What should you do after finishing a task with tools?",
+   "o": [
+    "Leave them on the floor",
+    "Keep tools organised",
+    "Throw them away",
+    "Leave them outside in the rain"
+   ],
+   "a": 1,
+   "why": "Keeping tools organized ensures safety and prevents loss or damage.",
+   "p": 8,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "Which field of technical education includes civil construction and plumbing?",
+   "o": [
+    "Electrical technology",
+    "Construction technology",
+    "Healthcare support",
+    "Agriculture technology"
+   ],
+   "a": 1,
+   "why": "Construction technology deals with buildings, roads, and plumbing fittings.",
+   "p": 9,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "What did Rimon do when a toy broke during his childhood?",
+   "o": [
+    "Threw it away immediately",
+    "Tried to understand how it had been made",
+    "Bought a new one",
+    "Forgot about it"
+   ],
+   "a": 1,
+   "why": "Rimon's curiosity led him to examine how broken toys were made, sparking his interest in technical skills.",
+   "p": 11,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "Which tool is used for cutting thread, paper, and cloth?",
+   "o": [
+    "Scissors",
+    "Hammer",
+    "Wrench",
+    "Crimper"
+   ],
+   "a": 0,
+   "why": "Scissors have sharp edges specifically designed for cutting cloth, paper, and thread.",
+   "p": 13,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "What determines the dignity of a profession?",
+   "o": [
+    "Only the title of the job",
+    "How honestly and skillfully the work is done",
+    "How much money is earned",
+    "Where the office is located"
+   ],
+   "a": 1,
+   "why": "No honest and useful work is small; dignity comes from honesty and skill.",
+   "p": 12,
+   "lv": 2,
+   "s": 19
+  },
+  {
+   "q": "Which trade falls under the Agriculture field?",
+   "o": [
+    "IT support",
+    "Civil construction",
+    "Farm machinery and fish culture",
+    "Garments manufacturing"
+   ],
+   "a": 2,
+   "why": "Farm machinery and fish culture are trades related to agriculture.",
+   "p": 10,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "What safety precaution should be taken with a utility knife?",
+   "o": [
+    "Touch the blade with bare fingers",
+    "Use the sharp blade carefully",
+    "Use it to hammer nails",
+    "Keep it uncleaned"
+   ],
+   "a": 1,
+   "why": "Utility knives have very sharp blades and must be handled with care to avoid cuts.",
+   "p": 13,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Which instrument is used to measure outer and inner diameter accurately?",
+   "o": [
+    "Digital vernier caliper",
+    "Measuring tape",
+    "Glue gun",
+    "Soldering iron"
+   ],
+   "a": 0,
+   "why": "A digital vernier caliper is designed for accurate outer and inner diameter and depth measurements.",
+   "p": 14,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "Why is practical work important in technical education?",
+   "o": [
+    "It replaces all reading",
+    "It helps gain hands-on skills and real-life experience",
+    "It takes less time than studying",
+    "It avoids safety rules"
+   ],
+   "a": 1,
+   "why": "Practical work provides hands-on experience necessary for mastering technical tasks.",
+   "p": 7,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which tool is used for melting solder to create electronic component connections?",
+   "o": [
+    "Soldering iron",
+    "Pliers",
+    "Scissors",
+    "Measuring tape"
+   ],
+   "a": 0,
+   "why": "A soldering iron melts solder to connect electrical and electronic components securely.",
+   "p": 13,
+   "lv": 1,
+   "s": 21
+  }
+ ],
+ "fill": [
+  {
+   "t": "Technical education is also known as ___.",
+   "o": [
+    "TVET",
+    "IT",
+    "CAD"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Mubin's father replaced a broken kitchen bulb after switching off the ___ supply.",
+   "o": [
+    "power",
+    "water",
+    "gas"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Never touch an electric switch or plug with ___ hands.",
+   "o": [
+    "wet",
+    "clean",
+    "dry"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "The study tour included a visit to a ___, factory, and agricultural farm.",
+   "o": [
+    "construction site",
+    "playground",
+    "park"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "A trade is a ___ education field for acquiring job skills.",
+   "o": [
+    "specialized",
+    "general",
+    "random"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "Rimon used acquired skills to work with ___ panels.",
+   "o": [
+    "solar",
+    "wooden",
+    "plastic"
+   ],
+   "a": 0,
+   "s": 16
+  },
+  {
+   "t": "The dignity of a profession depends on how honestly and ___ the work is done.",
+   "o": [
+    "skillfully",
+    "quickly",
+    "loudly"
+   ],
+   "a": 0,
+   "s": 19
+  },
+  {
+   "t": "A screwdriver is used for loosening and tightening ___.",
+   "o": [
+    "screws",
+    "nails",
+    "wires"
+   ],
+   "a": 0,
+   "s": 20
+  },
+  {
+   "t": "A digital vernier caliper measures outer and inner diameter and ___.",
+   "o": [
+    "depth",
+    "weight",
+    "voltage"
+   ],
+   "a": 0,
+   "s": 21
+  }
+ ],
+ "match": [
+  [
+   "Screwdriver",
+   "Loosening and tightening screws"
+  ],
+  [
+   "Pliers",
+   "Holding, bending, and cutting wires"
+  ],
+  [
+   "Hammer",
+   "Driving nails"
+  ],
+  [
+   "Multimeter",
+   "Measuring current and voltage"
+  ],
+  [
+   "Measuring tape",
+   "Measuring length and distance"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Construction Field",
+   "Electrical Field"
+  ],
+  "items": [
+   [
+    "Civil construction and safety",
+    0
+   ],
+   [
+    "Woodworking",
+    0
+   ],
+   [
+    "Plumbing and pipefitting",
+    0
+   ],
+   [
+    "General electrical works",
+    1
+   ],
+   [
+    "Electrical maintenance works",
+    1
+   ],
+   [
+    "General electronics",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps from Curiosity to Successful Technical Career",
+  "items": [
+   "Wondering how toys and objects are made",
+   "Examining parts of old radios or fans",
+   "Enrolling in technical education at school",
+   "Gaining hands-on practice and skills",
+   "Working successfully as a technologist"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Ruman wants to repair a broken electric table fan at home. He collects tools and prepares to work.",
+   "parts": [
+    {
+     "q": "What should Ruman check before touching electrical components?",
+     "m": 1,
+     "a": "He should switch off the power supply."
+    },
+    {
+     "q": "Mention two safety precautions for electrical work.",
+     "m": 2,
+     "a": "Do not touch electric switches with wet hands, and use necessary protective equipment."
+    },
+    {
+     "q": "Why is practical knowledge important for Ruman in this task?",
+     "m": 3,
+     "a": "Practical knowledge and hands-on practice help acquire specific skills needed to perform tasks correctly and safely."
+    },
+    {
+     "q": "Explain how technical education contributes to self-confidence and career success.",
+     "m": 4,
+     "a": "Technical education teaches what to do and how to do it through hands-on practice, creating employment opportunities, increasing problem-solving skills, and helping individuals become self-confident and successful."
+    }
+   ]
+  },
+  {
+   "stem": "Mahiya and Mahir want to make a wooden flower stand using proper tools.",
+   "parts": [
+    {
+     "q": "Name one tool needed for driving nails into wood.",
+     "m": 1,
+     "a": "Hammer."
+    },
+    {
+     "q": "State two safety precautions when using a hammer or saw.",
+     "m": 2,
+     "a": "Use gloves and use sharp tools carefully."
+    },
+    {
+     "q": "Why is selecting the right tool considered a skill?",
+     "m": 3,
+     "a": "Selecting the right tool according to needs makes work easy, beautiful, and safe."
+    },
+    {
+     "q": "Discuss the importance of technical skills in daily life and national development.",
+     "m": 4,
+     "a": "Technical skills are essential for everyday tasks like repairing appliances and gardening. They create employment opportunities, foster creativity, and contribute significantly to the development of the country."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What technical work do you see members of your family doing at home?",
+  "Which technical trade interests you the most for your future career in Bangladesh?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 7,
+   "say": "Look at the village home where daily technical tasks are performed."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 6,
+   "title": "What do you do?",
+   "text": "You want to learn how to repair a broken bicycle chain by yourself instead of just reading about it in a textbook.",
+   "options": [
+    {
+     "t": "Ask an expert mechanic for hands-on guidance and practice",
+     "ok": true,
+     "say": "You learn the practical skills correctly through guided practice."
+    },
+    {
+     "t": "Just read the book chapter again without touching the bicycle",
+     "ok": false,
+     "say": "Reading alone does not give you the practical skill to fix the chain."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 7,
+   "title": "tap everything that uses basic technical skills at home",
+   "text": "Select all the daily home activities that involve technical knowledge.",
+   "options": [
+    {
+     "t": "Preparing food with a rice cooker",
+     "ok": true,
+     "say": "Using electrical kitchen appliances requires technical skills."
+    },
+    {
+     "t": "Fixing a broken electric bulb",
+     "ok": true,
+     "say": "Replacing and wiring bulbs connects to technical knowledge."
+    },
+    {
+     "t": "Sleeping in a quiet room",
+     "ok": false,
+     "say": "Sleeping is resting, not a technical task."
+    },
+    {
+     "t": "Tending plants in the garden",
+     "ok": true,
+     "say": "Gardening uses basic technical tools and methods."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 11,
+   "title": "What do you do?",
+   "text": "You need to fix a desk lamp, but your hands are wet from washing up.",
+   "options": [
+    {
+     "t": "Dry your hands completely before touching the switch",
+     "ok": true,
+     "say": "You prevent electric shock by following safety rules."
+    },
+    {
+     "t": "Touch the switch immediately with wet hands",
+     "ok": false,
+     "say": "Touching switches with wet hands is dangerous and causes electric shocks."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 20,
+   "title": "What do you do?",
+   "text": "You need to tighten a loose screw on your wooden study table.",
+   "options": [
+    {
+     "t": "Select the correct screwdriver and turn it gently",
+     "ok": true,
+     "say": "The right tool makes the work safe and successful."
+    },
+    {
+     "t": "Use a heavy hammer to pound the screw in",
+     "ok": false,
+     "say": "Using the wrong tool damages the furniture and the screw."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 9,
+   "x": 0.295,
+   "y": 0.21,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 11,
+   "x": 0.295,
+   "y": 0.42,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 12,
+   "x": 0.376,
+   "y": 0.637,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 12,
+   "x": 0.376,
+   "y": 0.737,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 13,
+   "x": 0.387,
+   "y": 0.159,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.387,
+   "y": 0.26,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 14,
+   "x": 0.387,
+   "y": 0.159,
+   "k": "q",
+   "i": 13
+  }
+ ]
+}

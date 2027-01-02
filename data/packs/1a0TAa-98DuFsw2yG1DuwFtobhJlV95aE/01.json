@@ -1,0 +1,966 @@
+{
+ "book": "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE",
+ "no": 1,
+ "title": "Attention, Please",
+ "lang": "en",
+ "from": 6,
+ "to": 14,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:35:12.270Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "When a stranger asks you the way on a noisy street, how do you politely catch their attention first?",
+ "goal": "You can make polite requests, give and follow street directions, and understand classroom or public announcements in English.",
+ "summary": [
+  {
+   "h": "You follow what someone tells you to do",
+   "t": "Listen when your teacher tells you to open your English book. You do this because you hear words that tell you to act. When people speak to you like this, they give instructions.",
+   "ex": "Your mother says wash your hands before eating, and you walk to the tub.",
+   "slip": "Some think an instruction is just a story to listen to. It is actually a task you must do right away.",
+   "key": "An instruction tells you what action to take right now.",
+   "show": {
+    "k": "flow",
+    "title": "How you follow an instruction",
+    "a": [
+     "Teacher speaks",
+     "You hear words",
+     "You understand",
+     "You do the action"
+    ],
+    "b": [
+     "Gives a command",
+     "Sound reaches you",
+     "Meaning becomes clear",
+     "Open your book"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "A request is a polite way to ask for help",
+   "t": "Say please when you want your friend to lend a pencil. Your voice sounds soft and kind so they feel happy to help. Asking someone nicely like this is called a request.",
+   "ex": "You say, please lend me your Bangla notebook, Rina.",
+   "slip": "Some think a request is an order. A request is gentle and you can say no.",
+   "key": "Use please to turn an order into a polite request.",
+   "show": {
+    "k": "compare",
+    "title": "Direct order | Polite request",
+    "a": [
+     "Tone of voice",
+     "Words used",
+     "How it feels"
+    ],
+    "b": [
+     "Loud and firm",
+     "Bring me that pen",
+     "Like a boss"
+    ],
+    "c": [
+     "Soft and kind",
+     "Please bring me that pen",
+     "Like a friend pues"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "An announcement tells many people important news",
+   "t": "Stand in the school yard when the headmaster speaks into the loud speaker. Everyone stops playing because they need to hear the news. When someone shares important facts for all to hear, it is an announcement.",
+   "ex": "The station master tells all passengers the Dhaka mail train is ready on line two.",
+   "slip": "Some think an announcement is a private chat. It is a public message for everyone.",
+   "key": "An announcement gives loud news for a whole group.",
+   "show": {
+    "k": "flow",
+    "title": "How an announcement works",
+    "a": [
+     "Loud speaker sounds",
+     "Everyone stops",
+     "Message is spoken",
+     "Students obey"
+    ],
+    "b": [
+     "Calls for attention",
+     "Faces turn to speaker",
+     "Important news told",
+     "Assembly begins"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Your voice goes up and down to show feelings",
+   "t": "Say the word stop in a loud and angry way. Then say stop as a soft question. The music of your speech changes its meaning completely. This rise and fall of sound in speaking is intonation.",
+   "ex": "You say really with a high voice when you hear surprising news.",
+   "slip": "Some think speaking is flat like a machine. Your voice always moves up and down.",
+   "key": "Intonation is the rising and falling tune of your spoken voice.",
+   "show": {
+    "k": "parts",
+    "title": "Ways your voice speaks",
+    "a": [
+     "Loud voice",
+     "Soft voice",
+     "Rising voice",
+     "Falling voice"
+    ],
+    "b": [
+     "Shows strong anger",
+     "Shows quiet talk",
+     "Shows a quick question",
+     "Shows a final answer"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "You put more force on one part of a word",
+   "t": "Say the word beautiful and listen to where your mouth pushes harder. You say beau with more power than tiful. Pushing harder on one sound part of a word is called word stress.",
+   "ex": "You say BANgladesh with the biggest push on the first sound.",
+   "slip": "Some think every syllable has the exact same loudness. One part is always louder.",
+   "key": "Word stress means pushing harder on one part of a word.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of the word important",
+    "a": [
+     "im",
+     "por",
+     "tant"
+    ],
+    "b": [
+     "First weak part",
+     "Strong middle part",
+     "Last weak part"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "You ask a question to find out what you do not know",
+   "t": "Look at a closed box and wonder what is inside. You turn to your friend and ask what is in there. Seeking answers with your words like this is how you ask questions.",
+   "ex": "You ask your mother when dinner will be ready tonight.",
+   "slip": "Some think questions are just statements. A question waits for an answer.",
+   "key": "Ask a question when you want to learn a new fact.",
+   "show": {
+    "k": "flow",
+    "title": "Finding what you need to know",
+    "a": [
+     "You do not know",
+     "You form a thought",
+     "You speak words",
+     "You get the fact"
+    ],
+    "b": [
+     "Darkness in mind",
+     "Question starts",
+     "Why is the sky blue",
+     "Teacher tells you"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Understand the goals of our lessons",
+   "t": "We learn to listen well and follow what others say to us. We will practice asking questions and giving clear answers to people. This helps us communicate clearly at school, at home, and in public.",
+   "ex": "Think of a time your teacher told you to open your book. You followed that instruction immediately.",
+   "key": "Learning to listen and speak helps us understand the world.",
+   "show": {
+    "k": "tree",
+    "title": "What we will learn to do",
+    "a": [
+     "Follow instructions",
+     "Use voice sounds",
+     "Ask and answer",
+     "Give directions"
+    ],
+    "b": [
+     "Obey commands and requests",
+     "Use stress and intonation",
+     "Find out information",
+     "Help people find places"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Greet people politely and respond to classroom instructions",
+   "t": "When you enter a room or start a class, say Assalamu alaikum to greet everyone. The teacher will ask if you are ready with your books. Always bring your English book every day and speak English with teachers and classmates.",
+   "ex": "When the teacher says welcome, reply with Walaikum assalam, sir.",
+   "slip": "Many think speaking English is only for tests, but daily practice builds fluency.",
+   "key": "Greet with peace and bring your English book every day.",
+   "show": {
+    "k": "flow",
+    "title": "Starting the English Class",
+    "a": [
+     "Greeting",
+     "Book check",
+     "Practice"
+    ],
+    "b": [
+     "Say Assalamu alaikum to the teacher",
+     "Keep your English book ready on the desk",
+     "Speak English with friends and teachers"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE/p/1-7-b3bb18ff.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 401,
+    "cap": "Teacher and students in a classroom"
+   }
+  },
+  {
+   "h": "Make polite requests using can, could, and would",
+   "t": "When you need a pen, help with maths, or wish to borrow a book, you use polite modal verbs. Start by saying Can I borrow your pen, please? or Could you please help me? This shows good manners and respect.",
+   "ex": "Say Could you give me 50 taka? when asking a relative politely for money.",
+   "slip": "Using direct commands sounds rude in English; always use please and could.",
+   "key": "Use could and please to turn a demand into a polite request.",
+   "show": {
+    "k": "compare",
+    "title": "Direct command | Polite request",
+    "a": [
+     "Asking for a pen",
+     "Asking for help"
+    ],
+    "b": [
+     "Give me your pen.",
+     "Help me with maths."
+    ],
+    "c": [
+     "Can I borrow your pen, please?",
+     "Could you please help me with my maths?"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Make polite requests for daily tasks",
+   "t": "When you need help with a chore, use polite words to ask. Start with can, could, or would to show you are being kind. This makes people happy to help you with your work.",
+   "ex": "You can say, Could you call a rickshaw for me, please? Use this when you are in a hurry to get to school.",
+   "slip": "Some think saying 'Do this' is enough, but it sounds like a rude command.",
+   "key": "Use polite words like could and please to ask for help.",
+   "show": {
+    "k": "parts",
+    "title": "Building a polite request",
+    "a": [
+     "Could",
+     "you",
+     "wash",
+     "the plates",
+     "please?"
+    ],
+    "b": [
+     "Polite starter",
+     "The person",
+     "The action",
+     "The object",
+     "Polite ending"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Household chores vocabulary and dialogues",
+   "t": "When your mother asks for help in the kitchen, she uses action words like mop and sweep. A mop is a tool with a sponge or strings for cleaning floors, and detergent is soapy liquid used for washing dirt away. You respond with Sure or No problem.",
+   "ex": "Reza helps his mother tidy the kitchen and sweep the floor.",
+   "slip": "Some confuse sweeping with a broom and mopping with a wet cloth and bucket.",
+   "key": "Sweep with a broom, mop with detergent and water.",
+   "show": {
+    "k": "parts",
+    "title": "Cleaning the Kitchen",
+    "a": [
+     "Sweep the floor",
+     "Mop the floor",
+     "Put pots away"
+    ],
+    "b": [
+     "Use a broom to clean dust",
+     "Use a mop, bucket and detergent",
+     "Place plates and pots in the cupboard"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE/p/1-10-13ac1a7b.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 534,
+    "cap": "Mother and son in the kitchen"
+   }
+  },
+  {
+   "h": "Ask for and follow directions on the street",
+   "t": "When you are lost near a railway station or unfamiliar road, say Excuse me to draw attention. The passer-by will tell you to go along the street, turn left at the big crossroads, go past a tall building, and find your destination on the right.",
+   "ex": "Asif asks a passer-by for the way to the railway station using Excuse me.",
+   "slip": "Many forget to say Excuse me before asking a stranger for directions.",
+   "key": "Say excuse me first, then follow the crossroads and turns.",
+   "show": {
+    "k": "flow",
+    "title": "Giving Street Directions",
+    "a": [
+     "Go along",
+     "Crossroads",
+     "Turn left",
+     "Destination"
+    ],
+    "b": [
+     "Walk straight down the street",
+     "Reach the large intersection",
+     "Take a left turn",
+     "Find the building on your right"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE/p/1-11-2c4ad243.jpg",
+    "p": 10,
+    "w": 657,
+    "h": 567,
+    "cap": "A woman asking for directions"
+   }
+  },
+  {
+   "h": "Give directions to find a specific place",
+   "t": "Look at a map to see where roads meet and where buildings stand. Use words like turn left, go straight, or it is on your right. This helps a stranger find the Zila School or the local mosque.",
+   "ex": "If someone asks for the way to Mosque Road, tell them to go straight past the park.",
+   "slip": "People often point with a finger instead of using clear words like left or right.",
+   "key": "Clear words help people find their way without getting lost.",
+   "show": {
+    "k": "flow",
+    "title": "How to guide someone",
+    "a": [
+     "Listen",
+     "Check map",
+     "Give path",
+     "Confirm"
+    ],
+    "b": [
+     "Hear the destination",
+     "Find your current spot",
+     "Tell them the turns",
+     "Make sure they know"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE/p/1-12-0bcf794f.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 606,
+    "cap": "A map showing roads and locations"
+   }
+  },
+  {
+   "h": "Shop dialogues for books and items",
+   "t": "When you go to a bookshop, books are either in stock or out of stock depending on whether the shop has them available. A customer asks for a pencil or eraser, states the quantity, and pays fifteen taka to the shop assistant.",
+   "ex": "A student asks a shop assistant for an eraser for fifteen taka.",
+   "slip": "Thinking out of stock means the shop is closed, when it only means a specific item is missing.",
+   "key": "In stock means available to buy right now.",
+   "show": {
+    "k": "compare",
+    "title": "In Stock | Out of Stock",
+    "a": [
+     "Meaning",
+     "Customer action"
+    ],
+    "b": [
+     "The item is available in the shop to buy.",
+     "Buy the required books or pencils."
+    ],
+    "c": [
+     "The item has sold out and is not available.",
+     "Look for it in another shop."
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE/p/1-13-65894b41.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 515,
+    "cap": "A customer and assistant in a bookshop"
+   }
+  },
+  {
+   "h": "Restaurant orders and announcements",
+   "t": "In a restaurant, you look at a menu to order food items like rice, fish curry, dal, vegetables, fresh juice, and mineral water. At a station or bus stop, listen carefully to public announcements about train platforms, departure times, and ticket rules.",
+   "ex": "Mr Khan orders mineral water instead of soft drinks at the restaurant.",
+   "slip": "Travelling without a ticket on a train or bus is against rules and announcements.",
+   "key": "Order food from a menu and listen for announcements.",
+   "show": {
+    "k": "parts",
+    "title": "Restaurant Menu Items",
+    "a": [
+     "Main dishes",
+     "Side items",
+     "Drinks"
+    ],
+    "b": [
+     "Rice and fish curry",
+     "Dal and vegetables",
+     "Fresh juice and mineral water"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Speak clearly as a customer and shop assistant",
+   "t": "When buying items, the customer asks for what they need politely. The shop assistant listens and tells the price or if it is available. Always say thank you after the exchange is finished.",
+   "ex": "Practice asking, Do you have a pencil? at your local stationery shop.",
+   "key": "Polite shopping makes everyone feel respected.",
+   "p": 13
+  },
+  {
+   "h": "Write a clear announcement for travelers",
+   "t": "An announcement gives important news to many people at once. It must state the time, the destination, and any special instructions clearly. Use a loud and steady voice so everyone can hear the message.",
+   "ex": "Attention passengers, the luxury bus to Dhaka leaves at 9 AM and stops for lunch at 1 PM.",
+   "slip": "Some people mumble announcements, which makes the information impossible to understand.",
+   "key": "An announcement must be loud, clear, and full of facts.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of an announcement",
+    "a": [
+     "Attention",
+     "Departure time",
+     "Arrival time",
+     "Lunch break",
+     "Instruction"
+    ],
+    "b": [
+     "Get their focus",
+     "When the bus leaves",
+     "When it reaches",
+     "Where we will stop",
+     "What to do next"
+    ]
+   },
+   "p": 14
+  }
+ ],
+ "words": [
+  {
+   "w": "excuse me",
+   "m": "a polite way of drawing somebody's attention"
+  },
+  {
+   "w": "crossroads",
+   "m": "a place where two or more roads cross each other"
+  },
+  {
+   "w": "mop",
+   "m": "a tool for washing floors or cleaning up liquid"
+  },
+  {
+   "w": "detergent",
+   "m": "soapy liquid used for washing and cleaning"
+  },
+  {
+   "w": "in stock",
+   "m": "available in a shop to be bought"
+  },
+  {
+   "w": "menu",
+   "m": "a list of food items available in a restaurant"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What should you say first when asking a stranger for directions?",
+   "a": "Excuse me"
+  },
+  {
+   "q": "What does in stock mean in a bookshop?",
+   "a": "Available to buy"
+  },
+  {
+   "q": "What tool does mother use with a bucket to clean the floor?",
+   "a": "A mop"
+  },
+  {
+   "q": "What modal verb do we use for polite requests?",
+   "a": "Could or Can"
+  },
+  {
+   "q": "Where do passengers check train platform numbers?",
+   "a": "Station announcements"
+  },
+  {
+   "q": "What soap liquid is used with water to clean kitchen floors?",
+   "a": "Detergent"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the polite greeting teachers and students exchange in Lesson 1?",
+   "o": [
+    "Good morning",
+    "Assalamu alaikum and Walaikum assalam",
+    "Hello friend",
+    "Hi teacher"
+   ],
+   "a": 1,
+   "why": "The text explicitly shows the teacher saying Assalamu alaikum and students replying Walaikum assalam, sir.",
+   "p": 7,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Which phrase is best when asking a classmate to borrow a pen politely?",
+   "o": [
+    "Give me your pen now.",
+    "Can I borrow your pen, please?",
+    "Bring me a pen.",
+    "I want your pen."
+   ],
+   "a": 1,
+   "why": "Polite requests use modal verbs like can or could and include please.",
+   "p": 8,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "What does Reza use along with a mop and bucket to clean the kitchen floor?",
+   "o": [
+    "Detergent",
+    "Sand",
+    "Oil",
+    "Chalk"
+   ],
+   "a": 0,
+   "why": "The keyword and dialogue mention using a mop and bucket with detergent.",
+   "p": 9,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "What does a passer-by tell Asif to do when he reaches the big intersection?",
+   "o": [
+    "Turn right",
+    "Turn left",
+    "Stop walking",
+    "Go back home"
+   ],
+   "a": 1,
+   "why": "The text states to go to the big crossroads and turn left.",
+   "p": 10,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "What does the note on page 6 say 'Excuse me' is used for?",
+   "o": [
+    "Saying sorry for breaking something",
+    "A polite way of drawing somebody's attention",
+    "Asking the price of a book",
+    "Greeting in the morning"
+   ],
+   "a": 1,
+   "why": "The note explicitly defines excuse me as a polite way of drawing somebody's attention.",
+   "p": 11,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "What does 'in stock' mean at a bookshop?",
+   "o": [
+    "The shop is closed",
+    "The book is available to buy",
+    "The book is lost",
+    "The book is very expensive"
+   ],
+   "a": 1,
+   "why": "In stock means the items are currently in the store and ready for purchase.",
+   "p": 12,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "Why does Tuhin ask for a menu in the restaurant?",
+   "o": [
+    "To look at pictures of cars",
+    "To choose what food items to order",
+    "To pay the bill",
+    "To ask for directions"
+   ],
+   "a": 1,
+   "why": "A menu contains the list of food and drinks available to order.",
+   "p": 13,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "What drink does Mr Khan prefer instead of soft drinks?",
+   "o": [
+    "Mineral water",
+    "Milk",
+    "Tea",
+    "Coffee"
+   ],
+   "a": 0,
+   "why": "The text states Mr Khan likes mineral water, not any soft drinks.",
+   "p": 13,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "What should you say when someone thanks you after you say 'It's ok'?",
+   "o": [
+    "Goodbye",
+    "You're welcome",
+    "Nothing",
+    "Stop"
+   ],
+   "a": 1,
+   "why": "The note on page 6 states you can also say You're welcome.",
+   "p": 11,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "In Lesson 3, what does mother ask Reza to put in the cupboard?",
+   "o": [
+    "Shoes and clothes",
+    "Pots and plates from the table",
+    "Books and pens",
+    "Bags and bottles"
+   ],
+   "a": 1,
+   "why": "Mother asks Reza to take pots and plates from the table and put them in the cupboard.",
+   "p": 9,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "What vehicle announcement is practiced in Lesson 7 as similar to a train station?",
+   "o": [
+    "Luxury bus at a bus station",
+    "A boat on the river",
+    "An aeroplane at an airport",
+    "A bicycle race"
+   ],
+   "a": 0,
+   "why": "Exercise B on page 9 asks for a similar announcement for passengers of a luxury bus at a bus station.",
+   "p": 14,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "If a book is 'out of stock', what action should the customer take?",
+   "o": [
+    "Read it inside the closed shop",
+    "Find it elsewhere or wait until it is available",
+    "Tear the shop shelf",
+    "Pay double price"
+   ],
+   "a": 1,
+   "why": "Out of stock means it is not currently available in that shop.",
+   "p": 12,
+   "lv": 3,
+   "s": 13
+  },
+  {
+   "q": "Which of these items is typically found on a restaurant menu from our lesson?",
+   "o": [
+    "Fish curry and rice",
+    "Exercise books",
+    "Railway tickets",
+    "Brooms and detergent"
+   ],
+   "a": 0,
+   "why": "Rice, fish curry, dal, and vegetables are food items from the restaurant lesson.",
+   "p": 14,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Why is it important to bring your English book to class every day?",
+   "o": [
+    "Because the teacher reminds you to do so",
+    "To use it as a pillow",
+    "To sell it at the crossroads",
+    "To clean the floor"
+   ],
+   "a": 0,
+   "why": "The teacher in Lesson 1 specifically tells students to bring their English book every day.",
+   "p": 7,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "What tool does mother use first before mopping the kitchen floor?",
+   "o": [
+    "A broom to sweep",
+    "A television",
+    "A railway sign",
+    "A shopping list"
+   ],
+   "a": 0,
+   "why": "Mother says 'First I'll sweep the floor. Will you bring me a broom, please?'",
+   "p": 9,
+   "lv": 1,
+   "s": 10
+  }
+ ],
+ "fill": [
+  {
+   "t": "Could you please help me with my ___?",
+   "o": [
+    "maths",
+    "game",
+    "sleep"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Would you get me a broom and some ___?",
+   "o": [
+    "detergent",
+    "sugar",
+    "paper"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "Go along this street and you'll come to a big ___.",
+   "o": [
+    "crossroads",
+    "river",
+    "mountain"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "The books we wanted were out of ___ in the shop.",
+   "o": [
+    "stock",
+    "paper",
+    "order"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Tuhin asks the waiter for a ___ to choose food.",
+   "o": [
+    "menu",
+    "book",
+    "map"
+   ],
+   "a": 0,
+   "s": 14
+  }
+ ],
+ "match": [
+  [
+   "Excuse me",
+   "A polite way to draw attention"
+  ],
+  [
+   "Mop",
+   "Tool for cleaning floors with water"
+  ],
+  [
+   "Crossroads",
+   "Where two or more roads cross"
+  ],
+  [
+   "In stock",
+   "Available to buy in a shop"
+  ],
+  [
+   "Menu",
+   "List of food items in a restaurant"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Polite Expressions",
+   "House & Street Items"
+  ],
+  "items": [
+   [
+    "Excuse me",
+    0
+   ],
+   [
+    "Please",
+    0
+   ],
+   [
+    "Could you help",
+    0
+   ],
+   [
+    "Mop",
+    1
+   ],
+   [
+    "Detergent",
+    1
+   ],
+   [
+    "Crossroads",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to Ask for Directions on the Street",
+  "items": [
+   "Say Excuse me to draw attention",
+   "Ask for the way to your destination",
+   "Go along the street",
+   "Turn left at the big crossroads",
+   "Find the station on the right"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Imagine you are at a bookshop in Dhaka and want to buy an English grammar book and a pen.",
+   "parts": [
+    {
+     "q": "What polite greeting or phrase should you use to start talking to the shop assistant?",
+     "m": 1,
+     "a": "Excuse me."
+    },
+    {
+     "q": "How would you ask if the English grammar book is available in the shop?",
+     "m": 2,
+     "a": "Could you please tell me if the English grammar book is in stock?"
+    },
+    {
+     "q": "How would you ask to buy a blue pen politely?",
+     "m": 3,
+     "a": "Can I have one blue pen, please? How much does it cost?"
+    },
+    {
+     "q": "Write a complete two-line dialogue between you and the shop assistant when paying fifteen taka for the pen.",
+     "m": 4,
+     "a": "Customer: Here is the money, fifteen taka. Shop assistant: Thank you. Here is your pen."
+    }
+   ]
+  },
+  {
+   "stem": "You and your younger brother are cleaning your study room at home before guests arrive.",
+   "parts": [
+    {
+     "q": "What polite request do you make to your brother about turning off the television?",
+     "m": 1,
+     "a": "Would you turn the television off, please?"
+    },
+    {
+     "q": "How does your brother respond politely?",
+     "m": 2,
+     "a": "Sorry, I didn't notice that. Let me help you."
+    },
+    {
+     "q": "Write a request asking your brother to sweep the floor with a broom.",
+     "m": 3,
+     "a": "Would you bring me a broom and sweep the floor, please?"
+    },
+    {
+     "q": "Write a final exchange where your brother accepts the task and you thank him.",
+     "m": 4,
+     "a": "Brother: Sure, I will sweep it now. You: Thank you so much, dear."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you ask your friend politely to share their colour pencil in class?",
+  "If someone asks you the way to your school from the nearest main road, how would you direct them?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 8,
+   "title": "What do you do?",
+   "text": "Your friend has a nice pen and you want to use it to write your notes. What should you say?",
+   "options": [
+    {
+     "t": "Give me your pen.",
+     "ok": false,
+     "say": "This sounds too rude and direct."
+    },
+    {
+     "t": "Could you please lend me your pen?",
+     "ok": true,
+     "say": "Correct! This is a polite request."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 10,
+   "title": "tap everything that helps clean the house",
+   "text": "Choose the items used for cleaning floors and surfaces.",
+   "options": [
+    {
+     "t": "Broom",
+     "ok": true,
+     "say": "A broom is used to sweep dust off the floor."
+    },
+    {
+     "t": "Mop",
+     "ok": true,
+     "say": "A mop cleans wet floors with water."
+    },
+    {
+     "t": "Detergent",
+     "ok": true,
+     "say": "Detergent removes dirt and grease."
+    },
+    {
+     "t": "Book",
+     "ok": false,
+     "say": "Books are for reading, not cleaning."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.35,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.69,
+   "y": 0.27,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 10,
+   "x": 0.75,
+   "y": 0.79,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 12,
+   "x": 0.52,
+   "y": 0.49,
+   "k": "q",
+   "i": 5
+  }
+ ]
+}

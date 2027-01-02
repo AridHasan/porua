@@ -1,0 +1,128 @@
+{
+ "1": {
+  "at": "2027-01-02T00:27:26.556Z",
+  "title": "An Introduction to Technical Education",
+  "from": 6,
+  "to": 15,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 15,
+    "steps": 29,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 29,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [
+   6,
+   15
+  ],
+  "facts": 22,
+  "added": 11,
+  "found": [
+   {
+    "p": 6,
+    "t": "Chapter One is An Introduction to Technical Education."
+   },
+   {
+    "p": 6,
+    "t": "Pictures show electrical wiring, providing care to patients, making clothes, working on computers, building houses, and preparing food."
+   },
+   {
+    "p": 7,
+    "t": "Rimi sees electricians, auto mechanics, computer technicians, solar technicians, and plumbers working."
+   },
+   {
+    "p": 9,
+    "t": "Fields of technical education and training in Bangladesh include construction technology for buildings and roads; electrical and electronics technology for wiring and appliances; mechanical and automo"
+   },
+   {
+    "p": 10,
+    "t": "Existing technical fields and respective trades in Bangladesh include Construction, Electrical, Mechanics and Automobile, Agriculture, Garments, Information Technology, Food, and Health Care."
+   },
+   {
+    "p": 10,
+    "t": "Thinking about interests and skills early helps choose the preferred technical field and trade."
+   },
+   {
+    "p": 11,
+    "t": "Rimon loved learning new things, repairing toys, and examining old radios and fans, which led him to enroll in technical education at school and master solar power."
+   },
+   {
+    "p": 11,
+    "t": "Pictures show opening a broken toy, making a bag on an electric sewing machine, looking inside an old radio, opening a small fan, working on a computer, hands-on training at an institute, and working "
+   },
+   {
+    "p": 13,
+    "t": "Tools used in technical education include scissors for cutting thread and cloth, wrench for nuts and bolts, utility knife for cutting wire and tape, multimeter for measuring current and voltage, measu"
+   },
+   {
+    "p": 13,
+    "t": "Each tool requires specific safety precautions such as keeping sharp edges away from the body and adjusting jaws correctly."
+   },
+   {
+    "p": 14,
+    "t": "Additional tools include digital vernier caliper for accurately measuring diameter and depth with a clean jaw, cordless electric screwdriver for quickly loosening and tightening screws with a suitable"
+   }
+  ],
+  "left": [
+   {
+    "p": 6,
+    "t": "Chapter One is An Introduction to Technical Education."
+   },
+   {
+    "p": 6,
+    "t": "Pictures show electrical wiring, providing care to patients, making clothes, working on computers, building houses, and preparing food."
+   },
+   {
+    "p": 7,
+    "t": "Rimi sees electricians, auto mechanics, computer technicians, solar technicians, and plumbers working."
+   },
+   {
+    "p": 11,
+    "t": "Pictures show opening a broken toy, making a bag on an electric sewing machine, looking inside an old radio, opening a small fan, working on a computer, hands-on training at an institute, and working "
+   }
+  ],
+  "readIn": 17,
+  "writtenIn": 97,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    17,
+    0
+   ],
+   "3d": [
+    1,
+    7,
+    0
+   ],
+   "add": [
+    5,
+    16,
+    24
+   ],
+   "check": [
+    5,
+    1,
+    0
+   ]
+  },
+  "score": 96,
+  "before": 69,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 26,
+  "ex": 29,
+  "v": 2
+ }
+}

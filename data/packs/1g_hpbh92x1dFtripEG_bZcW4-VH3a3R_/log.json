@@ -1,0 +1,176 @@
+{
+ "1": {
+  "at": "2027-01-02T00:36:30.584Z",
+  "title": "Rational and Irrational Numbers",
+  "from": 6,
+  "to": 24,
+  "pages": 19,
+  "read": 19,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 14,
+    "steps": 24,
+    "q": 10,
+    "asked": 10,
+    "d3": 0
+   },
+   {
+    "from": 15,
+    "to": 24,
+    "steps": 31,
+    "q": 10,
+    "asked": 10,
+    "d3": 1
+   }
+  ],
+  "steps": 55,
+  "q": 20,
+  "d3": 1,
+  "pagesAdded": [
+   14,
+   22,
+   24
+  ],
+  "facts": 64,
+  "added": 25,
+  "found": [
+   {
+    "p": 6,
+    "t": "Numbers are used to count or measure features of nature."
+   },
+   {
+    "p": 6,
+    "t": "Natural numbers, integers, and fractions are rational numbers, which can be expressed as a ratio of two integers."
+   },
+   {
+    "p": 6,
+    "t": "Irrational numbers cannot be expressed as a ratio of two integers."
+   },
+   {
+    "p": 6,
+    "t": "A square is a rectangle with equal sides."
+   },
+   {
+    "p": 7,
+    "t": "Numbers like 1, 4, 9, 25, and 49 are perfect squares because they are squares of integers."
+   },
+   {
+    "p": 8,
+    "t": "If a number has an odd number of zeros at the end, it is not a perfect square."
+   },
+   {
+    "p": 9,
+    "t": "Even numbers of zeros at the end of a number can indicate a perfect square."
+   },
+   {
+    "p": 9,
+    "t": "The symbol for square root is a radical sign."
+   },
+   {
+    "p": 10,
+    "t": "To find the square root of 3136, resolve it into prime factors: 2x2x2x2x2x2x7x7."
+   },
+   {
+    "p": 10,
+    "t": "Group into pairs: (2x2)x(2x2)x(2x2)x(7x7)."
+   },
+   {
+    "p": 12,
+    "t": "To find the square root of 31684 by division: pair as 3 16 84) The square root is 178."
+   },
+   {
+    "p": 12,
+    "t": "If a dot is placed on every alternate digit starting from the units place, the number of dots equals the number of digits in the square root."
+   },
+   {
+    "p": 13,
+    "t": "For 8655, the remainder is 6, so subtract 6) To find the least number to add to 651201, find the square root, take the next integer, square it, and find the difference."
+   },
+   {
+    "p": 15,
+    "t": "Example 2 shows the square root of 0.002916 is 0.054."
+   },
+   {
+    "p": 15,
+    "t": "Example 4 shows the square root of 123 upto three decimal places is 11.090."
+   },
+   {
+    "p": 17,
+    "t": "Example 6 shows finding the square root of a mixed fraction 52 9/16 by converting it to an improper fraction 841/16, giving 29/4 or 7 1/4."
+   },
+   {
+    "p": 17,
+    "t": "Example 7 shows finding the square root of 2 8/15 up to three decimal places by multiplying numerator and denominator by 15) Section 1.7 introduces natural numbers 1, 2, 3, 4, etc."
+   },
+   {
+    "p": 17,
+    "t": "Decimal numbers like 0.1, 1.5, 2.03 are also fractional forms."
+   },
+   {
+    "p": 18,
+    "t": "Example 8 classifies numbers into rational and irrational numbers."
+   },
+   {
+    "p": 20,
+    "t": "Example 10 shows a scout team problem where finding the LCM of 9, 10 and 12 gives 2 x 2 x 3 x 3 x 5) To make it a square form, it is multiplied by 5, giving 900 scouts."
+   },
+   {
+    "p": 20,
+    "t": "Example 11 has three parts: (a) checking if the square root of 12/27 is a rational number, which simplifies to 4/9 whose square root is 2/3, (b) finding the least number to divide 21952 to get a perfe"
+   },
+   {
+    "p": 22,
+    "t": "12 each, and calculating square roots of various decimals up to six decimal digits."
+   },
+   {
+    "p": 24,
+    "t": "Sample Questions provide model test problems including multiple choice questions on the square root of 0.01, properties of the number 16, and consecutive numbers difference of squares."
+   },
+   {
+    "p": 24,
+    "t": "Creative question 5 asks to show 5/2 on a number line, find the smallest multiplier for 2187 to make a perfect square, and find the smallest number to add to 2187 for a perfect square sum."
+   },
+   {
+    "p": 24,
+    "t": "Short answer questions cover consecutive number differences, rational check for square root of 32/54, square root of 3.27 to two decimal places, and sapling row formations."
+   }
+  ],
+  "left": [],
+  "readIn": 60,
+  "writtenIn": 167,
+  "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    2,
+    30,
+    81
+   ],
+   "3d": [
+    2,
+    10,
+    19
+   ],
+   "add": [
+    7,
+    62,
+    59
+   ],
+   "check": [
+    10,
+    4,
+    74
+   ]
+  },
+  "score": 97,
+  "before": 81,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 49,
+  "ex": 55,
+  "v": 2
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "2": {
+  "at": "2027-01-02T00:31:27.417Z",
+  "title": "মিনু",
+  "from": 11,
+  "to": 16,
+  "pages": 6,
+  "read": 6,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 11,
+    "to": 16,
+    "steps": 7,
+    "q": 13,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 7,
+  "q": 13,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 21,
+  "added": 1,
+  "found": [
+   {
+    "p": 14,
+    "t": "তার স্বপ্নই তাকে প্রতিকূলতা অতিক্রম করতে সাহায্য করে।"
+   }
+  ],
+  "left": [],
+  "readIn": 7,
+  "writtenIn": 1758,
+  "by": "gemma-4-26b-a4b-it",
+  "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+  "clock": {
+   "read": [
+    1,
+    7,
+    0
+   ],
+   "write": [
+    2,
+    10,
+    870
+   ],
+   "3d": [
+    1,
+    4,
+    17
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "add": [
+    1,
+    1,
+    4
+   ],
+   "quiz": [
+    3,
+    423,
+    415
+   ]
+  },
+  "score": 94,
+  "before": 74,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 4,
+  "ex": 7,
+  "v": 2
+ }
+}

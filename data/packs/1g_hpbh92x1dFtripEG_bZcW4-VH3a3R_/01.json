@@ -1,0 +1,2043 @@
+{
+ "book": "1g_hpbh92x1dFtripEG_bZcW4-VH3a3R_",
+ "no": 1,
+ "title": "Rational and Irrational Numbers",
+ "lang": "en",
+ "from": 6,
+ "to": 24,
+ "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:36:30.583Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If you have 100 marbles, can you arrange them into a perfect square? How do you know without counting them one by one?",
+ "goal": "You can calculate square roots of any number and identify perfect squares.",
+ "summary": [
+  {
+   "h": "A square number is made by multiplying a number by itself.",
+   "t": "Imagine 9 marbles arranged in a perfect square grid of 3 by 3. Because the sides are equal, we call 9 a square number. We write this as 3 times 3 equals 9. The number 3 is called the square root of 9.",
+   "ex": "If you have 4 rows of 4 mangoes, you have 16 mangoes in total. Thus, 16 is a square number and 4 is its square root.",
+   "slip": "Some think square root means dividing by 2, but it is finding the base.",
+   "key": "Square is number times itself.",
+   "show": {
+    "k": "sum",
+    "title": "The square of 3",
+    "a": [
+     "3 * 3",
+     "9"
+    ],
+    "b": [
+     "Multiply 3 by itself",
+     "The square number"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1g_hpbh92x1dFtripEG_bZcW4-VH3a3R_/p/1-0-bd110312.jpg",
+    "p": 6,
+    "w": 426,
+    "h": 453,
+    "cap": "Nine marbles in a square grid of 3 by 3"
+   }
+  },
+  {
+   "h": "Numbers describe the world around us",
+   "t": "Think of the mangoes in a basket or the length of a field. We use numbers to count items or measure how long things are. These numbers help us understand the size of everything in nature.",
+   "ex": "If you have 5 taka in your pocket, that is a count. If your notebook is 20 centimeters long, that is a measurement.",
+   "key": "Numbers count or measure our world.",
+   "p": 6
+  },
+  {
+   "h": "Rational numbers are ratios of two integers",
+   "t": "A rational number is any value we can write as one integer divided by another. Think of 3 divided by 4, which is 3/4. Even a whole number like 5 is rational because it is 5/1.",
+   "ex": "The fraction 7/2 is rational. The integer 9 is also rational because it is 9/1.",
+   "slip": "Some think only fractions are rational. Remember that integers are also rational.",
+   "key": "Rational numbers are ratios of integers.",
+   "show": {
+    "k": "parts",
+    "title": "Rational number structure",
+    "a": [
+     "Numerator",
+     "Division bar",
+     "Denominator"
+    ],
+    "b": [
+     "The top integer",
+     "Represents division",
+     "The bottom non-zero integer"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Some numbers cannot be written as simple ratios",
+   "t": "Not every number can be written as a fraction of two integers. These are called irrational numbers. They go on forever without a repeating pattern.",
+   "ex": "The number pi (3.14159...) never ends and has no pattern, so it is irrational.",
+   "key": "Irrational numbers never end as a ratio.",
+   "p": 6
+  },
+  {
+   "h": "A square is a rectangle with equal sides",
+   "t": "Imagine a rectangle where the length is exactly the same as the width. This special shape is a square. If the side is 3, the area is 3 times 3, which is 9.",
+   "ex": "A square tile on your floor with sides of 20 cm has an area of 400 square cm.",
+   "key": "Square area is side times side.",
+   "show": {
+    "k": "formula",
+    "title": "Area of a square",
+    "a": [
+     "A",
+     "s"
+    ],
+    "b": [
+     "Area of the square",
+     "Length of one side"
+    ],
+    "c": [
+     "Square units",
+     "Units"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Natural numbers, integers, and fractions are rational numbers",
+   "t": "Count mangoes in your yard, take away debt, or share a fish in half, and you use numbers. Any number you write as a fraction of two whole numbers is a rational number. Because every integer can sit over one, they are all rational.",
+   "ex": "If you buy 3 oranges at the market in Dhaka, 3 is a rational number because it is 3 over 1.",
+   "slip": "Many think fractions alone are rational numbers. In fact, whole numbers and negative integers are also rational.",
+   "key": "Any number made by dividing two integers is a rational number.",
+   "show": {
+    "k": "tree",
+    "title": "Types of rational numbers",
+    "a": [
+     "Natural numbers",
+     "Integers",
+     "Fractions"
+    ],
+    "b": [
+     "1, 2, 3",
+     "... -2, -1, 0, 1, 2 ...",
+     "3/4, 5/2"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Perfect squares always end in specific digits.",
+   "t": "Look at the last digit of squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. They only end in 0, 1, 4, 5, 6, or 9. If a number ends in 2, 3, 7, or 8, it cannot be a perfect square.",
+   "ex": "The number 1057 ends in 7, so you know immediately it is not a perfect square.",
+   "slip": "Thinking any number can be a square.",
+   "key": "Squares never end in 2, 3, 7, 8.",
+   "show": {
+    "k": "compare",
+    "title": "Perfect squares | Not perfect squares",
+    "a": [
+     "Ending digits",
+     "Examples"
+    ],
+    "b": [
+     "0, 1, 4, 5, 6, 9",
+     "25, 36, 49"
+    ],
+    "c": [
+     "2, 3, 7, 8",
+     "12, 23, 47"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Perfect squares come from multiplying integers",
+   "t": "When you multiply an integer by itself, the result is a perfect square. For example, 4 times 4 is 16, so 16 is a perfect square. These numbers form the area of squares with integer sides.",
+   "ex": "Since 7 times 7 is 49, 49 is a perfect square.",
+   "key": "Perfect squares are integers times themselves.",
+   "show": {
+    "k": "bars",
+    "title": "First five perfect squares",
+    "a": [
+     "1x1",
+     "2x2",
+     "3x3",
+     "4x4",
+     "5x5"
+    ],
+    "b": [
+     "1",
+     "4",
+     "9",
+     "16",
+     "25"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Zeros at the end show if a number is a perfect square",
+   "t": "Count the zeros at the end of a number. If there is an odd number of zeros, it cannot be a perfect square. If there is an even number, it might be.",
+   "ex": "The number 500 has one zero, which is odd, so it is not a perfect square.",
+   "slip": "Having zeros does not guarantee a square; the digits before the zeros must also be a square.",
+   "key": "Odd zeros mean not a square.",
+   "p": 8
+  },
+  {
+   "h": "Prime factorization helps find square roots.",
+   "t": "Break a number into its prime factors. Group the factors into pairs of the same number. Take one factor from each pair and multiply them to find the square root.",
+   "ex": "For 36, factors are 2*2*3*3. Grouping gives (2*2) and (3*3), so the root is 2*3 which equals 6.",
+   "slip": "Forgetting to group into pairs.",
+   "key": "Pair factors, then multiply.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 16",
+    "a": [
+     "16 = 2 * 2 * 2 * 2",
+     "(2 * 2) * (2 * 2)",
+     "2 * 2 = 4"
+    ],
+    "b": [
+     "List prime factors",
+     "Group into pairs",
+     "Multiply one from each pair"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The radical sign shows the square root",
+   "t": "The symbol for square root is the radical sign. It asks: what number multiplied by itself gives this value? It is the reverse of squaring a number.",
+   "ex": "The square root of 25 is 5 because 5 times 5 is 25.",
+   "key": "Radical sign asks for the base.",
+   "show": {
+    "k": "sum",
+    "title": "Finding the root",
+    "a": [
+     "√16 = 4",
+     "4 x 4 = 16"
+    ],
+    "b": [
+     "The root of 16 is 4",
+     "Check by multiplying"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Prime factors help find the square root",
+   "t": "Break a number into its smallest prime factors. Group these factors into pairs. The product of one number from each pair is the square root.",
+   "ex": "For 100, factors are 2x2x5x5. Pairs are (2x2) and (5x5). Root is 2x5 = 10.",
+   "key": "Pair prime factors to find roots.",
+   "show": {
+    "k": "sum",
+    "title": "Root of 36",
+    "a": [
+     "36 = 2 x 2 x 3 x 3",
+     "(2 x 2) x (3 x 3)",
+     "2 x 3 = 6"
+    ],
+    "b": [
+     "Prime factorization",
+     "Group into pairs",
+     "Multiply one from each pair"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Resolve a large number into prime factors to find its square root",
+   "t": "Take a big floor made of 3136 square tiles in your school hall and break its area down. Keep dividing by the smallest prime numbers until only primes remain. This product of prime factors is the building block of the number.",
+   "ex": "To find prime factors of 144, divide by 2 then 3 until only primes 2x2x2x2x3x3 are left.",
+   "slip": "Many think you can guess the square root of large numbers directly. In fact, breaking them into prime factors reveals the root safely.",
+   "key": "Resolve big numbers into prime factors to unlock their roots.",
+   "show": {
+    "k": "sum",
+    "title": "Prime factors of 3136",
+    "a": [
+     "3136 / 2 = 1568",
+     "1568 / 2 = 784",
+     "784 / 2 = 392",
+     "392 / 2 = 196",
+     "196 / 2 = 98",
+     "98 / 2 = 49",
+     "49 / 7 = 7",
+     "7 / 7 = 1"
+    ],
+    "b": [
+     "Smallest prime factor 2",
+     "Continue dividing by 2",
+     "Continue dividing by 2",
+     "Continue dividing by 2",
+     "Continue dividing by 2",
+     "Continue dividing by 2",
+     "Prime factor 7",
+     "Fully resolved"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Group prime factors into pairs to extract the square root",
+   "t": "Lay out all the prime factors of 3136 in a long straight line on your desk. Tie identical twins together into matching pairs so none are left alone. Take one number from each pair to build the final square root.",
+   "ex": "For the number 36, prime factors are 2x2x3x3, which group into (2x2)x(3x3) to give 2x3 equals 6.",
+   "slip": "Many multiply all paired factors together before taking one from each pair. In fact, you must take only one factor from each pair.",
+   "key": "Group factors in pairs and take one from each pair for the root.",
+   "show": {
+    "k": "sum",
+    "title": "Pairing factors of 3136",
+    "a": [
+     "2 x 2 x 2 x 2 x 2 x 2 x 7 x 7",
+     "(2 x 2) x (2 x 2) x (2 x 2) x (7 x 7)",
+     "2 x 2 x 2 x 7",
+     "56"
+    ],
+    "b": [
+     "All prime factors written out",
+     "Grouped into identical pairs",
+     "One factor taken from each pair",
+     "Product gives square root"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The division method finds square roots of large numbers.",
+   "t": "Pair digits from the right. Find the largest square for the first pair. Subtract and bring down the next pair. Double the quotient and find a new digit.",
+   "ex": "Use this method for 3136 to find 56.",
+   "slip": "Pairing digits from the left instead of the right.",
+   "key": "Pair from right, then divide.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 2304",
+    "a": [
+     "23 04",
+     "16",
+     "704",
+     "88 * 8 = 704",
+     "48"
+    ],
+    "b": [
+     "Pair digits from right",
+     "Square less than 23",
+     "Subtract and bring down",
+     "Find digit for 8x * x",
+     "Final square root"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The division method finds roots of large numbers",
+   "t": "Group digits into pairs from the right. Find a number whose square is less than or equal to the first pair. Continue subtracting and bringing down pairs to complete the root.",
+   "ex": "For 625, group as 6 25. The root is 25.",
+   "key": "Group pairs, then divide.",
+   "show": {
+    "k": "sum",
+    "title": "Root of 144",
+    "a": [
+     "1 44",
+     "1 = 1x1",
+     "44 = 22x2",
+     "Result: 12"
+    ],
+    "b": [
+     "Group pairs",
+     "First digit is 1",
+     "Second digit is 2",
+     "Final square root"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Use the division method for large numbers by pairing digits",
+   "t": "Write down 31684 on your slate and mark dots above digits from right to left in pairs. Find the largest square that fits the first group and subtract it down. Bring down the next pair and double your root to find the next digit.",
+   "ex": "For 576, pair as 5 76 and follow the division steps to find the root 24.",
+   "slip": "Many pair digits from left to right like normal reading. In fact, you must always start pairing digits from the units place on the right.",
+   "key": "Pair digits from the right before starting the long division method.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 31684 by division",
+    "a": [
+     "3 16 84 | 178",
+     "1 | 1",
+     "27 | 216",
+     "348 | 2784"
+    ],
+    "b": [
+     "Pair digits from right",
+     "1 times 1 is 1",
+     "Bring down 16, use 27 times 7",
+     "Bring down 84, use 348 times 8"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Count dots on digits to know the length of the square root",
+   "t": "Put a tiny dot on every second digit of 31684 starting from the rightmost units place. Count how many dots you marked on the whole line of numbers. That exact count tells you how many digits will be in your final square root.",
+   "ex": "For the number 10404, dot pairs give 3 dots, so the root 102 has 3 digits.",
+   "slip": "Many count the total number of digits in the number to find the root length. In fact, count the number of pairs or dots.",
+   "key": "The number of dot pairs equals the number of digits in the root.",
+   "show": {
+    "k": "sum",
+    "title": "Counting dots for 31684",
+    "a": [
+     "3 (16) (84)",
+     "Dots placed: 3 dots",
+     "Square root: 178"
+    ],
+    "b": [
+     "Digits paired from right",
+     "Three pairs mean three digits",
+     "Root has 3 digits: 1, 7, and 8"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "You can adjust numbers to make them perfect squares.",
+   "t": "If a number is not a square, find the remainder by division. Subtract the remainder to make it a square. To add, find the next square and calculate the difference.",
+   "ex": "For 8655, the remainder is 6. Subtract 6 to get 8649, which is 93 squared.",
+   "slip": "Adding the remainder instead of subtracting it.",
+   "key": "Subtract remainder or add difference.",
+   "show": {
+    "k": "flow",
+    "title": "Making a square",
+    "a": [
+     "Find root",
+     "Check remainder",
+     "Subtract remainder",
+     "Add difference"
+    ],
+    "b": [
+     "Use division method",
+     "See what is left",
+     "To get smaller square",
+     "To get larger square"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Adjusting numbers to make them perfect squares",
+   "t": "If a number is not a perfect square, find the remainder after division. Subtract the remainder to reach the nearest square below. Add to reach the next square above.",
+   "ex": "For 20, subtract 4 to get 16, or add 5 to get 25.",
+   "slip": "Students often forget to check the next integer square when adding.",
+   "key": "Subtract remainder or add difference.",
+   "show": {
+    "k": "sum",
+    "title": "Adjusting 10",
+    "a": [
+     "10 = 3x3 + 1",
+     "10 - 1 = 9",
+     "4x4 = 16",
+     "16 - 10 = 6"
+    ],
+    "b": [
+     "Remainder is 1",
+     "Subtract 1 to get 9",
+     "Next square is 16",
+     "Add 6 to get 16"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Subtract the remainder or add to make a number a perfect square",
+   "t": "Divide 8655 and find a leftover remainder of 6 dragging you down. Subtract that 6 to make the rest a clean perfect square. For another number like 651201, find its root, square the next integer up, and find the difference to add.",
+   "ex": "For 10, divide to find remainder 1, so subtracting 1 leaves 9, which is 3 squared.",
+   "slip": "Many try to add or subtract random numbers until a square appears. In fact, use the division remainder or the next integer square.",
+   "key": "Subtract the remainder or add the difference to the next squared integer.",
+   "show": {
+    "k": "sum",
+    "title": "Adjusting 8655 and 651201",
+    "a": [
+     "8655 = 93 squared + 6",
+     "8655 - 6 = 8645",
+     "Root of 651201 is 806.9",
+     "Next integer 807 squared = 651249"
+    ],
+    "b": [
+     "Remainder is 6",
+     "Subtract remainder for square",
+     "Approximate root found",
+     "Square next integer to find addition"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Finding square roots of decimals using division",
+   "t": "Imagine you have a square field with an area of 6.25 square meters. To find the side length, we use the long division method for square roots. First, place a bar over pairs of digits starting from the decimal point. Then, find the largest square that fits into the first group.",
+   "ex": "If your garden is 12.25 square meters, pair the digits as 12.25 and start with 3 times 3.",
+   "slip": "Students often group digits from the left. Always start pairing from the decimal point.",
+   "key": "Pair digits from the decimal point to find square roots.",
+   "show": {
+    "k": "sum",
+    "title": "Finding square root of 6.25",
+    "a": [
+     "6.25",
+     "2 * 2 = 4",
+     "225 / 45 = 5",
+     "2.5"
+    ],
+    "b": [
+     "Group digits as 6.25",
+     "Subtract 4 from 6, get 2",
+     "Bring down 25, use 45 * 5",
+     "Final square root"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Making a number a perfect square by multiplying or dividing",
+   "t": "Sometimes a number is not a perfect square because one prime factor is alone. Find the prime factors of the number first. If a factor does not have a pair, multiply or divide by that factor. This makes all factors appear in pairs.",
+   "ex": "For the number 20, the factors are 2 * 2 * 5. Multiply by 5 to get 100, which is 10 squared.",
+   "slip": "Students often try to add a number instead of multiplying. Only multiplication or division creates pairs.",
+   "key": "Multiply or divide by the unpaired factor to get a perfect square.",
+   "show": {
+    "k": "sum",
+    "title": "Making 12 a perfect square",
+    "a": [
+     "12 = 2 * 2 * 3",
+     "3 is left alone",
+     "12 * 3 = 36",
+     "36 = 6 * 6"
+    ],
+    "b": [
+     "Find prime factors",
+     "Identify unpaired factor",
+     "Multiply by the unpaired factor",
+     "Result is a perfect square"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Finding the least number to add or subtract",
+   "t": "To make a number a perfect square, find its square root using long division. If there is a remainder, subtracting it leaves a perfect square. To find the amount to add, find the next square and subtract the original number.",
+   "ex": "For 10, the root is 3 with remainder 1. Subtract 1 to get 9, or add 2 to get 16.",
+   "slip": "Students often add the remainder. You must subtract the remainder to go down, or add to reach the next square.",
+   "key": "Subtract the remainder or find the gap to the next square.",
+   "p": 14
+  },
+  {
+   "h": "Group decimal digits into pairs to find square roots.",
+   "t": "To find the square root of 26.5225, first group the digits. Start at the decimal point. Move left for whole numbers and right for decimals. Pair them in twos like 26.52 25. If you have a lone digit, add a zero to make a pair.",
+   "ex": "To find the square root of 2.25, write it as 2.25. The root is 1.5.",
+   "slip": "Many students put a zero in the answer for every single decimal place instead of every pair of digits. Always pair digits from the decimal point outward.",
+   "key": "Pair decimal digits from the decimal point and bring them down two at a time.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 26.5225",
+    "a": [
+     "Group digits as 26.52 25",
+     "Find largest square <= 26 which is 5 squared 25",
+     "Bring down 52, double 5 to get 10, 101 x 1 = 101",
+     "Bring down 25, add 1 to 101 to get 102, 1025 x 5 = 5125",
+     "Remainder is 0, answer is 5.15"
+    ],
+    "b": [
+     "Pairing sets up long division columns",
+     "5 x 5 = 25 closest without going over",
+     "Subtraction leaves 1, bring down 52",
+     "Subtraction leaves 51, bring down 25",
+     "Exact square root is found"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Add pairs of zeros to find roots up to three decimal places.",
+   "t": "To get a root accurate to three places, you need six digits after the decimal. If your number has fewer, add pairs of zeros to the right. Then perform long division as usual. Stop only after you find the fourth decimal digit.",
+   "ex": "Find the square root of 5 up to three places by writing it as 5.00 00 00.",
+   "slip": "Students often stop after three decimal digits without checking the fourth digit. You must find four decimal places to know if you should round up.",
+   "key": "Add pairs of zeros to get six decimal digits when approximating square roots.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 9.25 up to three decimal places",
+    "a": [
+     "Write 9.25 as 9.25 00 00",
+     "First digit is 3, remainder 25",
+     "Bring down 00, divide with 604 to get remainder 1400",
+     "Bring down 00, divide with 6081 to get remainder 531900",
+     "Final approximate root is 3.042 after rounding"
+    ],
+    "b": [
+     "Add pairs of zeros to reach 6 decimal places",
+     "3 x 3 = 9",
+     "Double 3 is 6, trial digit 4",
+     "Continue division for three decimal places",
+     "Fourth decimal digit 8 rounds third digit up by 1"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "A tiny number can have a large root.",
+   "t": "Imagine a very small piece of a cake. When we find the square root, we are looking for a number that, when multiplied by itself, makes that tiny piece. For a tiny decimal like 0.002916, the root will also be very small. We call this process finding the square root of a decimal.",
+   "ex": "A small piece of land in a village in Sylhet measuring 0.002916 hectares is actually 0 longer than 0.054 hectares in side length.",
+   "slip": "Students often think a large number's root is larger than the small number. In fact, the root of a small decimal between 0.0 and .01, between 0.0, and 0.01, between 0.0 and 0.1, between 0.0 and 0.1, between 0.0 and 00.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0.1, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01 places, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, between 0.0 and 0.01, enough to fill a whole number'0.054 × 0.054 = 0.002916'",
+   "key": "Small decimals have small roots.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 0.002916",
+    "a": [
+     "0.002916",
+     "0.054 × 0.54",
+     "0.054 × 0.054",
+     "0.054 × 0.054 = 0.002916"
+    ],
+    "b": [
+     "The original decimal number",
+     "Multiply the root by itself",
+     "Multiply the root by itself again",
+     "The answer is correct"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "You can find the square root of whole numbers with decimals",
+   "t": "Look at the number 123 in your notebook and put a decimal point with zeros after it. We need three decimal places so we add six zeros to make pairs after the point. When you divide the pairs, the square root of 123 grows step by step. This exact value is called an approximate square root because it goes on without ending.",
+   "ex": "Try finding the square root of 123 taka in coins split among 11 baskets to see how the remainder works.",
+   "slip": "Students often stop after one decimal place. You must keep adding pairs of zeros until you reach three decimal places.",
+   "key": "Add pairs of zeros to find roots up to three decimal places.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 123 up to three decimal places",
+    "a": [
+     "123.00 00 00",
+     "11 x 11 = 121",
+     "209 x 9 = 1881",
+     "2209 x 0 = 0",
+     "22090 x 0 = 0"
+    ],
+    "b": [
+     "Write zeros in pairs after the dot",
+     "First whole root part is 11 with remainder 2",
+     "Bring down 00, double 11 to 22, put 9",
+     "Bring down 00, double 110 to 220, put 0",
+     "Bring down 00, double 1109 to 2218, put 0"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Rules for rounding off approximate square roots",
+   "t": "When you want an approximate square root up to two decimal places, calculate it up to three decimal places first. Look at the fourth digit after the decimal point. If that digit is 0, 1, 2, 3 or 4, leave the third digit unchanged. If the digit is 5, 6, 7, 8 or 9, add 1 to the previous digit to round up.",
+   "ex": "If your calculated square root is 3.042, the fourth digit is not shown or is small, so it stays 3.04.",
+   "slip": "Many students round up when the digit is 4 or less. Remember 0 to 4 stays down, 5 to 9 rounds up.",
+   "key": "Digits 0 to 4 keep the previous number; 5 to 9 add one.",
+   "show": {
+    "k": "flow",
+    "title": "Rules for rounding square roots",
+    "a": [
+     "Find square root to three decimal places",
+     "Check the fourth digit after decimal",
+     "If digit is 0 to 4",
+     "If digit is 5 to 9"
+    ],
+    "b": [
+     "Calculate three decimal digits",
+     "Look at the fourth digit position",
+     "Keep the third digit exactly the same",
+     "Add 1 to the third digit"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Recognizing and calculating square roots of fractions",
+   "t": "A fraction is a perfect square fraction when both its numerator and its denominator are perfect square numbers. To find the square root of such a fraction, find the square root of the numerator and divide it by the square root of the denominator. If the denominator is not a perfect square, multiply numerator and denominator by a suitable number to make it a perfect square.",
+   "ex": "Find the square root of 25/36 which gives 5/6.",
+   "slip": "Students sometimes try to take the square root of the whole fraction by dividing numerator before square rooting. Always take the square root of numerator and denominator separately.",
+   "key": "Square root of a fraction is the square root of numerator divided by denominator.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 64/81",
+    "a": [
+     "Identify fraction 64/81",
+     "Square root of numerator 64 is 8",
+     "Square root of denominator 81 is 9",
+     "Combine as root of 64 over root of 81",
+     "Final result is 8/9"
+    ],
+    "b": [
+     "Check if numerator and denominator are squares",
+     "8 x 8 = 64",
+     "9 x 9 = 81",
+     "Apply division rule for fraction roots",
+     "Result is 8/9"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Counting numbers start from one and go up",
+   "t": "Look at the mangoes on a tree, counting one, two, three and four. We use these whole counting amounts every day in the market. When numbers start from one and go up forever without fractions, we call them natural numbers.",
+   "ex": "Count the jute bags loaded on a rickshaw in Dhaka, starting from one and going up.",
+   "slip": "Many think zero is a natural number. Natural numbers always begin with one, not zero.",
+   "key": "Natural numbers are counting numbers: 1, 2, 3, 4 and on.",
+   "show": {
+    "k": "flow",
+    "title": "Natural numbers from the market",
+    "a": [
+     "One mango",
+     "Two mangoes",
+     "Three mangoes",
+     "Four mangoes"
+    ],
+    "b": [
+     "Start counting",
+     "Add one more",
+     "Keep going up",
+     "Goes on forever"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Fractions and decimals share parts of a whole",
+   "t": "Cut a papaya into ten slices and take one piece as a decimal part. Decimal numbers like zero point one or one point five show parts just like common fractions do. Both forms write portions that are smaller than one whole unit.",
+   "ex": "Measure cloth for a shirt in Sylhet, writing one point five metres as three halves.",
+   "slip": "Some think decimals are entirely different from fractions. Every decimal can be written as a simple fraction.",
+   "key": "Decimals and fractions both show parts of a whole.",
+   "show": {
+    "k": "compare",
+    "title": "Fraction form | Decimal form",
+    "a": [
+     "One tenth",
+     "One and a half",
+     "Two and three hundredths"
+    ],
+    "b": [
+     "1/10",
+     "3/2",
+     "203/100"
+    ],
+    "c": [
+     "0.1",
+     "1.5",
+     "2.03"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Mixed fractions change to improper forms before finding roots",
+   "t": "Take five whole loaves and a quarter slice left over on your plate. Multiply the whole number by the denominator and add the numerator to make an improper fraction. Finding the square root of fifty-two and nine-sixteenths becomes easy once changed to eight hundred forty-one over sixteen.",
+   "ex": "Calculate land area in a village plot sized seven and one-quarter bighas.",
+   "slip": "Many try to take the square root of the whole number and fraction separately. Always convert to an improper fraction first.",
+   "key": "Convert mixed fractions to improper fractions before taking square roots.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 52 9/16",
+    "a": [
+     "(52 x 16 + 9) / 16",
+     "841 / 16",
+     "√(841) / √(16)",
+     "29 / 4",
+     "7 1/4"
+    ],
+    "b": [
+     "Make improper fraction",
+     "Multiply and add values",
+     "Split numerator and denominator",
+     "Find square roots",
+     "Convert back to mixed form"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Multiply both parts to make a fraction denominator a square",
+   "t": "Look at two litres of milk split unevenly into fifteen cups in a stall. When the denominator is not a square number, multiply top and bottom by the same denominator. This makes the bottom number a square so you can finish the root.",
+   "ex": "Share three and two-seventh kg of rice in a Khulna shop by clearing the fraction denominator.",
+   "slip": "Some multiply only the denominator by the number. Both numerator and denominator must be multiplied by the same amount.",
+   "key": "Multiply top and bottom by the denominator to clear non-square bottoms.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 2 8/15",
+    "a": [
+     "38 / 15",
+     "(38 x 15) / (15 x 15)",
+     "570 / 225",
+     "√(570) / 15",
+     "23.875 / 15"
+    ],
+    "b": [
+     "Convert mixed fraction",
+     "Multiply by denominator 15",
+     "Calculate new fraction",
+     "Take root of denominator",
+     "Divide by fifteen"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Distinguishing rational and irrational numbers",
+   "t": "Natural numbers, zero, and fractions expressed as ratios of two integers are rational numbers. When a number like the square root of 2 equals 1.4142135... where the decimal digits never end and never repeat, it cannot be written as a fraction of two integers and is called an irrational number. Any square root of a number that is not a perfect square is an irrational number.",
+   "ex": "The number square root of 9 is 3 so it is rational, but square root of 2 is irrational.",
+   "slip": "Many think any number with a root sign is irrational. Check if the number under the root is a perfect square first.",
+   "key": "Square roots of non-square numbers are irrational numbers.",
+   "show": {
+    "k": "compare",
+    "title": "Rational Numbers | Irrational Numbers",
+    "a": [
+     "Definition",
+     "Examples",
+     "Decimal form"
+    ],
+    "b": [
+     "Can be written as a fraction of two integers",
+     "25 = 5, 0.12 = 12/100, 0",
+     "Terminates or repeats regularly"
+    ],
+    "c": [
+     "Cannot be written as a fraction of two integers",
+     "Square root of 2, square root of 3, square root of 7",
+     "Never ends and never repeats"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Numbers sort into rational and irrational groups",
+   "t": "Examine numbers like root two that never end and cannot be written as simple fractions. Numbers that form clean ratios are rational, while those that do not are irrational. Sorting them reveals the full family of real numbers.",
+   "ex": "Check prices in a Rajshahi market where exact coins are rational and endless root proportions are irrational.",
+   "slip": "Many think every decimal is a rational number. Endless non-repeating decimals are irrational.",
+   "key": "Rational numbers form ratios, irrational numbers do not.",
+   "show": {
+    "k": "tree",
+    "title": "Real Numbers",
+    "a": [
+     "Rational numbers",
+     "Irrational numbers"
+    ],
+    "b": [
+     "3/4 or 0.5",
+     "√(2) or √(3)"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Locating rational and irrational numbers on a number line",
+   "t": "You can represent rational fractions and irrational numbers on a number line. For example, 1 + 3/4 lies between 1 and 2 at 3 out of 4 equal subdivisions. For irrational numbers like the square root of 3 which is approximately 1.7, divide the segment between 1 and 2 into 10 equal parts and mark the 7th subdivision to show its approximate position.",
+   "ex": "Locate 3/2 or 1.5 exactly halfway between 1 and 2 on the number line.",
+   "slip": "Students often guess positions randomly. Always convert to a decimal or fraction to find the exact subdivision between integers.",
+   "key": "Divide number line segments into equal parts to place approximate values.",
+   "show": {
+    "k": "flow",
+    "title": "Locating square root of 3 on number line",
+    "a": [
+     "Note approximate value",
+     "Find integer bounds",
+     "Divide segment",
+     "Mark position"
+    ],
+    "b": [
+     "Square root of 3 is about 1.7",
+     "It lies between 1 and 2",
+     "Divide space between 1 and 2 into 10 equal parts",
+     "Place dark point at the 7th subdivision"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Square arrangements use square roots to find row counts.",
+   "t": "Imagine planting mango trees in a square plot. The total number of trees is a square number. To find how many trees are in one row, find the square root of the total. If the total is not a square, you must use long division.",
+   "ex": "If you have 2500 students in a square, each row has 50 students because the square root of 2500 is 50.",
+   "slip": "Students sometimes divide the total number by 2 or 4. Remember a square has equal rows and columns, so you must find the square root.",
+   "key": "Equal rows and columns in a square formation require finding the square root.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 1296 mango trees",
+    "a": [
+     "Total trees = 1296",
+     "Group digits as 12 96",
+     "Largest square <= 12 is 3 x 3 = 9",
+     "Remainder 3, bring down 96 to get 396",
+     "Double 3 to 6, 66 x 6 = 396, trees in each row = 36"
+    ],
+    "b": [
+     "Equal rows and columns mean square root",
+     "Set up long division pairing from right",
+     "Find first root digit 3",
+     "Subtract and bring down next pair",
+     "Complete division for exact answer 36"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Pair prime factors to make a perfect square.",
+   "t": "If a number is not a square, its prime factors will not all have pairs. List the factors. If one is left over, multiply or divide by that factor to complete the pair.",
+   "ex": "For 3x7x5x7x3, the factors are 3x3, 7x7, and a lone 5. Multiply or divide by 5 to make it a square.",
+   "slip": "Students sometimes add or subtract numbers when asked for multipliers. Multiplication and division use prime factors, while addition and subtraction use long division remainders.",
+   "key": "Find prime factors and pair them up to find numbers to multiply or divide.",
+   "show": {
+    "k": "sum",
+    "title": "Finding least divisor for 21952",
+    "a": [
+     "Prime factorize 21952",
+     "Factors obtained: 2x2x2x2x2x2x7x7x7",
+     "Group pairs: (2x2)x(2x2)x(2x2)x(7x7)x7",
+     "Notice single 7 is left unpaired",
+     "Divide by 7 to make it a perfect square"
+    ],
+    "b": [
+     "Break down into prime factors using division",
+     "2 divides nine times, 7 divides three times",
+     "Check pairing of all factors",
+     "The number 7 has no partner",
+     "Dividing removes the extra factor leaving a square"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Match scout rows by multiplying prime factors into pairs",
+   "t": "Line up scout teams in rows where columns must match the count perfectly. Find prime factors for nine, ten and twelve as two, two, three, three and five. Multiply by five to complete the pairs and form nine hundred total scouts.",
+   "ex": "Arrange students on a school sports field in Barisal into neat square blocks.",
+   "slip": "Some add numbers to make pairs instead of multiplying. Prime factors must be multiplied to complete pairs.",
+   "key": "Multiply unpaired prime factors to make a square arrangement.",
+   "show": {
+    "k": "sum",
+    "title": "Scout team arrangement",
+    "a": [
+     "LCM of 9, 10, 12",
+     "2 x 2 x 3 x 3 x 5",
+     "Missing pair is 5",
+     "2 x 2 x 3 x 3 x 5 x 5",
+     "900 scouts"
+    ],
+    "b": [
+     "Find common multiple",
+     "List prime factors",
+     "Identify unpaired factor",
+     "Multiply to make pairs",
+     "Total square arrangement"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Simplify fractions, divide divisors, and add to complete squares",
+   "t": "Simplify twelve over twenty-seven to four over ninths with a root of two thirds. Divide twenty-one thousand nine hundred fifty-two by seven to leave a perfect square. Add the right amount to five thousand six hundred five to reach the next square sum.",
+   "ex": "Solve three puzzle problems in a Comilla math competition about fractions and square sums.",
+   "slip": "Some try to subtract when asked to find the least number to add. Always add to reach the next higher square.",
+   "key": "Simplify fractions, divide by leftovers, and add to reach square sums.",
+   "show": {
+    "k": "parts",
+    "title": "Three square problems",
+    "a": [
+     "Simplify 12/27",
+     "Divide 21952 by 7",
+     "Add to 5605"
+    ],
+    "b": [
+     "Gives 4/9, root is 2/3",
+     "Leaves a perfect square",
+     "Makes a square sum"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Find the least number to add to make a perfect square.",
+   "t": "Find the square root of your number using long division. You will get a quotient and a remainder. Take the next whole number above the quotient. Square that number, then subtract your original number from it.",
+   "ex": "For 50, the root is 7 with remainder 1. The next square is 8x8=64. Add 64-50=14.",
+   "slip": "Students often just add the remainder. You must square the next integer up and subtract the original number.",
+   "key": "Square the next integer above the root quotient and subtract the original number.",
+   "show": {
+    "k": "sum",
+    "title": "Finding number to add to 5605",
+    "a": [
+     "Perform long division for square root of 5605",
+     "Quotient is 74 with remainder 129",
+     "Next whole number is 74 + 1 = 75",
+     "Square of 75 = 75 x 75 = 5625",
+     "Required least number = 5625 - 5605 = 20"
+    ],
+    "b": [
+     "Test square root using division method",
+     "Shows 5605 is not a square due to remainder",
+     "Root would be 74 plus some decimal",
+     "Target next integer square",
+     "Difference gives the exact amount to add"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Find the square root of a fraction by splitting the numerator and denominator",
+   "t": "Look at the fraction 289 over 361 in your textbook. You can find the square root of the top number and the bottom number separately. This gives you a new fraction that multiplies by itself to make the first one. We call this finding the square root of a fraction.",
+   "ex": "Find the square root of 196 over 225 for a plot of land in Bogura.",
+   "slip": "Many think you must divide the numbers first before finding the square root. In fact, you can find the square roots of the numerator and denominator separately.",
+   "key": "Square root of a fraction is the square root of the top divided by the bottom.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 289/361",
+    "a": [
+     "√(289/361)",
+     "= √289 / √361",
+     "= 17 / 19"
+    ],
+    "b": [
+     "Start with the fraction inside the square root",
+     "Split into top and bottom square roots",
+     "Calculate each square root to get the answer"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Find the square root of a decimal number using long division",
+   "t": "Take the number 1.1025 and pair its digits from the decimal point outwards. Find the largest square that fits into each pair just like whole numbers. Place the decimal point in your answer as soon as you cross it. This method lets us find the square root of any decimal.",
+   "ex": "Calculate the square root of 2.25 for the area of a square courtyard in Rajshahi.",
+   "slip": "Students often put the decimal point in the wrong place in the answer. Always align the decimal point with the pairs in the original number.",
+   "key": "Pair decimal digits from the point and proceed with division.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 1.1025",
+    "a": [
+     "1.1025",
+     "1.05 x 1.05",
+     "= 1.1025"
+    ],
+    "b": [
+     "Original decimal number to be solved",
+     "Multiply 1.05 by itself",
+     "Result matches the original number"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Find the units digit of a square from the units digit of the number",
+   "t": "Multiply 8 by 8 and notice that the last digit is 4. Every time a number ends in 2 or 8, its square always ends in 4. Look only at the last digit of any large number to know the ending of its square.",
+   "ex": "What is the units digit of the square of 78 mango trees planted in a row?",
+   "slip": "Some think you must multiply the whole number to find the last digit. In fact, multiplying only the units digits gives the correct ending.",
+   "key": "Numbers ending in 2 or 8 always have squares ending in 4.",
+   "p": 22
+  },
+  {
+   "h": "Multiply or divide prime factors to make a perfect square",
+   "t": "Write down the prime factors of 3 times 7 times 5 times 7 times 3. Group the identical factors into pairs to see what is left alone. Multiply or divide by the lonely factor to make every group complete. We call this making a number a perfect square.",
+   "ex": "Find the smallest multiplier for 2187 to make it a perfect square.",
+   "slip": "Many try to guess numbers randomly instead of using prime factors. Always find prime factors first.",
+   "key": "Pair prime factors and multiply or divide by the leftover.",
+   "show": {
+    "k": "sum",
+    "title": "Making 3 x 7 x 5 x 7 x 3 a square",
+    "a": [
+     "3 x 3 x 7 x 7 x 5",
+     "Pairs: (3 x 3), (7 x 7), 5 alone",
+     "Multiply by 5",
+     "New number has all pairs"
+    ],
+    "b": [
+     "Rearrange the given factors",
+     "Identify paired and unpaired factors",
+     "Multiply by the lonely factor 5",
+     "Result is a perfect square"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Identify irrational numbers that cannot be written as simple fractions",
+   "t": "Try to write the square root of 2 as a fraction of two integers and you will find it is impossible. The decimal goes on forever without repeating any pattern. Numbers that cannot be expressed as simple fractions are called irrational numbers.",
+   "ex": "Is the square root of 32 over 54 a rational or irrational number?",
+   "slip": "Some think every number written with a root sign is irrational. Check if the fraction can be simplified first, like root 4 over 9 which equals 2 over 3.",
+   "key": "Irrational numbers have non-terminating and non-repeating decimals.",
+   "p": 22
+  },
+  {
+   "h": "Solve word problems about buying items using multiplication",
+   "t": "Multiply the number of items by the price of each item to find the total cost. Read the problem carefully to identify how many items there are. This basic multiplication solves many daily shopping problems at the market.",
+   "ex": "Find the total cost of 325 notebooks at Tk. 15 each in Dhaka.",
+   "slip": "Students often add instead of multiplying when seeing word problems. Check if the same amount is added many times, which means multiply.",
+   "key": "Total cost equals quantity multiplied by unit price.",
+   "show": {
+    "k": "sum",
+    "title": "Cost of 595 plants at Tk. 12 each",
+    "a": [
+     "595 x 12",
+     "= 595 x (10 + 2)",
+     "= 5950 + 1190",
+     "= Tk. 7140"
+    ],
+    "b": [
+     "Write down quantity and unit price",
+     "Split 12 into 10 and 2 for easy multiplying",
+     "Calculate each part",
+     "Add to get the total cost in Taka"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Calculate square roots of long decimals up to six places",
+   "t": "Write down a long decimal number and group digits into pairs from the decimal point outward. Calculate the square root step by step until you reach six decimal places. Every extra pair of zeros adds two more decimal digits of precision.",
+   "ex": "Measure precise rainfall amounts in Sylhet down to six decimal places.",
+   "slip": "Many group decimal digits from left to right. Always group decimal pairs outward from the decimal point.",
+   "key": "Group decimal pairs from the point and calculate roots step by step.",
+   "show": {
+    "k": "flow",
+    "title": "Long decimal root steps",
+    "a": [
+     "Group in pairs",
+     "Find nearest root",
+     "Bring down pairs",
+     "Double root for divisor"
+    ],
+    "b": [
+     "Start from point",
+     "Subtract square",
+     "Add next decimal digits",
+     "Continue to six places"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Show fractions on a number line by dividing segments",
+   "t": "Draw a straight line and mark whole numbers starting from zero. Divide the space between 2 and 3 into two equal smaller parts. Count two and a half parts from zero to place your point. This shows any fraction clearly on a number line.",
+   "ex": "Show 7 over 2 on a number line for a length of cloth in Sylhet.",
+   "slip": "Many students try to measure from the wrong whole number. Always look at the whole number part in the mixed fraction first.",
+   "key": "Convert to mixed fraction and divide the unit segment.",
+   "show": {
+    "k": "sum",
+    "title": "Show 5/2 on a number line",
+    "a": [
+     "5/2 = 2 and 1/2",
+     "Locate 2 on the number line",
+     "Divide space between 2 and 3 in half",
+     "Mark the point at 2.5"
+    ],
+    "b": [
+     "Change improper fraction to mixed number",
+     "Find the whole number base",
+     "Split the next unit segment",
+     "Place the final point"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Find the smallest number to add to make a perfect square sum",
+   "t": "Take a number like 2187 and use division to find its square root with a remainder. The next square number is greater than your number by a certain amount. Subtract your number from that next square to find what must be added.",
+   "ex": "Find the smallest number to add to 1500 to make a square sum.",
+   "slip": "Some think you add the remainder from long division. In fact, you must square the next whole number and find the difference.",
+   "key": "Square the next integer and subtract the given number.",
+   "show": {
+    "k": "sum",
+    "title": "Smallest number to add to 2187",
+    "a": [
+     "46 x 46 = 2116",
+     "47 x 47 = 2209",
+     "2209 - 2187",
+     "= 22"
+    ],
+    "b": [
+     "Find square below 2187",
+     "Find square above 2187",
+     "Subtract original number from upper square",
+     "Result is the number to add"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Calculate square roots of decimals to two decimal places",
+   "t": "Write 3.27 and add pairs of zeros after the decimal point so you can continue dividing. Find digits for the square root one by one until you reach the thousandths place. Round the final number to two decimal places.",
+   "ex": "Calculate the square root of 5.45 to two decimal places for a room area in Khulna.",
+   "slip": "Students often stop at one decimal place when asked for two. Always calculate one extra decimal digit to know how to round.",
+   "key": "Calculate three decimal places and round to two.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 3.27",
+    "a": [
+     "3.270000",
+     "1.808...",
+     "Round to two places",
+     "1.81"
+    ],
+    "b": [
+     "Add zero pairs for decimal division",
+     "Calculate root to three decimal places",
+     "Look at the third decimal digit",
+     "Round up since third digit is 8"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Calculate sapling row formations using square numbers",
+   "t": "Count the total number of saplings available for your garden. Find the nearest square number that fits your total plants. The square root tells you both the number of rows and plants in each row. Any leftover plants are the ones left unarranged.",
+   "ex": "Arrange 500 tomato saplings into equal rows in a garden in Barishal.",
+   "slip": "Many think all saplings must be used without leftovers. In practical row problems, find the square root of the largest square below the total.",
+   "key": "Use the nearest lower square number for equal rows.",
+   "show": {
+    "k": "sum",
+    "title": "Arranging 1000 saplings in rows",
+    "a": [
+     "31 x 31 = 961",
+     "32 x 32 = 1024",
+     "1000 - 961",
+     "= 39 saplings left"
+    ],
+    "b": [
+     "Square root below 1000 is 31",
+     "Next square is 1024 which needs more",
+     "Subtract used saplings from total",
+     "Result is the leftover saplings"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Test skills with decimal roots and consecutive square differences",
+   "t": "Find the square root of zero point zero one and check properties of the number sixteen. Look at how differences between squares of consecutive numbers follow a clear pattern. These model test questions test everything you learned.",
+   "ex": "Answer sample test questions in a study circle in Bogura before the final exam.",
+   "slip": "Some confuse the square root of zero point zero one with zero point one instead of zero point one.",
+   "key": "Practice test questions check decimal roots and number properties.",
+   "show": {
+    "k": "compare",
+    "title": "Test problem | Answer value",
+    "a": [
+     "Square root of 0.01",
+     "Factors of 16",
+     "Difference of 4² and 3²"
+    ],
+    "b": [
+     "0.1",
+     "1, 2, 4, 8, 16",
+     "16 - 9 = 7"
+    ],
+    "c": [
+     "Correct root",
+     "All divisors",
+     "Consecutive gap"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Locate fractions and find multipliers for square numbers",
+   "t": "Place five halves on a number line by dividing segments past the number two. Find the smallest multiplier for two thousand one hundred eighty-seven to make a perfect square. Add the smallest number to two thousand one hundred eighty-seven to reach a square sum.",
+   "ex": "Solve creative test problems on a chalkboard in a Jessore school classroom.",
+   "slip": "Some mix up multiplying and adding when looking for square makers. Check if the question asks for a product or a sum.",
+   "key": "Find prime multipliers and add values to make perfect squares.",
+   "show": {
+    "k": "sum",
+    "title": "Working with 2187",
+    "a": [
+     "2187 = 3 x 3 x 3 x 3 x 3 x 3 x 3",
+     "Unpaired factor is 3",
+     "2187 x 3 = 6561",
+     "√(6561) = 81",
+     "Next square sum addition"
+    ],
+    "b": [
+     "Find prime factors",
+     "Find single leftover",
+     "Multiply to make square",
+     "Calculate root",
+     "Find number to add"
+    ]
+   },
+   "p": 24
+  }
+ ],
+ "words": [
+  {
+   "w": "Square number",
+   "m": "A number resulting from multiplying an integer by itself."
+  },
+  {
+   "w": "Square root",
+   "m": "A factor that multiplies by itself to give the original number"
+  },
+  {
+   "w": "Perfect square",
+   "m": "A number that is the square of an integer."
+  },
+  {
+   "w": "Prime factorization",
+   "m": "Breaking a number into its prime factors."
+  },
+  {
+   "w": "Rational number",
+   "m": "A number that can be expressed as a fraction of two integers"
+  },
+  {
+   "w": "Irrational number",
+   "m": "A number with non-terminating and non-repeating decimal digits"
+  },
+  {
+   "w": "Perfect square fraction",
+   "m": "A fraction where both numerator and denominator are perfect squares"
+  },
+  {
+   "w": "Prime factor",
+   "m": "A prime number that divides evenly into another number"
+  },
+  {
+   "w": "Approximate value",
+   "m": "A value rounded off to a specified decimal place"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the square of 7?",
+   "a": "49"
+  },
+  {
+   "q": "Is 10 a perfect square?",
+   "a": "No"
+  },
+  {
+   "q": "What is the square root of 25?",
+   "a": "5"
+  },
+  {
+   "q": "Does a square number end in 3?",
+   "a": "No"
+  },
+  {
+   "q": "What is the square root of 64/81?",
+   "a": "8/9"
+  },
+  {
+   "q": "Is square root of 2 a rational or irrational number?",
+   "a": "Irrational number"
+  },
+  {
+   "q": "How many decimal places do you need to find an approximate square root up to three decimal places?",
+   "a": "At least 6 digits after the decimal"
+  },
+  {
+   "q": "What should be done if the fourth decimal digit is 5 when rounding to two decimal places?",
+   "a": "Add 1 to the third decimal digit"
+  },
+  {
+   "q": "If 1296 trees are planted in equal rows and columns, how many trees are in each row?",
+   "a": "36 trees"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a perfect square?",
+   "o": [
+    "10",
+    "16",
+    "20",
+    "30"
+   ],
+   "a": 1,
+   "why": "16 is 4 times 4, while others are not squares of integers.",
+   "p": 7,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is the square root of 81?",
+   "o": [
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "a": 2,
+   "why": "9 times 9 equals 81.",
+   "p": 9,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "Which digit can never be in the units place of a perfect square?",
+   "o": [
+    "1",
+    "4",
+    "5",
+    "8"
+   ],
+   "a": 3,
+   "why": "Squares end in 0, 1, 4, 5, 6, or 9.",
+   "p": 7,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "If a number ends in 1, what could its square root end in?",
+   "o": [
+    "1 or 9",
+    "2 or 8",
+    "3 or 7",
+    "4 or 6"
+   ],
+   "a": 0,
+   "why": "1 times 1 is 1, and 9 times 9 is 81, which ends in 1.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is the first step in finding the square root of 2304 by division?",
+   "o": [
+    "Divide by 2",
+    "Pair digits from the right",
+    "Subtract 1",
+    "Multiply by 4"
+   ],
+   "a": 1,
+   "why": "The division method requires pairing digits from the right.",
+   "p": 11,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "How many dots would be above 100 to show its square root digits?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "why": "100 has two pairs (1, 00), so two dots.",
+   "p": 12,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "If the remainder of 8655 is 6, what do you do to make it a square?",
+   "o": [
+    "Add 6",
+    "Subtract 6",
+    "Multiply by 6",
+    "Divide by 6"
+   ],
+   "a": 1,
+   "why": "Subtracting the remainder leaves a perfect square.",
+   "p": 13,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "Which of these is an irrational number?",
+   "o": [
+    "4",
+    "9",
+    "16",
+    "None of these"
+   ],
+   "a": 3,
+   "why": "4, 9, and 16 are all perfect squares and rational.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What is the square root of 36?",
+   "o": [
+    "4",
+    "6",
+    "8",
+    "9"
+   ],
+   "a": 1,
+   "why": "6 times 6 is 36.",
+   "p": 10,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "If a number has an odd number of zeros, is it a perfect square?",
+   "o": [
+    "Yes",
+    "No",
+    "Only if it ends in 1",
+    "Only if it ends in 9"
+   ],
+   "a": 1,
+   "why": "Perfect squares must have an even number of trailing zeros.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "What is the square root of 26.5225?",
+   "o": [
+    "5.15",
+    "5.51",
+    "6.15",
+    "4.85"
+   ],
+   "a": 0,
+   "why": "Using long division, 5.15 multiplied by 5.15 gives 26.5225.",
+   "p": 15,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "How many digits after the decimal point must be taken to find a square root correct up to three decimal places?",
+   "o": [
+    "At least 3 digits",
+    "At least 6 digits",
+    "Exactly 4 digits",
+    "At least 8 digits"
+   ],
+   "a": 1,
+   "why": "Rule states at least 6 digits after the decimal are needed to ensure accuracy up to three decimal places.",
+   "p": 15,
+   "lv": 1,
+   "s": 25
+  },
+  {
+   "q": "When rounding an approximate square root to two decimal places, what should be done if the fourth digit is 6?",
+   "o": [
+    "Leave the third digit unchanged",
+    "Add 1 to the previous digit",
+    "Subtract 1 from the previous digit",
+    "Round down to zero"
+   ],
+   "a": 1,
+   "why": "Digits 5, 6, 7, 8 or 9 require adding 1 to the previous digit.",
+   "p": 16,
+   "lv": 2,
+   "s": 28
+  },
+  {
+   "q": "What is the square root of the fraction 64/81?",
+   "o": [
+    "8/9",
+    "6/9",
+    "8/7",
+    "7/9"
+   ],
+   "a": 0,
+   "why": "Square root of 64 is 8 and square root of 81 is 9.",
+   "p": 16,
+   "lv": 1,
+   "s": 29
+  },
+  {
+   "q": "Which of the following is an irrational number?",
+   "o": [
+    "0.12",
+    "Square root of 25",
+    "Square root of 72",
+    "Square root of 49/7"
+   ],
+   "a": 2,
+   "why": "72 is not a perfect square, so its square root is irrational.",
+   "p": 18,
+   "lv": 2,
+   "s": 34
+  },
+  {
+   "q": "Where is the approximate location of the square root of 3 on a number line?",
+   "o": [
+    "Between 0 and 1",
+    "Between 1 and 2 at the 7th part",
+    "Between 2 and 3 at the 3rd part",
+    "Exactly at 3"
+   ],
+   "a": 1,
+   "why": "Square root of 3 is approximately 1.7, which is the 7th part between 1 and 2.",
+   "p": 19,
+   "lv": 2,
+   "s": 36
+  },
+  {
+   "q": "There are 1296 mango trees in a garden arranged in equal rows and columns. How many trees are in each row?",
+   "o": [
+    "34",
+    "36",
+    "46",
+    "64"
+   ],
+   "a": 1,
+   "why": "The square root of 1296 is 36.",
+   "p": 19,
+   "lv": 2,
+   "s": 37
+  },
+  {
+   "q": "What is the least number by which 21952 must be divided to get a perfect square?",
+   "o": [
+    "2",
+    "5",
+    "7",
+    "11"
+   ],
+   "a": 2,
+   "why": "Prime factorization of 21952 gives 2x2x2x2x2x2x7x7x7, where dividing by 7 leaves paired factors.",
+   "p": 20,
+   "lv": 3,
+   "s": 38
+  },
+  {
+   "q": "What is the least number that must be added to 5605 so that the sum is a perfect square?",
+   "o": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "a": 2,
+   "why": "Next square after 74 squared is 75 x 75 = 5625. Subtracting 5605 gives 20.",
+   "p": 21,
+   "lv": 3,
+   "s": 41
+  },
+  {
+   "q": "Which of the following numbers is a rational number?",
+   "o": [
+    "Square root of 2",
+    "Square root of 3",
+    "Square root of 16",
+    "Square root of 5"
+   ],
+   "a": 2,
+   "why": "Square root of 16 equals 4, which is a natural and rational number.",
+   "p": 18,
+   "lv": 1,
+   "s": 34
+  }
+ ],
+ "fill": [
+  {
+   "t": "The square of 6 is ___.",
+   "o": [
+    "36",
+    "12",
+    "6"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A number ending in 7 is ___ a perfect square.",
+   "o": [
+    "not",
+    "always",
+    "maybe"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "The square root of 100 is ___.",
+   "o": [
+    "10",
+    "50",
+    "20"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "For each pair of zeros in the decimal of a number, one zero is to be put after the decimal point in the ___ root.",
+   "o": [
+    "square",
+    "cube",
+    "fraction"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "To find the square root correct up to three decimal places, at least ___ digits after the decimal are to be taken.",
+   "o": [
+    "6",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "s": 25
+  },
+  {
+   "t": "If the next digit after decimal place is 5, 6, 7, 8 or 9, 1 is to be ___ to the previous digit.",
+   "o": [
+    "added",
+    "subtracted",
+    "multiplied"
+   ],
+   "a": 0,
+   "s": 28
+  },
+  {
+   "t": "The square root of a fraction is determined by dividing the square root of the numerator by the square root of the ___.",
+   "o": [
+    "denominator",
+    "divisor",
+    "multiple"
+   ],
+   "a": 0,
+   "s": 29
+  },
+  {
+   "t": "Numbers like square root of 2 whose decimal digits never end and never repeat are called ___ numbers.",
+   "o": [
+    "irrational",
+    "rational",
+    "natural"
+   ],
+   "a": 0,
+   "s": 34
+  },
+  {
+   "t": "To locate the square root of 3 on a number line, divide the segment between 1 and 2 into ___ equal parts.",
+   "o": [
+    "10",
+    "5",
+    "100"
+   ],
+   "a": 0,
+   "s": 36
+  },
+  {
+   "t": "If the number of mango trees is the same in each row along length and width, the number of trees in each row will be the ___ root of 1296.",
+   "o": [
+    "square",
+    "cube",
+    "half"
+   ],
+   "a": 0,
+   "s": 37
+  },
+  {
+   "t": "The number 21952 is not a perfect square; if we divide the number by ___, the obtained number will be a perfect square.",
+   "o": [
+    "7",
+    "2",
+    "3"
+   ],
+   "a": 0,
+   "s": 38
+  },
+  {
+   "t": "To find the least number to add to 5605 to make a sum a perfect square, we square 75 and subtract ___.",
+   "o": [
+    "5605",
+    "5625",
+    "74"
+   ],
+   "a": 0,
+   "s": 41
+  }
+ ],
+ "match": [
+  [
+   "Square of 4",
+   "16"
+  ],
+  [
+   "Square root of 49",
+   "7"
+  ],
+  [
+   "Square of 10",
+   "100"
+  ],
+  [
+   "Square root of 1",
+   "1"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Perfect Square",
+   "Not a Perfect Square"
+  ],
+  "items": [
+   [
+    "25",
+    0
+   ],
+   [
+    "12",
+    1
+   ],
+   [
+    "81",
+    0
+   ],
+   [
+    "7",
+    1
+   ],
+   [
+    "144",
+    0
+   ],
+   [
+    "2",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to find square root by division",
+  "items": [
+   "Pair digits from the right",
+   "Find largest square for first pair",
+   "Subtract and bring down next pair",
+   "Double quotient and find new digit"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim has 50 marbles. He wants to arrange them in a perfect square.",
+   "parts": [
+    {
+     "q": "Is 50 a perfect square?",
+     "m": 1,
+     "a": "No, 50 is not a perfect square."
+    },
+    {
+     "q": "What is the nearest perfect square smaller than 50?",
+     "m": 2,
+     "a": "The nearest smaller square is 49, which is 7 squared."
+    },
+    {
+     "q": "How many marbles must he remove to make a square?",
+     "m": 3,
+     "a": "He must remove 50 minus 49, which is 1 marble."
+    },
+    {
+     "q": "If he wants to make a larger square, how many must he add?",
+     "m": 4,
+     "a": "The next square is 8 squared, which is 64. He needs 64 minus 50, which is 14 marbles."
+    }
+   ]
+  },
+  {
+   "stem": "A number ends in 3.",
+   "parts": [
+    {
+     "q": "Can this be a perfect square?",
+     "m": 1,
+     "a": "No, perfect squares never end in 3."
+    },
+    {
+     "q": "List all digits that a perfect square can end with.",
+     "m": 2,
+     "a": "0, 1, 4, 5, 6, 9."
+    },
+    {
+     "q": "If a number ends in 9, what are the possible last digits of its square root?",
+     "m": 3,
+     "a": "The last digit of the square root could be 3 or 7."
+    },
+    {
+     "q": "Explain why a number ending in 2, 3, 7, or 8 cannot be a perfect square.",
+     "m": 4,
+     "a": "When you multiply any digit from 0-9 by itself, the results end in 0, 1, 4, 5, 6, or 9. Therefore, no square can end in 2, 3, 7, or 8."
+    }
+   ]
+  },
+  {
+   "stem": "A farmer in Rajshahi buys 595 plant saplings for making a garden. The price of each plant is Tk. 12.",
+   "parts": [
+    {
+     "q": "Check whether 1.2 is a rational number.",
+     "m": 1,
+     "a": "Yes, 1.2 can be written as 12/10 or 6/5, which is a fraction of two integers, so it is a rational number."
+    },
+    {
+     "q": "Determine how many plants will be left after planting an equal number of plants in each row.",
+     "m": 2,
+     "a": "Total plants = 595. Using long division for square root of 595, 24 squared is 576 with remainder 19. Thus 19 plants will be left over."
+    },
+    {
+     "q": "What is the total amount spent in Takas?",
+     "m": 3,
+     "a": "Total amount spent = 595 plants x Tk. 12 per plant = Tk. 7140."
+    },
+    {
+     "q": "What is the least number that must be added to the difference between the total amount spent and the number of plants so that the sum becomes a perfect square?",
+     "m": 4,
+     "a": "Difference between total amount (7140) and number of plants (595) = 7140 - 595 = 6545. Square root of 6545 by division gives quotient 80 with remainder 445. Next integer is 81. Square of 81 = 6561. Least number to add = 6561 - 6545 = 16."
+    }
+   ]
+  },
+  {
+   "stem": "Two numbers 21952 and 5605 are given for square root analysis in a mathematics test.",
+   "parts": [
+    {
+     "q": "Check whether the square root of 12/27 is a rational number.",
+     "m": 1,
+     "a": "Simplifying 12/27 by dividing by 3 gives 4/9. The square root of 4/9 is 2/3, which is a rational number."
+    },
+    {
+     "q": "If 21952 is not a perfect square number, what is the least number by which it is divided to get a perfect square number?",
+     "m": 2,
+     "a": "Prime factorization of 21952 gives 2x2x2x2x2x2x7x7x7. The unpaired factor is 7, so dividing by 7 gives a perfect square."
+    },
+    {
+     "q": "Find the square root of 5605 using long division.",
+     "m": 3,
+     "a": "Long division of 5605 gives root 74 with a remainder of 129."
+    },
+    {
+     "q": "What is the least number to be added to 5605 so that the sum is a perfect square?",
+     "m": 4,
+     "a": "The root quotient is 74. The next integer is 75. The square of 75 is 5625. The required least number is 5625 - 5605 = 20."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at the tiles on your floor. Are they arranged in a square? How many tiles are in a row?",
+  "If you have 20 taka coins, can you arrange them into a perfect square? Why or why not?",
+  "How would you arrange 100 students in your school courtyard into a square formation?",
+  "If you measure the diagonal of a square notebook page with a ruler, is the length a rational or irrational number?"
+ ],
+ "lab": "fraction",
+ "scenes": [
+  {
+   "m": "fraction",
+   "of": "4/9",
+   "at": 29,
+   "say": "Look at the numerator and denominator of the fraction."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You want to arrange 20 marbles in a perfect square grid. Can you do it?",
+   "options": [
+    {
+     "t": "Yes, I can.",
+     "ok": false,
+     "say": "Not quite, 20 is not a square number."
+    },
+    {
+     "t": "No, I cannot.",
+     "ok": true,
+     "say": "Correct, you need 16 or 25 marbles for a perfect square."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 37,
+   "title": "Planting trees",
+   "text": "You have 100 mango trees to plant in a perfect square. How many trees in each row?",
+   "options": [
+    {
+     "t": "50 trees",
+     "ok": false,
+     "say": "That would make 2500 trees total."
+    },
+    {
+     "t": "10 trees",
+     "ok": true,
+     "say": "Correct, 10 times 10 is 100."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.75,
+   "y": 0.65,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 15,
+   "x": 0.35,
+   "y": 0.25,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 15,
+   "x": 0.75,
+   "y": 0.25,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.35,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 17,
+   "x": 0.5,
+   "y": 0.62,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.78,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.18,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.48,
+   "k": "q",
+   "i": 16
+  },
+  {
+   "p": 20,
+   "x": 0.3,
+   "y": 0.3,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 21,
+   "x": 0.55,
+   "y": 0.25,
+   "k": "q",
+   "i": 18
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "A square number is made by multiplying a number by itself.",
+   "pages": [
+    6,
+    14
+   ]
+  },
+  {
+   "at": 24,
+   "h": "Group decimal digits into pairs to find square roots.",
+   "pages": [
+    15,
+    24
+   ]
+  }
+ ]
+}
