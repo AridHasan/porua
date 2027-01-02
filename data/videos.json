@@ -133,7 +133,7 @@
   "soon": 27
  },
  "state": "limit",
- "at": "2027-01-02T03:14:23.090Z",
+ "at": "2027-01-02T03:15:28.236Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -159,33 +159,33 @@
  },
  "ready": {
   "1-dltT4ZYDatJtPQGqgOM93Q723FL-wTE:1": {
-   "at": "2027-01-02T01:43:45.881Z",
+   "at": "2027-01-02T01:44:36.182Z",
    "sec": [
     479,
     491
    ],
-   "took": 119,
+   "took": 118,
    "cores": 4
   },
   "11osUVZ660vAZuwqfXUfi1cphng8SATlj:1": {
-   "at": "2027-01-01T22:47:43.377Z",
+   "at": "2027-01-01T22:47:46.928Z",
    "sec": [
     310
    ],
-   "took": 38,
+   "took": 28,
    "cores": 4
   },
   "17q5Hpf_GNq3H8IgIIfYwvtBtqZ9MOv_b:1": {
-   "at": "2027-01-01T23:13:45.007Z",
+   "at": "2027-01-01T23:16:40.928Z",
    "sec": [
     369,
     441
    ],
-   "took": 228,
+   "took": 394,
    "cores": 4
   },
   "180Qb4w0afqIXC3BNnf0hNOYI3a5ld98M:1": {
-   "at": "2027-01-02T02:38:58.968Z",
+   "at": "2027-01-02T02:40:02.433Z",
    "sec": [
     385,
     318,
@@ -195,12 +195,12 @@
    "cores": 4
   },
   "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC:1": {
-   "at": "2027-01-02T01:56:21.065Z",
+   "at": "2027-01-02T01:57:28.370Z",
    "sec": [
     284,
     275
    ],
-   "took": 71,
+   "took": 55,
    "cores": 4
   },
   "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK:1": {
@@ -220,12 +220,12 @@
    "cores": 4
   },
   "1cWVHe0b2_dMhpqpEdQel8Mz_KJfVGtKV:1": {
-   "at": "2027-01-02T01:19:08.537Z",
+   "at": "2027-01-02T01:32:07.859Z",
    "sec": [
     509,
     414
    ],
-   "took": 465,
+   "took": 820,
    "cores": 4
   },
   "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY:1": {
@@ -247,29 +247,29 @@
    "cores": 4
   },
   "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf:1": {
-   "at": "2027-01-02T00:48:24.064Z",
+   "at": "2027-01-02T00:53:15.117Z",
    "sec": [
     477,
     416
    ],
-   "took": 393,
+   "took": 694,
    "cores": 4
   },
   "1iRtOeVxHFESNm1WLG6x6PDkFkyadUsqh:1": {
-   "at": "2027-01-02T00:58:02.550Z",
+   "at": "2027-01-02T01:06:50.757Z",
    "sec": [
     372,
     463
    ],
-   "took": 436,
+   "took": 778,
    "cores": 4
   },
   "1JjfWj773DYucsu_eRFsujNceZZU-XQZe:1": {
-   "at": "2027-01-01T22:40:54.908Z",
+   "at": "2027-01-01T22:42:14.781Z",
    "sec": [
     433
    ],
-   "took": 103,
+   "took": 171,
    "cores": 4
   },
   "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6:1": {
@@ -283,12 +283,12 @@
    "cores": 4
   },
   "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp:1": {
-   "at": "2027-01-02T00:27:11.724Z",
+   "at": "2027-01-02T00:28:07.042Z",
    "sec": [
     339,
     315
    ],
-   "took": 81,
+   "took": 80,
    "cores": 4
   },
   "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3:1": {
@@ -318,21 +318,21 @@
    "cores": 4
   },
   "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf:1": {
-   "at": "2027-01-01T23:03:44.557Z",
+   "at": "2027-01-01T23:05:54.094Z",
    "sec": [
     481,
     444
    ],
-   "took": 214,
+   "took": 358,
    "cores": 4
   },
   "1r7YPakhshZ2hFdcXKd7YEGAb0jLobmyS:1": {
-   "at": "2027-01-02T01:07:12.851Z",
+   "at": "2027-01-02T01:18:54.361Z",
    "sec": [
     498,
     534
    ],
-   "took": 410,
+   "took": 713,
    "cores": 4
   },
   "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti:1": {
@@ -364,22 +364,22 @@
    "cores": 4
   },
   "1Z5HwPMDBDws7V1sZElU5MJMGxSO24hTQ:1": {
-   "at": "2027-01-02T03:04:54.831Z",
+   "at": "2027-01-02T03:09:09.824Z",
    "sec": [
     462,
     410,
     356
    ],
-   "took": 414,
+   "took": 696,
    "cores": 4
   },
   "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK:1": {
-   "at": "2027-01-01T23:24:07.786Z",
+   "at": "2027-01-01T23:25:14.222Z",
    "sec": [
     470,
     422
    ],
-   "took": 291,
+   "took": 289,
    "cores": 4
   }
  },
