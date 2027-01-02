@@ -112,7 +112,7 @@ jobs:
         name: Write lessons
         continue-on-error: true
         run: LITE_RPM=11 NOTES_DIR="$HOME/porua-notes" node tools/make-lessons.mjs
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_PAID: "${{ secrets.GEMINI_API_KEY_PAID }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_PAID: "${{ secrets.GEMINI_API_KEY_PAID }}", GEMINI_API_KEY_PAID_2: "${{ secrets.GEMINI_API_KEY_PAID_2 }}", GEMINI_API_KEY_PAID_3: "${{ secrets.GEMINI_API_KEY_PAID_3 }}", GEMINI_API_KEY_PAID_4: "${{ secrets.GEMINI_API_KEY_PAID_4 }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", NODE_OPTIONS: "--max-old-space-size=8192", CLASS: "${{ inputs.class }}", STREAM: "${{ inputs.stream }}", BOOKS: "${{ inputs.books }}", EXTRA: "${{ inputs.extra }}" }
       - name: Keep what was read
         if: always()
         continue-on-error: true
@@ -163,7 +163,7 @@ jobs:
     concurrency: { group: "voices-${{ ((inputs.only || 'everything') == 'everything' || inputs.only == 'lessons' || inputs.only == 'videos' || inputs.only == 'voices') && 'one' || github.run_id }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 345
-    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}" }
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_BACKUP: "${{ secrets.GEMINI_API_KEY_BACKUP }}", GEMINI_API_KEY_PAID: "${{ secrets.GEMINI_API_KEY_PAID }}", GEMINI_API_KEY_PAID_2: "${{ secrets.GEMINI_API_KEY_PAID_2 }}", GEMINI_API_KEY_PAID_3: "${{ secrets.GEMINI_API_KEY_PAID_3 }}", GEMINI_API_KEY_PAID_4: "${{ secrets.GEMINI_API_KEY_PAID_4 }}" }
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }

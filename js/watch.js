@@ -1,6 +1,6 @@
 // Plays a lesson film on the student's own phone: the pictures are drawn while it runs, the voice is the teacher's recording, the same one as in the YouTube video.
 // A lesson without a recording has no video yet. The phone's own voices are never used here.
-import { L, esc, $, $$, log, toast, className } from './core.js'; import { Film, length, reels } from './film.js'; import { playTrack, quiet } from './voice.js'; import { load } from './said.js'; import { icon } from './icons.js';
+import { L, esc, $, $$, log, toast, className } from './core.js'; import { Film, length, reels } from './film.js'; import { playTrack, quiet } from './voice.js'; import { count } from './count.js'; import { load } from './said.js'; import { icon } from './icons.js';
 export { reels };
 export async function watch(el, p, { reel = 0, book, next, done, said } = {}) {
   let wide = innerWidth > innerHeight * 1.1; const calm = matchMedia('(prefers-reduced-motion:reduce)').matches; el.innerHTML = `<div class="film ${wide ? '' : 'tall'}"><canvas role="img" aria-label="${esc(p.title)}"></canvas><button class="big" data-go aria-label="${L('চালাও', 'Play')}">${icon('film')}</button></div><p class="sr" aria-live="polite"></p><input type="range" class="seek" min="0" value="0" aria-label="${L('কোথায় আছ', 'Position')}"><div class="row filmbar"><button class="btn quiet" data-j="-1">${L('আগের ধাপ', 'Step back')}</button><button class="btn" data-go2></button><button class="btn quiet" data-j="1">${L('পরের ধাপ', 'Next step')}</button></div>${wide || !document.fullscreenEnabled ? '' : `<p class="dim">${L('ফোন আড়াআড়ি ধরলে বড় দেখা যাবে।', 'Turn the phone sideways for a wider picture.')}</p>`}`;
@@ -11,12 +11,12 @@ export async function watch(el, p, { reel = 0, book, next, done, said } = {}) {
   const wait = (s, me) => new Promise(k => { timer = setTimeout(() => k(me === run), s * 1000); });
   /** Plays from beat k. The voice says where it is; where nothing can be heard the text sets the pace. */
   async function play(k) {
-    const me = ++run; on = true; label(); clearTimeout(timer); at(k);
+    const me = ++run; on = true; count(`vo:${p.book}:${p.no}`, 1, true); label(); clearTimeout(timer); at(k);
     while (alive && me === run && k < B.length) {
       if (B[k].wait || mute || !B[k].say) { at(k); if (!await wait(length(B[k]), me)) return; k++; continue; } let e = k; while (e < B.length && !B[e].wait && B[e].say) e++;
       const from = k; let fin, heard = new Promise(r => { fin = r; }); const mark = m => { if (me !== run) return; if (m < 0) fin(1); else if (from + m !== i || !m) { at(from + m); T = rec.t[from + m][1] + .25; } }; const ok = await playTrack(load(rec), rec.t.slice(from, e), { mark, silent: true }); if (me !== run) return; if (!ok) { mute = true; toast(L('শিক্ষকের কণ্ঠ আনা গেল না। আপাতত লেখা দেখে চলো, পরে আবার চেষ্টা করো।', 'The teacher’s voice could not be loaded. Read along for now and try again later.')); continue; } await heard; if (me !== run) return; if (i < e - 1) return pause(); /* somebody closed the voice */ if (!await wait(.4, me)) return; k = e;
     }
-    if (me !== run || !alive) return; on = false; log('pages'); label(); $('.film', el).insertAdjacentHTML('beforeend', `<div class="after2">${next ? `<button class="btn" data-n>${L('পরের পর্ব', 'Next part')}</button>` : ''}<button class="btn ${next ? 'quiet' : ''}" data-d>${L('এবার নিজে করি', 'Now I try it')}</button></div>`); if (next) $('[data-n]', el).onclick = next; $('[data-d]', el).onclick = done;
+    if (me !== run || !alive) return; on = false; count(`vf:${p.book}:${p.no}`, 1, true); log('pages'); label(); $('.film', el).insertAdjacentHTML('beforeend', `<div class="after2">${next ? `<button class="btn" data-n>${L('পরের পর্ব', 'Next part')}</button>` : ''}<button class="btn ${next ? 'quiet' : ''}" data-d>${L('এবার নিজে করি', 'Now I try it')}</button></div>`); if (next) $('[data-n]', el).onclick = next; $('[data-d]', el).onclick = done;
   }
   const pause = () => { run++; on = false; clearTimeout(timer); quiet(); label(); }, toggle = () => { $('.after2', el)?.remove(); on ? pause() : play(i >= B.length - 1 ? 0 : i); };
   $('[data-go]', el).onclick = $('[data-go2]', el).onclick = f.cv.onclick = toggle; seek.oninput = () => { const was = on; pause(); at(+seek.value); if (was) play(i); }; $$('[data-j]', el).forEach(b => b.onclick = () => { $('.after2', el)?.remove(); const d = +b.dataset.j, k = d > 0 ? heads.find(h => h > i) ?? B.length - 1 : [...heads].reverse().find(h => h < i - 1) ?? 0, was = on; pause(); at(k); if (was) play(k); });

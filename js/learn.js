@@ -28,7 +28,7 @@ export function plan(p) {
 }
 /** The steps around step i, for the tutor: in a long lesson the beginning is not what the student is asking about. */
 export const near = (p, i = 0) => p.summary.slice(Math.max(0, Math.min(i - 4, p.summary.length - 9))).map(s => `${s.h}: ${spoken(s, p.lang)}`).join('\n').slice(0, 3000);
-export function learn(root, p, { part, exit, openPage, title, child, book, said }) {
+export function learn(root, p, { part, exit, openPage, title, child, book, said, at: told, over }) {
   const key = `${p.book}:${p.no}`, steps = plan(p), qs = pool(p), rec = state.learn[key] ||= { step: 0, stars: 0 }; if (rec.v !== p.at) { if (rec.v || p.full) rec.step = 0; rec.v = p.at; } /* a lesson that was written again starts from the beginning */ let i = p.parts?.[part] ? part && steps.findIndex(s => s.k === 'part' && s.n === part) + 1 : rec.step >= steps.length - 1 || rec.done ? 0 : rec.step, stopStep = null, good = 0, all = 0, alive = true;
   root.innerHTML = `<div class="learn"><header><button class="ib" id="ln-x" aria-label="${L('বন্ধ করো', 'Close')}">${icon('x')}</button><div class="path" role="progressbar" aria-label="${esc(title)}"><i></i></div><button class="ib" id="ln-back" aria-label="${L('আগের ধাপ', 'Previous step')}">${icon('undo')}</button></header><div class="stagebox" id="ln-s"></div>${tutorOn() || config.preview ? `<button class="askme" id="ln-ask">${icon('q')} ${L('বুঝিনি, জিজ্ঞেস করি', 'I have a question')}</button><aside class="sheet" id="ln-sheet" hidden><div class="sheethead"><h2></h2><button class="ib" id="ln-sx" aria-label="${L('বন্ধ করো', 'Close')}">${icon('x')}</button></div><div class="sheetbody"></div></aside>` : ''}</div>`;
   const box = $('#ln-s'), mark = ok => { all++; if (ok) good++; };
@@ -46,7 +46,7 @@ export function learn(root, p, { part, exit, openPage, title, child, book, said 
   function words(t) { if (!hunt) return esc(t); let h = '', at = 0; for (const m of t.matchAll(hunt)) { if (shown.has(m[1])) continue; shown.add(m[1]); h += esc(t.slice(at, m.index)) + `<button class="gl" data-w="${esc(gloss.get(m[1]))}" data-n="${esc(m[1])}">${esc(m[0])}</button>`; at = m.index + m[0].length; } return h + esc(t.slice(at)); }
   const talk = (html, mood = '') => `<div class="talk">${child ? bird(mood) : ''}<div class="bubble">${html}</div></div>`;
   function show() {
-    stopStep?.(); stopStep = null; shut(); quiet(); if (!alive) return; const s = steps[i]; box.className = 'stagebox in-' + s.k; $('.path i', root).style.width = i / (steps.length - 1) * 100 + '%'; $('#ln-back').disabled = !i; scrollTo(0, 0);
+    stopStep?.(); stopStep = null; shut(); quiet(); if (!alive) return; const s = steps[i]; told?.(s.k === 'final' ? p.summary.length : steps.slice(0, i + 1).findLast(x => x.k === 'say')?.i ?? 0); box.className = 'stagebox in-' + s.k; $('.path i', root).style.width = i / (steps.length - 1) * 100 + '%'; $('#ln-back').disabled = !i; scrollTo(0, 0);
     if (s.k === 'hook') { box.innerHTML = `${talk(`<p class="big">${esc(p.hook || p.goal)}</p>`, 'think')}<p>${L('উত্তরটা মনে মনে ভাবো। তারপর চলো দেখি তুমি ঠিক ভেবেছিলে কি না।', 'Have a guess first. Then let us see if you were right.')}</p><p class="dim">${L('এই পাঠ শেষে:', 'By the end:')} ${esc(p.goal)}</p>${nextBtn(L('চলো শুরু করি', 'Let’s go'))}`; bind(); }
     if (s.k === 'part') { const N = p.parts.length, x = p.parts[s.n]; box.innerHTML = `${talk(`<p class="big">${L(`${num(N)} ভাগের ${num(s.n)} ভাগ শেষ!`, `Part ${s.n} of ${N} done!`)}</p>`, 'happy')}<p>${L('এরপর:', 'Next:')} <b>${esc(x.h)}</b></p><p class="dim">${L('এখন থামলেও ক্ষতি নেই, এখান থেকেই আবার শুরু হবে।', 'You can stop here. You will start again from this point.')}</p>${nextBtn(L('পরের ভাগে যাই', 'On to the next part'))}<button class="btn quiet wide" data-stop>${L('আজ এ পর্যন্ত', 'That is enough for today')}</button>`; bind(); $('[data-stop]', box).onclick = exit; }
     if (s.k === 'say') {
@@ -75,6 +75,7 @@ export function learn(root, p, { part, exit, openPage, title, child, book, said 
     }
   }
   function finish() {
+    over?.();
     const pc = all ? good / all : 1, stars = pc >= .85 ? 3 : pc >= .6 ? 2 : 1; const firstTime = !rec.done; rec.done ||= dayKey(); rec.stars = Math.max(rec.stars || 0, stars); rec.step = 0; if (firstTime) { G.lessonCards(p); award(20 * stars); } save(); sound('win');
     $('.path i', root).style.width = '100%';
     box.innerHTML = `<div class="finish">${child ? bird('happy') : ''}<div class="stars" role="img" aria-label="${L(`${num(stars)}টি ফুল`, `${stars} of 3 flowers`)}">${[1, 2, 3].map(n => icon('flower', n <= stars ? 'on' : '')).join('')}</div><p class="big">${[, L('শেষ করেছ! আরেকবার করলে আরও পাকা হবে।', 'You finished. One more go will make it stick.'), L('ভালো হয়েছে! দু-একটা জায়গা আবার দেখো।', 'Well done. One or two spots need another look.'), L('দারুণ! পাঠটা তোমার আয়ত্তে।', 'Excellent. This lesson is yours.')][stars]}</p>

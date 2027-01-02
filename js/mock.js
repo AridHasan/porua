@@ -1,5 +1,5 @@
 // Mock tests: choose any chapters, set the length, sit it like an exam, then see exactly what to fix.
-import { state, save, L, num, esc, $, $$, lessons, getPack, shuffle, toast, log, className } from './core.js';
+import { count } from './count.js'; import { state, save, L, num, esc, $, $$, lessons, getPack, shuffle, toast, log, className } from './core.js';
 import { poolFor, fresh, sawIt, extraSets, answered } from './bank.js';
 import { gen, topicsFor } from './gen.js';
 import { icon } from './icons.js';
@@ -59,7 +59,7 @@ function exam(main, go) {
 
 function mark(main, go, d) {
   let r = 0; const by = {}; d.qs.forEach((q, i) => { const ok = d.ans[i] === q.a; if (ok) r++; const c = by[q.ch] ||= { r: 0, n: 0, q }; c.n++; if (ok) c.r++; if (d.ans[i] !== undefined) answered(q, ok, { quiet: true }); else if (!q.id.startsWith('gen:')) sawIt(q); });
-  const rec = { d: Date.now(), t: d.t, spec: d.spec, n: d.qs.length, r, w: 0, wt: d.wr.flatMap(w => w.parts).reduce((a, p) => a + p.m, 0), by: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, [v.r, v.n]])), sub: d.qs.find(q => q.sub)?.sub }; state.mocks.push(rec); if (state.mocks.length > 200) state.mocks.shift(); state.draft = null; log('quiz', Object.keys(d.ans).length, 0); save();
+  const rec = { d: Date.now(), t: d.t, spec: d.spec, n: d.qs.length, r, w: 0, wt: d.wr.flatMap(w => w.parts).reduce((a, p) => a + p.m, 0), by: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, [v.r, v.n]])), sub: d.qs.find(q => q.sub)?.sub }; state.mocks.push(rec); count('t'); count('tr', r); count('tm', d.qs.length); if (state.mocks.length > 200) state.mocks.shift(); state.draft = null; log('quiz', Object.keys(d.ans).length, 0); save();
   const pc = Math.round(r / d.qs.length * 100), wrong = d.qs.map((q, i) => [q, d.ans[i]]).filter(([q, a]) => a !== q.a), weak = Object.entries(by).sort((a, b) => a[1].r / a[1].n - b[1].r / b[1].n)[0]; if (pc >= 60) sound('win');
   main.innerHTML = `<section class="wrap narrow"><h1>${L('ফলাফল', 'Your result')}</h1><p class="sum">${num(r)}/${num(d.qs.length)}</p><p class="big">${pc >= 80 ? L('চমৎকার প্রস্তুতি।', 'You are well prepared.') : pc >= 50 ? L(`ভালো। এবার ‘${esc(weak[0])}’ আরেকবার দেখো।`, `Good. Now go over “${esc(weak[0])}” again.`) : L(`‘${esc(weak[0])}’ দিয়ে শুরু করো, তারপর আবার পরীক্ষা দাও।`, `Start with “${esc(weak[0])}”, then try again.`)}</p>
     <h2>${L('অধ্যায় অনুযায়ী', 'By chapter')}</h2><div class="bars">${Object.entries(by).map(([k, v]) => `<div><span>${esc(k)}</span><i><b style="width:${v.r / v.n * 100}%"></b></i><em>${num(v.r)}/${num(v.n)}</em></div>`).join('')}</div>

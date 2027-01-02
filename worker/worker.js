@@ -1,8 +1,8 @@
 // Porua Worker: (1) passes NCTB PDFs to the reader, (2) runs the live tutor on an open model,
-// (3) keeps an online copy of each student's progress, (4) checks PINs and guardians' email codes, (5) serves the admin panel.
+// (3) keeps an online copy of each student's progress, (4) checks PINs and guardians' email codes, (5) serves the admin panel, (6) adds up visits for the statistics in the admin panel.
 // There is no API key in here. Keys live in your GitHub secrets and are passed to Cloudflare when this is set up.
-import { Gate, tidyPin } from './gate.js'; import { spoken } from '../js/tongue.js'; import { send, codeMail, askMail, page, canMail, capOf } from './mail.js'; import { admin } from './admin.js';
-export { Gate };
+import { Gate, tidyPin } from './gate.js'; import { spoken } from '../js/tongue.js'; import { send, codeMail, askMail, page, canMail, capOf } from './mail.js'; import { admin } from './admin.js'; import { Stats } from './stats.js';
+export { Gate, Stats };
 const SPEAK = { bn: 'LANGUAGE: always reply in simple, natural Bangla in Bengali script, and call the student তুমি. Do this even when the question, the notes or earlier messages are in English, or in Bangla typed with English letters. Put an English term in brackets only when it helps.', en: 'LANGUAGE: reply in simple English.', mix: 'LANGUAGE: this is an English course and the student asked in Bangla. Explain in simple Bangla in Bengali script, call the student তুমি, and keep the English words and example sentences being taught in English.' };
 const RULES = (cls, how) => `You are a patient study helper for a Class ${cls} student in Bangladesh who is reading an NCTB textbook.
 ${SPEAK[how]} Use words a Class ${cls} student knows. Keep it under 120 words. Plain text only: no Markdown, no LaTeX.
@@ -74,11 +74,13 @@ export default {
     try {
       const m = url.pathname.match(/^\/pdf\/([\w-]{20,60})$/);
       if (m && (req.method === 'GET' || req.method === 'HEAD')) return await pdf(m[1], req, env, cors, json);
+      const v = url.pathname.match(/^\/said\/(voices-\d{1,3})\/(s\.[\w.-]{8,160}\.m4a)$/); if (v && req.method === 'GET') return await recording(v[1], v[2], env, cors, json);
       if (url.pathname === '/health') return json({ ok: 1, mail: ready(env), admin: !!env.ADMIN_EMAILS, github: !!env.ADMIN_GH_TOKEN }); // only yes or no, for the setup list at #/status
       if (url.pathname === '/ask' && req.method === 'POST') return await ask(req, env, json);
       if (url.pathname === '/make' && req.method === 'POST') return await make(req, env, json);
       const a = url.pathname.match(/^\/(account|mail|admin)\/([a-z]+)$/);
-      if (a && req.method === 'POST') { if (a[1] === 'mail') return await mail(a[2], req, env, json); if (a[1] === 'admin') return await admin(a[2], await req.json().catch(() => ({})), env, json, o => gate(env, o), (id, o) => inside(env, id, o), o => tutor(env, o)); return await account(a[2], req, env, json); }
+      if (a && req.method === 'POST') { if (a[1] === 'mail') return await mail(a[2], req, env, json); if (a[1] === 'admin') return await admin(a[2], await req.json().catch(() => ({})), env, json, o => gate(env, o), (id, o) => inside(env, id, o), o => tutor(env, o), env.STATS ? o => numbers(env, o) : null); return await account(a[2], req, env, json); }
+      if (url.pathname === '/count' && req.method === 'POST') return await visits(req, env, json);
       if (url.pathname === '/report' && req.method === 'POST') return await report(req, env, json);
       return json({ code: 'not_found' }, 404);
     } catch (e) { console.error(e); return json({ code: 'error' }, 502); }
@@ -109,6 +111,12 @@ async function parent(req, url, env) {
   if (!ready(env)) return page('', null); const post = req.method === 'POST', f = post ? await req.formData() : url.searchParams, t = String(f.get('t') || '').slice(0, 900), o = await gate(env, { op: 'open', pass: t, why: 'parent' }); if (!o.id) return page('', null);
   const act = post && f.get('act'), d = await inside(env, o.id, act ? { op: 'allow', ok: act === 'yes' } : { op: 'peek' }); return page(t, d.code ? null : d, act === 'yes' ? 'ধন্যবাদ। কোর্সগুলো খুলে গেছে। Thank you, the courses are open.' : act ? 'কোর্সগুলো বন্ধ আছে। The courses are closed.' : '');
 }
+/** Totals from a visitor's phone. The address is only used to slow down floods and is not stored; of the place only the country is counted. */
+async function visits(req, env, json) {
+  if (!env.STATS) return json({ off: 1 }); if (env.LIMIT) { const { success } = await env.LIMIT.limit({ key: 'n' + ipOf(req) }); if (!success) return json({ code: 'slow' }, 429); } const raw = await req.text(); if (raw.length > 30000) return json({ code: 'big' }, 413); let b; try { b = JSON.parse(raw); } catch { return json({ code: 'bad' }, 400); }
+  return json(await numbers(env, { op: 'add', days: b?.days, cc: req.cf?.country || req.headers.get('CF-IPCountry') || '' }));
+}
+const numbers = async (env, o) => (await env.STATS.get(env.STATS.idFromName('stats')).fetch('https://stats/', { method: 'POST', body: JSON.stringify(o) })).json();
 async function report(req, env, json) {
   if (!env.GATE) return json({ code: 'off' }, 503); if (env.LIMIT) { const { success } = await env.LIMIT.limit({ key: 'r' + ipOf(req) }); if (!success) return json({ code: 'slow' }, 429); }
   const b = await req.json().catch(() => ({})); if (typeof b.k !== 'string' || !/^[\w-]{3,60}:\d{1,3}:[\w-]{1,20}$/.test(b.k)) return json({ code: 'bad' }, 400); return json(await gate(env, { op: 'report', k: b.k, q: String(b.q || '').slice(0, 300), why: ['wrong', 'unclear', 'offtopic'].includes(b.why) ? b.why : 'wrong' }));
@@ -169,6 +177,11 @@ async function make(req, env, json) {
   return json({ quiz });
 }
 
+/** The teacher's voice for a lesson, out of this repository's own releases and nowhere else. A recording never changes, so phones may keep it. */
+async function recording(tag, name, env, cors, json) {
+  if (!env.RELEASES) return json({ code: 'off' }, 503); const r = await fetch(`${env.RELEASES}/${tag}/${name}`, { cf: { cacheTtlByStatus: { '200-299': 2592000, '300-599': 0 }, cacheEverything: true } }); if (!r.ok) return json({ code: 'source' }, r.status === 404 ? 404 : 502);
+  const h = new Headers(cors); h.set('Content-Type', 'audio/mp4'); h.set('Cache-Control', 'public, max-age=31536000, immutable'); if (r.headers.get('Content-Length')) h.set('Content-Length', r.headers.get('Content-Length')); return new Response(r.body, { headers: h });
+}
 async function pdf(id, req, env, cors, json) {
   // Only books in the published catalogue are passed through, so this cannot be used as an open proxy.
   const cat = await fetch(env.CATALOG_URL, { cf: { cacheTtl: 600, cacheEverything: true } });

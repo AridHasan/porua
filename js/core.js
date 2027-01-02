@@ -146,9 +146,11 @@ export function shelfFor(cat, cls, stream) {
   const books = bank.filter((b, i) => bank.findIndex(x => x.id === b.id) === i);
   return { books, page: list[0]?.page || 'https://nctb.gov.bd/', year: list[0]?.year };
 }
+/** After the admin panel has been opened with its PIN, lessons of every class can be looked at until the page is loaded again. Students stay in their own class. */
+let owner = false; export const asOwner = () => { owner = true; };
 export function findBook(cat, id) {
   if (S.my[id]) return { id, ...S.my[id], cls: S.my[id].cls || S.me?.cls || 1, stream: S.me?.stream || 'bn', mine: true };
-  for (const s of cat.shelves) if (!S.me || s.classes.includes(+S.me.cls)) for (const b of s.books) for (const [k, st] of [['bn', s.stream === 'general' ? 'bn' : s.stream], ['en', 'en']])
+  for (const s of cat.shelves) if (!S.me || owner || s.classes.includes(+S.me.cls)) for (const b of s.books) for (const [k, st] of [['bn', s.stream === 'general' ? 'bn' : s.stream], ['en', 'en']])
     if (b[k]?.id === id) {
       const cls = s.classes.includes(+S.me?.cls) ? +S.me.cls : s.classes[0];
       const stream = k === 'bn' && S.me?.stream === 'en' && b.en?.id === id ? 'en' : st;

@@ -1,5 +1,5 @@
 // Decides which question a student gets next, and remembers how each one went.
-import { state, save, log, award, addCard, getPack, getJSON, testCounts, shiftPages, site, shuffle, L } from './core.js';
+import { state, save, log, award, addCard, getPack, getJSON, testCounts, shiftPages, site, shuffle, L } from './core.js'; import { count } from './count.js';
 const hash = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
 export const lessonKey = c => `${c.src || c.book?.id || c.book}:${c.no}`;
 /** All questions of a lesson, each with a steady id so progress survives new question sets. */
@@ -34,7 +34,7 @@ export function answered(it, ok, { quiet } = {}) {
   if (!it.id.startsWith('gen:')) { const r = state.q[it.id] ||= [0, 0, 0, 0]; r[ok ? 0 : 1]++; r[2] = ok ? 1 : 0; r[3] = Date.now(); }
   else { const r = state.q[it.id] ||= [0, 0, 0, 0]; r[ok ? 0 : 1]++; r[2] = ok ? 1 : 0; r[3] = Date.now(); }
   if (!ok && !it.id.startsWith('gen:')) addCard('m:' + it.id, it.q, `${it.o[it.a]}। ${it.why}`, it.bookId || it.key?.split(':')[0] || '');
-  if (!quiet) log('quiz', 1, 0); else save();
+  if (/^[\w-]{3,60}:\d{1,3}:[\w-]{1,20}$/.test(it.id)) { count('qn:' + it.id); if (!ok) count('qw:' + it.id); } if (!quiet) log('quiz', 1, 0); else save();
 }
 /** Goes up after two right in a row, down after two wrong in a row. */
 export function ladder(key) {
