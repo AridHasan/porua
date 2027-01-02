@@ -265,16 +265,16 @@
   "d": "2027-01-03",
   "n": 10
  },
- "waiting": 96,
+ "waiting": 90,
  "skipped": {
   "en": 0,
-  "weak": 2,
+  "weak": 1,
   "hidden": 0,
   "voice": 134,
   "soon": 51
  },
  "state": "limit",
- "at": "2027-01-02T19:37:14.665Z",
+ "at": "2027-01-02T19:53:39.597Z",
  "locked": false,
  "past": {
   "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG:1": [
@@ -325,15 +325,6 @@
     391
    ],
    "took": 47,
-   "cores": 4
-  },
-  "11XMAbQI93iXo6apCxLQJ1zBn_dLpGNzk:1": {
-   "at": "2027-01-02T15:28:27.871Z",
-   "sec": [
-    549,
-    518
-   ],
-   "took": 91,
    "cores": 4
   },
   "14dVD8wr3oNC3c2euW03vYAOiv82YwPUB:1": {
@@ -470,14 +461,6 @@
    "took": 628,
    "cores": 4
   },
-  "1Cv232kDl_jlDS8hTd-N-U4QeVKWou_9S:1": {
-   "at": "2027-01-02T14:14:04.661Z",
-   "sec": [
-    393
-   ],
-   "took": 60,
-   "cores": 4
-  },
   "1cWVHe0b2_dMhpqpEdQel8Mz_KJfVGtKV:1": {
    "at": "2027-01-02T01:32:07.859Z",
    "sec": [
@@ -522,15 +505,6 @@
     416
    ],
    "took": 86,
-   "cores": 4
-  },
-  "1e2v1xwOeHqWojEGm0p1_fHSi04U7IzOT:1": {
-   "at": "2027-01-02T18:23:47.006Z",
-   "sec": [
-    462,
-    612
-   ],
-   "took": 106,
    "cores": 4
   },
   "1eoAX_RkCjVTIwQ4hHjRLeP-Kc0MMCekm:1": {
@@ -747,25 +721,6 @@
     361
    ],
    "took": 103,
-   "cores": 4
-  },
-  "1MykWS3xBv9cZQARnJaIm7lLUeFt8A1Xx:1": {
-   "at": "2027-01-02T16:28:28.751Z",
-   "sec": [
-    356,
-    355,
-    417
-   ],
-   "took": 154,
-   "cores": 4
-  },
-  "1ndPs7bGmYtmh_BmylQlb1k-osU-tUQXl:1": {
-   "at": "2027-01-02T15:25:21.598Z",
-   "sec": [
-    349,
-    294
-   ],
-   "took": 86,
    "cores": 4
   },
   "1NFPUkVodkruItC_WjjJZcfn8gARIMECd:1": {
@@ -1000,14 +955,6 @@
     504
    ],
    "took": 516,
-   "cores": 4
-  },
-  "1uydJyH8HjT1lgeFHpjiL6p0xcRlsRGql:1": {
-   "at": "2027-01-02T14:06:55.011Z",
-   "sec": [
-    355
-   ],
-   "took": 53,
    "cores": 4
   },
   "1W2cPX4XKw_AFwgrVf00uyr3oyRaYaiVe:1": {
