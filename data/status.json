@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-02T15:03:27.790Z",
+ "at": "2027-01-02T15:24:02.011Z",
  "running": true,
  "books": 461,
  "done": 254,
@@ -215,50 +215,98 @@
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
  "chapters": 254,
- "problems": 6,
+ "problems": 0,
  "models": {
   "gemini-3.1-flash-lite": {
    "calls": 1268,
    "tokens": 6408845
   },
   "gemini-3.5-flash-lite": {
-   "calls": 1150,
-   "tokens": 6263929
+   "calls": 1151,
+   "tokens": 6267383
   },
   "gemma-4-31b-it": {
-   "calls": 487,
-   "tokens": 1337037
+   "calls": 490,
+   "tokens": 1346447
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1411,
-   "tokens": 3475188
+   "calls": 1412,
+   "tokens": 3476333
   },
   "gemini-4-hydrogen": {
    "calls": 19,
    "tokens": 149090
   },
   "gemini-3.8-flash": {
-   "calls": 33,
-   "tokens": 199820
+   "calls": 34,
+   "tokens": 204294
   },
   "gemini-decision-2": {
-   "calls": 823,
-   "tokens": 4667630
+   "calls": 835,
+   "tokens": 4696102
   },
   "gemini-decision-1": {
    "calls": 243,
    "tokens": 1590708
   },
   "gemini-3.6-flash": {
-   "calls": 20,
-   "tokens": 118001
+   "calls": 21,
+   "tokens": 121887
+  },
+  "gemini-3.1-flash-lite (paid)": {
+   "calls": 5,
+   "tokens": 31111
+  },
+  "gemini-3.1-flash-lite (paid 2)": {
+   "calls": 5,
+   "tokens": 32111
+  },
+  "gemini-3.1-flash-lite (paid 3)": {
+   "calls": 0,
+   "tokens": 0
+  },
+  "gemini-3.1-flash-lite (paid 4)": {
+   "calls": 15,
+   "tokens": 63524
+  },
+  "gemini-3.5-flash-lite (paid 3)": {
+   "calls": 0,
+   "tokens": 0
+  },
+  "gemini-3.5-flash-lite (paid)": {
+   "calls": 1,
+   "tokens": 788
+  },
+  "gemini-3.5-flash-lite (paid 2)": {
+   "calls": 2,
+   "tokens": 4235
+  },
+  "gemini-3.5-flash-lite (paid 4)": {
+   "calls": 5,
+   "tokens": 22924
   }
  },
  "paid": {
-  "on": false,
-  "day": 0,
-  "spent": 0,
-  "why": "nokey"
+  "on": true,
+  "keys": [
+   {
+    "on": true,
+    "calls": 6
+   },
+   {
+    "on": true,
+    "calls": 7
+   },
+   {
+    "on": false,
+    "calls": 0,
+    "why": "limit"
+   },
+   {
+    "on": true,
+    "calls": 20
+   }
+  ]
  },
  "log": [
   {
