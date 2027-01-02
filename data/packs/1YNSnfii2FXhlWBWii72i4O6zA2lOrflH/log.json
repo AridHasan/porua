@@ -76,5 +76,119 @@
   "pics": 7,
   "ex": 7,
   "v": 2
+ },
+ "2": {
+  "at": "2027-01-02T18:03:44.813Z",
+  "title": "Congratulations! Well Done!",
+  "from": 9,
+  "to": 11,
+  "pages": 3,
+  "read": 3,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 9,
+    "to": 11,
+    "steps": 14,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 14,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 13,
+  "found": [
+   {
+    "p": 9,
+    "t": "Lily goes to a school in Dhaka and her parents live in a small town in Tangail district."
+   },
+   {
+    "p": 9,
+    "t": "Lily calls her father over the telephone to tell him she got an A in her English test."
+   },
+   {
+    "p": 9,
+    "t": "Rahul is a good singer who loves to sing folk songs and is quite popular with the young generation."
+   },
+   {
+    "p": 9,
+    "t": "He meets his cousin Nina and tells her that his new album of Lalon's songs has been a hit."
+   },
+   {
+    "p": 10,
+    "t": "Manzoor is a student of Class Six in a government high school in Rajbari."
+   },
+   {
+    "p": 10,
+    "t": "He won the first prize in an inter-school essay competition held on Independence Day."
+   },
+   {
+    "p": 10,
+    "t": "Language Focus explains that when we are glad to hear good news we use expressions like Congratulations!, Well done!, That is marvelous!, That is wonderful!, and Great!."
+   },
+   {
+    "p": 10,
+    "t": "Exercise A1 discusses the meanings of generation, album, and hit as used in the conversations and notes that album and hit have more than one meaning."
+   },
+   {
+    "p": 11,
+    "t": "Bobby asks Sujan why he did not come to school last week, and Sujan replies he had the flu and was in bed."
+   },
+   {
+    "p": 11,
+    "t": "Shakil asks Manik why he is quiet, and Manik says he lost the pen his father gave him."
+   },
+   {
+    "p": 11,
+    "t": "Shanu asks Munira about the result, and Munira says she failed her math test."
+   },
+   {
+    "p": 11,
+    "t": "Exercise B2 asks what to say to somebody who has won a lottery, lost a football match, congratulated you on a good result, been ill, or been selected for a music programme on TV."
+   },
+   {
+    "p": 11,
+    "t": "Exercise B3 makes short conversations on those situations."
+   }
+  ],
+  "left": [],
+  "readIn": 720,
+  "writtenIn": 643,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    1,
+    13,
+    707
+   ],
+   "3d": [
+    1,
+    7,
+    25
+   ],
+   "check": [
+    2,
+    16,
+    13
+   ],
+   "add": [
+    1,
+    13,
+    9
+   ]
+  },
+  "score": 85,
+  "before": 91,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 10,
+  "ex": 14,
+  "v": 2
  }
 }

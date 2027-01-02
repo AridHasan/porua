@@ -1,0 +1,776 @@
+{
+ "book": "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH",
+ "no": 2,
+ "title": "Congratulations! Well Done!",
+ "lang": "en",
+ "from": 9,
+ "to": 11,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T18:03:44.813Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Your friend tells you they lost their favorite pen at school. What do you say to them?",
+ "goal": "You can respond properly to good news and bad news in English conversations.",
+ "summary": [
+  {
+   "h": "Lily shares her happy test result with her father over the phone",
+   "t": "Imagine you get a top grade in your exam and want your parents to hear the good news right now. Lily goes to a school in Dhaka while her parents live in a small town in Tangail district. She picks up the phone to call her father and tells him she got an A in her English test.",
+   "ex": "When you score high marks in your school test, you run home to tell your mother first.",
+   "slip": "Some think you only share bad news by phone. In truth, sharing happy news is the best reason to call.",
+   "key": "Share your happy achievements with the people who love you.",
+   "show": {
+    "k": "flow",
+    "title": "Lily shares her result",
+    "a": [
+     "School in Dhaka",
+     "Gets an A grade",
+     "Picks up phone",
+     "Calls Tangail"
+    ],
+    "b": [
+     "Lily studies hard every single day",
+     "Her English test paper returns with an A",
+     "She wants to share the joy quickly",
+     "She tells her father the good news"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Rahul shares the success of his new folk song album with Nina",
+   "t": "Think of a popular singer whose tunes you hear on the radio every day. Rahul is a good singer who loves to sing folk songs and is quite popular with the young generation. He meets his cousin Nina on the street and tells her that his new album of Lalon's songs has been a hit.",
+   "ex": "Your friend might tell you about a new cartoon video that everyone is watching on YouTube.",
+   "key": "Singers share their new music success with family and friends.",
+   "show": {
+    "k": "compare",
+    "title": "Rahul and Nina | Meeting on the street",
+    "a": [
+     "Person",
+     "Music style",
+     "News shared"
+    ],
+    "b": [
+     "Rahul",
+     "Folk songs",
+     "New album is a hit"
+    ],
+    "c": [
+     "Nina",
+     "Cousin",
+     "Listens to the news"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Expressing happiness when someone shares good news",
+   "t": "When a friend tells you something wonderful like getting an A in an exam, you feel glad for them. You share their joy by saying expressions like Congratulations or Well done. These words show that you are happy about their success.",
+   "ex": "When Lily told her father she got an A in English, her father said Well done!",
+   "slip": "Some think you do not need to reply to good news. In fact, you should always say thank you or thanks.",
+   "key": "Say congratulations or well done when you hear good news.",
+   "show": {
+    "k": "flow",
+    "title": "Responding to good news",
+    "a": [
+     "Good news heard",
+     "Feel glad",
+     "Say congratulations",
+     "Other says thanks"
+    ],
+    "b": [
+     "Friend tells exam result",
+     "Share their joy",
+     "Say well done or great",
+     "Reply with thank you"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Saying sorry when someone shares bad news",
+   "t": "When someone tells you something unhappy like failing a test or losing a dear item, you feel sad for them. You show your sympathy by saying I am sorry to hear that or That is bad luck. These words let them know you care about their trouble.",
+   "ex": "When Munira said she failed her math test, Shanu said Oh, that is bad luck!",
+   "slip": "Some think you must say a long reply to bad news. In fact, the other person usually says nothing in response.",
+   "key": "Say I am sorry to hear that when you hear bad news.",
+   "show": {
+    "k": "flow",
+    "title": "Responding to bad news",
+    "a": [
+     "Bad news heard",
+     "Feel sympathy",
+     "Say sorry to hear that",
+     "Other listens"
+    ],
+    "b": [
+     "Friend lost a pen",
+     "Feel sad for them",
+     "Say I am so sorry",
+     "No reply needed"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Understanding different meanings of words like album and hit",
+   "t": "Some English words have more than one meaning depending on how they are used. An album can be a book for photographs or a collection of recorded songs. A hit can mean a successful song or album, or a physical blow with a hand.",
+   "ex": "Rahul's new album of Lalon's songs was a big hit with the young generation.",
+   "slip": "Some think every English word has only one fixed meaning. In fact, many common words change meaning in different sentences.",
+   "key": "Words like album and hit can have multiple meanings in conversation.",
+   "show": {
+    "k": "compare",
+    "title": "Album | Hit",
+    "a": [
+     "First meaning",
+     "Second meaning"
+    ],
+    "b": [
+     "Book for photos",
+     "Successful song"
+    ],
+    "c": [
+     "Collection of songs",
+     "Physical blow"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Practising everyday dialogues in pairs",
+   "t": "To speak English well, you must practise conversations with a partner. Take turns playing different roles such as a parent and child or two school friends. Speaking out loud helps your tongue get used to new expressions.",
+   "ex": "Manzoor and Raj practised talking about the essay competition on the way to school.",
+   "slip": "Some think reading silently is enough to learn speaking. In fact, speaking aloud with a partner is necessary.",
+   "key": "Practise dialogues in pairs to improve your speaking skills.",
+   "p": 10
+  },
+  {
+   "h": "Manzoor wins the first prize in an Independence Day essay competition",
+   "t": "Picture a big school hall full of students clapping for a writing champion on a national holiday. Manzoor is a student of Class Six in a government high school in Rajbari. He wrote a brilliant essay about our country and won the first prize in an inter-school essay competition held on Independence Day.",
+   "ex": "You might draw a fine picture for a school art contest and win a blue ribbon.",
+   "slip": "Some think only older students win prizes. In reality, Class Six students can win big contests too.",
+   "key": "Hard work in school competitions brings great prizes.",
+   "show": {
+    "k": "flow",
+    "title": "Manzoor wins the prize",
+    "a": [
+     "School in Rajbari",
+     "Independence Day",
+     "Writing competition",
+     "First prize"
+    ],
+    "b": [
+     "Manzoor studies in Class Six",
+     "The country celebrates a special national day",
+     "He joins an essay contest with other schools",
+     "His hard work wins the top award"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "We use special joyful words when someone tells us good news",
+   "t": "When a friend tells you they passed a hard test, your face lights up with a big smile. Language Focus explains that when we are glad to hear good news we use expressions like Congratulations!, Well done!, That is marvelous!, That is wonderful!, and Great!.",
+   "ex": "When your teammate scores a goal in a football match, you shout out loud, Great!",
+   "slip": "Some stay silent when friends win. We must use warm words to show we care.",
+   "key": "Use joyful phrases like Congratulations! and Well done! for good news.",
+   "show": {
+    "k": "parts",
+    "title": "Joyful expressions",
+    "a": [
+     "Congratulations!",
+     "Well done!",
+     "That is marvelous!",
+     "That is wonderful!",
+     "Great!"
+    ],
+    "b": [
+     "Used for big achievements",
+     "Praising someone's good action",
+     "Showing deep amazement",
+     "Expressing pure joy",
+     "Short and happy praise"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Exercise A1 explores different meanings of words like generation, album, and hit",
+   "t": "Look at a word in your dictionary that has more than one meaning depending on how you use it. Exercise A1 discusses the meanings of generation, album, and hit as used in the conversations and notes that album and hit have more than one meaning.",
+   "ex": "The word 'bat' can mean a flying animal at night or a wooden stick used in cricket.",
+   "slip": "Many think every word has only one meaning. In fact, many English words change meaning in different places.",
+   "key": "Words like album and hit can mean different things in different sentences.",
+   "p": 10
+  },
+  {
+   "h": "Bobby asks Sujan about his absence due to the flu",
+   "t": "When your bench at school stays empty for many days, you worry about your sick friend. Bobby asks Sujan why he did not come to school last week. Sujan replies he had the flu and was in bed.",
+   "ex": "You stay home under a blanket when a bad cold makes your head ache.",
+   "slip": "Some think staying home means playing games. When you have the flu, you must rest in bed.",
+   "key": "Sujan missed school last week because he was sick in bed with the flu.",
+   "p": 11
+  },
+  {
+   "h": "Shakil finds out why Manik is quiet after losing his father's pen",
+   "t": "Notice how a friend sits quietly in the corner when they lose something very precious. Shakil asks Manik why he is quiet. Manik says he lost the pen his father gave him.",
+   "ex": "You feel sad when you misplace the new geometry box your mother bought for your birthday.",
+   "slip": "Some think being quiet is just bad mood. Often a lost special item makes a child sad.",
+   "key": "Manik is quiet because he lost the special pen his father gave him.",
+   "show": {
+    "k": "flow",
+    "title": "Why Manik is quiet",
+    "a": [
+     "Manik looks quiet",
+     "Shakil asks why",
+     "Loses special pen",
+     "Gift from father"
+    ],
+    "b": [
+     "He sits alone without talking",
+     "Friend shows care and asks",
+     "His favorite pen is gone",
+     "It was a special present from his dad"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Shanu asks Munira about her math test result and hears bad news",
+   "t": "Think of opening your report card and seeing a score lower than you hoped for. Shanu asks Munira about the result. Munira says she failed her math test.",
+   "ex": "You feel gloomy when your spelling test score shows three red cross marks.",
+   "slip": "Some hide their low grades from friends. Honest friends share both good and bad school news.",
+   "key": "Munira shares her sad news that she failed her math test.",
+   "p": 11
+  },
+  {
+   "h": "Exercise B2 teaches what to say for different life situations",
+   "t": "Imagine choosing the right polite words when a friend wins a prize or gets sick. Exercise B2 asks what to say to somebody who has won a lottery, lost a football match, congratulated you on a good result, been ill, or been selected for a music programme on TV.",
+   "ex": "When your cousin falls off his bicycle, you run up to ask if he is hurt badly.",
+   "slip": "Some say nothing when friends are sad. We must always speak kind words of comfort.",
+   "key": "Match your words to the exact situation your friend faces.",
+   "show": {
+    "k": "parts",
+    "title": "Situations in Exercise B2",
+    "a": [
+     "Won a lottery",
+     "Lost a football match",
+     "Congratulated you",
+     "Been ill",
+     "Selected for TV music"
+    ],
+    "b": [
+     "Say that is wonderful!",
+     "Say hard luck",
+     "Say thank you",
+     "Say hope you feel better",
+     "Say congratulations"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Exercise B3 builds short dialogues for various everyday situations",
+   "t": "Practice speaking with a partner so talking in English feels easy and natural. Exercise B3 makes short conversations on those situations where students take turns asking and answering in pairs.",
+   "ex": "You practice greeting your English teacher clearly before entering the classroom door.",
+   "slip": "Some read dialogues silently without speaking. You must speak out loud to learn English well.",
+   "key": "Short paired conversations build confidence in speaking English.",
+   "show": {
+    "k": "flow",
+    "title": "Practising dialogues",
+    "a": [
+     "Choose a situation",
+     "First student speaks",
+     "Second student replies",
+     "Switch roles"
+    ],
+    "b": [
+     "Pick illness or winning a prize",
+     "Ask a question or share news",
+     "Give the proper polite answer",
+     "Practice again with a new topic"
+    ]
+   },
+   "p": 11
+  }
+ ],
+ "words": [
+  {
+   "w": "congratulations",
+   "m": "an expression of praise for an achievement"
+  },
+  {
+   "w": "album",
+   "m": "a collection of recorded music or photographs"
+  },
+  {
+   "w": "hit",
+   "m": "a very successful song or work"
+  },
+  {
+   "w": "generation",
+   "m": "people born around the same time"
+  },
+  {
+   "w": "sympathy",
+   "m": "feeling sorrow for someone else's misfortune"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do you say when someone wins a prize?",
+   "a": "Congratulations! Well done!"
+  },
+  {
+   "q": "What do you say when someone is ill?",
+   "a": "I am sorry to hear that."
+  },
+  {
+   "q": "What does Lily say to her father?",
+   "a": "Hello, Baba!"
+  },
+  {
+   "q": "What did Manzoor win an award for?",
+   "a": "An essay competition."
+  },
+  {
+   "q": "What does album mean besides a collection of songs?",
+   "a": "A book for photographs."
+  },
+  {
+   "q": "What does the other person usually say after bad news?",
+   "a": "Nothing."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the title of Lesson 2?",
+   "o": [
+    "Hello, Friends!",
+    "Congratulations! Well Done!",
+    "My School Days",
+    "Good Morning"
+   ],
+   "a": 1,
+   "why": "The lesson header on page 1 is Congratulations! Well Done! The others are incorrect titles.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Where do Lily's parents live?",
+   "o": [
+    "In Dhaka city",
+    "In a small town in Tangail district",
+    "In Rajbari",
+    "In Sylhet"
+   ],
+   "a": 1,
+   "why": "Page 1 states Lily goes to school in Dhaka and her parents live in a small town in Tangail district.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What exam result did Lily get?",
+   "o": [
+    "An A in English",
+    "A B in Math",
+    "An A in Bangla",
+    "A C in Science"
+   ],
+   "a": 0,
+   "why": "Lily tells her father she got an A in her English test.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is Rahul's profession?",
+   "o": [
+    "He is a teacher",
+    "He is a singer",
+    "He is a doctor",
+    "He is a writer"
+   ],
+   "a": 1,
+   "why": "Page 1 mentions Rahul is a good singer who loves to sing folk songs.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Whose songs were in Rahul's new hit album?",
+   "o": [
+    "Rabindranath Tagore",
+    "Kazi Nazrul Islam",
+    "Lalon",
+    "Hasan Raja"
+   ],
+   "a": 2,
+   "why": "Rahul says his new album of Lalon's songs has been a hit.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Who did Rahul meet and talk to about his album?",
+   "o": [
+    "His father Baba",
+    "His cousin Nina",
+    "His friend Raj",
+    "His classmate Sujan"
+   ],
+   "a": 1,
+   "why": "Page 1 and 2 state Rahul came across his cousin Nina and started a conversation.",
+   "p": 9,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Where is Manzoor's school located?",
+   "o": [
+    "In Dhaka",
+    "In Rajbari",
+    "In Tangail",
+    "In Khulna"
+   ],
+   "a": 1,
+   "why": "Manzoor is a student in a government high school in Rajbari.",
+   "p": 10,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What expression should you use when you hear good news?",
+   "o": [
+    "I am sorry to hear that",
+    "That is bad luck",
+    "Congratulations!",
+    "Leave me alone"
+   ],
+   "a": 2,
+   "why": "The language focus box on page 2 states we use Congratulations! or Well done! for good news.",
+   "p": 10,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "How does a person usually respond when you congratulate them?",
+   "o": [
+    "By saying Thanks or Thank you",
+    "By saying I am sorry",
+    "By saying nothing at all",
+    "By crying"
+   ],
+   "a": 0,
+   "why": "Page 2 says the other person usually says Thanks or Thank you in return.",
+   "p": 10,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Why didn't Sujan come to school last week?",
+   "o": [
+    "He went to Tangail",
+    "He had the flu and was in bed",
+    "He was writing an essay",
+    "He was singing folk songs"
+   ],
+   "a": 1,
+   "why": "Sujan tells Bobby on page 3 that he had the flu and was in bed most of the time.",
+   "p": 11,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What did Manik lose that made him feel quiet?",
+   "o": [
+    "His math test",
+    "A pen given by his father",
+    "His essay notebook",
+    "His telephone"
+   ],
+   "a": 1,
+   "why": "Manik says he lost the pen his father gave him.",
+   "p": 11,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What did Munira fail in?",
+   "o": [
+    "Her English test",
+    "Her math test",
+    "An essay competition",
+    "A music programme"
+   ],
+   "a": 1,
+   "why": "Munira tells Shanu on page 3 that she has failed in her math test.",
+   "p": 11,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What do you say when you hear bad news like failing a test?",
+   "o": [
+    "Congratulations!",
+    "That's wonderful!",
+    "I'm sorry to hear that",
+    "Thank you"
+   ],
+   "a": 2,
+   "why": "Page 3 language focus states we say I'm sorry to hear that or That's bad luck.",
+   "p": 11,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "What does the other person usually say in response to bad news?",
+   "o": [
+    "Thank you",
+    "Nothing",
+    "Congratulations",
+    "Goodbye"
+   ],
+   "a": 1,
+   "why": "Page 3 states that in response to bad news, the other person usually doesn't say anything.",
+   "p": 11,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "What is another meaning of the word album?",
+   "o": [
+    "A sports match",
+    "A book for photographs",
+    "A musical instrument",
+    "A telephone call"
+   ],
+   "a": 1,
+   "why": "An album can be a collection of songs or a book for holding photographs.",
+   "p": 10,
+   "lv": 2,
+   "s": 4
+  }
+ ],
+ "fill": [
+  {
+   "t": "When you hear good news, you can say ___!",
+   "o": [
+    "Congratulations",
+    "Goodbye",
+    "Sorry"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "When you hear bad news, you can say I am ___ to hear that.",
+   "o": [
+    "sorry",
+    "glad",
+    "happy"
+   ],
+   "a": 0,
+   "s": 3
+  }
+ ],
+ "match": [
+  [
+   "Won an A in English",
+   "Lily"
+  ],
+  [
+   "Singer of Lalon's songs",
+   "Rahul"
+  ],
+  [
+   "Won an essay competition",
+   "Manzoor"
+  ],
+  [
+   "Had the flu last week",
+   "Sujan"
+  ],
+  [
+   "Lost a dear pen",
+   "Manik"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Good News Expressions",
+   "Bad News Expressions"
+  ],
+  "items": [
+   [
+    "Congratulations!",
+    0
+   ],
+   [
+    "Well done!",
+    0
+   ],
+   [
+    "That's marvelous!",
+    0
+   ],
+   [
+    "I'm sorry to hear that",
+    1
+   ],
+   [
+    "That's bad luck",
+    1
+   ],
+   [
+    "Great!",
+    0
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in making a phone call to share good news",
+  "items": [
+   "Pick up the telephone",
+   "Dial the family member's number",
+   "Say hello and greet them",
+   "Share the good news about your exam result"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Your friend Tamim comes to school looking very happy because he just won first place in a district drawing competition.",
+   "parts": [
+    {
+     "q": "What expression should you use to congratulate Tamim?",
+     "m": 1,
+     "a": "Congratulations! or Well done!"
+    },
+    {
+     "q": "How would Tamim likely respond to your congratulations?",
+     "m": 2,
+     "a": "Tamim would likely say 'Thanks' or 'Thank you'."
+    },
+    {
+     "q": "Write a short two-line dialogue between you and Tamim.",
+     "m": 3,
+     "a": "You: Congratulations on winning the drawing competition! Tamim: Thank you so much, I am very happy!"
+    },
+    {
+     "q": "Explain why it is important to share our friends' happiness when they achieve success.",
+     "m": 4,
+     "a": "Sharing our friends' happiness builds strong bonds of friendship and shows that we care about their hard work and achievements."
+    }
+   ]
+  },
+  {
+   "stem": "Your classmate Rina looks sad because she lost her new geometry box on the way to school.",
+   "parts": [
+    {
+     "q": "What expression should you use when Rina tells you the bad news?",
+     "m": 1,
+     "a": "I'm sorry to hear that."
+    },
+    {
+     "q": "What does Rina usually say in response to your sympathy?",
+     "m": 2,
+     "a": "Rina usually doesn't say anything in response."
+    },
+    {
+     "q": "Write a short two-line dialogue between you and Rina.",
+     "m": 3,
+     "a": "Rina: I lost my new geometry box today. You: Oh, I'm sorry to hear that. How did you lose it?"
+    },
+    {
+     "q": "Explain how expressing sympathy helps someone who has received bad news.",
+     "m": 4,
+     "a": "Expressing sympathy lets the person know they are not alone in their trouble, which brings comfort and emotional support during a difficult moment."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do you share your exam results with your parents when you come home from school in Bangladesh?",
+  "What do you say to your classmate when they drop and break their pencil box?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What do you do?",
+   "text": "Your friend comes to you with a beaming smile and says she won the first prize in the school drawing competition. What do you say?",
+   "options": [
+    {
+     "t": "Congratulations! Well done!",
+     "ok": true,
+     "say": "Your friend smiles brighter and says thank you."
+    },
+    {
+     "t": "I am sorry to hear that.",
+     "ok": false,
+     "say": "Your friend looks confused because winning is good news."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 3,
+   "title": "tap everything that you say when hearing bad news",
+   "text": "Choose the correct expressions for bad news.",
+   "options": [
+    {
+     "t": "That is bad luck!",
+     "ok": true,
+     "say": "Correct, this shows sympathy for trouble."
+    },
+    {
+     "t": "I am sorry to hear that.",
+     "ok": true,
+     "say": "Correct, this shows you care about sadness."
+    },
+    {
+     "t": "Congratulations!",
+     "ok": false,
+     "say": "Incorrect, this is only for good news."
+    },
+    {
+     "t": "Great!",
+     "ok": false,
+     "say": "Incorrect, this expresses happiness."
+    },
+    {
+     "t": "Well done!",
+     "ok": false,
+     "say": "Incorrect, this praises success."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 9
+  }
+ ]
+}
