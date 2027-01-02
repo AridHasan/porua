@@ -124,16 +124,16 @@
   "d": "2027-01-02",
   "n": 10
  },
- "waiting": 69,
+ "waiting": 72,
  "skipped": {
   "en": 0,
   "weak": 1,
   "hidden": 0,
-  "voice": 130,
+  "voice": 127,
   "soon": 48
  },
  "state": "limit",
- "at": "2027-01-02T15:20:08.571Z",
+ "at": "2027-01-02T15:22:13.858Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -753,6 +753,33 @@
     421
    ],
    "took": 89,
+   "cores": 4
+  },
+  "1no194Cu3J30Fb5xdo7vGARsUrg3phNjC:1": {
+   "at": "2027-01-02T15:19:40.607Z",
+   "sec": [
+    528,
+    553
+   ],
+   "took": 133,
+   "cores": 4
+  },
+  "1DKTsv2_DGyiwt4ww04_XBe2cpOhba96L:1": {
+   "at": "2027-01-02T15:20:42.709Z",
+   "sec": [
+    531,
+    511
+   ],
+   "took": 88,
+   "cores": 4
+  },
+  "1DbGzdD085o5V-1XAP_-6rsAkXbAtbZJj:1": {
+   "at": "2027-01-02T15:21:52.852Z",
+   "sec": [
+    323,
+    397
+   ],
+   "took": 92,
    "cores": 4
   }
  },
