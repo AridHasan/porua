@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-02T00:27:26.556Z",
+  "at": "2027-01-02T16:49:05.528Z",
   "title": "An Introduction to Technical Education",
   "from": 6,
   "to": 15,
@@ -13,116 +13,78 @@
    {
     "from": 6,
     "to": 15,
-    "steps": 29,
+    "steps": 19,
     "q": 16,
     "asked": 16,
-    "d3": 1
+    "d3": 2
    }
   ],
-  "steps": 29,
+  "steps": 19,
   "q": 16,
-  "d3": 1,
+  "d3": 2,
   "pagesAdded": [
    6,
    15
   ],
-  "facts": 22,
-  "added": 11,
+  "facts": 0,
+  "added": 7,
   "found": [
    {
     "p": 6,
-    "t": "Chapter One is An Introduction to Technical Education."
-   },
-   {
-    "p": 6,
-    "t": "Pictures show electrical wiring, providing care to patients, making clothes, working on computers, building houses, and preparing food."
+    "t": "The chapter aims to help students demonstrate a positive attitude."
    },
    {
     "p": 7,
-    "t": "Rimi sees electricians, auto mechanics, computer technicians, solar technicians, and plumbers working."
+    "t": "Features of technical education include creativity and career preparation."
+   },
+   {
+    "p": 8,
+    "t": "Safety precautions include following instructions of teacher or guardian."
    },
    {
     "p": 9,
-    "t": "Fields of technical education and training in Bangladesh include construction technology for buildings and roads; electrical and electronics technology for wiring and appliances; mechanical and automo"
-   },
-   {
-    "p": 10,
-    "t": "Existing technical fields and respective trades in Bangladesh include Construction, Electrical, Mechanics and Automobile, Agriculture, Garments, Information Technology, Food, and Health Care."
+    "t": "Fields include tourism and hospitality for culinary arts and hotel management."
    },
    {
     "p": 10,
     "t": "Thinking about interests and skills early helps choose the preferred technical field and trade."
    },
    {
-    "p": 11,
-    "t": "Rimon loved learning new things, repairing toys, and examining old radios and fans, which led him to enroll in technical education at school and master solar power."
-   },
-   {
-    "p": 11,
-    "t": "Pictures show opening a broken toy, making a bag on an electric sewing machine, looking inside an old radio, opening a small fan, working on a computer, hands-on training at an institute, and working "
-   },
-   {
     "p": 13,
-    "t": "Tools used in technical education include scissors for cutting thread and cloth, wrench for nuts and bolts, utility knife for cutting wire and tape, multimeter for measuring current and voltage, measu"
-   },
-   {
-    "p": 13,
-    "t": "Each tool requires specific safety precautions such as keeping sharp edges away from the body and adjusting jaws correctly."
+    "t": "Tools include cable and wire stripper for connecting wires and glue gun for joining paper and wood."
    },
    {
     "p": 14,
-    "t": "Additional tools include digital vernier caliper for accurately measuring diameter and depth with a clean jaw, cordless electric screwdriver for quickly loosening and tightening screws with a suitable"
+    "t": "Additional tools include cordless electric screwdriver and digital weight machine."
    }
   ],
-  "left": [
-   {
-    "p": 6,
-    "t": "Chapter One is An Introduction to Technical Education."
-   },
-   {
-    "p": 6,
-    "t": "Pictures show electrical wiring, providing care to patients, making clothes, working on computers, building houses, and preparing food."
-   },
-   {
-    "p": 7,
-    "t": "Rimi sees electricians, auto mechanics, computer technicians, solar technicians, and plumbers working."
-   },
-   {
-    "p": 11,
-    "t": "Pictures show opening a broken toy, making a bag on an electric sewing machine, looking inside an old radio, opening a small fan, working on a computer, hands-on training at an institute, and working "
-   }
-  ],
-  "readIn": 17,
-  "writtenIn": 97,
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 1377,
   "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemini-decision-2",
+  "checkedBy": "gemini-3.1-flash-lite",
   "clock": {
-   "read": [
-    1,
-    17,
-    0
-   ],
    "3d": [
     1,
-    7,
-    0
+    76,
+    249
    ],
    "add": [
-    5,
-    16,
-    24
+    2,
+    29,
+    8
    ],
    "check": [
-    5,
-    1,
-    0
+    2,
+    2,
+    599
    ]
   },
-  "score": 96,
+  "score": 98,
   "before": 69,
-  "better": "gemini-3.5-flash-lite",
-  "pics": 26,
-  "ex": 29,
+  "better": "gemini-3.6-flash",
+  "pics": 14,
+  "ex": 19,
   "v": 2
  }
 }

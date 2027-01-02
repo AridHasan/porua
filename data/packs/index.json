@@ -11921,10 +11921,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 96,
-    "pic": 5,
-    "miss": 4,
-    "again": 0
+    "score": 98,
+    "pic": 3
    }
   ],
   "pages": 78,
@@ -12431,10 +12429,10 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 100,
+    "score": 95,
     "pic": 0,
-    "miss": 28,
-    "again": 0
+    "miss": 8,
+    "again": 1
    }
   ],
   "pages": 210,
@@ -13821,10 +13819,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 100,
-    "pic": 5,
-    "miss": 19,
-    "again": 1
+    "score": 97,
+    "pic": 6
    }
   ],
   "pages": 122,
@@ -18222,10 +18218,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 100,
-    "pic": 4,
-    "miss": 42,
-    "again": 0
+    "score": 99,
+    "pic": 5
    }
   ],
   "pages": 122,
@@ -19265,9 +19259,7 @@
     "full": 1,
     "v": 2,
     "score": 100,
-    "pic": 3,
-    "miss": 4,
-    "again": 0,
+    "pic": 4,
     "of": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli"
    }
   ],
@@ -19421,9 +19413,7 @@
     "full": 1,
     "v": 2,
     "score": 100,
-    "pic": 3,
-    "miss": 4,
-    "again": 0
+    "pic": 4
    }
   ],
   "pages": 322,
@@ -20055,7 +20045,22 @@
  },
  "1NzlNrBjutJtt_bSY7iVVuSBWToXN_hxE": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি এবং আমাদের বাংলাদেশ",
+    "from": 6,
+    "to": 27,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0,
+    "miss": 14,
+    "again": 0
+   }
+  ],
   "pages": 194,
   "toc": [
    {
@@ -20101,11 +20106,30 @@
     "to": 193
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Information and Communication Technology and Our Bangladesh",
+    "from": 6,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 8,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 194,
   "toc": [
    {
@@ -20151,11 +20175,31 @@
     "to": 193
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ZZQ-5noOn1tMnOIObuDQ0fySKSddp2b8": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি এবং আমাদের বাংলাদেশ",
+    "from": 6,
+    "to": 27,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0,
+    "miss": 14,
+    "again": 0,
+    "of": "1NzlNrBjutJtt_bSY7iVVuSBWToXN_hxE"
+   }
+  ],
   "pages": 194,
   "toc": [
    {
@@ -20203,7 +20247,11 @@
   ],
   "tv": 2,
   "same": "1NzlNrBjutJtt_bSY7iVVuSBWToXN_hxE",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1chUAGyXaXIA5_a5OyDMf8SWTbTs8BIqa": {
   "class": 9,
@@ -20459,7 +20507,20 @@
  },
  "1KjRb1Ck7ZFQCFUojPzkw6-yfq5Ec-fhM": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সুস্থ জীবনের জন্য শারীরিক শিক্ষা",
+    "from": 5,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1
+   }
+  ],
   "pages": 170,
   "toc": [
    {
@@ -20524,7 +20585,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1QHCC1lVxOQeh4l_VJvLmsElinLZCMYnq": {
   "class": 9,
@@ -21347,14 +21412,626 @@
  "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN": {
   "class": 9,
   "chapters": [],
-  "pages": 342
+  "pages": 342,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সেট ও ফাংশন",
+    "from": 6,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "বীজগণিতিক রাশি",
+    "from": 43,
+    "to": 67
+   },
+   {
+    "no": 3,
+    "title": "পিথাগোরাসের উপপাদ্যের বিস্তৃতি",
+    "from": 68,
+    "to": 86
+   },
+   {
+    "no": 4,
+    "title": "জ্যামিতিক অঙ্কন",
+    "from": 87,
+    "to": 100
+   },
+   {
+    "no": 5,
+    "title": "সমীকরণ",
+    "from": 101,
+    "to": 127
+   },
+   {
+    "no": 6,
+    "title": "অসমতা",
+    "from": 128,
+    "to": 140
+   },
+   {
+    "no": 7,
+    "title": "অসীম ধারা",
+    "from": 141,
+    "to": 150
+   },
+   {
+    "no": 8,
+    "title": "ত্রিকোণমিতি",
+    "from": 151,
+    "to": 197
+   },
+   {
+    "no": 9,
+    "title": "সূচকীয় ও লগারিদমীয় ফাংশন",
+    "from": 198,
+    "to": 227
+   },
+   {
+    "no": 10,
+    "title": "দ্বিপদী বিস্তৃতি",
+    "from": 228,
+    "to": 243
+   },
+   {
+    "no": 11,
+    "title": "স্থানাঙ্ক জ্যামিতি",
+    "from": 244,
+    "to": 275
+   },
+   {
+    "no": 12,
+    "title": "সমতলীয় ভেক্টর",
+    "from": 276,
+    "to": 291
+   },
+   {
+    "no": 13,
+    "title": "ঘন জ্যামিতি",
+    "from": 292,
+    "to": 310
+   },
+   {
+    "no": 14,
+    "title": "সম্ভাবনা",
+    "from": 311,
+    "to": 332
+   }
+  ],
+  "tv": 2
  },
  "1-ZOC9095bvvISqBEqH47MPM12_40pWEy": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 354,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Set and Function",
+    "from": 6,
+    "to": 45
+   },
+   {
+    "no": 2,
+    "title": "Algebraic Expression",
+    "from": 46,
+    "to": 72
+   },
+   {
+    "no": 3,
+    "title": "Extension of Pythagoras' Theorem",
+    "from": 73,
+    "to": 94
+   },
+   {
+    "no": 4,
+    "title": "Geometric Constructions",
+    "from": 95,
+    "to": 108
+   },
+   {
+    "no": 5,
+    "title": "Equation",
+    "from": 109,
+    "to": 137
+   },
+   {
+    "no": 6,
+    "title": "Inequality",
+    "from": 138,
+    "to": 151
+   },
+   {
+    "no": 7,
+    "title": "Infinite Series",
+    "from": 152,
+    "to": 162
+   },
+   {
+    "no": 8,
+    "title": "Trigonometry",
+    "from": 163,
+    "to": 209
+   },
+   {
+    "no": 9,
+    "title": "Exponential and Logarithmic Function",
+    "from": 210,
+    "to": 240
+   },
+   {
+    "no": 10,
+    "title": "Binomial Expansion",
+    "from": 241,
+    "to": 256
+   },
+   {
+    "no": 11,
+    "title": "Coordinate Geometry",
+    "from": 257,
+    "to": 292
+   },
+   {
+    "no": 12,
+    "title": "Coplanar Vectors",
+    "from": 293,
+    "to": 309
+   },
+   {
+    "no": 13,
+    "title": "Solid Geometry",
+    "from": 310,
+    "to": 330
+   },
+   {
+    "no": 14,
+    "title": "Probability",
+    "from": 331,
+    "to": 342
+   }
+  ],
+  "tv": 2
  },
  "1A0k0agTjSRvHvhnMiqYjToeaACV_O1rL": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 322,
+  "toc": [
+   {
+    "no": 1,
+    "title": "জীববিজ্ঞান ও শ্রেণিবিন্যাস পাঠ",
+    "from": 6,
+    "to": 21
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1oLEm6SuhC4kg1iH4I2XzUe1nL1AzpBYn": {
+  "class": 9,
+  "chapters": [],
+  "pages": 230,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভূগোল ও পরিবেশ",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "মহাবিশ্ব ও আমাদের পৃথিবী",
+    "from": 13,
+    "to": 35
+   },
+   {
+    "no": 3,
+    "title": "মানচিত্র পঠন ও ব্যবহার",
+    "from": 36,
+    "to": 51
+   },
+   {
+    "no": 4,
+    "title": "পৃথিবীর অভ্যন্তরীণ ও বাহ্যিক গঠন",
+    "from": 52,
+    "to": 73
+   },
+   {
+    "no": 5,
+    "title": "বায়ুমণ্ডল",
+    "from": 74,
+    "to": 95
+   },
+   {
+    "no": 6,
+    "title": "বারিমণ্ডল",
+    "from": 96,
+    "to": 109
+   },
+   {
+    "no": 7,
+    "title": "জনসংখ্যা",
+    "from": 110,
+    "to": 130
+   },
+   {
+    "no": 8,
+    "title": "মানববসতি",
+    "from": 131,
+    "to": 141
+   },
+   {
+    "no": 9,
+    "title": "সম্পদ ও অর্থনৈতিক কার্যাবলি",
+    "from": 142,
+    "to": 149
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশের ভৌগোলিক বিবরণ",
+    "from": 150,
+    "to": 164
+   },
+   {
+    "no": 11,
+    "title": "বাংলাদেশের সম্পদ ও শিল্প",
+    "from": 165,
+    "to": 184
+   },
+   {
+    "no": 12,
+    "title": "বাংলাদেশের যোগাযোগ ব্যবস্থা ও বাণিজ্য",
+    "from": 185,
+    "to": 197
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশের উন্নয়ন কর্মকাণ্ড ও পরিবেশের ভারসাম্য",
+    "from": 198,
+    "to": 207
+   },
+   {
+    "no": 14,
+    "title": "বাংলাদেশের প্রাকৃতিক দুর্যোগ",
+    "from": 208,
+    "to": 222
+   },
+   {
+    "no": 15,
+    "title": "টেকসই উন্নয়ন-অভীষ্ট (এসডিজি)",
+    "from": 223,
+    "to": 229
+   }
+  ],
+  "tv": 2
+ },
+ "1tiGhESve4aiIdmEaIDmDHGs9ksgKIsxP": {
+  "class": 9,
+  "chapters": [],
+  "pages": 269,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Geography and Environment",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "The Universe and Our Earth",
+    "from": 14,
+    "to": 40
+   },
+   {
+    "no": 3,
+    "title": "Map Reading and Its Uses",
+    "from": 41,
+    "to": 58
+   },
+   {
+    "no": 4,
+    "title": "Internal and External Structure of the Earth",
+    "from": 59,
+    "to": 85
+   },
+   {
+    "no": 5,
+    "title": "Atmosphere",
+    "from": 86,
+    "to": 110
+   },
+   {
+    "no": 6,
+    "title": "Hydrosphere",
+    "from": 111,
+    "to": 124
+   },
+   {
+    "no": 7,
+    "title": "Population",
+    "from": 125,
+    "to": 148
+   },
+   {
+    "no": 8,
+    "title": "Human Settlements",
+    "from": 149,
+    "to": 161
+   },
+   {
+    "no": 9,
+    "title": "Resources and Economic Activities",
+    "from": 162,
+    "to": 171
+   },
+   {
+    "no": 10,
+    "title": "Geographical Description of Bangladesh",
+    "from": 172,
+    "to": 188
+   },
+   {
+    "no": 11,
+    "title": "Resources and Industries of Bangladesh",
+    "from": 189,
+    "to": 212
+   },
+   {
+    "no": 12,
+    "title": "Transport System and Trade of Bangladesh",
+    "from": 213,
+    "to": 228
+   },
+   {
+    "no": 13,
+    "title": "Development Activities and Environmental Balance in Bangladesh",
+    "from": 229,
+    "to": 240
+   },
+   {
+    "no": 14,
+    "title": "Natural Disaster of Bangladesh",
+    "from": 241,
+    "to": 257
+   },
+   {
+    "no": 15,
+    "title": "Sustainable Development Goals (SDG)",
+    "from": 258,
+    "to": 268
+   }
+  ],
+  "tv": 2
+ },
+ "11NpfqQsdfikP-qZrRizYcg2yoqzWhvy6": {
+  "class": 9,
+  "chapters": [],
+  "pages": 342,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সেট ও ফাংশন",
+    "from": 6,
+    "to": 42
+   },
+   {
+    "no": 2,
+    "title": "বীজগণিতিক রাশি",
+    "from": 43,
+    "to": 67
+   },
+   {
+    "no": 3,
+    "title": "পিথাগোরাসের উপপাদ্যের বিস্তৃতি",
+    "from": 68,
+    "to": 86
+   },
+   {
+    "no": 4,
+    "title": "জ্যামিতিক অঙ্কন",
+    "from": 87,
+    "to": 100
+   },
+   {
+    "no": 5,
+    "title": "সমীকরণ",
+    "from": 101,
+    "to": 127
+   },
+   {
+    "no": 6,
+    "title": "অসমতা",
+    "from": 128,
+    "to": 140
+   },
+   {
+    "no": 7,
+    "title": "অসীম ধারা",
+    "from": 141,
+    "to": 150
+   },
+   {
+    "no": 8,
+    "title": "ত্রিকোণমিতি",
+    "from": 151,
+    "to": 197
+   },
+   {
+    "no": 9,
+    "title": "সূচকীয় ও লগারিদমীয় ফাংশন",
+    "from": 198,
+    "to": 227
+   },
+   {
+    "no": 10,
+    "title": "দ্বিপদী বিস্তৃতি",
+    "from": 228,
+    "to": 243
+   },
+   {
+    "no": 11,
+    "title": "স্থানাঙ্ক জ্যামিতি",
+    "from": 244,
+    "to": 275
+   },
+   {
+    "no": 12,
+    "title": "সমতলীয় ভেক্টর",
+    "from": 276,
+    "to": 291
+   },
+   {
+    "no": 13,
+    "title": "ঘন জ্যামিতি",
+    "from": 292,
+    "to": 310
+   },
+   {
+    "no": 14,
+    "title": "সম্ভাবনা",
+    "from": 311,
+    "to": 332
+   }
+  ],
+  "tv": 2,
+  "same": "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN",
+  "by": 0
+ },
+ "1P7UGqKmDb9Tk-JrsDoV5eqZ133rcGlSG": {
+  "class": 9,
+  "chapters": [],
+  "pages": 149,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অর্থনীতি পরিচয়",
+    "from": 6,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "অর্থনীতির গুরুত্বপূর্ণ ধারণাসমূহ",
+    "from": 20,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "উপযোগ, চাহিদা, যোগান ও ভারসাম্য",
+    "from": 33,
+    "to": 45
+   },
+   {
+    "no": 4,
+    "title": "উৎপাদন ও সংগঠন",
+    "from": 46,
+    "to": 57
+   },
+   {
+    "no": 5,
+    "title": "বাজার",
+    "from": 58,
+    "to": 69
+   },
+   {
+    "no": 6,
+    "title": "জাতীয় আয় ও এর পরিমাপ",
+    "from": 70,
+    "to": 78
+   },
+   {
+    "no": 7,
+    "title": "অর্থ ও ব্যাংক ব্যবস্থা",
+    "from": 79,
+    "to": 99
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশের অর্থনীতি",
+    "from": 100,
+    "to": 116
+   },
+   {
+    "no": 9,
+    "title": "বাংলাদেশের গুরুত্বপূর্ণ অর্থনৈতিক প্রসঙ্গ",
+    "from": 117,
+    "to": 132
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশ সরকারের অর্থমব্যবস্থা",
+    "from": 133,
+    "to": 148
+   }
+  ],
+  "tv": 2
+ },
+ "1dsO7tF11VIhRInx8Lkf9I1DQeXul-vbM": {
+  "class": 9,
+  "chapters": [],
+  "pages": 173,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Economics",
+    "from": 6,
+    "to": 21
+   },
+   {
+    "no": 2,
+    "title": "The Important Ideas of Economics",
+    "from": 22,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "Utility, Demand, Supply, and Equilibrium",
+    "from": 38,
+    "to": 53
+   },
+   {
+    "no": 4,
+    "title": "Production and Organisation",
+    "from": 54,
+    "to": 69
+   },
+   {
+    "no": 5,
+    "title": "Market",
+    "from": 70,
+    "to": 82
+   },
+   {
+    "no": 6,
+    "title": "National Income and Its Measurement",
+    "from": 83,
+    "to": 93
+   },
+   {
+    "no": 7,
+    "title": "Money and Banking System",
+    "from": 94,
+    "to": 115
+   },
+   {
+    "no": 8,
+    "title": "The Economy of Bangladesh",
+    "from": 116,
+    "to": 134
+   },
+   {
+    "no": 9,
+    "title": "Important Economic Issues in Bangladesh",
+    "from": 135,
+    "to": 153
+   },
+   {
+    "no": 10,
+    "title": "The Public Finance of Bangladesh Government",
+    "from": 154,
+    "to": 172
+   }
+  ],
+  "tv": 2
  }
 }

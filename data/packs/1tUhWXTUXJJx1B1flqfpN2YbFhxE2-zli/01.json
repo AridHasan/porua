@@ -8,7 +8,7 @@
  "by": "gemini-3.5-flash-lite",
  "checkedBy": "gemma-4-26b-a4b-it",
  "made": "2027-01-02",
- "at": "2027-01-02T11:33:00.810Z",
+ "at": "2027-01-02T16:49:17.403Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -17,96 +17,77 @@
  "goal": "You will be able to identify all five kinds of nouns, distinguish singular and plural numbers, determine genders, form possessive cases, and spot nouns in apposition in English sentences.",
  "summary": [
   {
-   "h": "A noun is a naming word for persons, places or things",
-   "t": "Look around your desk and name everything you see, like a pen, a book, or your friend Rahim. Every single person, place, animal or thing has a name we use to talk about it. In grammar, any word that acts as a name for a person, place or thing is called a noun.",
-   "ex": "In Dhaka, students read books.",
-   "slip": "Many think only concrete physical items can be nouns, forgetting that abstract ideas and qualities are also nouns.",
-   "key": "A noun is a word that names a person, place or thing.",
+   "h": "A noun is a naming word for any person, place or thing",
+   "t": "Look around your desk and name a pen, a book or your friend Rahim. Every person, place, animal, thing or idea has a name we use to talk about it. In grammar, any word that names a person, place or thing is called a noun. Nouns fall into five kinds: proper, common, collective, material and abstract. Watch out: 'Run' is an action, not a noun, unless it names something like 'a quick run'.",
+   "ex": "In Dhaka, students read books about honesty.",
+   "slip": "Many students think only physical objects you can touch are nouns, forgetting that ideas and qualities like honesty are nouns too.",
+   "key": "Any word that names a person, place, thing or idea is a noun.",
    "show": {
     "k": "parts",
-    "title": "William Shakespeare was a great writer",
+    "title": "William Shakespeare was a great writer in England.",
     "a": [
      "William Shakespeare",
-     "poet",
      "writer",
-     "popularity"
+     "England"
     ],
     "b": [
-     "Proper noun name",
-     "Common noun person",
-     "Common noun person",
-     "Abstract noun quality"
+     "Proper noun (person)",
+     "Common noun (person)",
+     "Proper noun (place)"
     ]
    },
-   "p": 6
+   "p": 6,
+   "pic": {
+    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-0-d27d0e79.jpg",
+    "p": 6,
+    "w": 655,
+    "h": 620,
+    "cap": "Portrait of William Shakespeare"
+   }
   },
   {
    "h": "Proper nouns name particular persons, places or things",
-   "t": "Think of your own name or the specific city where you live, like Rajshahi or Dhaka. These names belong to one specific person or place and do not refer to just any city or person. A proper noun is the name of a particular person, place or thing and always starts with a capital letter.",
-   "ex": "Padma is a big river in Bangladesh.",
-   "slip": "Some think plural-looking names like the Maldives or the United Nations are plural nouns, but they are singular in number.",
-   "key": "Proper nouns name specific particulars and start with capital letters.",
+   "t": "In the sentence 'Rajshahi sits on the Padma', both Rajshahi and Padma name one exact place. They do not mean just any city or any river in Bangladesh. A proper noun is the name of a particular person, place or thing. It begins with a capital letter, even in the middle of a sentence. Writing 'the padma' with a small p looks right to some, but it is wrong.",
+   "ex": "Alamgir is a professor of History in Chattogram.",
+   "slip": "Some think plural-looking names like The Maldives or The United Nations take plural verbs, but they are singular proper nouns.",
+   "key": "Proper nouns name one particular person, place or thing and take a capital letter.",
    "show": {
     "k": "compare",
     "title": "Proper Noun | Common Noun",
     "a": [
-     "Example 1",
-     "Example 2",
-     "Capitalisation"
+     "Specific city",
+     "Specific river",
+     "Specific subject",
+     "Capital letter"
     ],
     "b": [
      "Rajshahi",
+     "Padma",
      "History",
-     "Always capital letter"
+     "Always starts with capital"
     ],
     "c": [
      "city",
+     "river",
      "subject",
-     "Small letter unless at start"
+     "Small letter inside sentence"
     ]
    },
    "p": 7,
    "pic": {
-    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-1-2c7d2e88.jpg",
+    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-1-e6f20d61.jpg",
     "p": 7,
     "w": 720,
-    "h": 400,
-    "cap": "Building with flags"
+    "h": 405,
+    "cap": "The United Nations building in New York"
    }
   },
   {
-   "h": "Some proper nouns look plural in form but act as singular in number",
-   "t": "Look at a country name like Bangladesh, which is singular and takes a singular verb. Now look at the name of island countries like the Philippines on your world map. They end with an s and look plural, but they still name only one single country. When a proper noun takes a plural shape like this, grammarians call it a plural proper noun that remains singular in number.",
-   "ex": "The United Nations sends food aid to our country every year.",
-   "slip": "Many students think a word ending in s must take a plural verb. In fact, names like the Philippines take a singular verb.",
-   "key": "Some proper nouns look plural but take a singular verb.",
-   "show": {
-    "k": "compare",
-    "title": "Form | Number",
-    "a": [
-     "The Maldives",
-     "The Philippines",
-     "The United Nations"
-    ],
-    "b": [
-     "Plural shape with an s",
-     "Plural shape with an s",
-     "Plural shape with an s"
-    ],
-    "c": [
-     "Singular island nation",
-     "Singular island nation",
-     "Singular organization"
-    ]
-   },
-   "p": 7
-  },
-  {
-   "h": "Common nouns refer to any person, place or thing of a class",
-   "t": "Look at all the girls in your classroom or all the cities in the world. Instead of naming one specific girl or city, you use a word that applies to any member of that same class. A common noun refers to every person, place or thing of the same class or kind.",
-   "ex": "London is a big city.",
-   "slip": "Some confuse common nouns with proper nouns, forgetting that common nouns name general classes while proper nouns name particulars.",
-   "key": "Common nouns name any general person, place or thing of a class.",
+   "h": "Common nouns name any general person, place or thing of a class",
+   "t": "Look at the girls in your classroom or the cities across Bangladesh. Words like 'girl' and 'city' fit any member of that group, not one special one. A common noun names any person, place or thing of the same class or kind. Unlike proper nouns, common nouns can be singular or plural, like city and cities. If you say 'There are two Ragibs here', even a name acts as a common noun.",
+   "ex": "Nasima is a bright student in a local college in Sylhet.",
+   "slip": "Some students capitalize common nouns like Teacher or City in mid-sentence, but only proper nouns take capitals there.",
+   "key": "Common nouns name any general member of a class, not a specific one.",
    "show": {
     "k": "tree",
     "title": "Common Nouns",
@@ -116,267 +97,149 @@
      "Thing"
     ],
     "b": [
-     "girl, student",
-     "city, college",
-     "book, pen"
+     "girl, student, teacher",
+     "city, village, college",
+     "book, pen, rickshaw"
     ]
    },
    "p": 8
   },
   {
-   "h": "Collective nouns name a group of people or things as a whole",
-   "t": "Imagine a group of soldiers marching together or players in a sports match forming a squad. When individual people or things are taken together to form a single unit, we call it a collection. A collective noun is the name of a collection or group of people or things taken together as one whole.",
-   "ex": "The cricket team won the match.",
-   "slip": "Some think collective nouns always take singular verbs, but they can take plural verbs when members act individually.",
-   "key": "Collective nouns represent a group of individuals as a single whole.",
+   "h": "Collective nouns name a group of people or things as one whole",
+   "t": "Watch a group of players on a field or soldiers marching together as one squad. Instead of naming each person, we use one word for the whole group together. A collective noun names a collection of people or things taken as one single whole. When the group acts as one unit, it takes a singular verb like 'the team wins'. Saying 'the team are arguing' is only right when members act separately, not together.",
+   "ex": "Salam's brother joined the Bangladesh army while his cousin serves in the government.",
+   "slip": "Some think collective nouns always take singular verbs, yet they take plural verbs when members act individually.",
+   "key": "A collective noun names a whole group of people or things as one unit.",
    "show": {
     "k": "parts",
-    "title": "Collective Nouns",
+    "title": "The committee praised our cricket team.",
     "a": [
-     "army",
-     "team",
-     "committee"
+     "committee",
+     "cricket team"
     ],
     "b": [
-     "group of soldiers",
-     "group of players",
-     "group of members"
+     "Collective noun (group of members)",
+     "Collective noun (group of players)"
     ]
    },
-   "p": 8
-  },
-  {
-   "h": "Collective nouns can be singular or plural based on the action",
-   "t": "Imagine a school committee sitting together to decide the annual sports prize. When the group acts as one single unit, we treat it as singular. When the members act separately as individuals, we use a plural verb with it.",
-   "ex": "The jury was unanimous in its final verdict.",
-   "slip": "Many think a collective noun must always take a singular verb. It can take a plural verb when members act apart.",
-   "key": "Collective nouns take singular or plural verbs depending on unity.",
    "p": 8
   },
   {
    "h": "Material nouns name substances and uncountable masses",
-   "t": "Touch a piece of gold jewellery or pour some milk into a cup in your kitchen. These items have weight and physical substance, but you cannot count them as separate individual pieces like books. A material noun names a material, substance or mass that has weight but cannot be counted.",
-   "ex": "Water is essential for life.",
-   "slip": "Students often try to pluralize material nouns like milks or golds, but they are uncountable mass nouns.",
-   "key": "Material nouns name uncountable substances or masses.",
+   "t": "Touch a gold bangle or pour some milk into a cup in your kitchen. These things have weight and take up space, yet you cannot count them one by one. A material noun names a substance or mass that has weight but cannot be counted. It covers solids like iron, liquids like oil, and gases like oxygen. You can say 'two cups of tea', but saying 'two teas' for the liquid is wrong.",
+   "ex": "Mrs. Rahman bought rice, sugar and mustard oil at a market in Khulna.",
+   "slip": "Students often add 's' to material nouns like milks or golds, forgetting that mass substances are uncountable.",
+   "key": "Material nouns name uncountable substances that have weight, like gold, milk or air.",
    "show": {
-    "k": "flow",
-    "title": "States of Material Nouns",
+    "k": "tree",
+    "title": "Material Nouns by State",
     "a": [
      "Solid",
      "Liquid",
-     "Gaseous"
+     "Gas"
     ],
     "b": [
-     "gold, silver",
-     "milk, oil, tea",
-     "oxygen"
+     "gold, silver, sugar",
+     "milk, oil, water",
+     "oxygen, nitrogen"
     ]
    },
    "p": 9
   },
   {
    "h": "Abstract nouns name qualities, states or concepts without physical form",
-   "t": "Think of how much you admire a brave freedom fighter or someone who always tells the truth. Bravery and honesty are qualities you can observe in actions, but you cannot touch, weigh or see them as physical objects. An abstract noun is the name of a quality, state or concept that has no material form, shape or size.",
-   "ex": "Everybody loves kindness.",
-   "slip": "Some look for a physical shape for abstract nouns, forgetting they represent intangible qualities or concepts.",
-   "key": "Abstract nouns name intangible qualities, states or concepts.",
+   "t": "Think of a brave freedom fighter or a friend who always tells the truth. You see bravery and honesty in their actions, yet you cannot touch or weigh them. An abstract noun names a quality, state or concept with no physical form, shape or size. Words like freedom, kindness and childhood are all abstract nouns because they live only in thought. Do not confuse 'honest' with 'honesty': 'honest' describes someone, while 'honesty' is the noun.",
+   "ex": "Mr. Haque is a freedom fighter in Sirajganj admired for his sincerity and courage.",
+   "slip": "Students often mistake adjectives like 'brave' or 'kind' for abstract nouns, which are 'bravery' and 'kindness'.",
+   "key": "Abstract nouns name qualities, states or ideas you cannot see, touch or weigh.",
    "show": {
     "k": "parts",
-    "title": "Abstract Nouns",
+    "title": "Kindness and honesty bring true freedom.",
     "a": [
-     "bravery",
+     "Kindness",
      "honesty",
      "freedom"
     ],
     "b": [
-     "quality of being brave",
-     "quality of being honest",
-     "state of being free"
-    ]
-   },
-   "p": 9
-  },
-  {
-   "h": "Material nouns name uncountable substances that possess weight",
-   "t": "Touch the iron grill of your classroom window or breathe in the invisible oxygen around you. These substances have weight and physical presence, but you cannot count them as one iron or two oxygens. We call them material nouns because they are uncountable masses.",
-   "ex": "We need clean water to survive the hot summer days in Dhaka.",
-   "slip": "Students often try to make material nouns plural by adding an s. Uncountable masses have no plural form.",
-   "key": "Material nouns name uncountable substances that have weight.",
-   "show": {
-    "k": "tree",
-    "title": "Material Nouns",
-    "a": [
-     "Solid",
-     "Liquid",
-     "Gaseous"
-    ],
-    "b": [
-     "Gold or iron",
-     "Water or milk",
-     "Oxygen or nitrogen"
+     "Abstract noun (quality)",
+     "Abstract noun (quality)",
+     "Abstract noun (state)"
     ]
    },
    "p": 9
   },
   {
    "h": "Singular and plural numbers show one or more than one",
-   "t": "Count your pencil in your hand, then count all the pencils in your pencil box. When a noun denotes only one person or thing, it is singular. When it denotes more than one person or thing, it is plural.",
-   "ex": "The student has many books.",
-   "slip": "Some think all plural nouns end in s, forgetting irregular plurals like children or men.",
-   "key": "Singular means one, plural means more than one.",
+   "t": "Hold one pencil in your hand, then count all the pencils inside your box. A noun naming only one person or thing is in the singular number. A noun naming more than one person or thing is in the plural number. Number is the grammatical form that shows whether a noun or pronoun is one or more. Notice that verbs change with number too: 'one child plays', but 'two children play'.",
+   "ex": "Karim has one rickshaw in Bogura, while his uncle owns five rickshaws.",
+   "slip": "Some students think all plurals end in 's', forgetting irregular plurals like 'children', 'men' and 'teeth'.",
+   "key": "Singular means one; plural means more than one.",
    "show": {
     "k": "compare",
     "title": "Singular | Plural",
     "a": [
-     "Teacher",
-     "Child",
-     "Book"
+     "One teacher",
+     "One child",
+     "One book",
+     "Verb match"
     ],
     "b": [
      "teacher",
      "child",
-     "book"
+     "book",
+     "The student reads"
     ],
     "c": [
      "teachers",
      "children",
-     "books"
+     "books",
+     "The students read"
     ]
    },
    "p": 10,
    "pic": {
-    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-9-c66fc67d.jpg",
+    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-6-00599771.jpg",
     "p": 10,
     "w": 720,
-    "h": 347,
-    "cap": "Books and a boy"
+    "h": 477,
+    "cap": "A stack of books and a boy drawing"
    }
   },
   {
    "h": "Plurals are formed by adding s, es, ies, ves or changing vowels",
-   "t": "Take a word like boy and add s to make boys, or take box and add es to make boxes. If a noun ends in a consonant and y, drop y and add ies like baby to babies. For words ending in f or fe, drop them and add ves like calf to calves. Some plurals change internal vowels like foot to feet or man to men.",
-   "ex": "The thief stole the leaves.",
-   "slip": "Students often add s to words ending in y after consonants instead of changing to ies.",
-   "key": "Form plurals according to the ending letters of the singular noun.",
+   "t": "Most singular nouns form plurals simply by adding 's', like boy to boys. Nouns ending in s, ss, sh, ch or x take 'es', like box to boxes. If a noun ends in a consonant plus 'y', drop 'y' and add 'ies', like babies. For many nouns ending in 'f' or 'fe', change the ending to 'ves', like calf to calves. Some nouns change inside vowels instead, like foot to feet, man to men and tooth to teeth. Watch out: 'monkey' ends in vowel plus 'y', so 'monkies' is wrong; write 'monkeys'.",
+   "ex": "In Cox's Bazar, two thieves hid behind the dry leaves near the shelves.",
+   "slip": "Students often write 'ladys' or 'monkies', forgetting that only consonant + y changes to 'ies' while vowel + y keeps 'y'.",
+   "key": "Check the last letters of a singular noun before adding s, es, ies or ves.",
    "show": {
     "k": "flow",
-    "title": "Plural Formation Rules",
+    "title": "How Singular Nouns Become Plural",
     "a": [
      "Most nouns",
-     "Ending s, ss, sh, ch, x",
-     "Ending consonant + y",
-     "Ending f / fe"
+     "End in s, ss, sh, ch, x",
+     "Consonant + y",
+     "End in f / fe",
+     "Vowel change"
     ],
     "b": [
-     "Add s",
-     "Add es",
-     "Drop y, add ies",
-     "Drop f/fe, add ves"
+     "Add s (boys)",
+     "Add es (boxes)",
+     "Drop y, add ies (babies)",
+     "Change to ves (calves)",
+     "Change inside vowel (feet)"
     ]
    },
    "p": 11
   },
   {
-   "h": "Compound words form plurals by changing their main part",
-   "t": "Take a word made of two parts joined together, like a father-in-law visiting your home. When another relative joins him, you change the main person to form the plural rather than the last word. This special way of adding the plural s to the principal word is how compound nouns change.",
-   "ex": "The passers-by stopped to watch the cricket match in the street.",
-   "slip": "Students often add s to the very end of every compound word like passer-bys. The correct plural is passers-by.",
-   "key": "Change the main part of a compound word to make it plural.",
-   "show": {
-    "k": "parts",
-    "title": "fathers-in-law",
-    "a": [
-     "father",
-     "in",
-     "law"
-    ],
-    "b": [
-     "Main noun made plural",
-     "Preposition stays unchanged",
-     "Noun stays unchanged"
-    ]
-   },
-   "p": 12
-  },
-  {
-   "h": "Nouns ending in is change to es for their plural form",
-   "t": "Write down a scientific word like a medical diagnosis given by a doctor in a hospital. When a foreign noun ends with the letters i and s, you drop that ending and put es in its place. This vowel shift turns the singular word into a proper plural.",
-   "ex": "The doctor wrote down two different diagnoses for the sick patients.",
-   "slip": "Many learners try to add a simple s to words ending in is. You must change is to es.",
-   "key": "Words ending in is change to es in the plural.",
-   "show": {
-    "k": "compare",
-    "title": "Singular | Plural",
-    "a": [
-     "thesis",
-     "crisis",
-     "basis",
-     "diagnosis",
-     "synopsis"
-    ],
-    "b": [
-     "ends in is",
-     "ends in is",
-     "ends in is",
-     "ends in is",
-     "ends in is"
-    ],
-    "c": [
-     "theses",
-     "crises",
-     "bases",
-     "diagnoses",
-     "synopses"
-    ]
-   },
-   "p": 12
-  },
-  {
-   "h": "Plural forms are created by changing internal vowels inside the word",
-   "t": "Look at the foot you use to kick a football in the school field. When you talk about both of your lower limbs, you do not add an s to the end. Instead, the middle letters change completely from oo to ee to show more than one.",
-   "ex": "The dentist checked the loose teeth of the young children.",
-   "slip": "Students sometimes write foots or tooths by mistake. The correct plurals change their inside vowels.",
-   "key": "Change internal vowels to form plurals for words like foot and tooth.",
-   "show": {
-    "k": "compare",
-    "title": "Singular | Plural",
-    "a": [
-     "foot",
-     "tooth",
-     "man",
-     "goose",
-     "mouse",
-     "woman"
-    ],
-    "b": [
-     "one foot",
-     "one tooth",
-     "one man",
-     "one goose",
-     "one mouse",
-     "one woman"
-    ],
-    "c": [
-     "feet",
-     "teeth",
-     "men",
-     "geese",
-     "mice",
-     "women"
-    ]
-   },
-   "p": 12
-  },
-  {
-   "h": "A noun is a name for something you can see or feel",
-   "t": "Look around your room right now. You see a chair, a table, and perhaps a pen. You can also hear the sound of a bell or feel the warmth of the sun. Every name you give to these things is a noun. A noun is a word that names a person, a place, a thing, or an idea.",
-   "ex": "The boy is playing in a field in Sylhet. Here, boy, field, and Sylhet are nouns.",
-   "slip": "Students often think nouns are only things you can touch. But feelings like love or truth are also nouns.",
-   "key": "A noun is a name for anything.",
+   "h": "Nouns are names of people, places, or things",
+   "t": "Look around your room in Dhaka. You see a book, a table, and your friend Rahim. Each of these has a specific name. We call these naming words nouns. They act as the subjects or objects in your sentences.",
+   "ex": "In the sentence 'The Padma flows through Bangladesh', Padma and Bangladesh are both nouns.",
+   "slip": "Students often think only physical objects are nouns. Remember that feelings like love or joy are also nouns.",
+   "key": "A noun is simply a name for anything.",
    "show": {
     "k": "tree",
-    "title": "What a noun names",
+    "title": "Types of Nouns",
     "a": [
      "Person",
      "Place",
@@ -386,111 +249,77 @@
     "b": [
      "Karim",
      "Dhaka",
-     "Pen",
-     "Honesty"
+     "Rickshaw",
+     "Freedom"
     ]
    },
-   "p": 13,
-   "pic": {
-    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-14-30d07709.jpg",
-    "p": 13,
-    "w": 720,
-    "h": 618,
-    "cap": "People riding a rickshaw"
-   }
+   "p": 13
   },
   {
-   "h": "Pronouns and verbs must agree with the grammatical number",
-   "t": "Look at a sentence where the subject is a singular noun like student. The verb and any pronoun pointing back to it must also be singular to match. This matching rule applies across nouns, pronouns, verbs, and determiners in every correct English sentence.",
-   "ex": "Every boy brought his own notebook to the examination hall.",
-   "slip": "Writers sometimes mix singular subjects with plural pronouns. Every part must match in number.",
-   "key": "Nouns, pronouns, and verbs must agree in grammatical number.",
+   "h": "Number shows if a noun is one or many",
+   "t": "Pick up one pen, then pick up three pens. The word changes by adding an 's' to show quantity. This change is called Number. It tells us if we are talking about a singular or plural item.",
+   "ex": "I have one badminton racket, but my friends have three rackets.",
+   "slip": "Do not add 's' to every word to make it plural. Some words like 'child' become 'children' instead of 'childs'.",
+   "key": "Singular is one; plural is more than one.",
+   "p": 13
+  },
+  {
+   "h": "Verbs must match the noun's number",
+   "t": "A verb changes its form depending on the subject. If the noun is singular, the verb often takes an 's'. If the noun is plural, the verb stays in its base form.",
+   "ex": "The student walks to school, but the students walk to school together.",
+   "slip": "Many students add 's' to the verb even when the subject is plural. Always check the subject first.",
+   "key": "Singular subject needs a singular verb.",
    "show": {
     "k": "parts",
-    "title": "The student finished his work",
+    "title": "Subject-Verb Agreement",
     "a": [
-     "The student",
-     "finished",
-     "his"
+     "Karim plays",
+     "They play"
     ],
     "b": [
-     "Singular noun subject",
-     "Singular verb form",
-     "Singular pronoun match"
+     "Singular noun + verb with s",
+     "Plural noun + base verb"
     ]
    },
    "p": 13
   },
   {
    "h": "Gender distinguishes male, female, common or neuter beings",
-   "t": "Think of your father and mother, or a lion and a lioness in a forest. Nouns and pronouns are classified by sex into masculine for males, feminine for females, common for either, and neuter for inanimate things. Gender is a grammatical distinction showing whether a noun or pronoun is male, female, both, or neither.",
-   "ex": "The student borrowed a pen.",
-   "slip": "Some confuse common gender nouns like student or doctor with masculine nouns.",
-   "key": "Gender shows if a living being is masculine, feminine, common, or neuter.",
+   "t": "Think of your father and mother, or a lion and a lioness in the Sundarbans. In grammar, masculine nouns name males, while feminine nouns name females. Common gender names either male or female, like student, teacher, child or friend. Neuter gender names non-living things with no sex, such as a book, pen or table. Remember: a 'doctor' can be she or he, so calling 'doctor' masculine is wrong.",
+   "ex": "Rina and her cousin borrowed a pen from their teacher in Rajshahi.",
+   "slip": "Many students treat common gender nouns like 'student' or 'doctor' as masculine, when they refer to both males and females.",
+   "key": "Gender sorts nouns into masculine, feminine, common or neuter.",
    "show": {
-    "k": "compare",
-    "title": "Masculine | Feminine",
+    "k": "tree",
+    "title": "Four Genders of Nouns",
     "a": [
-     "actor",
-     "lion",
-     "nephew"
+     "Masculine (male)",
+     "Feminine (female)",
+     "Common (either)",
+     "Neuter (non-living)"
     ],
     "b": [
-     "actor",
-     "lion",
-     "nephew"
-    ],
-    "c": [
-     "actress",
-     "lioness",
-     "niece"
+     "father, actor, lion",
+     "mother, actress, lioness",
+     "student, teacher, cousin",
+     "pen, table, rickshaw"
     ]
    },
    "p": 14
   },
   {
-   "h": "Gender identifies whether a noun is male, female, common, or neuter",
-   "t": "Think of a bull in a village field and a cow standing beside it. The male is masculine and the female is feminine, while a teacher can be either male or female in common gender. Things without life, like a wooden desk, belong to the neuter gender.",
-   "ex": "The orphan child sat quietly on the wooden bench.",
-   "slip": "Students often confuse common gender nouns with neuter nouns. Living persons who can be any sex are common gender.",
-   "key": "Gender separates beings into masculine, feminine, common, and neuter.",
-   "show": {
-    "k": "compare",
-    "title": "Gender | Example",
-    "a": [
-     "Masculine",
-     "Feminine",
-     "Common",
-     "Neuter"
-    ],
-    "b": [
-     "Denotes male beings",
-     "Denotes female beings",
-     "Denotes either male or female",
-     "Denotes lifeless things"
-    ],
-    "c": [
-     "actor or king",
-     "actress or queen",
-     "student or parent",
-     "book or table"
-    ]
-   },
-   "p": 14
-  },
-  {
-   "h": "Possessive case indicates relationship or ownership using apostrophes",
-   "t": "Look at Salma's school bag or your sister's notebook resting on the table. To show who owns something or the relationship between nouns, we use an apostrophe. For singular nouns we add apostrophe s, and for plural nouns ending in s we add only an apostrophe.",
-   "ex": "This is a women's club.",
-   "slip": "Students often put the apostrophe after the s in singular possessives or before the s in regular plural possessives.",
-   "key": "Possessive case uses apostrophes to show ownership or relationship.",
+   "h": "Possessive case shows relationship or ownership using apostrophes",
+   "t": "Look at Salma's school bag or your sister's notebook lying on the desk. The possessive case uses an apostrophe to show ownership or relationship between nouns. For singular nouns, add apostrophe plus 's', as in Nazma's bag. For plural nouns ending in 's', add only an apostrophe, like girls' school. Plural nouns not ending in 's' take apostrophe plus 's', like women's club. Writing 'girl's school' for a school of many girls puts the apostrophe in the wrong place.",
+   "ex": "In Dhaka, the children's library stands right next to a famous girls' college.",
+   "slip": "Students often write 'girls's' or put the apostrophe before 's' in 'girls' school', forgetting where the plural 's' ends.",
+   "key": "Singular takes 's, s-plurals take only ', and other plurals take 's.",
    "show": {
     "k": "compare",
     "title": "Singular Possessive | Plural Possessive",
     "a": [
-     "Rule",
+     "Regular rule",
      "Example",
-     "Hessing avoidance"
+     "Special cases"
     ],
     "b": [
      "noun + 's",
@@ -498,39 +327,19 @@
      "for conscience' sake"
     ],
     "c": [
-     "plural noun ending in s + '",
+     "plural ending in s + '",
      "girls' school",
-     "for goodness' sake"
-    ]
-   },
-   "p": 16
-  },
-  {
-   "h": "The possessive case uses an apostrophe to show ownership",
-   "t": "Hold your friend Nazma's school bag in your hands. To show that the bag belongs to her, we add an apostrophe and an s to her name. When a plural noun already ends in s, we just add an apostrophe after it for ownership.",
-   "ex": "We borrowed the teacher's microphone for the school assembly.",
-   "slip": "Many students place the apostrophe before the s in regular plurals. Plurals ending in s take the apostrophe at the very end.",
-   "key": "Add apostrophe s for singular possessives and apostrophe for plural possessives.",
-   "show": {
-    "k": "compare",
-    "title": "Owner | Possessive Form",
-    "a": [
-     "Singular noun Nazma",
-     "Plural noun children",
-     "Plural noun women"
-    ],
-    "b": [
-     "Nazma plus apostrophe s",
-     "children plus apostrophe s",
-     "women plus apostrophe s"
-    ],
-    "c": [
-     "Nazma's bag",
-     "children's books",
      "women's club"
     ]
    },
-   "p": 16
+   "p": 16,
+   "pic": {
+    "f": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli/p/1-12-3a911659.jpg",
+    "p": 16,
+    "w": 720,
+    "h": 365,
+    "cap": "A school building with trees"
+   }
   },
   {
    "h": "Apposition places two words referring to the same person side by side",
@@ -548,28 +357,6 @@
     "b": [
      "First noun",
      "Appositive noun referring to same person"
-    ]
-   },
-   "p": 18
-  },
-  {
-   "h": "Apposition places two words for the same person side by side",
-   "t": "Think of our national poet, Kazi Nazrul Islam, the rebel poet of Bangladesh. When you place two nouns referring to the exact same person right next to each other in a sentence, it is called apposition. The second noun explains the first and is known as an appositive.",
-   "ex": "Our principal, Mr. Rahman, gave a speech during the morning assembly.",
-   "slip": "Students often confuse apposition with listing two different people. An appositive always names the exact same person or thing.",
-   "key": "Apposition places a second identifying noun right beside the first.",
-   "show": {
-    "k": "parts",
-    "title": "Nazrul, our national poet, wrote inspiring songs",
-    "a": [
-     "Nazrul",
-     "our national poet",
-     "wrote inspiring songs"
-    ],
-    "b": [
-     "First noun subject",
-     "Appositive noun explaining who",
-     "Verb phrase completing sentence"
     ]
    },
    "p": 18
@@ -680,7 +467,7 @@
    "why": "A common noun refers to any person, place or thing of the same class.",
    "p": 8,
    "lv": 1,
-   "s": 3
+   "s": 2
   },
   {
    "q": "What kind of noun is 'team' when it refers to a group of players?",
@@ -694,7 +481,7 @@
    "why": "A team is a collection of players taken together, making it a collective noun.",
    "p": 8,
    "lv": 1,
-   "s": 4
+   "s": 3
   },
   {
    "q": "Which sentence correctly uses a collective noun with a plural verb?",
@@ -708,7 +495,7 @@
    "why": "Collective nouns like committee can take plural verbs when members act individually.",
    "p": 8,
    "lv": 3,
-   "s": 4
+   "s": 3
   },
   {
    "q": "Why is 'oxygen' classified as a material noun?",
@@ -722,7 +509,7 @@
    "why": "Material nouns include gases and substances that have weight and are uncountable.",
    "p": 9,
    "lv": 2,
-   "s": 6
+   "s": 4
   },
   {
    "q": "Which of these is an abstract noun?",
@@ -736,7 +523,7 @@
    "why": "Honesty is an abstract noun naming a quality with no physical form.",
    "p": 9,
    "lv": 1,
-   "s": 7
+   "s": 5
   },
   {
    "q": "What is the plural form of the noun 'fly'?",
@@ -750,7 +537,7 @@
    "why": "Nouns ending in a consonant plus y form plurals by dropping y and adding ies.",
    "p": 11,
    "lv": 1,
-   "s": 10
+   "s": 7
   },
   {
    "q": "What is the plural form of 'leaf'?",
@@ -764,7 +551,7 @@
    "why": "Nouns ending in f form plurals by dropping f and adding ves.",
    "p": 12,
    "lv": 1,
-   "s": 10
+   "s": 7
   },
   {
    "q": "Which of the following plurals is formed by an internal vowel change?",
@@ -778,7 +565,7 @@
    "why": "Man changes its vowel to men in the plural.",
    "p": 12,
    "lv": 1,
-   "s": 10
+   "s": 7
   },
   {
    "q": "What is the plural form of the compound word 'runner-up'?",
@@ -792,21 +579,7 @@
    "why": "Compound words like runner-up take the plural on the principal word: runners-up.",
    "p": 12,
    "lv": 2,
-   "s": 10
-  },
-  {
-   "q": "What gender is the noun 'doctor'?",
-   "o": [
-    "Masculine gender",
-    "Feminine gender",
-    "Common gender",
-    "Neuter gender"
-   ],
-   "a": 2,
-   "why": "Doctor refers to either male or female persons, so it is a common gender noun.",
-   "p": 14,
-   "lv": 1,
-   "s": 16
+   "s": 7
   },
   {
    "q": "What is the feminine form of the masculine noun 'stag'?",
@@ -820,7 +593,7 @@
    "why": "The feminine form of stag is hind.",
    "p": 15,
    "lv": 1,
-   "s": 16
+   "s": 11
   },
   {
    "q": "How do you form the possessive case of a plural noun ending in s, such as 'girls'?",
@@ -834,7 +607,7 @@
    "why": "Plural nouns ending in s take only an apostrophe after the s to form the possessive.",
    "p": 17,
    "lv": 2,
-   "s": 18
+   "s": 12
   },
   {
    "q": "Why do we write 'for conscience' sake' without an extra s after the apostrophe?",
@@ -848,7 +621,7 @@
    "why": "In some possessives ending in s sounds, the letter s is omitted to avoid a hissing sound.",
    "p": 16,
    "lv": 2,
-   "s": 18
+   "s": 12
   },
   {
    "q": "In the sentence 'Mr. Rahman, our Headmaster, is a nice man', what is the role of 'Headmaster'?",
@@ -862,7 +635,7 @@
    "why": "Headmaster is placed beside Mr. Rahman to refer to the same person, making it an appositive.",
    "p": 18,
    "lv": 2,
-   "s": 20
+   "s": 13
   }
  ],
  "fill": [],
@@ -984,53 +757,63 @@
  "scenes": [],
  "acts": [
   {
-   "k": "story",
-   "at": 0,
-   "title": "What do you do?",
-   "text": "You are writing an essay about your hometown, Rajshahi, and need to include names of places and things.",
+   "k": "pickall",
+   "at": 5,
+   "title": "Tap everything that is an abstract noun",
+   "text": "Choose only the words that name qualities, states or ideas you cannot touch.",
    "options": [
     {
-     "t": "Use naming words for persons, places, and things.",
+     "t": "honesty",
      "ok": true,
-     "say": "Correct! You have successfully identified and used nouns."
+     "say": "Honesty is a quality you cannot touch or weigh, so it is an abstract noun."
     },
     {
-     "t": "Use action words for every single object.",
+     "t": "freedom",
+     "ok": true,
+     "say": "Freedom is a state or idea with no physical shape, so it is an abstract noun."
+    },
+    {
+     "t": "kindness",
+     "ok": true,
+     "say": "Kindness is a quality shown in actions, making it an abstract noun."
+    },
+    {
+     "t": "gold",
      "ok": false,
-     "say": "Action words are verbs, not nouns."
+     "say": "Gold has weight and physical form you can touch, so it is a material noun."
+    },
+    {
+     "t": "brave",
+     "ok": false,
+     "say": "Brave is an adjective describing a person; the abstract noun is bravery."
+    },
+    {
+     "t": "team",
+     "ok": false,
+     "say": "Team names a group of people together, so it is a collective noun."
     }
    ]
   },
   {
-   "k": "pickall",
-   "at": 1,
-   "title": "tap everything that is a proper noun",
-   "text": "Select all options that represent specific proper nouns.",
+   "k": "story",
+   "at": 12,
+   "title": "How should you write the school signboard?",
+   "text": "Your school in Khulna has 400 girls, and the Headmistress asks you to paint the new wooden signboard at the main gate.",
    "options": [
     {
-     "t": "Dhaka",
+     "t": "Khulna Girls' High School",
      "ok": true,
-     "say": "Dhaka is a specific city name."
+     "say": "Correct! Since 'girls' is a plural noun ending in s, you add only an apostrophe after the s."
     },
     {
-     "t": "city",
+     "t": "Khulna Girl's High School",
      "ok": false,
-     "say": "City is a common noun."
+     "say": "That apostrophe before the s means a school for just one girl, not 400 girls."
     },
     {
-     "t": "Padma",
-     "ok": true,
-     "say": "Padma is a specific river name."
-    },
-    {
-     "t": "river",
+     "t": "Khulna Girls's High School",
      "ok": false,
-     "say": "River is a common noun."
-    },
-    {
-     "t": "Shakespeare",
-     "ok": true,
-     "say": "Shakespeare is a specific person's name."
+     "say": "Adding another s after a plural s is wrong in English and creates an awkward hissing sound."
     }
    ]
   }
@@ -1048,7 +831,7 @@
    "x": 0.5,
    "y": 0.35,
    "k": "q",
-   "i": 14
+   "i": 13
   }
  ]
 }

@@ -5,126 +5,378 @@
  "lang": "en",
  "from": 6,
  "to": 15,
- "by": "gemma-4-26b-a4b-it",
- "checkedBy": "gemini-3.5-flash-lite",
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemini-decision-2",
  "made": "2027-01-02",
- "at": "2027-01-02T11:14:25.831Z",
+ "at": "2027-01-02T16:53:29.017Z",
  "checked": true,
  "reviewed": false,
  "full": true,
  "v": 2,
- "hook": "Look at the stars at night and the planets in the sky. They move in perfect paths without ever hitting each other. Who is making sure they stay on track?",
- "goal": "you can explain how Ishwara controls the universe and how His different names describe His different roles.",
+ "hook": "How do all planets and stars move in the sky without ever crashing into each other?",
+ "goal": "you can explain who Ishwara is, how He controls the universe, and how we should serve Him through living beings.",
  "summary": [
   {
-   "h": "The universe moves in perfect harmony.",
-   "t": "Look at the sky, the rivers, and the mountains. Everything moves in a beautiful order without crashing into each other. This perfect movement shows there is a controller behind it all. This controller is called Ishwara.",
-   "ex": "Observe how the sun rises every morning in the same place. This regularity shows a system is being managed.",
-   "slip": "Some think the universe moves by pure chance. In reality, the harmony suggests a single controller.",
-   "key": "Ishwara is the controller of all things.",
+   "h": "Nature moves in quiet harmony with rich diversity",
+   "t": "Look outside at the rivers, green fields, and changing seasons across Bangladesh. Day follows night, and rivers flow to the sea without colliding. The earth holds unlimited resources, which are gifts like water, soil, and air. All these different things form diversity, yet they work together in calm harmony.",
+   "ex": "In Sylhet, monsoon rain feeds the Surma river every year without washing away the hills.",
+   "slip": "Some think nature works by luck without any order, but every part follows a steady harmony.",
+   "key": "Nature holds unlimited resources and moves in quiet harmony.",
    "show": {
-    "k": "cycle",
-    "title": "The orderly universe",
+    "k": "tree",
+    "title": "Harmony in the natural world",
     "a": [
-     "Planets in orbit",
-     "Seasons changing",
-     "Day and night"
+     "Sky and seasons",
+     "Rivers and hills",
+     "Living beings",
+     "Natural resources"
     ],
     "b": [
-     "Moving in paths",
-     "Changing patterns",
-     "Turning of Earth"
+     "Change on time",
+     "Stay in place",
+     "Share one earth",
+     "Never run dry"
     ]
    },
    "p": 6
   },
   {
-   "h": "Ishwara is one and has no equal.",
-   "t": "There is only one supreme power that runs everything. This power is eternal, meaning it never dies, and immortal, meaning it has no end. Because there is no other power like Him, we say He is second to none. When He is thought of as a formless, infinite power, He is called Brahman.",
-   "ex": "Just as electricity is invisible but powers your light bulb, Brahman is the invisible force behind the world.",
-   "slip": "People often think there are many different creators. Actually, there is only one prime cause.",
-   "key": "Brahman is the formless, eternal one.",
-   "show": {
-    "k": "compare",
-    "title": "Brahman | Other things",
-    "a": [
-     "Nature",
-     "Existence",
-     "Form"
-    ],
-    "b": [
-     "Eternal and infinite",
-     "Always present",
-     "Formless power"
-    ],
-    "c": [
-     "Perishable",
-     "Temporary",
-     "Has shape"
-    ]
-   },
-   "p": 6
-  },
-  {
-   "h": "The presence of Ishwara is felt through His work",
-   "t": "Look at a light bulb glowing in a room. You cannot see the electricity, but you see its light. Ishwara is like that electricity. We feel His presence through the effects of His work in the world.",
-   "ex": "A fan spinning in a room in Dhaka is like Ishwara's work. You see the fan move, but the cannot see the way the power flows through wires.",
-   "slip": "Some think we must see God to believe in Him. In fact, we feel His presence through the everything that exists.",
-   "key": "We feel Ishwara through His work.",
+   "h": "Ishwara is the formless, eternal creator of all",
+   "t": "Watch a mango tree grow and know something caused that growth to happen. Every event has a cause, so this vast universe needs a first cause too. This one prime cause created everything and controls all things without another equal. He has no body, never dies, and lasts forever as an eternal being. We call this formless, immortal Supreme Being by the name Ishwara.",
+   "ex": "When Rahim lights a clay lamp in Dinajpur, his matchstick is the cause behind the flame.",
+   "slip": "Many think the universe appeared by pure chance, but it has one eternal prime cause.",
+   "key": "Ishwara is the formless, eternal prime cause, second to none.",
    "show": {
     "k": "flow",
-    "title": "How we feel electricity and Ishwara",
+    "title": "From small causes to Ishwara",
     "a": [
-     "Light bulb glows",
-     "Effect is seen",
-     "Electricity is hidden",
-     "Ishwara is hidden"
+     "An event happens",
+     "Search the cause",
+     "Go further back",
+     "Reach Ishwara"
     ],
     "b": [
-     "The work is done",
-     "We see the result",
-     "The power is felt",
-     "The power is felt"
+     "A seed sprouts",
+     "Rain and soil help",
+     "The whole universe began",
+     "The one eternal creator"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-1-b14da1a0.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 283,
+    "cap": "Drawings of Ishwara, a yogi, and deities."
+   }
+  },
+  {
+   "h": "One Ishwara is known as Brahman, Bhagavana, and soul",
+   "t": "Think of how your mother is also a daughter and a kind neighbour. In the same way, one Ishwara is known by three sacred names. When formless without a shape, He is called Brahman, the supreme spirit. As the almighty Lord, He is Bhagavana, and He lives inside every soul. Wise thinkers, quiet ascetics, and loving devotees realize this one divine nature.",
+   "ex": "At a pond in Rajshahi, water stays the same substance whether it is ice, liquid, or steam.",
+   "slip": "Some think Brahman and Bhagavana are two different gods, but both name the same Ishwara.",
+   "key": "Brahman, Bhagavana, and the soul are all one Ishwara.",
+   "show": {
+    "k": "tree",
+    "title": "Three ways we know Ishwara",
+    "a": [
+     "Brahman",
+     "Bhagavana",
+     "Soul"
+    ],
+    "b": [
+     "Formless supreme spirit",
+     "Almighty Lord",
+     "Lives in all beings"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Planets stay in fixed orbits under one controller",
+   "t": "Look up at the clear night sky and watch the stars and moon. Each planet follows its own orbit, which is a fixed invisible path. Stars and planets move on these paths year after year without crashing. Such strict discipline cannot run without a central controller guiding the whole universe. Ishwara is that controller who keeps every world steady in its place.",
+   "ex": "Every 365 days, Earth completes one full trip around the Sun, bringing winter back to Dhaka.",
+   "slip": "Some believe stars and planets wander freely, but they follow strict paths called orbits.",
+   "key": "Ishwara controls the universe so every planet keeps its orbit.",
+   "show": {
+    "k": "flow",
+    "title": "Order in the sky",
+    "a": [
+     "Central controller",
+     "Fixed orbits",
+     "Steady paths",
+     "No collisions"
+    ],
+    "b": [
+     "Ishwara sets the rules",
+     "Planets keep their tracks",
+     "Earth circles the sun",
+     "Harmony in space"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The body perishes, while the soul stays indestructible",
+   "t": "Feel your heartbeat and notice how your body grows older every year. Every physical body is perishable, meaning it wears out and dies one day. Inside your body lives the soul, which is indestructible and never dies. The supreme soul stays within as a quiet witness watching every action.",
+   "ex": "In Bogura, dry banana leaves rot into the soil, while new green shoots keep rising from the root.",
+   "slip": "Many think everything ends when the body dies, but only the body perishes while the soul lives on.",
+   "key": "Bodies grow old and perish, but the soul is indestructible.",
+   "show": {
+    "k": "compare",
+    "title": "Body | Soul",
+    "a": [
+     "Nature",
+     "End",
+     "Role"
+    ],
+    "b": [
+     "Physical and visible",
+     "Perishes at death",
+     "Grows and acts"
+    ],
+    "c": [
+     "Invisible spirit",
+     "Indestructible forever",
+     "Feels life and witnesses"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Shwetashwatara Upanishad teaches that Ishwara is the supreme omnipresent soul and eternal witness",
+   "t": "Look at the vast sky above you and feel that someone invisible watches every good thing you do. According to the ancient Shwetashwatara Upanishad, Ishwara is one, omnipresent, and exists in all living beings in disguise. He is the supreme soul and the eternal witness who observes all human actions without physical eyes. Since He has no material body or shape, He is formless Brahman without any worldly attributes.",
+   "ex": "When you study quietly alone in your room in Dhaka, you know a silent presence sees your honest effort.",
+   "key": "Ishwara is the formless eternal witness present everywhere.",
+   "show": {
+    "k": "flow",
+    "title": "How Ishwara witnesses the world",
+    "a": [
+     "Supreme soul",
+     "Omnipresent presence",
+     "Disguised existence",
+     "Eternal witness"
+    ],
+    "b": [
+     "Ishwara rules above all",
+     "He is present everywhere",
+     "Hidden inside all living forms",
+     "Observes every action closely"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Living beings and inanimate objects move within this cosmic system",
+   "t": "Watch the flowing river water and the green trees swaying in the gentle wind of a village field. Both living creatures and inanimate stones or buildings exist and move within this grand cosmic system. Nothing in this universe stands completely outside the careful control of Ishwara. Everything operates in harmony because one divine power holds all moving and non-moving parts together.",
+   "ex": "A cow grazing in a field and the wooden plow standing beside it both function under the same cosmic order.",
+   "key": "All animate and inanimate things move within one system.",
+   "show": {
+    "k": "compare",
+    "title": "Living beings | Inanimate objects",
+    "a": [
+     "Type of movement",
+     "Existence in nature",
+     "Dependency"
+    ],
+    "b": [
+     "They walk, grow, and breathe",
+     "Animals and humans in fields",
+     "Depend on breath and food"
+    ],
+    "c": [
+     "They rest and stay still",
+     "Rivers, stones, and houses",
+     "Depend on natural laws"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Ishwara works invisibly just like electric power",
+   "t": "Press a wall switch at home and watch the dark bulb suddenly glow. You cannot see electricity inside the wire, yet you see its bright light. In the same way, you feel Ishwara through His wonderful works around you. He is omniscient, meaning He knows everything, and guides the world invisibly.",
+   "ex": "When a cool breeze shakes the coconut palms in Barishal, you cannot see the wind, only its motion.",
+   "slip": "Some think anything invisible cannot be real, yet unseen electricity and unseen Ishwara both show their work.",
+   "key": "Like electricity in a wire, Ishwara is unseen but known by His work.",
+   "show": {
+    "k": "compare",
+    "title": "Electricity | Ishwara",
+    "a": [
+     "Can we see it?",
+     "How do we know it?",
+     "What does it do?"
+    ],
+    "b": [
+     "No, hidden in wires",
+     "The glowing bulb shows it",
+     "Powers fans and lights"
+    ],
+    "c": [
+     "No, has no body",
+     "Nature and life show Him",
+     "Guides the whole universe"
     ]
    },
    "p": 8
   },
   {
-   "h": "Ishwara acts through different names.",
-   "t": "A person can be a father, a teacher, or a friend. Similarly, the one supreme power takes different names based on how He acts. When He is the creator and ruler, He is Brahman. When He governs living beings, He is Ishwara. When He is the Almighty with six virtues, He is Bhagavana.",
-   "ex": "Think of a king who is a father at home but a ruler in his court.",
-   "key": "One power, many names.",
+   "h": "The sacred symbol OM stands for formless Brahman",
+   "t": "Close your eyes and hear the deep, peaceful sound of prayer at dawn. Formless Brahman has no shape, so holding Him in mind feels hard. That is why people use the sacred sound and symbol called OM. OM stands for Brahman, who is pure truth and endless joy.",
+   "ex": "Every morning in Chattogram, Ananya joins her palms and chants OM softly before opening her schoolbooks.",
+   "slip": "Some think OM is a picture of a bodily god, but it represents the formless Brahman.",
+   "key": "OM is the sacred sound and symbol of formless Brahman.",
    "show": {
-    "k": "tree",
-    "title": "Names of the Supreme",
+    "k": "parts",
+    "title": "Meaning of the symbol OM",
     "a": [
-     "Brahman",
-     "Ishwara",
-     "Bhagavana"
+     "The written sign",
+     "The chanted sound",
+     "What it points to"
     ],
     "b": [
-     "Supreme Soul",
-     "Lord/Controller",
-     "Almighty"
+     "Stands for formless Brahman",
+     "Brings calm focus in prayer",
+     "Absolute truth and joy"
     ]
    },
-   "p": 9,
+   "p": 8,
    "pic": {
-    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-3-d03b2761.jpg",
-    "p": 8,
-    "w": 451,
-    "h": 620,
-    "cap": "Shri Krishna riding a cow"
+    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-8-b7c473a3.jpg",
+    "p": 7,
+    "w": 306,
+    "h": 372,
+    "cap": "The sacred symbol OM."
    }
   },
   {
-   "h": "Bhagavana possesses six special virtues.",
-   "t": "A great leader has many qualities that make them special. Bhagavana is called so because He possesses six specific virtues, or 'Bhaga'. These are wealth, heroism, fame, beauty, wisdom, and stoicism. These qualities make Him the supreme Almighty.",
-   "ex": "A student might have many talents, but Bhagavana's virtues are perfect and complete.",
-   "key": "Bhagavana has six virtues.",
+   "h": "Piety and honesty reveal moral thoughts and faith in Ishwara",
+   "t": "Think of how you feel inside when you return a lost pencil to your classmate instead of keeping it. True piety and strict honesty in daily life reveal your moral thoughts and deep faith in Ishwara. When your actions are clean and truthful, you show that you trust the moral laws created by the Lord. This goodness shines through your daily behavior without needing any loud words.",
+   "ex": "Returning extra change at a local Dhaka grocery store proves your inner honesty and moral strength.",
+   "key": "Honesty and piety show true faith in Ishwara.",
+   "p": 8
+  },
+  {
+   "h": "The sun, moon, stars, and fire cannot express Him while He expresses everything",
+   "t": "Look up at the bright midday sun shining over Bangladesh and realize it gives light to the entire earth. Yet the holy Upanishad says that the sun, moon, stars, and burning fire cannot fully express Him. Instead of physical lights revealing Him, He is expressed everywhere across the cosmos and He expresses everything else. All bright objects in the sky borrow their glowing power directly from His infinite light.",
+   "ex": "A hurricane lamp in a village home gives light, but Ishwara created the very fire and oil that make it burn.",
+   "key": "Natural lights cannot express Him, but He expresses all.",
    "show": {
-    "k": "bars",
-    "title": "Six Virtues of Bhagavana in units",
+    "k": "compare",
+    "title": "Natural lights | The Supreme Lord",
+    "a": [
+     "What they do",
+     "Their limitation",
+     "Their source"
+    ],
+    "b": [
+     "Sun, moon, stars, and fire shine",
+     "They cannot express the Supreme",
+     "Powered by cosmic energy"
+    ],
+    "c": [
+     "He expresses everything",
+     "He is everywhere without limits",
+     "The ultimate source of all light"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Animate and inanimate things are born from and return to Him",
+   "t": "Observe a small seed fall into the damp soil of your garden and grow into a tall mango tree. Eventually, the tree ages, falls down, and turns back into earth and dust. In the exact same way, all animate creatures and inanimate objects are born from Ishwara and return to Him. The entire universe emerges from His power and dissolves back into Him in a continuous cycle.",
+   "ex": "Clay pots made in a Kumartuli workshop come from river earth and one day break back into dust.",
+   "key": "All things are born from Him and return to Him.",
+   "show": {
+    "k": "cycle",
+    "title": "Origin and return of all things",
+    "a": [
+     "Born from Him",
+     "Existence in the world",
+     "Return to Him"
+    ],
+    "b": [
+     "All animate and inanimate things appear",
+     "They live and function in nature",
+     "They dissolve back into the source"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Brahman is omniscient, almighty, and the creator of all",
+   "t": "Think of a master craftsman who designs a complex wooden puzzle with every single piece fitting perfectly together. Brahman is omniscient because He knows every single detail of the past, present, and future across the universe. He is almighty because His power has no bounds or limitations whatsoever. Because of these infinite qualities, He stands as the supreme creator of all existence.",
+   "ex": "A weaver making a colorful Jamdani saree knows every thread, just as Brahman knows every part of creation.",
+   "key": "Brahman knows all, holds all power, and creates all.",
+   "show": {
+    "k": "parts",
+    "title": "Qualities of Brahman",
+    "a": [
+     "Omniscient",
+     "Almighty",
+     "Creator"
+    ],
+    "b": [
+     "Knows everything in the universe",
+     "Possesses infinite power",
+     "Brings all things into being"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Deities show the powers of one Ishwara",
+   "t": "Imagine a school flag showing peace or a badge showing your house strength. In a similar way, deities show special powers of the one Ishwara. Because Ishwara is formless, devotees picture His powers in clear bodily shapes. Goddess Durga shows His mighty power, and Goddess Saraswati shows His pure knowledge.",
+   "ex": "During Saraswati Puja in Mymensingh, students place their pens and books near the altar to pray for wisdom.",
+   "slip": "Some think deities are rival gods, but each deity shows a power of the one Ishwara.",
+   "key": "Deities are bodily shapes showing different powers of one Ishwara.",
+   "show": {
+    "k": "tree",
+    "title": "Powers shown through deities",
+    "a": [
+     "Goddess Durga",
+     "Goddess Saraswati"
+    ],
+    "b": [
+     "Shows Ishwara's power",
+     "Shows Ishwara's knowledge"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Incarnations descend to defeat evil and restore justice",
+   "t": "Think of a brave elder stepping in when bullies harm weak children. When Brahman rules and cares for living beings, we call Him Ishwara. When evil grows strong on earth, He takes an earthly form called an incarnation. He came as Fish, Tortoise, Boar, Dwarf, and Rama to defeat evil. Each incarnation stops cruel forces and brings justice and peace back to earth.",
+   "ex": "Just as a village guard in Rangpur steps in to stop thieves, Fish and Tortoise saved life from danger in ancient stories.",
+   "slip": "Some think incarnations are ordinary humans or animals, but they are Ishwara descending to restore justice.",
+   "key": "Incarnations are earthly forms of Ishwara that restore justice.",
+   "show": {
+    "k": "flow",
+    "title": "Why Ishwara takes an incarnation",
+    "a": [
+     "Evil spreads",
+     "Ishwara descends",
+     "Devils are stopped",
+     "Justice returns"
+    ],
+    "b": [
+     "Cruel forces harm the weak",
+     "Appears in earthly form",
+     "Protects good people",
+     "Peace rules society"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Bhagavana holds six noble virtues and removes sorrow",
+   "t": "Think of someone you admire for courage, wisdom, and a calm heart. Ishwara as the Almighty is called Bhagavana because He holds Bhaga. Bhaga means six noble virtues: wealth, heroism, fame, beauty, wisdom, and stoicism. Here stoicism means staying calm without greed for selfish things. With these powers, loving Bhagavana lifts away the sorrows of His devotees.",
+   "ex": "When floods damage crops in Sunamganj, worried farmers pray to Bhagavana for courage and relief from sorrow.",
+   "slip": "Some think the Almighty sits far away without caring, but Bhagavana actively removes His devotees' sorrow.",
+   "key": "Bhagavana holds six virtues and removes His devotees' sorrow.",
+   "show": {
+    "k": "parts",
+    "title": "Six virtues of Bhaga",
     "a": [
      "Wealth",
      "Heroism",
@@ -134,603 +386,973 @@
      "Stoicism"
     ],
     "b": [
-     "6",
-     "6",
-     "6",
-     "6",
-     "6",
-     "6"
+     "Full abundance",
+     "Fearless strength",
+     "Pure good name",
+     "Bright splendour",
+     "Deep truth",
+     "Calm detachment"
     ]
    },
    "p": 9
   },
   {
-   "h": "Deities represent His powers.",
-   "t": "A single light can be seen through different colored filters. Deities are bodily shapes used to represent the specific characteristics or powers of Ishwara. For example, Durga represents His power, and Saraswati represents His knowledge.",
-   "ex": "When you see a beautiful painting, you are seeing the artist's skill, not the artist themselves.",
-   "slip": "Some believe deities are separate gods. They are actually just different forms of the same Ishwara.",
-   "key": "Deities show Ishwara's qualities.",
+   "h": "Serving living beings is serving Ishwara inside them",
+   "t": "Look at the birds, cows, and neighbours living around your home. Every living body holds an embodied soul that comes from the supreme soul. Because Ishwara dwells inside all creatures, hurting anyone means hurting Him. Swami Vivekananda taught us that serving living beings is serving Ishwara.",
+   "ex": "When Taposh gives water to a thirsty rickshaw puller in Khulna, that kindness is real worship of Ishwara.",
+   "slip": "Some think worship only happens inside a temple room, but helping people and animals is also serving Ishwara.",
+   "key": "Since Ishwara lives in all beings, serving them serves Him.",
    "show": {
-    "k": "compare",
-    "title": "Deity | Represented Power",
+    "k": "flow",
+    "title": "Why kindness is worship",
     "a": [
-     "Durga",
-     "Saraswati"
+     "Supreme soul",
+     "Lives in all",
+     "Serve a neighbour",
+     "Serve Ishwara"
     ],
     "b": [
-     "Power",
-     "Knowledge"
-    ],
-    "c": [
-     "Energy",
-     "Wisdom"
+     "One Ishwara everywhere",
+     "As the embodied soul",
+     "Help people and animals",
+     "True daily worship"
     ]
    },
    "p": 9,
    "pic": {
-    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-5-81a5f0d3.jpg",
-    "p": 6,
-    "w": 372,
-    "h": 489,
-    "cap": "A deity riding a cow"
+    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-16-15512c1f.jpg",
+    "p": 8,
+    "w": 530,
+    "h": 620,
+    "cap": "Drawing of Shri Krishna."
    }
   },
   {
-   "h": "Incarnations establish justice.",
-   "t": "When a rule is broken, a leader must step in to fix it. Ishwara takes on incarnations, or bodily forms, to subdue devils and establish justice. Examples include Matsya, Kurma, Varaha, Vamana, and Rama.",
-   "ex": "Think of a teacher coming into a classroom to stop a fight and restore peace.",
-   "key": "Incarnations restore justice.",
+   "h": "Ishwara means Lord with absolute lordship over all living beings",
+   "t": "Listen to the word Ishwara and understand that it literally means the Lord who governs the universe. He holds absolute lordship and supreme authority over all living beings from the smallest ant to humans. Nobody stands above Him or shares His supreme rule over the cosmic order. Every creature obeys His divine laws willingly or through the natural flow of life.",
+   "ex": "A school headmaster guides teachers and students, just as Ishwara holds supreme lordship over all living beings.",
+   "key": "Ishwara is the Lord with supreme authority over all.",
+   "p": 9
+  },
+  {
+   "h": "Devotees treat all creations equally because to envy living beings is to envy Ishwara",
+   "t": "Look at how a kind mother cares for all her children without showing any unfair preference or hatred. True devotees treat all living creations equally because they know the same divine spark resides inside everyone. To feel jealousy or envy toward any living being is actually to envy Ishwara Himself who lives within them. Therefore, loving all creatures is the highest form of honoring the Lord.",
+   "ex": "A student who shares his tiffin with a stray cat and a hungry classmate shows true equality of heart.",
+   "key": "Envying living beings is envying Ishwara; treat all equally.",
    "show": {
-    "k": "flow",
-    "title": "Purpose of Incarnation",
+    "k": "compare",
+    "title": "Envy toward beings | Devotion to Ishwara",
     "a": [
-     "Evil rises",
-     "Incarnation arrives",
-     "Justice is established"
+     "Target of feeling",
+     "Inner attitude",
+     "Spiritual result"
     ],
     "b": [
-     "Chaos in world",
-     "Ishwara takes form",
-     "Order restored"
+     "Hating a living creature",
+     "Jealousy and anger",
+     "Displeasing the Lord inside"
+    ],
+    "c": [
+     "Loving all creations equally",
+     "Kindness and respect",
+     "Pleasing Ishwara within"
     ]
    },
    "p": 9
   },
   {
-   "h": "The soul is indestructible.",
-   "t": "You can change your clothes, but your body remains the same. The body is perishable and will eventually die, but the soul inside is indestructible. The soul is the consciousness that makes you alive and is called the Jivatma.",
-   "ex": "When a candle burns out, the flame is still energy, even if the wick is gone.",
-   "slip": "Many think that when we die, everything ends. Actually, the soul lives on.",
-   "key": "The body dies, but the soul lives.",
+   "h": "Wise thinkers, yogis, and devotees reach Ishwara differently",
+   "t": "Students reach the same school by boat, on foot, or by bicycle. In the same way, people take three main paths to realize Ishwara. The wise gain pure wisdom, drop selfish desires, and find formless Brahman. Yogis, who practice deep focus, meditate from the heart to unite with Him. Devotees stay with their families, love Ishwara deeply, and serve all beings.",
+   "ex": "In Narayanganj, a shopkeeper prays lovingly with his family at dusk, while a quiet monk meditates alone in an ashram.",
+   "slip": "Some think you must leave your family to find God, but devotees reach Ishwara right from family life.",
+   "key": "Wisdom, meditation, and loving devotion all lead to Ishwara.",
    "show": {
-    "k": "compare",
-    "title": "Body | Soul",
+    "k": "tree",
+    "title": "Three paths to realize Ishwara",
     "a": [
-     "Nature",
-     "Destiny"
+     "The wise",
+     "The yogis",
+     "The devotees"
     ],
     "b": [
-     "Perishable",
-     "Will die"
+     "Leave desires, seek Brahman",
+     "Meditate deeply in heart",
+     "Worship in family life"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-19-50e9d429.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 410,
+    "cap": "Drawings of Yogasadhana and a Rishi."
+   }
+  },
+  {
+   "h": "Vidya brings true knowledge while avidya brings ignorance",
+   "t": "Step into a bright classroom and notice how light shows everything clearly. True learning that reveals spiritual truth is called vidya, or real wisdom. When a mind lacks knowledge and stays confused, that darkness is avidya. Vidya clears away false ideas so a seeker can truly know Brahman.",
+   "ex": "Reading science and sacred texts carefully at a school in Jessore replaces false rumours with clear truth.",
+   "slip": "Some think memorizing any book is vidya, but vidya is true wisdom that removes ignorance and shows Brahman.",
+   "key": "Vidya brings the light of Brahman; avidya keeps the mind dark.",
+   "show": {
+    "k": "compare",
+    "title": "Vidya | Avidya",
+    "a": [
+     "Meaning",
+     "Effect on mind",
+     "Result"
+    ],
+    "b": [
+     "True wisdom and learning",
+     "Brings clear light",
+     "Leads to knowing Brahman"
     ],
     "c": [
-     "Indestructible",
-     "Lives on"
+     "Ignorance and lack of truth",
+     "Keeps mind in dark",
+     "Hides spiritual truth"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "To a yogi, the supreme soul exists in all living beings as the soul",
+   "t": "Close your eyes in meditation and feel the quiet life force pulsing gently inside your chest. To an advanced yogi, the supreme soul exists identically in all living beings as their inner soul. The yogi sees past outer differences of shape, skin, or species to recognize the same divine essence everywhere. This clear vision stops the yogi from harming any living creature in the world.",
+   "ex": "A meditating yogi sitting quietly by the Padma river sees the same divine soul in himself and in passing birds.",
+   "key": "Yogis see the supreme soul inside every living being.",
+   "p": 10,
+   "pic": {
+    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-21-19a4f499.jpg",
+    "p": 10,
+    "w": 414,
+    "h": 620,
+    "cap": "Drawing of a Rishi."
+   }
+  },
+  {
+   "h": "Ishwara is witty, joyful, and virtuous to the devotee",
+   "t": "Think of the warm happiness you feel when you spend time with a loving and cheerful friend. To a sincere devotee, Ishwara is not distant or harsh, but witty, joyful, and full of virtues. He fills the devotee's heart with bright laughter, pure delight, and inspiring moral strength. Experiencing His presence brings a deep and lasting joy that worldly troubles cannot wash away.",
+   "ex": "Singing devotional kirtan in a temple courtyard fills the participants with joyful divine energy.",
+   "key": "Ishwara brings wit, joy, and virtue to His devotee.",
+   "show": {
+    "k": "parts",
+    "title": "Ishwara's qualities for the devotee",
+    "a": [
+     "Witty",
+     "Joyful",
+     "Virtuous"
+    ],
+    "b": [
+     "Brings playful delight",
+     "Fills the heart with happiness",
+     "Embodies all noble goodness"
     ]
    },
    "p": 11
   },
   {
-   "h": "We can realize Ishwara through different paths.",
-   "t": "To reach the top of a mountain, you can take different paths. Wise persons use wisdom (vidya) to understand Brahman. Ascetics use meditation to find Him. Devotees use devotion to feel His presence.",
-   "ex": "In a village, one person might find a way through the forest by studying maps, another by praying.",
-   "key": "Wisdom, meditation, or devotion leads to Ishwara.",
-   "show": {
-    "k": "tree",
-    "title": "Paths to Realization",
-    "a": [
-     "Wise",
-     "Ascetics",
-     "Devotees"
-    ],
-    "b": [
-     "Wisdom (vidya)",
-     "Meditation",
-     "Devotion"
-    ]
-   },
-   "p": 10,
-   "pic": {
-    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-8-b76084c8.jpg",
-    "p": 10,
-    "w": 404,
-    "h": 620,
-    "cap": "A seated Rishi or seer"
-   }
-  },
-  {
-   "h": "Serving others is serving Ishwara.",
-   "t": "A kind act towards a friend helps the whole community. Because Ishwara exists as the soul in all living beings, serving others is serving Him. Swami Vivekananda said that to serve living beings is to serve Ishwara.",
-   "ex": "Helping an elderly neighbor in your village carry a heavy load is a way of serving Ishwara.",
-   "slip": "Some think worship only happens in a temple. You can also serve Ishwara by helping people.",
-   "key": "Service to living beings is service to Ishwara.",
+   "h": "The devotee surrenders to Ishwara and considers all works as Ishwara's",
+   "t": "Watch a skilled boatman let go of his own worries and let the strong river current guide his boat safely. A true devotee completely surrenders his personal ego and desires to Ishwara. He considers all daily work not as his own prideful achievement, but as Ishwara's work done through his hands. This attitude removes anxiety and brings complete peace to the working person.",
+   "ex": "A student studying hard for exams dedicates his results to Ishwara and stays calm.",
+   "key": "Surrender to Ishwara and view all work as His.",
    "show": {
     "k": "flow",
-    "title": "How to serve Ishwara",
+    "title": "The path of surrender",
     "a": [
-     "See Ishwara in others",
-     "Perform a kind act",
-     "Serve the living"
+     "Letting go of ego",
+     "Offering actions",
+     "Peaceful mind"
     ],
     "b": [
-     "Recognize the soul",
-     "Help a person",
-     "Joy for all"
+     "Surrender personal desires",
+     "See all work as Ishwara's",
+     "Feel calm and free of worry"
     ]
    },
-   "p": 10,
-   "pic": {
-    "f": "1_zgar08lYSaF-Nu0rWBsxdT6D07LeeDU/p/1-9-2e748754.jpg",
-    "p": 11,
-    "w": 550,
-    "h": 620,
-    "cap": "A person practicing yogasana"
-   }
+   "p": 11
   },
   {
-   "h": "Prayer promotes peace and friendship.",
-   "t": "A good prayer asks for a strong and kind heart. Prayers like those by Rabindranath Tagore ask for a pure mind and the ability to do good for all. This helps create a peaceful society through friendship and wisdom.",
-   "ex": "When you pray for your friends to be happy, you are practicing the kindness that Ishwara wants.",
-   "key": "Prayer should promote welfare and joy.",
+   "h": "Paramatma gives consciousness to living beings and the soul is indestructible",
+   "t": "Touch your forehead and feel the warm awareness that lets you know you are alive right now. Paramatma, the Supreme Soul, gives this vital consciousness to every living being. This inner consciousness is the soul, which has absolute permanence and no destruction. When a person passes away, only the physical body dies while the soul remains untouched.",
+   "ex": "Dry autumn leaves fall off a banyan tree while the living tree keeps growing new leaves next spring.",
+   "key": "The body dies, but the conscious soul is indestructible.",
+   "show": {
+    "k": "compare",
+    "title": "The physical body | The inner soul",
+    "a": [
+     "Nature",
+     "Lifespan",
+     "Destruction"
+    ],
+    "b": [
+     "Material and visible",
+     "Temporary existence",
+     "Perishes and dies"
+    ],
+    "c": [
+     "Conscious and spiritual",
+     "Eternal existence",
+     "Indestructible"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Rabindranath Tagore expressed the activities of the supreme soul in his poems",
+   "t": "Read a quiet poem by Rabindranath Tagore about the morning sun and the rustling bamboo leaves. Tagore beautifully expressed the daily activities and wonders of the supreme soul in his Bengali poems and songs. He showed how the Lord works silently behind every blooming flower and falling rain. His verses teach us to see divine actions happening all around us in everyday nature.",
+   "ex": "Reading a poem from Gitanjali helps a student notice the beauty of a rainy afternoon in Bangladesh.",
+   "key": "Rabindranath Tagore wrote poems about the supreme soul's work.",
+   "p": 11
+  },
+  {
+   "h": "Prayer asks for friendship to build a peaceful society",
+   "t": "Stand with your classmates, join your palms, and say a morning prayer. An ancient verse in the Shukla Yajurveda prays to Ishwara for inner strength. It asks that every living being may see us as a true friend. It also asks that we treat every living creature as our own friend. When people pray for fearless friendship like this, society grows peaceful and united.",
+   "ex": "At a morning assembly in Cumilla, two hundred students recite this peace prayer before starting class together.",
+   "slip": "Some think prayer is only for asking personal favours, but it trains our hearts to befriend all beings.",
+   "key": "Praying for universal friendship makes our society peaceful.",
+   "show": {
+    "k": "flow",
+    "title": "How prayer builds peace",
+    "a": [
+     "Ask for strength",
+     "See all as friends",
+     "Act with kindness",
+     "Peaceful society"
+    ],
+    "b": [
+     "Recite the sacred hymn",
+     "Drop fear and anger",
+     "Care for every being",
+     "Unity and harmony grow"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Life is beautiful due to Ishwara's wonderful activities",
+   "t": "Look at the colorful water lilies blooming in a village pond during the early morning sunlight. Life is truly beautiful and worth cherishing due to Ishwara's wonderful and ongoing activities in nature. He paints the sky at sunset, makes the crops grow, and keeps the seasons turning in order. Every pleasant sight in the world is a direct expression of His loving care.",
+   "ex": "Golden paddy fields swaying in the breeze across rural Bengal show the beauty created by Ishwara.",
+   "key": "Life is beautiful because of Ishwara's active grace.",
+   "show": {
+    "k": "flow",
+    "title": "How Ishwara makes life beautiful",
+    "a": [
+     "Divine activity",
+     "Nature's response",
+     "Human experience"
+    ],
+    "b": [
+     "Ishwara works in nature",
+     "Flowers bloom and seasons turn",
+     "Life feels beautiful and joyful"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Rabindranath Tagore's prayer poem asks Ishwara for purity, activism, and welfare for all",
+   "t": "Listen to a heartfelt prayer asking for the strength to do good without any fear in your heart. Rabindranath Tagore's prayer poem asks Ishwara for a pure, generous, and beautiful mind, clear consciousness, active service, and fearlessness. It prays for social unity, strict personal discipline, and doing good for all living beings without discrimination. It emphasizes deep devotion to Ishwara to promote universal welfare and lasting joy.",
+   "ex": "Students singing morning prayers at school ask for courage and a pure mind for the day ahead.",
+   "key": "Tagore's poem prays for purity, fearlessness, and good for all.",
+   "show": {
+    "k": "parts",
+    "title": "Requests in Tagore's prayer poem",
+    "a": [
+     "Pure mind",
+     "Fearless activism",
+     "Universal welfare"
+    ],
+    "b": [
+     "Generous and clean thoughts",
+     "Courage to work for good",
+     "Joy and peace for all living beings"
+    ]
+   },
    "p": 13
+  },
+  {
+   "h": "Sample questions check your understanding of the wise, yogis, and devotees.",
+   "t": "Read a question about a person who knows truth without doubt. Think of a sage sitting quietly in the temple at Dhakeshwari. Such a person is wise, knowing the deep reality of the world. When a seeker calms the mind completely, we call that person a yogi. A devotee loves Ishwara with all the heart.",
+   "ex": "In your village, an elder who gives peaceful and true advice acts like a wise guide.",
+   "slip": "Some think a yogi only performs magic tricks, but a yogi actually masters the mind.",
+   "key": "Wise, yogi, and devotee each walk a path of truth.",
+   "p": 14
+  },
+  {
+   "h": "Sample questions explore the nature of Ishwara and themes of prayer poems.",
+   "t": "Look at the great sky above your house in Dhaka and feel its vast presence. The supreme lord of all things, ruling with pure light, is Ishwara. When we sing hymns of praise in the morning, the theme is always the grace of Ishwara. These prayer poems remind us that every breath comes from the divine.",
+   "ex": "When you sing a morning bhajan at school assembly, the words praise the power of Ishwara.",
+   "key": "Prayer poems praise the supreme nature of Ishwara.",
+   "show": {
+    "k": "flow",
+    "title": "From prayer poem to realizing Ishwara",
+    "a": [
+     "Singing the morning prayer",
+     "Feeling the vast sky",
+     "Realizing the supreme ruler"
+    ],
+    "b": [
+     "Words of praise fill the heart",
+     "Sensing a presence everywhere",
+     "Knowing the lord is Ishwara"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Sample questions test the relationship between Ishwara, Brahman, and living beings.",
+   "t": "Think of the bright sun in the sky and its warm rays touching the courtyard. The formless ultimate truth of the universe is Brahman. When that same infinite truth takes charge of creation with form and power, it is Ishwara. Every living being, called a living soul, is a spark of this great reality.",
+   "ex": "A drop of water in the Padma river is separate yet made of the same water as the whole river.",
+   "slip": "Many think Brahman and Ishwara are two different gods, but they are the same reality.",
+   "key": "Ishwara is the active ruler, Brahman is the formless truth.",
+   "show": {
+    "k": "tree",
+    "title": "The One Reality",
+    "a": [
+     "Brahman",
+     "Ishwara",
+     "Living being"
+    ],
+    "b": [
+     "Formless ultimate truth",
+     "Ruler with form and power",
+     "Spark of the divine reality"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Creative questions test your knowledge of Jivatma, incarnations, and symbols.",
+   "t": "Look inside your chest and feel the beating of your heart that keeps you alive. The individual soul residing within your body is the Jivatma. When the supreme lord descends to earth to protect the good, we call that an incarnation. A sacred symbol like Om points our mind toward the divine.",
+   "ex": "Lighting a deep lamp at dusk is a symbol of knowledge pushing away darkness.",
+   "key": "Jivatma, incarnations, and symbols guide our spiritual journey.",
+   "show": {
+    "k": "parts",
+    "title": "Spiritual elements in our world",
+    "a": [
+     "Jivatma",
+     "Incarnation",
+     "Symbol"
+    ],
+    "b": [
+     "Individual soul inside the body",
+     "Descent of the lord to earth",
+     "Sign pointing to the divine"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Short-answer questions review when Brahman is known as Ishwara and how Ishwara governs.",
+   "t": "Think of water in a pond that is still, and then wind blowing it into gentle waves. When the infinite reality remains without attributes, we call it Brahman. When that same reality creates, sustains, and rules the universe, it is known as Ishwara. Ishwara governs every star and creature with exact and loving law.",
+   "ex": "An engineer sitting quietly turns into a busy worker when building a bridge over the Jamuna.",
+   "slip": "Some think Ishwara rules by force, but Ishwara governs through eternal cosmic order.",
+   "key": "Brahman becomes Ishwara when ruling the universe.",
+   "show": {
+    "k": "compare",
+    "title": "Brahman | Ishwara",
+    "a": [
+     "State",
+     "Action"
+    ],
+    "b": [
+     "Without attributes",
+     "Creates and rules the universe"
+    ],
+    "c": [
+     "With attributes and power",
+     "Governs with loving law"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Questions review why we pray and how we serve Ishwara through helping others.",
+   "t": "Watch a person give food to a hungry traveler on the street in front of you. We pray to connect our minds with the supreme lord and seek inner peace. Since Ishwara lives inside every living being, helping people in need is true worship. Serving humanity is the highest way to serve Ishwara.",
+   "ex": "Giving your tiffin to a classmate who forgot theirs is a direct act of serving Ishwara.",
+   "slip": "Many think prayer is only chanting words in a temple without caring for neighbors.",
+   "key": "We pray for peace and serve Ishwara by helping others.",
+   "show": {
+    "k": "flow",
+    "title": "From prayer to serving others",
+    "a": [
+     "Praying to Ishwara",
+     "Seeing Ishwara in all",
+     "Helping people in need"
+    ],
+    "b": [
+     "Connecting the mind",
+     "Knowing the lord is inside everyone",
+     "Serving humanity as true worship"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Creative questions test the application of knowledge about Jivatma, incarnations, and service",
+   "t": "Think about how you would solve a real-life moral problem using what you have learned in class. Creative exam questions test your practical application of knowledge regarding Jivatma, divine incarnations, sacred symbols, and serving Ishwara through helping others. Instead of just memorizing definitions, you must show how these spiritual truths guide your daily choices. This proves you truly understand how faith works in real life.",
+   "ex": "Writing an essay on how helping a sick neighbor fulfills the duty of serving Ishwara inside them.",
+   "key": "Creative questions test applying spiritual knowledge to life.",
+   "p": 15
   }
  ],
  "words": [
   {
-   "w": "Brahman",
-   "m": "The formless, supreme soul."
+   "w": "Ishwara",
+   "m": "The supreme cause and controller of all things"
   },
   {
-   "w": "Ishwara",
-   "m": "The Lord or controller of the universe."
+   "w": "Brahman",
+   "m": "The formless supreme soul"
   },
   {
    "w": "Bhagavana",
-   "m": "The Almighty with six virtues."
+   "m": "The almighty Lord possessing six virtues"
   },
   {
    "w": "Jivatma",
-   "m": "The embodied soul in living beings."
+   "m": "The embodied soul existing in living beings"
   },
   {
-   "w": "vidya",
-   "m": "The learning and wisdom used to find Ishwara."
+   "w": "Vidya",
+   "m": "True learning and wisdom"
   },
   {
-   "w": "sree",
-   "m": "The beauty that is a part of His virtues."
+   "w": "Avidya",
+   "m": "Ignorance and lack of knowledge"
   }
  ],
  "cards": [
   {
-   "q": "What is the name for the formless Brahman when He governs the world?",
+   "q": "Who is the prime cause of the universe?",
    "a": "Ishwara"
   },
   {
-   "q": "What are the six virtues of Bhagavana?",
-   "a": "Wealth, heroism, fame, beauty, wisdom, and stoicism."
+   "q": "What is formless Ishwara called?",
+   "a": "Brahman"
   },
   {
-   "q": "Is the soul indestructible or perishable?",
-   "a": "Indestructible"
+   "q": "What does the symbol OM represent?",
+   "a": "Formless Brahman"
   },
   {
-   "q": "q: What does 'Bhaga' mean?",
-   "a": "Six virtues"
+   "q": "What do deities like Durga represent?",
+   "a": "Characteristics or power of Ishwara"
   },
   {
-   "q": "What symbol represents the formless Brahman?",
-   "a": "OM"
+   "q": "What does 'Bhaga' mean in Bhagavana?",
+   "a": "Six virtues including wealth, heroism, fame, beauty, wisdom, and stoicism"
   },
   {
-   "q": "q: How can a wise person find Ishwara?",
-   "a": "Through wisdom (vidya)"
+   "q": "What did Swami Vivekananda say about service?",
+   "a": "To serve the living beings is to serve Ishwara"
+  },
+  {
+   "q": "What is wisdom called?",
+   "a": "Vidya"
+  },
+  {
+   "q": "What is ignorance called?",
+   "a": "Avidya"
   }
  ],
  "quiz": [
   {
-   "q": "If you see a tree swaying in the wind, what does this orderly movement suggest about the universe?",
+   "q": "If a farmer in Bogura observes that a banana plant dies but a new shoot grows from the same root, what does this illustrate about the soul?",
    "o": [
-    "The universe is moving by pure chance.",
-    "There is a controller behind the movement.",
-    "The wind is the only controller.",
-    "The tree is moving without a system."
+    "The soul is destroyed with the body",
+    "The soul is indestructible and lives on",
+    "The soul grows and dies like a plant",
+    "The soul is a physical part of the plant"
    ],
    "a": 1,
-   "why": "The harmony of nature suggests a single controller called Ishwara. Chance is a common mistake in thinking.",
-   "p": 6,
+   "why": "The text states the body perishes but the soul is indestructible. Option 1 is wrong because the soul does not die.",
+   "p": 7,
    "lv": 3,
-   "s": 0
+   "s": 4
   },
   {
-   "q": "How is Brahman different from the perishable things in nature?",
+   "q": "If electricity makes a bulb glow but remains unseen, what is the correct comparison to Ishwara?",
    "o": [
-    "Brahman is temporary.",
-    "Brahman has a physical shape.",
-    "Brahman is eternal and infinite.",
-    "Brahman is just a part of nature."
-   ],
-   "a": 2,
-   "why": "Brahman is the formless, eternal power. Nature is perishable and temporary.",
-   "p": 6,
-   "lv": 2,
-   "s": 1
-  },
-  {
-   "q": "If a light bulb glows in a dark room, what does the light tell us about the electricity?",
-   "o": [
-    "Electricity is the only thing that exists.",
-    "The electricity is visible and easy to catch.",
-    "The electricity is hidden, but its work is seen.",
-    "The light bulb is the creator of electricity."
-   ],
-   "a": 2,
-   "why": "We see the effect (light) to understand the hidden cause (electricity). This is how we feel Ishwara's presence.",
-   "p": 8,
-   "lv": 2,
-   "s": 2
-  },
-  {
-   "q": "A person is a father at home but a teacher at school. Which name of the Supreme power does this best represent?",
-   "o": [
-    "Brahman, the Supreme Soul.",
-    "Ishwara, the Lord/Controller.",
-    "Bhagavana, the Almighty.",
-    "A person is just a person."
+    "Ishwara is only seen through miracles",
+    "Ishwara is known through His works in nature",
+    "Ishwara is as invisible and unreal as electricity",
+    "Ishwara is only found inside wires"
    ],
    "a": 1,
-   "why": "The example shows how one person takes different roles/names based on how they act. Ishwara is the name used when He governs.",
+   "why": "The lesson explains that like electricity, Ishwara is unseen but known by His works. Option 2 is wrong because it calls Ishwara unreal.",
+   "p": 8,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "Why is it considered an act of worship to give water to a thirsty person?",
+   "o": [
+    "It is a way to get fame",
+    "It serves Ishwara who dwells inside the person",
+    "It is a way to pay back a debt",
+    "It is only done to follow school rules"
+   ],
+   "a": 1,
+   "why": "Serving living beings is serving Ishwara because He dwells inside them. Option 0 is wrong as it focuses on selfish gain.",
+   "p": 9,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "If a student treats a stray cat with kindness, what spiritual principle are they following?",
+   "o": [
+    "The principle of equality of all beings",
+    "The principle of avoiding animals",
+    "The principle of fearing Ishwara",
+    "The principle of only helping humans"
+   ],
+   "a": 0,
+   "why": "Devotees treat all creations equally because the same divine spark resides in everyone. Option 3 is wrong because it excludes animals.",
    "p": 9,
    "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "What is the primary difference between vidya and avidya?",
+   "o": [
+    "Vidya is for monks, avidya is for students",
+    "Vidya brings light and truth, avidya brings darkness and ignorance",
+    "Vidya is reading books, avidya is not reading",
+    "Vidya is a physical object, avidya is a feeling"
+   ],
+   "a": 1,
+   "why": "Vidya is true wisdom that reveals Brahman, while avidya is ignorance. Option 0 is wrong as vidya is for all seekers.",
+   "p": 10,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "How does a true devotee view their daily work?",
+   "o": [
+    "As a way to gain personal pride",
+    "As Ishwara's work done through their hands",
+    "As a burden they must escape",
+    "As a way to ignore Ishwara"
+   ],
+   "a": 1,
+   "why": "A devotee surrenders their ego and sees work as Ishwara's. Option 0 is wrong because it focuses on pride.",
+   "p": 11,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "What is the purpose of praying for universal friendship?",
+   "o": [
+    "To make the society peaceful and united",
+    "To force others to agree with us",
+    "To get personal favors from Ishwara",
+    "To avoid working in society"
+   ],
+   "a": 0,
+   "why": "The prayer asks that all see us as friends, which builds a peaceful society. Option 2 is a common misconception about prayer.",
+   "p": 12,
+   "lv": 2,
+   "s": 26
+  },
+  {
+   "q": "What does the sacred symbol OM represent?",
+   "o": [
+    "A bodily god with a face",
+    "The formless Brahman",
+    "A specific planet in the sky",
+    "The physical sun"
+   ],
+   "a": 1,
+   "why": "OM stands for formless Brahman. Option 0 is wrong because Brahman has no shape.",
+   "p": 8,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "Why does Ishwara take an incarnation?",
+   "o": [
+    "To show off His power",
+    "To defeat evil and restore justice",
+    "To live as a human forever",
+    "To escape His duties"
+   ],
+   "a": 1,
+   "why": "Incarnations descend to stop cruel forces and restore justice. Option 0 is wrong as it suggests vanity.",
+   "p": 9,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "If a planet stays in its orbit, what does this prove about the universe?",
+   "o": [
+    "It moves by luck",
+    "It is guided by a central controller",
+    "It moves randomly",
+    "It has no rules"
+   ],
+   "a": 1,
+   "why": "The strict discipline of orbits proves a central controller exists. Option 0 is a common mistake regarding nature.",
+   "p": 7,
+   "lv": 2,
    "s": 3
   },
   {
-   "q": "How many special virtues (Bhaga) does Bhagavana possess?",
+   "q": "What is the role of the soul inside the body?",
    "o": [
-    "Three virtues.",
-    "Six virtues.",
-    "Ten virtues.",
-    "Twelve virtues."
+    "It is the source of physical aging",
+    "It is a quiet witness that never dies",
+    "It perishes when the body dies",
+    "It is a material object"
    ],
    "a": 1,
-   "why": "The text states Bhagavana has six specific virtues like wealth and wisdom.",
-   "p": 9,
+   "why": "The soul is an indestructible witness. Option 2 is wrong because the soul is eternal.",
+   "p": 7,
    "lv": 1,
    "s": 4
   },
   {
-   "q": "If someone sees a beautiful painting, what are they actually seeing in relation to the deity?",
+   "q": "What defines the six virtues of Bhagavana?",
    "o": [
-    "They are seeing the artist themselves.",
-    "They are seeing the artist's skill.",
-    "They are seeing a separate god.",
-    "They are seeing a piece of art."
-   ],
-   "a": 1,
-   "why": "Deities are like the painting; they represent the characteristics or powers of Ishwara, not the artist themselves.",
-   "p": 9,
-   "lv": 2,
-   "s": 5
-  },
-  {
-   "q": "What is the main reason Ishwara takes an incarnation?",
-   "o": [
-    "To show His beauty.",
-    "To travel the world.",
-    "To establish justice and order.",
-    "To become a human."
-   ],
-   "a": 2,
-   "why": "Incarnations are taken to subdue devils and restore order when rules are broken.",
-   "p": 9,
-   "lv": 2,
-   "s": 6
-  },
-  {
-   "q": "If a person's body dies, what happens to the Jivatma (soul)?",
-   "o": [
-    "It disappears forever.",
-    "It becomes part of the wind.",
-    "It continues to live on.",
-    "It turns into a new body."
-   ],
-   "a": 2,
-   "why": "The soul is indestructible and lives on even after the body perishes.",
-   "p": 11,
-   "lv": 2,
-   "s": 7
-  },
-  {
-   "q": "If you help an elderly person carry a heavy load, how are you serving Ishwara?",
-   "o": [
-    "You are only helping a person.",
-    "You are serving the soul in that person.",
-    "You are praying in a temple.",
-    "You are making yourself famous."
-   ],
-   "a": 1,
-   "why": "Since Ishwara exists as the soul in all living beings, serving others is serving Him.",
-   "p": 10,
-   "lv": 3,
-   "s": 9
-  },
-  {
-   "q": "What is the goal of a prayer like the one by Rabindranath Tagore?",
-   "o": [
-    "To ask for wealth and fame.",
-    "To ask for a pure mind and to do good.",
-    "To ask for many friends.",
-    "To ask for power over others."
-   ],
-   "a": 1,
-   "why": "Good prayers promote a pure mind and the ability to do good for all, creating peace.",
-   "p": 13,
-   "lv": 2,
-   "s": 10
-  },
-  {
-   "q": "If a student is studying hard to understand the laws of the universe, which path are they following?",
-   "o": [
-    "The path of wisdom (vidya).",
-    "The path of devotion.",
-    "The path of meditation.",
-    "The path of service."
+    "Wealth, heroism, fame, beauty, wisdom, and stoicism",
+    "Wealth, power, anger, pride, beauty, and speed",
+    "Heroism, fame, greed, wisdom, beauty, and strength",
+    "Wealth, fame, beauty, wisdom, fear, and pride"
    ],
    "a": 0,
-   "why": "Studying and using wisdom to understand the truth is the path of vidya.",
-   "p": 10,
-   "lv": 3,
-   "s": 8
-  },
-  {
-   "q": "If a king is a ruler in court but a father at home, what does this teach us about Ishwara's names?",
-   "o": [
-    "He has many different gods.",
-    "He has one power with many names.",
-    "He is only a ruler.",
-    "He is only a father."
-   ],
-   "a": 1,
-   "why": "One power can have different roles/names; similarly, Ishwara takes different names based on His acts.",
+   "why": "These are the six virtues (Bhaga) that define Bhagavana. Option 2 is wrong because it includes greed.",
    "p": 9,
-   "lv": 3,
-   "s": 3
+   "lv": 1,
+   "s": 15
   },
   {
-   "q": "q: If you see a fan spinning in a room, what do you see?",
+   "q": "How does a yogi perceive the supreme soul?",
    "o": [
-    "The electricity flowing through wires.",
-    "The movement of the fan.",
-    "The power of Ishwara.",
-    "The invisible force."
+    "As something far away in the sky",
+    "As existing identically in all living beings",
+    "As only present in temples",
+    "As a separate entity from humans"
    ],
    "a": 1,
-   "why": "You see the effect (the fan moving), not the invisible power (electricity) itself.",
-   "p": 8,
-   "lv": 2,
-   "s": 2
-  },
-  {
-   "q": "If a person is very famous and wealthy, which of these is a quality of Bhagavana?",
-   "o": [
-    "The qualities are only temporary.",
-    "The qualities are perfect and complete.",
-    "the qualities are for humans only.",
-    "The qualities are perfect but limited."
-   ],
-   "a": 1,
-   "why": "While human qualities are perfect, Bhagavana's virtues are perfect and complete.",
-   "p": 9,
-   "lv": 3,
-   "s": 4
-  },
-  {
-   "q": "If someone is praying for the welfare of others, they are promoting:",
-   "o": [
-    "Personal happiness.",
-    "Peace and friendship.",
-    "s: 10",
-    "Personal power."
-   ],
-   "a": 1,
-   "why": "Prayers that ask for kindness and a pure mind help create a peaceful society.",
-   "p": 13,
-   "lv": 2,
-   "s": 10
-  },
-  {
-   "q": "If a person's body dies, what is the difference between the body and the soul?",
-   "o": [
-    "The body is indestructible, the soul is perishable.",
-    "The body is perishable, the soul is indestructible.",
-    "The body and the soul are both perishable.",
-    "The body and the soul are both indestructible."
-   ],
-   "a": 1,
-   "why": "The body is perishable and will die, but the soul is the indestructible consciousness.",
+   "why": "A yogi sees the same divine essence in everyone. Option 3 is wrong because the soul is universal.",
    "p": 11,
    "lv": 2,
-   "s": 7
+   "s": 21
+  },
+  {
+   "q": "What is the main difference between Brahman and Ishwara?",
+   "o": [
+    "They are two different gods",
+    "Brahman is formless truth, Ishwara is the active ruler",
+    "Ishwara is formless, Brahman is the ruler",
+    "Brahman is a human, Ishwara is a spirit"
+   ],
+   "a": 1,
+   "why": "Brahman is the formless ultimate truth, while Ishwara is that truth ruling with power. Option 0 is a common mistake.",
+   "p": 15,
+   "lv": 2,
+   "s": 33
+  },
+  {
+   "q": "What does it mean to envy a living being?",
+   "o": [
+    "It means you are envying Ishwara",
+    "It is a sign of true devotion",
+    "It is a way to test your strength",
+    "It is encouraged by the Lord"
+   ],
+   "a": 0,
+   "why": "Because Ishwara dwells in all, envying a being is envying Him. Option 1 is wrong as envy is the opposite of devotion.",
+   "p": 9,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "If you see a weaver making a saree, how does this relate to Brahman?",
+   "o": [
+    "The weaver is Brahman",
+    "The weaver knows every thread, just as Brahman knows all creation",
+    "The weaver is working against Brahman",
+    "The weaver is not related to Brahman"
+   ],
+   "a": 1,
+   "why": "The weaver's knowledge of the threads mirrors Brahman's omniscience. Option 0 is wrong as it confuses the creator with the creation.",
+   "p": 8,
+   "lv": 3,
+   "s": 12
   }
  ],
  "fill": [
   {
-   "t": "The formless, eternal power is called ___.",
+   "t": "Everything moves in harmony and unity without any ___.",
+   "o": [
+    "collision",
+    "sound",
+    "stop"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "When formless, Ishwara is known as ___.",
    "o": [
     "Brahman",
-    "Jivatma",
-    "Rama"
+    "Bhagavana",
+    "Jivatma"
    ],
    "a": 0,
-   "s": 1
+   "s": 2
   },
   {
-   "t": "The soul is ___ while the body is perishable.",
+   "t": "The body is perishable, but the soul is ___.",
    "o": [
     "indestructible",
-    "mortal",
-    "weak"
+    "fragile",
+    "temporary"
    ],
    "a": 0,
-   "s": 7
+   "s": 4
   },
   {
-   "t": "A person who uses devotion to find Ishwara is a ___.",
+   "t": "The symbol OM represents formless ___.",
    "o": [
-    "devotee",
-    "wise",
-    "ascetic"
+    "Brahman",
+    "Ishwara",
+    "Earth"
    ],
    "a": 0,
    "s": 8
+  },
+  {
+   "t": "Wisdom is called vidya, while ignorance is called ___.",
+   "o": [
+    "avidya",
+    "maya",
+    "karma"
+   ],
+   "a": 0,
+   "s": 20
   }
  ],
- "match": [],
- "order": {
-  "title": "Order of realization",
+ "match": [
+  [
+   "Brahman",
+   "Formless supreme spirit"
+  ],
+  [
+   "Bhagavana",
+   "Almighty Lord"
+  ],
+  [
+   "Jivatma",
+   "Individual soul"
+  ],
+  [
+   "Vidya",
+   "True wisdom"
+  ],
+  [
+   "Avidya",
+   "Ignorance"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Animate",
+   "Inanimate"
+  ],
   "items": [
-   "Wisdom",
-   "Meditation",
-   "Devotion"
+   [
+    "Cow",
+    0
+   ],
+   [
+    "Stone",
+    1
+   ],
+   [
+    "Human",
+    0
+   ],
+   [
+    "Building",
+    1
+   ],
+   [
+    "Tree",
+    0
+   ],
+   [
+    "Plow",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Creation and Dissolution",
+  "items": [
+   "Emergence from Ishwara",
+   "Existence in nature",
+   "Dissolution back into Ishwara"
   ]
  },
  "written": [
   {
-   "stem": "Rahim is a student who always helps his classmates with their studies. He believes that by helping others, he is serving a higher power.",
+   "stem": "Rahim sees a stray dog suffering in the rain and decides to share his umbrella and food with it.",
    "parts": [
     {
-     "q": "Why does Rahim help his classmates?",
+     "q": "What is the name of the individual soul inside the dog?",
      "m": 1,
-     "a": "He believes that serving living beings is serving Ishwara."
+     "a": "Jivatma."
     },
     {
-     "q": "How is Rahim's action an example of a path to realization?",
+     "q": "Why does Rahim's action count as worship?",
      "m": 2,
-     "a": "By helping others, he is performing service to living beings, which is one way to reach Ishwara."
+     "a": "Because Ishwara dwells inside all living beings, serving them is serving Ishwara."
     },
     {
-     "q": "Explain the relationship between the body and the body's owner (the soul) in Rahim's actions.",
+     "q": "Explain the relationship between the dog's soul and the supreme soul.",
      "m": 3,
-     "a": "The body is the physical part that can change or perish, but the soul inside is the indestructible consciousness that makes him alive. Rahim's kindness is an expression of the soul's nature."
+     "a": "The individual soul (Jivatma) is a spark of the supreme soul (Paramatma) that resides in all beings."
     },
     {
-     "q": "Explain how Rahim's actions can create a peaceful society through friendship and wisdom.",
+     "q": "How does this act show that Rahim has overcome envy?",
      "m": 4,
-     "a": "By helping others, a student like Rahim helps build a community of a kind heart and a kind mind. This creates a peaceful society through friendship and wisdom, which is what good prayer and service suggest."
+     "a": "By caring for the dog, Rahim treats all creations equally. Since envying a being is envying Ishwara, his kindness shows he honors the divine presence within the dog."
+    }
+   ]
+  },
+  {
+   "stem": "Ananya is confused about why there are many deities if Ishwara is one.",
+   "parts": [
+    {
+     "q": "What is the name of the formless creator?",
+     "m": 1,
+     "a": "Ishwara."
+    },
+    {
+     "q": "Why are there different deities?",
+     "m": 2,
+     "a": "Deities are bodily shapes that represent the different powers of the one Ishwara."
+    },
+    {
+     "q": "Give two examples of deities and the powers they represent.",
+     "m": 3,
+     "a": "Goddess Durga represents power, and Goddess Saraswati represents knowledge."
+    },
+    {
+     "q": "Explain why thinking deities are rival gods is a mistake.",
+     "m": 4,
+     "a": "It is a mistake because all deities are just different ways to visualize the powers of the one supreme Ishwara. They are not separate gods, but aspects of one divine reality."
     }
    ]
   }
  ],
  "think": [
-  "When you look at the trees and rivers in your village, how do you see the order in nature?",
-  "How can you show respect to Ishwara by helping a classmate who is struggling?"
+  "How can you show kindness to animals and people in your neighborhood today?",
+  "Why do planets and natural seasons in Bangladesh move in such perfect order?"
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "m": "solar",
+   "at": 3,
+   "say": "Watch each planet follow its own fixed orbit around the Sun without crashing into another."
+  }
+ ],
  "acts": [
   {
    "k": "story",
-   "at": 0,
-   "title": "what do you do?",
-   "text": "You see the sun rising and the birds flying in a fixed pattern every morning.",
+   "at": 16,
+   "title": "What do you do?",
+   "text": "On your way to morning prayers in Sylhet, you see a hungry stray puppy and an elderly neighbour dropping a heavy bag of rice.",
    "options": [
     {
-     "t": "Understand there is a controller behind the order",
-     "ok": true,
-     "say": "Correct, you see the harmony of Ishwara."
+     "t": "Walk past quickly so you reach the prayer hall first.",
+     "ok": false,
+     "say": "You miss a chance to serve the living beings in whom Ishwara dwells."
     },
     {
-     "t": "Think it happens completely by random chance",
+     "t": "Help your neighbour gather the rice and share water with the puppy.",
+     "ok": true,
+     "say": "You practice Swami Vivekananda's teaching that serving living beings is serving Ishwara."
+    },
+    {
+     "t": "Laugh and tell a friend someone else will help them later.",
      "ok": false,
-     "say": "Incorrect, pure chance does not explain such precise order."
+     "say": "Ignoring a creature in trouble goes against seeing Ishwara inside every living soul."
     }
    ]
   },
   {
    "k": "pickall",
-   "at": 4,
-   "title": "tap everything that is one of the six virtues of Bhagavana",
-   "text": "Select the correct qualities that form the 'Bhaga'.",
+   "at": 19,
+   "title": "Tap everything that describes the three paths to realize Ishwara",
+   "text": "Choose the true paths taught about wise thinkers, yogis, and devotees.",
    "options": [
     {
-     "t": "Wealth",
+     "t": "The wise drop selfish desires and seek formless Brahman through wisdom.",
      "ok": true,
-     "say": "Wealth is one of the six virtues."
+     "say": "True: the wise realize Brahman through pure wisdom."
     },
     {
-     "t": "Anger",
+     "t": "Yogis meditate from the heart to unite with Ishwara.",
+     "ok": true,
+     "say": "True: yogis seek union with Him through heart meditation."
+    },
+    {
+     "t": "Devotees worship Ishwara lovingly while living family lives.",
+     "ok": true,
+     "say": "True: family devotees realize Ishwara through devotion and service."
+    },
+    {
+     "t": "Only people who run away to forests can ever reach Ishwara.",
      "ok": false,
-     "say": "Anger is not a divine virtue."
+     "say": "Not true: devotees reach Ishwara while living with their families."
     },
     {
-     "t": "Heroism",
-     "ok": true,
-     "say": "Heroism is one of the six virtues."
-    },
-    {
-     "t": "Wisdom",
-     "ok": true,
-     "say": "Wisdom is one of the six virtues."
-    },
-    {
-     "t": "Jealousy",
+     "t": "Hurting other creatures helps a seeker meditate faster.",
      "ok": false,
-     "say": "Jealousy is a human flaw, not a virtue."
+     "say": "Not true: Ishwara lives in all beings, so we must treat all kindly."
     }
    ]
   }
  ],
  "spots": [
   {
-   "p": 6,
-   "x": 0.2,
-   "y": 0.7,
+   "p": 7,
+   "x": 0.75,
+   "y": 0.4,
    "k": "q",
    "i": 0
-  },
-  {
-   "p": 6,
-   "x": 0.4,
-   "y": 0.7,
-   "k": "q",
-   "i": 1
   },
   {
    "p": 8,
    "x": 0.7,
    "y": 0.55,
    "k": "q",
-   "i": 2
+   "i": 1
   },
   {
    "p": 10,
    "x": 0.75,
    "y": 0.75,
    "k": "q",
-   "i": 8
+   "i": 4
   },
   {
    "p": 11,
    "x": 0.35,
    "y": 0.55,
    "k": "q",
-   "i": 7
+   "i": 5
   },
   {
    "p": 11,
    "x": 0.65,
    "y": 0.55,
    "k": "q",
-   "i": 15
+   "i": 12
   }
  ]
 }

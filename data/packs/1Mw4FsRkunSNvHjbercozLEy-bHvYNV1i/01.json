@@ -8,7 +8,7 @@
  "by": "gemini-3.1-flash-lite",
  "checkedBy": "gemma-4-26b-a4b-it",
  "made": "2027-01-02",
- "at": "2027-01-02T00:35:40.251Z",
+ "at": "2027-01-02T16:49:08.692Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -37,31 +37,101 @@
    "p": 6
   },
   {
-   "h": "Nouns change form when they become plural.",
-   "t": "When you hold one mango in your hand, it is singular. When you have two mangoes in a basket, you change the word to show there is more than one. Usually you add 's' at the end, but words ending in 'ch' need 'es'. We call this plural form.",
-   "ex": "In Dhaka markets, you buy one potato or many potatoes.",
-   "slip": "Adding 's' to every word, forgetting that 'child' becomes 'children'.",
-   "key": "Singular is one, plural is more than one.",
+   "h": "Nouns name many kinds of things",
+   "t": "Look around your room in Dhaka. You see people, animals, objects, and ideas like joy. All these names are nouns. They name states, events, and feelings too.",
+   "ex": "The farmer works hard in the field. 'Farmer' is a person and 'field' is a place.",
+   "slip": "Some think nouns are only things you can touch. You can also name feelings like happiness.",
+   "key": "A noun is a name for anything that exists.",
    "show": {
-    "k": "compare",
-    "title": "singular | plural",
+    "k": "tree",
+    "title": "What nouns name",
     "a": [
-     "Mango",
-     "Box",
-     "Baby",
-     "Child"
+     "People",
+     "Animals",
+     "Objects",
+     "Events",
+     "Ideas",
+     "Feelings"
     ],
     "b": [
-     "One mango",
-     "One box",
-     "One baby",
-     "One child"
+     "Teacher",
+     "Tiger",
+     "Book",
+     "Match",
+     "Freedom",
+     "Love"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Nouns change to show how many",
+   "t": "Hold one pen, then hold two pens. We add 's' to show more than one. This is the plural form of a countable noun. One is singular, and many is plural.",
+   "ex": "I have one mango on my desk. Now I have three mangoes.",
+   "slip": "People often forget to change the noun when they mean more than one.",
+   "key": "Singular is one, plural is more than one.",
+   "p": 6
+  },
+  {
+   "h": "Nouns change form when they become plural.",
+   "t": "When you have more than one countable noun, you change its form. Usually, you add 's', but some words need 'es' or 'ies'. Irregular nouns like 'child' to 'children' change completely.",
+   "ex": "One boy plays, but two boys play. One lady walks, but two ladies walk.",
+   "slip": "Adding 's' to every word, even irregular ones like 'foot' to 'foots'.",
+   "key": "Singular is one, plural is more than one.",
+   "p": 7
+  },
+  {
+   "h": "Special endings need extra letters",
+   "t": "Some words are hard to say with just an 's'. If a word ends in ss, ch, s, sh, or x, add 'es'. This makes the sound clear to hear.",
+   "ex": "My lunch box is empty. I have two lunch boxes in my bag.",
+   "slip": "Do not just add 's' to words ending in these sounds.",
+   "key": "Add es to ss, ch, s, sh, x.",
+   "show": {
+    "k": "parts",
+    "title": "Adding es",
+    "a": [
+     "Glass",
+     "Bench",
+     "Bus",
+     "Dish",
+     "Box"
     ],
-    "c": [
-     "Two mangoes",
-     "Two boxes",
-     "Two babies",
-     "Two children"
+    "b": [
+     "Glasses",
+     "Benches",
+     "Buses",
+     "Dishes",
+     "Boxes"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Words ending in y change too",
+   "t": "Look at the letter before 'y'. If it is a consonant, remove 'y' and add 'ies'. If it is a vowel, just add 's'.",
+   "ex": "The country is beautiful. Many countries are in the world.",
+   "slip": "Always check the letter before y before changing it.",
+   "key": "Consonant + y becomes ies.",
+   "p": 7
+  },
+  {
+   "h": "Some nouns change their shape",
+   "t": "Some words do not follow rules. They change their whole look to become plural. You must learn these special words by heart.",
+   "ex": "One child is playing. Three children are running.",
+   "slip": "Do not add 's' to these words like 'childs'.",
+   "key": "Irregular nouns change their spelling.",
+   "show": {
+    "k": "parts",
+    "title": "Irregular plurals",
+    "a": [
+     "Child",
+     "Foot",
+     "Mouse"
+    ],
+    "b": [
+     "Children",
+     "Feet",
+     "Mice"
     ]
    },
    "p": 7
@@ -87,60 +157,64 @@
    "p": 9
   },
   {
-   "h": "Adjectives describe nouns.",
-   "t": "Touch your school uniform and feel its texture. The word 'blue' tells us the color of your shirt. Words that tell us more about a noun are called adjectives.",
-   "ex": "A 'tall' tree grows near the pond in your village.",
-   "slip": "Thinking adjectives are only about colors, when they also tell size and feeling.",
-   "key": "Adjectives add detail to nouns.",
+   "h": "Personal pronouns take the place of nouns",
+   "t": "Instead of saying your name, you say 'I'. Pronouns help us avoid saying the same noun again. They change based on how they are used.",
+   "ex": "Rahim is tall. He is a student. I gave him a book.",
+   "slip": "Do not use the objective form as the subject.",
+   "key": "Pronouns replace nouns to save time.",
    "show": {
-    "k": "parts",
-    "title": "Adjective in a sentence",
+    "k": "tree",
+    "title": "Pronoun forms",
     "a": [
-     "The",
-     "red",
-     "rose"
+     "Subjective",
+     "Objective",
+     "Possessive"
     ],
     "b": [
-     "Article",
-     "Adjective",
-     "Noun"
+     "I, we, they",
+     "Me, us, them",
+     "My, mine, ours"
     ]
    },
+   "p": 9
+  },
+  {
+   "h": "Possessive pronouns show who owns it",
+   "t": "When you want to show something is yours, use possessive words. 'My' book is mine. 'Their' house is theirs.",
+   "ex": "This pen is my pen. This pen is mine.",
+   "slip": "Possessive pronouns like 'mine' do not need an apostrophe.",
+   "key": "Possessives show who owns the thing.",
+   "p": 10
+  },
+  {
+   "h": "Adjectives describe nouns.",
+   "t": "An adjective tells us more about a noun. If you have a camera, it might be a 'digital' camera. 'Digital' is the adjective describing the camera.",
+   "ex": "A 'skilled' teacher helps you learn. 'Skilled' describes the teacher.",
+   "slip": "Confusing adjectives with nouns.",
+   "key": "Adjectives add detail to nouns.",
    "p": 11
   },
   {
-   "h": "Verbs in past participle form describe feelings like tired or amazed",
-   "t": "Think of how you feel after running long distances in the school yard. Words formed from action words can describe these inner states. When verbs take their past participle form, they become adjectives expressing feelings.",
-   "ex": "The student was exhausted after playing cricket in the hot sun.",
-   "slip": "Students often treat these only as past actions instead of descriptive words.",
-   "key": "Past participles of verbs can describe human feelings.",
+   "h": "Adjectives add detail to nouns",
+   "t": "An adjective tells us more about a noun. It can describe size, quality, or feeling. It makes our sentences more interesting.",
+   "ex": "The tired student finished the long lesson.",
+   "slip": "Adjectives do not change for plural nouns.",
+   "key": "Adjectives describe nouns.",
    "show": {
-    "k": "parts",
-    "title": "Feelings as adjectives",
+    "k": "tree",
+    "title": "Adjective types",
     "a": [
-     "delighted",
-     "interested",
-     "frustrated",
-     "worried",
-     "depressed",
-     "pleased",
-     "surprised",
-     "tired",
-     "amazed"
+     "Size",
+     "Quality",
+     "Feelings"
     ],
     "b": [
-     "Feeling",
-     "Feeling",
-     "Feeling",
-     "Feeling",
-     "Feeling",
-     "Feeling",
-     "Feeling",
-     "Feeling",
-     "Feeling"
+     "Big, long",
+     "Pretty, skilled",
+     "Interested, bored"
     ]
    },
-   "p": 12
+   "p": 11
   },
   {
    "h": "Adverbs describe how, when, or where actions happen.",
@@ -163,6 +237,28 @@
    "p": 13
   },
   {
+   "h": "Adverbs tell us how actions happen",
+   "t": "An adverb describes a verb. It tells us how, when, or where. Many end in 'ly', but not all.",
+   "ex": "He speaks clearly. He often visits the library.",
+   "slip": "Adverbs modify verbs, not nouns.",
+   "key": "Adverbs describe the action.",
+   "show": {
+    "k": "parts",
+    "title": "Adverbs in action",
+    "a": [
+     "Sit quietly",
+     "Come daily",
+     "Run fast"
+    ],
+    "b": [
+     "Manner",
+     "Time",
+     "Manner"
+    ]
+   },
+   "p": 13
+  },
+  {
    "h": "Prepositions show position or relationship.",
    "t": "A preposition links a noun to the rest of the sentence. It often shows where something is. For example, the book is 'on' the table.",
    "ex": "My aunt lives 'in' Mogbazar. 'In' shows the location.",
@@ -171,30 +267,35 @@
    "p": 15
   },
   {
-   "h": "Conjunctions join words and sentences.",
-   "t": "Look at two separate bamboo sticks lying on the ground. If you tie them together with rope, they become connected. Words like 'and' or 'but' act like that rope to join two ideas together, and we call them conjunctions.",
-   "ex": "You eat rice 'and' fish for lunch every single day.",
-   "slip": "Using 'and' when you want to show a contrast with 'but'.",
-   "key": "Conjunctions connect ideas like a bridge.",
+   "h": "Prepositions link words in space and time",
+   "t": "A preposition sits before a noun. It shows where something is or when it happens. It connects the noun to the rest of the sentence.",
+   "ex": "The cat is on the chair. I will meet you at noon.",
+   "slip": "Prepositions are small but important for meaning.",
+   "key": "Prepositions show relationship.",
    "show": {
-    "k": "compare",
-    "title": "Joining words | Conjunction used",
+    "k": "parts",
+    "title": "Common prepositions",
     "a": [
-     "Similar ideas",
-     "Opposite ideas",
-     "Choices"
+     "On",
+     "At",
+     "In",
+     "By"
     ],
     "b": [
-     "and",
-     "but",
-     "or"
-    ],
-    "c": [
-     "also",
-     "yet",
-     "either"
+     "On the table",
+     "At the gate",
+     "In the room",
+     "By the river"
     ]
    },
+   "p": 15
+  },
+  {
+   "h": "Conjunctions join words and sentences.",
+   "t": "Conjunctions are like bridges. They connect two ideas. 'And' joins similar ideas, while 'but' joins opposite ideas.",
+   "ex": "I like cricket, but my friend likes football.",
+   "slip": "Using 'but' when you should use 'and'.",
+   "key": "Conjunctions connect ideas.",
    "p": 16
   },
   {
@@ -203,6 +304,14 @@
    "ex": "Alas! We lost the game. 'Alas' shows sadness.",
    "slip": "Using interjections in formal writing.",
    "key": "Interjections show sudden feelings.",
+   "p": 16
+  },
+  {
+   "h": "Conjunctions and interjections add life",
+   "t": "Conjunctions join parts of a sentence together. Interjections show your sudden feelings. They make language feel like a real conversation.",
+   "ex": "Wow! I am tired but happy.",
+   "slip": "Do not use interjections in formal writing.",
+   "key": "Conjunctions join, interjections feel.",
    "p": 16
   }
  ],
@@ -289,7 +398,7 @@
    "why": "Nouns ending in 'x' form plurals by adding 'es'.",
    "p": 7,
    "lv": 1,
-   "s": 1
+   "s": 3
   },
   {
    "q": "Which word is a pronoun?",
@@ -303,7 +412,7 @@
    "why": "'She' replaces a noun, while the others are a noun, verb, and adjective.",
    "p": 9,
    "lv": 1,
-   "s": 2
+   "s": 7
   },
   {
    "q": "Identify the adjective in: 'The red car is fast.'",
@@ -317,7 +426,7 @@
    "why": "'Red' describes the car, which is a noun.",
    "p": 11,
    "lv": 2,
-   "s": 3
+   "s": 10
   },
   {
    "q": "Which word is an adverb?",
@@ -331,7 +440,7 @@
    "why": "'Slowly' describes how an action is done, making it an adverb.",
    "p": 13,
    "lv": 2,
-   "s": 5
+   "s": 12
   },
   {
    "q": "Which is a preposition?",
@@ -345,7 +454,7 @@
    "why": "'In' shows location, while the others are a verb, adjective, and conjunction.",
    "p": 15,
    "lv": 1,
-   "s": 6
+   "s": 14
   },
   {
    "q": "Which is a conjunction?",
@@ -359,7 +468,7 @@
    "why": "'But' joins two ideas, while the others are an interjection, pronoun, and adjective.",
    "p": 16,
    "lv": 1,
-   "s": 7
+   "s": 16
   },
   {
    "q": "Which is an interjection?",
@@ -373,7 +482,7 @@
    "why": "'Wow' expresses a strong feeling, while the others are a conjunction, pronoun, and adjective.",
    "p": 16,
    "lv": 1,
-   "s": 8
+   "s": 17
   }
  ],
  "fill": [
@@ -395,7 +504,7 @@
     "childes"
    ],
    "a": 0,
-   "s": 1
+   "s": 3
   },
   {
    "t": "She is a good student. ___ is very smart.",
@@ -405,7 +514,7 @@
     "They"
    ],
    "a": 0,
-   "s": 2
+   "s": 7
   },
   {
    "t": "The ___ library has many books.",
@@ -415,7 +524,7 @@
     "and"
    ],
    "a": 0,
-   "s": 3
+   "s": 10
   },
   {
    "t": "He runs ___.",
@@ -425,7 +534,7 @@
     "quickest"
    ],
    "a": 0,
-   "s": 5
+   "s": 12
   }
  ],
  "match": [
@@ -549,59 +658,7 @@
   "Think of a sentence you said today. Can you replace a noun in it with a pronoun?"
  ],
  "scenes": [],
- "acts": [
-  {
-   "k": "story",
-   "at": 0,
-   "title": "What do you do?",
-   "text": "You go to the local shop in Sylhet to buy school supplies.",
-   "options": [
-    {
-     "t": "Ask for one pencil and three exercise books.",
-     "ok": true,
-     "say": "Correct, you used countable nouns properly."
-    },
-    {
-     "t": "Ask for three waters.",
-     "ok": false,
-     "say": "Water is uncountable, you must ask for three bottles of water."
-    }
-   ]
-  },
-  {
-   "k": "pickall",
-   "at": 3,
-   "title": "tap everything that is an adjective",
-   "text": "Find the words that describe a noun in the sentence.",
-   "options": [
-    {
-     "t": "bright",
-     "ok": true,
-     "say": "Yes, bright describes the sun."
-    },
-    {
-     "t": "table",
-     "ok": false,
-     "say": "No, table is a noun."
-    },
-    {
-     "t": "run",
-     "ok": false,
-     "say": "No, run is a verb."
-    },
-    {
-     "t": "sweet",
-     "ok": true,
-     "say": "Yes, sweet describes the mango."
-    },
-    {
-     "t": "quickly",
-     "ok": false,
-     "say": "No, quickly is an adverb."
-    }
-   ]
-  }
- ],
+ "acts": [],
  "spots": [
   {
    "p": 6,

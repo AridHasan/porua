@@ -1,0 +1,2284 @@
+{
+ "book": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S",
+ "no": 1,
+ "title": "Information and Communication Technology and Our Bangladesh",
+ "lang": "en",
+ "from": 6,
+ "to": 29,
+ "by": "gemini-3.5-flash-lite (paid), gemini-3.1-flash-lite (paid 4)",
+ "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-02T16:58:46.249Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "How can a farmer sitting in a remote village in Bangladesh instantly get a sugarcane permit slip on their mobile phone without visiting an office?",
+ "goal": "You can explain how information and communication technology drives Bangladesh's knowledge-based economy, use e-governance and e-services, and set up an F-commerce business.",
+ "summary": [
+  {
+   "h": "ICT is the backbone of our modern world",
+   "t": "Think about how you use your phone to learn or talk to friends far away. ICT stands for Information and Communication Technology. It is the set of tools we use to collect, process, and share information. Without these tools, our world would be much slower and less connected.",
+   "ex": "Using a smartphone to check your SSC exam results online is a perfect example of ICT in action.",
+   "slip": "Some think ICT is only about computers. It actually includes any tool that helps us manage and share information, like a radio or a mobile phone.",
+   "key": "ICT is the toolset for managing and sharing information globally.",
+   "show": {
+    "k": "tree",
+    "title": "Components of ICT",
+    "a": [
+     "Information",
+     "Communication",
+     "Technology"
+    ],
+    "b": [
+     "Data and facts",
+     "Sending messages",
+     "Devices and software"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "This chapter explores how ICT transforms our lives in Bangladesh",
+   "t": "Think about how you use a phone to study or send money to a relative. This chapter covers how ICT makes these tasks faster and easier for everyone. You will learn about e-learning, e-governance, and how technology creates new jobs. By the end, you will understand how digital tools shape our nation's future.",
+   "ex": "You will soon explain how a farmer uses a phone to check market prices.",
+   "key": "ICT is the tool we use to build a digital Bangladesh.",
+   "show": {
+    "k": "tree",
+    "title": "Topics in this Chapter",
+    "a": [
+     "Learning",
+     "Government",
+     "Business",
+     "Workplace",
+     "Emerging Tech"
+    ],
+    "b": [
+     "E-learning",
+     "E-governance",
+     "E-commerce",
+     "New job roles",
+     "AI and Robotics"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-1-788e368e.jpg",
+    "p": 6,
+    "w": 526,
+    "h": 620,
+    "cap": "Digital services and apps in Bangladesh"
+   }
+  },
+  {
+   "h": "Knowledge and people are the true wealth today",
+   "t": "Look at a smartphone in your hand and think about who made its apps. A century ago, a country's wealth came mainly from fertile land, crops, or underground minerals. Today, ordinary people and their knowledge create far more value than raw materials. Because ICT connects the whole world, economies now run on ideas and digital skills. We call this a knowledge-based economy. To succeed here, you need creativity, problem-solving skills, teamwork, and strong ICT proficiency.",
+   "ex": "In Bangladesh, young freelancers earn foreign income from home by designing websites for overseas companies.",
+   "slip": "Many think natural resources make a country richest, but today skilled people and knowledge create greater wealth.",
+   "key": "In a knowledge-based economy, skilled people and ICT proficiency are the real wealth.",
+   "show": {
+    "k": "compare",
+    "title": "Past Wealth | Twenty-First Century Wealth",
+    "a": [
+     "Main source of wealth",
+     "Economic driver",
+     "Key survival skill"
+    ],
+    "b": [
+     "Land, crops, and minerals",
+     "Factories and manual trade",
+     "Physical labour"
+    ],
+    "c": [
+     "Knowledge and skilled people",
+     "ICT and digital ideas",
+     "Creativity and ICT proficiency"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-2-c5008d45.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 416,
+    "cap": "Students participating in a programming competition"
+   }
+  },
+  {
+   "h": "ICT connects our country to the whole world",
+   "t": "Think about how easily you talk to relatives living in far-off countries today. ICT has removed physical borders, allowing our people to work and live globally. This process of connecting the entire world is called globalization. It makes our small country a part of the vast international community.",
+   "ex": "A Bangladeshi software developer can work for a company in Canada while sitting in Dhaka.",
+   "slip": "Some think globalization means losing our culture, but it actually means sharing our potential with the world.",
+   "key": "ICT turns the world into one global village.",
+   "p": 7
+  },
+  {
+   "h": "Bangladeshis are connected everywhere through technology",
+   "t": "Think about your cousin working in Dubai or a relative living in London. Even though they are far away, you can talk to them instantly using your phone. Technology allows our people to stay part of our country even when they live abroad. This means Bangladesh now exists beyond just our physical map.",
+   "ex": "A student in Dhaka can video call their parent working in a Middle Eastern country to discuss school results.",
+   "slip": "Some think a country is only the land within its borders. Today, a country is also its people connected by digital networks.",
+   "key": "ICT makes our nation a global community.",
+   "p": 7
+  },
+  {
+   "h": "Early thinkers imagined machines that could follow step-by-step instructions",
+   "t": "Doing huge number tables by hand used to cause tired eyes and costly human mistakes. To solve this, Charles Babbage built the Difference Engine and designed the Analytical Engine. His mechanical designs worked like a modern computer, earning him the title father of the computer. Yet a machine alone sits idle without clear instructions telling it what to do. Ada Lovelace saw this need and created step-by-step instructions, revealing programming and the algorithm.",
+   "ex": "In 1840, Ada Lovelace matched her step-by-step calculation notes to a lecture on Babbage's engine.",
+   "slip": "Many think computers were suddenly invented in the 1900s, but programming ideas began in the 1800s.",
+   "key": "Charles Babbage designed the early computer, and Ada Lovelace introduced programming and algorithms.",
+   "show": {
+    "k": "time",
+    "title": "Birth of computing ideas",
+    "a": [
+     "1791 to 1871",
+     "1815 to 1852",
+     "1991"
+    ],
+    "b": [
+     "Charles Babbage designed mechanical engines",
+     "Ada Lovelace wrote the first algorithm",
+     "London museum built Babbage's engine"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-5-063d8ab5.jpg",
+    "p": 8,
+    "w": 450,
+    "h": 620,
+    "cap": "Portrait of Ada Lovelace"
+   }
+  },
+  {
+   "h": "Seven essential skills for the modern era",
+   "t": "To succeed in this digital age, you need more than just book knowledge. You must be able to solve problems, think creatively, and work well with others. Good citizenship and clear communication are also vital. Most importantly, you must master ICT tools to stay relevant in today's job market.",
+   "ex": "When you use a computer to research a school project, you are using analytical thinking and ICT skills.",
+   "slip": "Many think ICT is only for computer engineers, but these seven skills are needed in every profession.",
+   "key": "ICT proficiency is the foundation for all modern success.",
+   "show": {
+    "k": "tree",
+    "title": "Skills for the Future",
+    "a": [
+     "Cooperation",
+     "Communication",
+     "Citizenship",
+     "Problem solving",
+     "Analytical thinking",
+     "Creativity"
+    ],
+    "b": [
+     "Working in teams",
+     "Sharing ideas clearly",
+     "Being a responsible person",
+     "Fixing complex issues",
+     "Looking at facts deeply",
+     "Making new things"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Artificial Intelligence is the new engine of human skill",
+   "t": "You already use tools that learn from your choices, like video recommendations on YouTube. This is Artificial Intelligence, or AI, which helps machines perform tasks that usually need human intelligence. To succeed today, you must master ICT tools, as AI now enhances every skill you learn. It is the most vital tool for your future career.",
+   "ex": "Using an AI-powered translation app to understand a document written in a foreign language instantly.",
+   "slip": "People think AI will replace all human work. Actually, AI is a tool that makes skilled humans much more productive.",
+   "key": "AI turns ICT skills into super-powers.",
+   "show": {
+    "k": "tree",
+    "title": "Modern skill landscape",
+    "a": [
+     "Basic ICT",
+     "Advanced ICT",
+     "AI Integration"
+    ],
+    "b": [
+     "Using email and internet",
+     "Coding and data analysis",
+     "Smart tools and automation"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Messages learned to travel without wires and join computers worldwide",
+   "t": "Before wireless signals, sending an urgent message across a river or sea needed heavy cables. In 1895, Jagadish Chandra Bose first sent wireless messages through the air using microwaves. Later, Guglielmo Marconi gained worldwide recognition for sending signals further using radio waves. As computers arrived, scientists wanted machines in different cities to share files quickly. They built ARPANET using Internet Protocol, and Raymond Samuel Tomlinson added email in 1971. Together, wireless waves and computer networks grew into the modern internet we use today.",
+   "ex": "In 1997, the global engineering body IEEE officially recognized Jagadish Chandra Bose as a radio pioneer.",
+   "slip": "Many think the internet appeared overnight, but it grew step by step from early radio and ARPANET.",
+   "key": "Wireless waves, ARPANET, and email built the path to the global internet.",
+   "show": {
+    "k": "flow",
+    "title": "From wireless waves to email",
+    "a": [
+     "Microwaves in 1895",
+     "Radio waves",
+     "ARPANET network",
+     "Email in 1971"
+    ],
+    "b": [
+     "Jagadish Chandra Bose sent wireless signals",
+     "Guglielmo Marconi spread radio communication",
+     "Computers linked via Internet Protocol",
+     "Raymond Samuel Tomlinson sent electronic mail"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Pioneers who built our digital world",
+   "t": "Long ago, scientists discovered how to send messages through the air using invisible waves. James Clerk Maxwell first imagined electromagnetic forces, and Guglielmo Marconi later built the first wireless radio. These discoveries allowed us to communicate without wires. Later, the invention of the microprocessor in 1971 made computers small enough for everyone to use.",
+   "ex": "Your mobile phone uses the same basic principles of radio waves that Marconi discovered.",
+   "slip": "People often think computers were always small, but they started as massive machines filling entire rooms.",
+   "key": "Wireless radio and microprocessors started the digital revolution.",
+   "show": {
+    "k": "time",
+    "title": "Early ICT Milestones",
+    "a": [
+     "1831-1879",
+     "1874-1937",
+     "1971"
+    ],
+    "b": [
+     "Maxwell proposed electromagnetic theory",
+     "Marconi invented wireless radio",
+     "Microprocessor was invented"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-9-0b5b1970.jpg",
+    "p": 9,
+    "w": 437,
+    "h": 620,
+    "cap": "Portrait of James Clerk Maxwell"
+   }
+  },
+  {
+   "h": "Marconi proved that messages can travel through the air",
+   "t": "Imagine sending a message without any wires connecting you to the receiver. Guglielmo Marconi made this possible by using radio waves to transmit signals across distances. The IEEE recognized him as the inventor of the wireless radio device. This invention changed how the world communicates forever.",
+   "ex": "Your radio at home plays music because of the invisible waves Marconi first learned to control.",
+   "slip": "People think radio was always there. It was a specific invention that turned invisible waves into usable communication.",
+   "key": "Wireless radio started the age of instant global connection.",
+   "show": {
+    "k": "time",
+    "title": "The wireless breakthrough",
+    "a": [
+     "1874",
+     "1895",
+     "1937"
+    ],
+    "b": [
+     "Marconi was born",
+     "First wireless radio signals sent",
+     "Marconi passed away"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Personal computers, fast qubits, and the Web brought technology to everyone",
+   "t": "Early computers filled whole rooms, so ordinary families could never keep one at home. In 1976, Steve Jobs and partners started Apple Computer to make small personal computers. Soon, Bill Gates built Microsoft operating systems so anyone could run programs easily. To help people read shared pages everywhere, Sir Timothy Berners-Lee created the World Wide Web. Today, new quantum computers use qubits holding 0 and 1 together for super-fast calculations.",
+   "ex": "When you open a website on a Windows laptop in Dhaka, you use both Microsoft and the Web.",
+   "slip": "Many think an ordinary computer bit holds two values at once, but only a qubit holds 0 and 1 together.",
+   "key": "Personal computers, easy operating systems, the Web, and qubits made computing fast and universal.",
+   "show": {
+    "k": "tree",
+    "title": "Breakthroughs that shaped modern computing",
+    "a": [
+     "Apple Computer",
+     "Microsoft",
+     "World Wide Web",
+     "Quantum Computer"
+    ],
+    "b": [
+     "Personal computers built in 1976",
+     "Easy operating systems for users",
+     "Linked pages proposed by Berners-Lee",
+     "Qubits holding 0 and 1 together"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-11-7d6415fc.jpg",
+    "p": 10,
+    "w": 468,
+    "h": 620,
+    "cap": "Portrait of Steve Jobs"
+   }
+  },
+  {
+   "h": "The creators of modern computing and the web",
+   "t": "Three friends founded Apple in 1976, bringing personal computers to homes. Soon after, Bill Gates created the software that made computers easy for everyone to operate. In 1989, Tim Berners-Lee gave us the World Wide Web, which lets us access information globally. These people changed how we learn, work, and connect every single day.",
+   "ex": "Every time you type a website address starting with http, you are using Tim Berners-Lee's invention.",
+   "slip": "Some think the internet and the World Wide Web are the same, but the Web is just one way to use the internet.",
+   "key": "Personal computers and the Web made information accessible to all.",
+   "show": {
+    "k": "tree",
+    "title": "Tech Giants",
+    "a": [
+     "Apple",
+     "Microsoft",
+     "World Wide Web"
+    ],
+    "b": [
+     "Jobs, Wozniak, Wayne",
+     "Bill Gates",
+     "Tim Berners-Lee"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Founders of Apple changed how we use computers",
+   "t": "In 1976, three men named Steve Jobs, Steve Wozniak, and Ronald Wayne started Apple Computer in a garage. They wanted to make computers small and easy enough for everyone to use at home. Their vision shifted computing from giant laboratory machines to personal devices on our desks.",
+   "ex": "The smartphone in your pocket is a direct descendant of the personal computers these men first designed.",
+   "slip": "Many think Apple was always a giant company. It began as a small project by three friends.",
+   "key": "Personal computing made technology accessible to everyone.",
+   "show": {
+    "k": "parts",
+    "title": "Apple's founding team",
+    "a": [
+     "Steve Jobs",
+     "Steve Wozniak",
+     "Ronald Wayne"
+    ],
+    "b": [
+     "Visionary leader",
+     "Technical genius",
+     "Early partner"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Microsoft created the software that runs our computers",
+   "t": "Even the best computer is useless without software to tell it what to do. In 1981, Bill Gates and his company Microsoft launched MS-DOS and later Windows. These operating systems became the standard language that allows users to interact with computer hardware easily.",
+   "ex": "When you open a file on a school computer, you are using the legacy of Microsoft's early software.",
+   "slip": "Some think hardware is the computer. Hardware is just the body; software is the brain.",
+   "key": "Operating systems are the bridge between users and machines.",
+   "p": 10
+  },
+  {
+   "h": "Berners-Lee invented the World Wide Web",
+   "t": "Have you ever wondered how websites connect to each other? In 1989, Sir Timothy John Berners-Lee proposed a system called HTTP to manage information globally. This invention created the World Wide Web, allowing us to browse pages and share data across the entire planet.",
+   "ex": "Every time you type 'www' in your browser, you are using the system Berners-Lee created.",
+   "slip": "Many confuse the Internet with the Web. The Internet is the network, the Web is the pages we see.",
+   "key": "The Web is the library of the modern world.",
+   "show": {
+    "k": "flow",
+    "title": "How the Web works",
+    "a": [
+     "User request",
+     "HTTP protocol",
+     "Web server",
+     "Page display"
+    ],
+    "b": [
+     "You click a link",
+     "The language of the web",
+     "Finds the information",
+     "Shows it on your screen"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Apple Computer began with three friends in a garage",
+   "t": "Imagine starting a global company in your own home with just a few tools. On April 1, 1976, Steve Jobs, Steve Wozniak, and Ronald Wayne did exactly this. They founded Apple Computer to build machines that people could use easily at home. Their small start changed how the entire world uses technology today.",
+   "ex": "Many famous tech companies in Dhaka also started in small office spaces before growing large.",
+   "slip": "People often think Steve Jobs started Apple alone, but he had two essential partners.",
+   "key": "Three founders started Apple in 1976 to make computing personal.",
+   "show": {
+    "k": "parts",
+    "title": "The Founders of Apple",
+    "a": [
+     "Steve Jobs",
+     "Steve Wozniak",
+     "Ronald Wayne"
+    ],
+    "b": [
+     "Visionary leader",
+     "Technical genius",
+     "Early partner"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Satellite internet and online lessons join classrooms as blended learning",
+   "t": "Imagine a flood closes your school road, leaving your class unable to meet in person. Digital networks like Facebook, launched in 2004, and Starlink satellite internet keep remote places connected. Because high-speed internet reaches villages, teachers can share video lessons, animations, and quizzes online. Students still attend regular classrooms, while digital tools support their practice at home. Using online platforms alongside physical classrooms like this is called e-learning, or blended learning.",
+   "ex": "During rainy season in a char village, students watch recorded science experiments on Muktopaath using mobile internet.",
+   "slip": "Many think e-learning replaces schools completely, but it works best alongside teachers as blended learning.",
+   "key": "E-learning complements physical classrooms through online platforms in blended learning.",
+   "show": {
+    "k": "compare",
+    "title": "Physical Classroom | Digital E-Learning",
+    "a": [
+     "Where you learn",
+     "Learning tools",
+     "Tough concepts"
+    ],
+    "b": [
+     "School desk with classmates",
+     "Printed books and chalkboard",
+     "Explained once in class"
+    ],
+    "c": [
+     "Anywhere with internet access",
+     "Online videos, portals, and quizzes",
+     "Shown via 3D animation anytime"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Modern platforms and connectivity",
+   "t": "Today, social networks like Facebook, started by Mark Zuckerberg, help us stay connected instantly. Meanwhile, projects like Starlink, led by Elon Musk, use satellites to bring high-speed internet to remote areas. In Bangladesh, these tools help us bridge the gap between cities and villages. We can now access global information from anywhere in our country.",
+   "ex": "A student in a remote village can now watch a video lesson thanks to satellite internet.",
+   "slip": "Many think social media is only for fun, but it is a powerful tool for news and global connection.",
+   "key": "Social networks and satellites keep the world connected.",
+   "p": 11
+  },
+  {
+   "h": "Mark Zuckerberg created Facebook to connect people globally",
+   "t": "Imagine having a digital space where you can share photos and talk to friends instantly. On February 4, 2004, Mark Zuckerberg and four friends launched Facebook to make this possible. It grew from a small project into a massive network connecting billions of people. Today, it is a primary tool for social interaction and sharing information worldwide.",
+   "ex": "You might use Facebook to join a study group for your SSC exam preparation.",
+   "slip": "Some think Facebook was always a global company. It actually started as a small project for students.",
+   "key": "Facebook connects people across the world instantly.",
+   "show": {
+    "k": "time",
+    "title": "The birth of Facebook",
+    "a": [
+     "February 4, 2004",
+     "Launch day",
+     "Global growth"
+    ],
+    "b": [
+     "Zuckerberg and friends",
+     "Facebook goes live",
+     "Billions of users join"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Elon Musk uses satellites to bring high-speed internet everywhere",
+   "t": "Sometimes cables cannot reach remote villages to provide internet access. Elon Musk leads SpaceX and Tesla to solve this using Starlink. Starlink sends a network of satellites into space that beam internet signals down to Earth. This technology now helps provide high-speed connectivity to people even in hard-to-reach areas of Bangladesh.",
+   "ex": "A school in a remote coastal area can now access online lessons thanks to satellite internet.",
+   "slip": "People often think internet only comes through underground wires. Satellites allow wireless access from anywhere.",
+   "key": "Satellites beam high-speed internet to any location on Earth.",
+   "show": {
+    "k": "flow",
+    "title": "How Starlink works",
+    "a": [
+     "Satellite in space",
+     "Signal transmission",
+     "Ground receiver",
+     "Internet access"
+    ],
+    "b": [
+     "Orbits the Earth",
+     "Beams data down",
+     "Catches the signal",
+     "Connected device"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "E-governance replaces long office queues with fast, transparent digital services",
+   "t": "Standing in long queues at government offices all day wastes money and causes citizen harassment. To solve this, offices connect their records and forms to computers and mobile networks. When services move online, citizens see clear steps, reducing delays, hidden fees, and paperwork. This creates transparency and accountability, which are essential for good governance. Using ICT to make public services modern and citizen-friendly is called e-governance. In Bangladesh, portals like Muktopaath and Kishor Batayon also bring training and study support online.",
+   "ex": "Students in Bangladesh now check SSC exam results in seconds by SMS or website instead of travelling to board offices.",
+   "slip": "Some think e-governance only helps office clerks, but its real goal is stopping harassment and serving citizens fast.",
+   "key": "E-governance uses ICT to deliver fast, transparent, and harassment-free public services.",
+   "show": {
+    "k": "flow",
+    "title": "How e-governance improves public service",
+    "a": [
+     "Connect offices via ICT",
+     "Cut paperwork delays",
+     "Stop citizen harassment",
+     "Achieve good governance"
+    ],
+    "b": [
+     "Move forms and records online",
+     "Processes become fast and automated",
+     "People get services from home",
+     "Records stay transparent and accountable"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "ICT tools for learning and governance in Bangladesh",
+   "t": "Our government uses ICT to make life easier for students and citizens. Muktopaath helps people learn new skills, while Kishor Batayon provides academic support for teenagers. E-governance also allows students to get exam results via SMS or apps instantly. This saves time and makes the entire process transparent and fair for everyone.",
+   "ex": "Instead of waiting days for a paper result sheet, you can check your SSC results on your phone in seconds.",
+   "slip": "Some think digital services are complicated, but they are designed to be simple and accessible for all.",
+   "key": "Digital platforms make education and government services faster and easier.",
+   "show": {
+    "k": "parts",
+    "title": "Digital Bangladesh Services",
+    "a": [
+     "Muktopaath",
+     "Kishor Batayon",
+     "E-governance"
+    ],
+    "b": [
+     "Skill development",
+     "Academic support",
+     "Fast exam results"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Bangladesh uses digital platforms for learning and skill growth",
+   "t": "The government of Bangladesh uses digital tools to help students and workers improve their lives. The a2i program created Muktopaath to help people learn new professional skills online. They also launched Kishor Batayon, a platform specifically designed to support teenagers with their academic studies and curiosity.",
+   "ex": "You can visit Kishor Batayon to watch video tutorials on difficult science topics.",
+   "slip": "Some think online learning is only for adults. Kishor Batayon is built specifically for school-going teenagers.",
+   "key": "Muktopaath builds skills, while Kishor Batayon supports academic learning.",
+   "p": 12
+  },
+  {
+   "h": "Digital networks let people share thoughts and news across the world instantly",
+   "t": "When a relative works abroad, waiting weeks for a paper letter feels lonely and slow. Today, mobile phones, email, and the internet carry voices, photos, and messages within seconds. Because networks link millions of devices, people can talk and share ideas from anywhere. Exchanging thoughts and media through ICT networks like Facebook and X is called social communication.",
+   "ex": "A family in Sylhet video-calls their brother in Malaysia every evening at low cost using mobile data.",
+   "slip": "Many think social communication only means talking face-to-face, but ICT networks allow global interaction anytime.",
+   "key": "Social communication uses ICT networks to share thoughts and media quickly at low cost.",
+   "show": {
+    "k": "tree",
+    "title": "Tools for digital social communication",
+    "a": [
+     "Internet and Email",
+     "Mobile Phones",
+     "Social Platforms"
+    ],
+    "b": [
+     "Websites, blogs, and instant emails",
+     "Voice calls and text SMS",
+     "Facebook, X, and messaging apps"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "You can pay your utility bills instantly using your mobile phone",
+   "t": "Have you ever seen your parents stand in long queues to pay electricity bills? Today, you can skip those lines by using mobile financial services. You simply enter the biller's code and your account number into your phone app. The money moves from your digital wallet to the service provider instantly. This is how digital bill payment works in Bangladesh.",
+   "ex": "You can pay your DESCO or Palli Bidyut bill while sitting at home in Dhaka or a village.",
+   "slip": "Some think digital payment is only for shopping. It is actually the safest way to pay monthly utility bills.",
+   "key": "Digital payments save time and remove the need for physical queues.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to pay a bill digitally",
+    "a": [
+     "Open your mobile app",
+     "Select Pay Bill",
+     "Enter biller details",
+     "Confirm with your PIN"
+    ],
+    "b": [
+     "Log into bKash or Nagad",
+     "Find the utility icon",
+     "Type your customer ID",
+     "Money is sent securely"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "E-governance makes education services fast and paperless",
+   "t": "Waiting in long lines for exam results or college admissions is now a thing of the past. E-governance allows the education system to deliver results instantly through websites, mobile apps, or SMS. This digital approach makes the entire process transparent and saves time for millions of students across Bangladesh.",
+   "ex": "When your SSC results are published, you get them on your phone before the newspaper arrives.",
+   "slip": "Some think digital services are less reliable than paper. Digital records are actually easier to track and verify.",
+   "key": "E-governance delivers exam results and admissions instantly online.",
+   "show": {
+    "k": "parts",
+    "title": "Digital education services",
+    "a": [
+     "Exam results",
+     "SMS alerts",
+     "Online admissions",
+     "Transparency"
+    ],
+    "b": [
+     "Instant access",
+     "Direct to phone",
+     "Paperless enrollment",
+     "Fair and clear"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Mobile banking allows instant bill payments from home",
+   "t": "Paying utility bills like electricity or gas used to require traveling to a bank office. Now, you can pay these bills instantly using your mobile phone. Services like bKash, Nagad, Rocket, and internet banking handle these transactions securely. This saves you from waiting in queues and keeps your records digital.",
+   "ex": "You can pay your monthly internet bill while sitting at home using your bKash account.",
+   "slip": "Some think you need a computer for digital banking. A simple mobile phone is enough for most payments.",
+   "key": "Pay bills instantly from home using mobile and internet banking.",
+   "show": {
+    "k": "tree",
+    "title": "Digital payment methods",
+    "a": [
+     "Mobile Wallets",
+     "Internet Banking"
+    ],
+    "b": [
+     "bKash, Nagad, Rocket",
+     "Direct bank portal payments"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Different social platforms are built for classes, photos, chats, or jobs",
+   "t": "Not every online task needs the same app, just as a hammer cannot cut cloth. People choose different social platforms because each one is designed for a specific purpose. Facebook supports groups and live classes, while Instagram focuses on photos, stories, and digital marketing. WhatsApp keeps private chats safe with encryption, so outside people cannot read your messages. LinkedIn helps professionals find jobs, and X lets users post short 280-character messages called tweets.",
+   "ex": "A garment engineer in Gazipur updates her LinkedIn profile to apply for a factory manager job.",
+   "slip": "Many think all social media apps work the same way, but each platform serves a different purpose.",
+   "key": "Choose Facebook for classes, Instagram for visuals, WhatsApp for privacy, LinkedIn for jobs, and X for tweets.",
+   "show": {
+    "k": "tree",
+    "title": "Five major social platforms and their uses",
+    "a": [
+     "Facebook",
+     "Instagram",
+     "WhatsApp",
+     "LinkedIn",
+     "X"
+    ],
+    "b": [
+     "Groups and live classes",
+     "Photos and digital marketing",
+     "Encrypted private messaging",
+     "Job searching and careers",
+     "Short 280-character tweets"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Facebook and WhatsApp are powerful tools for connection and learning",
+   "t": "Facebook lets you build a community by adding friends and sharing photos or videos. You can even join live classes to learn new subjects from anywhere. WhatsApp focuses on your private conversations with end-to-end encryption. This means only you and the receiver can read your messages, keeping your group chats safe.",
+   "ex": "A teacher might use a Facebook group to post homework and WhatsApp to message students about class times.",
+   "slip": "People often think Facebook is only for fun. It is also a major platform for education and business.",
+   "key": "Facebook connects communities, while WhatsApp secures private communication.",
+   "p": 14
+  },
+  {
+   "h": "E-services bring farming, health, land, and ticket services to your phone",
+   "t": "Farmers and villagers used to travel far just to collect a land paper or train ticket. Now, smartphones and the internet deliver public and private help anytime at very low cost. These digital round-the-clock services save time and remove middlemen, and we call them e-services. Sugarcane farmers get E-Purji permits via SMS, while citizens get QR-coded land records via E-Parcha. People also send money via bKash or Nagad, call Shastho Batayon 16263, or book Rail Sheba.",
+   "ex": "When a child gets a fever at midnight in Bogura, parents dial 16263 to speak with a doctor immediately.",
+   "slip": "Many think official land records still take weeks of office visits, but E-Parcha delivers them in days.",
+   "key": "E-services provide fast, low-cost, round-the-clock access to essential services by phone or internet.",
+   "show": {
+    "k": "tree",
+    "title": "Key e-services in Bangladesh",
+    "a": [
+     "E-Purji",
+     "Mobile Finance",
+     "E-Parcha",
+     "Shastho Batayon",
+     "Rail Sheba"
+    ],
+    "b": [
+     "Sugarcane permits by SMS",
+     "Money transfers via bKash, Nagad",
+     "QR-coded land records online",
+     "24/7 health advice on 16263",
+     "Online train ticket booking"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "E-services bring government and health help directly to your home",
+   "t": "Bangladesh now offers many digital services to make life easier for everyone. You can get land records through E-Parcha or find a doctor via the Shastho Batayon 16263 hotline. Farmers use E-Purji to get sugarcane information via SMS, and travelers use Rail Sheba for tickets. These services replace paper files with digital data accessible from your phone.",
+   "ex": "If you need a land document, you can now download a QR-coded parcha instead of visiting the office.",
+   "slip": "Some believe digital services are only for cities. In fact, these services are designed to reach rural areas too.",
+   "key": "E-services provide government and health support through digital platforms.",
+   "show": {
+    "k": "parts",
+    "title": "Key E-services in Bangladesh",
+    "a": [
+     "E-Purji",
+     "Krishi Batayon",
+     "E-Parcha",
+     "Shastho Batayon",
+     "Rail Sheba"
+    ],
+    "b": [
+     "Sugarcane info for farmers",
+     "Agricultural advice portal",
+     "Online land records",
+     "Telemedicine hotline 16263",
+     "Train ticket booking app"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "E-commerce lets shops sell goods online with mobile pay or cash",
+   "t": "When a book or medicine is missing from your local market, travelling far wastes hours. Online shops display available goods on websites so buyers can order right from home. Once you pay via mobile banking, a courier service brings the parcel to your door. Buyers without digital accounts can choose Cash on Delivery and pay when the parcel arrives. Buying and selling goods over electronic networks like this is called e-commerce.",
+   "ex": "A student in Rajshahi orders a dictionary online and pays the courier in cash when it reaches home.",
+   "slip": "Some think e-commerce needs a credit card, but mobile banking and Cash on Delivery work for everyone.",
+   "key": "E-commerce connects buyers and sellers online using mobile payments or Cash on Delivery.",
+   "show": {
+    "k": "flow",
+    "title": "How an e-commerce order works",
+    "a": [
+     "Check availability",
+     "Choose payment",
+     "Courier delivery",
+     "Receive goods"
+    ],
+    "b": [
+     "Select item on shop website",
+     "Pay via mobile banking or COD",
+     "Seller ships parcel by courier",
+     "Buyer gets item at doorstep"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "F-commerce lets small entrepreneurs sell safely through Facebook with a licence",
+   "t": "Renting a market shop costs a fortune, stopping many skilled home cooks from starting businesses. Facebook pages, groups, and inboxes let small sellers show photos and take orders at low cost. Running a business directly through Facebook like this is called F-commerce. Because buyers need safe, honest sellers, Bangladesh made rules under the Digital Commerce Policy 2021. Every F-commerce shop must register and get a trade licence so customers can trust them.",
+   "ex": "Sumaiya sells homemade pitha and pickles on her licensed Facebook page Rannar Shad using courier delivery.",
+   "slip": "Many think selling on Facebook needs no legal paperwork, but Bangladesh requires registration and a trade licence.",
+   "key": "F-commerce uses Facebook for low-cost entrepreneurship and requires a trade licence by law.",
+   "show": {
+    "k": "flow",
+    "title": "Starting a legal F-commerce shop",
+    "a": [
+     "Plan and register",
+     "Create Facebook page",
+     "Post clear photos",
+     "Take inbox orders",
+     "Deliver with COD"
+    ],
+    "b": [
+     "Choose product and get trade licence",
+     "Add shop name and contact info",
+     "Show real pictures and prices",
+     "Confirm orders via inbox or phone",
+     "Send by courier and collect payment"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Starting an F-commerce business requires careful planning and customer care",
+   "t": "To start selling on Facebook, you first need a clear plan for your products. Create a professional page and upload high-quality photos to attract buyers. You must set up a reliable way to take orders and receive mobile payments. Finally, ensure your packaging is safe and always listen to customer feedback to improve.",
+   "ex": "A student selling handmade crafts must reply to comments quickly to build trust with their followers.",
+   "slip": "Many think F-commerce is just posting a photo. It requires active customer service and professional delivery management.",
+   "key": "Success in F-commerce comes from quality products and great customer service.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to start F-commerce",
+    "a": [
+     "Planning",
+     "Page setup",
+     "Content",
+     "Payments",
+     "Delivery",
+     "Feedback"
+    ],
+    "b": [
+     "Define your product",
+     "Create a business page",
+     "Post clear photos",
+     "Link mobile banking",
+     "Arrange safe shipping",
+     "Improve based on reviews"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "ICT changes how we work and earn income",
+   "t": "Think of a shopkeeper tracking sales on a computer instead of a notebook. Software processes thousands of transactions in seconds without human error. Online markets let freelancers in Bangladesh earn foreign currency by working for global clients. Learning basic computer and internet skills is now mandatory for almost every career.",
+   "ex": "A student in Rajshahi designs websites for foreign companies from home and earns foreign currency.",
+   "slip": "Many think ICT is only for computer programmers. In reality, every job now requires basic ICT skills.",
+   "key": "ICT skills boost work speed and open global job opportunities.",
+   "show": {
+    "k": "tree",
+    "title": "ICT in the Bangladesh workplace",
+    "a": [
+     "Office work",
+     "F-commerce",
+     "Outsourcing"
+    ],
+    "b": [
+     "Fast data entry",
+     "Selling on Facebook",
+     "Freelancing globally"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Stay safe while shopping on Facebook",
+   "t": "When you buy items on Facebook, you cannot see the shopkeeper. Some people create fake pages to steal money from customers. Always check how long the page has existed and read real customer reviews. Look for clear contact details before you decide to buy anything.",
+   "ex": "If a page offers a brand new smartphone for half the price, be very suspicious. Always ask to pay only when the delivery person arrives at your house.",
+   "slip": "People think a page with many likes is always safe. A page can buy fake likes, so check the actual comments and history instead.",
+   "key": "Never pay in advance to an unknown online seller.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to shop safely",
+    "a": [
+     "Check page age",
+     "Read reviews",
+     "Find contact",
+     "Pay on delivery"
+    ],
+    "b": [
+     "Is it new or old?",
+     "What others say",
+     "Phone or address",
+     "Avoid advance payment"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Essential ICT skills for your future career",
+   "t": "Today, almost every job requires you to use a computer. You must know how to type documents and search for information online. These basic skills help you work faster and communicate with people anywhere. Employers look for these abilities in every new worker.",
+   "ex": "A shop assistant now uses a computer to track stock levels. A farmer uses the internet to check current market prices for crops.",
+   "key": "Basic ICT skills are now required for almost every job.",
+   "show": {
+    "k": "tree",
+    "title": "Core ICT skills",
+    "a": [
+     "Word Processing",
+     "Internet Browsing",
+     "Communication"
+    ],
+    "b": [
+     "Writing reports",
+     "Finding data",
+     "Sending emails"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Protect yourself from online fraud",
+   "t": "If you ever lose money or data to online scammers, do not stay silent. You must contact the nearest police station or the cyber crime unit immediately. They have the tools to track digital footprints and help recover your losses. Reporting these crimes helps keep the digital space safe for everyone in Bangladesh.",
+   "ex": "If someone asks for your bKash PIN to send a prize, report the number to the police instead of sharing it.",
+   "slip": "Many think police cannot help with online crimes. In reality, they have specialized units for cyber security.",
+   "key": "Report online fraud to the police immediately to protect yourself and others.",
+   "p": 18
+  },
+  {
+   "h": "The Fourth Industrial Revolution automates production through smart machines",
+   "t": "In the past, factories relied on human hands and steam engines to make goods. Today, physical machines connect directly with digital systems over the internet. They exchange data and make production decisions automatically with minimal human effort. We call this modern era of automation the Fourth Industrial Revolution or 4IR.",
+   "ex": "A garment factory in Gazipur uses robotic arms to cut fabric pattern shapes without manual labor.",
+   "slip": "Many think 4IR just means faster internet speed. It actually integrates digital tools directly into physical machinery.",
+   "key": "4IR links physical machines with digital intelligence to automate tasks.",
+   "show": {
+    "k": "time",
+    "title": "The four industrial revolutions",
+    "a": [
+     "1st 1784",
+     "2nd 1870",
+     "3rd 1969",
+     "4th 21st Century"
+    ],
+    "b": [
+     "Steam engine power",
+     "Electric assembly lines",
+     "Computers and electronics",
+     "AI and automated systems"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "The Fourth Industrial Revolution changes how we live",
+   "t": "The Fourth Industrial Revolution, or 4IR, started in the 21st century. It focuses on making production automatic and sharing information safely. It uses smart technologies like AI, robotics, and cloud computing. These tools will change how we learn, farm, and stay healthy.",
+   "ex": "In a modern factory, robots now assemble cars without human help. This makes production faster and safer for workers.",
+   "key": "4IR uses smart technology to automate and improve our daily lives.",
+   "show": {
+    "k": "parts",
+    "title": "4IR Technologies",
+    "a": [
+     "Artificial Intelligence",
+     "Robotics",
+     "IoT",
+     "Cloud Computing"
+    ],
+    "b": [
+     "Smart thinking",
+     "Automated machines",
+     "Connected devices",
+     "Online storage"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-40-90cbcc75.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 513,
+    "cap": "Diagram of Fourth Industrial Revolution technologies"
+   }
+  },
+  {
+   "h": "Emerging technologies will change our future",
+   "t": "New technologies are currently in early development stages but will soon transform our world. They will change how we study, treat illnesses, grow crops, and run factories. By improving these sectors, they aim to make our daily lives more efficient and productive. These tools are the foundation of the next big leap in our society.",
+   "ex": "Drones are now being tested in Bangladesh to spray fertilizer on large fields more accurately than humans.",
+   "slip": "Some think these technologies are only for rich countries. They are actually designed to solve global problems everywhere.",
+   "key": "Emerging technologies will soon improve every major sector of our lives.",
+   "show": {
+    "k": "tree",
+    "title": "Impact of Emerging Tech",
+    "a": [
+     "Education",
+     "Health",
+     "Agriculture",
+     "Industry"
+    ],
+    "b": [
+     "Smart learning apps",
+     "Remote diagnosis",
+     "Precision farming",
+     "Automated production"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-41-5fa872ca.jpg",
+    "p": 20,
+    "w": 720,
+    "h": 193,
+    "cap": "Evolution timeline of emerging technologies"
+   }
+  },
+  {
+   "h": "Artificial intelligence lets computer programs think and solve problems",
+   "t": "When you type in Bangla, your phone suggests the next word automatically. The software analyzes millions of sentences to learn language rules just like a human student. It makes decisions and recognizes patterns without needing explicit step-by-step human instructions. This capability of machines to mimic human intelligence is called Artificial Intelligence or AI.",
+   "ex": "A farm app in Bogura scans a leaf photo and identifies crop diseases automatically using AI.",
+   "slip": "Many think AI means a physical talking robot. In fact, AI is software code running inside computers.",
+   "key": "AI is software that learns patterns to make smart decisions.",
+   "show": {
+    "k": "parts",
+    "title": "Core abilities of AI systems",
+    "a": [
+     "Data perception",
+     "Pattern learning",
+     "Reasoning",
+     "Task execution"
+    ],
+    "b": [
+     "Reading inputs",
+     "Finding common trends",
+     "Choosing best option",
+     "Completing human task"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "AI tools help us with daily tasks",
+   "t": "AI is a computer program that can solve problems like a human. You see it when your phone recognizes your face. It also suggests videos you might like on YouTube. These tools make our work easier and faster every single day.",
+   "ex": "When you type a question into Google, it predicts what you want to ask. This prediction is powered by AI.",
+   "slip": "Some think AI is a physical robot. AI is actually just the software or 'brain' inside the machine.",
+   "key": "AI helps computers perform tasks that usually require human intelligence.",
+   "show": {
+    "k": "parts",
+    "title": "Common AI examples",
+    "a": [
+     "Voice Assistants",
+     "Recommendations",
+     "Face Recognition",
+     "Traffic Maps",
+     "Generative AI"
+    ],
+    "b": [
+     "Siri or Alexa",
+     "YouTube videos",
+     "Phone security",
+     "Google Maps",
+     "ChatGPT"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "AI helps us in many daily tasks in Bangladesh",
+   "t": "Think of a robot that talks to you or a computer that understands Bangla. AI is now used for Bangla speech recognition and customer support chatbots. It also helps farmers monitor crops and students learn through special apps. Doctors use it to analyze health data for better patient care.",
+   "ex": "A farmer in Bogra can use an app to identify a leaf disease by taking a photo.",
+   "slip": "Some think AI is only for robots. Actually, it is software running on your phone.",
+   "key": "AI makes complex tasks like language and analysis easier for everyone.",
+   "show": {
+    "k": "tree",
+    "title": "AI Applications in Bangladesh",
+    "a": [
+     "Bangla Recognition",
+     "Customer Support",
+     "Smart Agriculture",
+     "Learning Apps",
+     "Healthcare"
+    ],
+    "b": [
+     "Understanding local speech",
+     "Automated chat responses",
+     "Monitoring crop health",
+     "Personalized study help",
+     "Analyzing medical reports"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Always check if AI information is true",
+   "t": "AI is powerful but it can make mistakes or spread false news. It might also use your private data without permission. Never trust AI results blindly for important decisions. Always verify the facts using reliable books or official websites.",
+   "ex": "If an AI says a medicine cures all illnesses, search for the official health ministry website.",
+   "slip": "People think AI is always correct. It is just a tool that can be wrong.",
+   "key": "AI tools are helpful assistants, not final authorities.",
+   "p": 21
+  },
+  {
+   "h": "Digital AI tools assist with writing, coding, and creating images",
+   "t": "Imagine having a personal assistant who can draft emails, correct grammar, or draw photos instantly. Specialized AI tools take your text prompts and generate complete answers in seconds. Writing tools refine your sentences, while image tools turn written ideas into artwork. However, you must always double-check AI output because smart tools can still make mistakes.",
+   "ex": "A teacher uses Grammarly to refine an exam paper's language before printing it for class.",
+   "slip": "Many think AI tools are always 100 percent correct. You must always review their work for accuracy.",
+   "key": "AI tools boost productivity as assistants, but humans must verify results.",
+   "show": {
+    "k": "tree",
+    "title": "Common categories of AI tools",
+    "a": [
+     "AI Chatbots",
+     "Writing tools",
+     "Image generators",
+     "Voice assistants"
+    ],
+    "b": [
+     "ChatGPT or Gemini",
+     "Grammarly or QuillBot",
+     "DALL-E or Midjourney",
+     "Siri or Alexa"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Use AI tools wisely and ethically",
+   "t": "AI can do amazing things, but you must use it properly. Copying AI work as your own is called plagiarism. Also, some people use AI to create fake videos called deepfakes. Always check if the information you get from AI is true.",
+   "ex": "If you use an AI to write your essay, you are not learning. Always write your own thoughts and use AI only for help.",
+   "slip": "People trust AI answers blindly. Always verify facts because AI can sometimes make mistakes or 'hallucinate' wrong information.",
+   "key": "AI is a tool to assist you, not a replacement for your own work.",
+   "show": {
+    "k": "tree",
+    "title": "AI Tool Categories",
+    "a": [
+     "Chatbots",
+     "Writing",
+     "Images",
+     "Video",
+     "Coding"
+    ],
+    "b": [
+     "ChatGPT",
+     "Grammarly",
+     "DALL-E",
+     "Runway ML",
+     "GitHub Copilot"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Different AI tools serve different purposes",
+   "t": "AI tools are specialized programs that perform specific tasks to save us time and effort. Some tools handle text, others create visuals, and some assist with complex technical work. Knowing which tool to use for a specific job is a vital modern skill. These categories help us organize our digital toolkit effectively.",
+   "ex": "Use Canva to design a poster for your school science fair quickly.",
+   "slip": "People often think AI is just one thing. It is actually a collection of many different specialized tools.",
+   "key": "Choose the right AI tool for the specific task you need to complete.",
+   "show": {
+    "k": "parts",
+    "title": "Types of AI Tools",
+    "a": [
+     "Chatbots",
+     "Writing",
+     "Images",
+     "Video",
+     "Voice",
+     "Coding",
+     "Editing"
+    ],
+    "b": [
+     "ChatGPT, Gemini",
+     "Grammarly, QuillBot",
+     "DALL-E, Midjourney",
+     "Runway ML, Pictory",
+     "Siri, Alexa",
+     "GitHub Copilot",
+     "Canva"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Machine learning finds patterns in data to make accurate predictions",
+   "t": "Consider how your email app catches spam messages before you even open your inbox. Instead of writing rules for every fake email, engineers feed the system thousands of examples. The computer finds common hidden patterns in the text and learns to identify spam on its own. This branch of AI where systems learn directly from data is called machine learning.",
+   "ex": "A shopping site analyzes your past purchases to recommend books you will likely enjoy reading.",
+   "slip": "Many think computers feel emotions while learning. Machine learning only calculates mathematical probabilities from data.",
+   "key": "Machine learning improves decisions by analyzing large amounts of data.",
+   "show": {
+    "k": "flow",
+    "title": "How machine learning works",
+    "a": [
+     "Feed data",
+     "Analyze features",
+     "Adjust model",
+     "Make predictions"
+    ],
+    "b": [
+     "Provide many sample emails",
+     "Identify suspicious words",
+     "Improve identification rules",
+     "Filter new spam correctly"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Robotics and IoT connect physical machines to digital networks",
+   "t": "A regular sensor reads temperature, but a smart device takes action over the internet. Robotics uses programmed physical machines to carry out heavy or dangerous human jobs safely. The Internet of Things connects everyday appliances to a single network for remote control. Together, robotics handles physical work while IoT coordinates device communication.",
+   "ex": "A farmer uses IoT sensors in a fish pond to monitor water quality on his phone.",
+   "slip": "Many confuse IoT with standard Wi-Fi browsing. IoT specifically means physical devices communicating automatically.",
+   "key": "Robotics performs physical tasks, while IoT connects smart devices together.",
+   "show": {
+    "k": "compare",
+    "title": "Robotics | Internet of Things (IoT)",
+    "a": [
+     "Main purpose",
+     "Primary focus",
+     "Typical example"
+    ],
+    "b": [
+     "Automate physical actions",
+     "Robotic arms and machines",
+     "Factory welding robot"
+    ],
+    "c": [
+     "Connect physical devices",
+     "Sensors and net communication",
+     "Smart AC turned on via phone"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Blockchain keeps records safe through a shared decentralized network",
+   "t": "Imagine a ledger book where every page is copied across thousands of computers at once. When a new transaction happens, it forms a digital block linked to the previous block. No single owner controls the network, so nobody can secretly alter old entries. This tamper-proof digital record system is known as blockchain technology.",
+   "ex": "A university records student diplomas on a blockchain to stop fraudsters from making fake certificates.",
+   "slip": "Many think blockchain is only for digital money. It is actually a general secure record system for any data.",
+   "key": "Blockchain provides secure records that no single authority can change.",
+   "show": {
+    "k": "cycle",
+    "title": "How a blockchain transaction records",
+    "a": [
+     "New transaction",
+     "Block formation",
+     "Network verification",
+     "Chain addition"
+    ],
+    "b": [
+     "User requests transfer",
+     "Data packed into block",
+     "Computers validate data",
+     "Block locked forever in chain"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "AR and VR offer distinct ways to view virtual worlds",
+   "t": "Put on a VR headset and your eyes see only a digital environment, hiding your room completely. Augmented Reality instead adds graphics over your actual view of the real world around you. VR places you entirely inside a fake world, while AR enhances what you already see. Both technologies transform how we experience digital information.",
+   "ex": "A student uses an AR app to view a 3D model of a heart hovering right over her desk.",
+   "slip": "Many think AR and VR are the same thing. AR adds visuals onto reality, while VR replaces reality entirely.",
+   "key": "AR overlays digital items onto reality; VR creates a fully synthetic world.",
+   "show": {
+    "k": "compare",
+    "title": "Augmented Reality (AR) | Virtual Reality (VR)",
+    "a": [
+     "Environment view",
+     "Hardware needed",
+     "Main experience"
+    ],
+    "b": [
+     "Real world with digital overlays",
+     "Smartphone camera or glasses",
+     "Adds graphics onto reality"
+    ],
+    "c": [
+     "100% simulated digital world",
+     "Enclosed VR headset",
+     "Replaces real world completely"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Nanotechnology builds materials at the atomic scale",
+   "t": "A single nanometer is one billionth of a meter, millions of times thinner than human hair. Scientists use special tools to manipulate individual atoms and molecules directly at this scale. Rearranging atoms creates ultra-light, super-strong materials and tiny electronic circuits. This field of nanoscale engineering is called nanotechnology.",
+   "ex": "Modern smartphone microchips use 3-nanometer transistors to fit billions of switches onto a tiny silicone chip.",
+   "slip": "Many think nanotechnology just means tiny tools. It specifically means manipulating matter at the 1 to 100 nanometer scale.",
+   "key": "Nanotechnology alters individual atoms to build tiny, powerful structures.",
+   "show": {
+    "k": "bars",
+    "title": "Scale comparison in nanometers (nm)",
+    "a": [
+     "Atom",
+     "Nanotechnology range",
+     "Virus",
+     "Human hair"
+    ],
+    "b": [
+     "0.1",
+     "100",
+     "150",
+     "80000"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Quantum computing solves complex calculations simultaneously",
+   "t": "Normal computers store data as bits that are strictly zero or one at any given moment. A quantum computer uses quantum bits or qubits that exist as both zero and one at once. This dual state lets the computer test millions of possibilities simultaneously instead of one by one. Consequently, quantum computers solve massive calculations in minutes that take traditional computers centuries.",
+   "ex": "Scientists use a quantum computer to test thousands of chemical combinations rapidly for new medicine development.",
+   "slip": "Many think quantum computers just have faster clock speeds. They actually use entirely different physics to solve problems.",
+   "key": "Qubits allow quantum computers to analyze massive data combinations simultaneously.",
+   "show": {
+    "k": "compare",
+    "title": "Traditional computer | Quantum computer",
+    "a": [
+     "Basic unit",
+     "State possibilities",
+     "Calculation style"
+    ],
+    "b": [
+     "Binary Bit",
+     "Strictly 0 or 1",
+     "Step by step sequential"
+    ],
+    "c": [
+     "Qubit",
+     "0 and 1 simultaneously",
+     "Millions of paths at once"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Ethical technology use protects privacy and human welfare",
+   "t": "Powerful technology can be used to improve healthcare or stolen to create dangerous deepfake videos. Ethics provides the moral rules that ensure technology serves justice and respects human rights. Misusing tools for fraud, privacy violation, or spreading fake news causes serious societal harm. Responsible citizens must use emerging digital tools truthfully and ethically.",
+   "ex": "Using AI to translate textbooks into local languages is ethical, but using AI to forge signatures is unethical.",
+   "slip": "Many think technology itself is good or evil. Technology is neutral; human choices determine its ethical impact.",
+   "key": "Emerging technologies benefit society only when guided by strong ethical values.",
+   "show": {
+    "k": "compare",
+    "title": "Ethical tech use | Unethical tech use",
+    "a": [
+     "Primary purpose",
+     "Data treatment",
+     "Impact on society"
+    ],
+    "b": [
+     "Helping people and solving problems",
+     "Protecting user privacy",
+     "Builds trust and progress"
+    ],
+    "c": [
+     "Fraud, deepfakes, and identity theft",
+     "Stealing personal data",
+     "Causes harm and mistrust"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Machine learning finds patterns in data",
+   "t": "Machine learning allows computers to learn from data without being programmed for every step. It uses neural networks, which are inspired by human brain cells. Data enters the input layer, moves through hidden layers to find patterns, and gives an output. This helps doctors diagnose diseases and businesses predict what you want.",
+   "ex": "Netflix uses machine learning to look at what you watched before. Then it suggests a new movie you will likely enjoy.",
+   "key": "Machine learning uses data to learn and make accurate predictions.",
+   "show": {
+    "k": "flow",
+    "title": "How Neural Networks Work",
+    "a": [
+     "Input Layer",
+     "Hidden Layers",
+     "Output Layer"
+    ],
+    "b": [
+     "Data enters",
+     "Features analyzed",
+     "Result provided"
+    ]
+   },
+   "p": 24,
+   "pic": {
+    "f": "1HJaXPyYFUhQinPYBdbvkPxcRgr4j-B6S/p/1-56-f872f1ac.jpg",
+    "p": 24,
+    "w": 720,
+    "h": 336,
+    "cap": "Machine learning training and test phases"
+   }
+  },
+  {
+   "h": "Machine learning solves problems in key sectors",
+   "t": "Machine learning allows computers to learn from data to make smart decisions without being explicitly programmed. In hospitals, it helps doctors identify diseases from medical scans early. In shops, it suggests products you might like based on your past choices. In schools, it adapts lessons to match your personal learning speed.",
+   "ex": "Streaming platforms use machine learning to suggest your next favorite movie based on what you watched before.",
+   "slip": "Some think machine learning is magic. It is actually just finding patterns in large amounts of data.",
+   "key": "Machine learning uses data to provide personalized solutions in health, business, and education.",
+   "p": 24
+  },
+  {
+   "h": "Deep learning and robotics perform complex tasks",
+   "t": "Deep learning is a more advanced type of machine learning using many layers of neural networks. It can handle very complex data like human speech or images. Robotics uses these smart systems to control machines. Robots are perfect for tasks that are repetitive or dangerous for humans.",
+   "ex": "A robot arm in a factory can weld metal parts all day without getting tired. It follows instructions from a deep learning system.",
+   "key": "Deep learning powers complex AI, while robotics performs the physical work.",
+   "p": 25
+  },
+  {
+   "h": "Blockchain keeps data safe without a central boss",
+   "t": "Imagine a shared notebook where everyone writes but nobody can erase or change the past entries. Because every participant has a copy, no single person or bank controls the entire record. This decentralized system makes it nearly impossible to cheat or hack the data. We call this secure, shared ledger technology a blockchain.",
+   "ex": "A bank uses a central server, but a blockchain system spreads the data across every computer in the network.",
+   "slip": "People think blockchain is just for money. It is actually a way to store any data securely.",
+   "key": "Blockchain is a shared, unchangeable record kept by everyone, not just one boss.",
+   "show": {
+    "k": "tree",
+    "title": "Uses of Blockchain",
+    "a": [
+     "Secure Transactions",
+     "Supply Chain",
+     "Voting Systems"
+    ],
+    "b": [
+     "Money transfers",
+     "Tracking goods",
+     "Counting votes"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Cryptocurrency is not allowed in Bangladesh",
+   "t": "Digital money like Bitcoin uses blockchain to track value without a central bank. Because these systems are hard to regulate and can be used for illegal acts, the government has banned them. You cannot legally use or trade cryptocurrency within Bangladesh. Always follow local laws regarding digital finance.",
+   "ex": "If someone asks you to invest in a crypto-token, remember that it is not recognized by Bangladesh Bank.",
+   "slip": "Some think because it is global, it is legal everywhere. Every country has its own rules.",
+   "key": "Cryptocurrency is illegal in Bangladesh; avoid using it.",
+   "p": 26
+  },
+  {
+   "h": "Nanotechnology makes devices tiny and powerful",
+   "t": "Nanotechnology works with materials at the level of atoms, which are smaller than a human hair. By building parts this small, we can fit millions of transistors into a single chip. This makes your phone faster, your battery last longer, and your hardware much smaller. It is the science of the very small.",
+   "ex": "Modern smartphone processors use nanometer-scale transistors to perform billions of calculations per second.",
+   "slip": "Small does not mean weak. Nanotechnology makes things stronger and more efficient than larger parts.",
+   "key": "Nanotechnology builds at the atomic scale for better, smaller devices.",
+   "show": {
+    "k": "parts",
+    "title": "Benefits of Nanotechnology",
+    "a": [
+     "Smaller size",
+     "Higher speed",
+     "Energy efficiency"
+    ],
+    "b": [
+     "Fits in pocket",
+     "Processes data faster",
+     "Uses less battery"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Unethical use of technology harms society",
+   "t": "Technology is a tool, but some people use it to hurt others or steal information. Hacking is breaking into private systems, while phishing is tricking you into giving away passwords. Spreading false news, or misinformation, confuses people and causes real-world damage. Always act with honesty and caution online.",
+   "ex": "Never click on a link in an email that asks for your bank password, as this is phishing.",
+   "slip": "Some think online pranks are harmless. Spreading misinformation can ruin lives and cause panic.",
+   "key": "Hacking, phishing, and fake news are unethical and harmful uses of technology.",
+   "show": {
+    "k": "tree",
+    "title": "Unethical Tech Practices",
+    "a": [
+     "Hacking",
+     "Phishing",
+     "Misinformation"
+    ],
+    "b": [
+     "Breaking into accounts",
+     "Stealing login details",
+     "Spreading fake news"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Reviewing ICT concepts for your SSC exam",
+   "t": "You have learned about government services, telemedicine, and AI tools. These topics are vital for your upcoming examinations. Practice answering questions about how technology improves our daily lives in Bangladesh. Focus on how these tools solve real problems for our people.",
+   "ex": "Practice explaining how a village health center uses telemedicine to consult a city doctor.",
+   "slip": "Students often memorize names without understanding the purpose. Focus on the 'why' and 'how'.",
+   "key": "ICT improves government, health, and daily productivity.",
+   "show": {
+    "k": "parts",
+    "title": "Key Exam Topics",
+    "a": [
+     "E-Government",
+     "Telemedicine",
+     "AI Tools"
+    ],
+    "b": [
+     "Digital public services",
+     "Remote medical advice",
+     "Smart problem solving"
+    ]
+   },
+   "p": 29
+  }
+ ],
+ "words": [
+  {
+   "w": "Knowledge-based economy",
+   "m": "An economic system where knowledge and human skills are the primary wealth."
+  },
+  {
+   "w": "Blended learning",
+   "m": "A modern educational method combining traditional classrooms with e-learning."
+  },
+  {
+   "w": "E-governance",
+   "m": "Using ICT to make government administration modern, fast, and citizen-friendly."
+  },
+  {
+   "w": "E-service",
+   "m": "Digital services provided round the clock by government and non-government organizations."
+  },
+  {
+   "w": "E-commerce",
+   "m": "Conducting trade and commercial transactions through electronic means over the internet."
+  },
+  {
+   "w": "F-commerce",
+   "m": "Buying and selling products using Facebook pages, groups, and inboxes."
+  },
+  {
+   "w": "AI",
+   "m": "Machines that think and learn like humans."
+  },
+  {
+   "w": "Blockchain",
+   "m": "A secure, decentralized digital ledger."
+  },
+  {
+   "w": "IoT",
+   "m": "Everyday devices connected to the internet."
+  },
+  {
+   "w": "Nanotechnology",
+   "m": "Controlling matter at the atomic level."
+  },
+  {
+   "w": "Deepfake",
+   "m": "Fake digital content created by AI."
+  },
+  {
+   "w": "Qubit",
+   "m": "The basic unit of quantum information."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is considered the wealth of the twenty-first century?",
+   "a": "Knowledge and ordinary people themselves."
+  },
+  {
+   "q": "Who is recognized as the father of the modern computer?",
+   "a": "Charles Babbage."
+  },
+  {
+   "q": "What term describes combining traditional teaching with e-learning?",
+   "a": "Blended learning."
+  },
+  {
+   "q": "What government service number provides 24-hour health consultations in Bangladesh?",
+   "a": "16263 (Shastho Batayon)."
+  },
+  {
+   "q": "What policy requires F-commerce businesses in Bangladesh to register and obtain a trade licence?",
+   "a": "Bangladesh's Digital Commerce Policy 2021."
+  },
+  {
+   "q": "What is the main goal of 4IR?",
+   "a": "Automating production and safe information exchange."
+  },
+  {
+   "q": "How does Machine Learning learn?",
+   "a": "By analyzing data and finding patterns."
+  },
+  {
+   "q": "What is the difference between AR and VR?",
+   "a": "AR adds to the real world; VR replaces it."
+  },
+  {
+   "q": "Why is blockchain secure?",
+   "a": "It is decentralized and data cannot be altered."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is considered the primary wealth of the world in the twenty-first century?",
+   "o": [
+    "Agricultural land and crops",
+    "Mineral resources and oil",
+    "Knowledge and ordinary people",
+    "Industrial machinery and trade"
+   ],
+   "a": 2,
+   "why": "The text states that the wealth of the twenty-first century is knowledge and ordinary people themselves.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Who is honored as the pioneer of the concept of programming?",
+   "o": [
+    "Charles Babbage",
+    "Ada Lovelace",
+    "James Clerk Maxwell",
+    "Sir Timothy Berners-Lee"
+   ],
+   "a": 1,
+   "why": "Ada Lovelace brought forward the concept of programming to put Babbage's Analytical Engine to use.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Which scientist first succeeded in sending a message without wires using microwaves in 1895?",
+   "o": [
+    "Jagadish Chandra Bose",
+    "Guglielmo Marconi",
+    "James Clerk Maxwell",
+    "Raymond Samuel Tomlinson"
+   ],
+   "a": 0,
+   "why": "The Bengali scientist Jagadish Chandra Bose was the first to succeed in sending a message without wires using microwaves in 1895.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "How do quantum computers differ from ordinary computers in storing data?",
+   "o": [
+    "They use ordinary bits holding only 0 or 1",
+    "They use qubits holding both 0 and 1 at the same time",
+    "They do not use any electronic bits",
+    "They store values only in decimal numbers"
+   ],
+   "a": 1,
+   "why": "Quantum computers use qubits which can hold both 0 and 1 at the same time, unlike ordinary bits.",
+   "p": 10,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What is the modern educational term for combining traditional classrooms with e-learning?",
+   "o": [
+    "Virtual schooling",
+    "Blended learning",
+    "Distance education",
+    "Automated teaching"
+   ],
+   "a": 1,
+   "why": "Modern educational science calls the complement of e-learning to traditional classrooms \"Blended Learning.\"",
+   "p": 11,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "What is one major benefit of implementing e-governance in government services?",
+   "o": [
+    "Increasing administrative complexity",
+    "Stopping citizen harassment and decreasing complexity",
+    "Requiring physical presence for all documents",
+    "Slowing down government decision-making"
+   ],
+   "a": 1,
+   "why": "E-governance decreases administrative complexity and stops citizen harassment.",
+   "p": 12,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "Which e-service program provides sugarcane farmers with permit slips via SMS?",
+   "o": [
+    "E-Purji",
+    "E-Parcha",
+    "Rail Sheba",
+    "Shastho Batayon"
+   ],
+   "a": 0,
+   "why": "Sugarcane farmers receive permission slips or purji via SMS through the E-Purji service.",
+   "p": 15,
+   "lv": 1,
+   "s": 30
+  },
+  {
+   "q": "What payment method in e-commerce allows the buyer to pay the bill upon receiving the product in hand?",
+   "o": [
+    "Advance card payment",
+    "Cash on Delivery (COD)",
+    "Direct bank transfer",
+    "Electronic money transfer"
+   ],
+   "a": 1,
+   "why": "In Cash on Delivery (COD), the buyer receives the product and pays the bill upon delivery.",
+   "p": 16,
+   "lv": 2,
+   "s": 32
+  },
+  {
+   "q": "What requirement must F-commerce businesses fulfill in Bangladesh under the Digital Commerce Policy 2021?",
+   "o": [
+    "They must operate without a trade licence",
+    "They must be registered and obtain a trade licence",
+    "They must build a physical supermarket",
+    "They must use only foreign courier services"
+   ],
+   "a": 1,
+   "why": "According to Bangladesh's Digital Commerce Policy 2021, F-commerce businesses are required to be registered and obtain a trade licence.",
+   "p": 16,
+   "lv": 2,
+   "s": 33
+  },
+  {
+   "q": "What is a primary benefit of ICT in the workplace?",
+   "o": [
+    "Increased efficiency",
+    "Less work",
+    "No need for skills",
+    "Lower salaries"
+   ],
+   "a": 0,
+   "why": "ICT improves work efficiency and expands markets, which are key benefits.",
+   "p": 18,
+   "lv": 2,
+   "s": 35
+  },
+  {
+   "q": "Which technology is a key part of the 4IR?",
+   "o": [
+    "Steam engine",
+    "Artificial Intelligence",
+    "Printing press",
+    "Telegraph"
+   ],
+   "a": 1,
+   "why": "AI is a core technology of the 4IR, while others belong to earlier eras.",
+   "p": 19,
+   "lv": 1,
+   "s": 39
+  },
+  {
+   "q": "What does a neural network mimic?",
+   "o": [
+    "Human heart",
+    "Human brain",
+    "Human lungs",
+    "Human stomach"
+   ],
+   "a": 1,
+   "why": "Neural networks are inspired by the structure of neurons in the human brain.",
+   "p": 24,
+   "lv": 1,
+   "s": 49
+  },
+  {
+   "q": "Which of these is an example of unethical AI use?",
+   "o": [
+    "Medical diagnosis",
+    "Creating deepfakes",
+    "Smart agriculture",
+    "Language translation"
+   ],
+   "a": 1,
+   "why": "Creating deepfakes is used for deception and is unethical.",
+   "p": 23,
+   "lv": 2,
+   "s": 55
+  },
+  {
+   "q": "What is the main feature of blockchain?",
+   "o": [
+    "Centralized control",
+    "Fastest speed",
+    "Decentralized ledger",
+    "Uses bits"
+   ],
+   "a": 2,
+   "why": "Blockchain is decentralized, meaning no single entity controls the data.",
+   "p": 26,
+   "lv": 2,
+   "s": 51
+  },
+  {
+   "q": "What does AR stand for?",
+   "o": [
+    "Artificial Reality",
+    "Augmented Reality",
+    "Automated Reality",
+    "Advanced Reality"
+   ],
+   "a": 1,
+   "why": "AR stands for Augmented Reality, where digital elements are added to the real world.",
+   "p": 26,
+   "lv": 1,
+   "s": 52
+  },
+  {
+   "q": "What is a Qubit used in?",
+   "o": [
+    "Regular computers",
+    "Quantum computers",
+    "Robots",
+    "Chatbots"
+   ],
+   "a": 1,
+   "why": "Quantum computers use Qubits, which can exist in 0 and 1 states simultaneously.",
+   "p": 27,
+   "lv": 1,
+   "s": 54
+  },
+  {
+   "q": "What is the main purpose of IoT?",
+   "o": [
+    "To replace humans",
+    "To connect devices",
+    "To store data",
+    "To create images"
+   ],
+   "a": 1,
+   "why": "IoT connects everyday devices to the internet to make them smart.",
+   "p": 25,
+   "lv": 2,
+   "s": 50
+  },
+  {
+   "q": "Why should you verify information from AI?",
+   "o": [
+    "It is always wrong",
+    "It can provide misinformation",
+    "It is too fast",
+    "It is illegal"
+   ],
+   "a": 1,
+   "why": "AI can sometimes provide incorrect or misleading information.",
+   "p": 21,
+   "lv": 2,
+   "s": 46
+  },
+  {
+   "q": "What is nanotechnology?",
+   "o": [
+    "Working at atomic scale",
+    "Building large robots",
+    "Writing code",
+    "Managing networks"
+   ],
+   "a": 0,
+   "why": "Nanotechnology involves controlling matter at the molecular or atomic level.",
+   "p": 26,
+   "lv": 1,
+   "s": 53
+  }
+ ],
+ "fill": [
+  {
+   "t": "In the twenty-first century, the wealth of the world is ___.",
+   "o": [
+    "knowledge",
+    "agriculture",
+    "minerals"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Charles Babbage designed the ___ Engine.",
+   "o": [
+    "Analytical",
+    "Difference",
+    "Quantum"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Raymond Samuel Tomlinson first introduced the ___ system in 1971.",
+   "o": [
+    "email",
+    "telegram",
+    "television"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Quantum computers use quantum bits or ___ which can hold 0 and 1 at the same time.",
+   "o": [
+    "qubits",
+    "bytes",
+    "pixels"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "In modern educational science, combining traditional classrooms with e-learning is called ___ learning.",
+   "o": [
+    "blended",
+    "virtual",
+    "distance"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "E-governance uses ICT to make public services modern, fast, and ___.",
+   "o": [
+    "citizen-friendly",
+    "complex",
+    "expensive"
+   ],
+   "a": 0,
+   "s": 21
+  },
+  {
+   "t": "Whatever people create or share using ICT for communication is called ___ communication.",
+   "o": [
+    "social",
+    "verbal",
+    "manual"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "Messages on X within a maximum of 280 characters are called ___.",
+   "o": [
+    "tweets",
+    "posts",
+    "snaps"
+   ],
+   "a": 0,
+   "s": 28
+  },
+  {
+   "t": "Sugarcane farmers receive permission slips via SMS through the ___ service.",
+   "o": [
+    "E-Purji",
+    "E-Parcha",
+    "Rail Sheba"
+   ],
+   "a": 0,
+   "s": 30
+  },
+  {
+   "t": "In e-commerce, paying after receiving the product is known as Cash on ___.",
+   "o": [
+    "Delivery",
+    "Demand",
+    "Deposit"
+   ],
+   "a": 0,
+   "s": 32
+  },
+  {
+   "t": "F-commerce uses ___ as a popular medium for starting a small business at low cost.",
+   "o": [
+    "Facebook",
+    "LinkedIn",
+    "Instagram"
+   ],
+   "a": 0,
+   "s": 33
+  },
+  {
+   "t": "AI enables machines to ___ like humans.",
+   "o": [
+    "think",
+    "fly",
+    "sleep"
+   ],
+   "a": 0,
+   "s": 42
+  },
+  {
+   "t": "___ is a decentralized digital ledger.",
+   "o": [
+    "Blockchain",
+    "Internet",
+    "Robot"
+   ],
+   "a": 0,
+   "s": 51
+  }
+ ],
+ "match": [
+  [
+   "Charles Babbage",
+   "Designed the Analytical Engine"
+  ],
+  [
+   "Ada Lovelace",
+   "Pioneer of programming"
+  ],
+  [
+   "Jagadish Chandra Bose",
+   "Used microwaves for wireless messages"
+  ],
+  [
+   "Sir Timothy Berners-Lee",
+   "Father of the World Wide Web"
+  ],
+  [
+   "Mark Zuckerberg",
+   "Launched Facebook in 2004"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "E-Services",
+   "Social Platforms"
+  ],
+  "items": [
+   [
+    "E-Purji",
+    0
+   ],
+   [
+    "Facebook",
+    1
+   ],
+   [
+    "Shastho Batayon 16263",
+    0
+   ],
+   [
+    "Instagram",
+    1
+   ],
+   [
+    "Rail Sheba",
+    0
+   ],
+   [
+    "X (Twitter)",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Milestones in Computer and Internet History",
+  "items": [
+   "Charles Babbage builds the Difference Engine",
+   "Jagadish Chandra Bose sends wireless messages using microwaves",
+   "ARPANET is invented using Internet Protocol",
+   "Sir Timothy Berners-Lee proposes the World Wide Web",
+   "Facebook is launched by Mark Zuckerberg"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim wants to start an online business selling traditional handicrafts from his village in Bangladesh using Facebook. He wants to know the proper steps and government rules for operating legally.",
+   "parts": [
+    {
+     "q": "What is the term for buying and selling products using Facebook?",
+     "m": 1,
+     "a": "F-commerce."
+    },
+    {
+     "q": "State two payment methods Rahim can offer his customers.",
+     "m": 2,
+     "a": "Mobile banking (such as bKash or Nagad) and Cash on Delivery (COD)."
+    },
+    {
+     "q": "Explain three tasks Rahim must perform to set up his Facebook-based business successfully.",
+     "m": 3,
+     "a": "Rahim must create a Facebook page or group with a nice name and contact details, upload good quality photos and videos of his handicrafts with prices, and set up an order-taking system using inbox or WhatsApp."
+    },
+    {
+     "q": "According to Bangladesh's Digital Commerce Policy 2021, what mandatory legal step must Rahim take to run his F-commerce business?",
+     "m": 4,
+     "a": "According to Bangladesh's Digital Commerce Policy 2021, F-commerce businesses are required to be registered, and obtaining a trade licence to run the business has been made mandatory."
+    }
+   ]
+  },
+  {
+   "stem": "Bangladesh is advancing towards a knowledge-based economy through information and communication technology, implementing e-governance and e-services in daily life.",
+   "parts": [
+    {
+     "q": "What is considered the wealth of the twenty-first century?",
+     "m": 1,
+     "a": "Knowledge and ordinary people."
+    },
+    {
+     "q": "State two benefits of e-governance in public service.",
+     "m": 2,
+     "a": "Administrative complexity decreases and citizen harassment stops."
+    },
+    {
+     "q": "Describe how e-service has improved education and land administration in Bangladesh.",
+     "m": 3,
+     "a": "In education, public exam results and admissions are available online instantly. In land administration, citizens can collect digital parcha with QR codes online through the Smart Land Service platform without visiting offices daily."
+    },
+    {
+     "q": "Explain how e-learning serves as a powerful complement to traditional education rather than a replacement.",
+     "m": 4,
+     "a": "E-learning uses the internet, cloud computing, and digital platforms to teach concepts that cannot be shown hands-on in a classroom, such as solar eclipses or complex experiments, using multimedia and 3D animation. In modern educational science, this combination is called blended learning."
+    }
+   ]
+  },
+  {
+   "stem": "Suman wants to use AI to help with his school assignments.",
+   "parts": [
+    {
+     "q": "Is it ethical to use AI to write his entire essay?",
+     "m": 1,
+     "a": "No, it is plagiarism."
+    },
+    {
+     "q": "How can he use AI ethically?",
+     "m": 2,
+     "a": "He can use it as a helper to explain difficult topics or provide practice suggestions."
+    }
+   ]
+  },
+  {
+   "stem": "A factory wants to improve its production efficiency.",
+   "parts": [
+    {
+     "q": "Which two technologies could they use?",
+     "m": 3,
+     "a": "Robotics for assembly and AI for quality control."
+    },
+    {
+     "q": "What is one risk of this automation?",
+     "m": 4,
+     "a": "It may lead to job displacement for human workers."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How has mobile banking like bKash or Nagad made paying utility bills easier for your family in Bangladesh?",
+  "How can you use a Facebook page to start a small student project or book-sharing club in your school?",
+  "How can you use AI to help with your studies without violating ethical rules?",
+  "What are some devices in your home that could be part of an IoT system?"
+ ],
+ "scenes": [
+  {
+   "m": "computer",
+   "at": 11,
+   "say": "Look at the monitor, system unit, keyboard, and mouse that work together in a modern personal computer."
+  },
+  {
+   "m": "network",
+   "at": 24,
+   "say": "Notice how computers and a phone connect through a router to a server so data moves between people."
+  },
+  {
+   "m": "computer",
+   "at": 35,
+   "say": "Look at the main physical parts of a computer setup."
+  },
+  {
+   "m": "network",
+   "at": 51,
+   "say": "See how individual devices connect together to transfer data across a network."
+  }
+ ],
+ "acts": [
+  {
+   "k": "pickall",
+   "at": 30,
+   "title": "Tap everything that is a Bangladeshi e-service program",
+   "text": "Choose the digital public and financial services used in Bangladesh.",
+   "options": [
+    {
+     "t": "Shastho Batayon 16263",
+     "ok": true,
+     "say": "Yes, 16263 connects citizens to doctors by phone anytime."
+    },
+    {
+     "t": "E-Purji for sugarcane farmers",
+     "ok": true,
+     "say": "Yes, farmers receive sugarcane harvest permits via SMS."
+    },
+    {
+     "t": "E-Parcha land records",
+     "ok": true,
+     "say": "Yes, E-Parcha provides QR-coded land documents online."
+    },
+    {
+     "t": "Rail Sheba app",
+     "ok": true,
+     "say": "Yes, Rail Sheba lets travellers book train tickets online."
+    },
+    {
+     "t": "Paper telegram by post",
+     "ok": false,
+     "say": "No, a paper telegram is an old offline service, not an e-service."
+    },
+    {
+     "t": "Handwritten register at a local ferry",
+     "ok": false,
+     "say": "No, a handwritten paper register is not a digital e-service."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 33,
+   "title": "What do you do?",
+   "text": "Your aunt makes tasty mango pickles at home and wants to sell them on a Facebook page across Bangladesh.",
+   "options": [
+    {
+     "t": "Create a Facebook page, register the business, and get a trade licence.",
+     "ok": true,
+     "say": "Customers trust her licensed page, and she follows the Digital Commerce Policy 2021 safely."
+    },
+    {
+     "t": "Sell quietly through private inbox messages without any registration or licence.",
+     "ok": false,
+     "say": "Buyers hesitate to trust an unlicensed shop, and breaking the 2021 policy risks trouble."
+    },
+    {
+     "t": "Rent an expensive shop in the city market before testing if anyone buys.",
+     "ok": false,
+     "say": "High shop rent eats up her small savings before she even builds regular customers."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 46,
+   "title": "Using AI to write an essay",
+   "text": "Sumi is writing an English composition for school. She asks an AI tool to write the entire essay and submits it without reading it. What happens?",
+   "options": [
+    {
+     "t": "The essay is perfect and she gets full marks without effort.",
+     "ok": false,
+     "say": "AI tools can make factual errors or sound unnatural, so submitting without reading often leads to mistakes."
+    },
+    {
+     "t": "The teacher finds wrong information and penalizes her work.",
+     "ok": true,
+     "say": "Exactly! AI tools are assistants. You must always review and verify their output before submitting."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 55,
+   "title": "tap everything that is an ethical use of technology",
+   "text": "Select all actions that follow proper moral and legal principles in technology.",
+   "options": [
+    {
+     "t": "Using AI to diagnose plant diseases from photos",
+     "ok": true,
+     "say": "Using technology to solve farming problems helps human welfare."
+    },
+    {
+     "t": "Creating deepfake videos of classmates to prank them",
+     "ok": false,
+     "say": "Creating deepfakes violates privacy and causes severe emotional harm."
+    },
+    {
+     "t": "Translating science lessons into Bangla for free",
+     "ok": true,
+     "say": "Expanding access to education is a beneficial, ethical use."
+    },
+    {
+     "t": "Hacking someone's password to read private messages",
+     "ok": false,
+     "say": "Unauthorized access violates privacy rights and is illegal."
+    },
+    {
+     "t": "Verifying online product reviews before making a purchase",
+     "ok": true,
+     "say": "Checking facts protects consumers from online fraud."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.67,
+   "y": 0.82,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.21,
+   "y": 0.48,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 9,
+   "x": 0.22,
+   "y": 0.25,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 10,
+   "x": 0.22,
+   "y": 0.25,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 11,
+   "x": 0.22,
+   "y": 0.32,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "q",
+   "i": 11
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "ICT is the backbone of our modern world",
+   "pages": [
+    6,
+    17
+   ]
+  },
+  {
+   "at": 35,
+   "h": "ICT changes how we work and earn income",
+   "pages": [
+    18,
+    29
+   ]
+  }
+ ]
+}
