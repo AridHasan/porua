@@ -133,7 +133,7 @@
   "soon": 28
  },
  "state": "limit",
- "at": "2027-01-02T08:02:00.841Z",
+ "at": "2027-01-02T08:04:06.082Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -557,6 +557,6 @@
    "cores": 4
   }
  },
- "tried": "2027-01-02T07:13:02.710Z",
+ "tried": "2027-01-02T08:04:04.464Z",
  "say": "YouTube answered 400: uploadLimitExceeded The user has exceeded the number of videos they may upload."
 }
