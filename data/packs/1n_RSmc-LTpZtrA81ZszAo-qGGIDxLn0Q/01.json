@@ -1,0 +1,1095 @@
+{
+ "book": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q",
+ "no": 1,
+ "title": "Information and Communication Technology in Everyday Life",
+ "lang": "en",
+ "from": 6,
+ "to": 30,
+ "by": "gemma-4-31b-it",
+ "checkedBy": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T01:40:54.843Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "You want to find out how deep the ocean is, but you cannot go there yourself. How can a machine help you find the answer without you ever leaving your chair?",
+ "goal": "You can identify how ICT, social networks, and AI tools are used in your daily life, work, and studies.",
+ "summary": [
+  {
+   "h": "ICT is everywhere around us.",
+   "t": "Look at the phone in your hand or the computer in your school. These tools use knowledge to process information. This field of knowledge is called Information and Communication Technology, or ICT. It touches almost everything we do.",
+   "ex": "A student in Dhaka uses a smartphone to check the weather before going to school.",
+   "slip": "Some think ICT is only about big computers. Actually, even a simple digital alarm clock is a part of ICT.",
+   "key": "ICT is knowledge that helps us handle information.",
+   "show": {
+    "k": "tree",
+    "title": "Uses of ICT",
+    "a": [
+     "Personal life",
+     "Education",
+     "Workplace"
+    ],
+    "b": [
+     "Using an alarm",
+     "Online classes",
+     "Banking apps"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-0-161fbe5d.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 397,
+    "cap": "Students using computers and tablets in classroom"
+   }
+  },
+  {
+   "h": "New tools make our daily routines easier.",
+   "t": "Imagine a boy named Sagar. He uses a phone alarm to wake up. He uses a calendar to organize his day. He uses a laptop to send emails or read e-books. These digital tools make life much smoother.",
+   "ex": "Sagar uses Google Maps on his phone to find the quickest way to the market.",
+   "key": "Digital tools like alarms and calendars organize our lives.",
+   "show": {
+    "k": "flow",
+    "title": "Sagar's Morning",
+    "a": [
+     "Alarm rings",
+     "Check calendar",
+     "Read e-book"
+    ],
+    "b": [
+     "Wakes up",
+     "Plans day",
+     "Learns something"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-1-1577d645.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 386,
+    "cap": "Digital alarm, calendar, and to-do list"
+   }
+  },
+  {
+   "h": "Technology helps us explore the unreachable",
+   "t": "Scientists want to see the hot Sun or the dark ocean. They send machines like the Parker Solar Probe to the Sun. These machines go where humans cannot survive. This use of ICT helps us explore the unreachable.",
+   "ex": "The Parker Solar Probe collects data on solar storms in space.",
+   "slip": "People think we only use ICT on Earth. We use it to explore the stars and the ocean floor too.",
+   "key": "ICT lets us explore the most extreme places.",
+   "p": 9,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-2-e9204ab2.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 289,
+    "cap": "NASA Solar Mission and Mariana Trench"
+   }
+  },
+  {
+   "h": "Mobile apps handle our money and travel.",
+   "t": "You can check your bank balance on a phone. You can transfer money without going to a bank. You can even book a train ticket or a doctor's appointment using an app. This makes services very fast.",
+   "ex": "A farmer in Rajshahi uses a mobile app to check his bank balance.",
+   "key": "Apps make banking and booking easy.",
+   "show": {
+    "k": "flow",
+    "title": "Booking a Ticket",
+    "a": [
+     "Open app",
+     "Select train",
+     "Pay money"
+    ],
+    "b": [
+     "Choose service",
+     "Pick date",
+     "Complete booking"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-3-fbf14d45.jpg",
+    "p": 10,
+    "w": 720,
+    "h": 544,
+    "cap": "Booking a train ticket using mobile app"
+   }
+  },
+  {
+   "h": "Satellites help us stay safe",
+   "t": "High above the Earth, satellites fly in space. They take pictures of the clouds and storms. These images help us track cyclones before they hit land. This saves many lives.",
+   "ex": "Satellite images help people in coastal Bangladesh prepare for a cyclone.",
+   "slip": "Some think satellites are only for TV. They are also vital for weather tracking.",
+   "key": "Satellites track storms to keep us safe.",
+   "show": {
+    "k": "flow",
+    "title": "Tracking a Cyclone",
+    "a": [
+     "Satellite takes photo",
+     "Data sent to Earth",
+     "Warning issued",
+     "People safe"
+    ],
+    "b": [
+     "Sees clouds",
+     "Sends signals",
+     "Alerts towns",
+     "Evacuation happens"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Communication is instant with mobile phones",
+   "t": "In the past, people waited days for letters. Now, mobile phones allow instant talking. We can see and hear people far away immediately. This is called personal communication.",
+   "ex": "A student calls his cousin in Chittagong to discuss homework via video call.",
+   "key": "Phones allow instant communication.",
+   "p": 11
+  },
+  {
+   "h": "Smartphones do more than just talk.",
+   "t": "Look at your phone and see it is a camera too. You can watch news on it instead of a TV. These many uses make it a source of entertainment.",
+   "ex": "A student in Dhaka can watch a live news report on their phone.",
+   "slip": "Some think a phone is only for calling. In fact, it is a smart device for many things.",
+   "key": "A smartphone is a multi-purpose smart device.",
+   "show": {
+    "k": "tree",
+    "title": "Uses of a smartphone",
+    "a": [
+     "News",
+     "Camera",
+     "Smart device"
+    ],
+    "b": [
+     "Watch videos",
+     "Take photos",
+     "Use apps"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-6-1843ee8a.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 468,
+    "cap": "Family watching cricket on a large TV"
+   }
+  },
+  {
+   "h": "Social networks connect us in groups.",
+   "t": "Apps like Facebook allow us to join groups. We can study together or share news. These connected groups of people are called a social network. It helps us stay connected with many people at once.",
+   "ex": "A group of students on Facebook uses a chat group to study for exams.",
+   "slip": "A profile is not just a photo. It is your personalized webpage on a platform.",
+   "key": "Social networks connect people through digital platforms.",
+   "show": {
+    "k": "tree",
+    "title": "Social Media Parts",
+    "a": [
+     "Profile",
+     "Friend",
+     "Social Network"
+    ],
+    "b": [
+     "Personal page",
+     "Connected person",
+     "Group of people"
+    ]
+   },
+   "p": 16,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-7-0477fe2f.jpg",
+    "p": 16,
+    "w": 720,
+    "h": 447,
+    "cap": "Facebook login page"
+   }
+  },
+  {
+   "h": "Social media can shape public opinion",
+   "t": "During the 2024 Quota Reform Movement, people used social media to share news. This helped shape what the public thought. It can be a powerful tool for change. This is called shaping public opinion.",
+   "ex": "Information about the movement was shared instantly on X (formerly Twitter).",
+   "key": "Social media can influence society.",
+   "show": {
+    "k": "flow",
+    "title": "Sharing News",
+    "a": [
+     "Event happens",
+     "People post news",
+     "Many see it",
+     "Opinion forms"
+    ],
+    "b": [
+     "Protest starts",
+     "Photos shared",
+     "Information spreads",
+     "Public reacts"
+    ]
+   },
+   "p": 17,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-8-be417e44.jpg",
+    "p": 17,
+    "w": 377,
+    "h": 620,
+    "cap": "Martyr Abu Sayeed and Mass Uprising"
+   }
+  },
+  {
+   "h": "A virtual office lets you work from home.",
+   "t": "Imagine working for a company without going to an office building. You use a computer and the internet to do your work. This is called a virtual office. It allows people to work from different cities.",
+   "ex": "A woman in Sylhet works for a company in Dhaka using a laptop.",
+   "slip": "A virtual office is not a magic room. It is just work done through a network.",
+   "key": "A virtual office uses the internet to work remotely.",
+   "show": {
+    "k": "flow",
+    "title": "Working from Home",
+    "a": [
+     "Home setup",
+     "Internet connection",
+     "Work done"
+    ],
+    "b": [
+     "Sit at home",
+     "Connect to office",
+     "Task finished"
+    ]
+   },
+   "p": 18,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-9-a2517c63.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 518,
+    "cap": "Woman working on laptop at home"
+   }
+  },
+  {
+   "h": "Call centres provide support to customers",
+   "t": "When you call for help, someone answers. These people work in call centres. They answer questions and provide support. This helps companies help their customers.",
+   "ex": "A person in a call centre answers a customer's question about a phone bill.",
+   "key": "Call centres provide immediate customer support.",
+   "show": {
+    "k": "tree",
+    "title": "Call Centre Tasks",
+    "a": [
+     "Answering questions",
+     "Solving problems",
+     "Taking orders"
+    ],
+    "b": [
+     "Helping with bills",
+     "Fixing errors",
+     "Ordering food"
+    ]
+   },
+   "p": 20,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-10-3f781f7e.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 584,
+    "cap": "A modern call center"
+   }
+  },
+  {
+   "h": "Robots do the dangerous jobs in factories",
+   "t": "Making large ships requires cutting metal and welding. This creates intense light and extreme heat. Robotic arms are used because they do not get tired. They can do these dangerous tasks easily.",
+   "ex": "A robotic arm in a ship-building factory in Chittagong welds metal plates.",
+   "slip": "Robots are not just toys. They are industrial tools used for hard work.",
+   "key": "Robots handle dangerous and repetitive tasks.",
+   "show": {
+    "k": "tree",
+    "title": "Why use robots?",
+    "a": [
+     "Dangerous tasks",
+     "Boring tasks",
+     "Hard tasks"
+    ],
+    "b": [
+     "Welding metal",
+     "Repetitive movement",
+     "Lifting heavy loads"
+    ]
+   },
+   "p": 21,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-11-7eb83564.jpg",
+    "p": 21,
+    "w": 720,
+    "h": 589,
+    "cap": "Robotic arms working in a factory"
+   }
+  },
+  {
+   "h": "AI-powered vehicles and drones fly without pilots.",
+   "t": "Some cars can drive themselves using AI. Some airplanes and drones fly without a human pilot. These machines use smart technology to navigate. They are designed to reduce accidents.",
+   "ex": "A drone camera takes pictures of a forest from the sky.",
+   "key": "AI can control vehicles and drones without humans.",
+   "show": {
+    "k": "tree",
+    "title": "AI Machines",
+    "a": [
+     "Driverless car",
+     "Drone camera",
+     "Fighter jet"
+    ],
+    "b": [
+     "Self-driving",
+     "Takes videos",
+     "No pilot needed"
+    ]
+   },
+   "p": 22,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-12-89cdc898.jpg",
+    "p": 21,
+    "w": 720,
+    "h": 470,
+    "cap": "A driverless car on the street"
+   }
+  },
+  {
+   "h": "The internet is a huge library of knowledge.",
+   "t": "You can find almost any information online. There are videos, books, and animations. This is a great way to learn. You just need to know how to search for it.",
+   "ex": "A student searches for a video about the water cycle on YouTube.",
+   "slip": "The internet is not just for games. It is a massive storehouse of learning.",
+   "key": "The internet provides endless educational information.",
+   "p": 23,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-13-83f4108e.jpg",
+    "p": 23,
+    "w": 720,
+    "h": 197,
+    "cap": "Coursera and edX online learning platforms"
+   }
+  },
+  {
+   "h": "Wikipedia is a massive free encyclopedia.",
+   "t": "It is the world's largest free online encyclopedia. It has millions of articles. You can find information on almost any topic. It is very useful for students.",
+   "ex": "A student reads a Wikipedia article about the Sundarbans.",
+   "slip": "Wikipedia is not a single book. It is a collection of millions of articles.",
+   "key": "Wikipedia is a huge free online encyclopedia.",
+   "p": 24
+  },
+  {
+   "h": "Khan Academy offers great video lessons.",
+   "t": "Khan Academy provides thousands of short videos. Many of these videos have Bangla science lessons. They are perfect for understanding difficult topics easily.",
+   "ex": "A student watches a Khan Academy video to learn math in Bangla.",
+   "key": "Khan Academy uses videos to teach.",
+   "p": 24
+  },
+  {
+   "h": "BBC Janala helps you learn English.",
+   "t": "BBC Janala offers English language courses. These courses are made specifically for Bangladeshi learners. They help you improve your language skills from home.",
+   "ex": "A student in a village uses BBC Janala to practice English.",
+   "key": "BBC Janala is for learning English.",
+   "p": 24
+  },
+  {
+   "h": "Desmos and Math Doctors help with math.",
+   "t": "Desmos is a website for creating graphs. The Math Doctors help with school mathematics. These sites make math much more interesting and easier to learn.",
+   "ex": "A student uses Desmos to draw a graph of a line.",
+   "key": "Desmos and Math Doctors are for math.",
+   "p": 25,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-17-7b66c06f.jpg",
+    "p": 25,
+    "w": 720,
+    "h": 282,
+    "cap": "Desmos graphing calculator and learning website"
+   }
+  },
+  {
+   "h": "You can learn programming with W3Schools.",
+   "t": "Websites like W3Schools and Tutorialspoint are great for learning how to code. They teach you the languages of computers. This is a very useful skill for the future.",
+   "ex": "A student in Dhaka learns Python programming on W3Schools.",
+   "key": "W3Schools is for learning programming.",
+   "p": 25
+  },
+  {
+   "h": "Search engines help you find information",
+   "t": "You need to use keywords to find information. A search engine is a tool that finds information based on your words. Using good keywords makes your search much faster.",
+   "ex": "Searching for 'Bangladesh seasons' gives better results than just 'seasons'.",
+   "slip": "A search engine is not the internet itself. It is a tool to find things on the internet.",
+   "key": "Keywords help search engines find information.",
+   "show": {
+    "k": "flow",
+    "title": "Using a Search Engine",
+    "a": [
+     "Type keywords",
+     "Search engine looks",
+     "Results appear"
+    ],
+    "b": [
+     "Enter words",
+     "Scans the web",
+     "Shows websites"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "AI can perform intellectual tasks.",
+   "t": "Imagine a computer that can think and analyze data like a human. This is Artificial Intelligence, or AI. It can collect information, find patterns, and even generate answers for you.",
+   "ex": "An AI tool can analyze weather data to predict a storm.",
+   "slip": "AI is not a human brain. It is a computer program that mimics human thinking.",
+   "key": "AI mimics human intellectual tasks.",
+   "show": {
+    "k": "tree",
+    "title": "AI Tasks",
+    "a": [
+     "Collecting info",
+     "Analyzing data",
+     "Generating answers"
+    ],
+    "b": [
+     "Finding facts",
+     "Finding patterns",
+     "Creating text"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Machine Learning helps AI learn from data.",
+   "t": "It is like teaching a child. You give the AI enormous amounts of data. It uses this data to handle new situations, like predicting the weather. This process is called Machine Learning.",
+   "ex": "An AI learns to recognize different types of flowers from many photos.",
+   "key": "Machine Learning uses data to train AI.",
+   "show": {
+    "k": "flow",
+    "title": "How AI Learns",
+    "a": [
+     "Give data",
+     "AI studies it",
+     "Predicts new things"
+    ],
+    "b": [
+     "Enormous information",
+     "Pattern finding",
+     "New situations"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "AI-based search is conversational.",
+   "t": "Instead of just links, AI-based search gives you direct answers and explains things. You can talk to it like a person. You can ask follow-up questions to understand better.",
+   "ex": "Asking an AI 'Why is Jupiter a gas giant?' and then 'How big is it?'",
+   "slip": "AI search is not just a fast Google search. It is a conversation.",
+   "key": "AI search lets you learn through conversation.",
+   "p": 28,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-22-d733c0f4.jpg",
+    "p": 28,
+    "w": 720,
+    "h": 455,
+    "cap": "Popular AI platforms like ChatGPT and Gemini"
+   }
+  },
+  {
+   "h": "Popular AI platforms are available now.",
+   "t": "You can use tools like ChatGPT, Google Gemini, and Claude. These are platforms that use AI to help you. They can be great assistants for your projects.",
+   "ex": "A student uses ChatGPT to get ideas for a school project.",
+   "key": "ChatGPT and Gemini are popular AI platforms.",
+   "p": 28
+  },
+  {
+   "h": "Always verify AI answers with textbooks.",
+   "t": "AI can sometimes produce incorrect answers. You must always check the facts with a textbook or your teacher. This is especially important in science, law, and healthcare.",
+   "ex": "If an AI says a certain plant is medicinal, check a science book first.",
+   "slip": "Many think AI is always right. In fact, it can make mistakes and needs verification.",
+   "key": "Never trust AI blindly; always verify with facts.",
+   "p": 29
+  },
+  {
+   "h": "Prompting is a skill for better AI.",
+   "t": "It is a skill to ask clear and specific questions. This is called prompting. The better your prompt, the better the AI's response will be. It is an essential digital skill.",
+   "ex": "Instead of asking 'Tell me about space', ask 'Explain space exploration to a 12-year-old'.",
+   "key": "Clear and specific prompts give better AI results.",
+   "p": 29
+  },
+  {
+   "h": "AI can guide us to right decisions.",
+   "t": "AI is being used to help us make better decisions. It can suggest routes to avoid traffic or diagnose complex diseases. It can even be a personal teacher for math and language.",
+   "ex": "A GPS app uses AI to suggest a faster route to work.",
+   "key": "AI helps us make smarter decisions in daily life.",
+   "show": {
+    "k": "tree",
+    "title": "AI Applications",
+    "a": [
+     "Healthcare",
+     "Transportation",
+     "Education"
+    ],
+    "b": [
+     "Diagnose diseases",
+     "Avoid traffic",
+     "Personal teacher"
+    ]
+   },
+   "p": 30,
+   "pic": {
+    "f": "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q/p/1-26-a6f7bb7b.jpg",
+    "p": 30,
+    "w": 720,
+    "h": 481,
+    "cap": "A robot interacting with a digital interface"
+   }
+  }
+ ],
+ "words": [
+  {
+   "w": "ICT",
+   "m": "Information and Communication Technology"
+  },
+  {
+   "w": "Social Network",
+   "m": "A group of people connected on a digital platform."
+  },
+  {
+   "w": "Profile",
+   "m": "A personalized webpage for a user."
+  },
+  {
+   "w": "Virtual Office",
+   "m": "Work done via a computer and network from home."
+  },
+  {
+   "w": "W3Schools",
+   "m": "A website for learning programming languages."
+  },
+  {
+   "w": "Wikipedia",
+   "m": "An online encyclopedia with millions of articles."
+  },
+  {
+   "w": "ChatGPT",
+   "m": "A popular AI platform for conversation."
+  },
+  {
+   "w": "W3Schools",
+   "m": "A website for learning programming languages."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is ICT?",
+   "a": "Information and Communication Technology."
+  },
+  {
+   "q": "What is a virtual office?",
+   "a": "It is work done through a network from home."
+  },
+  {
+   "q": "How can AI help in education?",
+   "a": "It can act as a personal teacher."
+  },
+  {
+   "q": "| What is a social network?",
+   "a": "A group of people connected on a platform."
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "It is the process where AI trains on data."
+  },
+  {
+   "q": "q: How can satellites help us?",
+   "a": "They help track cyclones and weather."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Sagar wants to plan his entire week's study schedule. Which digital tool mentioned in the lesson would be most helpful for organizing his time?",
+   "o": [
+    "Digital alarm clock",
+    "Digital calendar",
+    "Electronic e-book",
+    "Google Maps"
+   ],
+   "a": 1,
+   "why": "A calendar is used to organize days and plans, while an alarm is only for waking up at a specific time.",
+   "p": 7,
+   "lv": 3,
+   "s": 1
+  },
+  {
+   "q": "Why do scientists use the Parker Solar Probe instead of sending a human astronaut to the Sun?",
+   "o": [
+    "Humans cannot travel fast enough",
+    "The Sun is too far for radio signals",
+    "Humans cannot survive the extreme heat",
+    "Robots are cheaper than astronauts"
+   ],
+   "a": 2,
+   "why": "The text states machines go where humans cannot survive, such as the hot Sun.",
+   "p": 9,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "A farmer needs to send money to his son in the city immediately. Which ICT service allows him to do this without visiting a bank?",
+   "o": [
+    "Social networking",
+    "Mobile banking apps",
+    "Virtual office tools",
+    "Call centre support"
+   ],
+   "a": 1,
+   "why": "Mobile apps allow users to transfer money without going to a bank.",
+   "p": 10,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "If a satellite detects a large storm forming in the ocean, what is the most likely next step to save lives?",
+   "o": [
+    "Sending a drone to the storm",
+    "Updating a Wikipedia article",
+    "Issuing a warning to coastal towns",
+    "Posting a photo on a social network"
+   ],
+   "a": 2,
+   "why": "Satellite images help track cyclones so warnings can be issued and people can evacuate.",
+   "p": 10,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "How is a smartphone different from a traditional mobile phone based on the lesson?",
+   "o": [
+    "It can make calls to other countries",
+    "It can send text messages faster",
+    "It acts as a multi-purpose smart device",
+    "It is the only way to use the internet"
+   ],
+   "a": 2,
+   "why": "Smartphones are multi-purpose devices that act as cameras, news sources, and app platforms, not just for calling.",
+   "p": 12,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "A student creates a personal page with their photo and bio on a platform to connect with classmates. What has the student created?",
+   "o": [
+    "A social network",
+    "A digital profile",
+    "A virtual office",
+    "A search engine"
+   ],
+   "a": 1,
+   "why": "A profile is a personalized webpage on a platform, whereas a social network is the group of connected people.",
+   "p": 17,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "During a public movement, why is social media more effective for shaping public opinion than a private letter?",
+   "o": [
+    "It is more formal than a letter",
+    "It allows information to spread instantly",
+    "It is a free service for everyone",
+    "It provides a private way to talk"
+   ],
+   "a": 1,
+   "why": "Social media allows news and photos to be shared instantly, reaching many people to form a public opinion.",
+   "p": 17,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "If a company has employees in Sylhet, Dhaka, and Chittagong but no physical office building, what are they using?",
+   "o": [
+    "A call centre",
+    "A social network",
+    "A virtual office",
+    "A machine learning hub"
+   ],
+   "a": 2,
+   "why": "A virtual office allows people to work from different cities using the internet without a physical building.",
+   "p": 18,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "In a ship-building factory, why is a robotic arm preferred over a human worker for welding metal?",
+   "o": [
+    "Robots can think like humans",
+    "Robots do not get tired or fear heat",
+    "Robots are easier to program than humans",
+    "Robots can talk to the customers"
+   ],
+   "a": 1,
+   "why": "Robotic arms are used for dangerous tasks like welding because they don't get tired and can handle extreme heat.",
+   "p": 21,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Which of these is an example of an AI-powered vehicle that reduces the need for a human pilot?",
+   "o": [
+    "A remote-controlled toy car",
+    "A traditional passenger train",
+    "A driverless car",
+    "A manual bicycle"
+   ],
+   "a": 2,
+   "why": "Driverless cars and drones use AI to navigate without a human pilot.",
+   "p": 22,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "A student wants to learn Python programming. Which website should they visit based on the lesson?",
+   "o": [
+    "BBC Janala",
+    "Khan Academy",
+    "W3Schools",
+    "Desmos"
+   ],
+   "a": 2,
+   "why": "W3Schools and Tutorialspoint are specifically mentioned for learning computer coding/programming.",
+   "p": 25,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "Why does searching for 'Bangladesh seasons' give better results than just searching for 'seasons'?",
+   "o": [
+    "It uses more letters",
+    "It uses specific keywords",
+    "It is a longer sentence",
+    "It uses a search engine"
+   ],
+   "a": 1,
+   "why": "Specific keywords help the search engine find more accurate and relevant information faster.",
+   "p": 26,
+   "lv": 2,
+   "s": 19
+  },
+  {
+   "q": "What is the main difference between Artificial Intelligence (AI) and a human brain?",
+   "o": [
+    "AI cannot collect information",
+    "AI is a program that mimics thinking",
+    "AI does not use any data",
+    "AI cannot generate answers"
+   ],
+   "a": 1,
+   "why": "AI is a computer program that mimics human intellectual tasks, not a biological human brain.",
+   "p": 27,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "How does Machine Learning allow an AI to recognize a flower it has never seen before?",
+   "o": [
+    "By reading a single textbook",
+    "By studying patterns in enormous data",
+    "By asking a human for the answer",
+    "By searching on Wikipedia"
+   ],
+   "a": 1,
+   "why": "Machine Learning involves giving AI enormous amounts of data to find patterns and handle new situations.",
+   "p": 27,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "A student gets a science fact from ChatGPT but is unsure if it is correct. What is the best action to take?",
+   "o": [
+    "Trust the AI because it is smart",
+    "Ask the AI to repeat the answer",
+    "Verify the fact with a textbook",
+    "Post the answer on social media"
+   ],
+   "a": 2,
+   "why": "The lesson explicitly states that AI can be incorrect and facts must be verified with textbooks or teachers.",
+   "p": 29,
+   "lv": 3,
+   "s": 24
+  },
+  {
+   "q": "Which prompt would likely give the most useful and specific response from an AI?",
+   "o": [
+    "Tell me about animals",
+    "What are animals?",
+    "Explain mammals to a 12-year-old",
+    "Write about the animal kingdom"
+   ],
+   "a": 2,
+   "why": "Prompting is the skill of asking clear and specific questions; specifying the audience (12-year-old) makes it a better prompt.",
+   "p": 29,
+   "lv": 3,
+   "s": 25
+  }
+ ],
+ "fill": [
+  {
+   "t": "ICT is a field of knowledge that influences ___.",
+   "o": [
+    "everyone's life",
+    "nobody's life",
+    "only scientists"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A virtual office allows employees to work from ___.",
+   "o": [
+    "home",
+    "the forest",
+    "the office building"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "| A social network is a group of ___ connected on a platform.",
+   "o": [
+    "friends",
+    "computers",
+    "books"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "| AI-based search allows learning through ___.",
+   "o": [
+    "conversations",
+    "fighting",
+    "sleeping"
+   ],
+   "a": 0,
+   "s": 22
+  },
+  {
+   "t": "| Prompting is the skill of asking ___ questions.",
+   "o": [
+    "clear and specific",
+    "long and hard",
+    "silly and funny"
+   ],
+   "a": 0,
+   "s": 24
+  }
+ ],
+ "match": [
+  [
+   "Wikipedia",
+   "Free online encyclopedia"
+  ],
+  [
+   "BBC Janala",
+   "English language learning"
+  ],
+  [
+   "Desmos",
+   "Creating graphs"
+  ],
+  [
+   "Khan Academy",
+   "Video lessons"
+  ],
+  [
+   "W3Schools",
+   "Programming tutorials"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Human-led ICT",
+   "AI-led ICT"
+  ],
+  "items": [
+   [
+    "Call Centre Support",
+    0
+   ],
+   [
+    "Driverless Car",
+    1
+   ],
+   [
+    "Virtual Office Work",
+    0
+   ],
+   [
+    "Machine Learning",
+    1
+   ],
+   [
+    "Booking a ticket via app",
+    0
+   ],
+   [
+    "AI-based conversational search",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to track a cyclone using satellites",
+  "items": [
+   "Satellite takes photo of clouds",
+   "Data sent to Earth as signals",
+   "Warning issued to towns",
+   "People evacuate to stay safe"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rina is a student in a village. She uses a smartphone to attend online classes, watches Khan Academy videos for math, and uses a mobile app to check her father's bank balance. Recently, she used an AI tool to get ideas for a project but her teacher told her to check the facts in her textbook.",
+   "parts": [
+    {
+     "q": "What is ICT?",
+     "m": 1,
+     "a": "ICT (Information and Communication Technology) is the field of knowledge that helps us process and handle information using tools like computers and smartphones."
+    },
+    {
+     "q": "Why did the teacher ask Rina to verify the AI's information with a textbook?",
+     "m": 2,
+     "a": "The teacher asked this because AI can sometimes produce incorrect answers. Therefore, it is essential to verify facts with a textbook or teacher, especially in science."
+    },
+    {
+     "q": "Explain how the tools Rina uses make her life and education easier.",
+     "m": 3,
+     "a": "Rina uses online classes and Khan Academy videos to learn difficult topics easily from home. The mobile app allows her to handle banking tasks quickly without visiting a bank. These tools save time and provide access to vast knowledge."
+    },
+    {
+     "q": "If Rina wants to learn how to create a website, which ICT resources should she use and what skill does she need to master to get the best results from AI assistants?",
+     "m": 4,
+     "a": "To learn how to create a website, Rina should use W3Schools or Tutorialspoint to learn programming. To get the best results from AI assistants, she needs to master 'prompting', which is the skill of asking clear and specific questions."
+    }
+   ]
+  },
+  {
+   "stem": "A company in Dhaka has a team of workers who do not come to the office. Instead, they use the internet to complete their tasks. The company also uses robotic arms in its factory to weld heavy metal plates for ships and uses AI to suggest the fastest delivery routes for its products.",
+   "parts": [
+    {
+     "q": "What is a virtual office?",
+     "m": 1,
+     "a": "A virtual office is a setup where people use a computer and the internet to work for a company without needing to go to a physical office building."
+    },
+    {
+     "q": "Why does the company use robotic arms instead of humans for welding?",
+     "m": 2,
+     "a": "Welding creates intense light and extreme heat, which is dangerous for humans. Robotic arms are used because they can handle these dangerous tasks easily and do not get tired."
+    },
+    {
+     "q": "How does AI help the company in transportation?",
+     "m": 3,
+     "a": "The company uses AI to suggest the fastest delivery routes. AI can analyze traffic data and suggest routes to avoid traffic, which helps in making smarter decisions for transportation."
+    },
+    {
+     "q": "Discuss the difference between a traditional search engine and an AI-based conversational search.",
+     "m": 4,
+     "a": "A traditional search engine uses keywords to find and provide a list of website links. In contrast, an AI-based conversational search provides direct answers and explanations. It allows the user to talk to the AI like a person and ask follow-up questions to understand a topic better."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What ICT tools do you use at home or in your school?",
+  "If you had to do a project on the Sundarbans, which educational website would you use?"
+ ],
+ "scenes": [
+  {
+   "m": "network",
+   "at": 0,
+   "say": "Look at how data moves between devices through a network."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 1,
+   "title": "What do you do?",
+   "text": "Sagar wants to find information about the Sundarbans for his school project. He has a computer and the internet. What should he do first?",
+   "options": [
+    {
+     "t": "Open a textbook and read it.",
+     "ok": false,
+     "say": "That is a good way to learn, but it might take a long time to find specific details."
+    },
+    {
+     "t": "Use a search engine like Google.",
+     "ok": true,
+     "say": "Correct! A search engine helps you find information quickly using keywords."
+    },
+    {
+     "t": "Ask a neighbor.",
+     "ok": false,
+     "say": "That is okay, but the internet has much more information."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.7,
+   "y": 0.4,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.3,
+   "y": 0.15,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 10,
+   "x": 0.68,
+   "y": 0.45,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 17,
+   "x": 0.7,
+   "y": 0.45,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 17,
+   "x": 0.7,
+   "y": 0.65,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 21,
+   "x": 0.31,
+   "y": 0.272,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 22,
+   "x": 0.499,
+   "y": 0.21,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 25,
+   "x": 0.3,
+   "y": 0.35,
+   "k": "q",
+   "i": 10
+  }
+ ]
+}

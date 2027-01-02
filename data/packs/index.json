@@ -12892,7 +12892,22 @@
  },
  "1n_RSmc-LTpZtrA81ZszAo-qGGIDxLn0Q": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Information and Communication Technology in Everyday Life",
+    "from": 6,
+    "to": 30,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 15,
+    "miss": 30,
+    "again": 0
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -12926,7 +12941,11 @@
     "to": 113
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "19u-ym8UAEUBnCKWJwWwXU-E9ZTbVYYW8": {
   "class": 7,
@@ -13420,7 +13439,22 @@
  },
  "1bCYxL8UgkvvxSBJ8pmiX6quQL2PSLSOJ": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 87,
+    "pic": 3,
+    "miss": 20,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -13454,7 +13488,11 @@
     "to": 73
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1r3ypX6u3MeVQ2e0SREmqugCQOWTSkra-": {
   "class": 7,
@@ -13559,7 +13597,22 @@
  },
  "1rY0kOZ2jKXbLFgsWdD-RzPI4GyQr8PWO": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কৃষি এবং আমাদের সংস্কৃতি",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 5,
+    "miss": 19,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -13599,7 +13652,11 @@
     "to": 116
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1MwrNpRJi5YjCF48_NJ-B8I2EoDbHghpG": {
   "class": 7,
@@ -13715,7 +13772,23 @@
  },
  "1dPkg9sAty3IZBRGwdOx0jbhiYZjWZCoV": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 87,
+    "pic": 3,
+    "miss": 20,
+    "again": 0,
+    "of": "1bCYxL8UgkvvxSBJ8pmiX6quQL2PSLSOJ"
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -13751,7 +13824,11 @@
   ],
   "tv": 2,
   "same": "1bCYxL8UgkvvxSBJ8pmiX6quQL2PSLSOJ",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1i6RWMHNC4qvUAewP0-UI6vg6San699Ds": {
   "class": 7,
@@ -13763,6 +13840,104 @@
     "title": "গৃহ ব্যবস্থাপনার স্তর ও গৃহসম্পদ",
     "from": 7,
     "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1Qtq0uKjH9LaMV7t8N-v8gGk6D0aTQCwu": {
+  "class": 7,
+  "chapters": [],
+  "pages": 174,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Steps of Home Management and Household Resources",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Buying Household Appliances",
+    "from": 19,
+    "to": 24
+   },
+   {
+    "no": 3,
+    "title": "Principles of Making Home Beautiful and Attractive",
+    "from": 25,
+    "to": 42
+   },
+   {
+    "no": 4,
+    "title": "Child as a Member of Family and Society",
+    "from": 43,
+    "to": 53
+   },
+   {
+    "no": 5,
+    "title": "Role of Play in Child Development",
+    "from": 54,
+    "to": 66
+   },
+   {
+    "no": 6,
+    "title": "Child's Rights According to the Declaration of United Nations (UN)",
+    "from": 67,
+    "to": 75
+   },
+   {
+    "no": 7,
+    "title": "Disabled Children",
+    "from": 76,
+    "to": 87
+   },
+   {
+    "no": 8,
+    "title": "Nutrients of Food, Digestion and Absorption",
+    "from": 88,
+    "to": 104
+   },
+   {
+    "no": 9,
+    "title": "Basic Food Groups",
+    "from": 105,
+    "to": 114
+   },
+   {
+    "no": 10,
+    "title": "Patient's Diet and Plan for the Diet",
+    "from": 115,
+    "to": 125
+   },
+   {
+    "no": 11,
+    "title": "Preservation of Foods",
+    "from": 126,
+    "to": 136
+   },
+   {
+    "no": 12,
+    "title": "Properties of Textile Fibres",
+    "from": 137,
+    "to": 143
+   },
+   {
+    "no": 13,
+    "title": "Cleanliness of Clothes",
+    "from": 144,
+    "to": 156
+   },
+   {
+    "no": 14,
+    "title": "Decorating the Fabric",
+    "from": 157,
+    "to": 166
+   },
+   {
+    "no": 15,
+    "title": "Neatness in Clothing and Personality",
+    "from": 167,
+    "to": 172
    }
   ],
   "tv": 2
