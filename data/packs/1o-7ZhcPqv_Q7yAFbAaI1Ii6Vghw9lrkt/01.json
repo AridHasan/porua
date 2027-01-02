@@ -1,0 +1,1549 @@
+{
+ "book": "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt",
+ "no": 1,
+ "title": "Concepts of Chemistry",
+ "lang": "en",
+ "from": 5,
+ "to": 16,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemini-3.5-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:20:05.889Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why does a sour green mango turn sweet as it ripens on the tree?",
+ "goal": "You can explain chemical changes, describe the scope and importance of chemistry, and plan a scientific experiment safely.",
+ "summary": [
+  {
+   "h": "The table of contents lists twelve chapters in your chemistry book",
+   "t": "Open the front pages of your textbook and look at the list of contents. You will see twelve numbered chapters covering different topics of science. We list them so you know your roadmap for the whole academic year. This helps you plan your study time before the SSC exam.",
+   "ex": "Your physics and biology books have their own tables of contents to guide you through different science branches.",
+   "slip": "Some students think the table of contents is just for decoration. In fact, it is your official study guide.",
+   "key": "Twelve chapters guide your chemistry studies.",
+   "show": {
+    "k": "flow",
+    "title": "Chapters in the textbook",
+    "a": [
+     "Chapters 1 to 3",
+     "Chapters 4 to 6",
+     "Chapters 7 to 9",
+     "Chapters 10 to 12"
+    ],
+    "b": [
+     "Concepts, states, and structure of matter",
+     "Periodic table, bonds, and mole concepts",
+     "Reactions, energy, and acid-base balance",
+     "Minerals, fuels, and daily life chemistry"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter One introduces the basic concepts of chemistry",
+   "t": "Turn to the very first page of the main text and read the chapter heading. It tells you that the coming pages explore the foundational ideas of matter. We study these basics first to build a strong base for all later chapters. This opening section spans pages one to sixteen.",
+   "ex": "You read chapter headings in your Bengali literature book to know what story or poem is coming next.",
+   "slip": "Students often skip page one and start directly with equations. You must read the chapter opening to understand the context.",
+   "key": "Chapter One covers pages one to sixteen.",
+   "p": 5
+  },
+  {
+   "h": "Chemistry is the study of how everything around us is made and changes.",
+   "t": "Look at the food you eat or the metal of your bicycle. Everything is matter, made of tiny particles. Chemistry explores what these particles are and how they join or break apart to create new things. By understanding these changes, we can make medicines, fertilizers, and better materials. It is the science of how the world transforms.",
+   "ex": "When you burn wood for cooking, chemistry explains how the wood turns into ash and smoke.",
+   "slip": "Some think chemistry is only for scientists in labs. Actually, it happens every time you cook or wash clothes.",
+   "key": "Chemistry is the study of matter and its changes.",
+   "show": {
+    "k": "tree",
+    "title": "What Chemistry Studies",
+    "a": [
+     "Composition",
+     "Structure",
+     "Properties",
+     "Changes"
+    ],
+    "b": [
+     "What things are made of",
+     "How particles are arranged",
+     "How substances behave",
+     "How they turn into others"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Laboratory glassware with colored liquids shows chemistry in action",
+   "t": "Imagine walking into a school laboratory and seeing glass flasks filled with bright blue and pink liquids. These visual displays help scientists observe mixing and colour changes clearly. We use transparent glass so everyone can watch reactions happen safely inside. This picture represents practical chemistry in the real world.",
+   "ex": "You might see colorful syrup bottles arranged neatly on a shelf in a pharmacy in Dhaka.",
+   "slip": "Many think chemistry only happens in textbooks. In truth, it is a hands-on laboratory science.",
+   "key": "Glassware holds liquids to show chemistry practically.",
+   "show": {
+    "k": "parts",
+    "title": "A chemistry laboratory setup",
+    "a": [
+     "Glass containers",
+     "Colored liquids",
+     "Lab bench"
+    ],
+    "b": [
+     "Flasks and beakers holding chemicals",
+     "Solutions showing visible changes",
+     "Safe surface for conducting experiments"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Scientists use a step-by-step method to solve mysteries about nature.",
+   "t": "When you see something strange, like a plant growing faster in one spot, you start an investigation. First, you guess why it happens, which is your hypothesis. Then, you plan an experiment to test your guess carefully. You observe the results, record them, and decide if your guess was right. This logical path is how chemistry discovers new truths.",
+   "ex": "If your tea is not sweet enough, you guess it needs more sugar, add one spoon, and taste it to check.",
+   "slip": "Many think science is just guessing. It is actually guessing followed by strict testing.",
+   "key": "Observe, guess, test, and conclude.",
+   "show": {
+    "k": "flow",
+    "title": "The Scientific Method",
+    "a": [
+     "Observation",
+     "Hypothesis",
+     "Experiment",
+     "Conclusion"
+    ],
+    "b": [
+     "Notice a phenomenon",
+     "Make a smart guess",
+     "Test the guess",
+     "Verify the result"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Safety is the most important rule when working in a chemistry laboratory.",
+   "t": "A laboratory is full of chemicals that can burn or release harmful gases. Always wear an apron and safety goggles to protect your skin and eyes. Never taste any chemical or smell it directly by putting your face close. Always wash your hands after finishing your work to stay safe.",
+   "ex": "In your school lab in Dhaka, never touch a beaker with bare hands if you do not know what is inside.",
+   "slip": "Students often think lab chemicals are like kitchen ingredients. They are much more concentrated and dangerous.",
+   "key": "Safety first: protect yourself to learn effectively.",
+   "show": {
+    "k": "parts",
+    "title": "Laboratory Safety Rules",
+    "a": [
+     "Wear goggles",
+     "Use aprons",
+     "No tasting",
+     "Wash hands"
+    ],
+    "b": [
+     "Protect eyes from splashes",
+     "Keep clothes clean",
+     "Avoid poisoning",
+     "Remove chemical traces"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Learning goals outline what you must achieve by the end of the lesson",
+   "t": "Look at the starting list of objectives on page three of your book. It tells you exactly what skills you need to master before taking your exam. We set these goals so you can check your own progress while studying alone. By following them, you learn how to plan investigations and explain natural phenomena.",
+   "ex": "Your math teacher gives you a list of geometry theorems to prove before the test.",
+   "slip": "Some students ignore learning objectives and read aimlessly. You must check each goal as you finish it.",
+   "key": "Learning goals guide your study progress.",
+   "show": {
+    "k": "flow",
+    "title": "Your learning journey",
+    "a": [
+     "Explain concepts",
+     "Conduct experiments",
+     "Take safety measures",
+     "Explain phenomena"
+    ],
+    "b": [
+     "Understand basic rules",
+     "Test hypotheses safely",
+     "Protect yourself in labs",
+     "Connect science to nature"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Science manipulates nature for human betterment, and chemistry is the study of matter and its changes.",
+   "t": "Think about how we build houses and cook food using materials around us. Science is mankind's continuous effort to manipulate nature for a better life. Chemistry is the specific branch of science that deals with the composition, structure, properties, uses, and transformations of elements and compounds.",
+   "ex": "Burning coal in a brick kiln in Bangladesh produces carbon dioxide and heat.",
+   "key": "Chemistry studies matter, its changes, and energy.",
+   "show": {
+    "k": "tree",
+    "title": "Branch of Science",
+    "a": [
+     "Composition",
+     "Structure",
+     "Properties",
+     "Transformations"
+    ],
+    "b": [
+     "Elements",
+     "Molecules",
+     "Reactions",
+     "Energy changes"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Alchemists like Jabir Ibn Hayyan studied matter long ago.",
+   "t": "Look at old stories of people trying to turn base metals into gold. The word chemistry comes from the Arabic word Al-Chimia. The famous alchemist Jabir Ibn Hayyan is considered the father of chemistry, believing matter was made of soil, fire, water, and wind.",
+   "ex": "Ancient metalworkers made bronze by mixing copper and tin around 3500 BC.",
+   "slip": "Some think alchemy was just magic, but it laid the early groundwork for modern lab experiments.",
+   "key": "Jabir Ibn Hayyan is the father of chemistry.",
+   "show": {
+    "k": "flow",
+    "title": "History of Chemistry",
+    "a": [
+     "Al-Chimia",
+     "Jabir Ibn Hayyan",
+     "Antoine Lavoisier"
+    ],
+    "b": [
+     "Arabic origin word",
+     "Father of chemistry",
+     "Father of modern chemistry"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Rusting, medicines, and metal extraction are examples of chemistry",
+   "t": "Look at an old iron gate outside your house turning reddish-brown over time. That is a chemical change where iron reacts with oxygen in the air. Similarly, scientists extract healing plant extracts and pure metals from rocky ores. We call these processes chemical examples because they transform one substance into another.",
+   "ex": "Extracting juice from sugarcane is a physical separation, but cooking it into thick molasses changes its chemical nature.",
+   "slip": "Students often think chemistry only happens in test tubes. In fact, rusting iron at home is pure chemistry.",
+   "key": "Rusting, medicines, and metal extraction show chemistry.",
+   "show": {
+    "k": "tree",
+    "title": "Examples of chemistry in action",
+    "a": [
+     "Iron rusting",
+     "Plant extracts",
+     "Metal extraction"
+    ],
+    "b": [
+     "Gate turning red in rain",
+     "Medicines and perfumes from leaves",
+     "Copper and iron from ores"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Copper was the first metal used by ancient humans",
+   "t": "Long ago, people found shiny reddish lumps of metal in the earth called copper. Because it was easy to shape compared to hard rocks, it became the first metal humans worked with. Later, they discovered gold, silver, tin, and iron as civilization grew. We study this history to see how human technology advanced through materials.",
+   "ex": "Ancient utensils found in archaeological digs in Bangladesh are often made of hammered copper.",
+   "slip": "Many believe iron was the first metal because it is common now. Copper came much earlier because it is softer.",
+   "key": "Copper was the first metal used by humans.",
+   "show": {
+    "k": "flow",
+    "title": "Order of metal discovery",
+    "a": [
+     "First",
+     "Second",
+     "Third",
+     "Fourth",
+     "Fifth"
+    ],
+    "b": [
+     "Copper",
+     "Gold",
+     "Silver",
+     "Tin",
+     "Iron"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Humans learned to make bronze by mixing copper and tin around 3500 BC",
+   "t": "Imagine ancient craftspeople melting soft copper and soft tin together in a hot fire. When the liquid mixture cooled down, it formed a much harder and stronger material called bronze. Around 3500 BC, this discovery helped people make durable tools and weapons. We call this alloy creation an early triumph of practical chemistry.",
+   "ex": "Old statues in museums across South Asia are cast in bronze because it resists rusting.",
+   "slip": "Some think bronze is a pure mined element. It is actually a mixture created by human skill.",
+   "key": "Bronze is made by mixing copper and tin.",
+   "show": {
+    "k": "sum",
+    "title": "Making bronze alloy",
+    "a": [
+     "Copper metal + Tin metal",
+     "High heat melting",
+     "Cooling mixture",
+     "Bronze alloy"
+    ],
+    "b": [
+     "Two soft metals chosen",
+     "Metals liquefy and blend",
+     "Solidification locks structure",
+     "Hard new material is formed"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The term alchemy comes from the Arabic word al-chimia",
+   "t": "Listen to the ancient word al-chimia spoken by early scholars in the Middle East. It gave birth to our modern word chemistry through centuries of scientific translation. These early experimenters tried to turn base metals into gold and find cures for diseases. We remember this heritage because it laid the groundwork for modern science.",
+   "ex": "Many scientific words in mathematics and astronomy also come from Arabic roots.",
+   "slip": "Students sometimes think alchemy was pure magic. It involved real, careful laboratory work with plant and mineral substances.",
+   "key": "Alchemy comes from the Arabic word al-chimia.",
+   "show": {
+    "k": "parts",
+    "title": "Evolution of the word chemistry",
+    "a": [
+     "Arabic origin",
+     "European translation",
+     "Modern term"
+    ],
+    "b": [
+     "Al-Chimia",
+     "Alchemy",
+     "Chemistry"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Ancient alchemists believed matter was composed of four basic components",
+   "t": "Look at the natural world around you: earth, water, air, and fire. Ancient thinkers like Jabir Ibn Hayyan believed every substance on Earth was built from these four roots. Though modern science proved matter is made of atoms, this was humanity's first attempt to classify nature. We study this early model to appreciate how science corrects and improves over time.",
+   "ex": "When dry wood burns in a village stove, people long ago saw it returning to earth, air, and fire.",
+   "slip": "Many think ancient theories were totally useless. They provided the starting steps for modern chemical analysis.",
+   "key": "Matter was thought to consist of soil, water, wind, and fire.",
+   "show": {
+    "k": "tree",
+    "title": "Four ancient components of matter",
+    "a": [
+     "Soil",
+     "Water",
+     "Wind",
+     "Fire"
+    ],
+    "b": [
+     "Solid ground",
+     "Liquid rivers and seas",
+     "Atmospheric air",
+     "Heat and flame"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt/p/1-13-342e0c6c.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 254,
+    "cap": "Antoine Lavoisier, Robert Boyle, Sir Francis Bacon and John Dalton"
+   }
+  },
+  {
+   "h": "Antoine Lavoisier shaped modern chemistry through careful measurement",
+   "t": "Early scientists guessed how substances changed without measuring their mass accurately. Antoine Lavoisier weighed every chemical substance before and after each reaction. He proved that matter does not vanish during a reaction. By using exact balances, he clearly named elements and explained combustion. Because he introduced rigorous measurement into experiments, we call him the father of modern chemistry.",
+   "ex": "Lavoisier sealed mercury in a glass vessel and weighed it to prove air combines with heated metal.",
+   "slip": "Many students think Lavoisier discovered all elements. He actually introduced exact measurement and clarified what elements are.",
+   "key": "Antoine Lavoisier is the father of modern chemistry.",
+   "show": {
+    "k": "time",
+    "title": "Rise of modern chemistry",
+    "a": [
+     "Ancient times",
+     "Jabir Ibn Hayyan",
+     "Antoine Lavoisier"
+    ],
+    "b": [
+     "People mixed metals by guesswork",
+     "Laid early laboratory foundations",
+     "Used exact mass measurements in reactions"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Acids in green mangoes change into sugars during ripening",
+   "t": "Bite into a raw green mango and your mouth puckers from the sharp sour taste. This sourness comes from natural organic acids like succinic acid and maleic acid. As sunlight warms the fruit on the tree, internal chemical reactions begin. These sour acids slowly transform into sweet sugars like glucose and fructose. A ripe mango tastes delicious because chemistry has converted the sour acids into sugars.",
+   "ex": "Taking an antacid with aluminum hydroxide neutralizes excess hydrochloric acid in your stomach after eating.",
+   "slip": "Some think mangoes get sweet by drinking sweet water. In fact, internal acids convert chemically into sugars.",
+   "key": "Ripening turns sour organic acids into sweet glucose and fructose.",
+   "show": {
+    "k": "compare",
+    "title": "Green mango | Ripe mango",
+    "a": [
+     "Taste",
+     "Main chemicals",
+     "Chemical nature"
+    ],
+    "b": [
+     "Sour taste",
+     "Succinic and maleic acid",
+     "Organic acids"
+    ],
+    "c": [
+     "Sweet taste",
+     "Glucose and fructose",
+     "Simple sugars"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Burning hydrocarbons releases heat, light, water vapor, and carbon dioxide",
+   "t": "Strike a match and light a gas stove or a wax candle. Fuels like natural gas, kerosene, and wax are made of hydrocarbons. Hydrocarbons contain only carbon and hydrogen atoms bound tightly together. When heated, these atoms react vigorously with oxygen from the surrounding air. This reaction breaks old bonds, forming carbon dioxide gas and water vapor. The chemical energy released warms your room and glows brightly as fire.",
+   "ex": "Natural gas burning in a stove in Dhaka boils water by releasing combustion heat.",
+   "slip": "Many people think fire destroys matter completely. It only converts hydrocarbons and oxygen into invisible gases.",
+   "key": "Hydrocarbons react with oxygen to produce carbon dioxide, water, and heat.",
+   "show": {
+    "k": "formula",
+    "title": "Combustion of hydrocarbons",
+    "a": [
+     "Hydrocarbon + O2",
+     "CO2 + H2O",
+     "Energy"
+    ],
+    "b": [
+     "Fuel and oxygen react",
+     "New products formed",
+     "Heat and light released"
+    ],
+    "c": [
+     "Reactants",
+     "Gases",
+     "Joules"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Antacids use aluminum and magnesium hydroxide to neutralize stomach acid",
+   "t": "Feel that burning pain in your chest after eating a heavy meal? That is excess hydrochloric acid in your stomach irritating the lining. When you chew an antacid tablet, aluminum hydroxide or magnesium hydroxide reacts with that acid to cancel it out. We call this a neutralization reaction because it brings stomach acid back to a safe, comfortable balance.",
+   "ex": "People in Sylhet take local antacid suspensions after eating spicy biryani.",
+   "slip": "Some think antacids absorb the acid like a sponge. In fact, they destroy it through a chemical neutralization reaction.",
+   "key": "Antacids neutralize excess stomach acid safely.",
+   "show": {
+    "k": "flow",
+    "title": "How an antacid works",
+    "a": [
+     "Acid indigestion",
+     "Swallow antacid",
+     "Chemical reaction",
+     "Relief achieved"
+    ],
+    "b": [
+     "Too much hydrochloric acid in stomach",
+     "Metal hydroxides enter stomach",
+     "Acid and base neutralize each other",
+     "Stomach burning stops"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The scope of chemistry covers gases in air, soil changes, and Earth history",
+   "t": "Take a deep breath of air and feel the soil beneath your feet. Chemistry examines the gases you inhale, the minerals in the ground, and how ancient reactions formed our oceans. We study this wide scope because every physical part of our planet is governed by chemical rules. This makes chemistry the central science of the Earth.",
+   "ex": "Farmers test their paddy field soil in Bangladesh to see which chemical nutrients are missing.",
+   "slip": "Students often think chemistry only happens in glass beakers. The entire Earth is a giant chemical laboratory.",
+   "key": "Chemistry covers air, soil, and Earth's history.",
+   "show": {
+    "k": "tree",
+    "title": "Scope of chemistry on Earth",
+    "a": [
+     "Air",
+     "Soil",
+     "History"
+    ],
+    "b": [
+     "Gaseous elements like oxygen and nitrogen",
+     "Chemical changes in earth and nutrients",
+     "Ancient reactions creating water and atmosphere"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Francis Bacon and John Dalton were among the first to explore chemistry",
+   "t": "Look back at the history of science in Europe. Thinkers like Francis Bacon promoted the experimental method, while John Dalton later proposed the atomic theory. They replaced old guesses with careful measurements and logical proofs. We remember them because their work turned chemistry into a true modern science.",
+   "ex": "Your science teachers use experimental methods in your school lab just like Bacon suggested.",
+   "slip": "Some think one single person invented chemistry. Many scientists over centuries built it together.",
+   "key": "Bacon and Dalton shaped modern chemical exploration.",
+   "show": {
+    "k": "compare",
+    "title": "Francis Bacon | John Dalton",
+    "a": [
+     "Main contribution",
+     "Era"
+    ],
+    "b": [
+     "Championed experimental method",
+     "Seventeenth century"
+    ],
+    "c": [
+     "Proposed atomic theory",
+     "Nineteenth century"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Everyday life is deeply connected to chemistry",
+   "t": "Look at the toothpaste you use in the morning and the fuel running your bus to school. Every object you touch involves chemical substances created or refined by human ingenuity. We cannot spend a single minute of our day without using products made by chemistry. This proves science is part of our daily survival.",
+   "ex": "Cooking rice on a gas stove at home involves burning natural gas to release heat energy.",
+   "slip": "Many think chemistry is just an abstract school subject. In truth, it runs our entire daily routine.",
+   "key": "Everyday life is deeply connected to chemistry.",
+   "p": 10
+  },
+  {
+   "h": "Chemistry is an important branch of science studying matter and substances",
+   "t": "Touch your desk, your pen, or your arm. Every single material object in the universe is called matter. Chemistry is the special branch of science that investigates what matter is made of and how it changes. We study it to understand the rules governing all physical substances around us.",
+   "ex": "When liquid milk turns into solid curd, chemistry explains the change.",
+   "slip": "Some confuse chemistry with physics. Chemistry focuses specifically on matter and its internal changes.",
+   "key": "Chemistry is the science studying matter and substances.",
+   "p": 10
+  },
+  {
+   "h": "Chemistry is present wherever matter exists in air and soil",
+   "t": "Stand outside and look at the sky and the ground. Wherever matter exists, chemical changes are happening continuously in the air and soil. Plants take up nutrients, and gases react with sunlight every second. We study this omnipresence because chemistry never stops working around us.",
+   "ex": "Leaves fall on the damp soil in a village garden and slowly decompose through bacterial chemistry.",
+   "slip": "Students often think chemistry stops when you leave the laboratory. It happens everywhere in nature.",
+   "key": "Chemistry is present wherever matter exists.",
+   "show": {
+    "k": "tree",
+    "title": "Where chemistry is present",
+    "a": [
+     "Air",
+     "Soil",
+     "Continuous changes"
+    ],
+    "b": [
+     "Oxygen and nitrogen reactions",
+     "Mineral nutrients and plant growth",
+     "Constant transformation of substances"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Ancient chemical reactions created Earth's atmosphere and water, making life possible",
+   "t": "Imagine our planet millions of years ago as a harsh, lifeless rock. Over immense spans of time, volcanic gases and chemical reactions produced our breathable atmosphere and vast oceans. Without these chemical gifts, plants, animals, and humans could never have survived. We study this history to appreciate how chemistry built our home.",
+   "ex": "Rainwater falling during a monsoon in Bangladesh refreshes the earth just as early rain filled primordial seas.",
+   "slip": "Some think the Earth was always like this. Its atmosphere and water were forged by millions of years of reactions.",
+   "key": "Ancient reactions created our atmosphere and water.",
+   "show": {
+    "k": "flow",
+    "title": "Creation of a habitable Earth",
+    "a": [
+     "Volcanic outgassing",
+     "Atmosphere formation",
+     "Water condensation",
+     "Life emerges"
+    ],
+    "b": [
+     "Gases released from hot interior",
+     "Oxygen and nitrogen collect",
+     "Vapor cools into oceans",
+     "Plants and animals thrive"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Every living organism operates as an active chemical factory",
+   "t": "Look at a green paddy plant growing under the bright midday sun. Plants take in carbon dioxide from air and water from soil. Using sunlight and green chlorophyll, they build glucose food through photosynthesis. Inside our bodies, swallowed food reacts with oxygen during respiration to release energy. Because thousands of chemical reactions keep cells alive, living bodies are living chemical factories.",
+   "ex": "Paddy crops absorb dissolved nitrogen and phosphorus from moist soil to build plant proteins.",
+   "slip": "Students often think chemical reactions only happen in beakers. Every cell in your body runs on chemistry.",
+   "key": "All living things survive on continuous chemical reactions.",
+   "show": {
+    "k": "tree",
+    "title": "Reactions inside living factories",
+    "a": [
+     "Plants",
+     "Animals",
+     "Bacteria"
+    ],
+    "b": [
+     "Photosynthesis builds glucose",
+     "Digestion breaks food into nutrients",
+     "Fermentation breaks down organic matter"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Humans use many chemical products like dresses, cosmetics, and fuels",
+   "t": "Open your school bag and look at your plastic pen, nylon ribbon, and soap at home. Every one of these items is a synthetic chemical product designed for human convenience. We manufacture them to improve health, hygiene, and transport. This makes chemical industries vital to modern civilization.",
+   "ex": "Farmers in rural Bangladesh use chemical fertilizers to grow more rice on the same land.",
+   "slip": "Many think synthetic products are unnatural and bad. In fact, life-saving medicines are synthetic chemical products.",
+   "key": "Humans rely on chemical products every day.",
+   "show": {
+    "k": "tree",
+    "title": "Common chemical products",
+    "a": [
+     "Clothing and hygiene",
+     "Health and agriculture",
+     "Energy and transport"
+    ],
+    "b": [
+     "Dresses, soap, toothpaste, cosmetics",
+     "Life-saving drugs, fertilizers, insecticides",
+     "Petrol, diesel, toilet cleaners"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Chemistry is a vast field touching every aspect of science and life",
+   "t": "Think about how many different materials exist in the universe. Chemistry connects with medicine, agriculture, engineering, and environmental science. Because there are millions of substances, the field is immensely vast. We explore it step by step to master its endless applications.",
+   "ex": "A textile engineer in Narayanganj uses chemistry to dye cotton fabrics in bright colors.",
+   "slip": "Students sometimes think chemistry is just memorizing a few elements. It is an enormous, expanding science.",
+   "key": "Chemistry is a vast and connected field.",
+   "p": 11
+  },
+  {
+   "h": "Air consists of nitrogen and oxygen, where oxygen produces energy and nitrogen controls intensity",
+   "t": "Take a breath and feel air filling your lungs. Air is mostly a mixture of nitrogen and oxygen gases. When oxygen reaches your cells, it reacts with digested food to release energy, while nitrogen acts as a buffer to slow down the reaction so you do not burn up. We call this balancing act a vital atmospheric design.",
+   "ex": "Pure oxygen burns things instantly, but nitrogen in room air keeps candles burning at a steady, safe flame.",
+   "slip": "Many think we breathe pure oxygen. We actually breathe mostly nitrogen with oxygen doing the chemical work.",
+   "key": "Oxygen produces energy while nitrogen controls intensity.",
+   "show": {
+    "k": "compare",
+    "title": "Oxygen | Nitrogen",
+    "a": [
+     "Main role in breathing",
+     "Proportion in air"
+    ],
+    "b": [
+     "Reacts with food to release energy",
+     "Forms about twenty-one percent"
+    ],
+    "c": [
+     "Controls reaction intensity",
+     "Forms about seventy-eight percent"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Drinking water contains mineral salts, acts as a solvent, and helps remove poisons",
+   "t": "Take a sip of clean drinking water from a glass. It contains dissolved mineral salts like calcium and magnesium that your body needs. Water acts as a universal solvent, dissolving wastes so your sweat and urine can flush poisons out. We drink water daily because life cannot happen without this liquid solvent.",
+   "ex": "Tubewell water in rural Bangladesh tastes slightly mineral-rich because it flows through underground rocks.",
+   "slip": "Some think pure water is just hydrogen and oxygen with nothing else. Drinking water always has healthy dissolved minerals.",
+   "key": "Water dissolves nutrients and flushes out poisons.",
+   "show": {
+    "k": "tree",
+    "title": "Functions of drinking water",
+    "a": [
+     "Minerals",
+     "Solvent",
+     "Cleansing"
+    ],
+    "b": [
+     "Calcium and magnesium salts",
+     "Dissolves body nutrients",
+     "Removes poisons via sweat and urine"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Lack of water causes dehydration, which can lead to death from cholera",
+   "t": "Imagine someone losing too much body fluid during severe watery diarrhea. Without quick rehydration, the body dries out, causing dangerous dehydration that can lead to death in cholera cases. We use oral saline water to replace lost salts and save lives. This shows how essential water balance is to biology.",
+   "ex": "Oral saline packets distributed during floods in Bangladesh save thousands of lives from dehydration.",
+   "slip": "People sometimes think plain water alone cures severe cholera. The body also needs lost salt molecules replaced immediately.",
+   "key": "Dehydration from fluid loss can be fatal.",
+   "show": {
+    "k": "flow",
+    "title": "Danger of dehydration",
+    "a": [
+     "Fluid loss",
+     "Dehydration",
+     "Organ failure",
+     "Fatal risk"
+    ],
+    "b": [
+     "Vomiting or diarrhea from disease",
+     "Body loses vital water and salts",
+     "Blood pressure drops dangerously",
+     "Death can occur without saline"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Fertilizers contain nitrogen and phosphorus which plants collect from soil",
+   "t": "Look at a healthy green paddy field growing tall in the sunlight. Plants need nitrogen and phosphorus to build stems and leaves, which they absorb from fertilizer-enriched soil. We add fertilizers because continuous farming drains these vital elements from the ground. This chemistry helps feed millions of people.",
+   "ex": "Farmers in Rajshahi spread urea fertilizer on their fields to give crops the nitrogen they need.",
+   "slip": "Some think plants grow on water and sunlight alone. They cannot grow without soil nutrients like nitrogen.",
+   "key": "Fertilizers supply nitrogen and phosphorus for plant growth.",
+   "show": {
+    "k": "sum",
+    "title": "Plant nutrition cycle",
+    "a": [
+     "Fertilizer applied",
+     "Soil absorbs nutrients",
+     "Roots collect nitrogen and phosphorus",
+     "Crops grow healthy"
+    ],
+    "b": [
+     "Added to farm fields",
+     "Dissolves in soil moisture",
+     "Taken up by plant roots",
+     "Yields abundant food"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Paper is made from bamboo and bagasse cellulose through chemical reactions",
+   "t": "Touch the smooth page of your notebook. That paper started as rough plant fibers like bamboo or sugarcane bagasse. Chemical processes break down plant cellulose and bleach the pulp white to form flat sheets. We manufacture paper this way to record human knowledge.",
+   "ex": "Paper mills in Kushtia use sugarcane waste from local mills to manufacture paper products.",
+   "slip": "Many think paper is made by just crushing wood. It requires complex chemical treatments to dissolve lignin and free cellulose.",
+   "key": "Paper is made from plant cellulose through chemistry.",
+   "show": {
+    "k": "flow",
+    "title": "Making paper from plants",
+    "a": [
+     "Plant material",
+     "Chemical digestion",
+     "Pulp bleaching",
+     "Paper sheets"
+    ],
+    "b": [
+     "Bamboo or bagasse",
+     "Cellulose separated",
+     "Pulp cleaned and whitened",
+     "Rolled and dried into paper"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Chemistry connects directly with biology, physics, and mathematics",
+   "t": "Chemistry does not exist in isolation from other fields of science. Biology relies on chemistry to explain how enzymes digest food in your stomach. Physics uses chemical reactions in batteries to produce electrical currents for machines. Mathematics provides the exact numbers and formulas to calculate chemical concentrations. Because all sciences share these ideas, chemistry is known as the central science.",
+   "ex": "Calculating the exact kilograms of urea fertilizer needed for a village farm uses mathematics.",
+   "slip": "Some think chemistry is separate from physics and biology. They are deeply linked at the atomic level.",
+   "key": "Chemistry explains life processes, energy transfer, and numerical mixtures.",
+   "show": {
+    "k": "tree",
+    "title": "Connections of chemistry",
+    "a": [
+     "Biology",
+     "Physics",
+     "Mathematics"
+    ],
+    "b": [
+     "Explains digestion and photosynthesis",
+     "Explains batteries and fuel energy",
+     "Calculates amounts and concentrations"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Animals digest carbohydrates and proteins to produce glucose and amino acids",
+   "t": "Eat a piece of rice or fish and watch how your body processes it. Inside your digestive system, complex carbohydrates and proteins are broken down into simple glucose and amino acids. We need these smaller molecules to fuel our muscles and repair tissues. This is a continuous biochemical reaction inside every living creature.",
+   "ex": "A footballer eating a banana gets a quick supply of glucose for instant energy during a match.",
+   "slip": "Some think food gives energy in its original form. Digestion must break it down into simple molecules first.",
+   "key": "Digestion turns food into glucose and amino acids.",
+   "show": {
+    "k": "compare",
+    "title": "Carbohydrates | Proteins",
+    "a": [
+     "Digested product",
+     "Primary function"
+    ],
+    "b": [
+     "Glucose",
+     "Provides cellular energy"
+    ],
+    "c": [
+     "Amino acids",
+     "Builds and repairs body tissue"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Biology studies the chemical processes within living plants and animals",
+   "t": "Look at how a plant breathes or how your heart pumps blood. Biology is the science of life, but at a deeper level, it studies chemical processes inside living cells. We connect biology and chemistry because life itself is driven by chemical reactions. This overlap helps us understand diseases and medicines.",
+   "ex": "Your biology teacher explains how chloroplasts use sunlight to make food through photosynthesis.",
+   "slip": "Many think biology and chemistry have nothing in common. Living bodies are governed entirely by chemical laws.",
+   "key": "Biology studies chemical processes in living things.",
+   "p": 12
+  },
+  {
+   "h": "Physics studies magnets, electricity, and machines",
+   "t": "Switch on a classroom fan or hold a magnet to a piece of iron. Physics investigates forces, electricity, magnets, and mechanical motion. We study physics to understand how energy moves objects around us. It forms another crucial pillar of science alongside chemistry.",
+   "ex": "Electric ceiling fans spinning in your home use physics principles of electromagnets and motors.",
+   "slip": "Students often confuse physics and chemistry. Physics looks at forces and motion, while chemistry looks at substance changes.",
+   "key": "Physics studies magnets, electricity, and machines.",
+   "show": {
+    "k": "tree",
+    "title": "Topics in physics",
+    "a": [
+     "Magnets",
+     "Electricity",
+     "Machines"
+    ],
+    "b": [
+     "Magnetic fields and attraction",
+     "Currents and circuits",
+     "Pulleys, levers, and motion"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Chemistry contributes to the creation of electrical batteries",
+   "t": "Look at the mobile phone or wall clock running on a battery. Inside that small metal casing, specific chemical reactions move electrons through a circuit to generate electricity. We use chemistry to design batteries that store and release electrical power portably. This connects chemistry directly with physics and modern technology.",
+   "ex": "Backup IPS batteries in homes across Dhaka store electrical energy as chemical energy while charging.",
+   "slip": "Some think batteries contain ready-made electricity. They store chemical energy and convert it into electricity.",
+   "key": "Chemistry creates the reactions inside electrical batteries.",
+   "show": {
+    "k": "flow",
+    "title": "How a battery produces power",
+    "a": [
+     "Stored chemicals",
+     "Internal reaction",
+     "Electron flow",
+     "Electrical output"
+    ],
+    "b": [
+     "Active metals and paste inside",
+     "Chemicals react spontaneously",
+     "Electrons travel through wire",
+     "Powers your device"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Energy from burning oil, gas, or coal powers vehicles and generates electricity",
+   "t": "Watch a bus speed down the road or turn on an electric light bulb at night. That energy comes from burning fossil fuels like oil, natural gas, or coal. When these fuels burn, stored chemical energy turns into heat, motion, and electricity. We rely on this energy transformation to power our modern society.",
+   "ex": "Power stations in Ashuganj burn natural gas to generate electricity for millions of homes.",
+   "slip": "Many think energy is created from nothing when we switch on a light. It comes from chemical energy stored in fuels.",
+   "key": "Burning oil, gas, and coal provides power and electricity.",
+   "show": {
+    "k": "sum",
+    "title": "Fossil fuel energy conversion",
+    "a": [
+     "Fossil fuel source",
+     "Combustion reaction",
+     "Energy released",
+     "Practical use"
+    ],
+    "b": [
+     "Coal, oil, or natural gas",
+     "Reaction with oxygen",
+     "Heat and power produced",
+     "Runs vehicles and power plants"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Chemical products provide great benefits but cause harm when overused",
+   "t": "Wash your hands with soap and notice how it cleans away dirt and germs. Chemistry gives us life-saving medicines, clean water, soaps, and crop fertilizers. However, dumping untreated factory chemicals into nearby rivers poisons fish and water supplies. Heavy metals like lead and mercury accumulate in living tissue and cause severe illness. We must therefore use chemicals responsibly to protect our environment from toxic pollution.",
+   "ex": "Untreated tannery waste containing heavy metals damages the Buriganga river near Dhaka.",
+   "slip": "Some think all chemicals are synthetic poisons. Water, air, and healthy food are all chemicals.",
+   "key": "Chemicals save lives, but their waste must be managed responsibly.",
+   "show": {
+    "k": "compare",
+    "title": "Useful chemistry | Harmful pollution",
+    "a": [
+     "Soap and medicine",
+     "Agricultural fertilizers",
+     "Industrial waste"
+    ],
+    "b": [
+     "Kill germs and cure sickness",
+     "Increase crop yields in fields",
+     "Treated properly to be safe"
+    ],
+    "c": [
+     "Overuse produces chemical runoff",
+     "Wash into ponds and kill fish",
+     "Heavy metals poison river water"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Scientific research follows an orderly path to test new ideas",
+   "t": "Imagine you want to find out why a pond water turned green. You cannot just guess the answer without testing your ideas first. Research begins by selecting a specific question and reading previous scientific reports. Next, you design a careful plan, choose equipment, and carry out controlled experiments. By collecting and analyzing test data, you draw clear and reliable scientific conclusions.",
+   "ex": "Researchers in Bangladesh test neem leaf extracts in labs to discover new natural medicines.",
+   "slip": "Students think research is doing random experiments. It requires strict planning and reading previous work first.",
+   "key": "Scientific research moves systematically from question to reading, testing, and conclusion.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of scientific research",
+    "a": [
+     "Topic selection",
+     "Information gathering",
+     "Experiment plan",
+     "Test and data",
+     "Conclusion"
+    ],
+    "b": [
+     "Choose the specific problem",
+     "Read books and papers",
+     "List materials and methods",
+     "Carry out tests and record",
+     "Reach clear resolution"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt/p/1-39-9d827cbd.jpg",
+    "p": 16,
+    "w": 720,
+    "h": 146,
+    "cap": "Fig 1.02: Steps in a research in Chemistry"
+   }
+  },
+  {
+   "h": "Dissolving ammonium chloride in water absorbs heat and cools the liquid",
+   "t": "Touch a beaker containing pure room temperature water at 25 degrees Celsius. Stir in fifteen grams of ammonium chloride powder with a glass rod. The beaker suddenly feels distinctly cold against your fingers. The dissolving salt particles must absorb heat energy directly from the surrounding water. Because heat is absorbed, the temperature drops from 25 down to 15 degrees Celsius. Any chemical process that absorbs heat like this is called endothermic.",
+   "ex": "Instant cold packs used by injured football players use endothermic salt dissolution to chill bruises.",
+   "slip": "Many students believe dissolving solids always warms water. Some solids absorb heat and cool the liquid.",
+   "key": "Endothermic dissolving takes in heat, lowering the temperature of the solution.",
+   "show": {
+    "k": "sum",
+    "title": "Temperature drop in endothermic dissolving",
+    "a": [
+     "Water starting temperature",
+     "Heat absorbed by dissolving salt",
+     "Water final temperature"
+    ],
+    "b": [
+     "Thermometer reads 25 degrees C",
+     "Dissolving absorbs thermal energy",
+     "Thermometer drops to 15 degrees C"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt/p/1-40-7ee1b371.jpg",
+    "p": 15,
+    "w": 720,
+    "h": 456,
+    "cap": "Table 1.03: Dissolving ammonium chloride in water"
+   }
+  },
+  {
+   "h": "Strict laboratory safety measures protect us from dangerous chemicals and glass",
+   "t": "Walk into a chemistry laboratory and look at the bottles on the shelves. Many containers hold concentrated acids, flammable liquids, or poisonous powders. Glass beakers and flasks can also break easily if handled without care. Wearing an apron, safety goggles, and rubber gloves shields your body from spills. Following lab safety rules ensures you learn science without getting injured.",
+   "ex": "Students in school chemistry labs wear protective goggles while heating test tubes over burners.",
+   "slip": "Some think lab coats are just for style. They protect your skin from dangerous chemical burns.",
+   "key": "Wear safety gear and handle chemicals with care to avoid lab injuries.",
+   "show": {
+    "k": "parts",
+    "title": "Essential lab safety gear",
+    "a": [
+     "Safety goggles",
+     "Laboratory apron",
+     "Rubber gloves"
+    ],
+    "b": [
+     "Shields eyes from chemical splashes",
+     "Protects clothes and skin from spills",
+     "Keeps harmful chemicals off bare hands"
+    ]
+   },
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Chemistry",
+   "m": "The branch of science dealing with the composition and properties of matter."
+  },
+  {
+   "w": "Al-Chimia",
+   "m": "The Arabic word from which the term alchemy and chemistry are derived."
+  },
+  {
+   "w": "Hydrocarbon",
+   "m": "A compound containing carbon and hydrogen found in fuels like wax and gas."
+  },
+  {
+   "w": "Research",
+   "m": "The systematic process of gaining knowledge through experimentation."
+  },
+  {
+   "w": "Endothermic",
+   "m": "A process that absorbs heat from its surroundings, lowering temperature."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who is considered the father of chemistry?",
+   "a": "Jabir Ibn Hayyan."
+  },
+  {
+   "q": "Who is known as the father of modern chemistry?",
+   "a": "Antoine Lavoisier."
+  },
+  {
+   "q": "Why is a green mango sour?",
+   "a": "It contains organic acids like succinic and maleic acid."
+  },
+  {
+   "q": "What do hydrocarbons produce when burned with oxygen?",
+   "a": "Carbon dioxide, water vapor, light, and heat."
+  },
+  {
+   "q": "What happens to water temperature when ammonium chloride dissolves in it?",
+   "a": "The temperature decreases because it absorbs heat."
+  },
+  {
+   "q": "What Arabic word is the origin of the term chemistry?",
+   "a": "Al-Chimia."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is a primary focus of chemistry as a science?",
+   "o": [
+    "Predicting the future of the planet",
+    "Studying matter and its transformations",
+    "Only conducting experiments in a lab",
+    "Creating new elements from thin air"
+   ],
+   "a": 1,
+   "why": "Chemistry is defined as the study of matter and its changes. Option 3 is wrong because chemistry happens everywhere, not just in labs.",
+   "p": 6,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "A student notices that a plant grows taller near a window. What is the correct next step in the scientific method?",
+   "o": [
+    "Conclude that sunlight makes plants grow",
+    "Write a report about the plant",
+    "Form a hypothesis about why it grows there",
+    "Move the plant to a dark room immediately"
+   ],
+   "a": 2,
+   "why": "After observation, the next step is to form a hypothesis. Option 1 is wrong because you must test the guess before concluding.",
+   "p": 7,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "Why is it unsafe to smell a chemical directly in the lab?",
+   "o": [
+    "It might be a concentrated and harmful substance",
+    "It will change the chemical composition",
+    "It makes the chemical evaporate too fast",
+    "It is against the school dress code"
+   ],
+   "a": 0,
+   "why": "Lab chemicals are concentrated and can be dangerous to inhale. Option 3 is wrong because evaporation is not the safety concern.",
+   "p": 7,
+   "lv": 2,
+   "s": 5
+  },
+  {
+   "q": "Who is historically recognized as the father of chemistry?",
+   "o": [
+    "Antoine Lavoisier",
+    "Jabir Ibn Hayyan",
+    "A modern scientist",
+    "An ancient metalworker"
+   ],
+   "a": 1,
+   "why": "Jabir Ibn Hayyan is known as the father of chemistry. Lavoisier is the father of modern chemistry.",
+   "p": 8,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What was Antoine Lavoisier's main contribution to chemistry?",
+   "o": [
+    "Discovering all known chemical elements",
+    "Using exact mass measurements in reactions",
+    "Inventing the first chemical laboratory",
+    "Proving that matter can disappear"
+   ],
+   "a": 1,
+   "why": "Lavoisier introduced rigorous measurement to prove matter is conserved. Option 4 is wrong because he proved matter does not vanish.",
+   "p": 9,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Why does a green mango become sweet as it ripens?",
+   "o": [
+    "It absorbs sugar from the tree branches",
+    "Sunlight turns the fruit yellow",
+    "Internal chemical reactions convert acids to sugars",
+    "The fruit loses all its water content"
+   ],
+   "a": 2,
+   "why": "Ripening involves chemical conversion of acids into sugars. Option 1 is a common misconception; the sugar is produced internally.",
+   "p": 9,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "When a candle burns, what happens to the wax?",
+   "o": [
+    "It is destroyed and disappears completely",
+    "It turns into carbon dioxide and water vapor",
+    "It changes into a different solid metal",
+    "It absorbs oxygen to become heavier"
+   ],
+   "a": 1,
+   "why": "Combustion converts hydrocarbons and oxygen into gases like CO2 and water vapor. Option 1 is wrong because matter is conserved.",
+   "p": 11,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "Why are living bodies called 'chemical factories'?",
+   "o": [
+    "They are built inside large factories",
+    "They use chemicals to make plastic",
+    "They perform thousands of chemical reactions",
+    "They only contain artificial chemicals"
+   ],
+   "a": 2,
+   "why": "Living organisms rely on constant chemical reactions like respiration to survive. Option 4 is wrong because they use natural biological chemicals.",
+   "p": 12,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "How does mathematics help in the field of chemistry?",
+   "o": [
+    "By calculating concentrations and amounts",
+    "By naming new chemical elements",
+    "By observing chemical reactions",
+    "By replacing the need for experiments"
+   ],
+   "a": 0,
+   "why": "Math is essential for calculating exact quantities. Option 3 is wrong because math is a tool for analysis, not observation.",
+   "p": 13,
+   "lv": 2,
+   "s": 32
+  },
+  {
+   "q": "What is the primary danger of dumping untreated factory waste into rivers?",
+   "o": [
+    "It makes the water too warm",
+    "It causes heavy metals to poison the ecosystem",
+    "It changes the color of the river",
+    "It creates too much salt in the water"
+   ],
+   "a": 1,
+   "why": "Untreated waste often contains heavy metals that accumulate in living tissue. Option 4 is wrong because heavy metals are the specific toxic threat.",
+   "p": 14,
+   "lv": 2,
+   "s": 38
+  },
+  {
+   "q": "Why must a researcher read previous reports before starting an experiment?",
+   "o": [
+    "To copy the results of others",
+    "To ensure the experiment is systematic and informed",
+    "Because it is a rule in the textbook",
+    "To avoid doing any actual work"
+   ],
+   "a": 1,
+   "why": "Systematic research requires building on existing knowledge. Option 1 is wrong because research aims to discover new truths, not copy.",
+   "p": 15,
+   "lv": 2,
+   "s": 39
+  },
+  {
+   "q": "A beaker cools down when a salt is dissolved in it. What is this process called?",
+   "o": [
+    "Exothermic reaction",
+    "Endothermic process",
+    "Combustion reaction",
+    "Physical evaporation"
+   ],
+   "a": 1,
+   "why": "Endothermic processes absorb heat from the surroundings. Exothermic processes release heat.",
+   "p": 16,
+   "lv": 2,
+   "s": 40
+  },
+  {
+   "q": "What is the main purpose of wearing a lab apron?",
+   "o": [
+    "To look like a professional scientist",
+    "To keep the lab floor clean",
+    "To protect skin and clothes from spills",
+    "To prevent goggles from falling"
+   ],
+   "a": 2,
+   "why": "Aprons provide a barrier against chemical splashes. Option 1 is a common misconception.",
+   "p": 16,
+   "lv": 1,
+   "s": 41
+  },
+  {
+   "q": "If a substance has a mass of 10g before a reaction, what should its mass be after the reaction according to Lavoisier?",
+   "o": [
+    "Exactly 10g",
+    "More than 10g",
+    "Less than 10g",
+    "Zero"
+   ],
+   "a": 0,
+   "why": "Lavoisier proved that matter is conserved during reactions. Option 2 and 3 violate the law of conservation of mass.",
+   "p": 9,
+   "lv": 3,
+   "s": 14
+  },
+  {
+   "q": "Which of these is an example of a chemical change?",
+   "o": [
+    "Cutting a piece of paper",
+    "Burning wood into ash",
+    "Freezing water into ice",
+    "Dissolving sugar in cold water"
+   ],
+   "a": 1,
+   "why": "Burning changes the chemical composition of wood. The others are physical changes where the substance remains the same.",
+   "p": 6,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "What is the correct order of the scientific method steps?",
+   "o": [
+    "Hypothesis, Observation, Experiment, Conclusion",
+    "Observation, Hypothesis, Experiment, Conclusion",
+    "Experiment, Observation, Hypothesis, Conclusion",
+    "Conclusion, Experiment, Hypothesis, Observation"
+   ],
+   "a": 1,
+   "why": "You must observe first, then guess, then test, then conclude.",
+   "p": 7,
+   "lv": 1,
+   "s": 4
+  }
+ ],
+ "fill": [
+  {
+   "t": "Chemistry is the branch of science dealing with the composition and ___ of matter.",
+   "o": [
+    "properties",
+    "magic",
+    "history"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Jabir Ibn Hayyan is considered the ___ of chemistry.",
+   "o": [
+    "father",
+    "inventor",
+    "student"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Antoine Lavoisier is known as the father of ___ chemistry.",
+   "o": [
+    "modern",
+    "ancient",
+    "organic"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "A green mango contains organic acids like succinic acid and ___ acid.",
+   "o": [
+    "maleic",
+    "hydrochloric",
+    "sulfuric"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "Burning kerosene involves hydrocarbons reacting with ___.",
+   "o": [
+    "oxygen",
+    "nitrogen",
+    "hydrogen"
+   ],
+   "a": 0,
+   "s": 16
+  },
+  {
+   "t": "Chemical reactions occur in living bodies, turning them into chemical ___.",
+   "o": [
+    "factories",
+    "engines",
+    "batteries"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "Chemistry is related to biology, physics, and ___.",
+   "o": [
+    "mathematics",
+    "geography",
+    "literature"
+   ],
+   "a": 0,
+   "s": 32
+  },
+  {
+   "t": "Excessive use of chemicals and industrial wastes can ___ the environment.",
+   "o": [
+    "pollute",
+    "beautify",
+    "protect"
+   ],
+   "a": 0,
+   "s": 38
+  },
+  {
+   "t": "Research is the systematic process of gaining knowledge through ___.",
+   "o": [
+    "experimentation",
+    "guessing",
+    "memorizing"
+   ],
+   "a": 0,
+   "s": 39
+  },
+  {
+   "t": "Dissolving ammonium chloride in water is an ___ process that absorbs heat.",
+   "o": [
+    "endothermic",
+    "exothermic",
+    "independent"
+   ],
+   "a": 0,
+   "s": 40
+  },
+  {
+   "t": "Most laboratory apparatus are made of ___.",
+   "o": [
+    "glass",
+    "wood",
+    "paper"
+   ],
+   "a": 0,
+   "s": 41
+  }
+ ],
+ "match": [
+  [
+   "Jabir Ibn Hayyan",
+   "Father of chemistry"
+  ],
+  [
+   "Antoine Lavoisier",
+   "Father of modern chemistry"
+  ],
+  [
+   "Photosynthesis",
+   "Builds glucose in plants"
+  ],
+  [
+   "Endothermic",
+   "Absorbs heat"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Useful Chemistry",
+   "Harmful Pollution"
+  ],
+  "items": [
+   [
+    "Soap",
+    0
+   ],
+   [
+    "Life-saving medicine",
+    0
+   ],
+   [
+    "Crop fertilizer",
+    0
+   ],
+   [
+    "Heavy metals in rivers",
+    1
+   ],
+   [
+    "Untreated factory waste",
+    1
+   ],
+   [
+    "Toxic runoff",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Scientific Research",
+  "items": [
+   "Topic selection",
+   "Information gathering",
+   "Experiment plan",
+   "Test and data",
+   "Conclusion"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim notices that his iron gate turns reddish-brown after the rainy season. He wonders why this happens.",
+   "parts": [
+    {
+     "q": "What is the study of matter and its changes called?",
+     "m": 1,
+     "a": "Chemistry."
+    },
+    {
+     "q": "Explain why Rahim should use the scientific method to solve this mystery.",
+     "m": 2,
+     "a": "The scientific method provides a logical, step-by-step path to test his observations and reach a reliable conclusion rather than just guessing."
+    },
+    {
+     "q": "How could Rahim apply the 'Experiment' step to his iron gate?",
+     "m": 3,
+     "a": "He could take two pieces of iron, expose one to water and air while keeping the other dry and protected, then observe the changes over time to test his hypothesis."
+    },
+    {
+     "q": "Why is it important for chemistry to study such changes?",
+     "m": 4,
+     "a": "Studying changes like rusting helps us understand the properties of materials. This knowledge allows us to develop protective coatings or better materials to prevent damage and improve human life."
+    }
+   ]
+  },
+  {
+   "stem": "A student performs an experiment where they mix two chemicals in a beaker. The beaker becomes very hot to the touch.",
+   "parts": [
+    {
+     "q": "What safety gear should the student have been wearing?",
+     "m": 1,
+     "a": "Safety goggles, an apron, and rubber gloves."
+    },
+    {
+     "q": "Why is it important to wear goggles in this scenario?",
+     "m": 2,
+     "a": "Goggles protect the eyes from potential splashes if the reaction becomes too vigorous or the beaker breaks."
+    },
+    {
+     "q": "Is this reaction endothermic or exothermic? Explain.",
+     "m": 3,
+     "a": "It is exothermic. The beaker feels hot because the reaction is releasing heat energy into the surroundings."
+    },
+    {
+     "q": "If the student wants to record this data scientifically, what should they do?",
+     "m": 4,
+     "a": "They should measure the temperature before and after the reaction using a thermometer, record the exact values, describe the observation, and draw a conclusion based on the temperature change."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does the burning of natural gas in your kitchen stove provide energy for cooking?",
+  "Why do green fruits taste sour while ripe fruits taste sweet in your orchard?"
+ ],
+ "scenes": [
+  {
+   "m": "molecule",
+   "of": "CH4",
+   "at": 16,
+   "say": "Rotate this methane hydrocarbon molecule to observe the carbon atom bonded to four surrounding hydrogen atoms."
+  },
+  {
+   "m": "photosynthesis",
+   "at": 24,
+   "say": "Explore how sunlight and raw ingredients enter the leaf to produce sugar through chemical reactions."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 40,
+   "title": "How do you drop the temperature?",
+   "text": "You are preparing a school science project on cooling reactions. You have beakers of water at 25 degrees Celsius and bottles of solid salts on the table. How do you make the liquid significantly colder without using a refrigerator?",
+   "options": [
+    {
+     "t": "Stir ammonium chloride into the water and measure with a thermometer.",
+     "ok": true,
+     "say": "Correct! Dissolving ammonium chloride is an endothermic process that absorbs heat and drops the temperature to 15 degrees Celsius."
+    },
+    {
+     "t": "Boil the water rapidly over a gas burner.",
+     "ok": false,
+     "say": "Boiling adds heat and makes the water hot, instead of cooling it down."
+    },
+    {
+     "t": "Blow air across the surface of the beaker with a fan.",
+     "ok": false,
+     "say": "A fan may evaporate a little water, but it will not create the dramatic temperature drop of an endothermic reaction."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 41,
+   "title": "tap everything that is essential for laboratory safety",
+   "text": "Identify which practices protect your body while conducting experiments in a school chemistry laboratory.",
+   "options": [
+    {
+     "t": "Wearing protective safety goggles over your eyes",
+     "ok": true,
+     "say": "Goggles protect eyes from splashes of acids and flying glass splinters."
+    },
+    {
+     "t": "Wearing an apron to cover your body",
+     "ok": true,
+     "say": "An apron shields your clothes and skin from accidental chemical spills."
+    },
+    {
+     "t": "Tasting unknown white powders to identify them",
+     "ok": false,
+     "say": "Never taste chemicals in a lab; many are highly toxic or corrosive."
+    },
+    {
+     "t": "Putting on rubber gloves before touching concentrated acids",
+     "ok": true,
+     "say": "Gloves keep corrosive acids from burning your skin."
+    },
+    {
+     "t": "Running between lab benches with open beakers",
+     "ok": false,
+     "say": "Running risks tripping and spilling hazardous chemicals."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.43,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.125,
+   "y": 0.11,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.33,
+   "k": "q",
+   "i": 11
+  }
+ ]
+}

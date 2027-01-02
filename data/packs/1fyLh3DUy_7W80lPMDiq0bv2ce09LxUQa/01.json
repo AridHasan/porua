@@ -1,0 +1,1695 @@
+{
+ "book": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa",
+ "no": 1,
+ "title": "Lessons on Biology and Classification",
+ "lang": "en",
+ "from": 5,
+ "to": 19,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-3.1-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:19:43.475Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If you see a mango tree and a crow, how are they grouped together in science, and why do we need to sort millions of living things?",
+ "goal": "You will be able to define biology, list its main physical and applied branches, explain the purpose of organism classification, and understand the contribution of Carolus Linnaeus.",
+ "summary": [
+  {
+   "h": "The textbook covers many vital systems of life",
+   "t": "Your biology book is a map of how living things function from cells to whole environments. It starts with classification and moves through systems like digestion, transport, and reproduction. Each chapter helps you understand a specific part of how an organism stays alive. Knowing this order helps you see how all life processes are connected.",
+   "ex": "Chapter 6 on Transport explains how blood moves in your body, which relies on the heart and vessels.",
+   "slip": "Some students try to read chapters randomly. It is better to follow the book's order because each chapter builds on the previous one.",
+   "key": "Biology is a connected study of systems from cells to the environment.",
+   "show": {
+    "k": "flow",
+    "title": "Path of your Biology study",
+    "a": [
+     "Foundations",
+     "Internal Systems",
+     "Life Cycle",
+     "Environment"
+    ],
+    "b": [
+     "Classification and Cells",
+     "Digestion and Transport",
+     "Reproduction and Genetics",
+     "Biotechnology and Ecology"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Biology helps us solve the biggest challenges of our time",
+   "t": "Think about how we grow enough rice or treat a new fever. To keep our civilization strong, we must solve problems in food, medicine, and surviving harsh weather. Biology is the study of life that gives us the tools to fix these issues. By understanding how living things work, we can improve our lives every day.",
+   "ex": "Agricultural scientists in Bangladesh use biology to develop salt-tolerant rice varieties for coastal farmers.",
+   "slip": "Some think biology is just memorizing names of plants. It is actually a practical science used to solve real human problems.",
+   "key": "Biology provides the knowledge to feed, heal, and protect our future.",
+   "show": {
+    "k": "tree",
+    "title": "Challenges solved by Biology",
+    "a": [
+     "Food production",
+     "Medical science",
+     "Environmental survival"
+    ],
+    "b": [
+     "Better crops for farmers",
+     "New medicines for diseases",
+     "Adapting to climate change"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-1-df2e899d.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 452,
+    "cap": "Microscopic organisms representing biological diversity"
+   }
+  },
+  {
+   "h": "Biology is the branch of scientific knowledge concerning life and organisms",
+   "t": "When you look at a green paddy field in Bangladesh, you see living plants, insects, and birds interacting. The science that studies all life and the characteristics of organisms is called biology. The word comes from Greek words 'bios' meaning life and 'logos' meaning knowledge. People have practiced it since ancient times in regions like Greece, Egypt, India, and China.",
+   "ex": "Studying how a jute plant grows in the soil of Sonargaon is a part of biology.",
+   "slip": "Some think biology only studies large animals like tigers, but it includes all living beings.",
+   "key": "Biology is the scientific study of life and organisms.",
+   "show": {
+    "k": "flow",
+    "title": "Origin of Biology",
+    "a": [
+     "Bios",
+     "Logos",
+     "Biology"
+    ],
+    "b": [
+     "Means life in Greek",
+     "Means knowledge in Greek",
+     "The science concerning life"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Biology has roots in ancient civilizations",
+   "t": "Think of the old healers in Greece, Egypt, or India who studied plants for medicine. They observed life long before modern labs existed. This early knowledge formed the foundation of what we study today. We call this the historical development of biology.",
+   "ex": "In Bangladesh, ancient Ayurvedic practices used local plants to treat illnesses, showing how biology has been applied for centuries.",
+   "slip": "Some think biology is only a modern subject. It is actually as old as human civilization itself.",
+   "key": "Biology began with ancient humans observing the life around them.",
+   "show": {
+    "k": "tree",
+    "title": "Ancient roots of biology",
+    "a": [
+     "Greece",
+     "Egypt",
+     "Middle East",
+     "India",
+     "China"
+    ],
+    "b": [
+     "Early medicinal plant study",
+     "Preservation of human bodies",
+     "Observation of desert life",
+     "Use of herbal remedies",
+     "Early agricultural practices"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Biology splits into Botany and Zoology",
+   "t": "Look at a mango tree and a goat in your yard. One stays rooted while the other moves to find food. Because their needs and bodies differ, we divide biology into two main branches. Botany focuses on plants, while Zoology focuses on animals.",
+   "ex": "A scientist studying the growth of rice in a field is a botanist, while one studying the migration of birds is a zoologist.",
+   "slip": "People often think biology is just one big topic. It is actually a wide field split by the type of organism.",
+   "key": "Botany studies plants; Zoology studies animals.",
+   "p": 7
+  },
+  {
+   "h": "Biology is divided into Basic Biology and Applied Biology",
+   "t": "To study living things properly, science divides biology into two main divisions. Basic Biology focuses on theoretical concepts and fundamental life processes. Applied Biology deals with the practical uses of biological knowledge for human benefit. Together, they cover every aspect of the living world from cells to medical treatments.",
+   "ex": "Studying plant cells under a microscope is Basic Biology, while growing better rice in a Dhaka farm is Applied Biology.",
+   "slip": "People often think all biology is just about memorizing plant names, ignoring practical applications.",
+   "key": "Biology has two main divisions: Basic and Applied.",
+   "show": {
+    "k": "tree",
+    "title": "Divisions of Biology",
+    "a": [
+     "Basic Biology",
+     "Applied Biology"
+    ],
+    "b": [
+     "Taxonomy and Physiology",
+     "Agriculture and Medicine"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Basic Biology includes branches like morphology, physiology, and cytology",
+   "t": "When you examine the internal organs of a fish from the local market, you are studying morphology. Physiology studies biochemical activities like respiration and photosynthesis inside organs. Cytology is the study of the structure, function, and division of individual cells. These physical branches prioritize theoretical concepts about how organisms work.",
+   "ex": "Observing how onion peel cells divide under a microscope in a school lab is part of cytology.",
+   "slip": "Students sometimes confuse morphology with physiology; morphology is about form, while physiology is about function and biochemical activities.",
+   "key": "Basic branches study theoretical concepts like cell structure, form, and physiological functions.",
+   "show": {
+    "k": "parts",
+    "title": "Branches of Basic Biology",
+    "a": [
+     "Morphology",
+     "Physiology",
+     "Cytology"
+    ],
+    "b": [
+     "Study of form and structure",
+     "Study of biochemical activities",
+     "Study of cell structure and function"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Special branches explain how life works",
+   "t": "To understand life deeply, we look at specific processes. Embryology tracks how a tiny egg becomes a living creature. Genetics explains why you look like your parents by studying inherited genes. Evolution shows how life changes slowly over many, many generations.",
+   "ex": "When a chick hatches from an egg, it is following the path studied in embryology.",
+   "slip": "Some think evolution happens in one lifetime. It actually takes many generations to see these changes.",
+   "key": "Embryology, genetics, and evolution explain development, inheritance, and change.",
+   "show": {
+    "k": "parts",
+    "title": "Core biological studies",
+    "a": [
+     "Embryology",
+     "Genetics",
+     "Evolution"
+    ],
+    "b": [
+     "Development from fertilized egg",
+     "Study of genes and heredity",
+     "Gradual change over generations"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Internal systems and ancient life",
+   "t": "Your body uses hormones to control growth and mood, which is the work of endocrinology. If you find a fossil in the ground, you are looking at the history studied in palaeontology. These branches help us understand how organisms function and where they came from.",
+   "ex": "A doctor checking your thyroid gland is applying endocrinology, while a museum display of a dinosaur bone is palaeontology.",
+   "slip": "People think fossils are just rocks. They are actually the remains or traces of ancient life forms.",
+   "key": "Endocrinology studies hormones; Palaeontology studies ancient life.",
+   "p": 8
+  },
+  {
+   "h": "Applied Biology includes agriculture, medical science, and microbiology",
+   "t": "When farmers cultivate crops or doctors treat diseases in a hospital, they use biological science in daily life. Applied biology covers practical fields like forestry, fisheries ichthyology, and biotechnology. Microbiology studies microscopic organisms like bacteria and viruses. These fields use organisms and their components for human benefit.",
+   "ex": "Vaccine production and fish farming in ponds across rural Bangladesh are examples of applied biology.",
+   "slip": "Some think applied biology has no connection to basic science, but it uses the theories discovered in basic biology.",
+   "key": "Applied biology applies biological knowledge to agriculture, medicine, and industry.",
+   "show": {
+    "k": "parts",
+    "title": "Branches of Applied Biology",
+    "a": [
+     "Agriculture",
+     "Medical Science",
+     "Microbiology"
+    ],
+    "b": [
+     "Science of crop cultivation",
+     "Deals with animal bodies and diseases",
+     "Study of viruses and bacteria"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Applied branches solve real-world problems",
+   "t": "We use biology to manage forests, protect wildlife, and make medicines. Branches like forestry, wildlife science, and pharmacy turn knowledge into tools. They help us conserve nature and improve human health through technology.",
+   "ex": "The Sundarbans management is a form of forestry, while the medicine you take for a fever comes from pharmacy.",
+   "slip": "Some think science is only for labs. Applied biology happens in the forest and the pharmacy too.",
+   "key": "Applied biology uses scientific knowledge to manage nature and health.",
+   "show": {
+    "k": "tree",
+    "title": "Applied biology fields",
+    "a": [
+     "Forestry",
+     "Wildlife Science",
+     "Pharmacy"
+    ],
+    "b": [
+     "Managing forest resources",
+     "Protecting wild animals",
+     "Developing medical technology"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Modern tools for biological data",
+   "t": "Today, we use computers to read DNA and statistics to count populations. Biostatistics helps us organize data about living things. Bioinformatics uses software to analyze complex genetic codes like RNA and proteins to find patterns.",
+   "ex": "Counting the number of fish in a pond is biostatistics, while mapping a virus's genetic code is bioinformatics.",
+   "slip": "Students think biology is only about dissecting. Modern biology is also about math and computer science.",
+   "key": "Biostatistics and bioinformatics use math and computers to understand life.",
+   "p": 10
+  },
+  {
+   "h": "You can find biology in the news around you",
+   "t": "Pick up a daily newspaper and look at the health or science pages. You will see stories about new vaccines, crop diseases, or forest conservation. These stories belong to different branches of biology like medicine or ecology. By cutting these out and sorting them, you learn how biology touches every part of our society.",
+   "ex": "A report on a new mango pest in Rajshahi belongs to applied biology, while a study on how mango trees grow belongs to physical biology.",
+   "slip": "Students often think science only happens in a lab. Real biology is happening in our fields and hospitals every day.",
+   "key": "Biology is a living science found in your daily news.",
+   "p": 11,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-12-61d0194a.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 331,
+    "cap": "Examples of different branches of biology"
+   }
+  },
+  {
+   "h": "Taxonomy is the branch of biology that classifies living organisms",
+   "t": "With millions of different plants and animals on Earth, scientists need a way to organize them without getting confused. Taxonomy emerged as a distinct branch of biology to classify living organisms systematically. The main goal of classification is to know the vast and diverse living world accurately and easily.",
+   "ex": "Grouping all local freshwater fish species into specific scientific families is an act of taxonomy.",
+   "slip": "People think taxonomy is just giving random names, but it is a systematic grouping based on shared traits.",
+   "key": "Taxonomy classifies organisms systematically to make studying them easy and accurate.",
+   "show": {
+    "k": "flow",
+    "title": "Goal of Taxonomy",
+    "a": [
+     "Vast living world",
+     "Systematic taxonomy",
+     "Accurate knowledge"
+    ],
+    "b": [
+     "Too many organisms to study alone",
+     "Grouped by shared characteristics",
+     "Easy identification and conservation"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Carolus Linnaeus established the first complete classification and nomenclature system",
+   "t": "Swedish naturalist Carolus Linnaeus made huge contributions to taxonomy during the eighteenth century. In 1735, he received his medical degree and was appointed Professor of Anatomy. He was the first to establish a complete classification and nomenclature system, dividing the living world into two kingdoms: Plant and Animal.",
+   "ex": "Linnaeus classified familiar garden plants into the Plant kingdom and cows into the Animal kingdom.",
+   "slip": "Some believe modern classification has always existed, but Linnaeus started the formal two-kingdom system.",
+   "key": "Linnaeus established the first complete system and classified life into two kingdoms.",
+   "show": {
+    "k": "time",
+    "title": "Linnaeus's Contribution",
+    "a": [
+     "1707 - 1778",
+     "1735",
+     "Two Kingdoms"
+    ],
+    "b": [
+     "Life span of Carolus Linnaeus",
+     "Received medical degree and appointed professor",
+     "Plant and Animal kingdoms established"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Modern classification uses genetic and cellular data to group life into five kingdoms.",
+   "t": "Linnaeus divided life into only two kingdoms: Plants and Animals. Today, we know this is too simple because it ignores tiny details inside cells. Scientists now look at DNA, RNA, and how organisms get their energy. This deeper look allows us to group all life into five distinct kingdoms. This is much more accurate than just looking at the outside of an organism.",
+   "ex": "Fungi like mushrooms were once called plants, but modern DNA testing shows they are a separate kingdom entirely.",
+   "slip": "Some think classification is fixed forever, but it changes as we discover new information about DNA.",
+   "key": "Modern classification uses DNA and cell data for five kingdoms.",
+   "show": {
+    "k": "compare",
+    "title": "Linnaeus | Modern Science",
+    "a": [
+     "Basis of grouping",
+     "Number of kingdoms",
+     "Focus"
+    ],
+    "b": [
+     "External appearance",
+     "Two",
+     "Basic physical traits"
+    ],
+    "c": [
+     "DNA and cell features",
+     "Five",
+     "Genetic and internal data"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-15-afd44628.jpg",
+    "p": 12,
+    "w": 645,
+    "h": 620,
+    "cap": "Five-kingdom classification diagram"
+   }
+  },
+  {
+   "h": "Classification organizes our knowledge",
+   "t": "Imagine a library with no shelves; you could never find a book. Classification is the library shelf for life. It helps us identify organisms, document them, and keep knowledge organized so we can protect nature effectively.",
+   "ex": "If you see a new plant in your village, classification helps you check if it is safe or useful.",
+   "slip": "Some think classification is just naming things. It is actually about understanding groups and conserving them.",
+   "key": "Classification organizes life to help us identify and protect it.",
+   "show": {
+    "k": "flow",
+    "title": "Why we classify",
+    "a": [
+     "Identify",
+     "Document",
+     "Conserve"
+    ],
+    "b": [
+     "Name the organism",
+     "Write down its traits",
+     "Protect useful species"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Living things are split into two main groups based on their nucleus.",
+   "t": "Look at a tiny drop of pond water under a classroom microscope. Some organisms have no clear center inside their cells, while others do. Those without a structured nucleus belong to Prokaryota, like bacteria. Those with a well-defined nucleus belong to Eukaryota, which includes everything from mushrooms to humans. We divide them this way because the nucleus controls how the cell stores its instructions.",
+   "ex": "Your stomach contains bacteria which are Prokaryota, but your skin is made of Eukaryota cells.",
+   "slip": "People often think all microscopic things are bacteria, but many are complex Eukaryota like Amoeba.",
+   "key": "Prokaryota lack a nucleus; Eukaryota have one.",
+   "show": {
+    "k": "compare",
+    "title": "Prokaryota | Eukaryota",
+    "a": [
+     "Nucleus",
+     "Example",
+     "Cell size"
+    ],
+    "b": [
+     "Absent",
+     "Bacteria",
+     "Smaller"
+    ],
+    "c": [
+     "Present",
+     "Human skin cell",
+     "Larger"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Scientists organized all life into five kingdoms to make study easier.",
+   "t": "Look at the variety of life around you, from tiny germs to tall trees. In 1969, R.H. Whittaker proposed a system to group these into five kingdoms. Later, in 1974, Margulis improved this system. This helps us understand how different living things are related.",
+   "ex": "Think of how you organize your books by subject; scientists do the same for all living things.",
+   "key": "Whittaker and Margulis created the five-kingdom classification.",
+   "show": {
+    "k": "time",
+    "title": "History of Five-Kingdom System",
+    "a": [
+     "1969",
+     "1974"
+    ],
+    "b": [
+     "Whittaker proposed the system",
+     "Margulis introduced modifications"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Monera are simple, single-celled organisms without a defined nucleus.",
+   "t": "Imagine a cell that is very basic, lacking a proper container for its genetic material. Monera organisms are mostly unicellular, sometimes forming chains or colonies. They have chromatin but no nuclear membrane or nucleolus. They lack complex organelles like mitochondria, using only ribosomes to survive.",
+   "ex": "Bacteria found in spoiled milk are common examples of Monera.",
+   "slip": "People often think all cells have a nucleus; Monera cells are the exception.",
+   "key": "Monera lack a nuclear membrane and complex organelles.",
+   "show": {
+    "k": "parts",
+    "title": "Monera Cell Features",
+    "a": [
+     "Chromatin",
+     "Ribosomes",
+     "No nucleus membrane",
+     "No mitochondria"
+    ],
+    "b": [
+     "Genetic material",
+     "Protein makers",
+     "Simple structure",
+     "Simple energy process"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-19-f6256511.jpg",
+    "p": 13,
+    "w": 708,
+    "h": 351,
+    "cap": "Bacteria and Nostoc (blue green algae)"
+   }
+  },
+  {
+   "h": "Monera reproduce by splitting in two.",
+   "t": "Watch a single cell grow and then pinch in the middle until it becomes two. This simple splitting process is called binary fission. Because they are simple, they absorb nutrients directly from their environment, though some can make food using light. Bacteria and blue-green algae are typical members of this group.",
+   "ex": "Blue-green algae often form a green scum on stagnant ponds in Bangladesh.",
+   "key": "Monera use binary fission to reproduce.",
+   "show": {
+    "k": "flow",
+    "title": "Binary Fission in Monera",
+    "a": [
+     "Growth",
+     "DNA replication",
+     "Cell pinching",
+     "Two daughter cells"
+    ],
+    "b": [
+     "Cell gets larger",
+     "Genetic material copies",
+     "Middle wall forms",
+     "Two identical cells"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Protista are complex, single or multi-celled organisms with a true nucleus.",
+   "t": "Unlike Monera, Protista have a well-structured nucleus enclosed by a membrane. They contain all types of cell organelles, making them more advanced. They can be single-celled or live in colonies. They get food by absorbing, ingesting, or using photosynthesis.",
+   "ex": "Amoeba seen under a microscope in a biology lab is a Protista.",
+   "key": "Protista have a true nucleus and all cell organelles.",
+   "p": 13,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-21-d552f69a.jpg",
+    "p": 13,
+    "w": 591,
+    "h": 498,
+    "cap": "Amoeba and Diatom (unicellular algae)"
+   }
+  },
+  {
+   "h": "Protista reproduce without forming embryos.",
+   "t": "Protista reproduce through mitosis for asexual growth or conjugation for sexual exchange. Even when they reproduce sexually, they never develop into an embryo. Examples include Amoeba, Paramecium, and algae like Spirogyra. These organisms show the first steps toward complex life.",
+   "ex": "Spirogyra looks like bright green silky threads in clean ponds.",
+   "key": "Protista reproduce without embryo development.",
+   "show": {
+    "k": "tree",
+    "title": "Examples of Protista",
+    "a": [
+     "Amoeba",
+     "Paramecium",
+     "Diatom",
+     "Spirogyra"
+    ],
+    "b": [
+     "Single cell",
+     "Ciliated cell",
+     "Algae",
+     "Filamentous algae"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "The five kingdoms organize all life based on how they live and eat.",
+   "t": "Look around the yard to see plants making food, fungi growing on old wood, and animals moving about. Scientists group all Eukaryota into four kingdoms along with Monera: Protista, Fungi, Plantae, and Animalia. Protista are simple, Fungi absorb food, Plantae make food using light, and Animalia ingest food. We do this to sort the massive variety of life into manageable groups based on their habits.",
+   "ex": "A yeast cell is a Fungus because it absorbs nutrients from bread dough instead of making food like a plant.",
+   "slip": "Some think all green things are plants, but some green Protista like algae are grouped separately.",
+   "key": "Five kingdoms: Monera, Protista, Fungi, Plantae, Animalia.",
+   "show": {
+    "k": "tree",
+    "title": "The Kingdoms of Life",
+    "a": [
+     "Protista",
+     "Fungi",
+     "Plantae",
+     "Animalia"
+    ],
+    "b": [
+     "Amoeba",
+     "Mushroom",
+     "Mango tree",
+     "Human"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Fungi are saprophytes with cell walls made of chitin.",
+   "t": "Fungi are usually found on land, living on decaying matter or as parasites. Their bodies are made of single cells or thread-like mycelium. They have a well-organized nucleus and a strong cell wall made of chitin. They lack chloroplasts, so they must absorb food from outside.",
+   "ex": "Mushrooms growing on a rotting log are fungi.",
+   "slip": "Some think fungi are plants because they don't move, but they lack chlorophyll.",
+   "key": "Fungi absorb food and have chitin cell walls.",
+   "show": {
+    "k": "parts",
+    "title": "Fungi Characteristics",
+    "a": [
+     "Mycelium",
+     "Chitin wall",
+     "Nucleus",
+     "No chloroplasts"
+    ],
+    "b": [
+     "Thread-like body",
+     "Protective layer",
+     "Control center",
+     "Cannot photosynthesize"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-24-6d42d056.jpg",
+    "p": 14,
+    "w": 720,
+    "h": 484,
+    "cap": "Penicillium and Mushroom"
+   }
+  },
+  {
+   "h": "Fungi reproduce using spores.",
+   "t": "Fungi produce haploid spores that spread to grow into new individuals. They also divide through mitotic cell division to increase their size. Common examples you might know are yeast used in baking and Penicillium used for medicine.",
+   "ex": "Yeast makes bread dough rise by releasing gases.",
+   "key": "Fungi reproduce by releasing haploid spores.",
+   "show": {
+    "k": "flow",
+    "title": "Fungi Reproduction",
+    "a": [
+     "Mature Fungi",
+     "Spore production",
+     "Spore dispersal",
+     "New mycelium"
+    ],
+    "b": [
+     "Adult body",
+     "Haploid spores form",
+     "Wind carries spores",
+     "Growth on substrate"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Plantae are photosynthetic eukaryotes with complex tissues.",
+   "t": "Plants are mostly terrestrial, though some live in water. They are eukaryotes that make their own food using photosynthesis. They have advanced tissue systems and go through a diploid stage while developing embryos. Their sexual reproduction is anisogamous, meaning they use different types of gametes.",
+   "ex": "A mango tree is a typical member of the Plantae kingdom.",
+   "key": "Plantae are photosynthetic and develop embryos.",
+   "show": {
+    "k": "parts",
+    "title": "Plantae Features",
+    "a": [
+     "Photosynthetic",
+     "Advanced tissues",
+     "Embryo development",
+     "Anisogamous"
+    ],
+    "b": [
+     "Makes food",
+     "Complex transport",
+     "Baby plant stage",
+     "Different gametes"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-26-1d6320f6.jpg",
+    "p": 14,
+    "w": 702,
+    "h": 588,
+    "cap": "Jackfruit tree (angiosperm)"
+   }
+  },
+  {
+   "h": "Animalia are multicellular heterotrophs that ingest food.",
+   "t": "Animals are complex eukaryotes that cannot make their own food. They lack cell walls, plastids, and vacuoles, which plants have. They are heterotrophs, meaning they must eat other organisms and digest food inside their bodies. They have advanced tissue systems and complex body forms.",
+   "ex": "A cow eating grass is an animal, while the grass is a plant.",
+   "slip": "Animals are not just mammals; insects and worms are also animals.",
+   "key": "Animalia ingest food and lack cell walls.",
+   "p": 14,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-27-ea638e48.jpg",
+    "p": 14,
+    "w": 693,
+    "h": 504,
+    "cap": "Royal Bengal Tiger"
+   }
+  },
+  {
+   "h": "Taxonomic ranks narrow down life from broad groups to specific species.",
+   "t": "Think of writing a letter to a friend by starting with Country, District, Village, and finally House. Biology uses ranks like this to narrow down organisms step by step. The Kingdom is the largest group, and the Species is the most specific individual type. As you move down the ranks, you find fewer organisms but they share more specific details.",
+   "ex": "A human belongs to the giant Kingdom Animalia all the way down to the exact Species sapiens.",
+   "slip": "Students often think a Kingdom is smaller than a Species; remember Kingdom is the biggest set.",
+   "key": "Kingdom is the largest rank; Species is the smallest.",
+   "show": {
+    "k": "flow",
+    "title": "Taxonomic Ranks",
+    "a": [
+     "Kingdom",
+     "Phylum",
+     "Class",
+     "Order",
+     "Family",
+     "Genus"
+    ],
+    "b": [
+     "Broadest group",
+     "Major division",
+     "Specific group",
+     "Similar families",
+     "Related genera",
+     "Closely related"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Animals reproduce sexually and develop layers.",
+   "t": "Complex animals reproduce sexually by producing haploid gametes in specialized organs. During growth, they develop specific embryonic layers that form their tissues. Almost all animals except for simple protozoa follow this complex development pattern.",
+   "ex": "A chicken egg contains the embryo that develops into a chick.",
+   "key": "Animals develop from embryos with tissue layers.",
+   "show": {
+    "k": "flow",
+    "title": "Animal Development",
+    "a": [
+     "Gametes",
+     "Fertilization",
+     "Embryo",
+     "Layers"
+    ],
+    "b": [
+     "Haploid cells",
+     "Union of gametes",
+     "Early growth",
+     "Tissue formation"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Modern science updates classification systems.",
+   "t": "Classification is not fixed forever. In 2004, Thomas Cavalier-Smith divided Protista into protozoa and chromista. He also renamed the kingdom Monera to the Kingdom of Bacteria. These changes reflect our better understanding of how organisms are related.",
+   "ex": "Just as maps change when we discover new lands, science changes as we learn more.",
+   "key": "Classification systems evolve as science progresses.",
+   "show": {
+    "k": "parts",
+    "title": "2004 Classification Updates",
+    "a": [
+     "Protista split",
+     "Protozoa",
+     "Chromista",
+     "Bacteria"
+    ],
+    "b": [
+     "New groups",
+     "Animal-like",
+     "Plant-like",
+     "Renamed Monera"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Taxonomic ranks organize life into a hierarchy.",
+   "t": "To classify life, we use specific ranks called Taxa. Each rank adds new characteristics to define the group. There are seven main ranks: Kingdom, Phylum, Class, Order, Family, Genus, and Species.",
+   "ex": "Think of your address: Country, Division, District, Upazila, Village, House.",
+   "key": "Kingdom is the broadest, Species is the most specific.",
+   "show": {
+    "k": "tree",
+    "title": "Seven Taxonomic Ranks",
+    "a": [
+     "Kingdom",
+     "Phylum",
+     "Class",
+     "Order",
+     "Family",
+     "Genus"
+    ],
+    "b": [
+     "Broadest",
+     "Group",
+     "Group",
+     "Group",
+     "Group",
+     "Group"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Higher ranks contain more organisms with fewer shared traits.",
+   "t": "As you move up the ranks, you include more organisms, but they share fewer traits. As you move down, you narrow it to specific details, leaving fewer organisms in the group. It is a nested system where each rank is a subset of the one above it.",
+   "ex": "All cats are in the same Family, but only one type of cat is a specific Species.",
+   "key": "Higher rank means more variety, lower rank means more detail.",
+   "p": 15
+  },
+  {
+   "h": "Binomial nomenclature gives every living thing a unique two-part name.",
+   "t": "Imagine having local names for a fish that change in every district causing total confusion. To fix this, scientists use a two-part Latin name for every organism worldwide. The first part is the Genus, and the second is the Species. For example, the potato is Solanum tuberosum, a system created by Carolus Linnaeus.",
+   "ex": "The scientific name for the national fish Ilish in Bangladesh is Tenualosa ilisha.",
+   "slip": "You must write scientific names in italics or underline them separately when handwriting.",
+   "key": "Genus first, species second; Latin names are universal.",
+   "show": {
+    "k": "parts",
+    "title": "Scientific Name Parts",
+    "a": [
+     "Solanum",
+     "tuberosum"
+    ],
+    "b": [
+     "Genus name (capitalized)",
+     "Species name (lowercase)"
+    ]
+   },
+   "p": 17,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-33-b89d2a10.jpg",
+    "p": 17,
+    "w": 505,
+    "h": 620,
+    "cap": "Portrait of Carolus Linnaeus"
+   }
+  },
+  {
+   "h": "Biology has special branches to study specific groups of living things",
+   "t": "Look at the tiny ants crawling on your sugar jar and think how they live in large colonies. Scientists study insects under a specific branch of biology called entomology to understand their habits. Other branches like parasitology or microbiology focus on parasites or tiny germs. We divide biology into these branches so scientists can study every living organism in deep detail.",
+   "ex": "When you catch a butterfly in your garden in Dhaka, you are looking at the subject matter of entomology.",
+   "slip": "Students often think all biology topics are studied together. In truth, biologists use separate branches to focus deeply on specific organisms.",
+   "key": "Entomology is the specific branch of biology that studies insects.",
+   "show": {
+    "k": "compare",
+    "title": "Entomology | Microbiology",
+    "a": [
+     "Main focus",
+     "Subject of study",
+     "Goal"
+    ],
+    "b": [
+     "Insects",
+     "Ants and mosquitoes",
+     "Understand insect life"
+    ],
+    "c": [
+     "Microorganisms",
+     "Bacteria and viruses",
+     "Understand tiny germs"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Scientific classification helps us name and organize all living things",
+   "t": "Imagine walking into a huge library in Dhaka where books are piled in random heaps, making it hard to find anything. Biologists classify organisms to put them into clear subgroups and present biological knowledge in detail. This system also gives every living creature a unique and universal name. Classification brings order to the huge variety of life on Earth.",
+   "ex": "Just like groceries are sorted into rice, lentils, and spices in a kitchen, living organisms are sorted into ordered groups.",
+   "slip": "Some think classification is only for giving names. Actually, it also organizes deep knowledge about subgroups and relationships.",
+   "key": "Classification organizes organisms into subgroups and names them to present biological knowledge clearly.",
+   "show": {
+    "k": "flow",
+    "title": "Purposes of biological classification",
+    "a": [
+     "Observation",
+     "Grouping",
+     "Naming",
+     "Detail"
+    ],
+    "b": [
+     "Study living things",
+     "Know subgroups of organisms",
+     "Give clear names",
+     "Present knowledge in detail"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Exam questions test our ability to identify microscopic organisms from figures",
+   "t": "Open your textbook and look closely at the printed figures of microscopic life forms. One common exam task is to identify whether a picture shows an Amoeba, a Paramecium, or a bacterium. You must observe their specific shapes, outer coverings, and movement structures. Recognizing these visual details helps you answer multiple choice questions correctly in your SSC exam.",
+   "ex": "A question in your exam might display an irregular single-celled organism which is correctly identified as an Amoeba.",
+   "slip": "Students often guess organism names in figures without looking at key features. Always check the shape and structures first.",
+   "key": "Careful observation of figure shapes lets you correctly identify microscopic organisms like Amoeba.",
+   "show": {
+    "k": "tree",
+    "title": "Common microscopic organisms in figures",
+    "a": [
+     "Amoeba",
+     "Paramecium",
+     "Bacteria"
+    ],
+    "b": [
+     "Irregular shape with pseudopodia",
+     "Slipper shape with cilia",
+     "Very small single cells"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa/p/1-36-58a4a701.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 333,
+    "cap": "Microscopic organisms for identification"
+   }
+  }
+ ],
+ "words": [
+  {
+   "w": "Biology",
+   "m": "The science concerning life and organisms."
+  },
+  {
+   "w": "Taxonomy",
+   "m": "The branch of biology dealing with classification principles."
+  },
+  {
+   "w": "Physiology",
+   "m": "Study of biochemical activities of organs."
+  },
+  {
+   "w": "Cytology",
+   "m": "Study of the structure, function, and division of cells."
+  },
+  {
+   "w": "Prokaryota",
+   "m": "Organisms that lack a structured nucleus."
+  },
+  {
+   "w": "Eukaryota",
+   "m": "Organisms with a well-structured nucleus."
+  },
+  {
+   "w": "Taxa",
+   "m": "Codified units or ranks used to classify organisms."
+  },
+  {
+   "w": "Binomial nomenclature",
+   "m": "The system of naming organisms with a two-part Latin name."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do the Greek words 'bios' and 'logos' mean?",
+   "a": "Bios means life and logos means knowledge."
+  },
+  {
+   "q": "What are the two main divisions of biology?",
+   "a": "Basic Biology and Applied Biology."
+  },
+  {
+   "q": "Which branch of biology studies cells?",
+   "a": "Cytology."
+  },
+  {
+   "q": "Who established the first complete classification system?",
+   "a": "Carolus Linnaeus."
+  },
+  {
+   "q": "What data is modern classification based on?",
+   "a": "DNA or RNA types, cell features, and nutrition modes."
+  },
+  {
+   "q": "Which kingdom includes organisms that absorb nutrients and have cell walls made of chitin?",
+   "a": "Kingdom Fungi."
+  },
+  {
+   "q": "What is the largest taxonomic rank?",
+   "a": "Kingdom."
+  },
+  {
+   "q": "What are the two parts of a scientific name?",
+   "a": "Genus and Species."
+  },
+  {
+   "q": "Which scientist laid the foundations for modern naming?",
+   "a": "Carolus Linnaeus."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the Greek word 'bios' mean in biology?",
+   "o": [
+    "Knowledge",
+    "Life",
+    "Plant",
+    "Cell"
+   ],
+   "a": 1,
+   "why": "Bios means life in Greek, while logos means knowledge.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which division of biology prioritizes theoretical concepts?",
+   "o": [
+    "Applied Biology",
+    "Basic Biology",
+    "Agricultural Science",
+    "Medical Science"
+   ],
+   "a": 1,
+   "why": "Basic Biology includes physical branches where theoretical concepts are prioritized.",
+   "p": 9,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Which branch of biology studies biochemical activities like respiration?",
+   "o": [
+    "Morphology",
+    "Physiology",
+    "Cytology",
+    "Histology"
+   ],
+   "a": 1,
+   "why": "Physiology deals with the biochemical activities of different organs such as respiration.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "If a student is studying the microscopic structure of animal tissues, which branch are they in?",
+   "o": [
+    "Ecology",
+    "Histology",
+    "Embryology",
+    "Taxonomy"
+   ],
+   "a": 1,
+   "why": "Histology is the study of the microscopic structure, arrangement, and function of tissues.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which of the following is an applied biology branch?",
+   "o": [
+    "Cytology",
+    "Genetics",
+    "Entomology",
+    "Morphology"
+   ],
+   "a": 2,
+   "why": "Entomology is the study of insect life under applied biology, whereas cytology, genetics, and morphology are basic.",
+   "p": 10,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "What is the main goal of biological classification?",
+   "o": [
+    "To rename every plant",
+    "To know the vast living world accurately and easily",
+    "To eliminate microorganisms",
+    "To increase crop prices"
+   ],
+   "a": 1,
+   "why": "The main goal of classification is to know the vast and diverse living world accurately and classify them easily.",
+   "p": 12,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "Who was Carolus Linnaeus?",
+   "o": [
+    "An ancient Greek philosopher",
+    "A Swedish naturalist who established a classification system",
+    "A modern genetic engineer",
+    "A discoverer of DNA"
+   ],
+   "a": 1,
+   "why": "Carolus Linnaeus was a Swedish naturalist who contributed significantly to taxonomy.",
+   "p": 12,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "How many kingdoms did Linnaeus initially classify the living world into?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "a": 1,
+   "why": "Linnaeus classified the living world into two kingdoms: Plant and Animal.",
+   "p": 12,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "What data is modern classification primarily based on compared to older systems?",
+   "o": [
+    "Color of flowers only",
+    "DNA or RNA types and cell features",
+    "Common names in Bengali",
+    "Height of the organism"
+   ],
+   "a": 1,
+   "why": "Modern classification is based on data like DNA or RNA types, cell features, and nutrition modes.",
+   "p": 12,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "If a researcher wants to study fish cultivation and management, which branch should they consult?",
+   "o": [
+    "Fisheries Ichthyology",
+    "Endocrinology",
+    "Ornithology",
+    "Cytology"
+   ],
+   "a": 0,
+   "why": "Fisheries Ichthyology deals with fish cultivation, management, and conservation.",
+   "p": 10,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "What is the primary difference between cells of Prokaryota and Eukaryota?",
+   "o": [
+    "Prokaryota lack a structured nucleus while Eukaryota possess one",
+    "Prokaryota are larger than Eukaryota cells",
+    "Prokaryota have a well-defined nucleus and Eukaryota do not",
+    "Prokaryota cells are found only in human skin"
+   ],
+   "a": 0,
+   "why": "Prokaryota cells lack a structured nucleus, whereas Eukaryota have a well-defined one. The tempting option claiming Eukaryota do not have a nucleus reverses the correct biological definitions.",
+   "p": 13,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "If you view a drop of pond water and find an organism with no clear center inside its cell, which group does it most likely belong to?",
+   "o": [
+    "Protista",
+    "Prokaryota",
+    "Eukaryota",
+    "Plantae"
+   ],
+   "a": 1,
+   "why": "Organisms with no clear center or structured nucleus belong to Prokaryota. The other tempting option, Protista, consists of Eukaryota which have a structured nucleus.",
+   "p": 13,
+   "lv": 3,
+   "s": 17
+  },
+  {
+   "q": "Which kingdom includes organisms that absorb their food rather than making it or ingesting it?",
+   "o": [
+    "Plantae",
+    "Animalia",
+    "Fungi",
+    "Monera"
+   ],
+   "a": 2,
+   "why": "Fungi absorb food like old wood-rotting mushrooms or yeast on bread. Students often confuse Fungi with Plantae, but plants make food using light.",
+   "p": 14,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "Why do scientists group Eukaryota into multiple kingdoms like Protista, Fungi, Plantae, and Animalia?",
+   "o": [
+    "To sort the massive variety of life into manageable groups based on their habits",
+    "To ensure all organisms share the exact same cell structure",
+    "To prove that all microscopic things are bacteria",
+    "To reduce the number of species to just four"
+   ],
+   "a": 0,
+   "why": "The five kingdoms organize all life based on how they live and eat to manage the massive variety of life. The tempting option about proving all microscopic things are bacteria is factually wrong.",
+   "p": 14,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "Which taxonomic rank represents the most specific individual type in biological classification?",
+   "o": [
+    "Kingdom",
+    "Family",
+    "Genus",
+    "Species"
+   ],
+   "a": 3,
+   "why": "Species is the most specific individual type, whereas Kingdom is the largest group. Students often mistakenly think Kingdom is smaller than Species.",
+   "p": 15,
+   "lv": 1,
+   "s": 28
+  },
+  {
+   "q": "As you move down the taxonomic ranks from Kingdom to Species, what happens to the organisms?",
+   "o": [
+    "You find more total organisms",
+    "You find fewer organisms but they share more specific details",
+    "The groups become broader and less specific",
+    "The organisms share fewer specific details"
+   ],
+   "a": 1,
+   "why": "Moving down the ranks narrows down organisms, leaving fewer of them but with more shared specific details. The tempting option stating groups become broader reverses the rank order.",
+   "p": 15,
+   "lv": 2,
+   "s": 28
+  },
+  {
+   "q": "In the binomial nomenclature name Solanum tuberosum, what does tuberosum represent?",
+   "o": [
+    "The general family name",
+    "The universal kingdom",
+    "The species name written in lowercase",
+    "The capitalized genus name"
+   ],
+   "a": 2,
+   "why": "Tuberosum is the second part, which is the species name and written in lowercase. Solanum is the first part, representing the capitalized genus name.",
+   "p": 17,
+   "lv": 1,
+   "s": 33
+  },
+  {
+   "q": "What is the correct handwritten format for the scientific name of the national fish Ilish?",
+   "o": [
+    "Tenualosa ilisha written with no special formatting",
+    "Tenualosa ilisha written in all capital letters",
+    "Tenualosa ilisha underlined separately",
+    "Ilish tenualosa with lowercase genus"
+   ],
+   "a": 2,
+   "why": "When handwriting scientific names, you must underline them separately. The tempting option with no formatting is incorrect because scientific names require italics or separate underlining.",
+   "p": 17,
+   "lv": 3,
+   "s": 33
+  },
+  {
+   "q": "A researcher is studying ants crawling on a sugar jar to understand their colony habits. Which specific branch of biology are they working in?",
+   "o": [
+    "Microbiology",
+    "Parasitology",
+    "Entomology",
+    "Botany"
+   ],
+   "a": 2,
+   "why": "Entomology is the specific branch of biology that studies insects like ants and mosquitoes. The tempting option microbiology focuses on tiny germs like bacteria and viruses.",
+   "p": 19,
+   "lv": 3,
+   "s": 34
+  },
+  {
+   "q": "Why does biology divide itself into special branches like entomology and parasitology?",
+   "o": [
+    "So scientists can study every living organism in deep detail",
+    "To make sure all biology topics are studied together at once",
+    "To eliminate the need for classification systems",
+    "To replace the five kingdoms of life"
+   ],
+   "a": 0,
+   "why": "Branches allow scientists to focus deeply on specific groups of living things. Students often mistakenly think all topics are studied together in a single branch.",
+   "p": 19,
+   "lv": 2,
+   "s": 34
+  },
+  {
+   "q": "What is a major purpose of biological classification besides giving clear names?",
+   "o": [
+    "To mix up all books in a library",
+    "To organize organisms into subgroups and present biological knowledge in detail",
+    "To ensure all plants and animals belong to the same species",
+    "To remove the need for binomial nomenclature"
+   ],
+   "a": 1,
+   "why": "Classification organizes organisms into clear subgroups to present deep biological knowledge. Some wrongly think classification is only for giving names.",
+   "p": 19,
+   "lv": 2,
+   "s": 35
+  },
+  {
+   "q": "You see a printed figure of a microscopic, single-celled organism with an irregular shape and pseudopodia. What is it?",
+   "o": [
+    "Bacteria",
+    "Paramecium",
+    "Amoeba",
+    "Mushroom"
+   ],
+   "a": 2,
+   "why": "An irregular shape with pseudopodia identifies an Amoeba, whereas Paramecium has a slipper shape with cilia. Students often guess randomly without checking visual features.",
+   "p": 19,
+   "lv": 3,
+   "s": 36
+  }
+ ],
+ "fill": [
+  {
+   "t": "Biology is the branch of scientific knowledge concerning life and ___.",
+   "o": [
+    "organisms",
+    "rocks",
+    "stars"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Basic Biology includes specialized branches like taxonomy and ___.",
+   "o": [
+    "physiology",
+    "agriculture",
+    "forestry"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Applied biology includes subjects like agriculture and medical ___.",
+   "o": [
+    "science",
+    "taxonomy",
+    "cytology"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "Taxonomy emerged as a distinct branch to ___ living organisms systematically.",
+   "o": [
+    "classify",
+    "destroy",
+    "heat"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Carolus Linnaeus classified the living world into two kingdoms: Plant and ___.",
+   "o": [
+    "Animal",
+    "Mineral",
+    "Bacterial"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "Organisms without a structured nucleus are called ___.",
+   "o": [
+    "Prokaryota",
+    "Eukaryota",
+    "Protista"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "The kingdom that includes organisms that ingest food is ___.",
+   "o": [
+    "Animalia",
+    "Plantae",
+    "Fungi"
+   ],
+   "a": 0,
+   "s": 23
+  },
+  {
+   "t": "The smallest rank of classification is the ___.",
+   "o": [
+    "Species",
+    "Genus",
+    "Kingdom"
+   ],
+   "a": 0,
+   "s": 28
+  },
+  {
+   "t": "In scientific names, the first part is the ___.",
+   "o": [
+    "Genus",
+    "Species",
+    "Family"
+   ],
+   "a": 0,
+   "s": 33
+  }
+ ],
+ "match": [
+  [
+   "Bios",
+   "Life"
+  ],
+  [
+   "Logos",
+   "Knowledge"
+  ],
+  [
+   "Cytology",
+   "Study of cells"
+  ],
+  [
+   "Physiology",
+   "Study of organ functions"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Basic Biology",
+   "Applied Biology"
+  ],
+  "items": [
+   [
+    "Taxonomy",
+    0
+   ],
+   [
+    "Morphology",
+    0
+   ],
+   [
+    "Cytology",
+    0
+   ],
+   [
+    "Agriculture",
+    1
+   ],
+   [
+    "Medical Science",
+    1
+   ],
+   [
+    "Microbiology",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in the History of Biological Classification",
+  "items": [
+   "Ancient study of biology in Greece, Egypt, and India",
+   "Linnaeus establishes two-kingdom classification in 1735",
+   "Mid-twentieth century use of two kingdoms",
+   "Modern five-kingdom classification based on DNA and cell features"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rafi visits a botanical garden in Dhaka and notices different scientists studying plant cell division, classifying new flower species, and improving rice crop yields.",
+   "parts": [
+    {
+     "q": "What is biology?",
+     "m": 1,
+     "a": "Biology is the branch of scientific knowledge concerning life and the characteristics of organisms."
+    },
+    {
+     "q": "Name the two main divisions of biology observed in Rafi's visit.",
+     "m": 2,
+     "a": "Basic Biology and Applied Biology."
+    },
+    {
+     "q": "Distinguish between cytology and agriculture based on their divisions.",
+     "m": 3,
+     "a": "Cytology is a branch of Basic Biology studying cell structure and division theoretically, while agriculture is a branch of Applied Biology focusing on practical crop cultivation."
+    },
+    {
+     "q": "Explain why classification is necessary for studying the vast living world as seen in the botanical garden.",
+     "m": 4,
+     "a": "Classification helps us know the vast and diverse living world accurately, classify organisms quickly and easily, maintain systematic documentation, and conserve useful species."
+    }
+   ]
+  },
+  {
+   "stem": "A science teacher explains how Carolus Linnaeus laid the foundation of taxonomy before modern genetic tools were invented.",
+   "parts": [
+    {
+     "q": "Who was Carolus Linnaeus?",
+     "m": 1,
+     "a": "Carolus Linnaeus was a Swedish naturalist who contributed significantly to taxonomy."
+    },
+    {
+     "q": "When did Linnaeus receive his medical degree and professorship?",
+     "m": 2,
+     "a": "In 1735."
+    },
+    {
+     "q": "Describe the initial classification system established by Linnaeus.",
+     "m": 3,
+     "a": "He was the first to establish a complete classification system, dividing the living world into two kingdoms: Plant and Animal."
+    },
+    {
+     "q": "Explain how modern classification differs from the system established by Linnaeus.",
+     "m": 4,
+     "a": "Linnaeus classified organisms into two kingdoms based on external sample characteristics. Modern classification uses advanced data like DNA or RNA types, cell features, and nutrition modes, resulting in a five-kingdom classification."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim observes a tiny drop of pond water under his school microscope in Dhaka. He notices some tiny single-celled organisms lack a clear center inside their cells, while others have a well-defined nucleus. Later, he finds a green organism on old wood in his yard and wants to classify it correctly.",
+   "parts": [
+    {
+     "q": "What group do organisms without a structured nucleus belong to?",
+     "m": 1,
+     "a": "Prokaryota"
+    },
+    {
+     "q": "Why do scientists divide living things into Prokaryota and Eukaryota based on the nucleus?",
+     "m": 2,
+     "a": "Scientists divide them this way because the nucleus controls how the cell stores its instructions."
+    },
+    {
+     "q": "Differentiate between the cellular features of Prokaryota and Eukaryota.",
+     "m": 3,
+     "a": "Prokaryota have a smaller cell size and their nucleus is absent with bacteria as an example. Eukaryota have a larger cell size, a present structured nucleus, and include examples like human skin cells."
+    },
+    {
+     "q": "Explain how biological classification and the five kingdoms help Rahim sort the organisms he finds in pond water and his yard.",
+     "m": 4,
+     "a": "Biological classification brings order to the huge variety of life by sorting organisms into clear subgroups and presenting knowledge in detail. Rahim can use the five kingdoms, where organisms are grouped based on how they live and eat: Monera for simple prokaryotes, Protista and Fungi for absorbers like yeast or wood growth, Plantae for food makers, and Animalia for ingesters."
+    }
+   ]
+  },
+  {
+   "stem": "Sadia collects a butterfly in her garden in Dhaka and also reads about the scientific name of the national fish Ilish, which is Tenualosa ilisha. She wonders how scientists name and study these diverse living creatures systematically.",
+   "parts": [
+    {
+     "q": "What is the genus part of the scientific name Tenualosa ilisha?",
+     "m": 1,
+     "a": "Tenualosa"
+    },
+    {
+     "q": "What is the rule for writing the second part of a scientific name?",
+     "m": 2,
+     "a": "The second part is the species name and it must be written in lowercase."
+    },
+    {
+     "q": "Explain the two-part naming system introduced by Carolus Linnaeus.",
+     "m": 3,
+     "a": "Binomial nomenclature gives every living thing a unique two-part Latin name worldwide to prevent confusion caused by local names. The first part is the capitalized genus name and the second part is the lowercase species name."
+    },
+    {
+     "q": "Describe how specialized branches of biology like entomology help scientists study insects such as Sadia's butterfly in deep detail.",
+     "m": 4,
+     "a": "Biology has special branches to study specific groups of living things so scientists can study every organism in deep detail. For insects like ants or butterflies, entomology focuses on their habits, colony life, and life cycles. This branch-based study, combined with biological classification, organizes deep knowledge about subgroups and relationships."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does studying agriculture in Bangladesh relate to applied biology?",
+  "Why is it easier to study local birds and trees when they are grouped into scientific families?",
+  "Look around your house. Can you find an example of an organism from the kingdom Plantae and one from Animalia?",
+  "Why do you think scientists use Latin for scientific names instead of local languages like Bengali or English?"
+ ],
+ "scenes": [
+  {
+   "m": "plantcell",
+   "at": 6,
+   "say": "Observe the internal structures that cytology studies."
+  },
+  {
+   "m": "dna",
+   "at": 15,
+   "say": "Look at the double helix structure that modern scientists use to classify life."
+  },
+  {
+   "m": "bacteria",
+   "at": 17,
+   "say": "Look at the simple cell structure of the bacterium with no distinct nucleus."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 2,
+   "title": "What is biology?",
+   "text": "You see a bird eating a worm in your garden. What are you observing?",
+   "options": [
+    {
+     "t": "Just a bird eating.",
+     "ok": false,
+     "say": "That is only part of it; biology looks at the whole interaction."
+    },
+    {
+     "t": "A biological interaction between organisms.",
+     "ok": true,
+     "say": "Correct! You are observing the science of life in action."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 9,
+   "title": "Tap everything that is an Applied Biology field",
+   "text": "Which of these fields use biological knowledge for practical human benefit?",
+   "options": [
+    {
+     "t": "Agriculture",
+     "ok": true,
+     "say": "Yes, it helps us grow food."
+    },
+    {
+     "t": "Morphology",
+     "ok": false,
+     "say": "No, that is a basic branch focusing on structure."
+    },
+    {
+     "t": "Medical Science",
+     "ok": true,
+     "say": "Yes, it treats diseases."
+    },
+    {
+     "t": "Cytology",
+     "ok": false,
+     "say": "No, that is a basic branch studying cells."
+    },
+    {
+     "t": "Biotechnology",
+     "ok": true,
+     "say": "Yes, it uses organisms for industry."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 33,
+   "title": "What do you do?",
+   "text": "You find a plant in the Sundarbans that no one in your village has a common name for, and you want to record it correctly.",
+   "options": [
+    {
+     "t": "Give it a random English nickname based on color.",
+     "ok": false,
+     "say": "People in other countries will not know what plant you mean."
+    },
+    {
+     "t": "Assign a two-part Latin genus and species name following rules.",
+     "ok": true,
+     "say": "Correct! Scientists worldwide will instantly recognize your classification."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 28,
+   "title": "tap everything that is a taxonomic rank",
+   "text": "Select the terms used in biological classification ranks.",
+   "options": [
+    {
+     "t": "Kingdom",
+     "ok": true,
+     "say": "Kingdom is the highest rank in classification."
+    },
+    {
+     "t": "Nucleus",
+     "ok": false,
+     "say": "Nucleus is a cell part, not a taxonomic rank."
+    },
+    {
+     "t": "Phylum",
+     "ok": true,
+     "say": "Phylum is a major rank below kingdom."
+    },
+    {
+     "t": "Species",
+     "ok": true,
+     "say": "Species is the smallest and most specific rank."
+    },
+    {
+     "t": "Cytoplasm",
+     "ok": false,
+     "say": "Cytoplasm is inside a cell."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.148,
+   "y": 0.106,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 12,
+   "x": 0.7,
+   "y": 0.765,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.715,
+   "y": 0.365,
+   "k": "3d",
+   "i": 2
+  },
+  {
+   "p": 13,
+   "x": 0.248,
+   "y": 0.8,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 14,
+   "x": 0.715,
+   "y": 0.325,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 14,
+   "x": 0.732,
+   "y": 0.593,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 15,
+   "x": 0.47,
+   "y": 0.74,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 17,
+   "x": 0.73,
+   "y": 0.5,
+   "k": "q",
+   "i": 16
+  },
+  {
+   "p": 19,
+   "x": 0.36,
+   "y": 0.64,
+   "k": "q",
+   "i": 18
+  },
+  {
+   "p": 19,
+   "x": 0.66,
+   "y": 0.63,
+   "k": "q",
+   "i": 19
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "The textbook covers many vital systems of life",
+   "pages": [
+    5,
+    12
+   ]
+  },
+  {
+   "at": 17,
+   "h": "Living things are split into two main groups based on their nucleus.",
+   "pages": [
+    13,
+    19
+   ]
+  }
+ ]
+}

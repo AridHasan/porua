@@ -1,0 +1,3237 @@
+{
+ "book": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy",
+ "no": 1,
+ "title": "Set and Function",
+ "lang": "en",
+ "from": 6,
+ "to": 45,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:20:28.005Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If 35 students speak English and 25 speak both English and Bangla out of 50 people, how many speak only Bangla?",
+ "goal": "You can perform set operations, prove set laws, calculate element counts using formulas, and solve real-life word problems.",
+ "summary": [
+  {
+   "h": "A set is a well-defined collection of objects called elements.",
+   "t": "Look around your room at your books or pens grouped together. In mathematics, when we have a clear collection of distinct objects, we call it a set. Each object inside is an element of that set. We write x in A as x in A, and if it is not inside, x not in A.",
+   "ex": "The set of all red rickshaws parked outside your lane in Dhaka.",
+   "slip": "Thinking any random collection is a set. A set must be strictly well-defined without ambiguity.",
+   "key": "A set is a well-defined collection of elements.",
+   "show": {
+    "k": "parts",
+    "title": "Set Elements",
+    "a": [
+     "S",
+     "{1, 4, 9}",
+     "x",
+     "in A"
+    ],
+    "b": [
+     "The set name",
+     "Square numbers",
+     "An element",
+     "Belongs to set"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Equivalent sets have the same number of elements",
+   "t": "Imagine two baskets, one with 5 mangoes and one with 5 apples. Even if the fruits are different, the count is the same. Two sets are equivalent if they contain the same number of elements. We write this as A ~ B to show they match in size.",
+   "ex": "If your class has 40 students and another class has 40 students, the sets of students are equivalent.",
+   "slip": "Do not confuse equivalent sets with equal sets; equal sets must have the exact same elements.",
+   "key": "Equivalent sets have an equal count of elements.",
+   "p": 6
+  },
+  {
+   "h": "Infinite sets never end",
+   "t": "Think of the counting numbers 1, 2, 3, and so on forever. An infinite set is a collection that has no last element. You can never finish listing all its members. We often use three dots to show the pattern continues without end.",
+   "ex": "The set of all stars in the sky is considered an infinite set in mathematics.",
+   "slip": "Students think infinite sets must be huge; actually, even the set of all fractions between 0 and 1 is infinite.",
+   "key": "Infinite sets have no final element.",
+   "show": {
+    "k": "parts",
+    "title": "An Infinite Set",
+    "a": [
+     "N = {1, 2, 3, ...}",
+     "1, 2, 3",
+     "..."
+    ],
+    "b": [
+     "The set of natural numbers",
+     "The starting elements",
+     "Indicates it goes on forever"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Functions connect inputs to outputs",
+   "t": "A function is a special rule where each input has exactly one output. Think of a vending machine: you press one button and get one specific snack. If you press a button and get two different snacks, it is not a function.",
+   "ex": "If x is the number of pens and y is the cost, this is a function because each quantity has one price.",
+   "slip": "A function can have the same output for different inputs, but never different outputs for the same input.",
+   "key": "One input, exactly one output.",
+   "show": {
+    "k": "flow",
+    "title": "Function Logic",
+    "a": [
+     "Input (x)",
+     "Rule (f)",
+     "Output (y)"
+    ],
+    "b": [
+     "The starting number",
+     "The calculation performed",
+     "The resulting value"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Representing sets with rules and lists",
+   "t": "Think of a collection of square numbers like 1, 4, 9, and 16. We can list them one by one, which we call the Tabular Method. Alternatively, we describe the shared rule for these numbers, calling it the Set Builder Method. Both methods identify the exact same collection of objects.",
+   "ex": "List the set of even numbers less than 10 as {2, 4, 6, 8} and describe it as {x: x is an even positive integer < 10}.",
+   "slip": "Students often forget to include the colon or the rule description in Set Builder notation.",
+   "key": "Tabular lists members; Set Builder defines the rule.",
+   "p": 6
+  },
+  {
+   "h": "Visualizing relations and functions with graphs",
+   "t": "We can represent sets of pairs as points on a grid. By plotting these pairs, we see patterns that reveal if a relation is a function. A function must have only one output for every input, which we can verify visually on a graph. This connects algebra to geometry.",
+   "ex": "Plot the function y = x where x is {1, 2, 3} to see the points (1, 1), (2, 2), and (3, 3) forming a line.",
+   "slip": "Confusing a general relation with a function; remember a function cannot have two y-values for one x.",
+   "key": "Graphing shows the behavior of functions clearly.",
+   "show": {
+    "k": "flow",
+    "title": "From pairs to graphs",
+    "a": [
+     "Define pairs",
+     "Plot points",
+     "Check vertical line",
+     "Confirm function"
+    ],
+    "b": [
+     "Create (x, y) coordinates",
+     "Mark on Cartesian plane",
+     "Does one x have two y?",
+     "Yes if line hits once"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Sets can be written by listing elements or stating their rule.",
+   "t": "Write every member separated by commas inside curly brackets. This clear list is called the Tabular Method. Sometimes a set has too many members to write down. Then we state a common property that every member satisfies. We call this descriptive form the Set Builder Method.",
+   "ex": "A student in Chittagong writes prime numbers under 10 as {2, 3, 5, 7} or {x: x is a prime number and x < 10}.",
+   "slip": "Students often write {x: x = prime numbers} instead of {x: x is a prime number}. The condition describes each individual element x.",
+   "key": "Tabular lists every element; set-builder states the defining rule.",
+   "show": {
+    "k": "compare",
+    "title": "Tabular Method | Set Builder Method",
+    "a": [
+     "Form",
+     "Listing",
+     "Example"
+    ],
+    "b": [
+     "Lists every member",
+     "{2, 3, 5, 7}",
+     "Direct elements"
+    ],
+    "c": [
+     "States the rule",
+     "{x : x is prime, x < 10}",
+     "Descriptive rule"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The universal set contains all elements under discussion.",
+   "t": "Imagine a big box holding every number or object we are talking about in a problem. That large enclosing set is called the universal set, denoted by U. All smaller sets we look at are drawn from inside this big box.",
+   "ex": "In a school in Sylhet, U is the set of all enrolled students, and A is the set of grade 10 students.",
+   "key": "U is the universal set holding everything under discussion.",
+   "p": 7
+  },
+  {
+   "h": "Special letters name standard infinite number collections.",
+   "t": "Start counting items on your desk: one, two, three. These counting numbers form the natural numbers, written as N. Include zero and negative whole numbers to get integers, named Z. Fractions formed by one integer over a positive integer give rationals, Q. All points along the entire unbroken number line form real numbers, R.",
+   "ex": "The winter night temperature in Panchagarh of -3 degrees belongs to Z, Q, and R, but not N.",
+   "slip": "Many students think zero is a natural number. In the Bangladesh SSC syllabus, N starts strictly at 1.",
+   "key": "N is inside Z, Z is inside Q, and Q is inside R.",
+   "show": {
+    "k": "tree",
+    "title": "Standard Number Sets",
+    "a": [
+     "Natural N",
+     "Integers Z",
+     "Rationals Q",
+     "Real numbers R"
+    ],
+    "b": [
+     "1, 2, 3, ...",
+     "..., -2, -1, 0, 1, 2, ...",
+     "p/q where q is positive",
+     "All line values"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A is a subset of B if every element of A is in B.",
+   "t": "Take a handful of marbles from your school bag and place them on the desk. If every marble you picked came from your bag, your hand's collection is a subset of the bag. We write this as A subset B.",
+   "ex": "The set of all mangoes in Rajshahi is a subset of all fruit in Rajshahi.",
+   "key": "A subset has all its elements inside the larger set.",
+   "p": 7
+  },
+  {
+   "h": "Checking if one set is inside another",
+   "t": "Imagine a basket of fruits A and a larger market stall B. If every fruit in A is also in B, we say A is a subset of B. If even one item in A is not in B, A is not a subset of B, written as A ⊈ B. This helps us categorize groups based on their contents.",
+   "ex": "If A = {positive integers} and X = {all integers}, then A is a subset of X because every positive integer is an integer.",
+   "slip": "Thinking A ⊈ B means no elements match; it actually means at least one element is missing.",
+   "key": "A ⊆ B means every element of A is in B.",
+   "show": {
+    "k": "sum",
+    "title": "Testing subset relationships",
+    "a": [
+     "A = {1, 2}, X = {1, 2, 3}",
+     "A has 1 and 2",
+     "1 and 2 are in X",
+     "A ⊆ X is true",
+     "B = {5}, X = {1, 2, 3}",
+     "5 is not in X",
+     "B ⊈ X is true"
+    ],
+    "b": [
+     "Define sets",
+     "Check first element",
+     "Check second element",
+     "Conclusion",
+     "Define new set",
+     "Check element",
+     "Conclusion"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A set can be described by its rule",
+   "t": "Imagine you are counting square numbers like 1, 4, 9, and 16. When we list them as {1, 4, 9, 16, 25, 36, 49, 64, 81, 100}, we call this the Tabular Method. We can also describe these same numbers by a rule instead of listing them. We write this as {x: x is a square number not greater than 100}. This is the Set Builder Method.",
+   "ex": "Think of the set of all even numbers up to 10. In Tabular Method, it is {2, 4, 6, 8, 10}, and in Set Builder, it is {x: x is an even number and x ≤ 10}.",
+   "slip": "Students often forget the colon ':' in the Set Builder Method. It acts as a separator meaning 'such that'.",
+   "key": "Tabular lists elements; Set Builder describes the rule.",
+   "p": 7
+  },
+  {
+   "h": "Checking if one set is inside another (more)",
+   "t": "We use the symbol ⊆ to show one set is a subset of another. If every element of set A is also in set X, we write A ⊆ X. If even one element of B is not in A, we write B ⊈ A. This helps us organize groups of numbers like integers and positive integers.",
+   "ex": "If set C is {Dhaka, Chittagong} and D is {all cities in Bangladesh}, then C ⊆ D because every city in C is in D.",
+   "slip": "Thinking ⊆ means the sets must be equal. It only means the first set is contained within the second.",
+   "key": "A ⊆ B means every element of A is inside B.",
+   "show": {
+    "k": "sum",
+    "title": "Comparing sets A={1,2}, B={0}, X={...,-1,0,1,2,...}",
+    "a": [
+     "A ⊆ X is true",
+     "B ⊆ X is true",
+     "B ⊈ A is true"
+    ],
+    "b": [
+     "All positive integers are integers",
+     "Zero is an integer",
+     "Zero is not a positive integer"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "An empty set has no elements and is written as empty set.",
+   "t": "Look inside a brand new pencil box before you buy it when it has nothing inside. A set with zero elements is called an empty set or null set, denoted by empty set. Even though it has nothing, it is an important building block.",
+   "ex": "The set of students in your class who are 200 years old.",
+   "slip": "Thinking the empty set is not a set at all. It is a valid set with zero members.",
+   "key": "The empty set contains no elements at all.",
+   "p": 8
+  },
+  {
+   "h": "The difference of sets A and B removes elements of A found in B.",
+   "t": "Take set A and remove any item that also appears in set B. What is left behind is the set difference A minus B. This leaves only the elements belonging strictly to A and not shared with B.",
+   "ex": "Your class minus the students who play cricket leaves only non-cricketers.",
+   "key": "A minus B leaves elements in A not present in B.",
+   "show": {
+    "k": "sum",
+    "title": "A = {1,2,3,4}, B = {3,4,5}, find A-B",
+    "a": [
+     "A - B",
+     "{1, 2, 3, 4} - {3, 4, 5}",
+     "{1, 2}"
+    ],
+    "b": [
+     "Write difference",
+     "Remove common elements 3 and 4",
+     "Result of A minus B"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Proper subsets exclude the whole set",
+   "t": "A subset A of B means every element of A is in B. A proper subset is stricter. It means A is inside B, but A is not equal to B. There must be at least one element in B that is not in A.",
+   "ex": "If your school is the set of all students, the students in Grade 9 form a proper subset.",
+   "slip": "Every set is a subset of itself, but it is never a proper subset of itself.",
+   "key": "Proper subset: A is inside B but A is not B.",
+   "p": 8
+  },
+  {
+   "h": "Identifying empty sets with impossible rules",
+   "t": "Sometimes a rule describes a set that contains nothing at all. For example, a real number whose square is negative is impossible, as squares are always positive. Similarly, African countries winning the FIFA World Cup is currently an empty set. These are valid sets with zero elements, denoted by the empty set symbol.",
+   "ex": "The set of students in your class who are 200 years old is an empty set.",
+   "slip": "Students often think an empty set is not a set at all; it is a set with zero members.",
+   "key": "If no object fits the rule, the set is empty.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of empty sets",
+    "a": [
+     "{x: x is real and x² < 0}",
+     "{x: African FIFA World Cup winners}"
+    ],
+    "b": [
+     "No real number squared is negative",
+     "No African country has won the title yet"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The complement of A contains everything in U not in A.",
+   "t": "Look at everything in the universal set U and take away everything inside set A. The remaining items form the complement set, written as A prime or A^c. It is everything outside of A.",
+   "ex": "If U is all students in the school and A is boys, A prime is the set of girls.",
+   "key": "A complement is U minus A.",
+   "show": {
+    "k": "sum",
+    "title": "U = {1,2,3,4,5}, A = {2,3}, find A'",
+    "a": [
+     "U - A",
+     "{1, 2, 3, 4, 5} - {2, 3}",
+     "{1, 4, 5}"
+    ],
+    "b": [
+     "Definition of complement",
+     "Subtract elements of A from U",
+     "The complement set"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The power set contains every possible subset of a set.",
+   "t": "Take a small set with two items, like a pen and a ruler. You can choose neither item, just one item, or both items together. Each separate choice makes a valid subset. Collect all these possible subsets into a brand new set. This collection of all subsets is called the power set, P(A). A set with n elements always gives 2^n total subsets.",
+   "ex": "Choosing toppings from onion and chilli for phuchka produces four possible snack subsets.",
+   "slip": "Students often forget to include the empty set or the set itself inside P(A). Both are always valid subsets.",
+   "key": "A set with n elements has a power set of 2^n subsets.",
+   "show": {
+    "k": "sum",
+    "title": "Find P(A) for A = {1, 2}",
+    "a": [
+     "Subsets with 0 elements",
+     "Subsets with 1 element",
+     "Subsets with 2 elements",
+     "Collect all into P(A)",
+     "Total number of subsets"
+    ],
+    "b": [
+     "Empty set {}",
+     "{1} and {2}",
+     "{1, 2}",
+     "{{}, {1}, {2}, {1, 2}}",
+     "2^2 = 4 subsets"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Removing elements from a set",
+   "t": "Imagine you have a basket of fruits and you remove all the apples. The difference of sets A and B, written as A-B, does exactly this. You take set A and delete every element that also appears in set B. The result is always a part of the original set A.",
+   "ex": "If your class has students {Rahim, Karim, Mina} and those who wear glasses are {Karim}, then class minus glasses is {Rahim, Mina}.",
+   "slip": "Some think you remove elements from B too, but you only remove elements from the first set A.",
+   "key": "A-B keeps only what is in A but not in B.",
+   "show": {
+    "k": "sum",
+    "title": "Calculating A-B",
+    "a": [
+     "A = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+     "B = {0, 2, 4, 6, 8, 10}",
+     "A-B = {1, 3, 5, 7, 9}"
+    ],
+    "b": [
+     "Start with the full set",
+     "Remove common elements 0, 2, 4, 6, 8",
+     "Remaining elements of A"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The union of sets A and B combines all elements from both sets.",
+   "t": "Pour the contents of basket A and basket B together into a larger basket, removing any exact duplicates. This combined collection is the union, written as A union B. It contains everything from A, everything from B, and what they share.",
+   "ex": "Students who play football union students who play cricket in your school.",
+   "key": "A union B includes all elements from both sets without repetition.",
+   "show": {
+    "k": "sum",
+    "title": "A = {1, 2}, B = {2, 3}, find A union B",
+    "a": [
+     "A union B",
+     "{1, 2} union {2, 3}",
+     "{1, 2, 3}"
+    ],
+    "b": [
+     "Write union",
+     "Combine elements without repeating 2",
+     "Resulting union set"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-20-36e2c976.jpg",
+    "p": 10,
+    "w": 414,
+    "h": 279,
+    "cap": "Venn diagram of union of sets"
+   }
+  },
+  {
+   "h": "Venn diagrams show sets visually",
+   "t": "John Venn invented a way to draw sets as circles inside a box. The box is the universal set, and circles are the sets inside. It helps us see overlaps and differences clearly. It turns abstract rules into a simple picture.",
+   "ex": "Draw a box for your school and a circle for your class to visualize your position.",
+   "slip": "People often forget to draw the rectangle for the universal set.",
+   "key": "Venn diagrams map sets to shapes.",
+   "show": {
+    "k": "tree",
+    "title": "Venn Diagram Components",
+    "a": [
+     "Universal Set (U)",
+     "Set A",
+     "Intersection"
+    ],
+    "b": [
+     "The outer rectangle",
+     "A circle inside the box",
+     "The overlapping area of circles"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Solving for the power set of a union",
+   "t": "We want to see if the power set of a union is the same as the union of power sets. We list all subsets of A and B, then combine them. This shows how sets grow when we group them together.",
+   "ex": "If you have two small groups of friends, the power set shows all possible sub-teams you can form.",
+   "slip": "The power set of a union is usually larger than the union of individual power sets.",
+   "key": "P(A)∪P(B) is a subset of P(A∪B).",
+   "show": {
+    "k": "sum",
+    "title": "Power Set Calculation",
+    "a": [
+     "A={a,b}, B={b,c}",
+     "A∪B = {a,b,c}",
+     "P(A∪B) = {∅, {a}, {b}, {c}, {a,b}, {a,c}, {b,c}, {a,b,c}}",
+     "P(A)∪P(B) = {∅, {a}, {b}, {c}, {a,b}, {b,c}}"
+    ],
+    "b": [
+     "Given sets",
+     "Combine elements",
+     "List all subsets of union",
+     "List subsets of A and B"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The complement is everything outside set A",
+   "t": "Think of the universal set U as your entire classroom. If set A is the students sitting on the left, then A complement, written as A^c, is everyone else. It contains every element in U that is not inside A. We use a Venn diagram to shade the region outside the circle of A.",
+   "ex": "If U is all students in your school and A is the science club, A^c are all students not in science club.",
+   "slip": "Students often forget to include 0 in the set of non-negative integers.",
+   "key": "A^c = U - A.",
+   "show": {
+    "k": "sum",
+    "title": "Finding the complement",
+    "a": [
+     "U = {Integers}",
+     "A = {Negative integers}",
+     "A^c = {0, 1, 2, 3, ...}"
+    ],
+    "b": [
+     "The universal set",
+     "The set to exclude",
+     "The remaining non-negative integers"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-23-a52f87c4.jpg",
+    "p": 10,
+    "w": 600,
+    "h": 384,
+    "cap": "Venn diagram of A complement"
+   }
+  },
+  {
+   "h": "The intersection of sets A and B keeps only their common elements.",
+   "t": "Look at what is shared between basket A and basket B. Only the items that appear in both baskets are kept. This overlapping part is the intersection, written as A intersection B.",
+   "ex": "Students who study both mathematics and physics in class 10.",
+   "key": "A intersection B contains only elements common to both sets.",
+   "show": {
+    "k": "sum",
+    "title": "A = {1, 2, 3}, B = {2, 3, 4}, find A intersection B",
+    "a": [
+     "A intersection B",
+     "{1, 2, 3} intersection {2, 3, 4}",
+     "{2, 3}"
+    ],
+    "b": [
+     "Write intersection",
+     "Find items in both sets",
+     "Resulting intersection set"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-24-a075105d.jpg",
+    "p": 11,
+    "w": 453,
+    "h": 399,
+    "cap": "Venn diagram of intersection of sets"
+   }
+  },
+  {
+   "h": "The Cartesian product forms all ordered pairs from two sets.",
+   "t": "Imagine choosing one shirt from set A and one pant from set B. Match every single item in A with each item in B. Write each result as an ordered pair inside round brackets (x, y). The first element must come from A, and the second from B. The set of all these pairs is the Cartesian product A × B.",
+   "ex": "Pairing two shirts {white, blue} with two lungis {green, grey} creates four distinct outfit pairs.",
+   "slip": "Students often write {1, 3} with curly braces. A Cartesian product element is an ordered pair, so use round brackets (1, 3).",
+   "key": "A × B is the set of all ordered pairs (x, y) where x is in A and y is in B.",
+   "show": {
+    "k": "sum",
+    "title": "Find A × B for A = {1, 2} and B = {3, 4}",
+    "a": [
+     "Pair 1 with each element of B",
+     "Pair 2 with each element of B",
+     "Combine into one set of pairs",
+     "A × B"
+    ],
+    "b": [
+     "(1, 3) and (1, 4)",
+     "(2, 3) and (2, 4)",
+     "{(1, 3), (1, 4), (2, 3), (2, 4)}",
+     "Four ordered pairs formed"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Disjoint sets have no common elements",
+   "t": "Imagine two baskets, one with only positive integers and one with only negative integers. Because no number can be both positive and negative, these sets share nothing. We call such sets disjoint. Their intersection is always the empty set.",
+   "ex": "The set of students in Class 9 and the set of teachers in your school are disjoint sets.",
+   "slip": "Some think disjoint means the sets must have the same number of elements. It only means they share zero elements.",
+   "key": "Disjoint sets have an empty intersection.",
+   "p": 11
+  },
+  {
+   "h": "Combining set operations",
+   "t": "You can perform multiple operations like union, intersection, and complement in one problem. Follow the order of operations by solving inside parentheses first. Always list your universal set clearly before starting the calculations.",
+   "ex": "If you have a set of red pens and a set of blue pens, the union is all your pens.",
+   "slip": "Ensure you do not list the same element twice in a union.",
+   "key": "Work step-by-step through each operation.",
+   "show": {
+    "k": "sum",
+    "title": "Operations with U={0..9}",
+    "a": [
+     "A = {2, 3, 5, 7}, B = {1, 3, 5, 7, 9}",
+     "A ∪ B = {1, 2, 3, 5, 7, 9}",
+     "A ∩ B = {3, 5, 7}",
+     "A^c = {0, 1, 4, 6, 8, 9}"
+    ],
+    "b": [
+     "Define sets",
+     "Combine all elements",
+     "Keep only common elements",
+     "Elements in U not in A"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Disjoint sets have no overlap",
+   "t": "Two sets are disjoint if they share absolutely no elements. If you look at the set of positive integers and the set of negative integers, they never meet. Their intersection is always an empty set because they are completely separate.",
+   "ex": "The set of boys and the set of girls in a class are disjoint sets.",
+   "slip": "Thinking that 0 belongs to both positive and negative sets; 0 is neither.",
+   "key": "Disjoint means A ∩ B = empty set.",
+   "p": 11
+  },
+  {
+   "h": "Forming ordered pairs",
+   "t": "The Cartesian product A × B creates pairs by taking one element from A and one from B. Each pair is written as (a, b) where the order matters. If A has 2 items and B has 3 items, you will have 2 times 3 equals 6 total pairs.",
+   "ex": "If A is {Shirt1, Shirt2} and B is {Pant1, Pant2}, the product is all possible outfits you can wear.",
+   "slip": "Writing the pairs as {1, a} instead of (1, a); ordered pairs must use parentheses.",
+   "key": "Cartesian product makes pairs (a, b).",
+   "show": {
+    "k": "sum",
+    "title": "A × B for A={1,2}, B={a,b,c}",
+    "a": [
+     "(1, a), (1, b), (1, c)",
+     "(2, a), (2, b), (2, c)",
+     "A × B = {(1, a), (1, b), (1, c), (2, a), (2, b), (2, c)}"
+    ],
+    "b": [
+     "Pairs starting with 1",
+     "Pairs starting with 2",
+     "The complete set of pairs"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Verifying set relationships with examples",
+   "t": "We can test if a set is a subset or equal to another using specific numbers. Let set A be {1, 2} and B be {1, 2, 3}. Since all elements of A are in B, A is a proper subset of B.",
+   "ex": "If A is the set of even numbers {2, 4} and B is {2, 4, 6, 8}, then A is a subset of B.",
+   "slip": "Thinking that a set must be smaller to be a subset; actually, a set is also a subset of itself.",
+   "key": "Every element of the first must be in the second.",
+   "show": {
+    "k": "sum",
+    "title": "Checking if A is a subset of B",
+    "a": [
+     "A = {1, 2}, B = {1, 2, 3}",
+     "Check 1 in B: Yes",
+     "Check 2 in B: Yes",
+     "A is a subset of B"
+    ],
+    "b": [
+     "Given sets",
+     "Compare element 1",
+     "Compare element 2",
+     "Definition of subset"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Set operations follow algebraic laws of symmetry and grouping.",
+   "t": "Swap the order of two sets in a union or an intersection. The resulting set remains completely unchanged, giving the Commutative Law. Next, change the grouping brackets when combining three sets together. Shifting brackets does not alter the outcome, showing the Associative Law. Union also distributes over intersection just like multiplication distributes over addition.",
+   "ex": "Combining students from sections A, B, and C gives the same total group regardless of which two merge first.",
+   "slip": "Students mix up the symbols in the distributive law. Remember that A ∩ (B ∪ C) expands to (A ∩ B) ∪ (A ∩ C).",
+   "key": "Union and intersection obey commutative, associative, and distributive laws.",
+   "show": {
+    "k": "sum",
+    "title": "Verify A ∪ B = B ∪ A for A = {1, 2}, B = {2, 3}",
+    "a": [
+     "Compute left side A ∪ B",
+     "Combine elements of A and B",
+     "Compute right side B ∪ A",
+     "Combine elements of B and A",
+     "Compare both results"
+    ],
+    "b": [
+     "{1, 2} ∪ {2, 3}",
+     "{1, 2, 3}",
+     "{2, 3} ∪ {1, 2}",
+     "{1, 2, 3}",
+     "A ∪ B = B ∪ A"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Basic identity laws for set operations",
+   "t": "When you combine a set with itself or with nothing, the result is predictable. Adding nothing to a set leaves it unchanged, and intersecting a set with the universal set keeps it whole. These are the fundamental identity laws of sets.",
+   "ex": "If A is the set of your books, A union empty set is just your books.",
+   "slip": "Students often think A union empty set is empty. It is not; it is still A.",
+   "key": "A ∪ ∅ = A and A ∩ U = A.",
+   "show": {
+    "k": "sum",
+    "title": "Testing Identity Laws",
+    "a": [
+     "A ∪ ∅ = A",
+     "A ∩ ∅ = ∅",
+     "A ∪ U = U",
+     "A ∩ U = A"
+    ],
+    "b": [
+     "Adding nothing keeps A",
+     "Nothing is common with ∅",
+     "Everything is in U",
+     "Only A is in U"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The commutative law shows order does not matter",
+   "t": "If you mix red paint and blue paint, you get the same color as mixing blue and red. Similarly, the order of sets in union or intersection does not change the result. We verify this by listing elements for both sides.",
+   "ex": "Think of adding numbers: 2 + 3 is the same as 3 + 2, just like set union.",
+   "slip": "Some think this applies to set difference. A - B is NOT the same as B - A.",
+   "key": "A ∪ B = B ∪ A and A ∩ B = B ∩ A.",
+   "show": {
+    "k": "sum",
+    "title": "Verifying A ∪ B = B ∪ A",
+    "a": [
+     "A = {1, 2, 4}, B = {2, 3, 5}",
+     "A ∪ B = {1, 2, 3, 4, 5}",
+     "B ∪ A = {1, 2, 3, 4, 5}",
+     "A ∪ B = B ∪ A"
+    ],
+    "b": [
+     "Given sets",
+     "Combined elements",
+     "Combined elements",
+     "Sets are equal"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The commutative law is verified using Venn diagrams and numbers",
+   "t": "Draw two circles for sets A and B inside a box for the universal set. Shade the region for A union B on one picture and B union A on another, and both show the exact same area. Try it with A = {1, 2, 4} and B = {2, 3, 5} to see that the combined elements are identical. When the order of sets does not change the combined result, we call this the commutative law.",
+   "ex": "At a Dhaka bookfair, buying fiction then comics gives the exact same bag of books as buying comics then fiction.",
+   "slip": "Some students think changing set order changes the union. The commutative law proves order never matters for union or intersection.",
+   "key": "A union B equals B union A.",
+   "show": {
+    "k": "sum",
+    "title": "Verifying A union B = B union A with {1, 2, 4} and {2, 3, 5}",
+    "a": [
+     "A union B = {1, 2, 4} union {2, 3, 5}",
+     "A union B = {1, 2, 3, 4, 5}",
+     "B union A = {2, 3, 5} union {1, 2, 4}",
+     "B union A = {1, 2, 3, 4, 5}",
+     "A union B equals B union A"
+    ],
+    "b": [
+     "Combine elements of both sets",
+     "Duplicate values like 2 are written once",
+     "Combine elements in reverse order",
+     "Duplicate values like 2 are written once",
+     "Both sides give the same set"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The associative law groups sets without changing results",
+   "t": "When you have three sets, you can group the first two or the last two first. The final result remains identical for both union and intersection. This allows us to simplify complex expressions by grouping them as we choose.",
+   "ex": "Think of grouping friends for a project; the final team is the same regardless of who you pick first.",
+   "slip": "Students often forget the brackets change the order of operations but not the final set.",
+   "key": "Grouping does not change the result for union or intersection.",
+   "show": {
+    "k": "sum",
+    "title": "Checking (A ∩ B) ∩ C = A ∩ (B ∩ C)",
+    "a": [
+     "A={a,b,c,d}, B={b,c,f}, C={c,d,g}",
+     "A ∩ B = {b, c}",
+     "(A ∩ B) ∩ C = {c}",
+     "B ∩ C = {c}",
+     "A ∩ (B ∩ C) = {c}"
+    ],
+    "b": [
+     "Given sets",
+     "Intersection of A and B",
+     "Intersection with C",
+     "Intersection of B and C",
+     "Intersection with A"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "The associative law groups three sets without changing results",
+   "t": "Take three sets A = {a, b, c, d}, B = {b, c, f}, and C = {c, d, g}. First find A union B, then union the result with C to get all unique elements. Now find B union C first, then union A with that result to see you get the exact same final elements. When grouping with parentheses does not alter the final combined set, it is known as the associative law.",
+   "ex": "Grouping your friends into study groups in different steps still leaves the exact same total group of students.",
+   "slip": "Students often add parentheses randomly and change the elements. The associative law only changes grouping order, never the elements inside.",
+   "key": "(A union B) union C = A union (B union C).",
+   "show": {
+    "k": "sum",
+    "title": "Verifying (A union B) union C equals A union (B union C)",
+    "a": [
+     "A union B = {a, b, c, d, f}",
+     "(A union B) union C = {a, b, c, d, f} union {c, d, g}",
+     "Final left side = {a, b, c, d, f, g}",
+     "B union C = {b, c, f, d, g}",
+     "A union (B union C) = {a, b, c, d} union {b, c, f, d, g}",
+     "Final right side = {a, b, c, d, f, g}"
+    ],
+    "b": [
+     "Combine first two sets",
+     "Union with set C",
+     "Result of first grouping",
+     "Combine last two sets",
+     "Union set A with last result",
+     "Result of second grouping matches"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "De Morgan's Laws flip unions and intersections under complement.",
+   "t": "Find all elements outside the combined union of sets A and B. That region equals everything outside A intersected with everything outside B. Taking the complement flips a union into an intersection of complements. Likewise, the complement of an intersection turns into a union of complements. Augustus De Morgan proved these two fundamental dual laws of logic.",
+   "ex": "Not playing football or cricket means you do not play football and you do not play cricket.",
+   "slip": "Students often forget to flip the operation symbol. Complementing a union always produces an intersection of complements.",
+   "key": "(A ∪ B)' = A' ∩ B' and (A ∩ B)' = A' ∪ B'.",
+   "show": {
+    "k": "sum",
+    "title": "Verify (A ∪ B)' = A' ∩ B' with U={1,2,3,4}, A={1,2}, B={2,3}",
+    "a": [
+     "Find A ∪ B",
+     "Compute (A ∪ B)' = U - (A ∪ B)",
+     "Find A' = U - A",
+     "Find B' = U - B",
+     "Compute A' ∩ B'"
+    ],
+    "b": [
+     "{1, 2, 3}",
+     "{1, 2, 3, 4} - {1, 2, 3} = {4}",
+     "{1, 2, 3, 4} - {1, 2} = {3, 4}",
+     "{1, 2, 3, 4} - {2, 3} = {1, 4}",
+     "{3, 4} ∩ {1, 4} = {4}"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Set difference is the intersection with a complement",
+   "t": "To find elements in A but not in B, we look for elements in A that are also in the complement of B. This is a very useful rule for simplifying set expressions. We define A - B as A ∩ B'.",
+   "ex": "If A is your classmates and B is the boys, A - B is the set of girls.",
+   "slip": "Some think A - B is the same as B - A. It is not.",
+   "key": "A - B = A ∩ B'.",
+   "show": {
+    "k": "sum",
+    "title": "Proving A - B = A ∩ B'",
+    "a": [
+     "Let x be in A - B",
+     "x is in A and x is not in B",
+     "x is in A and x is in B'",
+     "x is in A ∩ B'"
+    ],
+    "b": [
+     "Definition of difference",
+     "Meaning of not in B",
+     "Definition of complement",
+     "Definition of intersection"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "De Morgan's law for union complement is proved by logical steps",
+   "t": "Pick any element x in the complement of A union B written as (A union B) prime. This means x is not in A and x is not in B by the meaning of union and complement. Therefore x belongs to A prime and x belongs to B prime, which means x is in A prime intersection B prime. Showing this backwards as well proves that the complement of a union equals the intersection of the complements.",
+   "ex": "If students not in class 9A or 9B are outside, they are both not in 9A and not in 9B.",
+   "slip": "Students forget to flip the union sign to intersection during complement distribution. The union sign always turns into an intersection.",
+   "key": "(A union B) prime = A prime intersection B prime.",
+   "show": {
+    "k": "sum",
+    "title": "Proving (A union B) prime = A prime intersection B prime",
+    "a": [
+     "Let x be in (A union B) prime",
+     "Then x is not in (A union B)",
+     "Then x is not in A and x is not in B",
+     "So x is in A prime and x is in B prime",
+     "Therefore x is in (A prime intersection B prime)"
+    ],
+    "b": [
+     "Start with an element in the left set",
+     "Definition of complement",
+     "Element cannot be in union if outside both",
+     "Definition of individual complements",
+     "Definition of intersection gives right set"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "You can prove set equality by showing two sets contain the same elements.",
+   "t": "Imagine two bags of marbles. How do you know they are identical? You check if every marble in the first is in the second, and vice-versa. In math, to prove A = B, we show that A is a subset of B, and B is a subset of A. This is the standard way to confirm two sets are the same.",
+   "ex": "If your friend has a set of pens {blue, red} and you have {red, blue}, you prove they are equal by showing each of your pens is in their set.",
+   "slip": "Students often think they only need to check one direction. You must check both to be sure.",
+   "key": "A = B if and only if A ⊆ B and B ⊆ A.",
+   "p": 15
+  },
+  {
+   "h": "The Cartesian product distributes over set intersection.",
+   "t": "Think of a menu where you pick one drink and one snack. A × (B ∩ C) means picking an item from A, then an item that is in both B and C. This is the same as picking from (A × B) and (A × C) separately. We prove this by showing an ordered pair (x, y) belongs to both sides.",
+   "ex": "If A={1}, B={2,3}, C={3,4}, then A×(B∩C) = {1}×{3} = {(1,3)}. This matches (A×B)∩(A×C) = {(1,2),(1,3)}∩{(1,3),(1,4)} = {(1,3)}.",
+   "slip": "Don't confuse the Cartesian product (x,y) with simple multiplication of numbers.",
+   "key": "A × (B ∩ C) = (A × B) ∩ (A × C).",
+   "show": {
+    "k": "sum",
+    "title": "Proving A × (B ∩ C) = (A × B) ∩ (A × C)",
+    "a": [
+     "(x, y) ∈ A × (B ∩ C)",
+     "x ∈ A and y ∈ (B ∩ C)",
+     "x ∈ A and (y ∈ B and y ∈ C)",
+     "(x ∈ A and y ∈ B) and (x ∈ A and y ∈ C)",
+     "(x, y) ∈ (A × B) and (x, y) ∈ (A × C)",
+     "(x, y) ∈ (A × B) ∩ (A × C)"
+    ],
+    "b": [
+     "Definition of product",
+     "Definition of intersection",
+     "Distributive law",
+     "Definition of product",
+     "Definition of intersection",
+     ""
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Basic properties of subsets help us simplify complex set expressions.",
+   "t": "Subsets act like building blocks for set theory. For example, any set A is a subset of itself, and the empty set is inside every set. These rules allow us to reason about relationships between groups. We use these identities to prove larger statements about sets.",
+   "ex": "If your books are a subset of the library's books, and the library is a subset of the school's collection, your books are also a subset of the school's.",
+   "slip": "Some think A ∩ B is larger than A. Remember, the intersection is always smaller or equal to the original sets.",
+   "key": "A ⊆ B and B ⊆ C implies A ⊆ C.",
+   "show": {
+    "k": "tree",
+    "title": "Fundamental Subset Rules",
+    "a": [
+     "Reflexive",
+     "Empty Set",
+     "Transitive",
+     "Intersection",
+     "Union"
+    ],
+    "b": [
+     "A ⊆ A",
+     "∅ ⊆ A",
+     "If A ⊆ B and B ⊆ C then A ⊆ C",
+     "A ∩ B ⊆ A",
+     "A ⊆ A ∪ B"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The Cartesian product distributes over set union",
+   "t": "Multiply a set A across a union of sets B and C to form ordered pairs. Take any pair (x, y) where x is in A and y is in B union C. Since y is in B or in C, the pair (x, y) is in A cross B or in A cross C. This proves that A cross (B union C) equals (A cross B) union (A cross C).",
+   "ex": "Pairing school uniforms with either red or blue shoes gives the same total outfits as pairing uniforms with red shoes plus uniforms with blue shoes.",
+   "slip": "Students sometimes multiply elements incorrectly across the sets. Each element in the first set pairs with every element in the union.",
+   "key": "A cross (B union C) = (A cross B) union (A cross C).",
+   "show": {
+    "k": "sum",
+    "title": "Proving A cross (B union C) = (A cross B) union (A cross C)",
+    "a": [
+     "Let (x, y) be in A cross (B union C)",
+     "x is in A and y is in (B union C)",
+     "y is in B or y is in C",
+     "(x, y) is in (A cross B) or (x, y) is in (A cross C)",
+     "So (x, y) is in (A cross B) union (A cross C)"
+    ],
+    "b": [
+     "Start with a general ordered pair",
+     "Definition of Cartesian product",
+     "Definition of set union",
+     "Distribute x across the alternatives",
+     "Definition of union for pairs"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "A one-one correspondence links each element to exactly one partner.",
+   "t": "Line up two rows of objects side by side. Connect each element of set A to exactly one unique element in B. Make sure no item in either set is left unmatched. No two items in A can point to the same item in B. This perfect two-way matching is called a one-one correspondence.",
+   "ex": "Assigning forty admission candidates in Dhaka to forty numbered desks creates a one-one correspondence.",
+   "slip": "Students assume any matching is a one-one correspondence. If two inputs share one output, it is not one-one.",
+   "key": "One-one correspondence matches every element to exactly one unique partner.",
+   "show": {
+    "k": "sum",
+    "title": "Pair A = {1, 2, 3} with B = {x, y, z}",
+    "a": [
+     "Match first element",
+     "Match second element",
+     "Match third element",
+     "Resulting pairing"
+    ],
+    "b": [
+     "1 -> x",
+     "2 -> y",
+     "3 -> z",
+     "Every element has one unique partner"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "One-one correspondence matches elements uniquely",
+   "t": "Imagine matching each student in a row to exactly one chair. Every student has a chair, and no chair is empty. This unique pairing is called a one-one correspondence. We use a double-headed arrow to show this special link.",
+   "ex": "In a classroom, if every student has one unique ID card, there is a one-one correspondence.",
+   "slip": "Some think any mapping is one-one. It must be unique in both directions.",
+   "key": "Each element in A matches exactly one in B.",
+   "p": 16
+  },
+  {
+   "h": "One-one correspondence links each element uniquely to a partner",
+   "t": "Look at set A with items {a, b, c} and set B with ages {30, 40, 50}. Draw a double-headed arrow from a to 30, b to 40, and c to 50 so no element is left unmatched. When every single element in the first set pairs with exactly one unique element in the second set without leftovers, we call this a one-one correspondence.",
+   "ex": "Assigning one unique roll number to every student in a classroom in Rajshahi.",
+   "slip": "Students think one element can match two partners in a one-one correspondence. Each element must connect to one and only one partner.",
+   "key": "One element in A matches one unique element in B.",
+   "show": {
+    "k": "compare",
+    "title": "Set A elements | Set B ages with arrows",
+    "a": [
+     "First item a",
+     "Second item b",
+     "Third item c"
+    ],
+    "b": [
+     "a connects to 30",
+     "b connects to 40",
+     "c connects to 50"
+    ],
+    "c": [
+     "Unique match",
+     "Unique match",
+     "Unique match"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Equivalent sets share a one-one correspondence between their elements.",
+   "t": "Compare two sets that contain completely different kinds of objects. Try linking every element of set A with a unique element of B. If they pair up perfectly with none leftover, they are equivalent. We write this relationship as A ~ B. Equal sets have identical elements, while equivalent sets share identical size and structure.",
+   "ex": "The set of eight divisions of Bangladesh is equivalent to an eight-element set of numbers {1, 2, ..., 8}.",
+   "slip": "Students confuse equal sets with equivalent sets. Equal sets share identical members; equivalent sets have matching element counts.",
+   "key": "Equivalent sets can be paired one-to-one; equal sets have identical elements.",
+   "show": {
+    "k": "compare",
+    "title": "Equal Sets | Equivalent Sets",
+    "a": [
+     "Elements",
+     "Condition",
+     "Example"
+    ],
+    "b": [
+     "Must be identical",
+     "A ⊆ B and B ⊆ A",
+     "{1, 2, 3} and {1, 2, 3}"
+    ],
+    "c": [
+     "Can be completely different",
+     "One-one correspondence exists",
+     "{1, 2, 3} and {a, b, c}"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Equivalent sets follow logical rules like equality",
+   "t": "Think of two sets as equivalent if they have the same number of items. Just like numbers, this relationship has three rules: reflexivity, symmetry, and transitivity. Reflexivity means any set is equivalent to itself. Symmetry means if A matches B, then B matches A. Transitivity means if A matches B and B matches C, then A matches C.",
+   "ex": "If your bag of marbles matches your friend's bag, your friend's bag also matches yours.",
+   "slip": "Equivalence is not equality; equivalent sets have the same size, but they do not need the same elements.",
+   "key": "Reflexive, symmetric, and transitive rules define set equivalence.",
+   "p": 17
+  },
+  {
+   "h": "Matching natural numbers to other sets",
+   "t": "We can show two sets are equivalent by pairing every element uniquely. For example, the set of natural numbers N can pair with even numbers by doubling each number. If we take numbers 1 to n, we can pair each k with 2k-1 to get odd numbers. This proves they have the same number of elements.",
+   "ex": "Every student in a row can be assigned a unique seat number, creating a one-one correspondence.",
+   "slip": "Students often think infinity means sets cannot be compared, but we can match infinite sets.",
+   "key": "A rule mapping every element uniquely proves equivalence.",
+   "show": {
+    "k": "sum",
+    "title": "Pairing N with even numbers",
+    "a": [
+     "n = 1, 2, 3",
+     "f(n) = 2n",
+     "f(1)=2, f(2)=4, f(3)=6"
+    ],
+    "b": [
+     "Input natural numbers",
+     "The rule for pairing",
+     "Resulting even numbers"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Intervals show ranges on the number line",
+   "t": "Sometimes we need to describe all numbers between two points. We use intervals to show this range clearly. An open interval excludes the endpoints, while a closed interval includes them. We use brackets for inclusion and parentheses for exclusion to define these sets.",
+   "ex": "A thermometer showing temperatures between 20 and 30 degrees is an interval of real numbers.",
+   "slip": "Confusing (a, b) with [a, b]; remember square brackets mean the end value is included.",
+   "key": "Brackets include the endpoint; parentheses exclude it.",
+   "p": 18
+  },
+  {
+   "h": "The empty set has a valid one-one correspondence with itself",
+   "t": "Imagine a basket with zero mangoes inside it and another basket with zero mangoes. There are no elements to pair up, so no rules are broken and pairing fails nowhere. Because an empty set matches its own lack of elements perfectly, the empty set is considered equivalent to itself.",
+   "ex": "Comparing an empty classroom in Sylhet during vacation with another empty classroom.",
+   "slip": "Many assume empty sets cannot be equivalent because they have no elements. Having zero elements matches zero elements, making them equivalent.",
+   "key": "The empty set is equivalent to itself.",
+   "show": {
+    "k": "sum",
+    "title": "Empty set equivalent to empty set",
+    "a": [
+     "Let A = empty set",
+     "Let B = empty set",
+     "Elements in A = 0",
+     "Elements in B = 0",
+     "A and B match with zero pairs"
+    ],
+    "b": [
+     "Define first empty set",
+     "Define second empty set",
+     "Count elements",
+     "Count elements",
+     "Equivalence holds for empty sets"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Every set is equivalent to itself through self-matching",
+   "t": "Take any set A containing elements like {5, 10, 15}. Pair every element x in set A with itself so 5 matches 5, 10 matches 10, and 15 matches 15. Since every element has a unique partner in the exact same set, Proposition 4 proves that every set A is equivalent to itself.",
+   "ex": "Your own textbook matched page for page with itself.",
+   "slip": "Students think a set cannot be compared to itself. Every set always has a trivial self-equivalence.",
+   "key": "Every set A is equivalent to itself.",
+   "show": {
+    "k": "sum",
+    "title": "Proving set A is equivalent to A",
+    "a": [
+     "Let A be any set",
+     "Take element x in A",
+     "Match x with x",
+     "Every element is paired",
+     "A is equivalent to A"
+    ],
+    "b": [
+     "Start with any set",
+     "Choose any element",
+     "Establish one-one correspondence to itself",
+     "No element is left out",
+     "Definition of set equivalence satisfied"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Equivalence of sets follows a transitive chain rule",
+   "t": "Suppose set A is equivalent to set B, meaning they have a one-one correspondence. Now suppose set B is equivalent to set C with another correspondence. By linking the first correspondence through B to C, every element in A gets a unique partner in C. Proposition 5 states that if A is equivalent to B and B is equivalent to C, then A and C are equivalent.",
+   "ex": "If players in team A match team B by jersey numbers, and team B matches team C, team A matches team C.",
+   "slip": "Students think equivalence cannot be chained across three sets. Transitivity lets us pass equivalence from one set to another through a middle set.",
+   "key": "If A equals B and B equals C, then A equals C.",
+   "show": {
+    "k": "flow",
+    "title": "Chain of set equivalence from A to C",
+    "a": [
+     "Set A equivalent to Set B",
+     "Set B equivalent to Set C",
+     "Link A elements through B",
+     "A and C equivalence"
+    ],
+    "b": [
+     "One-one match exists between A and B",
+     "One-one match exists between B and C",
+     "Every A matches a unique C",
+     "A is equivalent to C"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Intervals represent ranges of numbers on a line",
+   "t": "Imagine a ruler showing all numbers between 2 and 5. If we include the endpoints 2 and 5, we use square brackets [2, 5]. If we exclude them, we use parentheses (2, 5). These are called intervals, helping us describe segments of the number line clearly.",
+   "ex": "The distance from your house to the school gate is an interval of real numbers. We write it as [0, d] where d is the distance.",
+   "slip": "Students often confuse brackets with coordinate points like (x, y). Remember, an interval represents a whole range of numbers.",
+   "key": "Square brackets include the number; parentheses exclude it.",
+   "p": 18
+  },
+  {
+   "h": "Intervals represent ranges of numbers on a line (more)",
+   "t": "Imagine a ruler showing all numbers between 2 and 5. We can write this range as an interval. An interval is just a set of all real numbers between two endpoints. It helps us describe parts of the number line quickly.",
+   "ex": "If you measure the height of students in your class between 140cm and 160cm, you are using an interval.",
+   "slip": "Students often confuse brackets. Remember: square brackets [ ] include the endpoint, while parentheses ( ) do not.",
+   "key": "Square brackets include the number; parentheses exclude it.",
+   "p": 18
+  },
+  {
+   "h": "Unbounded intervals extend to infinity",
+   "t": "Sometimes a range has no end, like all numbers greater than 5. We use the infinity symbol to show this. An unbounded interval goes on forever in one or both directions. We always use parentheses with infinity because we cannot reach it.",
+   "ex": "The set of all positive integers is an unbounded interval starting from 1 to infinity.",
+   "slip": "Never put a square bracket on infinity, as infinity is not a specific number you can include.",
+   "key": "Infinity always gets a parenthesis.",
+   "show": {
+    "k": "parts",
+    "title": "Unbounded Intervals",
+    "a": [
+     "(a, infinity)",
+     "(-infinity, b)",
+     "[a, infinity)",
+     "(-infinity, infinity)"
+    ],
+    "b": [
+     "All x > a",
+     "All x < b",
+     "All x >= a",
+     "All real numbers"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Finite sets have a countable number of elements denoted by n(A).",
+   "t": "If you can count the elements of a set one by one until you run out, it is a finite set. We write the number of elements in set A as n(A). If you cannot finish counting because it goes on forever, the set is infinite.",
+   "ex": "The number of rickshaws passing a corner in Dhaka in one minute is finite.",
+   "key": "Finite sets have a countable element count n(A).",
+   "show": {
+    "k": "sum",
+    "title": "Count elements of A = {15, 16, 17, 18}",
+    "a": [
+     "Pair with {1, 2, 3, 4}",
+     "Last matched number is 4",
+     "n(A) = 4"
+    ],
+    "b": [
+     "Establish correspondence",
+     "Count total steps",
+     "Finite size of set"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Counting elements defines finite sets",
+   "t": "A set is finite if we can count its elements and stop. We write n(A) for the number of elements in set A. If we map a set to {1, 2, ..., m}, then the set has m elements. If two sets are equivalent and one is finite, the other must be finite too.",
+   "ex": "The number of books in your school bag is a finite count, n(Books) = 5.",
+   "slip": "Thinking n(A) is the value of the elements; it is only the count of them.",
+   "key": "n(A) is the total count of distinct elements.",
+   "show": {
+    "k": "sum",
+    "title": "Counting {15, 16, 17, 18, 19, 20, 21, 22}",
+    "a": [
+     "Set A = {15, 16, 17, 18, 19, 20, 21, 22}",
+     "Map to {1, 2, 3, 4, 5, 6, 7, 8}",
+     "n(A) = 8"
+    ],
+    "b": [
+     "The given set",
+     "One-one correspondence",
+     "Total count of elements"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Proper subsets are always smaller",
+   "t": "If a set B is a proper subset of A, it means B is inside A but smaller. For finite sets, this means n(B) must be less than n(A). An infinite set is special because it can have a proper subset that is equivalent to itself.",
+   "ex": "The set of all even numbers is a proper subset of all integers, yet both are infinite.",
+   "slip": "Assuming all subsets are smaller; only finite sets follow this strictly.",
+   "key": "Finite proper subsets are always smaller than the parent set.",
+   "show": {
+    "k": "tree",
+    "title": "Set size properties",
+    "a": [
+     "Finite set",
+     "Infinite set"
+    ],
+    "b": [
+     "n(B) < n(A)",
+     "Can have B ~ A"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Finite sets have a specific count of elements",
+   "t": "When you count items in a set, you get a natural number. If the set is {1, 2, ..., m}, we write n(Jm) = m. If a set A has a finite count, we simply write n(A) to show it is finite.",
+   "ex": "If your pencil case has 5 pens, the set of pens is finite and n(pens) = 5.",
+   "slip": "Some think n(A) is a variable. It is actually a function that outputs a specific integer.",
+   "key": "n(A) is the count of elements in set A.",
+   "show": {
+    "k": "parts",
+    "title": "Counting Finite Sets",
+    "a": [
+     "Jm",
+     "n(A)",
+     "Finite"
+    ],
+    "b": [
+     "Set of first m natural numbers",
+     "The number of elements in A",
+     "A set with a countable limit"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Equivalent sets share the same size",
+   "t": "If two sets A and B are equivalent, they have a one-one match. If one is finite, the other must be too. Because they match perfectly, their counts are equal, so n(A) = n(B).",
+   "ex": "If you have 3 students and 3 chairs, and each student sits on one chair, the sets are equivalent.",
+   "slip": "Equivalence does not mean the elements are the same, only that the total count is equal.",
+   "key": "Equivalent finite sets always have the same size.",
+   "show": {
+    "k": "sum",
+    "title": "Equivalence and Size",
+    "a": [
+     "A ~ B",
+     "A is finite",
+     "n(A) = 5",
+     "n(B) = 5"
+    ],
+    "b": [
+     "Sets are equivalent",
+     "Given condition",
+     "Count of A",
+     "Count of B must match"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Subtract the intersection when adding sizes of two overlapping sets.",
+   "t": "Add the number of elements in A to the number in B. Any element in both sets was counted once in A and once in B. Because the overlap was counted twice, the total sum is too large. Subtract the intersection count once to fix this duplicate counting. This yields the formula n(A ∪ B) = n(A) + n(B) - n(A ∩ B).",
+   "ex": "If 20 students play cricket and 15 play football, with 5 playing both, then 20 + 15 - 5 = 30 play at least one.",
+   "slip": "Students often write n(A ∪ B) = n(A) + n(B). You must subtract n(A ∩ B) so common members are not counted twice.",
+   "key": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B).",
+   "show": {
+    "k": "compare",
+    "title": "Disjoint Sets | Overlapping Sets",
+    "a": [
+     "Overlap region",
+     "Double counting",
+     "Union formula"
+    ],
+    "b": [
+     "A ∩ B is empty",
+     "No elements counted twice",
+     "n(A ∪ B) = n(A) + n(B)"
+    ],
+    "c": [
+     "A ∩ B is not empty",
+     "Overlap counted twice in sum",
+     "n(A ∪ B) = n(A) + n(B) - n(A ∩ B)"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Adding sizes of disjoint sets",
+   "t": "When two sets have no common elements, they are disjoint. To find the size of their union, simply add their counts. If n(A) = p and n(B) = q, then n(A union B) is p + q. This works because no element is counted twice.",
+   "ex": "If you have 3 red pens and 4 blue pens, you have 3+4=7 pens in total.",
+   "slip": "Forgetting to subtract the intersection when sets overlap; only add directly if they are disjoint.",
+   "key": "n(A union B) = n(A) + n(B) if they do not overlap.",
+   "show": {
+    "k": "sum",
+    "title": "Size of A union B",
+    "a": [
+     "n(A) = p",
+     "n(B) = q",
+     "A intersection B = empty",
+     "n(A union B) = p + q"
+    ],
+    "b": [
+     "Size of first set",
+     "Size of second set",
+     "No overlap condition",
+     "Total size by addition"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Finding the total size of three disjoint sets adds all their individual sizes",
+   "t": "Imagine three baskets of mangoes picked from different trees in Rajshahi with no fruit shared between them. To find the total count of mangoes across all three baskets, you simply add the number of mangoes in the first basket to the second and the third. Proposition 8 tells us that if A, B, and C are disjoint finite sets, n(A union B union C) equals n(A) plus n(B) plus n(C). This rule extends directly to four or more disjoint sets by adding every individual size together.",
+   "ex": "If class 9 has 20 students in the science group, 22 in arts, and 18 in commerce with no student in two groups, the total is 20 plus 22 plus 18.",
+   "slip": "Some students try to subtract overlapping parts even when sets are given as disjoint. Remember disjoint sets share nothing, so you only add.",
+   "key": "For disjoint sets, the size of the union is the sum of their sizes.",
+   "show": {
+    "k": "sum",
+    "title": "Total mangoes in three disjoint baskets A, B, C",
+    "a": [
+     "n(A) = 12",
+     "n(B) = 15",
+     "n(C) = 10",
+     "n(A union B union C) = 12 + 15 + 10",
+     "Total = 37"
+    ],
+    "b": [
+     "Given size of first basket",
+     "Given size of second basket",
+     "Given size of third basket",
+     "Sum the sizes of disjoint sets",
+     "Combined total of elements"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Splitting any set into non-overlapping pieces lets us prove size formulas",
+   "t": "Think of a piece of land in your village divided into distinct plots with no overlapping borders. Any set A can be split into pieces that do not overlap, such as the part inside B and the part outside B. The proof uses disjoint sets like A minus B, A intersection B, and B minus A to separate every element cleanly. By looking at these pieces, we can build mathematical proofs for set sizes without counting any item twice.",
+   "ex": "In a box of 30 red and blue pens, the pens that are red only, blue only, and both red and blue form three disjoint parts.",
+   "slip": "Students often think A can be measured directly without splitting it from B. We must separate the common intersection first.",
+   "key": "Set A is the union of A minus B and A intersection B.",
+   "show": {
+    "k": "tree",
+    "title": "Pieces of set A relative to set B",
+    "a": [
+     "A minus B",
+     "A intersection B"
+    ],
+    "b": [
+     "Elements in A but not in B",
+     "Elements common to both A and B"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Infinite sets can contain their own copies",
+   "t": "A set is infinite if it never ends. A strange rule is that an infinite set can match a part of itself. If you find a proper subset that is equivalent to the whole set, the set is infinite.",
+   "ex": "The set of all natural numbers {1, 2, 3...} is equivalent to the set of even numbers {2, 4, 6...} by doubling.",
+   "slip": "Students think a part must be smaller than the whole. In infinite sets, the part can be just as big.",
+   "key": "Infinite sets can match their own proper subsets.",
+   "show": {
+    "k": "flow",
+    "title": "Testing for Infinity",
+    "a": [
+     "Set A",
+     "Subset S",
+     "Match A to S",
+     "Infinite"
+    ],
+    "b": [
+     "The original set",
+     "A smaller part of A",
+     "One-one correspondence exists",
+     "A must be infinite"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Adding sizes of disjoint sets (more)",
+   "t": "If set A has p elements and set B has q elements, and they share nothing, their union has p+q elements. We can match this union to the set of numbers from 1 to p+q.",
+   "ex": "If you have 3 red balls and 4 blue balls, the total is 3+4=7 balls.",
+   "slip": "Do not add the sizes if the sets overlap, or you will count the shared items twice.",
+   "key": "For disjoint sets, the size of the union is the sum of sizes.",
+   "show": {
+    "k": "sum",
+    "title": "Union Size Calculation",
+    "a": [
+     "n(A) = p, n(B) = q",
+     "A intersect B = empty",
+     "n(A union B) = n(A) + n(B)",
+     "n(A union B) = p + q"
+    ],
+    "b": [
+     "Given sizes",
+     "No common elements",
+     "Addition rule for disjoint sets",
+     "Total count"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The size of the union of two sets equals the sum of their individual sizes minus their intersection",
+   "t": "Imagine two groups of students in a Dhaka school playing cricket and football, where some play both games. If you add the total cricket players to the total football players, the ones playing both games get counted twice. Using set relations, set A equals (A minus B) union (A intersection B), and set B equals (B minus A) union (A intersection B). Subtracting the shared intersection once corrects the double counting and gives the exact size of A union B.",
+   "ex": "In a college club, 15 students study physics, 12 study chemistry, and 5 study both; total members are 15 plus 12 minus 5 equals 22.",
+   "slip": "Many students forget to subtract the intersection and get a total larger than the universal set. Always remove the overlap.",
+   "key": "n(A union B) equals n(A) plus n(B) minus n(A intersection B).",
+   "show": {
+    "k": "sum",
+    "title": "Finding n(A union B)",
+    "a": [
+     "n(A) = 25",
+     "n(B) = 20",
+     "n(A intersection B) = 8",
+     "n(A union B) = 25 + 20 minus 8",
+     "n(A union B) = 37"
+    ],
+    "b": [
+     "Given size of set A",
+     "Given size of set B",
+     "Given size of intersection",
+     "Apply inclusion formula",
+     "Correct total size without double counting"
+    ]
+   },
+   "p": 21,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-68-285b09d3.jpg",
+    "p": 21,
+    "w": 720,
+    "h": 503,
+    "cap": "Venn diagram showing set regions"
+   }
+  },
+  {
+   "h": "One-one correspondences pair every element of set A to a unique element of set B",
+   "t": "Think of handing out one textbook to each student in a class room so that no book is left over and no student gets two. A one-one correspondence matches every single element of set A with one distinct element of set B. In an activity, you list all such possible pairings, describe the relation F as ordered pairs in a tabular method, and find subsets of the Cartesian product yielding this match. For infinite sets, we prove equivalences by showing a matching rule that pairs every element without missing any.",
+   "ex": "Pairing each district headquarters in Bangladesh with its unique divisional commissioner creates a one-one correspondence.",
+   "slip": "Students think two elements in A can point to the same element in B. In one-one correspondence, every target must be unique.",
+   "key": "A one-one correspondence links every element uniquely between two sets.",
+   "show": {
+    "k": "compare",
+    "title": "One-one correspondence | Tabular pair method",
+    "a": [
+     "Matching rule",
+     "Cartesian subset",
+     "Infinite set check"
+    ],
+    "b": [
+     "Each x in A pairs with unique y in B",
+     "Listing pairs in a table format",
+     "Showing every element maps uniquely"
+    ],
+    "c": [
+     "No element in B is left unlinked",
+     "Valid subset of A cross B",
+     "Proving infinite set equivalence"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Venn diagrams split survey data into non-overlapping regions to solve word problems.",
+   "t": "Draw two overlapping circles inside a rectangle to represent the survey groups. Label the middle overlapping area first with members who belong to both sets. Subtract this middle number from each circle total to find the strictly single-group members. Every separate section inside the box is now disjoint and cannot overlap. Add or subtract these clear regions to solve any unknown question easily.",
+   "ex": "In a class of 40 students where 25 like tea and 10 like both tea and coffee, exactly 15 like tea only.",
+   "slip": "Students confuse 'speaks Bangla' with 'speaks only Bangla'. 'Only Bangla' excludes bilingual speakers who also speak English.",
+   "key": "Fill the central intersection first, then subtract from each total to find single-group regions.",
+   "show": {
+    "k": "sum",
+    "title": "In 50 people, 35 speak English, 25 speak both. Find Bangla-only speakers.",
+    "a": [
+     "Given total surveyed",
+     "Total speaking English",
+     "Speaking both languages",
+     "Calculate total Bangla speakers",
+     "Find Bangla-only speakers"
+    ],
+    "b": [
+     "n(E ∪ B) = 50",
+     "n(E) = 35",
+     "n(E ∩ B) = 25",
+     "n(B) = 50 - 35 + 25 = 40",
+     "n(B) - n(E ∩ B) = 40 - 25 = 15"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Universal set variables represent total surveyed persons in language preference problems",
+   "t": "Imagine a gathering of 50 people at a book fair in Dhaka where everyone speaks at least one language. Let S be the total set of 50 persons surveyed, E be the set of English speakers, and B be the set of Bangla speakers. Setting up these algebraic variables lets us translate a word problem into clear set equations. We use the total size of S to account for all individuals including those in intersections and outer regions.",
+   "ex": "In a survey of 100 tourists in Cox's Bazar, let T be tourists, H be hotel stayers, and R be restaurant diners.",
+   "slip": "Students confuse the universal set with one of the subsets. The universal set contains all surveyed individuals.",
+   "key": "Define set variables clearly to represent each surveyed group.",
+   "show": {
+    "k": "formula",
+    "title": "Survey variables equation",
+    "a": [
+     "n(S)",
+     "n(E)",
+     "n(B)"
+    ],
+    "b": [
+     "Total persons in survey",
+     "English speakers",
+     "Bangla speakers"
+    ],
+    "c": [
+     "persons",
+     "persons",
+     "persons"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Solving three-set problems requires breaking down individual regions and intersections step by step",
+   "t": "Consider Example 16 with 35 girls liking running, swimming, or dancing in a Sylhet sports club. We are given 15 like running, 4 like all three, 2 like just running, 7 like running and swimming but not dancing, x like swimming and dancing but not running, 2x like only dancing, and 2 like only swimming. By assigning each piece of information to its exact region in the puzzle, we can set up an equation summing all disjoint regions to equal 35 and solve for x.",
+   "ex": "A Dhaka club of 50 youths has members playing football, cricket, and hockey with various overlapping conditions.",
+   "slip": "Students try to use the simple two-set formula for three sets. Three sets require breaking the diagram into seven disjoint regions.",
+   "key": "Sum all disjoint region parts of three overlapping sets to equal the total.",
+   "show": {
+    "k": "sum",
+    "title": "Solving for x in girl sports preferences",
+    "a": [
+     "Total girls = 35",
+     "Regions sum = 2 + 7 + 2 + 4 + x + 2x + [other parts] = 35",
+     "Combine like terms to find x",
+     "x = 4"
+    ],
+    "b": [
+     "Total size of union of three sets",
+     "Sum of all disjoint partitioned regions",
+     "Simplify algebraic expression",
+     "Solved value for x"
+    ]
+   },
+   "p": 23,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-72-656c127c.jpg",
+    "p": 23,
+    "w": 504,
+    "h": 465,
+    "cap": "Venn diagram for three-set problem"
+   }
+  },
+  {
+   "h": "Venn diagrams split three overlapping sets into distinct regions for complex word problems",
+   "t": "Picture three circular rings overlapping on a blackboard representing sets J, S, and D. The overlapping boundaries create distinct compartments for elements in only one set, exactly two sets, or all three sets together. A Venn diagram maps these regions visually so you never miss any overlap. Drawing this diagram turns a confusing word problem into a clear picture where every section has a distinct algebraic label.",
+   "ex": "In a survey at Chittagong University, sets for physics, chemistry, and mathematics overlap in a three-circle Venn diagram.",
+   "slip": "Students put numbers directly into whole circles instead of disjoint compartments. Each region inside the diagram must represent only one specific category.",
+   "key": "Use Venn diagram regions to keep track of overlapping set counts.",
+   "show": {
+    "k": "tree",
+    "title": "Regions of three overlapping sets J, S, and D",
+    "a": [
+     "Exclusive regions",
+     "Two-set intersections",
+     "Three-set intersection"
+    ],
+    "b": [
+     "Elements belonging to only J, S, or D",
+     "Elements in J and S, S and D, or J and D",
+     "Elements common to J, S, and D simultaneously"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Finding unknown intersections in two-set problems uses the set union formula",
+   "t": "Consider Example 17 with 24 students where 18 like basketball, 12 like volleyball, U is the set of students, B is basketball, V is volleyball, and n(B intersection V) equals x. If all 24 students like at least one of the two games, then n(B union V) equals 24. Substituting these values into the formula n(B union V) equals n(B) plus n(V) minus n(B intersection V) gives 24 equals 18 plus 12 minus x, allowing us to find x.",
+   "ex": "In a class of 30 students, 20 like drawing, 15 like singing, and every student likes at least one; 20 plus 15 minus 30 equals 5 who like both.",
+   "slip": "Students think the sum of individual sets cannot exceed the total size. When it does, the excess is exactly the intersection.",
+   "key": "Set intersection equals the sum of individual sets minus their union.",
+   "show": {
+    "k": "sum",
+    "title": "Finding x for basketball and volleyball",
+    "a": [
+     "n(B union V) = 18 + 12 minus x",
+     "24 = 30 minus x",
+     "x = 30 minus 24",
+     "x = 6"
+    ],
+    "b": [
+     "Apply union formula with unknown intersection x",
+     "Substitute given totals",
+     "Rearrange equation for x",
+     "Solved intersection value"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Activity word problems test language speakers, university modern languages, and biology with higher math",
+   "t": "Imagine an activity section filled with real-world challenges like students liking football and chess, language speakers in an office, students taking modern languages in Dhaka University, and students taking biology and higher mathematics. To solve these, define your sets, write down the given totals and intersections, and apply the union formulas or Venn diagram regions. Working through these problems builds mastery for your SSC examination.",
+   "ex": "In Rajshahi College, 40 students take physics and 30 take statistics, with 15 taking both subjects.",
+   "slip": "Students try to guess answers without writing down the given set relations first. Always state what each variable represents before calculating.",
+   "key": "Translate every word problem into set notation before solving.",
+   "show": {
+    "k": "sum",
+    "title": "Solving biology and higher math student overlap",
+    "a": [
+     "Total students = 50",
+     "Biology = 30, Higher Math = 25",
+     "Both = 30 + 25 minus 50 = 5",
+     "Answer = 5 students"
+    ],
+    "b": [
+     "Universal set count",
+     "Individual set sizes",
+     "Formula calculation for overlap",
+     "Final solved result"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Finding set intersections using multiples for indexed sets like An",
+   "t": "List the multiples of each number inside natural numbers to see common elements. Take An as all multiples of n like {n, 2n, 3n}. When you intersect A1 and A2, you find numbers that are multiples of both 1 and 2. Since every number is a multiple of 1, the intersection gives the set of all multiples of 2, which is A2.",
+   "ex": "If Bn contains all multiples of n, finding B2 intersection B4 gives B4 because every multiple of 4 is also a multiple of 2.",
+   "slip": "Students often add the sets instead of finding common elements. Always look only for numbers that appear in both lists.",
+   "key": "Intersection of multiples gives the set with the larger multiplier.",
+   "show": {
+    "k": "sum",
+    "title": "Find A1 intersection A2",
+    "a": [
+     "A1 = {1, 2, 3, 4, 5, 6}",
+     "A2 = {2, 4, 6, 8}",
+     "A1 intersection A2 = {2, 4, 6}",
+     "Result = A2"
+    ],
+    "b": [
+     "List elements of A1",
+     "List elements of A2",
+     "Find common elements in both",
+     "The common set equals A2"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Solving universal set problems with overlapping set cardinalities",
+   "t": "Draw a big box for the universal set U and circles for subsets A and B. Put the number of elements in the intersection in the middle. Subtract this intersection from the total in A to find elements only in A. This helps you find union and difference counts easily.",
+   "ex": "At Motijheel Ideal School, if 20 students play cricket and 20 play football with 8 playing both, 12 play only football.",
+   "slip": "Students forget to subtract the middle intersection when finding elements belonging to only one set.",
+   "key": "Set difference equals total set count minus the intersection count.",
+   "show": {
+    "k": "sum",
+    "title": "Find n(B minus A) for n(A) equals n(B)",
+    "a": [
+     "n(A) = n(B) = 15",
+     "n(A intersection B) = 5",
+     "n(B minus A) = n(B) minus n(A intersection B)",
+     "n(B minus A) = 15 minus 5 = 10"
+    ],
+    "b": [
+     "Given equal cardinalities",
+     "Given overlap count",
+     "Formula for set difference",
+     "Subtract overlap from total B"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Solving three-set Venn diagram problems using student counts",
+   "t": "Draw three intersecting circles labeled with three subjects inside a universal rectangle. Fill the innermost central region where all three overlap first. Work your way outward by subtracting shared counts from the given set totals. This prevents counting the same students twice.",
+   "ex": "In a Dhaka college survey of 50 students, 40 study at least one science subject, leaving 10 studying none.",
+   "slip": "Students add all set totals directly without removing overlaps, getting numbers larger than the whole class.",
+   "key": "Subtract inner overlaps before finding students outside the circles.",
+   "show": {
+    "k": "sum",
+    "title": "Find students taking none of three subjects",
+    "a": [
+     "Total students = 30",
+     "Sum of disjoint regions = 22",
+     "None = Total minus sum of regions",
+     "None = 30 minus 22 = 8"
+    ],
+    "b": [
+     "Given total class strength",
+     "Add all exclusive regions inside circles",
+     "Subtract from universal total",
+     "Answer is 8 students"
+    ]
+   },
+   "p": 27,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-78-79760a55.jpg",
+    "p": 27,
+    "w": 720,
+    "h": 306,
+    "cap": "Venn diagram for three-set problem"
+   }
+  },
+  {
+   "h": "Finding set operations and intervals for real numbers",
+   "t": "Represent real number intervals on a continuous number line. An intersection includes only the overlapping segment shared by both intervals. A union combines everything from the start of the first to the end of the second interval.",
+   "ex": "Combining temperature ranges [20, 30] and [25, 35] degrees Celsius gives the union [20, 35].",
+   "slip": "Students confuse open brackets like (1, 5) with closed brackets [1, 5] which include endpoints.",
+   "key": "Interval intersection is the overlapping span between numbers.",
+   "show": {
+    "k": "sum",
+    "title": "Find intersection of [1, 5] and [3, 7]",
+    "a": [
+     "Interval one = {x : 1 <= x <= 5}",
+     "Interval two = {x : 3 <= x <= 7}",
+     "Overlap starts at 3 and ends at 5",
+     "Intersection = [3, 5]"
+    ],
+    "b": [
+     "First given interval",
+     "Second given interval",
+     "Find common range of numbers",
+     "Resulting closed interval"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "A relation is a subset of the Cartesian product of two nonempty sets.",
+   "t": "Think of pairing every student in a Dhaka classroom with their desk number. A relation connects elements from set X to set Y by taking ordered pairs. We write R as a subset of X cross Y.",
+   "ex": "In a family in Sylhet, father, mother, sons, and daughters represent brother-sister relations.",
+   "slip": "Many think any pair of numbers is a relation. In fact, a relation must follow a specific rule connecting two sets.",
+   "key": "A relation is a subset of Cartesian product X cross Y.",
+   "show": {
+    "k": "sum",
+    "title": "Relation from A to B",
+    "a": [
+     "A = {0, 1, 2, 3}",
+     "R = {(x, y) : y = x + 1}"
+    ],
+    "b": [
+     "Given set",
+     "Rule for ordered pairs"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "A relation connects elements from two sets",
+   "t": "Imagine a basket of fruits and a list of prices. A relation links each fruit to a price. Mathematically, if you have set X and set Y, a relation is any collection of pairs where the first item is from X and the second from Y. It is simply a subset of the Cartesian product of X and Y.",
+   "ex": "In a Dhaka market, the relation links each vegetable stall to the specific price of potatoes per kilogram.",
+   "slip": "Students often think a relation must follow a strict rule, but any pairing of elements counts.",
+   "key": "A relation is just a set of ordered pairs from two sets.",
+   "p": 29
+  },
+  {
+   "h": "A function associates every element of set X with one and only one element of set Y.",
+   "t": "Imagine a machine where you drop in a number from set X and it gives out exactly one new number in set Y. If one input gives two different outputs, it is not a function. This special rule is called a function.",
+   "ex": "At a bus counter in Chittagong, each ticket number matches one exact seat.",
+   "slip": "Some think one output can have multiple inputs and still be a function. Inputs can map to the same output, but one input cannot produce two outputs.",
+   "key": "One input gives one and only one output.",
+   "show": {
+    "k": "sum",
+    "title": "Function f(x) = 2x + 1",
+    "a": [
+     "f(x) = 2x + 1",
+     "f(3) = 2(3) + 1"
+    ],
+    "b": [
+     "Given rule",
+     "Substitute x = 3"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Domain is set X and codomain is set Y for a function f mapping X to Y.",
+   "t": "Look at all the allowed starting numbers you can put into your function. That complete set of inputs is called the domain. The set of all possible target outputs waiting to be hit is the codomain.",
+   "ex": "For a price function in a Rajshahi market, the domain is the weight of mangoes you buy.",
+   "slip": "Students mix up codomain and range. Codomain is the whole target set, while range is only the values actually hit.",
+   "key": "Domain is input set X, codomain is target set Y.",
+   "show": {
+    "k": "compare",
+    "title": "Domain | Codomain",
+    "a": [
+     "Definition",
+     "Symbol"
+    ],
+    "b": [
+     "Set of all inputs",
+     "X"
+    ],
+    "c": [
+     "Set of all possible outputs",
+     "Y"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Image is the output in Y and pre-image is the input in X.",
+   "t": "Drop a stone into water and watch the splash it makes. The stone is where you started from, which is the pre-image. The splash it creates on the surface is the image.",
+   "ex": "In a school roll call, roll 5 gives the name Rahim; 5 is pre-image and Rahim is image.",
+   "slip": "Some confuse image and pre-image terms. Pre-image is always in the domain X, and image is in the codomain Y.",
+   "key": "Pre-image is input x, image is output y.",
+   "show": {
+    "k": "flow",
+    "title": "Mapping x to y",
+    "a": [
+     "x in X",
+     "Function f",
+     "y in Y"
+    ],
+    "b": [
+     "Pre-image",
+     "Applies rule",
+     "Image"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "The range of function f is the set of actual images in Y.",
+   "t": "Take every single number from your domain and let the function act on them. Collect all the resulting output values into a set. That gathered set of actual hits is called the range.",
+   "ex": "For integers mapped by f(x) = 2x + 1, the range is all odd integers.",
+   "slip": "Many think range equals codomain. Range is only the subset of the codomain that gets hit by the function.",
+   "key": "Range is the set of all actual output values.",
+   "show": {
+    "k": "sum",
+    "title": "Range for f(x) = 2x + 1",
+    "a": [
+     "X = {-1, 0, 1}",
+     "f(-1) = -1, f(0) = 1, f(1) = 3"
+    ],
+    "b": [
+     "Given domain",
+     "Calculate images"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "The circumference depends on the radius",
+   "t": "Take a circular plate and measure its distance across the center. That is the diameter, and half of it is the radius r. The distance around the edge is the circumference p. The relation is p = 2 * pi * r, where pi is approximately 3.1416.",
+   "ex": "If a circular pond in your village has a radius of 10 meters, its edge length is 20 * pi meters.",
+   "slip": "Don't confuse radius with diameter; the formula uses the radius.",
+   "key": "Circumference p equals 2 times pi times radius r.",
+   "show": {
+    "k": "sum",
+    "title": "Find circumference of a 5cm radius circle",
+    "a": [
+     "p = 2 * pi * r",
+     "p = 2 * 3.1416 * 5",
+     "p = 31.416"
+    ],
+    "b": [
+     "Formula for circumference",
+     "Substitute r = 5",
+     "Final calculation"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Finding domain and range from a set of ordered pairs",
+   "t": "Look at every ordered pair inside the relation set. Collect all first elements into a set called the domain. Collect all second elements into a set called the range. Every unique coordinate must be listed without repeating.",
+   "ex": "For shop item codes and prices {(Shirt, 500), (Pants, 800)}, the domain is clothing items and range is prices.",
+   "slip": "Students write duplicate numbers in the range or mix up x and y coordinates.",
+   "key": "Domain is x inputs, range is y outputs.",
+   "show": {
+    "k": "sum",
+    "title": "Find domain and range of {(0,0), (1,1), (-1,1), (2,4)}",
+    "a": [
+     "Pairs = {(0,0), (1,1), (-1,1), (2,4)}",
+     "Domain = {first coordinates}",
+     "Range = {second coordinates}",
+     "Domain = {0, 1, -1, 2} and Range = {0, 1, 4}"
+    ],
+    "b": [
+     "Given relation set",
+     "Extract all x-values",
+     "Extract all y-values",
+     "Final distinct sets"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Arrow diagrams show how functions map values",
+   "t": "Draw two circles representing sets X and Y. Put dots for elements inside each circle. Draw an arrow from an element in X to its partner in Y. This visual map clearly shows which input maps to which output.",
+   "ex": "Map student roll numbers in set X to their respective exam marks in set Y using arrows.",
+   "slip": "An arrow must start at X and end at Y, not the other way around.",
+   "key": "Arrows point from the domain to the codomain.",
+   "show": {
+    "k": "flow",
+    "title": "Mapping X to Y",
+    "a": [
+     "Set X",
+     "Arrow",
+     "Set Y"
+    ],
+    "b": [
+     "Input elements",
+     "The mapping rule",
+     "Output elements"
+    ]
+   },
+   "p": 31,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-88-9b346598.jpg",
+    "p": 31,
+    "w": 720,
+    "h": 342,
+    "cap": "Venn diagrams showing arrow mappings of functions."
+   }
+  },
+  {
+   "h": "An inverse function reverses the mapping from codomain back to domain.",
+   "t": "Walk forward from your house to school, then walk the exact same path back home. An inverse function takes an output value and traces it back to its original input. We write it as f inverse.",
+   "ex": "Converting temperature from Celsius to Fahrenheit and back using inverse formulas.",
+   "slip": "Students think f inverse(x) means 1 over f(x). It means the reverse operation, not a reciprocal.",
+   "key": "Inverse function swaps inputs and outputs.",
+   "show": {
+    "k": "sum",
+    "title": "Finding inverse of f(x) = 3x + 1",
+    "a": [
+     "y = 3x + 1",
+     "3x = y - 1",
+     "x = (y - 1) / 3"
+    ],
+    "b": [
+     "Let y be f(x)",
+     "Solve for x",
+     "Swap x and y for f inverse"
+    ]
+   },
+   "p": 32,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-89-0e6cdd0c.jpg",
+    "p": 31,
+    "w": 720,
+    "h": 158,
+    "cap": "Diagrams illustrating inverse functions."
+   }
+  },
+  {
+   "h": "Inverse functions reverse the mapping",
+   "t": "If function f takes a to b, the inverse function g takes b back to a. This only works perfectly if f is a bijection, meaning every input has a unique output and every output is used. We write this as g(b) = a if f(a) = b.",
+   "ex": "If f(x) = x + 5, then the inverse g(y) = y - 5 reverses the addition.",
+   "slip": "Not every relation has an inverse that is also a function.",
+   "key": "Inverse g maps the output back to the input.",
+   "show": {
+    "k": "cycle",
+    "title": "Mapping and Inverse",
+    "a": [
+     "Start at a",
+     "Apply f",
+     "Reach b",
+     "Apply g",
+     "Return to a"
+    ],
+    "b": [
+     "Input",
+     "f(a) = b",
+     "Output",
+     "g(b) = a",
+     "Back to input"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Defining a function by its domain and rule",
+   "t": "A function is fully determined only when you know where it starts and what it does. You must define the domain, which is the set of all possible inputs. Then, you specify exactly how each input produces a unique output.",
+   "ex": "A function f(x) = x + 2 is only fully defined if you state x belongs to real numbers.",
+   "slip": "A rule alone is not a function; you must define the set of allowed inputs.",
+   "key": "Function = Domain + Unique mapping rule.",
+   "show": {
+    "k": "parts",
+    "title": "Function requirements",
+    "a": [
+     "Domain",
+     "Unique rule",
+     "Codomain"
+    ],
+    "b": [
+     "The set of all inputs",
+     "One output per input",
+     "The set of all possible results"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "A function is one-one if every different input gives a different output.",
+   "t": "Imagine a classroom where every student must have a unique ID number. If two students had the same ID, the system would break. A function is one-one if no two different inputs x1 and x2 result in the same output y. We test this by assuming f(x1) = f(x2) and checking if it forces x1 = x2.",
+   "ex": "In a school, if every student has a unique roll number, the mapping from student to roll number is one-one.",
+   "slip": "Students often think f(x) = x^2 is one-one. It is not, because both -2 and 2 give 4.",
+   "key": "Different inputs must lead to different outputs.",
+   "show": {
+    "k": "sum",
+    "title": "Is f(x) = 3x + 5 one-one?",
+    "a": [
+     "Assume f(x1) = f(x2)",
+     "3x1 + 5 = 3x2 + 5",
+     "3x1 = 3x2",
+     "x1 = x2"
+    ],
+    "b": [
+     "Start with the definition",
+     "Substitute the rule",
+     "Subtract 5 from both sides",
+     "Divide by 3; inputs must be equal"
+    ]
+   },
+   "p": 35,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-92-a24f7201.jpg",
+    "p": 35,
+    "w": 363,
+    "h": 291,
+    "cap": "Venn diagram of a one-one function."
+   }
+  },
+  {
+   "h": "An onto function uses every single value in the target set.",
+   "t": "Think of a bus where every seat must be filled by a passenger. If every element in the target set Y is matched to at least one input from X, the function is onto. If any element in Y is left empty, it is not onto.",
+   "ex": "If a teacher distributes a pen to every student in a row, and no pen is left over, the distribution is onto.",
+   "slip": "Students often assume all functions are onto. Many functions do not cover the whole codomain.",
+   "key": "Range must equal codomain.",
+   "show": {
+    "k": "compare",
+    "title": "Into | Onto",
+    "a": [
+     "Target coverage",
+     "Range vs Codomain"
+    ],
+    "b": [
+     "Some elements in Y are left out",
+     "Range is smaller than codomain"
+    ],
+    "c": [
+     "Every element in Y is hit",
+     "Range equals codomain"
+    ]
+   },
+   "p": 37,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-93-18b5d2d3.jpg",
+    "p": 37,
+    "w": 375,
+    "h": 327,
+    "cap": "Venn diagram of an onto function."
+   }
+  },
+  {
+   "h": "Graphs turn equations into visible shapes on a grid.",
+   "t": "To see a function, we draw it on a grid with x and y axes. First, pick several x values, calculate the resulting y values, and mark these points as dots. Finally, join the dots with a smooth line or curve to see the pattern.",
+   "ex": "Plotting the daily temperature of a week in Dhaka helps you see if it is rising or falling.",
+   "slip": "Students often connect points with sharp, jagged lines. Use a smooth curve for non-linear equations.",
+   "key": "Calculate points, plot them, and join them.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to draw a graph",
+    "a": [
+     "Pick x values",
+     "Calculate y",
+     "Plot points",
+     "Join dots"
+    ],
+    "b": [
+     "Choose a small range",
+     "Use the function rule",
+     "Mark on grid paper",
+     "Draw the shape"
+    ]
+   },
+   "p": 38
+  },
+  {
+   "h": "A linear function creates a perfectly straight line.",
+   "t": "When you walk up a steady ramp, your height increases at a constant rate. The equation y = mx + b creates this straight line. The number m tells you how steep the line is, and b tells you where it crosses the vertical axis.",
+   "ex": "A rickshaw fare of 20 Taka base plus 10 Taka per kilometer is a linear function: y = 10x + 20.",
+   "slip": "Many think m must be positive. If m is negative, the line just goes downwards.",
+   "key": "y = mx + b is always a straight line.",
+   "show": {
+    "k": "formula",
+    "title": "Linear Function",
+    "a": [
+     "y",
+     "m",
+     "x",
+     "b"
+    ],
+    "b": [
+     "Output value",
+     "Slope or steepness",
+     "Input value",
+     "Starting height"
+    ],
+    "c": [
+     "unit",
+     "none",
+     "unit",
+     "unit"
+    ]
+   },
+   "p": 38,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-95-0d53a7a1.jpg",
+    "p": 39,
+    "w": 568,
+    "h": 620,
+    "cap": "Graph of a linear function."
+   }
+  },
+  {
+   "h": "A quadratic function forms a smooth, curved parabola.",
+   "t": "Throw a ball in the air; it rises, reaches a peak, and falls in a graceful arc. This shape is a parabola, defined by the equation y = ax^2 + bx + c. Because of the squared term, the graph is always a smooth curve, never a V-shape.",
+   "ex": "The path of a cricket ball hit for a six follows a parabolic curve.",
+   "slip": "Students often draw a sharp point at the bottom. The vertex of a parabola is always rounded.",
+   "key": "Squared variables create a curved parabola.",
+   "show": {
+    "k": "sum",
+    "title": "Table for y = x^2",
+    "a": [
+     "x = -2, y = 4",
+     "x = 0, y = 0",
+     "x = 2, y = 4"
+    ],
+    "b": [
+     "(-2)^2 = 4",
+     "0^2 = 0",
+     "2^2 = 4"
+    ]
+   },
+   "p": 39,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-96-62cf99ca.jpg",
+    "p": 39,
+    "w": 504,
+    "h": 620,
+    "cap": "Graph of a quadratic function."
+   }
+  },
+  {
+   "h": "A circle graph is formed by equations with squared x and y terms.",
+   "t": "Imagine holding a string at one end and rotating the other end in a full circle. The equation (x - p)^2 + (y - q)^2 = r^2 represents this. Here, (p, q) is the center point, and r is the fixed distance from the center to the edge.",
+   "ex": "The circular steering wheel of a boat on the Buriganga river follows this geometry.",
+   "slip": "Students often see r^2 and think the radius is r^2. You must take the square root to find the radius.",
+   "key": "Squared x and y terms make a circle.",
+   "show": {
+    "k": "compare",
+    "title": "Circle Equation | Parts",
+    "a": [
+     "Equation",
+     "Center",
+     "Radius"
+    ],
+    "b": [
+     "(x - p)^2 + (y - q)^2 = r^2",
+     "(p, q)",
+     "r"
+    ],
+    "c": [
+     "Standard form",
+     "Middle point",
+     "Distance to edge"
+    ]
+   },
+   "p": 40,
+   "pic": {
+    "f": "1-ZOC9095bvvISqBEqH47MPM12_40pWEy/p/1-97-93ff1bd7.jpg",
+    "p": 40,
+    "w": 580,
+    "h": 620,
+    "cap": "Graph of a circle."
+   }
+  },
+  {
+   "h": "Square root functions only work with non-negative numbers.",
+   "t": "You cannot take the square root of a negative number and get a real result. If you have F(x) = sqrt(x - 5), the part inside must be 5 or greater. If x is less than 5, the function has no real value.",
+   "ex": "If you calculate the speed of a falling object based on time, the time cannot be negative.",
+   "slip": "Students think the domain is all real numbers. Always check that the inside is not negative.",
+   "key": "Inside the square root must be >= 0.",
+   "show": {
+    "k": "sum",
+    "title": "Domain of F(x) = sqrt(x - 5)",
+    "a": [
+     "x - 5 >= 0",
+     "x >= 5"
+    ],
+    "b": [
+     "Inside must be positive",
+     "Solve for x"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "Graphing relations on a coordinate plane",
+   "t": "Draw two perpendicular lines: the horizontal X-axis and vertical Y-axis. They meet at the origin O(0,0). To graph a relation, find pairs (x, y) that satisfy the relation and mark them as points on the grid.",
+   "ex": "Plot the points (0,0), (1,2), and (2,4) to visualize the relation y = 2x.",
+   "slip": "Students often forget that the axes must be perpendicular.",
+   "key": "Points (x, y) create the visual graph of a relation.",
+   "show": {
+    "k": "sum",
+    "title": "Plotting points for y = x",
+    "a": [
+     "Point (0,0)",
+     "Point (1,1)",
+     "Point (2,2)"
+    ],
+    "b": [
+     "Origin",
+     "x=1, y=1",
+     "x=2, y=2"
+    ]
+   },
+   "p": 38
+  },
+  {
+   "h": "Quadratic graphs form parabolas",
+   "t": "Quadratic functions like y = x^2 create a U-shaped curve called a parabola. These curves are symmetric about a vertical line passing through their peak or valley. The turning point is either the minimum or maximum value of the function.",
+   "ex": "The path of a cricket ball hit into the air follows a parabolic arc.",
+   "slip": "A parabola is not a V-shape; it is a smooth, rounded curve.",
+   "key": "Quadratic graphs are symmetric parabolas with a turning point.",
+   "show": {
+    "k": "tree",
+    "title": "Quadratic Graph Features",
+    "a": [
+     "Shape",
+     "Symmetry",
+     "Turning Point"
+    ],
+    "b": [
+     "Parabola",
+     "Vertical axis",
+     "Min or Max value"
+    ]
+   },
+   "p": 39
+  },
+  {
+   "h": "Graphing a half-circle",
+   "t": "The equation x^2 + y^2 = 25 describes a circle with radius 5. If we add the condition x >= 0, we only keep the right half of the circle. We plot points where x is positive to draw this shape.",
+   "ex": "Imagine a semi-circular archway at the entrance of a building in Dhaka.",
+   "slip": "The condition x >= 0 means the graph cannot exist on the left side of the Y-axis.",
+   "key": "x^2 + y^2 = r^2 with x >= 0 is a right half-circle.",
+   "show": {
+    "k": "sum",
+    "title": "Points for x^2 + y^2 = 25, x >= 0",
+    "a": [
+     "(0, 5)",
+     "(3, 4)",
+     "(5, 0)",
+     "(3, -4)",
+     "(0, -5)"
+    ],
+    "b": [
+     "Top edge",
+     "Upper quadrant",
+     "Rightmost point",
+     "Lower quadrant",
+     "Bottom edge"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Finding domain, range, and inverse for radical functions",
+   "t": "Ensure the expression inside the square root is never negative because real square roots require positive numbers. Set that expression greater than or equal to zero to find the domain. Swap x and y to find the inverse function formula.",
+   "ex": "For F(x) = sqrt(x minus 4), x cannot be less than 4, so domain starts at 4.",
+   "slip": "Students think square roots can take any negative number in real number domains.",
+   "key": "Radicand of a square root must be greater than or equal to zero.",
+   "show": {
+    "k": "sum",
+    "title": "Find domain of F(x) = sqrt(x minus 1)",
+    "a": [
+     "Condition: x minus 1 >= 0",
+     "Add 1 to both sides",
+     "Domain = {x : x >= 1}",
+     "Range = {y : y >= 0}"
+    ],
+    "b": [
+     "Radicand cannot be negative",
+     "Solve inequality for x",
+     "Set builder domain notation",
+     "Square root output values"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Evaluating composite expressions and verifying one-to-one functions",
+   "t": "Substitute the given expression inside the parentheses directly into every x of the function rule. Simplify algebraic terms carefully step by step. To test if it is one-to-one, set F(a) equal to F(b) and prove that a must equal b.",
+   "ex": "If g(x) = 3x, then g(2x + 1) equals 3(2x + 1), which simplifies to 6x + 3.",
+   "slip": "Students substitute into only the first term and forget to multiply the whole binomial.",
+   "key": "Replace every instance of x with the new input expression.",
+   "show": {
+    "k": "sum",
+    "title": "Evaluate F(x+1) for F(x) = 2x minus 1",
+    "a": [
+     "F(x) = 2x minus 1",
+     "Replace x with (x + 1)",
+     "F(x+1) = 2(x + 1) minus 1",
+     "F(x+1) = 2x + 2 minus 1 = 2x + 1"
+    ],
+    "b": [
+     "Given function rule",
+     "Substitution step",
+     "Expand brackets",
+     "Simplified final expression"
+    ]
+   },
+   "p": 44
+  },
+  {
+   "h": "Analyzing graph properties and finding inverses for creative questions",
+   "t": "Examine the graph of a relation to see if vertical lines intersect it more than once. If a vertical line hits two points, it is not a function. Find inverse functions by replacing F(x) with y, swapping x and y, and solving for y.",
+   "ex": "The inverse of linear function f(x) = 2x minus 3 is found by setting x = 2y minus 3, yielding (x+3)/2.",
+   "slip": "Students forget to restrict the domain of the inverse function to match the original range.",
+   "key": "To find an inverse, swap x and y and solve for y.",
+   "show": {
+    "k": "sum",
+    "title": "Find inverse of f(x) = sqrt(x minus 4)",
+    "a": [
+     "y = sqrt(x minus 4)",
+     "Swap x and y: x = sqrt(y minus 4)",
+     "Square both sides: x^2 = y minus 4",
+     "Inverse f^-1(x) = x^2 + 4"
+    ],
+    "b": [
+     "Write with y",
+     "Interchange variables",
+     "Remove square root",
+     "Solve for y"
+    ]
+   },
+   "p": 45
+  }
+ ],
+ "words": [
+  {
+   "w": "Set",
+   "m": "A well-defined collection of distinct objects."
+  },
+  {
+   "w": "Subset",
+   "m": "A set whose elements are all contained within another set."
+  },
+  {
+   "w": "Union",
+   "m": "Combining all elements from two sets without repetition."
+  },
+  {
+   "w": "Intersection",
+   "m": "The set containing only elements common to both sets."
+  },
+  {
+   "w": "Complement",
+   "m": "Elements in the universal set that are not in the given set."
+  },
+  {
+   "w": "Finite set",
+   "m": "A set with a countable number of elements."
+  },
+  {
+   "w": "Relation",
+   "m": "A subset of the Cartesian product of two nonempty sets."
+  },
+  {
+   "w": "Function",
+   "m": "A relation associating every input in X with one unique output in Y."
+  },
+  {
+   "w": "Domain",
+   "m": "The complete set of all input values X for a function."
+  },
+  {
+   "w": "Range",
+   "m": "The set of all actual output values hit in codomain Y."
+  },
+  {
+   "w": "Inverse",
+   "m": "A function that reverses the mapping from codomain back to domain."
+  },
+  {
+   "w": "Parabola",
+   "m": "The U-shaped curve graph of a quadratic function."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a universal set?",
+   "a": "A set containing all possible elements under discussion."
+  },
+  {
+   "q": "What is the formula for n(A union B)?",
+   "a": "n(A) + n(B) - n(A intersection B)"
+  },
+  {
+   "q": "What does A minus B mean?",
+   "a": "Elements in A that do not belong to B."
+  },
+  {
+   "q": "What is De Morgan's first law?",
+   "a": "(A union B)' = A' intersection B'"
+  },
+  {
+   "q": "What is the difference between domain and codomain?",
+   "a": "Domain is the set of all inputs, while codomain is the target set where outputs live."
+  },
+  {
+   "q": "When is a function one-one?",
+   "a": "When distinct inputs in the domain always produce distinct outputs in the range."
+  },
+  {
+   "q": "What shape does a quadratic function make on a graph?",
+   "a": "A smooth U-shaped or hill-shaped curve called a parabola."
+  },
+  {
+   "q": "What is the radius of the circle given by x squared + y squared = 25?",
+   "a": "5 units, because the square root of 25 is 5."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following represents the tabular method for square numbers less than 10?",
+   "o": [
+    "{1, 4, 9}",
+    "{1, 2, 3, 4}",
+    "{2, 4, 6, 8}",
+    "{1, 3, 9}"
+   ],
+   "a": 0,
+   "why": "{1, 4, 9} lists exact square numbers less than 10. {1, 2, 3, 4} lists natural numbers.",
+   "p": 6,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "If U = {1, 2, 3, 4, 5} and A = {2, 4}, what is A'?",
+   "o": [
+    "{1, 3, 5}",
+    "{2, 4}",
+    "{1, 2, 3, 4, 5}",
+    "{}"
+   ],
+   "a": 0,
+   "why": "A' contains elements in U not in A, which are {1, 3, 5}. {2, 4} is set A itself.",
+   "p": 9,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "If A = {1, 2} and B = {2, 3}, what is A union B?",
+   "o": [
+    "{1, 2, 3}",
+    "{2}",
+    "{1, 3}",
+    "{1, 2, 2, 3}"
+   ],
+   "a": 0,
+   "why": "Union combines all elements without repetition, giving {1, 2, 3}.",
+   "p": 10,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "If A = {1, 2, 3} and B = {2, 3, 4}, what is A intersection B?",
+   "o": [
+    "{2, 3}",
+    "{1, 4}",
+    "{1, 2, 3, 4}",
+    "{}"
+   ],
+   "a": 0,
+   "why": "Intersection keeps common elements 2 and 3. {1, 4} is incorrect.",
+   "p": 11,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "What is the Cartesian product A times B if A = {1} and B = {a}?",
+   "o": [
+    "{(1, a)}",
+    "{1, a}",
+    "{(a, 1)}",
+    "{1}."
+   ],
+   "a": 0,
+   "why": "Cartesian product yields ordered pairs like {(1, a)}.",
+   "p": 11,
+   "lv": 2,
+   "s": 25
+  },
+  {
+   "q": "According to De Morgan's Law, what is (A union B)'?",
+   "o": [
+    "A' intersection B'",
+    "A' union B'",
+    "A intersection B",
+    "A union B"
+   ],
+   "a": 0,
+   "why": "De Morgan's law states the complement of a union is the intersection of complements.",
+   "p": 14,
+   "lv": 1,
+   "s": 37
+  },
+  {
+   "q": "If n(A) = 20, n(B) = 15, and n(A intersection B) = 5, what is n(A union B)?",
+   "o": [
+    "30",
+    "35",
+    "25",
+    "20"
+   ],
+   "a": 0,
+   "why": "n(A union B) = 20 + 15 - 5 = 30. 35 forgets to subtract the intersection.",
+   "p": 20,
+   "lv": 3,
+   "s": 62
+  },
+  {
+   "q": "Which set is always a subset of any set A?",
+   "o": [
+    "The empty set empty set",
+    "Set A itself",
+    "The universal set U",
+    "Natural numbers N"
+   ],
+   "a": 0,
+   "why": "The empty set is a subset of every set. Set A is a subset of itself, but empty set is universal for all subsets.",
+   "p": 8,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "If A = {5, 6, 7} and B = {6, 7, 8}, what is A minus B?",
+   "o": [
+    "{5}",
+    "{6, 7}",
+    "{8}",
+    "{5, 6, 7, 8}"
+   ],
+   "a": 0,
+   "why": "A minus B removes elements of A found in B, leaving {5}.",
+   "p": 8,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "What kind of set is {x: x is a real number and x squared < 0}?",
+   "o": [
+    "An empty set",
+    "A finite set with 1 element",
+    "The set of natural numbers",
+    "An infinite set"
+   ],
+   "a": 0,
+   "why": "No real number squared is negative, so the set has no elements and is empty.",
+   "p": 8,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "If two sets have no common elements, they are called:",
+   "o": [
+    "Disjoint sets",
+    "Equivalent sets",
+    "Equal sets",
+    "Power sets"
+   ],
+   "a": 0,
+   "why": "Sets with an empty intersection are disjoint sets.",
+   "p": 11,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "If n(A) = 5, how many elements are in the power set P(A)?",
+   "o": [
+    "32",
+    "10",
+    "25",
+    "5"
+   ],
+   "a": 0,
+   "why": "The number of elements in P(A) is 2 to the power of n(A), which is 2^5 = 32.",
+   "p": 9,
+   "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "Which of the following describes a valid function from X to Y?",
+   "o": [
+    "One input pointing to two different outputs",
+    "Every input in X pointing to one and only one output in Y",
+    "Outputs having no connection to inputs",
+    "Codomain being smaller than domain"
+   ],
+   "a": 1,
+   "why": "A function strictly requires every element in the domain to map to one and only one element in the codomain.",
+   "p": 30,
+   "lv": 1,
+   "s": 82
+  },
+  {
+   "q": "If F(x) = 2x + 1, what is the image of x = 3?",
+   "o": [
+    "6",
+    "7",
+    "5",
+    "9"
+   ],
+   "a": 1,
+   "why": "Substitute x = 3 into 2(3) + 1 to get 7.",
+   "p": 30,
+   "lv": 2,
+   "s": 82
+  },
+  {
+   "q": "What is the range of f(x) = 2x + 1 when the domain is {-1, 0, 1}?",
+   "o": [
+    "{-2, 0, 2}",
+    "{-1, 1, 3}",
+    "{0, 1, 2}",
+    "{-1, 0, 1}"
+   ],
+   "a": 1,
+   "why": "Calculating f(-1) = -1, f(0) = 1, and f(1) = 3 gives the range {-1, 1, 3}.",
+   "p": 30,
+   "lv": 2,
+   "s": 85
+  },
+  {
+   "q": "How do you find the inverse function of f(x) = 3x + 1?",
+   "o": [
+    "Multiply by 3",
+    "Set y = 3x + 1 and solve for x in terms of y",
+    "Square the function",
+    "Take the reciprocal 1 / (3x + 1)"
+   ],
+   "a": 1,
+   "why": "To find an inverse, let y = f(x), solve for x to get x = (y - 1) / 3, and swap variables.",
+   "p": 32,
+   "lv": 2,
+   "s": 89
+  },
+  {
+   "q": "Why is f(x) = x squared not a one-one function over real numbers?",
+   "o": [
+    "Because it has no domain",
+    "Because both f(-1) and f(1) equal 1",
+    "Because it is a straight line",
+    "Because its range is negative"
+   ],
+   "a": 1,
+   "why": "A one-one function requires distinct inputs to give distinct outputs, but here -1 and 1 give the same output 1.",
+   "p": 35,
+   "lv": 3,
+   "s": 92
+  },
+  {
+   "q": "What condition must hold for a function to be onto?",
+   "o": [
+    "Range must be a subset of codomain",
+    "Range must equal codomain",
+    "Domain must equal range",
+    "Inputs must equal outputs"
+   ],
+   "a": 1,
+   "why": "An onto function requires every element in the codomain to be hit, meaning the range equals the codomain.",
+   "p": 37,
+   "lv": 1,
+   "s": 93
+  },
+  {
+   "q": "In the linear function equation y = mx + b, what does m represent?",
+   "o": [
+    "The y-intercept",
+    "The slope of the line",
+    "The radius",
+    "The domain"
+   ],
+   "a": 1,
+   "why": "In y = mx + b, m represents the slope or steepness of the linear graph.",
+   "p": 38,
+   "lv": 1,
+   "s": 95
+  },
+  {
+   "q": "What shape is the graph of the quadratic function y = x squared - 4x - 1?",
+   "o": [
+    "A straight line",
+    "A circle",
+    "A parabola",
+    "A square"
+   ],
+   "a": 2,
+   "why": "Quadratic equations of second degree always form a symmetrical parabolic curve.",
+   "p": 39,
+   "lv": 1,
+   "s": 96
+  },
+  {
+   "q": "What is the center and radius of the circle given by x squared + y squared = 16?",
+   "o": [
+    "Center (1, 1), radius 16",
+    "Center (0, 0), radius 4",
+    "Center (4, 4), radius 0",
+    "Center (0, 0), radius 16"
+   ],
+   "a": 1,
+   "why": "The equation x squared + y squared = r squared has center at origin (0, 0) and radius equal to square root of 16, which is 4.",
+   "p": 40,
+   "lv": 2,
+   "s": 97
+  },
+  {
+   "q": "What is the domain of F(x) = square root of x - 1?",
+   "o": [
+    "x < 1",
+    "x >= 1",
+    "All real numbers",
+    "x <= 0"
+   ],
+   "a": 1,
+   "why": "The expression inside the square root must be non-negative, so x - 1 >= 0, giving x >= 1.",
+   "p": 34,
+   "lv": 2,
+   "s": 98
+  }
+ ],
+ "fill": [
+  {
+   "t": "The set containing all elements under discussion is the ___ set.",
+   "o": [
+    "universal",
+    "empty",
+    "power"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "A set with no elements is called an ___ set.",
+   "o": [
+    "empty",
+    "equal",
+    "infinite"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "The intersection of sets A and B keeps only their ___ elements.",
+   "o": [
+    "common",
+    "different",
+    "odd"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "De Morgan's law states that (A union B)' equals A' ___ B'.",
+   "o": [
+    "intersection",
+    "union",
+    "minus"
+   ],
+   "a": 0,
+   "s": 37
+  },
+  {
+   "t": "A relation is a subset of the ___ product of two nonempty sets.",
+   "o": [
+    "Cartesian",
+    "linear",
+    "scalar"
+   ],
+   "a": 0,
+   "s": 80
+  },
+  {
+   "t": "A function associates every input with one and only ___ output.",
+   "o": [
+    "one",
+    "two",
+    "zero"
+   ],
+   "a": 0,
+   "s": 82
+  },
+  {
+   "t": "The complete set of all allowed input values is called the ___.",
+   "o": [
+    "domain",
+    "range",
+    "codomain"
+   ],
+   "a": 0,
+   "s": 83
+  },
+  {
+   "t": "The set of actual output values hit in the target set is the ___.",
+   "o": [
+    "range",
+    "domain",
+    "inverse"
+   ],
+   "a": 0,
+   "s": 85
+  },
+  {
+   "t": "An inverse function ___ the mapping from codomain back to domain.",
+   "o": [
+    "reverses",
+    "squares",
+    "doubles"
+   ],
+   "a": 0,
+   "s": 89
+  },
+  {
+   "t": "A function f is one-one if distinct inputs give ___ outputs.",
+   "o": [
+    "distinct",
+    "equal",
+    "zero"
+   ],
+   "a": 0,
+   "s": 92
+  },
+  {
+   "t": "An onto function has its range equal to its ___.",
+   "o": [
+    "codomain",
+    "domain",
+    "radius"
+   ],
+   "a": 0,
+   "s": 93
+  },
+  {
+   "t": "A linear function forms a straight line with slope m and y-intercept ___.",
+   "o": [
+    "b",
+    "r",
+    "c"
+   ],
+   "a": 0,
+   "s": 95
+  },
+  {
+   "t": "The graph of a quadratic function is a symmetrical curve called a ___.",
+   "o": [
+    "parabola",
+    "circle",
+    "line"
+   ],
+   "a": 0,
+   "s": 96
+  },
+  {
+   "t": "The equation x squared + y squared = r squared represents a ___.",
+   "o": [
+    "circle",
+    "parabola",
+    "line"
+   ],
+   "a": 0,
+   "s": 97
+  },
+  {
+   "t": "For F(x) = square root of x - 1, the domain requires x to be greater than or equal to ___.",
+   "o": [
+    "1",
+    "0",
+    "2"
+   ],
+   "a": 0,
+   "s": 98
+  }
+ ],
+ "match": [
+  [
+   "A union B",
+   "All elements from both sets"
+  ],
+  [
+   "A intersection B",
+   "Only common elements"
+  ],
+  [
+   "A minus B",
+   "Elements in A not in B"
+  ],
+  [
+   "A prime",
+   "Elements in U not in A"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Finite Sets",
+   "Infinite Sets"
+  ],
+  "items": [
+   [
+    "Set of days in a week",
+    0
+   ],
+   [
+    "Set of students in your school",
+    0
+   ],
+   [
+    "Set of natural numbers N",
+    1
+   ],
+   [
+    "Set of all integers Z",
+    1
+   ],
+   [
+    "Set of fingers on your hand",
+    0
+   ],
+   [
+    "Set of real numbers R",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to solve set word problems",
+  "items": [
+   "Identify universal and given sets",
+   "Draw and label the Venn diagram",
+   "Write down known element counts",
+   "Apply set formulas for union or intersection",
+   "Calculate the final answer"
+  ]
+ },
+ "written": [
+  {
+   "stem": "In a survey of 60 students in a Dhaka school, 40 like football, 30 like cricket, and 10 like neither sport.",
+   "parts": [
+    {
+     "q": "State the formula relating total students to football and cricket fans.",
+     "m": 1,
+     "a": "n(U) = n(F union C) + neither"
+    },
+    {
+     "q": "Find the number of students who like at least one of the two sports.",
+     "m": 2,
+     "a": "60 - 10 = 50 students."
+    },
+    {
+     "q": "Calculate the number of students who like both football and cricket.",
+     "m": 3,
+     "a": "n(F intersection C) = 40 + 30 - 50 = 20 students."
+    },
+    {
+     "q": "Find the number of students who like only football.",
+     "m": 4,
+     "a": "n(F minus C) = n(F) - n(F intersection C) = 40 - 20 = 20 students."
+    }
+   ]
+  },
+  {
+   "stem": "Let U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A = {2, 4, 6, 8, 10}, and B = {3, 6, 9}.",
+   "parts": [
+    {
+     "q": "Find the complement set A prime.",
+     "m": 1,
+     "a": "A' = {1, 3, 5, 7, 9}"
+    },
+    {
+     "q": "Find the union of sets A and B.",
+     "m": 2,
+     "a": "A union B = {2, 3, 4, 6, 8, 9, 10}"
+    },
+    {
+     "q": "Verify De Morgan's Law (A union B)' = A' intersection B' by finding A' intersection B'.",
+     "m": 3,
+     "a": "A' = {1, 3, 5, 7, 9}, B' = {1, 2, 4, 5, 7, 8, 10}, their intersection is {1, 5, 7}."
+    },
+    {
+     "q": "Calculate the set difference A minus B and state its element count.",
+     "m": 4,
+     "a": "A - B = {2, 4, 8, 10}, with 4 elements."
+    }
+   ]
+  },
+  {
+   "stem": "Consider the function f(x) = 3x + 5 mapping real numbers to real numbers.",
+   "parts": [
+    {
+     "q": "Find the value of f(2).",
+     "m": 1,
+     "a": "f(2) = 3(2) + 5 = 6 + 5 = 11."
+    },
+    {
+     "q": "Find the pre-image of 14 under this function.",
+     "m": 2,
+     "a": "Set 3x + 5 = 14. Then 3x = 9, so x = 3."
+    },
+    {
+     "q": "Show that the function is one-one.",
+     "m": 3,
+     "a": "Assume f(x1) = f(x2). Then 3x1 + 5 = 3x2 + 5. Subtract 5 to get 3x1 = 3x2, and divide by 3 to get x1 = x2. Thus it is one-one."
+    },
+    {
+     "q": "Find the inverse function f inverse(x).",
+     "m": 4,
+     "a": "Let y = 3x + 5. Then 3x = y - 5, so x = (y - 5) / 3. Swapping variables gives f inverse(x) = (x - 5) / 3."
+    }
+   ]
+  },
+  {
+   "stem": "A relation is given by the equation x squared + y squared = 25.",
+   "parts": [
+    {
+     "q": "What geometrical shape does this relation represent on coordinate axes?",
+     "m": 1,
+     "a": "A circle centered at the origin."
+    },
+    {
+     "q": "Determine the radius of this geometrical shape.",
+     "m": 2,
+     "a": "The radius squared is 25, so the radius r = square root of 25 = 5 units."
+    },
+    {
+     "q": "Check if the point (3, 4) lies on this graph.",
+     "m": 3,
+     "a": "Substitute x = 3 and y = 4 into the equation: 3 squared + 4 squared = 9 + 16 = 25, which matches the right side. Thus (3, 4) lies on the graph."
+    },
+    {
+     "q": "Explain why this relation is not a function of x.",
+     "m": 4,
+     "a": "For a single input like x = 0, the equation gives y squared = 25, meaning y can be 5 or -5. Since one input gives two outputs, it fails the vertical line test and is not a function."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at the students in your classroom. Can you classify them into subsets based on who wears glasses and who does not?",
+  "If your family members like different types of pithas, how would you represent the union of liked pithas using sets?",
+  "Look at the bus ticket counters in your town; how does each ticket number relate to a passenger name like a function?",
+  "Observe the parabolic shape of suspension bridges or arches around Bangladesh; how do they resemble quadratic graphs?"
+ ],
+ "scenes": [
+  {
+   "m": "balance",
+   "at": 57,
+   "say": "Notice how counting finite elements balances equal correspondences on both sides."
+  },
+  {
+   "m": "circle",
+   "at": 97,
+   "say": "Explore how changing the radius and center coordinates shifts the circle on the coordinate axes."
+  }
+ ],
+ "acts": [
+  {
+   "k": "pickall",
+   "at": 8,
+   "title": "Tap every number that belongs to the integer set Z",
+   "text": "Check whether each number is a positive whole number, negative whole number, or zero.",
+   "options": [
+    {
+     "t": "-7",
+     "ok": true,
+     "say": "Negative whole numbers belong to the integer set Z."
+    },
+    {
+     "t": "0",
+     "ok": true,
+     "say": "Zero is an integer in Z."
+    },
+    {
+     "t": "15",
+     "ok": true,
+     "say": "Positive whole numbers are integers in Z."
+    },
+    {
+     "t": "3/4",
+     "ok": false,
+     "say": "Fractions with non-integer values belong to rational numbers Q, not integers Z."
+    },
+    {
+     "t": "-2.5",
+     "ok": false,
+     "say": "Decimals with non-zero fractional parts are not integers."
+    },
+    {
+     "t": "100",
+     "ok": true,
+     "say": "100 is an integer in Z."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 82,
+   "title": "Is it a function?",
+   "text": "You are a ticket seller. One customer asks for a ticket. You give them two different seat numbers for the same price. Is this a valid function?",
+   "options": [
+    {
+     "t": "Yes, it is a function.",
+     "ok": false,
+     "say": "No, a function must give exactly one output for one input."
+    },
+    {
+     "t": "No, it is not a function.",
+     "ok": true,
+     "say": "Correct! One input (the request) cannot lead to two different outputs (seat numbers)."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.75,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 11,
+   "x": 0.8,
+   "y": 0.15,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 11,
+   "x": 0.8,
+   "y": 0.55,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 20,
+   "x": 0.5,
+   "y": 0.36,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 32,
+   "x": 0.487,
+   "y": 0.657,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 34,
+   "x": 0.501,
+   "y": 0.655,
+   "k": "q",
+   "i": 21
+  },
+  {
+   "p": 35,
+   "x": 0.501,
+   "y": 0.425,
+   "k": "q",
+   "i": 16
+  },
+  {
+   "p": 37,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 39,
+   "x": 0.7,
+   "y": 0.15,
+   "k": "q",
+   "i": 19
+  },
+  {
+   "p": 40,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "3d",
+   "i": 1
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "A set is a well-defined collection of objects called elements.",
+   "pages": [
+    6,
+    24
+   ]
+  },
+  {
+   "at": 76,
+   "h": "Finding set intersections using multiples for indexed sets like An",
+   "pages": [
+    25,
+    45
+   ]
+  }
+ ]
+}

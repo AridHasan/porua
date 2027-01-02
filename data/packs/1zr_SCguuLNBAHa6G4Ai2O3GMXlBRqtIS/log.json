@@ -1,0 +1,254 @@
+{
+ "1": {
+  "at": "2027-01-02T17:33:47.599Z",
+  "title": "Agricultural Technology",
+  "from": 6,
+  "to": 47,
+  "pages": 42,
+  "read": 42,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 19,
+    "steps": 31,
+    "q": 12,
+    "asked": 12,
+    "d3": 0
+   },
+   {
+    "from": 20,
+    "to": 33,
+    "steps": 35,
+    "q": 10,
+    "asked": 10,
+    "d3": 1
+   },
+   {
+    "from": 34,
+    "to": 47,
+    "steps": 33,
+    "q": 8,
+    "asked": 10,
+    "d3": 0
+   }
+  ],
+  "steps": 99,
+  "q": 30,
+  "d3": 1,
+  "pagesAdded": [
+   6,
+   11,
+   12,
+   13,
+   14,
+   23,
+   35,
+   36,
+   40,
+   44,
+   45,
+   46,
+   47
+  ],
+  "facts": 90,
+  "added": 70,
+  "found": [
+   {
+    "p": 6,
+    "t": "Agricultural activities and technology are complementary with each other, and methods and processes of agricultural activities are termed as agricultural technology."
+   },
+   {
+    "p": 6,
+    "t": "Land preparation, increased productivity, features of soil for different crops, soil fertility, soil erosion, seed preservation, pest control and mechanization of farm work are key topics in agricultu"
+   },
+   {
+    "p": 7,
+    "t": "Soils of Bangladesh are formed by the siltation of the Ganges, Brahmaputra and Meghna, and most are loose, light, dusty and cultivable."
+   },
+   {
+    "p": 9,
+    "t": "Jute grows well in silty fertile land of rivers like the Brahmaputra, Jamuna and Meghna, and deep silty soil of river estuaries."
+   },
+   {
+    "p": 9,
+    "t": "Pulses grow well in loamy, sandy loam, clay loam and silty loam soils of high and medium land where water can be easily drained out in neutral or alkaline calcareous soil."
+   },
+   {
+    "p": 9,
+    "t": "Potatoes require loam and sandy-loam soil that is well-aerated, soft, loose, rich in organic matter with a pH of 6.0-7.0."
+   },
+   {
+    "p": 9,
+    "t": "Tomatoes can be cultivated in any type of soil except sandy and mixed soil, needing a nearly neutral pH."
+   },
+   {
+    "p": 10,
+    "t": "Soil properties mean soil classes, organic matter content, potash containing minerals, soil pH and soil topography."
+   },
+   {
+    "p": 11,
+    "t": "Rainfed Rabi crops include Wheat, Radish, Tomato, Cauliflower, Cabbage, Okra, Chili and Groundnut, while irrigated Rabi crops include Boro, Sugarcane, Potato, Onion, Garlic and Mustard."
+   },
+   {
+    "p": 12,
+    "t": "Clay soil region has medium high and medium low land that is clayey with moderate to high organic matter and moderate potash, where rice is the main rainfed and irrigated crop."
+   },
+   {
+    "p": 12,
+    "t": "Barind and Madhupur tract has high and medium high land with loamy soil, low organic matter, low potash and pH 5.5-6.5."
+   },
+   {
+    "p": 15,
+    "t": "Land preparation varies by crop, such as transplanting seedlings for boro and transplant aman rice, direct broadcasting for broadcast aus rice, and 3-4 ploughings followed by harrowing to make soil fr"
+   },
+   {
+    "p": 15,
+    "t": "Lentil and gram cultivation requires only one or two ploughings in silty soil after draining out water from lowlying areas."
+   },
+   {
+    "p": 16,
+    "t": "Khana's proverb states sixteen ploughings for radish, half for tula, half of that for dhan, and no ploughing for paan."
+   },
+   {
+    "p": 20,
+    "t": "Natural soil erosion has occurred since the beginning of the earth."
+   },
+   {
+    "p": 20,
+    "t": "It is part of the natural soil formation process."
+   },
+   {
+    "p": 20,
+    "t": "Rainfall erosion in Bangladesh is further divided into sheet erosion, rill erosion, channel erosion, and river bank erosion."
+   },
+   {
+    "p": 21,
+    "t": "Wind erosion occurs when strong air currents transport soil, especially in plain lands with little vegetation and light, sandy soil."
+   },
+   {
+    "p": 22,
+    "t": "Air erosion reduces fertility in desert regions and northern Bangladesh like Dinajpur-Rajshahi."
+   },
+   {
+    "p": 22,
+    "t": "Man-made soil erosion is caused by agricultural activities like tillage, irrigation, and drainage."
+   },
+   {
+    "p": 22,
+    "t": "Demerits of soil erosion include loss of soil fertility, reduced plant nutrients, filling of rivers and canals causing floods, and navigation problems."
+   },
+   {
+    "p": 24,
+    "t": "Crops like Groundnut and Black Gram cover the soil and prevent erosion, while Sugarcane and Rice do not."
+   },
+   {
+    "p": 25,
+    "t": "Seed preservation includes all operations from production to marketing."
+   },
+   {
+    "p": 26,
+    "t": "Seed production requires cultivating only for seed, avoiding other varieties, using reliable sources, removing off-types, and proper harvesting."
+   },
+   {
+    "p": 27,
+    "t": "Seed drying duration depends on moisture content, air temperature, humidity, air velocity, and amount of seed."
+   },
+   {
+    "p": 27,
+    "t": "Seed processing involves separating seeds after harvest and dividing them by size."
+   },
+   {
+    "p": 28,
+    "t": "Moisture test uses the formula: (Weight before drying - Weight after drying) / Weight before drying * 100."
+   },
+   {
+    "p": 29,
+    "t": "Seed marketing requires providing information like variety, amount, certification, germination percentage, purity, moisture, and price."
+   },
+   {
+    "p": 30,
+    "t": "Neem leaves or roots are mixed with seeds to repel insects."
+   },
+   {
+    "p": 30,
+    "t": "Rice Gola is used for rice, sealed with cowdung and soil."
+   },
+   {
+    "p": 30,
+    "t": "Dhol is a round bamboo basket coated with cowdung and soil."
+   },
+   {
+    "p": 30,
+    "t": "Polythene bags (5kg) invented by RDRS are used for airtight storage."
+   },
+   {
+    "p": 31,
+    "t": "Motka is a thick, durable earthen pot used for seed storage, sealed with a lid and coating."
+   },
+   {
+    "p": 31,
+    "t": "Fish feed is expensive (60% of total cost)."
+   },
+   {
+    "p": 31,
+    "t": "Ingredients include Rice Polish, Wheat Bran, Oil Cakes, and Fish meal."
+   },
+   {
+    "p": 32,
+    "t": "Humidity (>65% causes fungus)."
+   },
+   {
+    "p": 32,
+    "t": "High temperature deteriorates nutrients and aids insect growth."
+   },
+   {
+    "p": 32,
+    "t": "Sunlight destroys vitamins."
+   },
+   {
+    "p": 33,
+    "t": "Surplus green grass in rainy season can be made into hay."
+   },
+   {
+    "p": 33,
+    "t": "Leguminous grasses like Kheshari and Black Gram are suitable for hay."
+   }
+  ],
+  "left": [],
+  "readIn": 217,
+  "writtenIn": 744,
+  "by": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    3,
+    55,
+    542
+   ],
+   "3d": [
+    3,
+    18,
+    27
+   ],
+   "add": [
+    8,
+    73,
+    86
+   ],
+   "check": [
+    10,
+    23,
+    323
+   ]
+  },
+  "score": 98,
+  "before": 87,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 81,
+  "ex": 99,
+  "v": 2
+ }
+}

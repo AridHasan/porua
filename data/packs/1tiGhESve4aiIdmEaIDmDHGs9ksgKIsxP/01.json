@@ -1,0 +1,1075 @@
+{
+ "book": "1tiGhESve4aiIdmEaIDmDHGs9ksgKIsxP",
+ "no": 1,
+ "title": "Geography and Environment",
+ "lang": "en",
+ "from": 6,
+ "to": 13,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:20:28.363Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do people build houses differently in the hills of Sylhet compared to the floodplains of Dhaka?",
+ "goal": "You can explain the concepts of geography and environment, describe their branches and scope, and analyze how humans and nature interact.",
+ "summary": [
+  {
+   "h": "Geography is the study of Earth as our human home",
+   "t": "Look around your village or town in Bangladesh and see the fields, rivers, and houses where people live. The word geography comes from Geo meaning Earth and graphy meaning description. Eratosthenes first used this term to describe our planet. Professor E. A. Macnee defined geography as the study of Earth as a human habitat.",
+   "ex": "When you observe farmers growing crops in the fertile soil of Bengal, you are looking at Earth as a human habitat.",
+   "slip": "Many think geography is only about memorizing map locations, but it is the deep study of Earth as our home.",
+   "key": "Geography is the description and study of Earth as a human habitat.",
+   "show": {
+    "k": "flow",
+    "title": "Meaning of Geography",
+    "a": [
+     "Geo",
+     "graphy",
+     "Eratosthenes",
+     "Macnee"
+    ],
+    "b": [
+     "Earth",
+     "Description",
+     "First used the term",
+     "Defined as human habitat"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The solar system and your village are both parts of your environment",
+   "t": "Look at the stars at night or the trees in your village. Everything around you makes up your environment. It includes the vast solar system above and the soil beneath your feet. Geography helps us understand how these parts connect to our daily lives.",
+   "ex": "The sun provides light for your crops, linking the solar system directly to your village farm.",
+   "slip": "People think environment is only nature. It includes everything around us, including our homes and schools.",
+   "key": "Environment is the sum of everything around us, from the stars to our village.",
+   "show": {
+    "k": "tree",
+    "title": "Parts of our environment",
+    "a": [
+     "Cosmic level",
+     "Local level"
+    ],
+    "b": [
+     "The solar system",
+     "Your village scene"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1tiGhESve4aiIdmEaIDmDHGs9ksgKIsxP/p/1-1-cbac1485.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 591,
+    "cap": "Solar system parts"
+   }
+  },
+  {
+   "h": "Different scholars define geography through nature and human life.",
+   "t": "Think about how different teachers describe the same classroom. Similarly, famous scholars defined geography in different ways. Professor L. Dudley Stamp focused on Earth and its inhabitants, while Carl Ritter called it the science of Earth. Alexander von Humboldt is known as the founder of modern geography.",
+   "ex": "Just as scholars see geography differently, you might see your village as a place for farming, while your friend sees it as a place for trade.",
+   "key": "Humboldt founded modern geography while Stamp and Ritter described its core focus.",
+   "show": {
+    "k": "compare",
+    "title": "Views of Geography | Scholars",
+    "a": [
+     "Focus of study",
+     "Founder of modern geography",
+     "Science of Earth"
+    ],
+    "b": [
+     "Earth and inhabitants",
+     "Alexander von Humboldt",
+     "Carl Ritter"
+    ],
+    "c": [
+     "Human habitat",
+     "Unknown",
+     "Unknown"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Scholars define geography by how Earth changes and how we adapt",
+   "t": "Richard Hartshorne said geography is about the changing nature of Earth's surface over time. The Academy of Sciences in 1965 defined it as how natural elements are organized. It also looks at how people adjust their lives to these natural surroundings.",
+   "ex": "Farmers in Bangladesh change their planting times when the monsoon rains arrive later than usual.",
+   "slip": "Geography is not just memorizing maps; it is studying how the world changes and how we live.",
+   "key": "Geography is the study of Earth's changes and human adaptation.",
+   "p": 7
+  },
+  {
+   "h": "Human activity transforms the natural environment",
+   "t": "When people build houses or clear forests, the environment changes significantly. These actions alter the land and affect local weather patterns. We are not just living in the environment; we are actively reshaping it every day.",
+   "ex": "Building a new road in your village changes how water flows during the rainy season.",
+   "slip": "Some think nature is static. Nature is constantly changing because of human and natural forces.",
+   "key": "Human activities like building and clearing directly change our environment.",
+   "show": {
+    "k": "flow",
+    "title": "Human impact on environment",
+    "a": [
+     "Human action",
+     "Direct result",
+     "Environmental change"
+    ],
+    "b": [
+     "Clearing forests",
+     "Loss of trees",
+     "Changed local climate"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Geography is divided into Physical and Human Geography",
+   "t": "Observe the rivers flowing naturally and the roads built by people in your district. Geography uncovers the causal relationship between people and their environment. It is broadly divided into Physical Geography, which studies the natural environment and landforms, and Human Geography, which studies how people live and make a living.",
+   "ex": "Monsoon rainfall is studied in physical geography, while the rice markets in Dhaka are studied in human geography.",
+   "slip": "Some think geography only looks at nature, ignoring human activities like trade and settlements.",
+   "key": "Geography splits into physical environment study and human activity study.",
+   "show": {
+    "k": "tree",
+    "title": "Branches of Geography",
+    "a": [
+     "Physical Geography",
+     "Human Geography"
+    ],
+    "b": [
+     "Landforms and climate",
+     "How people live and work"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Physical geography includes geomorphology, climatology, and oceanography",
+   "t": "Feel the warm sun and watch the monsoon clouds bring heavy rain to Bangladesh. Climatology studies these long-term weather patterns. Geomorphology studies natural changes in surface relief, soil geography studies the crust layer, and oceanography studies marine resources and seawater properties.",
+   "ex": "The coastal tides of the Bay of Bengal are studied under oceanography.",
+   "key": "Physical geography covers climate, landforms, soil, and oceans.",
+   "show": {
+    "k": "flow",
+    "title": "Physical Geography Branches",
+    "a": [
+     "Climatology",
+     "Geomorphology",
+     "Soil Geography",
+     "Oceanography"
+    ],
+    "b": [
+     "Weather patterns",
+     "Surface relief changes",
+     "Surface soil layer",
+     "Seas and marine resources"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The scope of geography covers both nature and society",
+   "t": "Geography has grown to include many sciences to explain our complex world. It uses geomorphology for land, meteorology for weather, and oceanography for seas. It also borrows from sociology, economics, and political science to understand human behavior.",
+   "ex": "A geographer might study how soil science helps a farmer grow more rice for the economy.",
+   "slip": "Geography is not just one subject. It is a bridge between natural sciences and social sciences.",
+   "key": "Geography connects physical sciences and social sciences to explain our world.",
+   "show": {
+    "k": "tree",
+    "title": "The broad scope of geography",
+    "a": [
+     "Physical sciences",
+     "Social sciences"
+    ],
+    "b": [
+     "Geomorphology, meteorology, oceanography",
+     "Sociology, economics, political science"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Specialized branches of geography study specific life and activities",
+   "t": "Biogeography tracks where animals and plants live. Economic geography looks at agriculture, livestock, and trade. Population geography examines how many people live in a place and why. Regional geography focuses on the unique features of one specific area.",
+   "ex": "Studying the Sundarbans is regional geography, while tracking tiger habitats is biogeography.",
+   "slip": "These branches are not separate; they all overlap to give a full picture of a region.",
+   "key": "Each branch of geography focuses on a different part of our life and world.",
+   "show": {
+    "k": "parts",
+    "title": "Specialized branches",
+    "a": [
+     "Biogeography",
+     "Economic",
+     "Population",
+     "Regional"
+    ],
+    "b": [
+     "Animal and plant distribution",
+     "Agriculture and trade",
+     "Growth and effects",
+     "Specific area features"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Geography connects many different fields of study",
+   "t": "Think of your village and how it relies on the soil, the weather, and the people. Geography is no longer just about maps; it now includes many sciences to explain our world. It connects the study of land, air, water, and even how societies and governments work. This wide range of topics is called the scope of geography.",
+   "ex": "When a farmer chooses a crop, he uses soil science, economics, and meteorology together.",
+   "slip": "Students often think geography is only about countries and capitals. It is actually the study of all systems interacting on Earth.",
+   "key": "Geography links nature and human society through many specialized sciences.",
+   "show": {
+    "k": "parts",
+    "title": "The expanded scope of geography",
+    "a": [
+     "Geomorphology",
+     "Meteorology",
+     "Oceanography",
+     "Soil Science",
+     "Zoology",
+     "Sociology",
+     "Economics",
+     "Political Science"
+    ],
+    "b": [
+     "Study of landforms",
+     "Study of weather",
+     "Study of oceans",
+     "Study of earth crust",
+     "Study of animals",
+     "Study of society",
+     "Study of wealth",
+     "Study of government"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Physical geography describes the natural systems of Earth",
+   "t": "Look outside at the ground, the clouds, and the nearby river. These are the natural parts of our environment that physical geography studies. It focuses on how landforms, the atmosphere, and water bodies create our climate. Understanding these physical systems helps us know why places are hot, cold, wet, or dry.",
+   "ex": "The Padma River is part of the hydrosphere, while the hills of Sylhet are part of the landforms.",
+   "slip": "Some confuse climate with weather. Weather is what happens today, while climate is the pattern over many years.",
+   "key": "Physical geography is the study of Earth's natural environment and its processes.",
+   "show": {
+    "k": "tree",
+    "title": "Components of Physical Geography",
+    "a": [
+     "Landforms",
+     "Atmosphere",
+     "Hydrosphere",
+     "Climate"
+    ],
+    "b": [
+     "Mountains and plains",
+     "Air around Earth",
+     "All water bodies",
+     "Long-term weather patterns"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Human geography covers economic, population, political, and urban branches.",
+   "t": "Look at the busy markets and growing towns in Bangladesh. Economic geography studies how we grow crops and trade goods. Population geography looks at how many people live in an area and why they move. Political geography maps out our borders and government, while urban geography studies how our cities expand and change.",
+   "ex": "When you see a new road being built to connect a market to a town, you are witnessing urban and economic geography in action.",
+   "key": "Human geography analyzes how people live, work, and organize their societies.",
+   "show": {
+    "k": "tree",
+    "title": "Human Geography Branches",
+    "a": [
+     "Economic",
+     "Population",
+     "Political",
+     "Urban"
+    ],
+    "b": [
+     "Farming and selling",
+     "Growth and movement",
+     "Borders and laws",
+     "Cities and towns"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Modern geography uses data, transport, and safety planning",
+   "t": "Quantitative geography uses math models to test ideas. Transport geography studies how people and goods move across land. Disaster management focuses on reducing damage from floods or storms. We teach geography and environment together to solve these real-world problems.",
+   "ex": "Using math to predict flood paths helps the government plan safer roads in coastal Bangladesh.",
+   "slip": "Math is not separate from geography; it is a tool to make our predictions more accurate.",
+   "key": "Geography uses math and planning to make our lives safer and more prosperous.",
+   "show": {
+    "k": "parts",
+    "title": "Modern tools and focus",
+    "a": [
+     "Quantitative",
+     "Transport",
+     "Disaster Management"
+    ],
+    "b": [
+     "Math models",
+     "Movement of goods",
+     "Reducing damage"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Environment is the sum of biotic and abiotic conditions.",
+   "t": "Step outside and feel the air, see the trees, and touch the soil. Everything around you makes up your environment. It includes living things like plants and animals, which we call biotic elements. It also includes non-living things like sunlight and water, which we call abiotic elements. C. C. Park defined the environment as the total of all these conditions at a specific time and place.",
+   "ex": "A village pond has fish and water lilies (biotic) living in water under the sun (abiotic), forming a complete environment.",
+   "slip": "Many think environment is only nature, but it includes all surrounding conditions including human-made ones.",
+   "key": "Environment is the sum of living biotic and non-living abiotic conditions.",
+   "show": {
+    "k": "compare",
+    "title": "Biotic | Abiotic",
+    "a": [
+     "Definition",
+     "Examples",
+     "Source"
+    ],
+    "b": [
+     "Living elements",
+     "Plants and animals",
+     "Biological"
+    ],
+    "c": [
+     "Non-living elements",
+     "Soil and water",
+     "Physical"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Geography helps us solve global and local challenges",
+   "t": "Studying geography helps us understand land formation and the origin of life. It explains why natural disasters happen and how to handle global warming. It also helps us manage marine resources and improve economic prosperity for all.",
+   "ex": "Understanding marine resources helps Bangladesh manage fishing in the Bay of Bengal sustainably.",
+   "slip": "Geography is not just about the past. It is essential for planning our future and survival.",
+   "key": "Geography provides the knowledge to solve environmental and economic problems.",
+   "show": {
+    "k": "flow",
+    "title": "Why we study geography",
+    "a": [
+     "Understand nature",
+     "Analyze changes",
+     "Solve problems"
+    ],
+    "b": [
+     "Landforms and life",
+     "Disasters and warming",
+     "Economic and marine resources"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The environment is physical and social.",
+   "t": "Think about the natural river near your home and the language you speak with your neighbors. The physical environment is the natural world of land, water, and air. The social environment is created by human behavior, our customs, our education, and our economy. Geography connects these by showing how our social lives depend on the physical world.",
+   "ex": "The fertile soil of Bangladesh is part of the physical environment, while the celebration of Pohela Boishakh is part of the social environment.",
+   "key": "Environment consists of both natural physical elements and human-created social elements.",
+   "show": {
+    "k": "compare",
+    "title": "Physical | Social",
+    "a": [
+     "Origin",
+     "Components",
+     "Example"
+    ],
+    "b": [
+     "Natural",
+     "Land and water",
+     "River and soil"
+    ],
+    "c": [
+     "Human-made",
+     "Customs and laws",
+     "Language and trade"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Studying geography helps solve real-world problems.",
+   "t": "Think about how cyclones and floods damage homes in coastal Bangladesh. Geography helps us understand why these disasters happen and how to manage them. By using tools like GIS, we can map danger zones and plan better. This knowledge helps us protect our economy, manage our climate, and keep people safe from natural disasters.",
+   "ex": "Using a weather forecast to move people to a cyclone shelter before a storm hits is a practical application of geographic knowledge.",
+   "slip": "Some believe geography has no practical use, but it is vital for disaster management and planning.",
+   "key": "Geography knowledge guides disaster management, climate planning, and modern technology.",
+   "show": {
+    "k": "compare",
+    "title": "Problem | Solution",
+    "a": [
+     "Cyclone damage",
+     "Global warming",
+     "Urban growth"
+    ],
+    "b": [
+     "Loss of homes",
+     "Rising temperatures",
+     "Crowded cities"
+    ],
+    "c": [
+     "Disaster management",
+     "Climate planning",
+     "GIS mapping"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Biogeography links the living world with the physical earth",
+   "t": "Look at a forest in the Sundarbans and the animals living there. These living things depend on the soil, water, and climate of that specific place. Biogeography is the study of how plants and animals are distributed across the earth. It explains why certain species thrive in specific environments and struggle in others.",
+   "ex": "The Sundari tree grows well in the saline soil of the coast but would die in the dry hills of Sylhet.",
+   "slip": "Students often think plants grow anywhere. Actually, they are strictly limited by soil and climate.",
+   "key": "Biogeography maps where life lives and why.",
+   "show": {
+    "k": "tree",
+    "title": "Components of Biogeography",
+    "a": [
+     "Flora",
+     "Fauna",
+     "Habitat"
+    ],
+    "b": [
+     "Sundari trees in salty soil",
+     "Royal Bengal Tiger in mangroves",
+     "The physical home of species"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Geography connects human actions to the physical landscape",
+   "t": "Think about why houses in Sylhet have sloped roofs while those in Dhaka are often flat. People build settlements based on the rain, flood levels, and available materials in their area. Geography helps us apply these physical facts to plan better human activities. It turns raw data about nature into useful knowledge for building our communities.",
+   "ex": "Building a house on a high plinth in a flood-prone village is a geographical decision to save lives.",
+   "slip": "People think geography is just memorizing maps. It is actually a tool for solving daily survival problems.",
+   "key": "Geography uses nature to guide human living.",
+   "show": {
+    "k": "flow",
+    "title": "From Nature to Settlement",
+    "a": [
+     "Observe terrain",
+     "Assess climate",
+     "Choose materials",
+     "Build settlement"
+    ],
+    "b": [
+     "See if land is high or low",
+     "Check for heavy rain or heat",
+     "Use bamboo, brick, or wood",
+     "Create a safe home"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Geography helps us plan where and how we live",
+   "t": "Have you noticed why houses are built on higher ground in flood-prone areas? We use geographical concepts to decide where to build settlements safely. By studying biogeography and the physical landscape, we learn how to adapt our lives to nature. This application of knowledge is why geography is essential for human survival.",
+   "ex": "Engineers use geographical data to build cyclone shelters in coastal districts like Bhola.",
+   "slip": "People think geography is just for exams. In reality, it is a tool for daily survival and planning.",
+   "key": "Geographical knowledge allows us to live safely within our natural environment.",
+   "show": {
+    "k": "flow",
+    "title": "Applying geography to human life",
+    "a": [
+     "Observe landscape",
+     "Study living things",
+     "Analyze risks",
+     "Build settlements"
+    ],
+    "b": [
+     "Check the soil and terrain",
+     "Understand local plants and animals",
+     "Identify flood or storm paths",
+     "Place homes in safe areas"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Creative questions test how physical and human elements shape our lives",
+   "t": "Look around your village or town and see how rivers shape farming and roads. When exam questions ask you to think about this, they want you to connect nature and people. Such creative questions require analyzing the effects of physical and human elements on life. You must show how landforms, rivers, and human actions change our daily survival.",
+   "ex": "In Sirajganj, people build houses on earthen mounds because annual river erosion threatens their homesteads.",
+   "slip": "Students think creative questions are just guessing. In fact, they require logical links between nature and human life.",
+   "key": "Creative questions link physical nature and human actions.",
+   "show": {
+    "k": "flow",
+    "title": "Analyzing physical and human effects",
+    "a": [
+     "Physical element",
+     "Human response",
+     "Combined effect"
+    ],
+    "b": [
+     "Monsoon floods hit lowlands",
+     "Farmers raise house plinths",
+     "Safe living during floods"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1tiGhESve4aiIdmEaIDmDHGs9ksgKIsxP/p/1-20-3e193765.jpg",
+    "p": 13,
+    "w": 720,
+    "h": 238,
+    "cap": "Table of geography groups"
+   }
+  },
+  {
+   "h": "Short-answer questions cover precise definitions by Humboldt and C. C. Park",
+   "t": "Open your geography book and read the exact words left by early thinkers. Alexander von Humboldt called geography the science of earth and its inhabitants together. Later, C. C. Park defined environment as the sum of total conditions that surround an organism at a given point in space and time. Examiners expect you to write these definitions word for word without changing them.",
+   "ex": "When asked in an SSC test, write Park's definition mentioning space and time explicitly.",
+   "slip": "Many mix up Humboldt and Park. Humboldt studied the earth and people, while Park focused on surrounding environmental conditions.",
+   "key": "Humboldt links earth and inhabitants; Park defines environmental conditions.",
+   "show": {
+    "k": "compare",
+    "title": "Humboldt | C. C. Park",
+    "a": [
+     "Main focus",
+     "Target subject"
+    ],
+    "b": [
+     "Earth and inhabitants",
+     "Science of geography"
+    ],
+    "c": [
+     "Total conditions",
+     "Environment surrounding organisms"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Short-answer questions also cover topics in economic and political geography",
+   "t": "Think about where the jute mills and rice markets are built in Bangladesh. Economic geography studies how people earn their living, farm, and trade goods across regions. Political geography looks at how countries share borders, manage territories, and govern spaces. Both branches help explain why human activities are spread the way they are.",
+   "ex": "The trade of garments from Dhaka to Europe belongs directly to the study of economic geography.",
+   "slip": "Students think political geography is only about wars. It also covers state boundaries, administration, and resource control.",
+   "key": "Economic geography covers livelihoods and trade; political geography covers borders and governance.",
+   "show": {
+    "k": "tree",
+    "title": "Branches of human geography",
+    "a": [
+     "Economic geography",
+     "Political geography"
+    ],
+    "b": [
+     "Rice farming and jute trade",
+     "Country borders and governance"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Exam questions test the importance of studying geography and branch connections",
+   "t": "Why do we map cyclone paths and study soil types in school? Studying geography helps us understand natural hazards and plan better human settlements. Furthermore, environment and geography branches are closely connected because natural habitats shape every human action. Examiners test this link to see if you understand the total living system.",
+   "ex": "Studying coastal geography helps planners decide where to plant mangrove trees to block storm surges.",
+   "slip": "Students think geography is just memorizing place names. It is actually the study of how environment and human life interact.",
+   "key": "Geography links natural environments with human survival and planning.",
+   "show": {
+    "k": "flow",
+    "title": "Why geography matters",
+    "a": [
+     "Study nature",
+     "Understand hazards",
+     "Plan settlements"
+    ],
+    "b": [
+     "Learn soil and climate",
+     "Predict floods and cyclones",
+     "Build safe houses and roads"
+    ]
+   },
+   "p": 13
+  }
+ ],
+ "words": [
+  {
+   "w": "Geography",
+   "m": "The study of Earth as a human habitat"
+  },
+  {
+   "w": "Environment",
+   "m": "The sum total of conditions surrounding an organism"
+  },
+  {
+   "w": "Biotic",
+   "m": "Living elements of the environment"
+  },
+  {
+   "w": "Abiotic",
+   "m": "Non-living elements like soil and water"
+  },
+  {
+   "w": "Climatology",
+   "m": "The study of long-term weather patterns"
+  },
+  {
+   "w": "Geomorphology",
+   "m": "The study of natural changes in surface relief"
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who first used the term geography?",
+   "a": "Eratosthenes"
+  },
+  {
+   "q": "Who is the founder of modern geography?",
+   "a": "Alexander von Humboldt"
+  },
+  {
+   "q": "How did C. C. Park define the environment?",
+   "a": "The sum total of conditions at a specific point in space and time"
+  },
+  {
+   "q": "What does climatology study?",
+   "a": "Long-term weather patterns"
+  },
+  {
+   "q": "What are the two main divisions of geography?",
+   "a": "Physical Geography and Human Geography"
+  },
+  {
+   "q": "What does the biotic environment consist of?",
+   "a": "Living beings like plants, animals, and humans"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If Eratosthenes had not defined geography, which core concept would be missing from its modern study as a human habitat?",
+   "o": [
+    "The description of Earth as our home",
+    "The mathematical calculation of soil fertility",
+    "The political borders of ancient nations",
+    "The classification of atmospheric gases"
+   ],
+   "a": 0,
+   "why": "Eratosthenes first used the term to mean Earth description, which is the foundation of studying Earth as a human habitat. The other options are specialized fields, not the core definition.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "A farmer in Bangladesh decides to plant a different crop because the monsoon arrived late. Which aspect of geography does this demonstrate?",
+   "o": [
+    "The study of Earth's changing nature and human adaptation",
+    "The classification of soil crust layers",
+    "The historical memorization of map locations",
+    "The purely physical study of ocean tides"
+   ],
+   "a": 0,
+   "why": "This shows how humans adjust their lives to changing natural surroundings, which is a key part of geography. It is not just about memorizing maps.",
+   "p": 7,
+   "lv": 3,
+   "s": 3
+  },
+  {
+   "q": "If a city experiences a sudden loss of trees due to construction, how does this affect the environment according to geography?",
+   "o": [
+    "It alters the local weather patterns and land surface",
+    "It proves that nature is static and unchanging",
+    "It increases the amount of available marine resources",
+    "It reduces the need for human settlement planning"
+   ],
+   "a": 0,
+   "why": "Human actions like clearing forests directly change the environment, including local weather. Nature is never static.",
+   "p": 7,
+   "lv": 3,
+   "s": 4
+  },
+  {
+   "q": "Which branch of geography would be most useful for a researcher studying the properties of seawater in the Bay of Bengal?",
+   "o": [
+    "Oceanography",
+    "Climatology",
+    "Geomorphology",
+    "Soil Geography"
+   ],
+   "a": 0,
+   "why": "Oceanography specifically studies seawater properties and marine resources. Climatology focuses on weather patterns, not water chemistry.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "A student studies how the number of people in a village changes over time. Which branch of geography is this?",
+   "o": [
+    "Population geography",
+    "Economic geography",
+    "Regional geography",
+    "Biogeography"
+   ],
+   "a": 0,
+   "why": "Population geography examines how many people live in a place and why they move. Economic geography focuses on trade and farming.",
+   "p": 8,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "Why is the distinction between 'weather' and 'climate' important in physical geography?",
+   "o": [
+    "Weather is daily, while climate is a long-term pattern",
+    "Climate is for cities, while weather is for rural farms",
+    "Weather is physical, while climate is social",
+    "Climate is a temporary change, while weather is permanent"
+   ],
+   "a": 0,
+   "why": "Physical geography defines weather as current conditions and climate as long-term patterns. The other options confuse these definitions.",
+   "p": 8,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "If a government uses a math model to predict the path of a flood, which branch of geography are they using?",
+   "o": [
+    "Quantitative geography",
+    "Political geography",
+    "Urban geography",
+    "Biogeography"
+   ],
+   "a": 0,
+   "why": "Quantitative geography uses math models to test ideas and make predictions. Political geography deals with borders.",
+   "p": 9,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "Which of these is a biotic element of the environment?",
+   "o": [
+    "A water lily in a pond",
+    "The sunlight hitting the water",
+    "The soil at the bottom of the pond",
+    "The temperature of the air"
+   ],
+   "a": 0,
+   "why": "Biotic elements are living things like plants and animals. Sunlight, soil, and temperature are abiotic (non-living).",
+   "p": 10,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "How does the 'social environment' differ from the 'physical environment' in Bangladesh?",
+   "o": [
+    "Social is human-made customs, physical is natural land and water",
+    "Social is the weather, physical is the economy",
+    "Social is the soil, physical is the language",
+    "Social is the river, physical is the government"
+   ],
+   "a": 0,
+   "why": "The physical environment is natural, while the social environment consists of human-created elements like customs and economy.",
+   "p": 11,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "Why would a geographer map danger zones in a coastal area?",
+   "o": [
+    "To help with disaster management and planning",
+    "To increase the cost of building houses",
+    "To prove that the climate is not changing",
+    "To stop people from living near the sea"
+   ],
+   "a": 0,
+   "why": "Mapping danger zones is a practical application of geography to keep people safe and manage disasters. It is not to stop living there.",
+   "p": 11,
+   "lv": 3,
+   "s": 16
+  },
+  {
+   "q": "If a species of plant only grows in the salty soil of the Sundarbans, what does this illustrate?",
+   "o": [
+    "Biogeography",
+    "Urban geography",
+    "Political geography",
+    "Economic geography"
+   ],
+   "a": 0,
+   "why": "Biogeography studies the distribution of plants and animals based on their specific physical environment. It is not about urban or political factors.",
+   "p": 12,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "Why are houses in flood-prone areas of Bangladesh often built on high earthen mounds?",
+   "o": [
+    "To adapt human settlements to the physical landscape",
+    "To save money on construction materials",
+    "To follow political laws about building height",
+    "To make the house look more modern"
+   ],
+   "a": 0,
+   "why": "This is a geographical decision to ensure safety from floods, showing how humans adapt to nature. It is not for aesthetic or financial reasons.",
+   "p": 12,
+   "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "What is the primary focus of C. C. Park's definition of the environment?",
+   "o": [
+    "The total conditions surrounding an organism at a specific time and place",
+    "The study of how people trade goods in a market",
+    "The classification of different types of soil",
+    "The history of how modern geography was founded"
+   ],
+   "a": 0,
+   "why": "Park defined the environment as the sum of all conditions surrounding an organism. The other options refer to different branches or history.",
+   "p": 13,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "Which of the following is a primary concern of political geography?",
+   "o": [
+    "The management of state borders and administration",
+    "The study of how crops are grown in a field",
+    "The distribution of plants in a forest",
+    "The calculation of flood paths using math"
+   ],
+   "a": 0,
+   "why": "Political geography looks at borders, governance, and territory. Growing crops is economic geography.",
+   "p": 13,
+   "lv": 1,
+   "s": 22
+  },
+  {
+   "q": "A planner decides to plant mangroves to block storm surges. Which concept are they applying?",
+   "o": [
+    "Linking natural environments to human survival",
+    "Ignoring the physical environment for urban growth",
+    "Focusing only on the economic cost of trees",
+    "Studying only the history of the region"
+   ],
+   "a": 0,
+   "why": "This links the natural environment (mangroves) to human survival (protection from storms). It is not about ignoring nature or just economics.",
+   "p": 13,
+   "lv": 3,
+   "s": 23
+  }
+ ],
+ "fill": [
+  {
+   "t": "The word geography comes from Geo meaning Earth and ___ meaning description.",
+   "o": [
+    "graphy",
+    "biology",
+    "history"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Alexander von Humboldt is known as the founder of ___ geography.",
+   "o": [
+    "modern",
+    "ancient",
+    "physical"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Physical geography includes climatology, geomorphology, soil geography, and ___.",
+   "o": [
+    "oceanography",
+    "urban geography",
+    "political geography"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "The environment formed by non-living elements is called the ___ environment.",
+   "o": [
+    "abiotic",
+    "biotic",
+    "social"
+   ],
+   "a": 0,
+   "s": 13
+  }
+ ],
+ "match": [
+  [
+   "Alexander von Humboldt",
+   "Founder of modern geography"
+  ],
+  [
+   "C. C. Park",
+   "Defined environment as total conditions"
+  ],
+  [
+   "Physical Geography",
+   "Studies landforms and climate"
+  ],
+  [
+   "Human Geography",
+   "Studies how people live and work"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Biotic",
+   "Abiotic"
+  ],
+  "items": [
+   [
+    "Plants",
+    0
+   ],
+   [
+    "Animals",
+    0
+   ],
+   [
+    "Sunlight",
+    1
+   ],
+   [
+    "Water",
+    1
+   ],
+   [
+    "Soil",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in planning a safe settlement",
+  "items": [
+   "Observe terrain",
+   "Assess climate",
+   "Choose materials",
+   "Build settlement"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim lives in a village near the Padma River. Every year, the river erodes the land, and the monsoon floods threaten his family home. He decides to raise the plinth of his house and plant trees along the riverbank to stabilize the soil.",
+   "parts": [
+    {
+     "q": "What is the physical environment in this scenario?",
+     "m": 1,
+     "a": "The physical environment includes the Padma River, the soil, and the monsoon flood patterns."
+    },
+    {
+     "q": "Why is Rahim's decision to raise his house plinth a geographical one?",
+     "m": 2,
+     "a": "It is a geographical decision because he is adapting his human settlement to the physical risks of the landscape to ensure survival."
+    },
+    {
+     "q": "How does this scenario illustrate the link between physical and human geography?",
+     "m": 3,
+     "a": "The physical geography (river erosion and floods) forces a human response (house construction and tree planting), showing how nature shapes human activity."
+    },
+    {
+     "q": "If Rahim used GIS mapping to plan his village, how would that help?",
+     "m": 4,
+     "a": "GIS would allow him to map the flood paths and erosion zones accurately, helping him choose the safest location for his home and future development."
+    }
+   ]
+  },
+  {
+   "stem": "A town in Bangladesh is growing rapidly. The government wants to ensure the new roads and houses are built safely while protecting the local ecosystem.",
+   "parts": [
+    {
+     "q": "What is the difference between weather and climate in this town?",
+     "m": 1,
+     "a": "Weather is the condition of the air today, while climate is the long-term pattern of rain and heat over many years."
+    },
+    {
+     "q": "Which branch of geography studies the growth of this town?",
+     "m": 2,
+     "a": "Urban geography studies how cities expand and change, while economic geography studies the trade and jobs created by the town's growth."
+    },
+    {
+     "q": "How can quantitative geography assist the government?",
+     "m": 3,
+     "a": "Quantitative geography uses math models to predict population growth and traffic, helping the government design better roads and safer infrastructure."
+    },
+    {
+     "q": "Why is it important to study the environment as both biotic and abiotic elements here?",
+     "m": 4,
+     "a": "To protect the ecosystem, the government must understand the biotic elements (local plants and animals) and the abiotic elements (water quality and soil) to ensure the town's growth does not destroy the natural balance."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does the physical environment of your village or city affect the clothes you wear and the food you eat?",
+  "Why is it important for Bangladeshis to study disaster management and climate change?"
+ ],
+ "scenes": [
+  {
+   "m": "greenhouse",
+   "at": 16,
+   "say": "Look at how heat is trapped, showing why we need to study climate change."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 5,
+   "title": "What do you do?",
+   "text": "You are studying a new town. Which branch of geography helps you understand how the people there make a living and trade goods?",
+   "options": [
+    {
+     "t": "Physical Geography",
+     "ok": false,
+     "say": "This focuses on land and climate, not trade."
+    },
+    {
+     "t": "Human Geography",
+     "ok": true,
+     "say": "Correct! This branch studies how people live and work."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 13,
+   "title": "Tap everything that is an abiotic element of the environment.",
+   "text": "Select the items that are non-living.",
+   "options": [
+    {
+     "t": "Sunlight",
+     "ok": true,
+     "say": "Sunlight is a non-living abiotic element."
+    },
+    {
+     "t": "Fish",
+     "ok": false,
+     "say": "Fish are living biotic elements."
+    },
+    {
+     "t": "Soil",
+     "ok": true,
+     "say": "Soil is a non-living abiotic element."
+    },
+    {
+     "t": "Trees",
+     "ok": false,
+     "say": "Trees are living biotic elements."
+    },
+    {
+     "t": "Temperature",
+     "ok": true,
+     "say": "Temperature is a non-living abiotic condition."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.25,
+   "y": 0.5,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.5,
+   "k": "q",
+   "i": 3
+  }
+ ]
+}

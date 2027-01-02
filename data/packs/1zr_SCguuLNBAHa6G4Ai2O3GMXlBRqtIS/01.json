@@ -1,0 +1,3202 @@
+{
+ "book": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS",
+ "no": 1,
+ "title": "Agricultural Technology",
+ "lang": "en",
+ "from": 6,
+ "to": 47,
+ "by": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+ "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:33:47.598Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do farmers plough a wheat field three to four times before sowing seeds, while they plant lentil seeds directly in silty soil without any tillage?",
+ "goal": "You will be able to select appropriate crops based on soil characteristics, describe land preparation steps, explain tillage objectives, and analyze soil erosion causes and prevention.",
+ "summary": [
+  {
+   "h": "Agriculture is a business based on smart choices",
+   "t": "Think of your family farm as a shop where you buy seeds and sell crops. You must calculate if the money from selling crops is more than the cost of seeds and labor. Agricultural technology is the set of tools and methods used to make this business profitable. It covers everything from preparing the land to protecting crops from pests.",
+   "ex": "A farmer spends 5000 Taka on fertilizer and seeds, and sells the harvest for 8000 Taka. The 3000 Taka profit shows the technology used was effective.",
+   "slip": "Many think agriculture is just manual labor. It is actually a business that requires careful planning and cost-benefit analysis.",
+   "key": "Agricultural technology turns farming into a profitable business.",
+   "show": {
+    "k": "tree",
+    "title": "Key topics in agricultural technology",
+    "a": [
+     "Soil Management",
+     "Crop Growth",
+     "Farm Efficiency"
+    ],
+    "b": [
+     "Fertility and erosion control",
+     "Seed and pest management",
+     "Mechanization of farm work"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Agriculture activities and technology work together to form agricultural technology",
+   "t": "Look at how your grandfather grows rice by hand and how a modern tractor ploughs the same field faster. The practical methods and scientific processes we use for farming are called agricultural technology. They are complementary because better tools make farming tasks easier and more productive.",
+   "ex": "Farmers in Bogura now use mechanical seed drills instead of dropping seeds by hand.",
+   "slip": "Many think technology only means big factory machines, but a simple improved wooden plough is also agricultural technology.",
+   "key": "Methods and processes of farming together form agricultural technology.",
+   "show": {
+    "k": "compare",
+    "title": "Old farming vs Modern technology | Farming activities",
+    "a": [
+     "Primary goal",
+     "Main tools",
+     "Efficiency"
+    ],
+    "b": [
+     "Grow crops",
+     "Wooden plough and hand sickle",
+     "Slow and labor-heavy"
+    ],
+    "c": [
+     "Grow more crops easily",
+     "Tractor and power tiller",
+     "Fast and high yield"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-1-7aa0e2bd.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 352,
+    "cap": "A tractor ploughing a field with a farmer"
+   }
+  },
+  {
+   "h": "Key topics of agricultural technology guide modern farming",
+   "t": "Think about all the steps a farmer takes before selling crops at the market, from clearing weeds to fixing broken tractors. The core subjects include preparing land, raising crop yields, keeping soil fertile, stopping soil erosion, and saving seeds. When we combine these eight major areas of study and practice, we get the complete scope of agricultural technology.",
+   "ex": "A farmer in Dinajpur must test soil fertility and control pests to protect his potato harvest.",
+   "slip": "Some believe agricultural technology is only about tractors, but seed preservation and soil care are equally vital topics.",
+   "key": "Land preparation, soil health, pest control and mechanization are key topics.",
+   "show": {
+    "k": "tree",
+    "title": "Key topics in agricultural technology",
+    "a": [
+     "Land and Soil",
+     "Crop Care",
+     "Farm Operations"
+    ],
+    "b": [
+     "Land preparation and soil fertility",
+     "Pest control and seed preservation",
+     "Farm mechanization"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Soil is the surface layer where crops grow",
+   "t": "Examine the ground in your yard where plants grow and roots spread. To a farmer, the 15 to 18 cm deep upper layer of the earth surface that can be ploughed is called soil. This layer provides water and nutrients needed for crops to grow.",
+   "ex": "In Bangladesh, fertile soil is formed by the siltation of rivers like the Ganges and Brahmaputra.",
+   "slip": "Many think soil is deep rocks underground, but agricultural soil is only the upper 15 to 18 cm layer.",
+   "key": "Soil is the 15 to 18 cm deep surface layer where crops grow.",
+   "p": 7
+  },
+  {
+   "h": "Rivers of Bangladesh built loose and cultivable soil",
+   "t": "Take a handful of soil from a riverbank in your village and rub it between your fingers; you will feel soft dust. The soils of Bangladesh were formed by layers of silt brought down by the Ganges, Brahmaputra, and Meghna rivers. Because this silt is deposited every year, most of our land is loose, light, dusty, and very easy to cultivate.",
+   "ex": "Farmers along the Padma river basin grow vegetables easily because yearly silt makes the land dusty and soft.",
+   "slip": "Many think rocks break down slowly to form all our soil, but river siltation created most land in Bangladesh.",
+   "key": "Ganges, Brahmaputra and Meghna siltation created loose, cultivable soil in Bangladesh.",
+   "show": {
+    "k": "flow",
+    "title": "How river silt forms our soil",
+    "a": [
+     "River flow",
+     "Silt deposition",
+     "Soil formation"
+    ],
+    "b": [
+     "Rivers carry mud from upstream",
+     "Floodwaters drop silt on plains",
+     "Loose and cultivable soil is created"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Rice grows best in clay or clay-loam soil",
+   "t": "Look at a wet paddy field where sticky earth holds water around green rice plants. Except stones and sandy soils, all soils suit rice, but clay and clay-loam soils are most suitable in silty river basins with acidic to neutral pH. Because clay retains water well, rice roots stay moist and thrive.",
+   "ex": "Boro and deep water Amon rice are grown successfully in low lands.",
+   "slip": "Some think rice can grow in pure sandy soil, but sand drains water too fast for rice cultivation.",
+   "key": "Rice grows best in clay or clay-loam soils with acidic to neutral pH.",
+   "show": {
+    "k": "compare",
+    "title": "Rice soil | Wheat soil",
+    "a": [
+     "Soil type",
+     "Land position",
+     "pH range"
+    ],
+    "b": [
+     "Clay or clay-loam",
+     "High, medium, low lands",
+     "Acidic to neutral"
+    ],
+    "c": [
+     "Loam or sandy-loam",
+     "High and medium lands",
+     "6.0 to 7.0"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Wheat requires friable loam or sandy-loam soil",
+   "t": "Feel the light, crumbly earth in a dry field where wheat sprouts after the rainy season. Wheat needs high and medium lands with loam or sandy-loam soils having a pH between 6.0 and 7.0. These soils let air reach the seeds easily for rapid germination.",
+   "ex": "Wheat is cultivated widely in northern districts of Bangladesh like Dhaka, Cumilla and Tangail.",
+   "slip": "Many think wheat grows in waterlogged marshy areas, but wheat rots in haor-baor and marshy lands.",
+   "key": "Wheat needs high and medium lands with loam or sandy-loam soil and pH 6.0-7.0.",
+   "show": {
+    "k": "flow",
+    "title": "Wheat soil requirements",
+    "a": [
+     "Land position",
+     "Soil texture",
+     "Soil pH"
+    ],
+    "b": [
+     "High and medium lands",
+     "Loam or sandy-loam",
+     "6.0 to 7.0"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Jute, pulses and potatoes have specific soil needs",
+   "t": "Observe different crops growing in various fields across your village. Jute grows well in silty fertile land near rivers like the Brahmaputra and Meghna. Pulses need well-drained loamy soils where water does not log. Potatoes require loose, well-aerated loam with organic matter. Each crop matches the texture and drainage of its preferred soil.",
+   "ex": "Potato tubers grow larger in soft, well-aerated sandy-loam soil.",
+   "slip": "Some think pulse crops can withstand waterlogging, but excess water destroys pulse roots.",
+   "key": "Jute needs silty soil, pulses need well-drained soil, and potatoes need loose organic loam.",
+   "show": {
+    "k": "tree",
+    "title": "Crop soil preferences",
+    "a": [
+     "Jute",
+     "Pulses",
+     "Potato"
+    ],
+    "b": [
+     "Silty fertile land",
+     "Well-drained loam",
+     "Loose organic loam"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Jute grows best in deep silty river land",
+   "t": "Pull up a jute plant by the river and notice how deep and rich the dark soil feels around the roots. Jute thrives in the silty fertile lands left by rivers like the Brahmaputra, Jamuna, and Meghna. It loves this deep silty soil found near river estuaries because it holds moisture and nutrients for strong stems.",
+   "ex": "Farmers in Sirajganj plant jute along the Jamuna riverbanks where annual floods deposit fresh silt.",
+   "slip": "Some think jute needs dry sandy soil, but it requires moist and fertile silty river land.",
+   "key": "Jute grows well in silty fertile land of major rivers and estuaries.",
+   "p": 9
+  },
+  {
+   "h": "Pulses need well-drained loamy and calcareous soil",
+   "t": "Dig a small hole for lentils in your garden and check if water pools after rain or drains away fast. Pulses grow well in loamy, sandy loam, clay loam, and silty loam soils on high and medium land where water drains easily. They prefer neutral or alkaline calcareous soil because excess water rots their roots.",
+   "ex": "Lentil fields in Pabna are set on slightly raised medium land so winter rains do not drown the young plants.",
+   "slip": "Many think pulses grow in waterlogged paddy fields, but they need dry soil with quick drainage.",
+   "key": "Pulses need well-drained loam and sandy loam on medium-high land.",
+   "show": {
+    "k": "parts",
+    "title": "Soil requirements for pulse crops",
+    "a": [
+     "Texture",
+     "Land level",
+     "Drainage",
+     "Chemistry"
+    ],
+    "b": [
+     "Loamy, sandy loam, clay loam or silty loam",
+     "High and medium land",
+     "Water easily drained out",
+     "Neutral or alkaline calcareous"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Potatoes require loose, rich soil with specific pH",
+   "t": "Feel the soil where potatoes grow underground; it must be soft enough for tubers to expand without hitting hard lumps. Potatoes require loam and sandy-loam soil that is well-aerated, soft, loose, and rich in organic matter. The soil pH must stay between 6.0 and 7.0 so the potato tubers can develop smooth skins and healthy shapes.",
+   "ex": "Munshiganj farmers mix cowdung into their sandy loam soil to keep it rich and loose for potato farming.",
+   "slip": "Some believe heavy clay is good for potatoes, but tubers cannot expand in stiff, packed clay.",
+   "key": "Potatoes need loose loam and sandy-loam with pH 6.0 to 7.0.",
+   "show": {
+    "k": "formula",
+    "title": "Potato soil condition parameters",
+    "a": [
+     "Texture",
+     "Organic matter",
+     "pH range"
+    ],
+    "b": [
+     "Loam and sandy-loam",
+     "Rich and loose",
+     "Acidic to neutral"
+    ],
+    "c": [
+     "Soft",
+     "Abundant",
+     "6.0 to 7.0"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Tomatoes grow in almost all soils with near-neutral pH",
+   "t": "Look at a healthy tomato plant in a kitchen garden; it grows vigorously in courtyard soil as long as it is not pure sand. Tomatoes can be cultivated in almost any type of soil except sandy and mixed soil. They need a nearly neutral pH so their roots can absorb iron and other essential minerals properly.",
+   "ex": "Rajshahi gardeners grow sweet tomatoes in loamy backyard soil by adding compost to balance the pH.",
+   "slip": "Many think tomatoes only grow in special greenhouses, but they thrive in ordinary garden soil.",
+   "key": "Tomatoes grow in all non-sandy soils needing near-neutral pH.",
+   "show": {
+    "k": "compare",
+    "title": "Suitable soil | Unsuitable soil for tomatoes",
+    "a": [
+     "Allowed types",
+     "Forbidden types",
+     "pH level"
+    ],
+    "b": [
+     "Loam, clay loam, silty loam",
+     "None",
+     "Nearly neutral"
+    ],
+    "c": [
+     "Pure sandy and mixed soil",
+     "Sandy soils",
+     "Extremely acidic or alkaline"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Bangladesh is divided into five soil-based Agro-Ecological Zones",
+   "t": "Look at a map of agricultural regions showing different land types and soil compositions across the country. According to soil structure and nature, the thirty Agro-Ecological Zones are grouped into five major types. These are loam and silt-loam, clay soil, Barind and Madhupur tract, hilly and piedmont, and coastal region. Each region determines which crops will be most profitable.",
+   "ex": "Khagrachhari and Bandarban belong to the Hilly and Piedmont region with over 90% high land.",
+   "slip": "Many think all regions of Bangladesh have identical soil, but soil types vary widely from coastal sands to northern clays.",
+   "key": "Bangladesh has five main soil-based agricultural regions.",
+   "show": {
+    "k": "parts",
+    "title": "Five Agro-Ecological Regions",
+    "a": [
+     "Loam and silt-loam",
+     "Clay soil region",
+     "Barind and Madhupur",
+     "Hilly and Piedmont",
+     "Coastal region"
+    ],
+    "b": [
+     "Loamy soils",
+     "Clayey lowlands",
+     "High dry tracts",
+     "High hill slopes",
+     "Silty southern land"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Five specific properties define a parcel of soil",
+   "t": "Examine a handful of field dirt and note its texture, color, and slope to understand its farming capacity. Soil properties mean soil classes, organic matter content, potash-containing minerals, soil pH, and soil topography. Farmers check these five properties to decide which crops will grow best on that specific land.",
+   "ex": "An agricultural officer in Comilla tests soil pH and topography before recommending fertilizer.",
+   "slip": "Some think soil only means dirt color, but soil properties include nutrients, acidity, and slope.",
+   "key": "Soil properties include class, organic matter, potash, pH and topography.",
+   "show": {
+    "k": "tree",
+    "title": "Five properties of soil",
+    "a": [
+     "Physical",
+     "Chemical",
+     "Lay of land"
+    ],
+    "b": [
+     "Soil classes and organic matter",
+     "Potash minerals and soil pH",
+     "Soil topography"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Loam and Silt Loam soils support many Rabi crops",
+   "t": "Loam soil feels soft and crumbly in your hand, holding just enough water for roots. In these regions, the soil pH is slightly acidic, between 5.2 and 6.2. Because organic matter is low to medium, farmers must choose the right crops. Rainfed crops like wheat grow with natural rain, while irrigated crops like Boro rice need extra water.",
+   "ex": "In a village in Comilla, farmers grow cauliflower during the Rabi season using only the moisture stored in the loamy soil.",
+   "slip": "People often think all crops need the same water. Actually, some crops are specifically suited for rainfed conditions while others require irrigation.",
+   "key": "Loam soils have a pH of 5.2 to 6.2 and support diverse Rabi crops.",
+   "p": 11
+  },
+  {
+   "h": "Rabi crops are divided into rainfed and irrigated groups",
+   "t": "Walk through a winter vegetable field in Bangladesh and see some crops drinking from irrigation canals while others wait for winter dew. Rainfed Rabi crops include Wheat, Radish, Tomato, Cauliflower, Cabbage, Okra, Chili, and Groundnut. Irrigated Rabi crops include Boro rice, Sugarcane, Potato, Onion, Garlic, and Mustard because they need extra water to yield well.",
+   "ex": "Jessore farmers irrigate their winter potato fields with shallow tubewells while radishes grow on rain alone.",
+   "slip": "Many think all winter crops need heavy irrigation, but wheat and radishes often grow without watering.",
+   "key": "Rabi crops are grouped into rainfed and irrigated categories.",
+   "show": {
+    "k": "compare",
+    "title": "Rainfed Rabi | Irrigated Rabi crops",
+    "a": [
+     "Water source",
+     "Example crops"
+    ],
+    "b": [
+     "Natural winter rain and dew",
+     "Wheat, Tomato, Radish, Chili"
+    ],
+    "c": [
+     "Pumps and irrigation canals",
+     "Boro rice, Potato, Mustard, Onion"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Clay and loamy tracts have specific nutrient needs",
+   "t": "Clay soil is sticky when wet and holds nutrients well, making it perfect for rice. In the Barind and Madhupur tracts, the land is higher and the soil is loamy. These areas have low organic matter and low potash, which are vital nutrients for plant growth. Farmers here must add fertilizers to ensure the soil stays productive.",
+   "ex": "Rice farmers in the clayey lowlands of central Bangladesh often see high yields because the soil naturally holds onto potash.",
+   "slip": "Some think all soil is the same. In reality, clay holds nutrients better than loamy soil, which often needs extra fertilizer.",
+   "key": "Clay soil is for rice; loamy tracts need extra potash and organic matter.",
+   "p": 12
+  },
+  {
+   "h": "Clay soil regions support rice as the main crop",
+   "t": "Step into a sticky wetland field in central Bangladesh and feel how the heavy mud holds water like a bowl. The clay soil region has medium-high and medium-low land that is clayey with moderate to high organic matter and moderate potash. Because this soil holds water so well, rice is the main rainfed and irrigated crop grown here.",
+   "ex": "Paddy farmers in Gopalganj use heavy clay land to cultivate Aman and Boro rice seasons successfully.",
+   "slip": "Some believe clay soil is useless for farming, but its water-holding power makes it perfect for rice.",
+   "key": "Clay regions feature medium land, organic matter, and rice as main crop.",
+   "show": {
+    "k": "flow",
+    "title": "Clay soil region characteristics",
+    "a": [
+     "Land level",
+     "Soil type",
+     "Nutrients",
+     "Main crop"
+    ],
+    "b": [
+     "Medium-high and medium-low",
+     "Clayey and water-retentive",
+     "Moderate organic matter and potash",
+     "Rice (rainfed and irrigated)"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Hilly regions have acidic, loamy soil",
+   "t": "In places like Bandarban or Khagrachhari, the land is mostly high and steep. The soil here is loamy but thin, with low levels of organic matter and potash. The pH is quite acidic, ranging from 5.0 to 5.7. Because the land is hilly, water drains away quickly, affecting how plants grow.",
+   "ex": "Farmers in Rangamati often use terrace farming to prevent the thin loamy soil from washing down the hills during heavy rain.",
+   "slip": "Many assume hilly soil is rich because of forests. Actually, it is often acidic and low in essential nutrients.",
+   "key": "Hilly regions have acidic loamy soil with low nutrients.",
+   "show": {
+    "k": "parts",
+    "title": "Features of Hilly and Piedmont regions",
+    "a": [
+     "Land type",
+     "Soil type",
+     "pH range",
+     "Nutrients"
+    ],
+    "b": [
+     "Over 90% high land",
+     "Loamy soil",
+     "5.0 to 5.7",
+     "Low organic matter and potash"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Coastal regions have alkaline soil",
+   "t": "Near the sea, in places like Bhola or Chittagong, the soil is influenced by salt and tides. The land is medium high and contains a mix of sand, silt, and loam. Unlike the acidic hills, this soil is alkaline, with a pH between 7.0 and 8.5. It is also low in organic matter and potash, requiring careful management.",
+   "ex": "Farmers in the coastal belt must choose salt-tolerant crop varieties to succeed in this alkaline environment.",
+   "slip": "Some think all soil is acidic. Coastal soil is unique because it is alkaline, which changes how plants absorb nutrients.",
+   "key": "Coastal soil is alkaline with a pH of 7.0 to 8.5.",
+   "show": {
+    "k": "parts",
+    "title": "Coastal region soil profile",
+    "a": [
+     "Locations",
+     "Soil texture",
+     "pH level",
+     "Nutrient status"
+    ],
+    "b": [
+     "Saint Martin, Chittagong, Barishal",
+     "Loamy, sandy, and silty",
+     "7.0 to 8.5 (Alkaline)",
+     "Low organic matter and potash"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-19-b58dccea.jpg",
+    "p": 14,
+    "w": 684,
+    "h": 438,
+    "cap": "Close-up drawing of silty soil particles"
+   }
+  },
+  {
+   "h": "Land preparation involves ploughing, harrowing and fertilizing",
+   "t": "Watch a tractor or power tiller turn over dark earth before planting season begins. Various activities like ploughing, harrowing and applying fertilizer make up land preparation, which varies by crop. For instance, wheat requires 3 to 4 ploughings and cross ploughings followed by harrowing to break clods into fine particles.",
+   "ex": "Potato fields are ploughed 3 to 5 times with a power tiller to make the soil friable.",
+   "slip": "Some believe land preparation is the same for every crop, but rice needs puddling while pulses need little or no tillage.",
+   "key": "Land preparation involves ploughing, harrowing and leveling to suit specific crop needs.",
+   "show": {
+    "k": "flow",
+    "title": "Wheat land preparation",
+    "a": [
+     "Ploughing",
+     "Cross ploughing",
+     "Harrowing",
+     "Leveling"
+    ],
+    "b": [
+     "Turn soil",
+     "Cross cuts",
+     "Break clods",
+     "Smooth bed"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Barind and Madhupur tracts have acidic loamy soil",
+   "t": "Look at the reddish soil in Gazipur or Rajshahi high tracts where water drains quickly and the earth looks dry. The Barind and Madhupur tract has high and medium-high land with loamy soil, low organic matter, low potash, and an acidic pH of 5.5 to 6.5. Farmers must add fertilizers carefully here because the natural nutrient levels are quite low.",
+   "ex": "Mango orchards in Rajshahi thrive on the slightly acidic, loamy high land of the Barind tract.",
+   "slip": "Many think all soils in Bangladesh are neutral silt, but Madhupur soil is reddish, loamy, and acidic.",
+   "key": "Barind and Madhupur tracts have loamy, acidic soil with low nutrients.",
+   "show": {
+    "k": "formula",
+    "title": "Barind and Madhupur soil profile",
+    "a": [
+     "Land type",
+     "Texture",
+     "Nutrients",
+     "pH range"
+    ],
+    "b": [
+     "High and medium-high",
+     "Loamy soil",
+     "Low organic matter and potash",
+     "Acidic"
+    ],
+    "c": [
+     "Raised plots",
+     "Friable loam",
+     "Scarce",
+     "5.5 to 6.5"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Land preparation methods vary for rice and wheat",
+   "t": "Watch a farmer puddle a muddy plot for rice seedlings versus another farmer breaking dry clods for wheat. Land preparation varies by crop: farmers transplant seedlings for boro and transplant aman rice, use direct broadcasting for broadcast aus rice, and do 3 to 4 ploughings followed by harrowing to make soil friable for wheat.",
+   "ex": "Dinajpur wheat farmers plough their fields four times and harrow them to get a fine, loose seedbed.",
+   "slip": "Some think all crops need the same ploughing steps, but rice needs wet puddling and wheat needs dry harrowing.",
+   "key": "Land preparation ranges from wet transplanting to multiple dry ploughings.",
+   "show": {
+    "k": "compare",
+    "title": "Rice land prep | Wheat land prep",
+    "a": [
+     "Method for Boro/Aman",
+     "Method for Aus",
+     "Method for Wheat"
+    ],
+    "b": [
+     "Transplanting seedlings in wet mud",
+     "Direct seed broadcasting",
+     "Not applicable"
+    ],
+    "c": [
+     "Not applicable",
+     "Direct seed broadcasting",
+     "3-4 ploughings and harrowing"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Furrows are made for sowing seeds at proper depth",
+   "t": "Measure a straight trench dug across a prepared garden bed for planting seeds. Furrows should be made from one end of the field to the other. They are kept about 10-12 cm deep with 60 cm between furrows, maintaining 15 cm distance between seeds. This spacing gives each young plant enough space and sunlight.",
+   "ex": "Farmers use markers to keep furrows straight and evenly spaced across the plot.",
+   "slip": "Many think seeds can be tossed randomly on top of hard soil, but proper furrows ensure correct depth and spacing.",
+   "key": "Furrows are kept 10-12 cm deep and 60 cm apart for proper seed sowing.",
+   "show": {
+    "k": "bars",
+    "title": "Furrow measurements in cm",
+    "a": [
+     "Furrow depth",
+     "Distance between furrows",
+     "Distance between seeds"
+    ],
+    "b": [
+     "11",
+     "60",
+     "15"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Tillage cuts, softens and pulverizes the soil",
+   "t": "Touch soil that has been freshly tilled and feel how soft and crumbly it is compared to hard packed earth. Tillage is the process through which soil is cut and made weed free. It softens, loosens and pulverizes the soil in order to sow crop seeds properly. Ancient farmers used pointed wood or stone tools, while modern farmers use power tillers.",
+   "ex": "Khana's proverb recommends sixteen ploughings for radish cultivation to make the soil completely loose.",
+   "slip": "Some think tillage is just turning dirt over, but it specifically cuts, cleans, and pulverizes soil for seeds.",
+   "key": "Tillage cuts, softens, loosens and pulverizes soil for planting.",
+   "show": {
+    "k": "flow",
+    "title": "What tillage does to soil",
+    "a": [
+     "Cutting",
+     "Weed removal",
+     "Softening",
+     "Pulverizing"
+    ],
+    "b": [
+     "Slice earth",
+     "Clear weeds",
+     "Loosen particles",
+     "Make fine crumb"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Lentil and gram need minimal ploughing after water drains",
+   "t": "Walk across a low-lying field after floodwaters recede and notice how the damp silt is already soft enough for seeds. Lentil and gram cultivation requires only one or two ploughings in silty soil after draining out water from low-lying areas. Because the moist silt is naturally soft, heavy tillage is unnecessary and can dry out the soil too fast.",
+   "ex": "Farmers in Faridpur sow lentils with just one quick ploughing in receding wetland silt.",
+   "slip": "Many believe pulse seeds need deep multi-plough tillage, but damp silt only requires one or two passes.",
+   "key": "Lentils need 1-2 ploughings in drained silty lowlands.",
+   "show": {
+    "k": "flow",
+    "title": "Steps for lentil land prep in lowlands",
+    "a": [
+     "Drain water",
+     "Wait for moisture",
+     "Plough 1-2 times",
+     "Sow seeds"
+    ],
+    "b": [
+     "Remove excess water from low land",
+     "Let silty soil reach right dampness",
+     "Light ploughing once or twice",
+     "Drop lentil seeds in soft earth"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Tillage has six major objectives for crop growth",
+   "t": "Observe how tilled soil absorbs water easily and lets tiny seedlings push through. Tillage creates a soft bed to help seeds germinate and mixes organic matter and fertilizers into the earth. It also controls soil-borne pests, increases water holding capacity, boosts microbial activities, and prevents soil erosion.",
+   "ex": "Exposing soil insects during tillage allows birds to eat harmful termites and crickets.",
+   "slip": "Many think ploughing only kills weeds, but it also aids microorganisms and retains soil moisture.",
+   "key": "Tillage germinates seeds, mixes manure, controls pests, and retains water.",
+   "show": {
+    "k": "parts",
+    "title": "Six Objectives of Tillage",
+    "a": [
+     "Seed germination",
+     "Mixing manure",
+     "Pest control",
+     "Water holding",
+     "Microbes",
+     "Erosion control"
+    ],
+    "b": [
+     "Soft soil bed",
+     "Blend compost",
+     "Expose insects",
+     "Absorb rain",
+     "Bacterial life",
+     "Level land"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Land cultivation depends on crops, soil, weather and farm type",
+   "t": "Think about why a farmer waits for rain before ploughing a dry clay field. The way land is cultivated depends on four main factors: types of crops, types of soil, weather conditions, and types of farm. For example, wet clay soil cannot be ploughed until it reaches proper moisture condition, known as 'Joe' condition.",
+   "ex": "During monsoon season, high soil moisture makes land preparation much easier.",
+   "slip": "Some believe farmers plough whenever they want, but soil moisture and weather dictate the right time.",
+   "key": "Land cultivation depends on crop type, soil condition, weather, and farm type.",
+   "show": {
+    "k": "tree",
+    "title": "Factors influencing cultivation",
+    "a": [
+     "Types of crops",
+     "Types of soil",
+     "Weather",
+     "Types of farm"
+    ],
+    "b": [
+     "Rice vs potato",
+     "Clay vs loam",
+     "Rainfall and moisture",
+     "Homestead vs field"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Khana's ancient proverb guides traditional tillage counts",
+   "t": "Listen to old village sayings about farming where wisdom is counted in ploughing passes for different crops. Khana's proverb states sixteen ploughings for radish, half of that for cotton (tula), half of that for paddy, and no ploughing at all for betel leaf (paan). These poetic rules show how different crops need varying amounts of soil loosening to grow well.",
+   "ex": "A village elder in Barisal recites Khana's verse before telling his son to plough sixteen times for radishes.",
+   "slip": "Some think old proverbs are just stories, but Khana's tillage counts teach exact soil preparation intensity.",
+   "key": "Khana advises 16 ploughings for radish, 8 for cotton, 4 for paddy, 0 for paan.",
+   "show": {
+    "k": "bars",
+    "title": "Ploughing counts from Khana's proverb | Number of ploughings",
+    "a": [
+     "Radish",
+     "Cotton",
+     "Paddy",
+     "Betel leaf"
+    ],
+    "b": [
+     "16",
+     "8",
+     "4",
+     "0"
+    ]
+   },
+   "p": 18,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-28-adb38a21.jpg",
+    "p": 12,
+    "w": 496,
+    "h": 620,
+    "cap": "Close-up drawing of loamy soil structure"
+   }
+  },
+  {
+   "h": "Soil erosion is the transportation of surface soil",
+   "t": "Watch muddy rainwater flow down a slope during a heavy downpour, carrying particles away. The transportation of surface soil is caused by rainfall, cyclone, river flow, and deforestation. Raindrops loosen surface soil particles, and running water washes them away to lower slopes.",
+   "ex": "River currents break riverbanks and carry away soil to create new Char-lands.",
+   "slip": "Many think soil stays in place forever, but rain and wind constantly transport surface soil away.",
+   "key": "Soil erosion is the transportation of surface soil by rain, wind and water.",
+   "show": {
+    "k": "flow",
+    "title": "Causes of Soil Erosion",
+    "a": [
+     "Rainfall",
+     "Cyclone",
+     "River flow",
+     "Deforestation"
+    ],
+    "b": [
+     "Splashes soil",
+     "Winds dust away",
+     "Breaks banks",
+     "Exposes land"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Soil erosion is natural or man-made",
+   "t": "Look at bare hillsides where forests were cleared for farming and rain washed the soil down. Soil erosion is divided into two types based on its origin. Natural soil erosion is caused by rain and rivers. Man-made soil erosion is caused by deforestation and cultivation on hilly slopes.",
+   "ex": "Clearing forests on hilly slopes leaves the soil unprotected against monsoon rainstorms.",
+   "slip": "Some believe all soil erosion happens naturally, but human clearing of forests causes severe man-made erosion.",
+   "key": "Soil erosion can be natural from rain and rivers, or man-made from clearing forests.",
+   "show": {
+    "k": "compare",
+    "title": "Natural erosion | Man-made erosion",
+    "a": [
+     "Main cause",
+     "Examples",
+     "Prevention"
+    ],
+    "b": [
+     "Rain and river flow",
+     "Riverbank erosion by current",
+     "Planting trees"
+    ],
+    "c": [
+     "Deforestation and hill farming",
+     "Clearing forests for crops",
+     "Terracing slopes"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Soil erosion is the removal of fertile topsoil by natural or human forces.",
+   "t": "Observe how rain washes away loose soil in your yard. This movement of soil particles by water or wind is called soil erosion. It happens because the protective cover of plants is removed or the land is too steep.",
+   "ex": "Zoom cultivation in hilly areas like Bandarban causes severe soil erosion.",
+   "slip": "Many think erosion only happens in deserts, but it happens everywhere there is exposed soil.",
+   "key": "Soil erosion removes the fertile top layer, reducing land productivity.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Soil Erosion",
+    "a": [
+     "Natural",
+     "Man-made"
+    ],
+    "b": [
+     "Rainfall, Wind",
+     "Tillage, Clearing forests"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Rainfall erosion occurs in stages from sheet to river bank erosion.",
+   "t": "Raindrops hit the soil, loosening particles that flow away. First, a thin layer is removed, then small lines form, and finally, large channels appear. This process gradually strips the land of its fertility.",
+   "ex": "In Chandpur, river bank erosion destroys hectares of agricultural land every year.",
+   "slip": "People often ignore sheet erosion because it is invisible, but it causes huge fertility loss.",
+   "key": "Rainfall erosion progresses from thin sheets to deep channels and river bank collapse.",
+   "show": {
+    "k": "flow",
+    "title": "Stages of Rainfall Erosion",
+    "a": [
+     "Sheet",
+     "Rill",
+     "Channel",
+     "River bank"
+    ],
+    "b": [
+     "Thin layer removed",
+     "Narrow lines form",
+     "Channels grow larger",
+     "Land falls into river"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Natural soil erosion has happened since the earth began and shapes the land.",
+   "t": "Look at a muddy path after rain and you see tiny channels cut into the earth. This happens slowly over millions of years everywhere on the planet. It is not just damage because it helps create new valleys and plains as part of natural soil formation. We call this slow, ongoing loss natural soil erosion.",
+   "ex": "The banks of the Padma river change shape slightly every year without any human digging.",
+   "slip": "Many think soil erosion only happens when humans cut down trees. In fact, nature itself has always worn down rocks and moved soil.",
+   "key": "Natural erosion is an ancient earth process that forms new land shapes.",
+   "show": {
+    "k": "flow",
+    "title": "Natural soil shaping",
+    "a": [
+     "Earth beginning",
+     "Rain and weather",
+     "Soil movement",
+     "New land forms"
+    ],
+    "b": [
+     "Land is created",
+     "Forces act on topsoil",
+     "Particles shift slowly",
+     "Valleys and plains form"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Rainfall erosion in Bangladesh takes four distinct forms from thin layers to river banks.",
+   "t": "Pour water gently over a loose pile of soil in your yard and watch how it washes away. First a thin uniform layer goes, then small grooves form, then deeper channels, and finally whole edges collapse. In our country, this is divided into sheet erosion, rill erosion, channel erosion, and river bank erosion.",
+   "ex": "During monsoon downpours in Sylhet, muddy water carves small lines into uncovered hill slopes.",
+   "slip": "Some think water only erodes soil when it forms a big river. Actually, it starts taking away the very top layer grain by grain.",
+   "key": "Rainfall erosion progresses from sheet and rill to channel and river bank loss.",
+   "show": {
+    "k": "tree",
+    "title": "Rainfall Erosion Forms",
+    "a": [
+     "Sheet erosion",
+     "Rill erosion",
+     "Channel erosion",
+     "River bank erosion"
+    ],
+    "b": [
+     "Thin top layer removed",
+     "Small tiny grooves",
+     "Deeper water channels",
+     "Collapsing river edges"
+    ]
+   },
+   "p": 20,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-34-41317436.jpg",
+    "p": 20,
+    "w": 720,
+    "h": 545,
+    "cap": "Diagram illustrating natural soil erosion in a landscape"
+   }
+  },
+  {
+   "h": "Wind erosion blows away light sandy soil in open northern plains.",
+   "t": "Stand outside on a dry, windy summer day in the northern districts and feel dust hit your face. Strong air currents pick up dry particles because there are no trees or grass to hold them down. When the wind transports loose soil like this across flat regions, we call it wind erosion.",
+   "ex": "In Dinajpur during dry months, strong gusts lift dry topsoil and haze the sky with dust.",
+   "slip": "People often believe only water can move soil. In dry and flat areas, fast-moving air carries away tons of dust.",
+   "key": "Strong air currents remove loose sandy soil in open flat lands.",
+   "p": 21
+  },
+  {
+   "h": "Wind erosion destroys northern fields and deserts by stripping soil fertility.",
+   "t": "Look at a dry field where the dark, rich top layer has completely blown away, leaving pale sand. Without that fertile layer, crops struggle to grow at all because the essential food is gone. This severe loss of fertility by air happens in desert regions and northern Bangladesh like Dinajpur and Rajshahi.",
+   "ex": "Farmers in Rajshahi notice their mango orchards lose moisture quickly when dry winds strip the soil.",
+   "slip": "Some think wind only blows dust without harming farms. In truth, it removes the best nutrients plants need.",
+   "key": "Air erosion strips fertility in northern Bangladesh and deserts.",
+   "p": 22
+  },
+  {
+   "h": "Human farming activities like tillage, irrigation, and drainage cause man-made soil erosion.",
+   "t": "Watch a tractor turn dry soil over or a heavy stream of irrigation water rush down a furrow. The soil breaks apart and washes away much faster than it would on its own. When our daily agricultural work strips the land, it is called man-made soil erosion.",
+   "ex": "A heavy water pump running across a newly ploughed potato field in Bogura carves deep trenches.",
+   "slip": "Many believe only natural weather erodes fields. In fact, improper ploughing and watering speed up soil loss.",
+   "key": "Tillage, irrigation, and drainage by humans accelerate soil removal.",
+   "show": {
+    "k": "flow",
+    "title": "Farming Erosion Cause",
+    "a": [
+     "Tillage",
+     "Irrigation",
+     "Drainage",
+     "Soil loss"
+    ],
+    "b": [
+     "Loosens earth",
+     "Washes particles",
+     "Carries silt away",
+     "Topsoil is gone"
+    ]
+   },
+   "p": 22,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-37-d889c0ff.jpg",
+    "p": 22,
+    "w": 708,
+    "h": 609,
+    "cap": "Drawing showing human activities causing man-made soil erosion"
+   }
+  },
+  {
+   "h": "Heavy rain and steep slopes make soil wash away faster",
+   "t": "Think of a heavy monsoon downpour hitting a bare field. The raindrops act like tiny hammers, breaking the soil particles apart. If the land is on a slope, the water gains speed as it flows downhill. This fast water carries the loose soil with it, which we call erosion.",
+   "ex": "A field in the hilly regions of Sylhet loses more soil during a storm than a flat field in Comilla.",
+   "slip": "Some think erosion only happens in rivers. It actually starts right on the field surface during rain.",
+   "key": "Fast water on steep slopes carries away more soil.",
+   "show": {
+    "k": "flow",
+    "title": "How rain causes erosion",
+    "a": [
+     "Rain impact",
+     "Particles loosen",
+     "Slope angle",
+     "Water runoff"
+    ],
+    "b": [
+     "Drops hit soil",
+     "Soil structure breaks",
+     "Steeper means faster",
+     "Soil washes away"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "The type of soil and crops change how much erosion happens",
+   "t": "Look at how water moves through sandy soil versus sticky clay. Sandy-loam soil has large spaces, so water sinks in quickly. Clayey soil has tiny spaces, so water stays on top and flows away, taking soil with it. Also, crops with thick leaves protect the ground like an umbrella.",
+   "ex": "Planting dense jute or groundnut covers the soil surface, preventing the rain from hitting the earth directly.",
+   "slip": "People often think all soil acts the same. Clayey soil is actually more prone to surface runoff than sandy soil.",
+   "key": "Soil porosity and crop cover determine erosion levels.",
+   "p": 23
+  },
+  {
+   "h": "Human actions and wind can speed up soil loss",
+   "t": "When we plow land too often, we break the soil structure into fine dust. This loose dust is easily picked up by strong winds or washed away by rain. Human activities like clearing forests or over-farming leave the ground bare and unprotected. Without roots to hold it, the soil becomes helpless against nature.",
+   "ex": "Continuous farming without rest periods in North Bengal makes the soil surface very loose and prone to wind erosion.",
+   "slip": "Some believe wind only moves sand. Strong winds can lift topsoil from any dry, bare, and over-plowed field.",
+   "key": "Bare soil from over-farming is easily lost to wind and water.",
+   "show": {
+    "k": "tree",
+    "title": "Causes of soil erosion",
+    "a": [
+     "Nature",
+     "Human action"
+    ],
+    "b": [
+     "Heavy rainfall and wind",
+     "Intensive cultivation and deforestation"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Control soil erosion by reducing water speed and protecting the surface.",
+   "t": "If water moves fast, it carries more soil. By building barriers or planting crops, you slow the water down. This gives the soil time to absorb the water instead of washing away.",
+   "ex": "Planting Groundnut covers the soil and protects it from direct raindrop impact.",
+   "slip": "Some think frequent tilling helps, but it actually loosens soil and increases erosion.",
+   "key": "Slowing water flow and covering the soil are the best ways to prevent erosion.",
+   "show": {
+    "k": "compare",
+    "title": "Fast Water | Slow Water",
+    "a": [
+     "Speed",
+     "Soil Carried",
+     "Method"
+    ],
+    "b": [
+     "Fast down slope",
+     "High soil loss",
+     "Direct runoff"
+    ],
+    "c": [
+     "Slowed by barriers",
+     "Low soil loss",
+     "Absorbed by soil"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Soil erosion destroys fertility, starves plants, and fills rivers to cause floods.",
+   "t": "Examine muddy river water after a storm and think where all that rich dark earth went. The land loses its nutrients, and the washed-up silt settles at the bottom of canals and rivers. This buildup makes river beds shallow, leading to navigation problems and severe floods.",
+   "ex": "The low-lying areas near the Brahmaputra river flood easily because silt has raised the river bed.",
+   "slip": "Some think washed soil simply disappears into nothing. Actually, it chokes rivers and ruins farm fertility.",
+   "key": "Erosion causes nutrient loss, shallow rivers, floods, and navigation trouble.",
+   "show": {
+    "k": "flow",
+    "title": "Effects of Soil Erosion",
+    "a": [
+     "Nutrient loss",
+     "Silt in water",
+     "Shallow rivers",
+     "Floods and jams"
+    ],
+    "b": [
+     "Crops get no food",
+     "Earth fills channels",
+     "Water rises higher",
+     "Boats and homes flood"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Groundnut and Black Gram protect the soil while Sugarcane and Rice leave it exposed.",
+   "t": "Walk through a field of spreading groundnut plants and notice how their thick leaves shield the earth. Then look at rows of tall sugarcane or flooded rice fields where open spaces let raindrops hit bare mud. Different crops either cover the soil to prevent erosion or leave it bare.",
+   "ex": "A farmer in Jessore plants black gram between rows of trees to keep the monsoon rain from washing the mud away.",
+   "slip": "Many think all green crops protect soil equally. In reality, trailing legumes cover the ground while upright crops leave gaps.",
+   "key": "Groundnut and black gram protect soil; sugarcane and rice do not.",
+   "show": {
+    "k": "compare",
+    "title": "Cover Crops | Open Crops",
+    "a": [
+     "Plant habit",
+     "Soil protection",
+     "Examples"
+    ],
+    "b": [
+     "Spreads close to ground",
+     "Prevents direct rain impact",
+     "Groundnut and Black Gram"
+    ],
+    "c": [
+     "Grows tall with gaps",
+     "Leaves soil exposed to rain",
+     "Sugarcane and Rice"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Seed preservation is the complete chain of work from initial production to final market sale.",
+   "t": "Follow a grain of rice from the farmer's special breeding plot all the way to the packets in the seed store. It must be grown carefully, dried, tested, cleaned, and packed before a buyer can plant it. We call this entire sequence of operations seed preservation.",
+   "ex": "BADC processes paddy seeds through cleaning, testing, and bagging before selling them to growers in Comilla.",
+   "slip": "Some believe seed preservation is just putting seeds in a jar. Actually, it starts right from how the crop is grown.",
+   "key": "Seed preservation includes all steps from production to marketing.",
+   "show": {
+    "k": "flow",
+    "title": "Seed Preservation Chain",
+    "a": [
+     "Production",
+     "Drying",
+     "Processing",
+     "Marketing"
+    ],
+    "b": [
+     "Grow pure seeds",
+     "Remove moisture",
+     "Clean and sort size",
+     "Sell to farmers"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Seed preservation starts with proper production and drying.",
+   "t": "Seeds must be healthy to grow well next season. First, produce them carefully, then dry them to remove excess moisture. This prevents insects and fungus from growing during storage.",
+   "ex": "Seeds are dried in high-intensity sunlight for three days to reach 12-13% moisture.",
+   "slip": "Drying seeds at very high heat kills them; use only the right temperature.",
+   "key": "Lowering seed moisture to 12% is essential for long-term storage.",
+   "show": {
+    "k": "compare",
+    "title": "Wet Seeds | Dry Seeds",
+    "a": [
+     "Moisture",
+     "Fungus risk",
+     "Storage safety"
+    ],
+    "b": [
+     "18 to 40 percent",
+     "High risk of rotting",
+     "Unsafe for storage"
+    ],
+    "c": [
+     "12 percent or below",
+     "Low risk",
+     "Safe for months"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Good seed production requires dedicated plots, pure varieties, safe sources, and proper harvesting.",
+   "t": "Look at a seed farm where farmers grow one specific variety far away from other crops to avoid mixing. They buy from trusted sources, pull out any weak off-type plants, and harvest at the right time. This careful method ensures high-quality seed production.",
+   "ex": "A seed grower in Rajshahi pulls out stray wild rice plants from his wheat plot before they cross-pollinate.",
+   "slip": "Many think any saved grain from a food harvest makes good seed. In truth, seed crops need special isolation and care.",
+   "key": "Seed production needs dedicated growing, pure sources, and careful harvesting.",
+   "show": {
+    "k": "tree",
+    "title": "Seed Production Rules",
+    "a": [
+     "Dedicated cultivation",
+     "Pure sources",
+     "Roguing off-types",
+     "Proper harvesting"
+    ],
+    "b": [
+     "Grow only for seed",
+     "Use reliable suppliers",
+     "Remove different plants",
+     "Harvest at right maturity"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Seed drying duration depends on moisture, air temperature, humidity, wind, and seed quantity.",
+   "t": "Spread wet paddy on a bamboo mat in the yard and feel how long it takes to dry depending on the weather. If the air is humid, damp, or the pile is huge, it takes much longer than on a hot, windy day. Seed drying duration depends on moisture content, air temperature, humidity, air velocity, and amount of seed.",
+   "ex": "On a humid rainy afternoon in Barisal, spreading a thick pile of seeds takes twice as long to dry.",
+   "slip": "Some think all seeds dry in the exact same number of hours. In fact, weather and pile size change the time completely.",
+   "key": "Drying time depends on moisture, temperature, humidity, wind, and seed amount.",
+   "show": {
+    "k": "tree",
+    "title": "Drying Factors",
+    "a": [
+     "Moisture content",
+     "Air temperature",
+     "Humidity",
+     "Air velocity & amount"
+    ],
+    "b": [
+     "How wet seeds are",
+     "Heat of the air",
+     "Water in the air",
+     "Wind speed and seed bulk"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Seed processing separates harvested seeds and sorts them by size for planting.",
+   "t": "Pour a basket of freshly threshed mustard seeds and chaff through a wind fan and graded sieves. The empty husks blow away, small dirt falls through, and big seeds stay separate from small ones. Cleaning and dividing seeds by size like this is seed processing.",
+   "ex": "A farmer in Dinajpur uses a wire mesh sieve to separate plump wheat grains from broken bits.",
+   "slip": "Many believe raw threshed grain can be stored directly. Actually, processing removes dirt and weak small seeds.",
+   "key": "Seed processing separates debris and sorts seeds by size.",
+   "show": {
+    "k": "flow",
+    "title": "Processing Steps",
+    "a": [
+     "Threshed harvest",
+     "Separation",
+     "Size grading",
+     "Pure seed batch"
+    ],
+    "b": [
+     "Raw seeds with chaff",
+     "Blowing away debris",
+     "Sorting by dimensions",
+     "Ready for storage"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "The moisture percentage formula measures water loss by comparing weights before and after drying.",
+   "t": "Weigh a wet sample of seeds on a scale, dry them in the sun, and weigh them again to see the difference. Subtract the dry weight from the initial weight, divide by the initial weight, and multiply by one hundred. This gives us the exact moisture percentage formula.",
+   "ex": "A student in a Dhaka lab weighs 50g of wet rice, dries it down to 45g, and calculates 10 percent moisture.",
+   "slip": "Some think moisture is measured by just feeling seeds with a hand. In truth, precise weighing is required.",
+   "key": "Moisture percent equals weight loss divided by initial weight times 100.",
+   "show": {
+    "k": "formula",
+    "title": "Moisture Percentage = ((Weight before - Weight after) / Weight before) * 100",
+    "a": [
+     "Weight before drying",
+     "Weight after drying",
+     "Multiplication"
+    ],
+    "b": [
+     "Initial wet seed mass",
+     "Final dry seed mass",
+     "Convert fraction to percent"
+    ],
+    "c": [
+     "grams",
+     "grams",
+     "percent (%)"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Seed marketing requires clear tags showing variety, amount, purity, germination, and price.",
+   "t": "Look at a certified seed bag in a local agricultural shop and read the official tag attached to it. It tells you the crop variety, total quantity, certification status, germination rate, purity percentage, moisture level, and price. Providing all this information is essential for seed marketing.",
+   "ex": "A dealer in Bogura shows a tag on jute seeds proving 95 percent germination before selling to farmers.",
+   "slip": "Many think seeds can be sold without testing tags. In fact, lawful marketing requires clear quality data.",
+   "key": "Seed marketing demands tags with variety, germination, purity, and price.",
+   "show": {
+    "k": "tree",
+    "title": "Seed Tag Info",
+    "a": [
+     "Identity details",
+     "Quality metrics",
+     "Storage data",
+     "Commercial info"
+    ],
+    "b": [
+     "Variety and amount",
+     "Germination and purity",
+     "Moisture and certification",
+     "Price tag"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Preserve seeds using airtight containers to keep them dry and safe.",
+   "t": "Moisture and air damage seeds. By using sealed pots or bags, you keep the environment stable. This protects seeds from insects, rats, and humidity until the next planting season.",
+   "ex": "A 'Cot' sound when biting a seed confirms it is dry enough for storage.",
+   "slip": "Storing seeds in damp places will cause them to rot even if they were dried.",
+   "key": "Airtight storage keeps seeds dry and safe from pests.",
+   "show": {
+    "k": "tree",
+    "title": "Seed Storage Methods",
+    "a": [
+     "Container",
+     "Example"
+    ],
+    "b": [
+     "Rice Gola",
+     "Dhol"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Neem leaves or roots mixed with stored seeds naturally repel attacking insects.",
+   "t": "Crush some bitter green neem leaves and mix them thoroughly into a clay pot full of stored lentils. The strong bitter smell and natural chemicals keep tiny weevils and beetles away from the crop. Mixing neem parts with seeds is a traditional way to repel insects safely.",
+   "ex": "A farmer in Kushtia mixes dried neem leaves into his stored mung bean jars to prevent bug attacks.",
+   "slip": "Some believe chemical sprays are the only way to protect seeds. Actually, dried neem leaves work as a safe repellent.",
+   "key": "Neem leaves or roots repel insects in stored seeds.",
+   "p": 30
+  },
+  {
+   "h": "Rice Gola is a large indoor storage structure sealed tightly with cowdung and soil.",
+   "t": "Step inside a traditional rural homestead and see the large bamboo and mud cylindrical container built to hold paddy. Once filled with dry rice, the top opening is plastered completely with a thick paste of cowdung and soil. This airtight sealing keeps Rice Gola stores safe from damp air and pests.",
+   "ex": "In a rural village in Tangail, farmers store tons of harvested paddy inside a tall plastered Gola.",
+   "slip": "People sometimes think mud-plastered containers let air inside. In truth, wet cowdung and soil seal all gaps.",
+   "key": "Rice Gola is a large storage structure sealed with cowdung and soil.",
+   "p": 30
+  },
+  {
+   "h": "Dhol is a round bamboo basket coated with cowdung and soil for grain storage.",
+   "t": "Examine a smaller round basket woven tightly from thin bamboo strips sitting inside a farmer's house. To make it airtight and durable against bugs, the whole outer and inner surface is coated with mud and cowdung. We call this traditional portable storage basket a Dhol.",
+   "ex": "A farmer in Pabna stores maize seeds safely inside a mud-coated bamboo Dhol.",
+   "slip": "Some think raw bamboo baskets keep seeds dry. Actually, they need a mud coating to block moisture and insects.",
+   "key": "Dhol is a mud-coated round bamboo basket for grain storage.",
+   "p": 30,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-54-a54104a5.jpg",
+    "p": 30,
+    "w": 390,
+    "h": 620,
+    "cap": "Dhol seed preservation container"
+   }
+  },
+  {
+   "h": "RDRS invented 5kg polythene bags to provide airtight seed storage for small farmers.",
+   "t": "Hold a thick plastic bag filled with dry vegetable seeds tied tightly at the neck to block all air. Invented by the Rangpur Dinajpur Rural Service, these 5kg bags prevent any humidity from entering. This gives smallholders an easy way to achieve airtight storage.",
+   "ex": "A smallholder in Rangpur stores chilli seeds safely inside a sealed 5kg polythene bag over the monsoon.",
+   "slip": "Many think ordinary thin plastic bags keep seeds safe. In fact, specific thick 5kg bags are needed for airtight safety.",
+   "key": "RDRS invented 5kg polythene bags for airtight seed storage.",
+   "p": 30
+  },
+  {
+   "h": "Motka is a thick, durable earthen pot sealed with a lid and coating to store seeds.",
+   "t": "Tap the side of a heavy, baked clay jar used in village homes to keep valuable vegetable seeds. After putting dry seeds inside, the mouth is covered with a tight lid and sealed securely with clay or mud paste. This thick earthen pot is known as a Motka.",
+   "ex": "A gardener in Jessore stores bitter gourd seeds in a sealed earthen Motka to keep them dry.",
+   "slip": "Some think open clay pots work for storage. Actually, a Motka must be tightly sealed with a lid and coating.",
+   "key": "Motka is a thick earthen pot sealed tightly for seed storage.",
+   "p": 31,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-56-542b24a7.jpg",
+    "p": 31,
+    "w": 720,
+    "h": 511,
+    "cap": "Motka earthen seed pot"
+   }
+  },
+  {
+   "h": "Fish feed is expensive and accounts for sixty percent of total fish farming costs.",
+   "t": "Look at a commercial fish farm in Mymensingh and check the budget spent on feeding rohu and tilapia daily. Buying nutritious pellets takes up more than half of all operational expenses for the farmer. This makes fish feed an expensive item, consuming sixty percent of total cost.",
+   "ex": "A fish farmer in Comilla spends most of his seasonal loan money on buying protein fish feed pellets.",
+   "slip": "Many believe fish pond digging costs the most money. In reality, daily feed is sixty percent of the total cost.",
+   "key": "Fish feed is expensive, taking 60% of total farming costs.",
+   "show": {
+    "k": "bars",
+    "title": "Fish Farming Cost Distribution (Percentage)",
+    "a": [
+     "Fish feed",
+     "Fingerlets and labor",
+     "Pond preparation"
+    ],
+    "b": [
+     "60",
+     "25",
+     "15"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Fish feed ingredients include rice polish, wheat bran, oil cakes, and fish meal.",
+   "t": "Examine a handful of brown fish feed powder and feel the fine mixed particles of different byproducts. It contains fine rice polish, fibrous wheat bran, nutritious oil cakes, and protein-rich fish meal. Mixing these specific ingredients creates balanced fish feed.",
+   "ex": "A pond owner in Chandpur mixes mustard oil cake and rice polish to make homemade fish feed.",
+   "slip": "Some think fish only eat aquatic plants. In truth, farmed fish need rich feed made from bran, oil cake, and meal.",
+   "key": "Ingredients include rice polish, wheat bran, oil cakes, and fish meal.",
+   "show": {
+    "k": "tree",
+    "title": "Fish Feed Ingredients",
+    "a": [
+     "Rice polish",
+     "Wheat bran",
+     "Oil cakes",
+     "Fish meal"
+    ],
+    "b": [
+     "Byproduct of rice milling",
+     "Outer wheat layer",
+     "Mustard or sesame cake",
+     "Dried ground fish protein"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Fish and livestock feed must be kept dry and cool to maintain quality.",
+   "t": "Feed contains nutrients that spoil if exposed to moisture, heat, or air. Keep feed in a clean, dry room on pallets. This prevents fungus and insect growth, ensuring animals stay healthy.",
+   "ex": "Spreading ash around feed bags helps control insects in the storage room.",
+   "slip": "Some think feed can be stored forever, but it loses nutritional value over time.",
+   "key": "Dry, cool, and airtight storage preserves feed nutrients.",
+   "show": {
+    "k": "parts",
+    "title": "Feed Storage Rules",
+    "a": [
+     "Dry room",
+     "Pallets",
+     "Time limit"
+    ],
+    "b": [
+     "Prevents fungus",
+     "Keeps off floor",
+     "Max 3 months"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Humidity above sixty-five percent causes dangerous fungus growth in stored feed and seeds.",
+   "t": "Feel the damp air inside a closed room during the rainy season and check stored grain bags for white mold. When the moisture in the air goes above sixty-five percent, mold spores wake up and attack the food. High humidity above 65 percent causes fungus.",
+   "ex": "In Sylhet, sacks of poultry feed develop green fungus spots when stored in humid monsoon weather.",
+   "slip": "People often think fungus only grows on wet food. Actually, humid air alone triggers mold on stored grain.",
+   "key": "Humidity above 65% causes fungus growth in stored feed.",
+   "p": 32
+  },
+  {
+   "h": "High temperature ruins feed nutrients and helps insects multiply rapidly in storage.",
+   "t": "Put your hand inside a warm, poorly ventilated grain shed and notice how stuffy and hot the air feels. Heat destroys valuable proteins and vitamins while giving pests a warm environment to breed fast. High temperature deteriorates nutrients and aids insect growth.",
+   "ex": "A warehouse in Rajshahi loses quality in stored cattle feed when summer heat builds up inside.",
+   "slip": "Some believe warm weather keeps food dry and safe. In truth, high heat destroys nutrients and breeds bugs.",
+   "key": "High temperature ruins nutrients and helps insects grow.",
+   "show": {
+    "k": "flow",
+    "title": "Heat Damage",
+    "a": [
+     "High temperature",
+     "Nutrient loss",
+     "Insect breeding",
+     "Spoiled feed"
+    ],
+    "b": [
+     "Heats up storage shed",
+     "Vitamins break down",
+     "Pests multiply fast",
+     "Feed loses quality"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Direct sunlight destroys essential vitamins in stored seeds and feed.",
+   "t": "Leave a transparent bag of seeds sitting directly under harsh sunbeams by a window for days. The bright light and ultraviolet rays break down the delicate organic compounds inside the grains. Sunlight destroys vitamins, reducing the health value of the feed.",
+   "ex": "Feed bags left outside a shop in Dhaka lose their nutritional value after baking in sun glare.",
+   "slip": "Many think sunlight is good for keeping all food items fresh. Actually, bright sun rays destroy vitamins.",
+   "key": "Direct sunlight destroys essential vitamins in storage.",
+   "p": 32
+  },
+  {
+   "h": "Surplus green grass in the rainy season can be dried into hay for later use.",
+   "t": "Walk through lush pastures during the monsoon when grass grows faster than cattle can possibly eat it. Instead of letting it rot, farmers cut and dry this surplus green grass under the sun to preserve it. We call this stored dried forage hay.",
+   "ex": "A dairy farmer in Sirajganj cuts extra field grass during July and dries it into hay for winter feed.",
+   "slip": "Some think grass can only be fed fresh. In fact, surplus grass can be dried into hay for dry months.",
+   "key": "Surplus rainy season grass is dried into hay for storage.",
+   "show": {
+    "k": "flow",
+    "title": "Making Hay",
+    "a": [
+     "Rainy season growth",
+     "Surplus cutting",
+     "Sun drying",
+     "Stored hay"
+    ],
+    "b": [
+     "Abundant green grass",
+     "Harvesting extra feed",
+     "Removing water content",
+     "Winter cattle feed"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Leguminous grasses like Kheshari and Black Gram make excellent nutritious hay.",
+   "t": "Feel the rich, protein-filled stems and leaves of leguminous plants growing in a local field. When these specific nitrogen-fixing crops are dried, they retain high protein content for farm animals. Leguminous grasses like Kheshari and Black Gram are ideal for making hay.",
+   "ex": "Farmers in Faridpur dry harvested kheshari plants after pulse harvest to feed dairy cows in winter.",
+   "slip": "Many believe any field weed makes good animal hay. Actually, leguminous plants provide much better nutrition.",
+   "key": "Leguminous grasses like kheshari and black gram make nutritious hay.",
+   "show": {
+    "k": "compare",
+    "title": "Grass Types | Hay Value",
+    "a": [
+     "Plant type",
+     "Protein content",
+     "Examples"
+    ],
+    "b": [
+     "Leguminous",
+     "High protein",
+     "Kheshari and Black Gram"
+    ],
+    "c": [
+     "Ordinary weeds",
+     "Low nutrient value",
+     "Common wild grass"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Grasses should be cut at the flowering stage for the best hay quality.",
+   "t": "Look at a meadow where grass plants are just starting to show small blossoms across the field. If you cut them before flowers appear they lack substance, and if you wait until seed set they become woody. Grasses should be cut right at the flowering stage for ideal hay quality.",
+   "ex": "A cattle raiser in Tangail checks his pasture blossoms carefully before starting his hay harvest.",
+   "slip": "Some think grass can be cut for hay at any time of year. In truth, cutting at flowering gives maximum nutrients.",
+   "key": "Cut grasses at the flowering stage for best hay quality.",
+   "show": {
+    "k": "flow",
+    "title": "Hay Harvest Timing",
+    "a": [
+     "Early growth",
+     "Flowering stage",
+     "Seed maturity",
+     "Ideal cut time"
+    ],
+    "b": [
+     "Too watery",
+     "Best nutrients",
+     "Too woody and dry",
+     "At flowering"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Preserve grass as silage for livestock.",
+   "t": "Cut fresh grass at the flowering stage. Pack it tightly in a silo pit to exclude air. Spray molasses to help preservation. This keeps nutrients available for livestock when fresh grass is scarce.",
+   "ex": "Maize and Napier grasses are excellent choices for making high-quality silage.",
+   "slip": "Some think silage can be made in open air, but it must be airtight to prevent rotting.",
+   "key": "Airtight storage preserves nutrients in grass.",
+   "show": {
+    "k": "flow",
+    "title": "Silage making steps",
+    "a": [
+     "Cut grass",
+     "Pack in pit",
+     "Add molasses",
+     "Seal airtight"
+    ],
+    "b": [
+     "Flowering stage",
+     "Exclude air",
+     "Spray solution",
+     "Protect from circulation"
+    ]
+   },
+   "p": 34,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-66-cf75a2a3.jpg",
+    "p": 34,
+    "w": 664,
+    "h": 620,
+    "cap": "Silo pit with green grass"
+   }
+  },
+  {
+   "h": "Dry grass and crop residue for livestock feed",
+   "t": "Spread freshly cut grass or rice straw under the sun in your courtyard until it feels slightly dry. If you press a handful, it should spring back without leaving wet drops on your palm. When the crop residue reaches fifteen to twenty percent moisture, it will not rot in storage. Pile this dry grass and maize or rice straw carefully on raised wooden slats or inside a tin shed to keep it safe from rain.",
+   "ex": "A farmer in Pabna piles wet rice straw on the muddy ground, and it turns black and rots within a week.",
+   "slip": "Many think completely bone-dry grass is best. In fact, tiny moisture helps keep some nutrients, but above twenty percent causes dangerous mold.",
+   "key": "Dry grass and straw to 15-20 percent moisture and store off the ground.",
+   "show": {
+    "k": "flow",
+    "title": "Preparing grass and straw for storage",
+    "a": [
+     "Sun drying",
+     "Moisture check",
+     "Safe stacking"
+    ],
+    "b": [
+     "Reduce water content",
+     "Reach 15 to 20 percent",
+     "Store on slats or tin shed"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "Prepare grass for long-term silage storage",
+   "t": "After cutting grass, do not store it immediately while it is soaking wet. Spread it in the sun until it reaches 15% to 20% moisture. Store this dried grass on wooden slats or inside a dry tin shed to prevent rotting. Keeping it off the ground stops moisture from the soil from ruining your feed.",
+   "ex": "In a village in Bogra, place your grass on a raised bamboo platform to ensure air flows underneath. This keeps the bottom layer as dry as the top.",
+   "slip": "Some think grass must be bone dry like hay for silage. Silage actually needs a little moisture to ferment correctly, just not too much.",
+   "key": "Dry grass to 15-20% moisture and store on raised platforms.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to store silage",
+    "a": [
+     "Cut fresh grass",
+     "Sun dry",
+     "Check moisture",
+     "Store on slats"
+    ],
+    "b": [
+     "Harvest green grass",
+     "Reduce water content",
+     "Aim for 15-20%",
+     "Keep away from damp ground"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "Fish need extra food when living in high-density ponds",
+   "t": "Observe a pond with many fish; natural food like phytoplankton or insects will run out quickly. To keep them growing fast, we add supplementary feed like rice polish or mustard oil cake. This ensures they get enough protein, fat, and minerals for health. Without this, high-density farming fails because the fish starve.",
+   "ex": "In a commercial pond in Mymensingh, farmers add mustard oil cake daily to ensure fish reach market size faster.",
+   "slip": "Some think fish only eat what grows in the pond. In reality, high-density ponds require extra nutrients.",
+   "key": "High density needs extra food for fast growth.",
+   "show": {
+    "k": "tree",
+    "title": "Fish food sources",
+    "a": [
+     "Natural food",
+     "Supplementary feed"
+    ],
+    "b": [
+     "Phytoplankton, zooplankton, larvae",
+     "Rice polish, oil cake, fish meal"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Save grain and oilseed by-products for livestock",
+   "t": "When rice is milled or oil is pressed at the local bazaar, do not throw away the leftovers. Collect the fine powdery rice polish, wheat bran, kheshari bran, and nutritious oil cake carefully in sacks. These milling residues contain rich energy and nutrients that keep your cows and goats healthy. Keep them in dry containers so moisture does not spoil them before mixing into animal feed.",
+   "ex": "A dairy farmer in Bogura collects fresh mustard oil cake from the local mill to mix with evening feed.",
+   "slip": "Some farmers think mill waste has no food value. In reality, these by-products are concentrated energy sources for livestock.",
+   "key": "Collect and conserve milling by-products for rich livestock feed.",
+   "show": {
+    "k": "tree",
+    "title": "Valuable milling residues",
+    "a": [
+     "Rice polish",
+     "Wheat bran",
+     "Kheshari bran",
+     "Oil cake"
+    ],
+    "b": [
+     "From rice mills",
+     "From flour mills",
+     "From pulse milling",
+     "From oil extraction"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Process poultry feed into mash, pellet, or crumble",
+   "t": "Look at commercial poultry food inside a bag at the feed store, and you will see different physical forms. Mash is a loose, fine powder made by grinding all ingredients together thoroughly. Pellets are small cylindrical shapes compressed by a machine so birds cannot pick out only their favorite parts. Crumbles are broken-up pellets that make it easier for young chicks to swallow.",
+   "ex": "A broiler farm owner in Gazipur feeds crumbs to two-week-old chicks and switches to pellets for older birds.",
+   "slip": "Many think feed form changes its nutritional value. In fact, it only changes the physical shape to suit the age of the bird.",
+   "key": "Process poultry feed into mash, pellets, or crumbles to suit bird age.",
+   "show": {
+    "k": "compare",
+    "title": "Forms of poultry feed | Description",
+    "a": [
+     "Mash",
+     "Pellet",
+     "Crumble"
+    ],
+    "b": [
+     "Loose fine powder",
+     "Compressed cylinders",
+     "Broken down pellets"
+    ],
+    "c": [
+     "Easy to mix",
+     "Prevents feed sorting",
+     "Ideal for young chicks"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Choose the right ingredients for fish supplementary feed",
+   "t": "Fish feed comes from two main sources: plants and animals. Plant-based items include rice polish and wheat bran, while animal-based items include fish meal or bone meal. Protein is the most critical nutrient for fish growth and disease resistance. You must feed them based on their life stage, from 20% of body weight for tiny fry down to 3% for adults.",
+   "ex": "A farmer feeding 1 kg of fish fry needs 200 grams of feed daily, but only 30 grams for 1 kg of adult fish.",
+   "slip": "People often feed the same amount to all fish. You must adjust the percentage based on the fish size.",
+   "key": "Protein is key; feed amount depends on fish age.",
+   "p": 36
+  },
+  {
+   "h": "Calculate feed efficiency using FCR.",
+   "t": "FCR tells you how much feed is needed to grow 1kg of fish. Divide supplied feed by bodily growth and multiply by 100. A lower FCR means the feed is better quality.",
+   "ex": "If you feed 21kg to get 15kg of fish from 1kg of fry, FCR is (21 / (15-1)) * 100 = 1.5%.",
+   "slip": "Students often forget to subtract the initial stocking weight from the final harvest weight.",
+   "key": "Lower FCR means better feed quality.",
+   "show": {
+    "k": "formula",
+    "title": "FCR Formula",
+    "a": [
+     "FCR",
+     "Supplied feed",
+     "Bodily growth"
+    ],
+    "b": [
+     "Feed Conversion Ratio",
+     "Total kg of feed",
+     "Harvest weight minus stocking weight"
+    ],
+    "c": [
+     "%",
+     "kg",
+     "kg"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Match protein levels to different fish species",
+   "t": "Different fish and aquatic animals need different amounts of body-building protein to grow well. Rui and other carps need twenty to thirty percent protein in their diet. Fast-swimming shrimp need thirty to forty-five percent protein for their shells and muscles. Catfish like Magur need thirty-five to forty-five percent protein because they are greedy carnivores.",
+   "ex": "A fish farmer in Mymensingh stocks Magur in a concrete tank and gives high-protein feed to ensure rapid growth.",
+   "slip": "Some believe all fish eat the same food mix. In reality, carnivorous fish need much more protein than plant-eating carps.",
+   "key": "Carp need 20-30%, shrimp 30-45%, and catfish 35-45% protein.",
+   "show": {
+    "k": "bars",
+    "title": "Protein requirement percentage by species",
+    "a": [
+     "Carp or Rui",
+     "Shrimp",
+     "Catfish or Magur"
+    ],
+    "b": [
+     "20-30",
+     "30-45",
+     "35-45"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Mix ingredients in correct proportions for carp feed",
+   "t": "Weigh out ingredients carefully before making feed for your pond fish. A good sample carp feed mix takes fish meal at ten to twenty-one percent for protein, mustard oil cake at forty-five to fifty-three percent for fat and protein, and rice polish at twenty-eight to thirty percent for energy. Add five percent molasses or wheat flour to bind it together, and zero point five to one percent vitamins and minerals for health.",
+   "ex": "A fish farmer in Comilla measures fifty kilograms of mustard oil cake for a hundred-kilogram feed batch.",
+   "slip": "Many think any random mixture of flour and bran works as fish feed. In fact, exact proportions ensure balanced nutrition without wasting costly ingredients.",
+   "key": "Combine oil cake, rice polish, fish meal, binder, and vitamins for carp feed.",
+   "show": {
+    "k": "parts",
+    "title": "Sample Carp feed composition",
+    "a": [
+     "Fish meal (10-21%)",
+     "Mustard oil cake (45-53%)",
+     "Rice polish (28-30%)",
+     "Molasses or wheat flour (5%)",
+     "Vitamins and minerals (0.5-1%)"
+    ],
+    "b": [
+     "Provides animal protein",
+     "Main protein and fat source",
+     "Supplies energy and bulk",
+     "Acts as a binder",
+     "Ensures disease resistance"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Prepare balanced fish feed.",
+   "t": "Collect ingredients like fish meal and oil cake. Grind and mix them according to the formula. Add water to make a paste, then form balls or use a pellet machine. Always add vitamin-mineral premix.",
+   "ex": "Soak oil cakes for one day before use to remove toxic substances harmful to fish.",
+   "slip": "Never use the water used for soaking oil cakes in your feed mixture.",
+   "key": "Balanced feed needs protein, vitamins, and minerals.",
+   "show": {
+    "k": "parts",
+    "title": "Fish feed ingredients",
+    "a": [
+     "Fish meal",
+     "Mustard oil cake",
+     "Rice polish",
+     "Vitamins/minerals",
+     "Binders"
+    ],
+    "b": [
+     "Protein source",
+     "Energy source",
+     "Filler/Energy",
+     "Health boost",
+     "Molasses/Flour"
+    ]
+   },
+   "p": 38
+  },
+  {
+   "h": "Dry and store fish pellets safely",
+   "t": "Spread freshly made moist fish pellets on bamboo trays under the sun until all extra water evaporates. If you pack them while wet, fungal mold will grow and poison your fish. Once completely dry, seal the pellets inside airtight plastic bags. Store these bags in a cool, dry room so the feed stays crisp and nutritious for weeks.",
+   "ex": "A youth club in Jessore dries fish feed on polythene sheets before storing it in sealed drums.",
+   "slip": "Some think store room humidity does not affect dry feed. In fact, dry pellets absorb moisture quickly from damp air and spoil.",
+   "key": "Dry pellets thoroughly and store in airtight bags.",
+   "show": {
+    "k": "flow",
+    "title": "Post-production pellet handling",
+    "a": [
+     "Sun drying",
+     "Moisture check",
+     "Airtight bagging",
+     "Cool storage"
+    ],
+    "b": [
+     "Remove surface water",
+     "Ensure no dampness remains",
+     "Prevent air and moisture entry",
+     "Keep away from heat and damp"
+    ]
+   },
+   "p": 38
+  },
+  {
+   "h": "Feed fish and shrimp at the right time and adjust amounts",
+   "t": "Observe your fish splashing at the water surface during sunrise and late afternoon; these are the best times to feed them carps. Shrimp are nocturnal creatures, so give them their food at night when they become active. Catch a few fish in a net every week or month, weigh them on a scale, and adjust the daily feed amount so you neither starve them nor pollute the pond with leftovers.",
+   "ex": "A pond owner in Rajshahi weighs ten Rui fish every Friday to calculate how much feed to scatter on Monday.",
+   "slip": "Many think feeding fish the same handful of food every day is enough. In fact, growing fish need progressively more food based on body weight.",
+   "key": "Feed fish twice daily, shrimp at night, and adjust amounts by weight checks.",
+   "p": 38
+  },
+  {
+   "h": "Apply fish feed correctly at fixed places.",
+   "t": "Spread dry feed on the pond surface, but place wet feed in submerged trays or baskets 30 to 60 cm deep. This stops the feed from sinking into the soft mud where fish cannot reach it and water gets polluted. Always feed twice daily at three to four fixed locations. When the water turns dark green or uneaten feed floats, stop feeding temporarily.",
+   "ex": "In a village pond in Comilla, placing rice polish in a submerged bamboo basket stopped it from dissolving uselessly in the bottom silt.",
+   "slip": "Many believe throwing all feed at once saves time, but splitting meals prevents water pollution.",
+   "key": "Use trays for wet feed and feed at fixed spots.",
+   "show": {
+    "k": "compare",
+    "title": "Dry Feed | Wet Feed",
+    "a": [
+     "Feeding Method",
+     "Placement",
+     "Purpose"
+    ],
+    "b": [
+     "Scatter on surface",
+     "Pond surface",
+     "For floating feeds and rapid eating"
+    ],
+    "c": [
+     "Use trays or baskets",
+     "30 to 60 cm deep in water",
+     "Prevent sinking into mud"
+    ]
+   },
+   "p": 39,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-79-69f39e04.jpg",
+    "p": 39,
+    "w": 504,
+    "h": 620,
+    "cap": "Feeding tray for fish"
+   }
+  },
+  {
+   "h": "Provide aquatic plants and leaves for herbivorous fish",
+   "t": "Watch Grass Carp and Sarpunti swim eagerly toward floating vegetation placed in the water. Tie tender aquatic plants like Khudi and Kuti Hyacinth, fresh green grass, or Helencha inside a floating bamboo frame in the pond. You can also toss in chopped cabbage, spinach, or banana leaves. The fish will nibble on these greens all day, saving expensive grain feed.",
+   "ex": "A farmer in Sylhet collects wild duckweed from a nearby ditch and places it in a bamboo ring in his fish pond.",
+   "slip": "Some think herbivorous fish only eat artificial pellets. In reality, fresh aquatic weeds and tender leaves are their natural favorite diet.",
+   "key": "Feed Grass Carp aquatic plants and leaves inside a bamboo frame.",
+   "show": {
+    "k": "tree",
+    "title": "Green fodder for Grass Carp and Sarpunti",
+    "a": [
+     "Aquatic plants",
+     "Grasses",
+     "Tree and vegetable leaves"
+    ],
+    "b": [
+     "Khudi and Kuti Hyacinth",
+     "Green grass and Helencha",
+     "Cabbage, spinach, and banana leaves"
+    ]
+   },
+   "p": 39,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-80-6c5a1bf9.jpg",
+    "p": 39,
+    "w": 720,
+    "h": 471,
+    "cap": "Feeding frame ring"
+   }
+  },
+  {
+   "h": "Reduce fish feeding rates during winter",
+   "t": "Look at your pond water on a cold January morning; the fish are sluggish and swim slowly near the bottom. Because the cold weather slows down their digestion and body metabolism, they need much less energy. Cut down their daily feed rate to one-half or one-third of the normal amount. If you give too much food in winter, it will rot on the pond bed and kill the fish.",
+   "ex": "A fish farmer in Dinajpur halves the daily feed ration for his pond carps during December and January.",
+   "slip": "Many think fish need equal food all year round. In fact, overfeeding in winter ruins pond water quality because cold fish cannot digest it.",
+   "key": "Reduce fish feeding rate to 1/2 or 1/3 during winter.",
+   "show": {
+    "k": "flow",
+    "title": "Winter feeding adjustment",
+    "a": [
+     "Cold weather starts",
+     "Fish metabolism slows",
+     "Reduce feeding rate",
+     "Prevent water pollution"
+    ],
+    "b": [
+     "Water temperature drops",
+     "Fish move slowly and eat less",
+     "Give 1/2 or 1/3 of normal food",
+     "Un eaten food does not rot"
+    ]
+   },
+   "p": 39
+  },
+  {
+   "h": "Prepare Urea Molasses Straw to boost livestock production",
+   "t": "Livestock need better nutrition to produce more milk, meat, or eggs. You can improve straw quality by treating it with urea and molasses. Mix 1 kg of urea in 20 litres of water, then pour it over 20 kg of straw. Pack it tightly in a polythene bag to ferment, which makes the nutrients easier for the animal to digest.",
+   "ex": "A farmer in Bogra uses this method to ensure his cow produces more milk during the dry winter season.",
+   "slip": "Some think straw alone is enough. Treatment is necessary to break down fibers and add nitrogen.",
+   "key": "Urea and molasses make straw a nutritious feed.",
+   "show": {
+    "k": "parts",
+    "title": "UMS Ingredients",
+    "a": [
+     "20 kg straw",
+     "1 kg urea",
+     "20 litre water"
+    ],
+    "b": [
+     "Base fiber",
+     "Protein source",
+     "Mixing liquid"
+    ]
+   },
+   "p": 40,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-82-ba0bb279.jpg",
+    "p": 40,
+    "w": 393,
+    "h": 620,
+    "cap": "Wet straw with urea"
+   }
+  },
+  {
+   "h": "Process straw with urea.",
+   "t": "Mixing straw with urea increases its nutritional value. Spray urea solution on straw in a sealed basket. Let it sit for 10 days to break down fibers before feeding to cattle.",
+   "ex": "A cow should eat 2-3 kg of this treated straw daily along with 300g of molasses.",
+   "slip": "Urea is a supplement, not a complete food; always provide molasses for energy.",
+   "key": "Urea treatment makes straw more digestible.",
+   "show": {
+    "k": "flow",
+    "title": "Urea Straw Process",
+    "a": [
+     "Mix urea",
+     "Spray on straw",
+     "Seal basket",
+     "Wait 10 days"
+    ],
+    "b": [
+     "Dissolve in water",
+     "Layering in dol",
+     "Gunny bag cover",
+     "Fermentation"
+    ]
+   },
+   "p": 41
+  },
+  {
+   "h": "Feed cattle UMS and molasses daily",
+   "t": "Measure out treated straw and sweet supplements for your dairy cow every morning. Feed each cow two to three kilograms of Urea Molasses Straw daily to give it cheap energy and protein. Mix in three hundred grams of liquid molasses to make the straw tasty so the cow finishes every bite. This daily routine keeps milk production high even when green grass is scarce.",
+   "ex": "A cattle rearer in Sirajganj gives his milking cow three kilograms of UMS mixed with molasses every morning.",
+   "slip": "Some think cattle can eat unlimited UMS at once. In fact, introduce it slowly and stick to the recommended daily amount to avoid urea toxicity.",
+   "key": "Feed cattle 2-3 kg UMS daily plus 300g molasses.",
+   "show": {
+    "k": "bars",
+    "title": "Daily cattle supplement amounts in grams or kilograms",
+    "a": [
+     "Urea Molasses Straw (UMS)",
+     "Extra molasses"
+    ],
+    "b": [
+     "2-3 kg",
+     "300 g"
+    ]
+   },
+   "p": 41
+  },
+  {
+   "h": "Make Urea Molasses Blocks for cattle",
+   "t": "Gather three kilograms of wheat bran, six kilograms of sweet molasses, ninety grams of agricultural urea, thirty-five grams of salt, five hundred grams of edible lime, and fifty grams of vitamin-mineral premix. Heat the molasses and minerals gently in a pan, stir in the urea, wheat bran, salt, and lime, and mix thoroughly. Press this thick dough tightly into a wooden or iron frame until it forms a hard, solid brick.",
+   "ex": "A livestock farmer in Rangpur presses mineral blocks using a wooden mold for his goats.",
+   "slip": "Many think urea can be mixed dry without lime. In fact, edible lime is essential to bind the block safely and prevent fast urea poisoning.",
+   "key": "Mix bran, molasses, urea, salt, lime, and vitamins, then press into a frame.",
+   "show": {
+    "k": "sum",
+    "title": "Urea Molasses Block ingredients total 10 kg",
+    "a": [
+     "Wheat bran (3 kg) + Molasses (6 kg) = 9 kg",
+     "Urea (90 g) + Salt (35 g) = 125 g",
+     "Edible lime (500 g) + Vitamin-mineral (50 g) = 550 g",
+     "9 kg + 0.125 kg + 0.550 kg approx 9.68 kg plus moisture"
+    ],
+    "b": [
+     "Bulk and energy base",
+     "Nitrogen and mineral balance",
+     "Binder and health supplements",
+     "Total block formulation"
+    ]
+   },
+   "p": 41,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-85-f15f9a40.jpg",
+    "p": 41,
+    "w": 720,
+    "h": 399,
+    "cap": "Ingredients for urea molasses block"
+   }
+  },
+  {
+   "h": "Store Urea Molasses Blocks in a dry place",
+   "t": "Take your newly pressed feed blocks out of their frames and carry them to your storage room. Place them carefully on wooden pallets stacked away from damp walls and wet floors. Ensure the room has good airflow through open windows so moisture does not soften the blocks. Keeping them dry ensures the urea and molasses remain solid and safe for your cattle to lick.",
+   "ex": "A farmer in Kushtia stores his feed blocks on a raised bamboo machan inside the cattle shed loft.",
+   "slip": "Some think feed blocks can stay out in the open yard. In fact, rain or heavy dew will dissolve the molasses and ruin the block completely.",
+   "key": "Store urea molasses blocks in a dry, ventilated place.",
+   "show": {
+    "k": "flow",
+    "title": "Proper block storage steps",
+    "a": [
+     "Remove from frame",
+     "Place on pallets",
+     "Ensure ventilation"
+    ],
+    "b": [
+     "Get solid shaped blocks",
+     "Keep away from damp floors",
+     "Allow air flow to prevent softening"
+    ]
+   },
+   "p": 42,
+   "pic": {
+    "f": "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS/p/1-86-5bbd8c53.jpg",
+    "p": 42,
+    "w": 720,
+    "h": 482,
+    "cap": "Urea molasses block"
+   }
+  },
+  {
+   "h": "You can grow your own algae feed at home",
+   "t": "Algae are tiny green plants that grow quickly in water. By soaking pulse bran, you create food for these plants. After soaking 100g of bran in 1 liter of water overnight, strain the liquid. This nutrient-rich water acts as a starter culture for growing healthy algae.",
+   "ex": "Use a clean plastic bucket to soak the bran so you can easily strain it the next morning.",
+   "slip": "Some think you need expensive chemicals to grow algae, but pulse bran provides all the nutrients needed.",
+   "key": "Soak pulse bran in water to create a nutrient base for algae.",
+   "show": {
+    "k": "flow",
+    "title": "Starting the algae culture",
+    "a": [
+     "Measure bran",
+     "Add water",
+     "Soak overnight",
+     "Strain"
+    ],
+    "b": [
+     "100g pulse bran",
+     "1 liter of water",
+     "Wait 12 hours",
+     "Keep the liquid"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Produce algae for livestock.",
+   "t": "Algae is a high-protein feed. Grow it in shallow ponds using water, pulse bran, and urea. Harvest when the water turns dark green. Feed it instead of drinking water.",
+   "ex": "If the pond water turns brown, the culture is damaged and you must start over.",
+   "slip": "Do not heat the algal water, as heat destroys the valuable vitamins and nutrients.",
+   "key": "Algae provides cheap, high-protein feed.",
+   "show": {
+    "k": "cycle",
+    "title": "Algae production cycle",
+    "a": [
+     "Prepare pond",
+     "Add nutrients",
+     "Stir daily",
+     "Harvest"
+    ],
+    "b": [
+     "Shallow/shady",
+     "Urea/bran",
+     "Morning/noon/afternoon",
+     "Dark green water"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Urea helps algae grow faster and stronger",
+   "t": "Algae need nitrogen to multiply rapidly. Adding 2-3g of urea provides this essential boost to your culture. Every 3-4 days, add another 1-2g of urea to keep the growth steady. This ensures your algae remain healthy and dense.",
+   "ex": "If the water stays clear, your algae are not growing; the urea is the fuel they need.",
+   "slip": "Do not add too much urea at once, as it can kill the culture instead of helping it.",
+   "key": "Add urea regularly to maintain fast algae growth.",
+   "show": {
+    "k": "time",
+    "title": "Feeding the algae culture",
+    "a": [
+     "Day 0",
+     "Day 3-4",
+     "Day 7-8"
+    ],
+    "b": [
+     "Add 2-3g urea",
+     "Add 1-2g urea",
+     "Add 1-2g urea"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Harvesting and feeding the algae water",
+   "t": "When the water turns dark green after 12-15 days, it is full of algae. This liquid is now a nutritious drink for your livestock. You can replace their regular drinking water with this algal water to boost their health.",
+   "ex": "Give this green water to your goats or cows daily to improve their protein intake.",
+   "slip": "Some farmers think algae water is dirty, but it is actually a concentrated source of nutrition.",
+   "key": "Harvest when dark green and use as a daily water replacement.",
+   "show": {
+    "k": "parts",
+    "title": "The harvest cycle",
+    "a": [
+     "12-15 days",
+     "Dark green color",
+     "Replace drinking water"
+    ],
+    "b": [
+     "Time to mature",
+     "Sign of high density",
+     "Feed to all livestock"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Use specialized rations for young calves",
+   "t": "Calves need high-quality feed to grow strong. Milk replacers replace mother's milk with a mix of skim milk, vegetable oil, and vitamins. As they grow, they move to a 'calf starter' which is high in protein and low in fiber. This ensures they develop healthy stomachs and grow quickly without digestive issues.",
+   "ex": "A calf starter contains corn and cotton seed to provide the energy needed for rapid early growth.",
+   "slip": "Farmers sometimes give calves adult feed. Calves require specific starter rations to grow properly.",
+   "key": "Calves need high protein and low fiber feeds.",
+   "p": 44
+  },
+  {
+   "h": "Commercial feeds provide balanced nutrition",
+   "t": "Professional farms use prepared feeds to ensure animals get everything they need. These feeds combine protein supplements for growth, minerals for bones, and additives for digestion. Using these ensures your animals grow faster than with grass alone.",
+   "ex": "Check the feed bag label at the market to see if it contains these three vital components.",
+   "slip": "Do not assume all feed is the same; always check the label for these specific categories.",
+   "key": "Commercial feed balances protein, minerals, and additives for optimal growth.",
+   "show": {
+    "k": "tree",
+    "title": "Components of commercial feed",
+    "a": [
+     "Protein supplements",
+     "Mineral supplements",
+     "Feed additives"
+    ],
+    "b": [
+     "For muscle growth",
+     "For bone strength",
+     "For better digestion"
+    ]
+   },
+   "p": 44
+  },
+  {
+   "h": "Milk replacers help calves grow without mother's milk",
+   "t": "When a calf cannot get enough mother's milk, we use a milk replacer. It must contain 20% protein and over 10% fat to mimic natural milk. You can mix Ration-1 or Ration-2 based on available ingredients.",
+   "ex": "Ration-2 uses 60% water to balance the skim milk powder, making it easy to prepare.",
+   "slip": "Some think any milk is fine, but calves need specific fat and protein levels to survive.",
+   "key": "Milk replacers need 20% protein and over 10% fat.",
+   "p": 44
+  },
+  {
+   "h": "Mix ingredients for calf milk replacer Ration-1",
+   "t": "When you do not have enough cow milk, you can create a liquid replacer. Mix 65% skim milk with 20% vegetable oil and 10% whey milk. Finally, add 5% of a vitamin-mineral premix to ensure the calf gets all needed nutrients. This blend provides the energy and growth factors a young calf requires.",
+   "ex": "If you are preparing 10 kilograms of feed, you would use 6.5 kg of skim milk and 0.5 kg of the vitamin-mineral premix.",
+   "slip": "People often think any milk is the same. Skim milk lacks fat, so adding vegetable oil is necessary to replace the energy of whole milk.",
+   "key": "Ration-1 uses 65% skim milk, 20% oil, 10% whey, and 5% premix.",
+   "show": {
+    "k": "parts",
+    "title": "Ration-1 composition",
+    "a": [
+     "65% Skim milk",
+     "20% Vegetable oil",
+     "10% Whey milk",
+     "5% Vitamin-mineral premix"
+    ],
+    "b": [
+     "Main protein source",
+     "Provides energy",
+     "Adds essential nutrients",
+     "Boosts health and immunity"
+    ]
+   },
+   "p": 44
+  },
+  {
+   "h": "Mix ingredients for calf milk replacer Ration-2",
+   "t": "If you use skim milk powder instead of liquid, the recipe changes to account for the missing water. Combine 6% skim milk powder with 60% water and 20% vegetable oil. Add 9% whey milk and 5% vitamin-mineral premix to complete the balance. This ensures the calf receives a consistent, nutritious meal.",
+   "ex": "Use clean, boiled, and cooled water to mix this ration to prevent the calf from getting sick with stomach infections.",
+   "slip": "Some farmers forget to add water when using powder, making the feed too thick for the calf to digest properly.",
+   "key": "Ration-2 uses 6% powder, 60% water, 20% oil, 9% whey, and 5% premix.",
+   "show": {
+    "k": "parts",
+    "title": "Ration-2 composition",
+    "a": [
+     "6% Skim milk powder",
+     "60% Water",
+     "20% Vegetable oil",
+     "9% Whey milk",
+     "5% Vitamin-mineral premix"
+    ],
+    "b": [
+     "Protein base",
+     "Rehydrates the powder",
+     "Energy source",
+     "Nutrient supplement",
+     "Health booster"
+    ]
+   },
+   "p": 44
+  },
+  {
+   "h": "Calf starter builds strong young animals",
+   "t": "Calf starter is a solid food designed for growing calves. It needs over 20% digestible protein and under 10% fiber for easy digestion. Mix ingredients like cotton seed, corn, and barley to reach these exact nutritional targets.",
+   "ex": "Feed your calf between 0.5kg and 3kg daily, depending on how old and big it is.",
+   "slip": "Do not give too much fiber, or the calf will feel full without getting enough energy.",
+   "key": "Calf starter: high protein, low fiber for fast growth.",
+   "show": {
+    "k": "parts",
+    "title": "Calf starter ingredients",
+    "a": [
+     "38% Cotton seed",
+     "30% Corn",
+     "10% Barley",
+     "10% Whey powder",
+     "10% Wheat bran",
+     "2% Salt/Bone meal"
+    ],
+    "b": [
+     "Protein source",
+     "Energy source",
+     "Energy source",
+     "Protein source",
+     "Fiber source",
+     "Minerals"
+    ]
+   },
+   "p": 45
+  },
+  {
+   "h": "Manage land and seeds for better agricultural results",
+   "t": "Protecting your crops starts with the soil and seeds. Use neem leaf powder to keep insects away from stored seeds. On sloped land, build an 'ail' or ridge to stop rain from washing away your topsoil. Always check seed moisture and germination rates before planting to ensure every seed has a chance to grow.",
+   "ex": "If you have a sloped field in Sylhet, building an ail prevents the soil from eroding during heavy monsoon rains.",
+   "slip": "Many assume all seeds will grow. Testing germination first saves time and prevents crop failure.",
+   "key": "Protect seeds from pests and soil from erosion.",
+   "show": {
+    "k": "flow",
+    "title": "Steps for healthy crops",
+    "a": [
+     "Seed storage",
+     "Land preparation",
+     "Planting"
+    ],
+    "b": [
+     "Use neem powder",
+     "Build ails on slopes",
+     "Check germination rate"
+    ]
+   },
+   "p": 46
+  },
+  {
+   "h": "Reviewing your agricultural knowledge",
+   "t": "To succeed in your exams, you must master calculations and definitions. Practice calculating seed moisture and germination rates. Understand how supplementary feeding works for fish and define FCR, which is the Feed Conversion Ratio.",
+   "ex": "FCR is the amount of feed needed to gain 1kg of body weight; lower is better.",
+   "slip": "Don't just memorize definitions; practice the math problems to understand how the numbers change.",
+   "key": "Master the math and definitions to excel in your agriculture exam.",
+   "show": {
+    "k": "tree",
+    "title": "Exam preparation topics",
+    "a": [
+     "Seed science",
+     "Fish farming",
+     "Feed efficiency"
+    ],
+    "b": [
+     "Moisture and germination",
+     "Supplementary feeding",
+     "FCR definition"
+    ]
+   },
+   "p": 47
+  }
+ ],
+ "words": [
+  {
+   "w": "Soil",
+   "m": "The 15 to 18 cm deep upper layer of the earth surface where crops grow."
+  },
+  {
+   "w": "Tillage",
+   "m": "The process of cutting, softening and pulverizing soil to sow seeds."
+  },
+  {
+   "w": "Friable",
+   "m": "Soil condition that is soft, crumbly and easily broken into fine particles."
+  },
+  {
+   "w": "Furrow",
+   "m": "A long trench made in the soil for planting seeds."
+  },
+  {
+   "w": "Soil erosion",
+   "m": "The transportation of surface soil by rain, wind, or river flow."
+  },
+  {
+   "w": "Agro-Ecological Zone",
+   "m": "A region classified based on soil properties and topography for crop selection."
+  },
+  {
+   "w": "Sheet erosion",
+   "m": "Removal of fertile topsoil in a thin layer by water flow."
+  },
+  {
+   "w": "Contour cultivation",
+   "m": "Planting crops across the hill slope to slow water speed."
+  },
+  {
+   "w": "Seed viability",
+   "m": "The ability of a seed to germinate and grow."
+  },
+  {
+   "w": "Rancidity",
+   "m": "Oxidation of fat in feed, causing it to spoil."
+  },
+  {
+   "w": "Silage",
+   "m": "Preserved green grass stored in an airtight pit."
+  },
+  {
+   "w": "FCR",
+   "m": "Feed Conversion Ratio; amount of feed needed for 1kg growth."
+  },
+  {
+   "w": "Supplementary feed",
+   "m": "Extra food provided to livestock or fish to boost growth."
+  },
+  {
+   "w": "Urea Molasses Straw",
+   "m": "Straw treated with urea and molasses to improve digestibility."
+  },
+  {
+   "w": "Algae",
+   "m": "Microscopic plants used as a high-protein animal feed."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is agricultural soil according to a farmer?",
+   "a": "The 15 to 18 cm deep layer of the earth surface that can be ploughed for crops."
+  },
+  {
+   "q": "What soil type is best for rice cultivation?",
+   "a": "Clay or clay-loam soil with acidic to neutral pH."
+  },
+  {
+   "q": "What soil type is suitable for wheat cultivation?",
+   "a": "Loam or sandy-loam soil with pH 6.0-7.0."
+  },
+  {
+   "q": "What is the definition of tillage?",
+   "a": "The process through which soil is cut, made weed free, softened, loosed and pulverized."
+  },
+  {
+   "q": "What are the dimensions of a standard sowing furrow?",
+   "a": "10-12 cm deep, 60 cm between furrows, and 15 cm between seeds."
+  },
+  {
+   "q": "What are the two main types of soil erosion?",
+   "a": "Natural soil erosion and man-made soil erosion."
+  },
+  {
+   "q": "What is the main cause of natural soil erosion?",
+   "a": "Wind and rainfall."
+  },
+  {
+   "q": "Why is sheet erosion dangerous?",
+   "a": "It is invisible but removes fertile topsoil."
+  },
+  {
+   "q": "What is the ideal moisture level for stored seeds?",
+   "a": "12-13%."
+  },
+  {
+   "q": "Why should feed be stored on wood pallets?",
+   "a": "To keep it off the floor and away from moisture."
+  },
+  {
+   "q": "What is the main purpose of silage?",
+   "a": "To preserve green grass for livestock feed."
+  },
+  {
+   "q": "Why is FCR important?",
+   "a": "It helps evaluate the quality and efficiency of fish feed."
+  },
+  {
+   "q": "What should you do if pond water turns brown?",
+   "a": "Start a new algae culture as the old one is damaged."
+  },
+  {
+   "q": "How much urea is used for 20kg of straw?",
+   "a": "1 kg."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What depth of the earth's surface is considered soil by a farmer?",
+   "o": [
+    "5 to 8 cm",
+    "15 to 18 cm",
+    "30 to 40 cm",
+    "50 to 60 cm"
+   ],
+   "a": 1,
+   "why": "Farmers define soil as the 15 to 18 cm deep upper layer that can be ploughed.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which soil type is most suitable for rice cultivation?",
+   "o": [
+    "Sandy soil",
+    "Clay or clay-loam soil",
+    "Rocky soil",
+    "Stony soil"
+   ],
+   "a": 1,
+   "why": "Clay and clay-loam soils retain water well, making them ideal for rice.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What is the suitable pH range for wheat cultivation?",
+   "o": [
+    "4.0 to 5.0",
+    "6.0 to 7.0",
+    "8.0 to 9.0",
+    "9.5 to 10.5"
+   ],
+   "a": 1,
+   "why": "Wheat grows best in soils having a pH range of 6.0 to 7.0.",
+   "p": 8,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "Why cannot pulse crops tolerate waterlogged soil?",
+   "o": [
+    "They need high heat",
+    "Excess water rots their roots",
+    "Water turns soil alkaline",
+    "They require sandy soil"
+   ],
+   "a": 1,
+   "why": "Pulse crops cannot withstand excessive water, so well-drained soil is necessary.",
+   "p": 9,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Into how many major types are the 30 Agro-Ecological Zones of Bangladesh grouped based on soil?",
+   "o": [
+    "Three types",
+    "Four types",
+    "Five types",
+    "Six types"
+   ],
+   "a": 2,
+   "why": "The 30 Agro-Ecological Zones are classified into five major soil-based types.",
+   "p": 10,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "How many ploughings are recommended for wheat cultivation to make soil friable?",
+   "o": [
+    "1 to 2 ploughings",
+    "3 to 4 ploughings with harrowing",
+    "10 to 12 ploughings",
+    "16 ploughings"
+   ],
+   "a": 1,
+   "why": "Wheat soil is made friable by 3-4 ploughings and cross ploughings followed by harrowing.",
+   "p": 15,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "What should be the distance between two adjacent sowing furrows?",
+   "o": [
+    "15 cm",
+    "30 cm",
+    "60 cm",
+    "100 cm"
+   ],
+   "a": 2,
+   "why": "The distance between furrows is kept 60 cm, with 15 cm between seeds.",
+   "p": 16,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "What is the primary definition of tillage in land preparation?",
+   "o": [
+    "Flooding the field with water",
+    "Cutting, softening, loosening and pulverizing soil",
+    "Burning weeds in the field",
+    "Adding chemical pesticides"
+   ],
+   "a": 1,
+   "why": "Tillage cuts, makes weed free, softens, loosens and pulverizes soil for seeds.",
+   "p": 16,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "How does tillage help control soil-borne pests and insects?",
+   "o": [
+    "By drowning them in water",
+    "By exposing pupae and eggs to birds and sunlight",
+    "By freezing them underground",
+    "By turning soil into stone"
+   ],
+   "a": 1,
+   "why": "Tillage exposes insects, pupae, and eggs to the surface where birds eat them and sunlight destroys them.",
+   "p": 17,
+   "lv": 2,
+   "s": 26
+  },
+  {
+   "q": "What condition must clay soil reach before it can be ploughed?",
+   "o": [
+    "Completely dry dust condition",
+    "Waterlogged muddy condition",
+    "Joe condition with favorable moisture",
+    "Frozen hard condition"
+   ],
+   "a": 2,
+   "why": "Clay soil cannot be ploughed when too wet; it requires waiting for favorable 'Joe' moisture condition.",
+   "p": 18,
+   "lv": 2,
+   "s": 27
+  },
+  {
+   "q": "What is the term for the transportation of surface soil by rain or wind?",
+   "o": [
+    "Soil sedimentation",
+    "Soil erosion",
+    "Soil salinization",
+    "Soil compaction"
+   ],
+   "a": 1,
+   "why": "Transportation of surface soil due to various reasons like rainfall and cyclone is called soil erosion.",
+   "p": 19,
+   "lv": 1,
+   "s": 29
+  },
+  {
+   "q": "Which of the following is an example of man-made soil erosion?",
+   "o": [
+    "Gentle rainfall on a flat meadow",
+    "Clearing forests on hilly slopes to grow crops",
+    "Normal river siltation in delta regions",
+    "Natural underground water flow"
+   ],
+   "a": 1,
+   "why": "Clearing hilly forests for farming leaves soil unprotected, causing man-made soil erosion.",
+   "p": 19,
+   "lv": 2,
+   "s": 30
+  },
+  {
+   "q": "Which type of erosion is the second step after sheet erosion?",
+   "o": [
+    "Channel erosion",
+    "Rill erosion",
+    "River bank erosion",
+    "Wind erosion"
+   ],
+   "a": 1,
+   "why": "Rill erosion forms narrow lines, which is the step following sheet erosion.",
+   "p": 21,
+   "lv": 1,
+   "s": 32
+  },
+  {
+   "q": "Why is contour cultivation effective?",
+   "o": [
+    "It increases wind speed",
+    "It makes soil loose",
+    "It slows water flow",
+    "It removes organic matter"
+   ],
+   "a": 2,
+   "why": "Planting across the slope creates barriers that slow down water flow.",
+   "p": 25,
+   "lv": 2,
+   "s": 41
+  },
+  {
+   "q": "What is the primary purpose of seed drying?",
+   "o": [
+    "To make seeds look shiny",
+    "To increase seed longevity",
+    "To remove all nutrients",
+    "To increase seed weight"
+   ],
+   "a": 1,
+   "why": "Drying reduces moisture, which prevents spoilage and increases viability.",
+   "p": 26,
+   "lv": 2,
+   "s": 45
+  },
+  {
+   "q": "What happens if feed moisture is above 10%?",
+   "o": [
+    "Nutrients increase",
+    "Fungus may grow",
+    "It becomes lighter",
+    "It tastes better"
+   ],
+   "a": 1,
+   "why": "High moisture provides an environment for fungus and insects to thrive.",
+   "p": 32,
+   "lv": 2,
+   "s": 59
+  },
+  {
+   "q": "Which crop is good for covering soil to prevent erosion?",
+   "o": [
+    "Rice",
+    "Sugarcane",
+    "Groundnut",
+    "Maize"
+   ],
+   "a": 2,
+   "why": "Groundnut covers the soil surface, protecting it from direct rain impact.",
+   "p": 24,
+   "lv": 1,
+   "s": 41
+  },
+  {
+   "q": "What is the result of river bank erosion?",
+   "o": [
+    "More fertile land",
+    "Loss of agricultural land",
+    "Increased navigation",
+    "Faster soil formation"
+   ],
+   "a": 1,
+   "why": "River bank erosion causes land to fall into the river, destroying it.",
+   "p": 21,
+   "lv": 2,
+   "s": 32
+  },
+  {
+   "q": "What does the 'Cot' sound indicate during seed testing?",
+   "o": [
+    "The seed is rotten",
+    "The seed is dry",
+    "The seed is too wet",
+    "The seed has insects"
+   ],
+   "a": 1,
+   "why": "A 'Cot' sound when biting confirms the seed is properly dried.",
+   "p": 30,
+   "lv": 1,
+   "s": 51
+  },
+  {
+   "q": "Why is oxygen harmful to stored feed?",
+   "o": [
+    "It causes rancidity",
+    "It increases vitamins",
+    "It kills insects",
+    "It dries the feed"
+   ],
+   "a": 0,
+   "why": "Oxygen causes oxidation of fat, leading to rancidity and spoilage.",
+   "p": 32,
+   "lv": 2,
+   "s": 59
+  },
+  {
+   "q": "What is the main objective of seed preservation?",
+   "o": [
+    "To sell seeds at high price",
+    "To maintain seed quality",
+    "To store seeds for years",
+    "To change seed variety"
+   ],
+   "a": 1,
+   "why": "The goal is to keep seeds healthy and viable for the next season.",
+   "p": 29,
+   "lv": 1,
+   "s": 51
+  },
+  {
+   "q": "Which factor increases soil erosion on slopes?",
+   "o": [
+    "Low water speed",
+    "High water speed",
+    "High organic matter",
+    "Flat land"
+   ],
+   "a": 1,
+   "why": "Steep slopes cause water to move faster, increasing its erosive power.",
+   "p": 23,
+   "lv": 2,
+   "s": 41
+  },
+  {
+   "q": "Which fish is herbivorous?",
+   "o": [
+    "Catfish",
+    "Magur",
+    "Grass Carp",
+    "Shrimp"
+   ],
+   "a": 2,
+   "why": "Grass Carp is explicitly mentioned as vegetarian.",
+   "p": 35,
+   "lv": 1,
+   "s": 79
+  },
+  {
+   "q": "Why soak oil cakes before using in fish feed?",
+   "o": [
+    "To make them soft",
+    "To remove toxins",
+    "To add weight",
+    "To increase protein"
+   ],
+   "a": 1,
+   "why": "Oil cakes contain toxic substances harmful to fish.",
+   "p": 38,
+   "lv": 2,
+   "s": 76
+  },
+  {
+   "q": "What is the waiting period for urea-treated straw?",
+   "o": [
+    "3 days",
+    "7 days",
+    "10 days",
+    "30 days"
+   ],
+   "a": 2,
+   "why": "The book specifies 10 days for proper treatment.",
+   "p": 41,
+   "lv": 1,
+   "s": 83
+  },
+  {
+   "q": "What color should algal water be for harvesting?",
+   "o": [
+    "Yellow",
+    "Dark green",
+    "Brown",
+    "Clear"
+   ],
+   "a": 1,
+   "why": "Dark green indicates the algae is ready for feeding.",
+   "p": 43,
+   "lv": 1,
+   "s": 88
+  },
+  {
+   "q": "Which nutrient is most important in fish feed?",
+   "o": [
+    "Protein",
+    "Fat",
+    "Carbohydrate",
+    "Mineral"
+   ],
+   "a": 0,
+   "why": "Protein is essential for rapid bodily growth.",
+   "p": 36,
+   "lv": 1,
+   "s": 76
+  },
+  {
+   "q": "How much urea is added to the algae pond initially?",
+   "o": [
+    "1-2g",
+    "2-3g",
+    "5g",
+    "10g"
+   ],
+   "a": 1,
+   "why": "2-3g is the correct amount for the initial mix.",
+   "p": 43,
+   "lv": 1,
+   "s": 88
+  },
+  {
+   "q": "What is the main binder in fish feed?",
+   "o": [
+    "Oil",
+    "Salt",
+    "Flour or molasses",
+    "Water"
+   ],
+   "a": 2,
+   "why": "Flour or molasses provides stability in water.",
+   "p": 38,
+   "lv": 1,
+   "s": 76
+  },
+  {
+   "q": "When should you reduce fish feeding rate?",
+   "o": [
+    "In summer",
+    "In winter",
+    "At night",
+    "During rain"
+   ],
+   "a": 1,
+   "why": "Fish growth decreases in winter, so feeding must be reduced.",
+   "p": 39,
+   "lv": 2,
+   "s": 79
+  }
+ ],
+ "fill": [
+  {
+   "t": "___ erosion occurs when water flows in thin sheets.",
+   "o": [
+    "Sheet",
+    "Rill",
+    "Channel"
+   ],
+   "a": 0,
+   "s": 32
+  },
+  {
+   "t": "Contour cultivation slows down the speed of ___ flow.",
+   "o": [
+    "water",
+    "wind",
+    "soil"
+   ],
+   "a": 0,
+   "s": 41
+  },
+  {
+   "t": "Seeds should be dried until moisture is ___ or below.",
+   "o": [
+    "12%",
+    "20%",
+    "40%"
+   ],
+   "a": 0,
+   "s": 45
+  },
+  {
+   "t": "Silage must be stored in an ___ area to prevent rotting.",
+   "o": [
+    "airtight",
+    "open",
+    "sunny"
+   ],
+   "a": 0,
+   "s": 66
+  },
+  {
+   "t": "A lower FCR value indicates ___ feed quality.",
+   "o": [
+    "better",
+    "worse",
+    "equal"
+   ],
+   "a": 0,
+   "s": 73
+  },
+  {
+   "t": "Always add ___ premix to balanced fish feed.",
+   "o": [
+    "vitamin-mineral",
+    "salt",
+    "sugar"
+   ],
+   "a": 0,
+   "s": 76
+  }
+ ],
+ "match": [
+  [
+   "Rice",
+   "Clay or clay-loam soil"
+  ],
+  [
+   "Wheat",
+   "Loam or sandy-loam soil with pH 6.0-7.0"
+  ],
+  [
+   "Jute",
+   "Silty fertile land near rivers"
+  ],
+  [
+   "Potato",
+   "Loose, well-aerated loam with organic matter"
+  ],
+  [
+   "Pulses",
+   "Well-drained soil where water does not log"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Rainfed Crops",
+   "Irrigated Crops"
+  ],
+  "items": [
+   [
+    "Boro Rice",
+    1
+   ],
+   [
+    "Sugarcane",
+    1
+   ],
+   [
+    "Radish",
+    0
+   ],
+   [
+    "Broadcast Aman",
+    0
+   ],
+   [
+    "Tomato (in loamy region)",
+    0
+   ],
+   [
+    "Mustard",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Wheat Land Preparation",
+  "items": [
+   "Wait for favorable soil Joe moisture condition",
+   "Perform 3 to 4 ploughings and cross ploughings",
+   "Carry out harrowing to break large clods",
+   "Level the field for seed sowing"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim wants to cultivate wheat in his medium high land in Dinajpur. The soil is sandy-loam with a pH of 6.5. He is planning how to prepare the land and sow seeds properly.",
+   "parts": [
+    {
+     "q": "What is the suitable soil type and pH range for wheat cultivation?",
+     "m": 1,
+     "a": "Loam or sandy-loam soil with a pH range of 6.0 to 7.0."
+    },
+    {
+     "q": "How many ploughings are generally required for wheat land preparation?",
+     "m": 2,
+     "a": "3 to 4 ploughings and cross ploughings followed by harrowing."
+    },
+    {
+     "q": "Explain why friable soil is important for wheat cultivation.",
+     "m": 3,
+     "a": "Friable soil allows easy air movement and proper moisture retention, which are essential for the germination of wheat seeds and subsequent root growth."
+    },
+    {
+     "q": "Describe the proper furrow dimensions and seed spacing for sowing crops.",
+     "m": 4,
+     "a": "Furrows should be made 10-12 cm in depth from one end of the field to the other. The distance between furrows should be 60 cm, and seeds should be sown in each furrow maintaining a 15 cm distance between two seeds."
+    }
+   ]
+  },
+  {
+   "stem": "During heavy monsoon rains, Salma noticed muddy water flowing down a cleared sloping hill in her area, carrying away surface soil particles into the valley below.",
+   "parts": [
+    {
+     "q": "Define soil erosion.",
+     "m": 1,
+     "a": "The transportation of surface soil due to various reasons like rainfall and wind is called soil erosion."
+    },
+    {
+     "q": "Name the two main types of soil erosion.",
+     "m": 2,
+     "a": "Natural soil erosion and man-made soil erosion."
+    },
+    {
+     "q": "Explain how heavy rainfall causes soil erosion on unprotected land.",
+     "m": 3,
+     "a": "When larger raindrops fall on unprotected soil, smaller holes are formed and water becomes turbid. Continuous rainfall causes soil to lose water-holding capacity, and excess water carries away surface soil particles towards lower slopes."
+    },
+    {
+     "q": "Analyze why clearing forests on hilly slopes leads to severe soil erosion.",
+     "m": 4,
+     "a": "When men clear forests to cultivate crops, the land becomes open and lacks root systems to hold the earth. The current of rainwater easily washes away the surface soil down the hilly slopes into the valleys, causing severe man-made soil erosion."
+    }
+   ]
+  },
+  {
+   "stem": "A farmer in a hilly region notices that his land is losing fertility and small channels are forming after heavy rain.",
+   "parts": [
+    {
+     "q": "What type of erosion is this?",
+     "m": 1,
+     "a": "Rill and channel erosion."
+    },
+    {
+     "q": "Why is the land losing fertility?",
+     "m": 2,
+     "a": "The fertile topsoil is being washed away by the flowing water."
+    }
+   ]
+  },
+  {
+   "stem": "A seed store owner wants to ensure his seeds remain viable for the next season.",
+   "parts": [
+    {
+     "q": "What should he do regarding moisture?",
+     "m": 3,
+     "a": "He must dry the seeds until moisture is 12% or below."
+    },
+    {
+     "q": "How can he protect them from insects?",
+     "m": 4,
+     "a": "He should use airtight containers and mix in natural repellents like neem leaves."
+    }
+   ]
+  },
+  {
+   "stem": "A farmer wants to start fish farming but is worried about the high cost of commercial feed.",
+   "parts": [
+    {
+     "q": "Define supplementary feed.",
+     "m": 1,
+     "a": "Feed provided from outside sources in addition to natural pond food."
+    },
+    {
+     "q": "Why is natural food not enough for high-density farming?",
+     "m": 2,
+     "a": "High density means many fish compete for limited natural food, which cannot support rapid growth."
+    },
+    {
+     "q": "Explain two advantages of using supplementary feed.",
+     "m": 3,
+     "a": "It enables high-density culture and leads to faster growth and better disease resistance."
+    },
+    {
+     "q": "Evaluate the importance of using balanced feed.",
+     "m": 4,
+     "a": "Balanced feed ensures all nutrients (protein, fat, vitamins) are present, preventing deficiency diseases and maximizing economic benefits."
+    }
+   ]
+  },
+  {
+   "stem": "Mr. Rahim is treating straw with urea for his cattle.",
+   "parts": [
+    {
+     "q": "List the ingredients needed for UMS.",
+     "m": 1,
+     "a": "Straw, urea, water, pot, gunny bag, and thick polythene."
+    },
+    {
+     "q": "Describe the preparation process.",
+     "m": 2,
+     "a": "Mix urea in water, spray on straw in a dol, seal for 10 days, then dry."
+    },
+    {
+     "q": "How much UMS should a cow eat daily?",
+     "m": 3,
+     "a": "2 to 3 kg daily."
+    },
+    {
+     "q": "Why add molasses to the diet?",
+     "m": 4,
+     "a": "Molasses provides essential energy that helps the cattle utilize the treated straw effectively."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at the soil in your school garden or backyard. How deep is the soft layer compared to the 15-18 cm farmer standard?",
+  "Observe how rainwater runs off your roof or yard during a storm. How does this movement cause soil erosion around your home?",
+  "Look at the soil in your school field after a heavy rain; do you see any small channels or bare patches?",
+  "How can you improve the storage of chicken or fish feed at your home to keep it dry?"
+ ],
+ "scenes": [
+  {
+   "m": "seed",
+   "at": 45,
+   "say": "Watch how a seed germinates and grows into a seedling."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "Your uncle wants to start a new crop field in Bangladesh and asks you how deep the soil layer is that he needs to prepare for ploughing.",
+   "options": [
+    {
+     "t": "Prepare the upper 15 to 18 cm surface layer",
+     "ok": true,
+     "say": "Correct! This is the active soil layer where roots get water and nutrients."
+    },
+    {
+     "t": "Dig deep down to the hard bedrock below",
+     "ok": false,
+     "say": "Incorrect. Crops grow in the upper surface layer, not in deep underground rocks."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 26,
+   "title": "tap everything that is an objective of tillage",
+   "text": "Select the correct farming goals achieved by properly tilling agricultural soil.",
+   "options": [
+    {
+     "t": "Make soil suitable for seed germination",
+     "ok": true,
+     "say": "Correct. Tillage creates a soft bed for seeds."
+    },
+    {
+     "t": "Mix organic matter and fertilizers",
+     "ok": true,
+     "say": "Correct. Tillage blends compost into the earth."
+    },
+    {
+     "t": "Control soil-borne pests and insects",
+     "ok": true,
+     "say": "Correct. It exposes harmful pests to birds."
+    },
+    {
+     "t": "Increase heavy rock formation",
+     "ok": false,
+     "say": "Incorrect. Tillage loosens soil, it does not form rocks."
+    },
+    {
+     "t": "Increase water holding capacity",
+     "ok": true,
+     "say": "Correct. Loose soil absorbs rain much better."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 31,
+   "title": "What do you do?",
+   "text": "You notice muddy water running down your sloping garden after heavy rain, washing away the dark topsoil.",
+   "options": [
+    {
+     "t": "Ignore it and let the water flow.",
+     "ok": false,
+     "say": "The fertile soil washes away and plants will not grow well."
+    },
+    {
+     "t": "Build small barriers and plant cover crops.",
+     "ok": true,
+     "say": "Correct! This slows down the water and stops soil erosion."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 45,
+   "title": "tap everything that helps seed drying",
+   "text": "Choose the methods and targets used for proper seed preservation and drying.",
+   "options": [
+    {
+     "t": "Drying seeds in sunlight",
+     "ok": true,
+     "say": "Sunlight removes excess moisture."
+    },
+    {
+     "t": "Storing wet seeds immediately",
+     "ok": false,
+     "say": "Wet seeds will get fungus and rot."
+    },
+    {
+     "t": "Lowering moisture to 12 percent",
+     "ok": true,
+     "say": "This is the correct target for safe storage."
+    },
+    {
+     "t": "Boiling seeds in hot water",
+     "ok": false,
+     "say": "Boiling kills the living seed."
+    },
+    {
+     "t": "Using airtight containers",
+     "ok": true,
+     "say": "Airtight containers keep humidity out."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 73,
+   "title": "What do you do?",
+   "text": "You harvested 15 kg of fish after stocking 1 kg of fry and feeding them 21 kg of supplementary feed. What is the FCR?",
+   "options": [
+    {
+     "t": "1.5%",
+     "ok": true,
+     "say": "Correct! You divided supplied feed by bodily growth and multiplied by 100."
+    },
+    {
+     "t": "21%",
+     "ok": false,
+     "say": "Incorrect. Remember to subtract the initial stocking weight from the harvest weight first."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 21,
+   "x": 0.73,
+   "y": 0.35,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 21,
+   "x": 0.73,
+   "y": 0.58,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 30,
+   "x": 0.7,
+   "y": 0.5,
+   "k": "q",
+   "i": 18
+  },
+  {
+   "p": 39,
+   "x": 0.25,
+   "y": 0.8,
+   "k": "q",
+   "i": 29
+  },
+  {
+   "p": 41,
+   "x": 0.7,
+   "y": 0.6,
+   "k": "q",
+   "i": 24
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Agriculture is a business based on smart choices",
+   "pages": [
+    6,
+    19
+   ]
+  },
+  {
+   "at": 31,
+   "h": "Soil erosion is the removal of fertile topsoil by natural or human forces.",
+   "pages": [
+    20,
+    33
+   ]
+  },
+  {
+   "at": 66,
+   "h": "Preserve grass as silage for livestock.",
+   "pages": [
+    34,
+    47
+   ]
+  }
+ ]
+}

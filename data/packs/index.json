@@ -14451,7 +14451,22 @@
  },
  "1Wc3i17pwPfvIFeok1kQ2nyFTXY2mC7Vs": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আল আকাইদ",
+    "from": 5,
+    "to": 62,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 0,
+    "miss": 14,
+    "again": 0
+   }
+  ],
   "pages": 174,
   "toc": [
    {
@@ -14473,7 +14488,11 @@
     "to": 174
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ii0GgCElFWAqwzvpfg8LHd--T4nkGuO2": {
   "class": 7,
@@ -20989,7 +21008,22 @@
  },
  "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Concepts of Chemistry",
+    "from": 5,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 3,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 290,
   "toc": [
    {
@@ -21065,7 +21099,11 @@
     "to": 284
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1WbmX_qKJvVS5IuUHFN2GKffOPohNxTX4": {
   "class": 9,
@@ -21169,7 +21207,22 @@
  },
  "11hx5d6MtdEb4VPFsXy_MXKIlU_itJ0h7": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভৌত রাশি এবং তাদের পরিমাপ",
+    "from": 5,
+    "to": 35,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 8,
+    "miss": 14,
+    "again": 0
+   }
+  ],
   "pages": 366,
   "toc": [
    {
@@ -21252,11 +21305,30 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1IO9sNInbokTI2mSUZqFJQusTc9tVGLnj": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীববিজ্ঞান ও শ্রেণিবিন্যাস পাঠ",
+    "from": 5,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 3,
+    "miss": 14,
+    "again": 0
+   }
+  ],
   "pages": 322,
   "toc": [
    {
@@ -21344,11 +21416,30 @@
     "to": 316
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1fyLh3DUy_7W80lPMDiq0bv2ce09LxUQa": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Lessons on Biology and Classification",
+    "from": 5,
+    "to": 19,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 10,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 321,
   "toc": [
    {
@@ -21436,11 +21527,28 @@
     "to": 321
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "18fWYajZd4DoDyijm5LVDlP11QVP0ovmm": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "রসায়নের ধারণা",
+    "from": 5,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "pic": 1
+   }
+  ],
   "pages": 310,
   "toc": [
    {
@@ -21517,11 +21625,29 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সেট ও ফাংশন",
+    "from": 6,
+    "to": 42,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "miss": 10,
+    "again": 0
+   }
+  ],
   "pages": 342,
   "toc": [
    {
@@ -21609,11 +21735,30 @@
     "to": 332
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1-ZOC9095bvvISqBEqH47MPM12_40pWEy": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Set and Function",
+    "from": 6,
+    "to": 45,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 13,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 354,
   "toc": [
    {
@@ -21701,11 +21846,30 @@
     "to": 342
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1A0k0agTjSRvHvhnMiqYjToeaACV_O1rL": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "জীববিজ্ঞান ও শ্রেণিবিন্যাস পাঠ",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 9,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 322,
   "toc": [
    {
@@ -21716,11 +21880,28 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1oLEm6SuhC4kg1iH4I2XzUe1nL1AzpBYn": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভূগোল ও পরিবেশ",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 2
+   }
+  ],
   "pages": 230,
   "toc": [
    {
@@ -21814,11 +21995,28 @@
     "to": 229
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1tiGhESve4aiIdmEaIDmDHGs9ksgKIsxP": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Geography and Environment",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 2
+   }
+  ],
   "pages": 269,
   "toc": [
    {
@@ -21912,11 +22110,30 @@
     "to": 268
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "11NpfqQsdfikP-qZrRizYcg2yoqzWhvy6": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সেট ও ফাংশন",
+    "from": 6,
+    "to": 42,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 94,
+    "miss": 10,
+    "again": 0,
+    "of": "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN"
+   }
+  ],
   "pages": 342,
   "toc": [
    {
@@ -22006,11 +22223,28 @@
   ],
   "tv": 2,
   "same": "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1P7UGqKmDb9Tk-JrsDoV5eqZ133rcGlSG": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "অর্থনীতি পরিচয়",
+    "from": 6,
+    "to": 19,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 2
+   }
+  ],
   "pages": 149,
   "toc": [
    {
@@ -22074,7 +22308,11 @@
     "to": 148
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1dsO7tF11VIhRInx8Lkf9I1DQeXul-vbM": {
   "class": 9,
@@ -22210,11 +22448,25 @@
     "to": 133
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "same": 0
  },
  "1wdCpmaxIjoZUbmeKeNUgJ1NNRfqU5lB8": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কৃষিপ্রযুক্তি",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 13
+   }
+  ],
   "pages": 230,
   "toc": [
    {
@@ -22260,36 +22512,977 @@
     "to": 224
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1zr_SCguuLNBAHa6G4Ai2O3GMXlBRqtIS": {
   "class": 9,
-  "chapters": [],
-  "pages": 266
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Agricultural Technology",
+    "from": 6,
+    "to": 47,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 13
+   }
+  ],
+  "pages": 266,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Agricultural Technology",
+    "from": 6,
+    "to": 47
+   },
+   {
+    "no": 2,
+    "title": "Agricultural Inputs",
+    "from": 48,
+    "to": 87
+   },
+   {
+    "no": 3,
+    "title": "Agriculture and Climate",
+    "from": 88,
+    "to": 115
+   },
+   {
+    "no": 4,
+    "title": "Agricultural Production",
+    "from": 116,
+    "to": 202
+   },
+   {
+    "no": 5,
+    "title": "Afforestation",
+    "from": 203,
+    "to": 234
+   },
+   {
+    "no": 6,
+    "title": "Agricultural Co-opratives",
+    "from": 235,
+    "to": 243
+   },
+   {
+    "no": 7,
+    "title": "Household Farming",
+    "from": 244,
+    "to": 265
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1x4pNPi0B4ikHm2kPdJSFh1BJsDwBRxFB": {
   "class": 9,
   "chapters": [],
-  "pages": 196
+  "pages": 196,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনা",
+    "from": 7,
+    "to": 16
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1ezrIyVsgK05qSokq_u0wmIqOns8IL9EE": {
   "class": 9,
   "chapters": [],
-  "pages": 196
+  "pages": 196,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৃহ ব্যবস্থাপনা",
+    "from": 7,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "গৃহ ব্যবস্থাপক",
+    "from": 12,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "গৃহ সম্পদ",
+    "from": 20,
+    "to": 26
+   },
+   {
+    "no": 4,
+    "title": "গৃহ সম্পদের ব্যবস্থাপনা",
+    "from": 27,
+    "to": 37
+   },
+   {
+    "no": 5,
+    "title": "গৃহের অভ্যন্তরীণ সজ্জা",
+    "from": 38,
+    "to": 50
+   },
+   {
+    "no": 6,
+    "title": "শিশুর বর্ধন ও বিকাশ",
+    "from": 51,
+    "to": 63
+   },
+   {
+    "no": 7,
+    "title": "শিশুর বিকাশ ও পারিবারিক পরিবেশ",
+    "from": 64,
+    "to": 74
+   },
+   {
+    "no": 8,
+    "title": "কৈশোরের মনোসামাজিক সমস্যা-প্রতিকার ও প্রতিরোধ",
+    "from": 75,
+    "to": 82
+   },
+   {
+    "no": 9,
+    "title": "প্রতিবন্ধী শিশু",
+    "from": 83,
+    "to": 90
+   },
+   {
+    "no": 10,
+    "title": "খাদ্যের কাজ ও উপাদান",
+    "from": 91,
+    "to": 114
+   },
+   {
+    "no": 11,
+    "title": "খাদ্যের পরিপাক ও খাদ্য পরিকল্পনা",
+    "from": 115,
+    "to": 122
+   },
+   {
+    "no": 12,
+    "title": "নিয়মতান্ত্রিক জীবনযাপন ও খাদ্য ব্যবস্থাপনা",
+    "from": 123,
+    "to": 131
+   },
+   {
+    "no": 13,
+    "title": "খাদ্য প্রস্তুত ও পরিবেশন",
+    "from": 132,
+    "to": 143
+   },
+   {
+    "no": 14,
+    "title": "বয়ন তন্তু",
+    "from": 144,
+    "to": 153
+   },
+   {
+    "no": 15,
+    "title": "পোশাকের শিল্প উপাদান ও শিল্পনীতি",
+    "from": 154,
+    "to": 163
+   },
+   {
+    "no": 16,
+    "title": "বস্ত্র ছাপা ও রংকরণ",
+    "from": 164,
+    "to": 168
+   },
+   {
+    "no": 17,
+    "title": "ড্রাফটিং",
+    "from": 169,
+    "to": 174
+   },
+   {
+    "no": 18,
+    "title": "পোশাকের যত্ন ও পারিপাট্য",
+    "from": 175,
+    "to": 190
+   }
+  ],
+  "tv": 2
  },
  "1O0xl4UuwYeG8QP177EphaVOcG5KpAnmz": {
   "class": 9,
   "chapters": [],
-  "pages": 228
+  "pages": 228,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Home Management",
+    "from": 7,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Home Manager",
+    "from": 18,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "Home Resource",
+    "from": 27,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "Home Resource Management",
+    "from": 35,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Interior Decoration of Home",
+    "from": 47,
+    "to": 62
+   },
+   {
+    "no": 6,
+    "title": "Growth and Development of Child",
+    "from": 63,
+    "to": 76
+   },
+   {
+    "no": 7,
+    "title": "Child Development & Family Environment",
+    "from": 77,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "Psycho-Social Problems of Adolescence-Remedies and Prevention",
+    "from": 90,
+    "to": 99
+   },
+   {
+    "no": 9,
+    "title": "Disabled Child",
+    "from": 100,
+    "to": 109
+   },
+   {
+    "no": 10,
+    "title": "Functions of Food and Nutrients",
+    "from": 110,
+    "to": 137
+   },
+   {
+    "no": 11,
+    "title": "Digestion of Foods and Planning of Meals",
+    "from": 138,
+    "to": 146
+   },
+   {
+    "no": 12,
+    "title": "Disciplined Lifestyle and Meal Planning",
+    "from": 147,
+    "to": 157
+   },
+   {
+    "no": 13,
+    "title": "Preparing and Serving of Food",
+    "from": 158,
+    "to": 171
+   },
+   {
+    "no": 14,
+    "title": "Textile Fibres",
+    "from": 172,
+    "to": 182
+   },
+   {
+    "no": 15,
+    "title": "Art Elements and Art Principles of Textile",
+    "from": 183,
+    "to": 194
+   },
+   {
+    "no": 16,
+    "title": "Printing and colouring in Clothing",
+    "from": 195,
+    "to": 199
+   },
+   {
+    "no": 17,
+    "title": "Drafting",
+    "from": 200,
+    "to": 206
+   },
+   {
+    "no": 18,
+    "title": "Clothing Care and Tidiness in Clothing",
+    "from": 207,
+    "to": 227
+   }
+  ],
+  "tv": 2
  },
  "1Cd4SzBvA9Z9RhvatTgygsnkXY1FtZtMb": {
   "class": 9,
   "chapters": [],
-  "pages": 230
+  "pages": 230,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কৃষিপ্রযুক্তি",
+    "from": 6,
+    "to": 39
+   },
+   {
+    "no": 2,
+    "title": "কৃষি উপকরণ",
+    "from": 40,
+    "to": 73
+   },
+   {
+    "no": 3,
+    "title": "কৃষি ও জলবায়ু",
+    "from": 74,
+    "to": 96
+   },
+   {
+    "no": 4,
+    "title": "কৃজ উৎপাদন",
+    "from": 97,
+    "to": 177
+   },
+   {
+    "no": 5,
+    "title": "বনায়ন",
+    "from": 178,
+    "to": 204
+   },
+   {
+    "no": 6,
+    "title": "কৃষি সমবায়",
+    "from": 205,
+    "to": 212
+   },
+   {
+    "no": 7,
+    "title": "পারিবারিক খামার",
+    "from": 213,
+    "to": 229
+   }
+  ],
+  "tv": 2,
+  "same": 0
  },
  "1v97f0m7RsFowv-f62RprY7uiBSyUdwv2": {
   "class": 9,
   "chapters": [],
-  "pages": 134
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পৌরনীতি ও নাগরিকতা",
+    "from": 6,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1e_xRAy_yGCYrvVefcr5C29Q6WSYtT1aA": {
+  "class": 9,
+  "chapters": [],
+  "pages": 458,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম ভাগ : সূরা আল বাকারা",
+    "from": 19,
+    "to": 232
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় ভাগ : সূরা আলে ইমরান",
+    "from": 233,
+    "to": 352
+   },
+   {
+    "no": 3,
+    "title": "নির্বাচিত বিষয়সমূহ",
+    "from": 353,
+    "to": 418
+   },
+   {
+    "no": 4,
+    "title": "তাজবিদ শিক্ষা",
+    "from": 419,
+    "to": 455
+   }
+  ],
+  "tv": 2
+ },
+ "1BokrIW9U6KunYxl5JylAQ9Tvi_lW-NfT": {
+  "class": 9,
+  "chapters": [],
+  "pages": 257,
+  "toc": [
+   {
+    "no": 1,
+    "title": "হিসাববিজ্ঞান পরিচিতি",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "লেনদেন",
+    "from": 14,
+    "to": 32
+   },
+   {
+    "no": 3,
+    "title": "দু তরফা দাখিলা পদ্ধতি",
+    "from": 33,
+    "to": 46
+   },
+   {
+    "no": 4,
+    "title": "মূলধন ও মুনাফা জাতীয় লেনদেন",
+    "from": 47,
+    "to": 59
+   },
+   {
+    "no": 5,
+    "title": "হিসাব",
+    "from": 60,
+    "to": 72
+   },
+   {
+    "no": 6,
+    "title": "জাবেদা",
+    "from": 73,
+    "to": 96
+   },
+   {
+    "no": 7,
+    "title": "খতিয়ান",
+    "from": 97,
+    "to": 124
+   },
+   {
+    "no": 8,
+    "title": "নগদান বই",
+    "from": 125,
+    "to": 151
+   },
+   {
+    "no": 9,
+    "title": "রেওয়ামিল",
+    "from": 152,
+    "to": 169
+   },
+   {
+    "no": 10,
+    "title": "আর্থিক বিবরণী",
+    "from": 170,
+    "to": 209
+   },
+   {
+    "no": 11,
+    "title": "পণ্যের ক্রয়মূল্য, উৎপাদন ব্যয় ও বিক্রয়মূল্য",
+    "from": 210,
+    "to": 227
+   },
+   {
+    "no": 12,
+    "title": "পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব",
+    "from": 228,
+    "to": 248
+   }
+  ],
+  "tv": 2
+ },
+ "1RguaqLjPvmPzQYHh47GgEUp01rwxyZME": {
+  "class": 9,
+  "chapters": [],
+  "pages": 282,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Accounting",
+    "from": 6,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "Transaction",
+    "from": 16,
+    "to": 38
+   },
+   {
+    "no": 3,
+    "title": "Double Entry System",
+    "from": 39,
+    "to": 55
+   },
+   {
+    "no": 4,
+    "title": "Capital and Revenue Transactions",
+    "from": 56,
+    "to": 68
+   },
+   {
+    "no": 5,
+    "title": "Accounts",
+    "from": 69,
+    "to": 82
+   },
+   {
+    "no": 6,
+    "title": "Journal",
+    "from": 83,
+    "to": 109
+   },
+   {
+    "no": 7,
+    "title": "Ledger",
+    "from": 110,
+    "to": 137
+   },
+   {
+    "no": 8,
+    "title": "Cash Book",
+    "from": 138,
+    "to": 167
+   },
+   {
+    "no": 9,
+    "title": "Trial Balance",
+    "from": 168,
+    "to": 186
+   },
+   {
+    "no": 10,
+    "title": "Financial Statement",
+    "from": 187,
+    "to": 230
+   },
+   {
+    "no": 11,
+    "title": "Purchase Price of Products, Production Cost and Selling Price",
+    "from": 231,
+    "to": 249
+   },
+   {
+    "no": 12,
+    "title": "Account of Family and Self Employment Initiative",
+    "from": 250,
+    "to": 273
+   }
+  ],
+  "tv": 2
+ },
+ "1LHBm_I4kcN4f93OvS-u7j9MWaZ-5qK1z": {
+  "class": 9,
+  "chapters": [],
+  "pages": 262,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় : আল ইমান",
+    "from": 10,
+    "to": 47
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় : নাওয়াকিফুল ইমান",
+    "from": 48,
+    "to": 53
+   },
+   {
+    "no": 3,
+    "title": "প্রথম অধ্যায় : ইলমে ফিকহের ইতিহাস",
+    "from": 54,
+    "to": 65
+   },
+   {
+    "no": 4,
+    "title": "দ্বিতীয় অধ্যায় : আল ফিকহ - কুদুরি",
+    "from": 66,
+    "to": 134
+   },
+   {
+    "no": 5,
+    "title": "তৃতীয় অধ্যায় : উসুলুল ফিকহ",
+    "from": 135,
+    "to": 217
+   },
+   {
+    "no": 6,
+    "title": "চতুর্থ অধ্যায় : আল আখলাক",
+    "from": 218,
+    "to": 262
+   }
+  ],
+  "tv": 2
+ },
+ "1U4T2YEftwnUN3VZzqipwhWjtZDao9VDM": {
+  "class": 9,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অর্থায়ন ও ব্যবসায় অর্থায়ন",
+    "from": 6,
+    "to": 19
+   },
+   {
+    "no": 2,
+    "title": "অর্থায়নের উৎস",
+    "from": 20,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "শেয়ার, বন্ড ও ডিবেঞ্চার",
+    "from": 34,
+    "to": 45
+   },
+   {
+    "no": 4,
+    "title": "অর্থের সময়মূল্য",
+    "from": 46,
+    "to": 55
+   },
+   {
+    "no": 5,
+    "title": "ঝুঁকি ও অনিশ্চয়তা",
+    "from": 56,
+    "to": 65
+   },
+   {
+    "no": 6,
+    "title": "মূলধনি আয়-ব্যয় প্রাক্কলন",
+    "from": 66,
+    "to": 79
+   },
+   {
+    "no": 7,
+    "title": "মূলধন ব্যয়",
+    "from": 80,
+    "to": 89
+   },
+   {
+    "no": 8,
+    "title": "মুদ্রা, ব্যাংক ও ব্যাংকিং",
+    "from": 90,
+    "to": 97
+   },
+   {
+    "no": 9,
+    "title": "ব্যাংকিং ব্যবসায় ও তার ধরন",
+    "from": 98,
+    "to": 107
+   },
+   {
+    "no": 10,
+    "title": "বাণিজ্যিক ব্যাংক",
+    "from": 108,
+    "to": 115
+   },
+   {
+    "no": 11,
+    "title": "ব্যাংকের আমানত",
+    "from": 116,
+    "to": 125
+   },
+   {
+    "no": 12,
+    "title": "ব্যাংক ও গ্রাহক",
+    "from": 126,
+    "to": 131
+   },
+   {
+    "no": 13,
+    "title": "কেন্দ্রীয় ব্যাংক",
+    "from": 132,
+    "to": 141
+   }
+  ],
+  "tv": 2
+ },
+ "1sOTzcGggzUR9VWl4sqm7L3-idS4aNwOj": {
+  "class": 9,
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Finance and Business Finance",
+    "from": 6,
+    "to": 22
+   },
+   {
+    "no": 2,
+    "title": "Sources of Finance",
+    "from": 23,
+    "to": 37
+   },
+   {
+    "no": 3,
+    "title": "Share, Bond and Debenture",
+    "from": 38,
+    "to": 49
+   },
+   {
+    "no": 4,
+    "title": "Time Value of Money",
+    "from": 50,
+    "to": 61
+   },
+   {
+    "no": 5,
+    "title": "Risk and Uncertainty",
+    "from": 62,
+    "to": 73
+   },
+   {
+    "no": 6,
+    "title": "Capital Budgeting",
+    "from": 74,
+    "to": 91
+   },
+   {
+    "no": 7,
+    "title": "Cost of Capital",
+    "from": 92,
+    "to": 104
+   },
+   {
+    "no": 8,
+    "title": "Currency, Bank and Banking",
+    "from": 105,
+    "to": 113
+   },
+   {
+    "no": 9,
+    "title": "Banking Business and Types",
+    "from": 114,
+    "to": 125
+   },
+   {
+    "no": 10,
+    "title": "Commercial Banks",
+    "from": 126,
+    "to": 134
+   },
+   {
+    "no": 11,
+    "title": "Bank Deposit",
+    "from": 135,
+    "to": 146
+   },
+   {
+    "no": 12,
+    "title": "Bank and Client",
+    "from": 147,
+    "to": 153
+   },
+   {
+    "no": 13,
+    "title": "Central Bank",
+    "from": 154,
+    "to": 165
+   }
+  ],
+  "tv": 2
+ },
+ "1uDNjLTRosERObdYQ_GktdpUnU599d5Kq": {
+  "class": 9,
+  "chapters": [],
+  "pages": 166,
+  "toc": [
+   {
+    "no": 1,
+    "title": "الْوَحْدَةُ الْأُولَى",
+    "from": 6,
+    "to": 26
+   },
+   {
+    "no": 2,
+    "title": "الْوَحْدَةُ الثَّانِيَةُ",
+    "from": 27,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "الْوَحْدَةُ الثَّالِثَةُ",
+    "from": 45,
+    "to": 64
+   },
+   {
+    "no": 4,
+    "title": "الْوَحْدَةُ الرَّابِعَةُ",
+    "from": 65,
+    "to": 84
+   },
+   {
+    "no": 5,
+    "title": "الْوَحْدَةُ الْخَامِسَةُ",
+    "from": 85,
+    "to": 106
+   },
+   {
+    "no": 6,
+    "title": "الْوَحْدَةُ السَّادِسَةُ",
+    "from": 107,
+    "to": 126
+   },
+   {
+    "no": 7,
+    "title": "الْوَحْدَةُ السَّابِعَةُ",
+    "from": 127,
+    "to": 147
+   },
+   {
+    "no": 8,
+    "title": "الْوَحْدَةُ الثَّامِنَةُ",
+    "from": 148,
+    "to": 166
+   }
+  ],
+  "tv": 2
+ },
+ "17VwUXLdrL08ILZ75bWb1EvfuKWWRtNvK": {
+  "class": 9,
+  "chapters": [],
+  "pages": 157,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ব্যবসায় পরিচিতি",
+    "from": 6,
+    "to": 17
+   }
+  ],
+  "tv": 2
+ },
+ "1WOCW1yadHhgppo_ihp4PqnSJmm9GrlsR": {
+  "class": 9,
+  "chapters": [],
+  "pages": 182,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Business",
+    "from": 6,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "Business Entrepreneurship and Entrepreneur",
+    "from": 21,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Self-employment",
+    "from": 34,
+    "to": 49
+   },
+   {
+    "no": 4,
+    "title": "Business Based on Ownership",
+    "from": 50,
+    "to": 80
+   },
+   {
+    "no": 5,
+    "title": "Legal Aspects of Business",
+    "from": 81,
+    "to": 92
+   },
+   {
+    "no": 6,
+    "title": "Business Plan",
+    "from": 93,
+    "to": 105
+   },
+   {
+    "no": 7,
+    "title": "Industries of Bangladesh",
+    "from": 106,
+    "to": 119
+   },
+   {
+    "no": 8,
+    "title": "Management of Business Organization",
+    "from": 120,
+    "to": 133
+   },
+   {
+    "no": 9,
+    "title": "Marketing",
+    "from": 134,
+    "to": 146
+   },
+   {
+    "no": 10,
+    "title": "Assistance for Entrepreneurship Development",
+    "from": 147,
+    "to": 158
+   },
+   {
+    "no": 11,
+    "title": "Ethics in Business and Social Resposibilities",
+    "from": 159,
+    "to": 169
+   },
+   {
+    "no": 12,
+    "title": "Lessons to learn from the Lives of Successful Entrepreneurs",
+    "from": 170,
+    "to": 181
+   }
+  ],
+  "tv": 2
+ },
+ "1JsEU7hRiKw_At6IUeHgb5bB4SmjubdyV": {
+  "class": 9,
+  "chapters": [],
+  "pages": 262
+ },
+ "1N9aleKMT9ssxJ7NHX5Vjs51U8tyiXr5q": {
+  "class": 9,
+  "chapters": [],
+  "pages": 202
+ },
+ "11ycxEG7p2mmLOaJVRj9kzae0cZ9fZ03g": {
+  "class": 9,
+  "chapters": [],
+  "pages": 230
+ },
+ "1Xbh-cEIlIGZNr4Fjb70xQPUUB4slpHZK": {
+  "class": 9,
+  "chapters": [],
+  "pages": 370
+ },
+ "1ubf88EdZ7AGmkHswsqEonEjj5tlxnjmZ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 146
+ },
+ "1YNU6zr-c4uwA_um2e2hwt6BfQg1A-B5m": {
+  "class": 9,
+  "chapters": [],
+  "pages": 174
  }
 }
