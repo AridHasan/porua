@@ -4875,8 +4875,11 @@
   ],
   "tv": 2,
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
   "class": 4,
@@ -6796,7 +6799,7 @@
     "score": 96,
     "pic": 7,
     "miss": 3,
-    "again": 0
+    "again": 1
    }
   ],
   "pages": 170,
