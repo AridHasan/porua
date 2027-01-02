@@ -14641,7 +14641,10 @@
     "to": 90
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "tries": {
+   "1": 1
+  }
  },
  "1MykWS3xBv9cZQARnJaIm7lLUeFt8A1Xx": {
   "class": 7,
@@ -14816,6 +14819,183 @@
  "1Cv232kDl_jlDS8hTd-N-U4QeVKWou_9S": {
   "class": 7,
   "chapters": [],
-  "pages": 134
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Gautama Buddha’s Moral Education",
+    "from": 5,
+    "to": 5
+   },
+   {
+    "no": 2,
+    "title": "Homage (Vandanā)",
+    "from": 6,
+    "to": 6
+   },
+   {
+    "no": 3,
+    "title": "Precepts (Sīla)",
+    "from": 7,
+    "to": 7
+   },
+   {
+    "no": 4,
+    "title": "Donation (Dāna)",
+    "from": 8,
+    "to": 8
+   },
+   {
+    "no": 5,
+    "title": "Sutta and Nīti Gāthā",
+    "from": 9,
+    "to": 9
+   },
+   {
+    "no": 6,
+    "title": "Eight Noble Paths (Ariya Aţţhaňgika Magga)",
+    "from": 10,
+    "to": 10
+   },
+   {
+    "no": 7,
+    "title": "Religious Rituals and Festivals",
+    "from": 11,
+    "to": 11
+   },
+   {
+    "no": 8,
+    "title": "Biographies",
+    "from": 12,
+    "to": 12
+   },
+   {
+    "no": 9,
+    "title": "Jātaka",
+    "from": 13,
+    "to": 13
+   },
+   {
+    "no": 10,
+    "title": "Buddhist Heritage and Historical Sites",
+    "from": 14,
+    "to": 14
+   },
+   {
+    "no": 11,
+    "title": "Role of Buddhists Kings in Buddhism: Emperor Asoka",
+    "from": 15,
+    "to": 15
+   }
+  ],
+  "tv": 2
+ },
+ "11XMAbQI93iXo6apCxLQJ1zBn_dLpGNzk": {
+  "class": 7,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায়",
+    "from": 5,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায়",
+    "from": 13,
+    "to": 78
+   }
+  ],
+  "tv": 2
+ },
+ "1TAk0eTbC2QT8kfApeAV5t3EEODc84hFt": {
+  "class": 7,
+  "chapters": [],
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথমঃ অধ্যায়ঃ",
+    "from": 6,
+    "to": 30
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয়ঃ অধ্যায়ঃ",
+    "from": 31,
+    "to": 66
+   }
+  ],
+  "tv": 2
+ },
+ "1HafxRnmR6xAVNBFjTAtNnzY8uBgJ06ce": {
+  "class": 7,
+  "chapters": [],
+  "pages": 110,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মহাবগ্গ",
+    "from": 5,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "জাতকমালা",
+    "from": 15,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "ধম্মপদট্ঠকথা",
+    "from": 26,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "খুদদক পাঠ ও লোকনীতি",
+    "from": 37,
+    "to": 47
+   },
+   {
+    "no": 5,
+    "title": "ধম্মপদ ও চরিয়া পিটক",
+    "from": 48,
+    "to": 58
+   },
+   {
+    "no": 6,
+    "title": "খেরগাথা - খেরীগাথা",
+    "from": 59,
+    "to": 69
+   },
+   {
+    "no": 7,
+    "title": "সন্ধি",
+    "from": 70,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "শব্দরূপ",
+    "from": 78,
+    "to": 98
+   },
+   {
+    "no": 9,
+    "title": "অসমাপিকা ক্রিয়া",
+    "from": 99,
+    "to": 104
+   },
+   {
+    "no": 10,
+    "title": "অনুবাদ",
+    "from": 105,
+    "to": 110
+   }
+  ],
+  "tv": 2
  }
 }
