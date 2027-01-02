@@ -14234,7 +14234,22 @@
  },
  "1Fz7QhkfhNQ7CcnhJUF56om153Rv2V2Yi": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "History of Fine Arts Education of Bangladesh",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -14280,7 +14295,11 @@
     "to": 73
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Wc3i17pwPfvIFeok1kQ2nyFTXY2mC7Vs": {
   "class": 7,
@@ -14571,6 +14590,133 @@
  "1khuqqP88CVExrd9ZxB0d7G1th1_GRptF": {
   "class": 7,
   "chapters": [],
-  "pages": 98
+  "pages": 98,
+  "toc": [
+   {
+    "no": 1,
+    "title": "The Nature of Ishwara",
+    "from": 5,
+    "to": 9
+   },
+   {
+    "no": 2,
+    "title": "The Nature and the Beliefs of Hindu Religion",
+    "from": 10,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "Religious Scriptures",
+    "from": 20,
+    "to": 29
+   },
+   {
+    "no": 4,
+    "title": "Nityakarma and Yogasana",
+    "from": 30,
+    "to": 38
+   },
+   {
+    "no": 5,
+    "title": "Worship-Festivals",
+    "from": 39,
+    "to": 47
+   },
+   {
+    "no": 6,
+    "title": "Moral Teachings in Religious Episodes",
+    "from": 48,
+    "to": 58
+   },
+   {
+    "no": 7,
+    "title": "Avatara and Ideal Lives",
+    "from": 59,
+    "to": 81
+   },
+   {
+    "no": 8,
+    "title": "Hindu Religion and Moral Values",
+    "from": 82,
+    "to": 90
+   }
+  ],
+  "tv": 2
+ },
+ "1MykWS3xBv9cZQARnJaIm7lLUeFt8A1Xx": {
+  "class": 7,
+  "chapters": [],
+  "pages": 150,
+  "toc": [
+   {
+    "no": 1,
+    "title": "الْوَحْدَةُ الْأُولَى قِسْمُ عِلْمِ الصَّرْفِ",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "no": 2,
+    "title": "الْوَحْدَةُ الثَّانِيَةُ قِسْمُ عِلْمِ النَّحْوِ",
+    "from": 11,
+    "to": 50
+   },
+   {
+    "no": 3,
+    "title": "الْوَحْدَةُ الثَّالِثَةُ قِسْمُ التَّرْجَمَةِ",
+    "from": 51,
+    "to": 59
+   },
+   {
+    "no": 4,
+    "title": "الْوَحْدَةُ الرَّابِعَةُ قِسْمُ الطَّلَبِ وَالرِّسَالَةِ",
+    "from": 60,
+    "to": 63
+   },
+   {
+    "no": 5,
+    "title": "الْوَحْدَةُ الْخَامِسَةُ قِسْمُ الْإِنْشَاءِ الْعَرَبِيِّ",
+    "from": 64,
+    "to": 89
+   }
+  ],
+  "tv": 2
+ },
+ "1TPiYXhvF-q0IUAKZhKbJWmy13Syxb2QF": {
+  "class": 7,
+  "chapters": [],
+  "pages": 93,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরের অদ্বিতীয় পুত্র যীশু খ্রীষ্ট",
+    "from": 5,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "‘যীশু’ নামের অর্থ",
+    "from": 9,
+    "to": 9
+   },
+   {
+    "no": 3,
+    "title": "খ্রীষ্ট নামের অর্থ",
+    "from": 10,
+    "to": 10
+   },
+   {
+    "no": 4,
+    "title": "খ্রীষ্টই প্রভু",
+    "from": 10,
+    "to": 10
+   },
+   {
+    "no": 5,
+    "title": "খ্রীষ্ট প্রকৃত ঈশ্বর ও প্রকৃত মানুষ",
+    "from": 10,
+    "to": 10
+   }
+  ],
+  "tv": 2
  }
 }
