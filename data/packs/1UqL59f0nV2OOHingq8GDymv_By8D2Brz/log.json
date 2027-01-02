@@ -1,0 +1,264 @@
+{
+ "1": {
+  "at": "2027-01-01T23:48:24.143Z",
+  "title": "Natural Numbers and Fractions",
+  "from": 6,
+  "to": 49,
+  "pages": 44,
+  "read": 44,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 26,
+    "steps": 43,
+    "q": 6,
+    "asked": 6,
+    "d3": 1
+   },
+   {
+    "from": 27,
+    "to": 49,
+    "steps": 44,
+    "q": 10,
+    "asked": 10,
+    "d3": 2
+   }
+  ],
+  "steps": 87,
+  "q": 16,
+  "d3": 3,
+  "pagesAdded": [
+   12,
+   17,
+   22,
+   23,
+   24
+  ],
+  "facts": 137,
+  "added": 51,
+  "found": [
+   {
+    "p": 6,
+    "t": "Numbers greater than 9 are written by placing two or more digits side by side, which is called enumeration."
+   },
+   {
+    "p": 7,
+    "t": "The local system of enumeration uses places: Ones, Tens, Hundreds, Thousands, Ajut, Lac, Nijut, and Crore."
+   },
+   {
+    "p": 7,
+    "t": "Digits in the ones place are read as one, two, three, etc."
+   },
+   {
+    "p": 7,
+    "t": "Numbers from 10-99 have special names like twenty-five."
+   },
+   {
+    "p": 8,
+    "t": "In the local system, digits in thousands and ajuts are read together as thousands."
+   },
+   {
+    "p": 8,
+    "t": "Digits in lacs and nijuts are read together as lacs."
+   },
+   {
+    "p": 8,
+    "t": "Example: Seven crore five lac ninety thousand seven is written as 7, 05, 90, 007."
+   },
+   {
+    "p": 9,
+    "t": "The greatest single-digit number is 9) The greatest seven-digit number is 99, 99, 999."
+   },
+   {
+    "p": 9,
+    "t": "The smallest seven-digit number is 10, 00, 000."
+   },
+   {
+    "p": 11,
+    "t": "To express 204340432004 in the international system, place commas to get 204,340,432,004. This is read as two hundred four billion three hundred forty million four hundred thirty two thousand and four"
+   },
+   {
+    "p": 17,
+    "t": "This page provides exercises on identifying prime numbers, co-prime pairs, divisibility rules for 3, 4, 6, and 9, and finding missing digits to satisfy divisibility rules."
+   },
+   {
+    "p": 18,
+    "t": "can be found by listing all factors or by using prime factors."
+   },
+   {
+    "p": 18,
+    "t": "For 28, 48, and 72, the prime factors are 2, 2, 7; 2, 2, 2, 2, 3; and 2, 2, 2, 3, 3) The common prime factors are 2 and 2, so the H.C.F."
+   },
+   {
+    "p": 20,
+    "t": "Common multiples of 4, 6 and 8 are 24 and 48, and the lowest multiple is 24, which is the Lowest Common Multiple (L.C.M.)."
+   },
+   {
+    "p": 20,
+    "t": "Prime factors of 4, 6 and 8 are 4 equals 2 into 2, 6 equals 2 into 3, and 8 equals 2 into 2 into 2) The maximum repetition of 2 is 3 times and of 3 is 1 time, so the product is 2 into 2 into 2 into 3 "
+   },
+   {
+    "p": 20,
+    "t": "by writing numbers in a row with commas and drawing a line underneath."
+   },
+   {
+    "p": 21,
+    "t": "The product of two numbers is equal to the product of their H.C.F."
+   },
+   {
+    "p": 21,
+    "t": "Prime factors of 10 and 30 give H.C.F."
+   },
+   {
+    "p": 21,
+    "t": "30, and the product of the numbers equals H.C.F."
+   },
+   {
+    "p": 21,
+    "t": "Prime factors of 30, 36 and 40 are determined to find their L.C.M."
+   },
+   {
+    "p": 21,
+    "t": "360 using prime factorization."
+   },
+   {
+    "p": 21,
+    "t": "of 42, 48 and 56 is determined by the division method, where the last divisor is 2."
+   },
+   {
+    "p": 22,
+    "t": "of 16, 24 and 32, which is 96, and subtract 5 to get 91."
+   },
+   {
+    "p": 23,
+    "t": "of 16, 24 and 32 is 96, and the required least number is 96 minus 5 equals 91) Example 10 has three baskets: basket 1 with 159 mangoes, basket 2 with 227 black berries, and basket 3 with 401 litchis."
+   },
+   {
+    "p": 23,
+    "t": "of 150, 220 and 400 as 13200."
+   },
+   {
+    "p": 24,
+    "t": "13) Exercise 1.3 contains problems on determining H.C.F."
+   },
+   {
+    "p": 26,
+    "t": "A proper fraction has a numerator less than the denominator, such as 3 over 5) An improper fraction has a numerator greater than the denominator, such as 8 over 5) A mixed fraction has an integral par"
+   },
+   {
+    "p": 26,
+    "t": "Mixed fractions are converted to common fractions using the formula: Integer into Denominator plus Numerator divided by Denominator."
+   },
+   {
+    "p": 28,
+    "t": "If the numerators of two fractions are equal, the fraction having a greater denominator is less than the other."
+   },
+   {
+    "p": 28,
+    "t": "of denominators as 48) Section 1.13 covers addition and subtraction of fractions with same and different denominators."
+   },
+   {
+    "p": 29,
+    "t": "of denominators as 48 to get 29 over 48."
+   },
+   {
+    "p": 30,
+    "t": "Example 5 simplifies an expression with mixed fractions and subtractions."
+   },
+   {
+    "p": 31,
+    "t": "Example 7 calculates the total path travelled by a man walking, taking a rickshaw, and taking a bus by adding fractions of kilometres."
+   },
+   {
+    "p": 33,
+    "t": "Word problems 10 and 11 involve gold weights and distances travelled by rickshaw, bicycle, foot, and horse cart."
+   },
+   {
+    "p": 34,
+    "t": "The area of the dark part representing 5 over 7 metre length and 3 over 4 metre breadth is 15 over 28 square metres."
+   },
+   {
+    "p": 35,
+    "t": "A region divided into 20 equal parts with 12 dark parts represents 12/20, which simplifies to 3/5."
+   },
+   {
+    "p": 36,
+    "t": "A man giving 1/8, 1/2, and 1/4 of his property leaves 1/8 of the property remaining."
+   },
+   {
+    "p": 36,
+    "t": "If 1/8 of the property is worth Tk."
+   },
+   {
+    "p": 36,
+    "t": "60,000, the total property is worth Tk."
+   },
+   {
+    "p": 36,
+    "t": "A fraction has an infinite number of factors."
+   }
+  ],
+  "left": [
+   {
+    "p": 20,
+    "t": "Common multiples of 4, 6 and 8 are 24 and 48, and the lowest multiple is 24, which is the Lowest Common Multiple (L.C.M.)."
+   },
+   {
+    "p": 28,
+    "t": "of denominators as 48) Section 1.13 covers addition and subtraction of fractions with same and different denominators."
+   },
+   {
+    "p": 29,
+    "t": "of denominators as 48 to get 29 over 48."
+   },
+   {
+    "p": 33,
+    "t": "Word problems 10 and 11 involve gold weights and distances travelled by rickshaw, bicycle, foot, and horse cart."
+   },
+   {
+    "p": 40,
+    "t": "Example 8 demonstrates solving nested brackets step-by-step."
+   }
+  ],
+  "readIn": 61,
+  "writtenIn": 2822,
+  "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    3,
+    44,
+    123
+   ],
+   "write": [
+    4,
+    51,
+    367
+   ],
+   "3d": [
+    3,
+    26,
+    5
+   ],
+   "add": [
+    19,
+    82,
+    94
+   ],
+   "check": [
+    15,
+    6,
+    2278
+   ]
+  },
+  "score": 96,
+  "before": 74,
+  "better": "gemini-3.1-flash-lite",
+  "pics": 74,
+  "ex": 87,
+  "v": 2
+ }
+}

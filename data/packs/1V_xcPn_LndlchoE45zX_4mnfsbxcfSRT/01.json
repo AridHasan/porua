@@ -1,0 +1,1487 @@
+{
+ "book": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT",
+ "no": 1,
+ "title": "History of Social Evolution",
+ "lang": "en",
+ "from": 6,
+ "to": 16,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-01T23:51:21.247Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do people live together in villages and cities instead of living all alone in the deep jungle?",
+ "goal": "you can explain how human society evolved from hunting and food gathering to the modern digital age.",
+ "summary": [
+  {
+   "h": "Society is a human community living together in harmony for a safe and sound life.",
+   "t": "Look around your neighborhood where people share homes and help each other. People live in groups like this to lead a safe and sound life. Family is the very first phase where friendship and kin relationships develop. We call this group living a society.",
+   "ex": "Village neighbors share ponds and fields to help each other during farming seasons.",
+   "slip": "Many think society only means big cities. In fact, any group of people living together in harmony forms a society.",
+   "key": "People live together in groups to survive and cooperate safely.",
+   "p": 6
+  },
+  {
+   "h": "Animals and insects also live in groups for survival and cooperation",
+   "t": "Look at ants marching in a line or bees working in a hive. They stay together to protect themselves and share food. Humans are not the only ones who live in groups for survival and cooperation.",
+   "ex": "Watch a line of ants carrying food grains together to their anthill. They work as a team because it is too hard alone.",
+   "slip": "Some think only humans build societies. In fact many insects and animals also live in organized groups.",
+   "key": "Group living helps humans, animals, and insects survive.",
+   "show": {
+    "k": "tree",
+    "title": "Living in Groups",
+    "a": [
+     "Humans",
+     "Animals",
+     "Insects"
+    ],
+    "b": [
+     "Families and villages",
+     "Elephants",
+     "Crows bees and white ants"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Society consists of small institutions like families, clubs, and co-operatives.",
+   "t": "Think of your home where parents and children live together as a family. People formed societies to collect food, protect themselves from animals, and fight hostile environments. These smaller groups within society have shared purposes. We call these groups social institutions.",
+   "ex": "A village youth club and a family home are both small institutions within the larger society.",
+   "slip": "Some think a society has no structure. In reality, it is built of smaller institutions like families and clubs.",
+   "key": "Society is made of smaller institutions with shared purposes.",
+   "show": {
+    "k": "parts",
+    "title": "Institutions of Society",
+    "a": [
+     "Families",
+     "Clans",
+     "Clubs",
+     "Co-operatives"
+    ],
+    "b": [
+     "Parents and children",
+     "Extended kin groups",
+     "Social gatherings",
+     "Working together"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Natural environments influence human life, manners, and culture.",
+   "t": "Look at how rivers and mountains shape where people build their homes. Natural and geographical environments influence human life, manners, and culture. Major ancient civilizations developed on river banks because water is essential for life. We call this effect of our surroundings the geographical environment.",
+   "ex": "People living near the Sundarbans collect honey as their traditional occupation.",
+   "slip": "Some think people live anywhere without caring for nature. In fact, rivers and mountains shape where and how we live.",
+   "key": "Geography and nature shape our occupations and settlements.",
+   "show": {
+    "k": "flow",
+    "title": "Environment and Life",
+    "a": [
+     "River banks",
+     "Mine regions",
+     "Forest areas"
+    ],
+    "b": [
+     "Civilization and farming",
+     "Mining jobs",
+     "Collecting forest goods"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A family is formed by parents, children, and sometimes relatives",
+   "t": "Think of the people living inside your home right now. Parents live with their children, and sometimes grandparents or uncles join them. This small group living together under one roof is a family.",
+   "ex": "In a village in Bangladesh, uncles and aunts often share the same household with children.",
+   "slip": "Many think a family only means parents and children. Sometimes other relatives live together too.",
+   "key": "Parents, children, and relatives form a family.",
+   "show": {
+    "k": "parts",
+    "title": "Members of a Family",
+    "a": [
+     "Parents",
+     "Children",
+     "Relatives"
+    ],
+    "b": [
+     "Mother and father",
+     "Sons and daughters",
+     "Grandparents or uncles"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Major ancient civilizations developed near river banks",
+   "t": "Look at how people need water every day for drinking and farming. Long ago, people built their homes near rivers where the soil was fertile. These early river settlements grew into major civilizations.",
+   "ex": "The Padma and Meghna rivers in Bangladesh support large farming villages along their banks.",
+   "slip": "Some think cities always started in dry places. In fact they started near rivers for water and crops.",
+   "key": "Rivers provided water and fertile land for early civilizations.",
+   "show": {
+    "k": "flow",
+    "title": "Growth of Civilizations",
+    "a": [
+     "Water source",
+     "Fertile soil",
+     "Farming",
+     "Civilization"
+    ],
+    "b": [
+     "Living near rivers",
+     "Good land for crops",
+     "Growing plenty of food",
+     "Large societies form"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Ancient people built their homes near rivers",
+   "t": "Look at a map of Bangladesh and see how many cities touch rivers. Long ago, people needed water for drinking and farming to survive. They built great civilizations like Indus, Egyptian, and Mesopotamian on river banks. Rivers provided fertile soil and easy travel for these early groups.",
+   "ex": "The Buriganga River helped Dhaka grow into a large city because boats could bring goods easily.",
+   "slip": "People think ancient cities were built in forests, but they were built near water for survival.",
+   "key": "Rivers gave ancient people water, food, and transport.",
+   "show": {
+    "k": "tree",
+    "title": "Ancient Civilizations by River",
+    "a": [
+     "Indus Civilization",
+     "Egyptian Civilization",
+     "Mesopotamian Civilization"
+    ],
+    "b": [
+     "Indus River",
+     "Nile River",
+     "Tigris and Euphrates Rivers"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Geographical environment influences cottage industries, dress, and housing.",
+   "t": "Look at the local products sold in different districts across our country. The weather and local plants determine what people make and wear. For example, mulberry trees in Rajshahi support silk-worms to make warm silk clothes. When local nature creates unique regional products, we call them cottage industry goods.",
+   "ex": "We wear light cotton clothes in hot and humid Bangladesh.",
+   "slip": "Many believe all regions make the same things. In truth, local trees and weather create unique regional products.",
+   "key": "Local nature and weather create distinct regional products and clothing.",
+   "show": {
+    "k": "tree",
+    "title": "Regional Products of Bangladesh",
+    "a": [
+     "Rajshahi",
+     "Faridpur",
+     "Sylhet",
+     "Tangail"
+    ],
+    "b": [
+     "Silkworms and silk",
+     "Khejurgur",
+     "Shitol Pati",
+     "Saree"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Society changes over time through evolution across six stages.",
+   "t": "Think about how your grandparents lived differently compared to how you live today. Society changes over time through a slow process called evolution. There are six stages of social development from early hunting to modern times. We study these stages to understand how human life improved.",
+   "ex": "Modern Dhaka uses computers, while early humans lived in caves.",
+   "slip": "Some think society was always modern. Actually, it evolved slowly through six distinct stages.",
+   "key": "Society evolves step by step from hunting to the digital age.",
+   "show": {
+    "k": "flow",
+    "title": "Six Stages of Social Development",
+    "a": [
+     "Hunting",
+     "Horticultural",
+     "Pastoral",
+     "Agrarian",
+     "Industrial",
+     "Post-Industrial"
+    ],
+    "b": [
+     "Caves and jungles",
+     "Early seed planting",
+     "Cattle rearing",
+     "Plough farming",
+     "Factories and steam",
+     "Knowledge and IT"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Different regions are famous for special products",
+   "t": "Think of the sweet treats and crafts your relatives bring when they visit from other districts. Every region has special materials and traditional skills that create unique items. We call these regional products.",
+   "ex": "People travel to Tangail specifically to buy traditional handloom sarees directly from the weavers.",
+   "slip": "Some think every town makes the same things. In fact local nature and skills create unique regional products.",
+   "key": "Each region produces unique goods based on local skills.",
+   "show": {
+    "k": "compare",
+    "title": "Regional Products | Place",
+    "a": [
+     "Khejurgur",
+     "Manda",
+     "Saree",
+     "Honey",
+     "Shitol Pati"
+    ],
+    "b": [
+     "Faridpur",
+     "Muktagasa",
+     "Tangail",
+     "Sundarbans",
+     "Sylhet"
+    ],
+    "c": [
+     "Sweet date palm jaggery",
+     "Traditional sweetmeat",
+     "Handloom fabric",
+     "Forest honey",
+     "Woven cane mat"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Clothing matches the weather of cold or tropical regions",
+   "t": "Feel how hot a heavy wool sweater feels on a summer afternoon in Dhaka. People living in very cold regions wear warm silk or wool to trap body heat. Those in hot tropical regions wear light cotton to stay cool.",
+   "ex": "In Bangladesh, people wear loose cotton clothes during hot summer months.",
+   "slip": "Some think people wear clothes only for fashion. In reality clothing protects the body from weather.",
+   "key": "Climate dictates whether people wear warm silk or light cotton.",
+   "show": {
+    "k": "compare",
+    "title": "Climate | Clothing",
+    "a": [
+     "Cold regions",
+     "Tropical regions"
+    ],
+    "b": [
+     "Warm silk and wool",
+     "Light cotton clothes"
+    ],
+    "c": [
+     "Traps body heat against cold",
+     "Allows air to pass and cool"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "In the Hunting and Food Gathering society, stone was the only tool.",
+   "t": "Imagine living in a dark cave without any metal knives or scissors. In the oldest society, women gathered fruits and men hunted wild animals. Stone was the only hard material they could use for tools. We call this ancient period the Stone Age.",
+   "ex": "Primitive hunters in ancient times used sharp stones to cut meat.",
+   "slip": "Many think early humans had metal tools. In fact, stone was the only tool available then.",
+   "key": "Early humans used stone tools in the pre-historic Stone Age.",
+   "p": 9,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-11-c1afad60.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 587,
+    "cap": "Tools used to collect food in primitive society"
+   }
+  },
+  {
+   "h": "Horticultural society began when women started cultivation by scattering seeds.",
+   "t": "Look at small garden patches where plants grow near village huts. Horticultural society began when women started cultivation by scattering seeds of wheat and barley near their dwellings. They used long sticks to make holes for seeds in the soil. Because soil tired quickly, they lived a nomadic life.",
+   "ex": "Women planting seeds near their huts with pointed wooden sticks.",
+   "slip": "Some believe horticulture used heavy tractors. In reality, they used simple wooden sticks and animal horns.",
+   "key": "Horticultural society began when women planted seeds near homes.",
+   "show": {
+    "k": "flow",
+    "title": "Horticultural Life",
+    "a": [
+     "Scattering seeds",
+     "Using sticks",
+     "Moving away"
+    ],
+    "b": [
+     "Wheat and barley near homes",
+     "Making holes in soil",
+     "Nomadic life when soil tires"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-12-d189a314.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 591,
+    "cap": "Crop production in a horticultural society"
+   }
+  },
+  {
+   "h": "Pastoral society began with cattle rearing and the barter system.",
+   "t": "Imagine owning herds of goats and sheep that provide you with milk and meat. Pastoral society began when people tamed animals like oxen, sheep, and goats as a living food-store. Because there was no paper currency back then, they exchanged goods directly. We call this direct exchange of goods the barter system.",
+   "ex": "Trading a goat for sacks of grain directly without using coins or paper money.",
+   "slip": "Many think ancient herders used bank notes. In fact, they exchanged goods using the barter system.",
+   "key": "Pastoralists reared cattle and traded using the barter system.",
+   "show": {
+    "k": "compare",
+    "title": "Pastoral Economy | Barter System",
+    "a": [
+     "Main wealth",
+     "Trade method",
+     "Movement"
+    ],
+    "b": [
+     "Cattle and sheep",
+     "Barter goods",
+     "Wanderers"
+    ],
+    "c": [
+     "Milk and meat",
+     "No paper money",
+     "Nomadic herdsmen"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-13-ce0b3e2d.jpg",
+    "p": 10,
+    "w": 720,
+    "h": 422,
+    "cap": "Cattle rearing in a pastoral society"
+   }
+  },
+  {
+   "h": "People tamed dogs and other animals for protection and help",
+   "t": "Watch how a pet dog guards a rural house at night. Long ago, people tamed wild dogs as protectors and hunting companions. They also kept animals like oxen, sheep, goats, and donkeys close to their camps.",
+   "ex": "Village farmers in Bangladesh keep guard dogs to protect their homesteads from wild jackals.",
+   "slip": "Some think animals were only kept for meat. In fact dogs were first tamed for hunting and protection.",
+   "key": "Humans tamed dogs for protection and other animals for use.",
+   "show": {
+    "k": "tree",
+    "title": "Tamed Animals",
+    "a": [
+     "Dogs",
+     "Farm Animals"
+    ],
+    "b": [
+     "Protectors and hunting companions",
+     "Oxen sheep goats and donkeys"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Keeping animals alive for products was more profitable than killing them",
+   "t": "Imagine having a goat that gives milk every day versus eating it all at once. Early people realized that keeping animals alive for milk, fur, and hide gave them resources day after day. This steady supply was much more profitable than killing them.",
+   "ex": "A dairy cow in a Bangladeshi village provides milk to sell at the local market for months.",
+   "slip": "Some think hunters killed every animal they caught. Later people learned to keep live herds for steady products.",
+   "key": "Living animals provide ongoing milk, fur, and hide.",
+   "show": {
+    "k": "flow",
+    "title": "Animal Rearing Benefits",
+    "a": [
+     "Keep animal alive",
+     "Collect daily yield",
+     "Use milk fur hide",
+     "Ongoing profit"
+    ],
+    "b": [
+     "Do not slaughter",
+     "Get milk and wool",
+     "Make clothes and food",
+     "Better than one meal"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Agrarian society began after the invention of the plough and permanent farming.",
+   "t": "Look at farmers ploughing fields with bullocks to grow large amounts of rice. Agrarian society began after the invention of the heavy plough in river basins. This farming created surplus food that stayed in one place. Extra food led to non-farming businesses and urban life, which we call an agrarian society.",
+   "ex": "Farmers in rural Bangladesh ploughing fields with bullocks near river banks.",
+   "slip": "Some think cities came before farming. Actually, surplus food from farming created towns and cities.",
+   "key": "The plough and agriculture created permanent settlements and cities.",
+   "show": {
+    "k": "flow",
+    "title": "Rise of Agrarian Society",
+    "a": [
+     "Invention of plough",
+     "River basin farming",
+     "Surplus food",
+     "Urban life"
+    ],
+    "b": [
+     "Using bullocks",
+     "High crop production",
+     "Extra food stored",
+     "Business and cities"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-16-87d87964.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 428,
+    "cap": "Crop production in an agricultural society"
+   }
+  },
+  {
+   "h": "Men farmed with bullocks and increased food production in river basins",
+   "t": "Picture a strong pair of bullocks pulling a heavy wooden plough through wet mud. Men took responsibility for farming using bullocks, which made planting much faster. This increased food production in river basins like the Tigris-Euphrates, Nile, and Indus Valley.",
+   "ex": "Farmers in rural Bangladesh use tractors or bullocks to prepare muddy paddy fields for rice planting.",
+   "slip": "Some think hand tools alone fed early cities. In fact bullock farming multiplied food production in river valleys.",
+   "key": "Bullock farming increased food in major river basins.",
+   "show": {
+    "k": "flow",
+    "title": "Farming with Bullocks",
+    "a": [
+     "Bullock ploughing",
+     "Faster planting",
+     "More food grown",
+     "River basins"
+    ],
+    "b": [
+     "Using animal power",
+     "Covering large fields",
+     "Feeding many people",
+     "Tigris Nile Indus valleys"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Civilization is considered the direct contribution of agriculture",
+   "t": "Think about how having extra food lets people build permanent homes and schools. When farming grew successful, people no longer spent all day searching for food. This free time allowed them to build towns, write, and create art, making agriculture the root of civilization.",
+   "ex": "Ancient granaries stored extra rice and wheat so people could focus on crafts and building.",
+   "slip": "Some think cities came before farming. In fact settled agriculture created the food surplus needed for civilization.",
+   "key": "Agriculture created the food surplus that built civilization.",
+   "show": {
+    "k": "flow",
+    "title": "Rise of Civilization",
+    "a": [
+     "Agriculture",
+     "Extra food",
+     "Free time",
+     "Civilization"
+    ],
+    "b": [
+     "Growing crops",
+     "More than needed",
+     "Art and building",
+     "Cities and writing"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Industrial society began in Europe during the scientific Renaissance",
+   "t": "Imagine a time when people started questioning old ideas and discovering how nature really works. Industrial society began in Europe during the Renaissance, a period of great scientific discovery like Newton explaining gravitation.",
+   "ex": "Students in physics learn about gravity, a discovery from that great era of science.",
+   "slip": "Some think factories appeared overnight. They grew out of the scientific thinking of the Renaissance.",
+   "key": "The Renaissance and science sparked the industrial age.",
+   "show": {
+    "k": "time",
+    "title": "Renaissance Period",
+    "a": [
+     "New thinking",
+     "Science growth",
+     "Newton's physics",
+     "Industry start"
+    ],
+    "b": [
+     "Questioning old ways",
+     "Discovering rules of nature",
+     "Explaining gravitation",
+     "Factories begin"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Industrial society began in Europe during the Renaissance and Industrial Revolution.",
+   "t": "Think of large factory machines humming loudly and making goods very fast. Industrial society began in Europe during the Renaissance and the 18th-century Industrial Revolution. The invention of the steam engine powered new spinning machines and railways. We call this factory-based system an industrial society.",
+   "ex": "Large textile mills running with steam power and electricity in Dhaka or Chattogram.",
+   "slip": "Many think machines were always used. In truth, factories started with the 18th-century steam engine in England.",
+   "key": "The Industrial Revolution brought steam engines, factories, and railways.",
+   "show": {
+    "k": "time",
+    "title": "Industrial Milestones",
+    "a": [
+     "Renaissance",
+     "18th Century",
+     "Later Era"
+    ],
+    "b": [
+     "Scientific discoveries",
+     "Steam engine and machines in England",
+     "Electricity and railways"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-20-c98984ec.jpg",
+    "p": 12,
+    "w": 538,
+    "h": 620,
+    "cap": "Mechanized production in industrial society"
+   }
+  },
+  {
+   "h": "Post-Industrial society is based on knowledge, information, and digital technology.",
+   "t": "Look at a computer screen connecting people across the world through the internet. Post-Industrial society is based on knowledge and information rather than heavy factory work. Professionals and software engineers use mobile phones and social media. We call this modern digital era the information technology revolution.",
+   "ex": "A software engineer in Bangladesh working online with clients in another country.",
+   "slip": "Some think post-industrial means no machines. In fact, it means shifting focus to knowledge and computers.",
+   "key": "Post-industrial society relies on information technology and knowledge.",
+   "show": {
+    "k": "compare",
+    "title": "Industrial Era | Post-Industrial Era",
+    "a": [
+     "Main focus",
+     "Key workers",
+     "Connection"
+    ],
+    "b": [
+     "Heavy factory goods",
+     "Factory workers",
+     "Railways and ships"
+    ],
+    "c": [
+     "Information and knowledge",
+     "Scientists and engineers",
+     "Computers and internet"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The Industrial Revolution brought steam engines and new machines",
+   "t": "Listen to the chugging sound of a heavy iron engine driven by hot steam. The Industrial Revolution began in 18th-century England with the steam engine, leading to fast spinning machines, mechanical looms, and steamships.",
+   "ex": "Jute mills in Narayanganj use heavy mechanical looms to weave sacks from raw jute fiber.",
+   "slip": "Some think hand tools made all factory goods. The Industrial Revolution introduced steam power and machines.",
+   "key": "Steam engines and machines drove the Industrial Revolution.",
+   "show": {
+    "k": "time",
+    "title": "18th-Century Inventions",
+    "a": [
+     "Steam engine",
+     "Spinning machines",
+     "Mechanical looms",
+     "Steamships"
+    ],
+    "b": [
+     "Power source",
+     "Made yarn fast",
+     "Wove cloth quickly",
+     "Crossed oceans"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Electricity and steam turbines expanded production in large factories",
+   "t": "Flip a wall switch and watch an electric bulb light up instantly. Electricity and steam turbines provided massive power, expanding production inside large factories where thousands of workers made goods.",
+   "ex": "Garment factories in Dhaka use rows of electric sewing machines to make shirts quickly.",
+   "slip": "Some think early factories used hand power. Steam turbines and electricity made massive factory production possible.",
+   "key": "Electricity and steam turbines powered large factories.",
+   "show": {
+    "k": "flow",
+    "title": "Factory Power Growth",
+    "a": [
+     "Steam turbines",
+     "Electricity",
+     "Massive power",
+     "Large factories"
+    ],
+    "b": [
+     "Turning generators",
+     "Flowing through wires",
+     "Running big machines",
+     "Making goods fast"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Railways and ships accelerated trade and communication",
+   "t": "Watch a long train rush down steel tracks carrying goods across the country. Railways and steamships connected distant towns and ports, allowing trade and communication to grow faster than ever before.",
+   "ex": "The train journey from Dhaka to Chattogram moves cargo containers straight to the seaport.",
+   "slip": "Some think trade relied only on carts and small boats. Railways and ships revolutionized long-distance transport.",
+   "key": "Railways and ships expanded trade and communication.",
+   "show": {
+    "k": "compare",
+    "title": "Transport | Benefit",
+    "a": [
+     "Railways",
+     "Steamships"
+    ],
+    "b": [
+     "Carried heavy goods across land",
+     "Sailed across oceans with cargo"
+    ],
+    "c": [
+     "Connected inland cities",
+     "Linked different countries"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Europe established colonies in Asia and Africa for labor and raw materials",
+   "t": "Imagine a distant foreign government taking control of local lands and farms. European nations established colonies in Asia and Africa to secure cheap labor and raw materials for their growing factories back home.",
+   "ex": "British rulers exported raw cotton from India to factories in Manchester to make cloth.",
+   "slip": "Some think colonies were built for friendship. They were set up for raw materials and labor.",
+   "key": "Europe colonized Asia and Africa for materials and labor.",
+   "show": {
+    "k": "flow",
+    "title": "Colonial System",
+    "a": [
+     "Factory needs",
+     "Colony control",
+     "Raw materials",
+     "Finished goods"
+    ],
+    "b": [
+     "More materials wanted",
+     "Rule over Asia and Africa",
+     "Taken to Europe",
+     "Sold back to colonies"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Bangladesh maintains a mix of traditional stages alongside modern technology.",
+   "t": "Look around Bangladesh where traditional village farming meets modern smartphones. After a colonial era that slowed local industries, our country developed a unique blend. Today, horticulture, agriculture, and high-tech software all exist together. We call this economic mix a multi-dimensional society.",
+   "ex": "A village farmer uses a traditional plough while his son uses a smartphone.",
+   "slip": "Some think Bangladesh only has modern factories. In fact, it keeps a mix of farming and modern technology.",
+   "key": "Bangladesh blends traditional agriculture with modern digital technology.",
+   "show": {
+    "k": "tree",
+    "title": "Bangladesh Economy",
+    "a": [
+     "Horticulture",
+     "Agriculture",
+     "Heavy Industry",
+     "Information Tech"
+    ],
+    "b": [
+     "Rural gardens",
+     "Paddy fields",
+     "Modern factories",
+     "Internet and software"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Computers and social media turn the world into a global village",
+   "t": "Tap your phone screen to video call someone living on the other side of the planet. Globalization uses computers, mobile phones, and social media like Facebook and Instagram to connect everyone, turning the world into a global village.",
+   "ex": "A student in Sylhet can talk face-to-face with a relative in London using a smartphone app.",
+   "slip": "Some think the world is still isolated. Digital technology connects countries instantly like a small village.",
+   "key": "Technology turns the world into a global village.",
+   "show": {
+    "k": "tree",
+    "title": "Digital Technology",
+    "a": [
+     "Computers",
+     "Mobile Phones",
+     "Social Media"
+    ],
+    "b": [
+     "Fast data sharing",
+     "Calls and messages anywhere",
+     "Facebook and Instagram"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Bangladesh mixes modern society with ancient settlement sites",
+   "t": "Look around modern Dhaka with its tall buildings, then visit ancient ruins hidden in the soil. Bangladesh has moved into a modern society, but signs of ancient settlements still exist in historic places like Lalmai, Wari-Bateshwar, Chattogram, and Sylhet.",
+   "ex": "Archaeologists found ancient beads and coins buried deep at Wari-Bateshwar.",
+   "slip": "Some think Bangladesh has only modern history. Ancient settlement sites are found across the country.",
+   "key": "Bangladesh mixes modern life with ancient archaeological sites.",
+   "show": {
+    "k": "tree",
+    "title": "Ancient Sites in Bangladesh",
+    "a": [
+     "Lalmai",
+     "Wari-Bateshwar",
+     "Chattogram",
+     "Sylhet"
+    ],
+    "b": [
+     "Comilla hills ruins",
+     "Ancient trade center",
+     "Port settlement",
+     "Early communities"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Foreign rule after Palashi stopped local factories from growing",
+   "t": "Look at an old mill that stopped working when cheap foreign goods arrived. After the Battle of Palashi in 1757, our land came under foreign colonial control. Rulers from afar took our wealth and raw materials, so our own industries could not grow. This dark period of foreign control is called the colonial era.",
+   "ex": "Local weavers in Sonargaon lost their markets because machine-made cloth was brought in from outside.",
+   "slip": "Some think colonial rule helped us build factories. In truth, it drained our resources and stopped local industry.",
+   "key": "Colonial rule after Palashi drained wealth and stopped local industries.",
+   "show": {
+    "k": "flow",
+    "title": "How colonial rule stopped factories",
+    "a": [
+     "Battle of Palashi",
+     "Foreign control",
+     "Taking wealth",
+     "No local factories"
+    ],
+    "b": [
+     "Year 1757 in Bengal",
+     "Foreign rulers took power",
+     "Raw materials were shipped away",
+     "Local businesses could not grow"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Bangladesh uses computers and software for daily work today",
+   "t": "Turn on a computer or send a message on a mobile phone to see modern life in action. Today, people in our country use many kinds of advanced tools like the Internet and digital software for studies, offices, and business. Using these digital tools in every part of daily life is the information technology revolution.",
+   "ex": "Students in Dhaka use the Internet to find study notes and talk to teachers online.",
+   "slip": "Many think we only use basic farming tools now. Actually, we use multi-dimensional technology every day.",
+   "key": "Digital tools and software make up our modern information technology revolution.",
+   "show": {
+    "k": "flow",
+    "title": "Spread of digital tools",
+    "a": [
+     "Computers in offices",
+     "Internet at home",
+     "Software in business",
+     "Digital daily life"
+    ],
+    "b": [
+     "Speeding up paper work",
+     "Connecting with the world",
+     "Managing shops easily",
+     "Multi-dimensional technology use"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Early humans survived by hunting animals and gathering wild plants",
+   "t": "Look at a wild forest where people find food by searching carefully. Long ago, humans lived as hunters and gatherers who moved to find food. They did not grow crops but relied on nature for their daily meals. This way of life is called a primitive hunting society.",
+   "ex": "Imagine searching for wild honey or berries in the Sundarbans without any farm nearby.",
+   "slip": "People think early humans always had farms. Actually, they spent all their time just finding existing food.",
+   "key": "Primitive humans lived by hunting animals and gathering wild plants.",
+   "show": {
+    "k": "flow",
+    "title": "Life in a hunting society",
+    "a": [
+     "Searching the forest",
+     "Tracking wild animals",
+     "Gathering wild fruits",
+     "Eating the food"
+    ],
+    "b": [
+     "People look for food",
+     "Hunters find meat",
+     "Gatherers find plants",
+     "The group survives"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Horticultural societies began when women started cultivating crops",
+   "t": "Think about a garden where you plant seeds and watch them grow tall. Later, humans learned to plant seeds near their homes to grow food. Women often led this change by cultivating crops in small plots of land. This shift to growing food is known as a horticultural society.",
+   "ex": "A village woman in rural Bangladesh planting vegetables in her backyard is practicing horticulture.",
+   "slip": "People think farming always used big machines. Early horticulture used simple tools like sticks to plant seeds.",
+   "key": "Horticulture is the practice of growing plants for food in small plots.",
+   "p": 15
+  },
+  {
+   "h": "Early humans lived as primitive hunters in the wild",
+   "t": "Imagine walking through a deep forest with only a sharp stick to find food. Long ago, people had no houses or farms, so they caught wild animals and picked forest fruits to stay alive. A person who lived by hunting and gathering in this ancient way is a primitive hunter.",
+   "ex": "People in the deep hills long ago tracked deer in the woods for their daily meal.",
+   "slip": "Some think early humans grew rice in fields. In truth, they lived entirely on wild animals and plants.",
+   "key": "A primitive hunter survived by catching wild animals and gathering plants.",
+   "p": 15
+  },
+  {
+   "h": "Women started the first plant cultivation in horticultural societies",
+   "t": "Watch a gardener drop small seeds into soft soil and water them until green shoots appear. Long ago, women noticed how seeds grew into plants near their camps, so they began planting crops by hand. This early stage of growing plants around homes is a horticultural society.",
+   "ex": "Village women near ancient rivers planted gourds and roots near their huts to feed their families.",
+   "slip": "Many think men started all farming first. In fact, women started the first crop cultivation around homes.",
+   "key": "Women began growing crops by hand in early horticultural societies.",
+   "p": 15
+  },
+  {
+   "h": "Early humans lived by hunting for food",
+   "t": "Imagine walking through a deep forest with only a stone tool. Early humans did not have farms, so they hunted wild animals for meat. This way of life is called primitive hunting. They moved constantly to find new animals to eat.",
+   "ex": "A hunter in the past would track a deer through the woods for many miles.",
+   "slip": "People think early humans lived in houses, but they were nomadic hunters.",
+   "key": "Primitive hunters survived by tracking and catching wild animals.",
+   "show": {
+    "k": "parts",
+    "title": "The Primitive Hunter",
+    "a": [
+     "Wild animals",
+     "Stone tools",
+     "Constant movement"
+    ],
+    "b": [
+     "Source of meat",
+     "Used for hunting",
+     "Following animal herds"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Women began the first plant cultivation",
+   "t": "While men hunted, women stayed near the camp and watched wild plants grow. They noticed how seeds fell and turned into new food. Women started the first plant cultivation, which is growing crops on purpose. This change created the horticultural society where people stayed in one place.",
+   "ex": "A woman planting a vegetable garden in her backyard is doing what early horticulturalists did.",
+   "slip": "Some think farming started with machines, but it began with simple hand planting.",
+   "key": "Horticultural societies began when women started growing crops.",
+   "show": {
+    "k": "flow",
+    "title": "The Start of Farming",
+    "a": [
+     "Observation",
+     "Seed planting",
+     "Harvesting crops",
+     "Settled life"
+    ],
+    "b": [
+     "Watching wild plants",
+     "Putting seeds in soil",
+     "Gathering food nearby",
+     "Living in one spot"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Primitive hunters lived by finding food in the wild",
+   "t": "Look at a person searching for berries or tracking a deer in forests. Early humans did not farm, so they relied on hunting animals and gathering plants. They moved constantly to follow the food sources available in nature. This way of life is called the primitive hunter stage.",
+   "ex": "Imagine searching for wild honey in the Sundarbans without any tools. You would have to move wherever the bees have built their hives.",
+   "slip": "People think early humans had permanent homes. They actually moved often to find new food areas.",
+   "key": "Primitive hunters moved constantly to follow their food supply.",
+   "show": {
+    "k": "flow",
+    "title": "Life of a primitive hunter",
+    "a": [
+     "Search",
+     "Track",
+     "Gather",
+     "Consume"
+    ],
+    "b": [
+     "Looking for wild plants",
+     "Following animal footprints",
+     "Collecting fruits and roots",
+     "Eating to survive"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-37-3717b35d.jpg",
+    "p": 15,
+    "w": 645,
+    "h": 435,
+    "cap": "Primitive hunter in early society"
+   }
+  },
+  {
+   "h": "Horticultural societies began when women started growing crops",
+   "t": "Notice how seeds dropped near a home sprout into new plants. Women observed this and began planting seeds intentionally to grow food nearby. This change allowed groups to stay in one place longer. We call this the horticultural society, where people cultivate crops for their needs.",
+   "ex": "Think of a kitchen garden in a village where you plant spinach seeds. You do not need to hunt for spinach because you grew it yourself.",
+   "slip": "People think farming started with big machines. It actually started with women planting seeds by hand near their homes.",
+   "key": "Horticultural societies started when women began cultivating crops for food.",
+   "p": 15,
+   "pic": {
+    "f": "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT/p/1-38-45c5109f.jpg",
+    "p": 15,
+    "w": 681,
+    "h": 465,
+    "cap": "Crop cultivation in horticultural society"
+   }
+  }
+ ],
+ "words": [
+  {
+   "w": "Society",
+   "m": "A human community living together in harmony."
+  },
+  {
+   "w": "Barter system",
+   "m": "Exchanging goods directly without currency."
+  },
+  {
+   "w": "Horticultural society",
+   "m": "Early society where women planted seeds with sticks."
+  },
+  {
+   "w": "Agrarian society",
+   "m": "Society based on plough farming and permanent settlements."
+  },
+  {
+   "w": "Industrial Revolution",
+   "m": "Period starting in 18th-century England with steam engines and machines."
+  },
+  {
+   "w": "Globalization",
+   "m": "Process turning the world into a global village using technology."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the first phase of the formation of society?",
+   "a": "Family"
+  },
+  {
+   "q": "Why did early humans live in caves and jungles?",
+   "a": "They were hunters and food gatherers without permanent houses."
+  },
+  {
+   "q": "What tool was used in the Hunting and Food Gathering age?",
+   "a": "Stone"
+  },
+  {
+   "q": "How did horticultural society plant seeds?",
+   "a": "Using long sticks or animal horns to make holes."
+  },
+  {
+   "q": "What economic system did pastoral people use instead of money?",
+   "a": "Barter system"
+  },
+  {
+   "q": "Which invention marked the start of agrarian society?",
+   "a": "The plough"
+  },
+  {
+   "q": "Where did the Industrial Revolution begin in the 18th century?",
+   "a": "England"
+  },
+  {
+   "q": "What does post-industrial society rely on?",
+   "a": "Knowledge and information"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did humans and animals initially live in groups?",
+   "o": [
+    "For survival and cooperation",
+    "To build computer networks",
+    "To practice factory work",
+    "To trade paper currency"
+   ],
+   "a": 0,
+   "why": "People and animals live in groups for survival and cooperation. Factories and computers came much later in history.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of these is a small institution that forms part of society?",
+   "o": [
+    "A family",
+    "A global continent",
+    "A planet",
+    "An ocean"
+   ],
+   "a": 0,
+   "why": "Society consists of small institutions like families, clubs, and co-operatives. Continents and oceans are natural geography.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Where did major ancient civilizations like Indus and Egyptian develop?",
+   "o": [
+    "On river banks",
+    "Inside deep coal mines",
+    "On top of high snow mountains",
+    "In modern computer labs"
+   ],
+   "a": 0,
+   "why": "Major civilizations like Indus, Egyptian, and Mesopotamian developed on river banks for water and fertile soil.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Which regional product is matched correctly with its area in Bangladesh?",
+   "o": [
+    "Shitol Pati of Sylhet",
+    "Silkworms of Sundarbans",
+    "Honey of Rajshahi",
+    "Khejurgur of Tangail"
+   ],
+   "a": 0,
+   "why": "Shitol Pati of Sylhet is a correct regional product. Rajshahi has mulberry trees for silkworms, not honey.",
+   "p": 8,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "Why is the Hunting and Food Gathering society also called the Stone Age?",
+   "o": [
+    "Stone was the only tool available",
+    "People built stone skyscrapers",
+    "Houses were made of solid marble",
+    "They used stone computers"
+   ],
+   "a": 0,
+   "why": "Stone was the only tool used during the Hunting and Food Gathering society, earning it the name Stone Age.",
+   "p": 9,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "How did early people make holes for seeds in the horticultural society?",
+   "o": [
+    "Using long sticks or animal horns",
+    "Using iron steam ploughs",
+    "Using modern tractors",
+    "Using steel drills"
+   ],
+   "a": 0,
+   "why": "Horticultural people used long sticks or animal horns to make holes since iron tools and tractors did not exist yet.",
+   "p": 9,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "Why did horticultural people live a nomadic life?",
+   "o": [
+    "They could not grow crops in one place repeatedly",
+    "They wanted to visit modern shopping malls",
+    "They commuted by railway trains",
+    "They worked in software offices"
+   ],
+   "a": 0,
+   "why": "They moved because they could not grow crops in the same place repeatedly without modern fertilizers.",
+   "p": 9,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "What was a major advantage of cattle rearing in pastoral society?",
+   "o": [
+    "Animals served as a living food-store",
+    "Animals could write books",
+    "Cattle replaced computer servers",
+    "Animals built factories"
+   ],
+   "a": 0,
+   "why": "Animals served as a living food-store providing milk, fur, and hide without needing to kill them immediately.",
+   "p": 10,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "How did pastoral people trade goods when there was no currency?",
+   "o": [
+    "Using a barter system",
+    "Using plastic credit cards",
+    "Using paper bank notes",
+    "Using online mobile banking"
+   ],
+   "a": 0,
+   "why": "There was no currency, so pastoral people used a barter system to exchange animals or goods directly.",
+   "p": 10,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "What invention directly led to the start of agrarian society?",
+   "o": [
+    "The plough",
+    "The smartphone",
+    "The steam engine",
+    "The airplane"
+   ],
+   "a": 0,
+   "why": "Agrarian society began after the invention of the plough, allowing men to farm using bullocks.",
+   "p": 11,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "What social change resulted from surplus food in agrarian society?",
+   "o": [
+    "A class of people who did not farm, leading to urban life",
+    "Everyone became a hunter in the jungle",
+    "People stopped living in permanent settlements",
+    "All cities were abandoned instantly"
+   ],
+   "a": 0,
+   "why": "Surplus food created a class of people who did not farm, leading to business, commerce, and urban life.",
+   "p": 11,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "Where and when did the Industrial Revolution begin?",
+   "o": [
+    "18th-century England",
+    "Ancient Egypt",
+    "Indus Valley river banks",
+    "Pre-historic caves"
+   ],
+   "a": 0,
+   "why": "The Industrial Revolution began in 18th-century England with the invention of the steam engine.",
+   "p": 12,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "Why did European nations establish colonies in Asia and Africa during industrialization?",
+   "o": [
+    "For labor and raw materials",
+    "To build historical caves",
+    "To practice cattle rearing",
+    "To hunt wild animals"
+   ],
+   "a": 0,
+   "why": "Europe established colonies in Asia and Africa to obtain labor and raw materials for their growing factories.",
+   "p": 12,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "What is the basis of post-industrial society?",
+   "o": [
+    "Knowledge and information",
+    "Stone tools and caves",
+    "Wandering cattle herding",
+    "Basic fruit gathering"
+   ],
+   "a": 0,
+   "why": "Post-Industrial Revolution society is based on knowledge and information rather than heavy industry.",
+   "p": 12,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "What technology turns the world into a global village during globalization?",
+   "o": [
+    "Computers, mobile phones, and social media",
+    "Animal horns and wooden sticks",
+    "Bullock carts and ploughs",
+    "Stone hammers and spears"
+   ],
+   "a": 0,
+   "why": "Computers, mobile phones, and social media like Facebook and Instagram turn the world into a global village.",
+   "p": 13,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "Which historical event hindered local industrialization in Bangladesh?",
+   "o": [
+    "The colonial era after the Battle of Palashi",
+    "The invention of the stone hand-axe",
+    "The discovery of river bank farming",
+    "The invention of the wooden plough"
+   ],
+   "a": 0,
+   "why": "Bangladesh experienced a colonial era after the Battle of Palashi, which hindered local industrialization.",
+   "p": 13,
+   "lv": 2,
+   "s": 26
+  }
+ ],
+ "fill": [
+  {
+   "t": "Family is the first phase of the formation of ___.",
+   "o": [
+    "society",
+    "factory",
+    "market"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Stone was the only tool in the Hunting and Food Gathering ___.",
+   "o": [
+    "society",
+    "hospital",
+    "college"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "Pastoral people used a ___ system to exchange animals or goods.",
+   "o": [
+    "barter",
+    "digital",
+    "postal"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Agrarian society began after the invention of the ___.",
+   "o": [
+    "plough",
+    "computer",
+    "wheelbarrow"
+   ],
+   "a": 0,
+   "s": 16
+  },
+  {
+   "t": "The Industrial Revolution began in 18th-century ___.",
+   "o": [
+    "England",
+    "Bangladesh",
+    "Egypt"
+   ],
+   "a": 0,
+   "s": 20
+  }
+ ],
+ "match": [
+  [
+   "Hunting and Food Gathering",
+   "Stone tools and caves"
+  ],
+  [
+   "Horticultural society",
+   "Scattering seeds with sticks"
+  ],
+  [
+   "Pastoral society",
+   "Cattle rearing and barter"
+  ],
+  [
+   "Agrarian society",
+   "Plough farming and cities"
+  ],
+  [
+   "Industrial society",
+   "Steam engines and factories"
+  ],
+  [
+   "Post-Industrial society",
+   "Information technology and computers"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Traditional Rural",
+   "Modern Industrial"
+  ],
+  "items": [
+   [
+    "Wooden plough",
+    0
+   ],
+   [
+    "Steam engine",
+    1
+   ],
+   [
+    "Barter system",
+    0
+   ],
+   [
+    "Railway train",
+    1
+   ],
+   [
+    "Cattle rearing",
+    0
+   ],
+   [
+    "Software engineer",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Six Stages of Social Development",
+  "items": [
+   "Hunting and Food Gathering",
+   "Horticultural",
+   "Pastoral",
+   "Agrarian",
+   "Industrial",
+   "Post-Industrial"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rafi reads about how human society changed from ancient times to the modern digital age in Bangladesh.",
+   "parts": [
+    {
+     "q": "What was the main tool used in the oldest hunting and food gathering society?",
+     "m": 1,
+     "a": "Stone was the only tool used in the hunting and food gathering society."
+    },
+    {
+     "q": "Why did people in the horticultural society live a nomadic life?",
+     "m": 2,
+     "a": "They lived a nomadic life because they could not grow crops in one place repeatedly."
+    },
+    {
+     "q": "Explain how the invention of the plough changed human society.",
+     "m": 3,
+     "a": "The invention of the plough allowed men to farm using bullocks, which increased food production, created permanent settlements, produced surplus food, and led to business, commerce, and urban life."
+    },
+    {
+     "q": "Describe how Bangladesh maintains a mix of traditional and modern stages today.",
+     "m": 4,
+     "a": "Bangladesh maintains a mix of traditional and modern stages because traditional activities like horticulture and agriculture continue alongside heavy industry and multi-dimensional information technology such as the internet and software."
+    }
+   ]
+  },
+  {
+   "stem": "Mina observes different regional products and economic activities around Bangladesh, from rural cottage industries to global internet technology.",
+   "parts": [
+    {
+     "q": "What natural resource supports silkworms in Rajshahi?",
+     "m": 1,
+     "a": "Mulberry trees support silkworms in Rajshahi."
+    },
+    {
+     "q": "What system did pastoral people use to trade goods when there was no currency?",
+     "m": 2,
+     "a": "Pastoral people used a barter system to exchange animals or goods directly without currency."
+    },
+    {
+     "q": "How did the Industrial Revolution change trade and production in 18th-century England?",
+     "m": 3,
+     "a": "The Industrial Revolution introduced steam engines, spinning machines, mechanical looms, and steamships, which expanded production in large factories and grew trade through railways."
+    },
+    {
+     "q": "Explain how globalization and the information technology revolution turned the world into a global village.",
+     "m": 4,
+     "a": "Technology like computers, mobile phones, and social media platforms such as Facebook and Instagram connect people across the world instantly, turning the world into a global village where information and software are used in daily life."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does the weather and nature around your home influence what people wear and eat in your village or town?",
+  "In what ways do you use information technology and mobile phones like people in a post-industrial society?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 0,
+   "say": "Look at the village homes and ponds where people live together in a community."
+  },
+  {
+   "m": "boat",
+   "at": 20,
+   "say": "Look at the wooden country boat that carried goods before steam engines and railways."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 13,
+   "title": "What do you do?",
+   "text": "You have extra sacks of rice from your farm and you need a goat for milk.",
+   "options": [
+    {
+     "t": "Exchange your rice directly for the goat without money",
+     "ok": true,
+     "say": "Correct! This is how the ancient barter system worked before paper currency."
+    },
+    {
+     "t": "Go to an ATM to withdraw cash notes",
+     "ok": false,
+     "say": "Not quite. Pastoral societies did not have bank notes or currency."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 8,
+   "title": "tap everything that is a stage of social development",
+   "text": "Choose the correct periods of human social evolution.",
+   "options": [
+    {
+     "t": "Hunting and Food Gathering",
+     "ok": true,
+     "say": "Yes, this is the oldest stage of human society."
+    },
+    {
+     "t": "Space rocket stage",
+     "ok": false,
+     "say": "No, this is not one of the six main historical stages."
+    },
+    {
+     "t": "Agrarian society",
+     "ok": true,
+     "say": "Yes, this stage began after the invention of the plough."
+    },
+    {
+     "t": "Industrial society",
+     "ok": true,
+     "say": "Yes, this stage started with factories and steam engines."
+    },
+    {
+     "t": "Digital gaming era",
+     "ok": false,
+     "say": "No, this is a modern hobby, not a historical social stage."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.2,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 8,
+   "x": 0.6,
+   "y": 0.8,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 9,
+   "x": 0.7,
+   "y": 0.45,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 10,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.2,
+   "k": "q",
+   "i": 11
+  }
+ ]
+}

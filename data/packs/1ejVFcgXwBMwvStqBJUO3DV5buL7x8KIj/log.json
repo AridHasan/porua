@@ -1,0 +1,149 @@
+{
+ "1": {
+  "at": "2027-01-01T23:54:36.609Z",
+  "title": "Scientific Process and Measurement",
+  "from": 6,
+  "to": 18,
+  "pages": 13,
+  "read": 13,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 18,
+    "steps": 43,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 43,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [
+   6,
+   17,
+   18
+  ],
+  "facts": 49,
+  "added": 18,
+  "found": [
+   {
+    "p": 7,
+    "t": "Steps of the scientific process share similarities across different scientists' methods."
+   },
+   {
+    "p": 9,
+    "t": "In a plant experiment, we take two similar small pots with dry soil and similar flower plants, pour water to one and keep the other dry, away from sunlight."
+   },
+   {
+    "p": 9,
+    "t": "Data analysis shows one plant dies due to lack of water, proving the hypothesis."
+   },
+   {
+    "p": 9,
+    "t": "Results can be published on the school bulletin board."
+   },
+   {
+    "p": 9,
+    "t": "Valid measurement is necessary in daily life for purchasing food, making clothes, timing classes, building rooms, cooking spices, and manufacturing and taking life-saving medicines."
+   },
+   {
+    "p": 11,
+    "t": "Various systems of units include MKS, FPS, and CGS."
+   },
+   {
+    "p": 11,
+    "t": "The International System of Units, or SI system, was introduced in 1960 to have one common system worldwide, with metre for length, kilogram for mass, second for time, kelvin for temperature, coulomb "
+   },
+   {
+    "p": 11,
+    "t": "The unit of length is the metre, originally fixed by a platinum-iridium rod at zero degrees celsius."
+   },
+   {
+    "p": 12,
+    "t": "The SI unit of mass is the kilogram, written as kg, with the standard kept in Sevres, France."
+   },
+   {
+    "p": 12,
+    "t": "Smaller mass uses grams, and big masses use quintals and metric tons, where 1 metric ton equals 10 quintals, 1 quintal equals 100 kilograms, 1 kilogram equals 1000 grams, and 1 gram equals 1000 millig"
+   },
+   {
+    "p": 12,
+    "t": "The SI unit of time is the second, but larger units like day, hour, and minute are used, where 1 day equals 24 hours, 1 hour equals 60 minutes, and 1 minute equals 60 seconds."
+   },
+   {
+    "p": 13,
+    "t": "Mass of a marble is found by balancing a 100 gram weight with a number of marbles."
+   },
+   {
+    "p": 13,
+    "t": "A sun clock is made by setting a vertical stick in sunlight and marking the end point of the shadow every hour."
+   },
+   {
+    "p": 14,
+    "t": "Liquid volume is measured in litres, where 1000 cc equals 1 litre and 1 cc equals 1 millilitre."
+   },
+   {
+    "p": 15,
+    "t": "Precautions require placing the measuring flask vertically on a plane surface and positioning eyes parallel to the water surface."
+   },
+   {
+    "p": 15,
+    "t": "Liquids have definite volume but no fixed shape, and are measured using line-marked measuring flasks."
+   },
+   {
+    "p": 16,
+    "t": "New words include measurement, fundamental units, derived units, SI system, metric ton, and quintal."
+   },
+   {
+    "p": 18,
+    "t": "Creative questions and short answer questions test understanding of SI units of length, necessity of measurement, calculating study room breadth and free space, converting metric tons to kilograms, co"
+   }
+  ],
+  "left": [
+   {
+    "p": 16,
+    "t": "New words include measurement, fundamental units, derived units, SI system, metric ton, and quintal."
+   },
+   {
+    "p": 18,
+    "t": "Creative questions and short answer questions test understanding of SI units of length, necessity of measurement, calculating study room breadth and free space, converting metric tons to kilograms, co"
+   }
+  ],
+  "readIn": 25,
+  "writtenIn": 117,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    21,
+    4
+   ],
+   "3d": [
+    1,
+    8,
+    3
+   ],
+   "add": [
+    4,
+    28,
+    11
+   ],
+   "check": [
+    4,
+    1,
+    10
+   ]
+  },
+  "score": 92,
+  "before": 80,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 37,
+  "ex": 43,
+  "v": 2
+ }
+}

@@ -1,0 +1,1261 @@
+{
+ "book": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW",
+ "no": 1,
+ "title": "Primary Concepts of Home and Home Environment",
+ "lang": "en",
+ "from": 7,
+ "to": 17,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T00:00:11.996Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do you feel tired after a long day at school and instantly relax when you walk into your own house?",
+ "goal": "You can describe home environments, arrange internal spaces properly, store household articles safely, and grow plants in your courtyard or tubs.",
+ "summary": [
+  {
+   "h": "Primitive shelters protected humans from wild animals and weather before homes were built",
+   "t": "Think about heavy rain or wild animals outside without any walls to protect you. Early human beings used caves, large trees, and bushes as safe shelters against ferocious wild animals and harsh weather. When people learned agriculture, they started living in families and built permanent houses, creating the concept of home.",
+   "ex": "Village farmers in Bangladesh historically built sturdy bamboo and clay houses near their fields for safety and family life.",
+   "slip": "Some think primitive humans built brick houses like modern apartments. In fact, they only used natural shelters like caves and large trees.",
+   "key": "Primitive shelters like caves led to permanent family homes.",
+   "show": {
+    "k": "flow",
+    "title": "Evolution of human shelter",
+    "a": [
+     "Natural shelters",
+     "Agricultural life",
+     "Building homes"
+    ],
+    "b": [
+     "Caves and large trees protected primitive humans from wild animals and storms",
+     "Humans began living in groups as families after learning farming",
+     "People felt the necessity for permanent houses and initiated the concept of home"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A home provides rest, comfort, and fulfills all basic human needs",
+   "t": "Look around your house after coming back from a tiring day at school. A home is a place where we live in a family to rest and get relieved of all tiredness after work. It fulfills our basic needs for food, clothing, education, health, security, and recreation while strengthening family bonds through mutual respect, love, and cooperation.",
+   "ex": "Returning home to your family in Dhaka after exams gives you a safe space to eat warm food and rest.",
+   "slip": "Some think a house is just walls and a roof. In fact, a home is where family members live together and fulfill their emotional and physical needs.",
+   "key": "Home is our basic need that provides rest, food, and strong family bonds.",
+   "show": {
+    "k": "tree",
+    "title": "Needs fulfilled at home",
+    "a": [
+     "Physical needs",
+     "Social needs",
+     "Development needs"
+    ],
+    "b": [
+     "Food, clothing, and rest",
+     "Security and recreation",
+     "Education and health"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Your home environment includes everything inside and immediately around your house",
+   "t": "Look around your living room, step out onto the verandah, and check the courtyard. All these physical spaces together form your home environment. This is the very first environment where you grow up and learn about the world.",
+   "ex": "Your home environment in a Dhaka apartment includes your balcony and rooms, while in a village home in Comilla, it includes the yard and surrounding shed.",
+   "slip": "Some think the home environment is only the people living inside. It actually includes all physical spaces where you live.",
+   "key": "Home environment is everything within and around your home.",
+   "show": {
+    "k": "tree",
+    "title": "Parts of the home environment",
+    "a": [
+     "Rooms",
+     "Roof or thatch",
+     "Verandah",
+     "Courtyard or compound"
+    ],
+    "b": [
+     "Bedrooms and living spaces",
+     "Protection from rain and sun",
+     "Covered outdoor walkway",
+     "Open ground around the house"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Your happiness, peace, and health depend directly on your home environment",
+   "t": "Sit in a dark, cluttered room and notice how your mood drops. Then step into a bright, clean room where everyone smiles. When your home is pleasant and well-kept, your mind stays peaceful and your body remains healthy.",
+   "ex": "A tidy living room in Sylhet helps family members relax peacefully after a long day of work or school.",
+   "slip": "Many think health depends only on hospital visits. Your daily home environment is the true foundation of your lifelong health.",
+   "key": "A good home environment brings health, peace, and happiness.",
+   "show": {
+    "k": "flow",
+    "title": "How home environment shapes life",
+    "a": [
+     "Clean home space",
+     "Healthy family",
+     "Peaceful mind",
+     "True happiness"
+    ],
+    "b": [
+     "Fresh air and clean floors",
+     "Body stays free from illness",
+     "No stress or constant worries",
+     "Joyful daily family life"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A healthy home environment requires sunlight, ventilation, and cleanliness",
+   "t": "Open your window on a sunny morning and feel the fresh air rushing into the room. A home environment includes everything within and around the home that affects our physical and mental health. To keep this environment healthy and free from pollution, a home must ensure sunlight entry, air ventilation, pure drinking water, regular cleaning, safe waste disposal, smoke outlets, and tree planting.",
+   "ex": "Sweeping your living room floor daily and clearing stagnant water outside prevents mosquitoes and keeps your Sylhet home healthy.",
+   "slip": "Some think cleaning only the inside of a room is enough. In fact, a healthy home environment requires keeping both inside and outside clean and pollution-free.",
+   "key": "Sunlight, pure water, and clean surroundings make a healthy home environment.",
+   "show": {
+    "k": "flow",
+    "title": "Maintaining a healthy home environment",
+    "a": [
+     "Ventilation",
+     "Cleanliness",
+     "Waste disposal"
+    ],
+    "b": [
+     "Allowing sunlight and fresh air into every room",
+     "Regular cleaning of home both inside and outside",
+     "Safe disposal of waste water and human wastes"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-4-e8af82b1.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 278,
+    "cap": "Neat and tidy versus dirty home environment"
+   }
+  },
+  {
+   "h": "Urban homes and rural houses use different construction materials",
+   "t": "Look at the buildings in a crowded city compared to houses in a peaceful village. Homes in urban areas are constructed using strong modern materials like bricks, sand, cement, and steel rods to build multi-story apartments. In contrast, rural houses are built using local natural materials such as tin, wood, bamboo, and clay.",
+   "ex": "A city apartment in Chattogram uses cement and steel, while a village house in Comilla uses bamboo and tin roofs.",
+   "slip": "Some think all houses everywhere are built with bricks and cement. In fact, rural houses are often made of bamboo, wood, and clay.",
+   "key": "Urban homes use bricks and cement, while rural houses use bamboo and clay.",
+   "show": {
+    "k": "compare",
+    "title": "Urban homes | Rural houses",
+    "a": [
+     "Main construction materials",
+     "Typical structure type"
+    ],
+    "b": [
+     "Bricks, sand, cement, steel rods",
+     "Multi-story brick buildings"
+    ],
+    "c": [
+     "Tin, wood, bamboo, clay",
+     "Single-story natural material houses"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "You build your habits, tastes, and sense of responsibility right at home",
+   "t": "Watch how you automatically arrange your shoes or help clean the table. You learned these actions by watching your family and living in your house. Day by day, your home shapes your personal habits and teaches you how to be responsible.",
+   "ex": "Learning to fold your school uniform every morning in Rajshahi builds your personal sense of responsibility.",
+   "slip": "Some believe children learn manners only at school. Habits and tastes are first formed right inside the home environment.",
+   "key": "Habits and responsibilities are born in your home.",
+   "p": 8
+  },
+  {
+   "h": "A neat and disciplined home helps build an ideal nation",
+   "t": "Look at a well-ordered classroom where every student follows rules and keeps desks clean. When millions of homes are tidy, healthy, and disciplined, the families inside grow up with strong civic values. These good citizens eventually create a strong and ideal nation.",
+   "ex": "A disciplined family in Khulna that keeps surroundings clean sets an example for the whole neighborhood.",
+   "slip": "Many think a clean home only benefits oneself. A disciplined home actually builds the foundation of the entire nation.",
+   "key": "Disciplined homes create an ideal nation.",
+   "show": {
+    "k": "flow",
+    "title": "From clean home to strong nation",
+    "a": [
+     "Disciplined home",
+     "Good family values",
+     "Responsible citizens",
+     "An ideal nation"
+    ],
+    "b": [
+     "Rules and cleanliness followed",
+     "Children learn duty and order",
+     "People care for the country",
+     "A strong and prosperous society"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Internal home spaces are divided into formal, informal, and working spaces",
+   "t": "Walk through your house and notice how different rooms are used for different daily actions. Because different activities require specific spaces, internal home spaces are classified into three groups. Formal spaces are used for guests, informal spaces for personal rest, and working spaces for cooking and cleaning.",
+   "ex": "You welcome your school friends in the drawing room but study quietly in your bedroom.",
+   "slip": "Some think any room can be used for any activity without planning. In fact, specific activities are done in specific spaces like kitchens for cooking and bedrooms for resting.",
+   "key": "Internal spaces are grouped into formal, informal, and working areas.",
+   "show": {
+    "k": "tree",
+    "title": "Internal home spaces",
+    "a": [
+     "Formal space",
+     "Informal space",
+     "Working space"
+    ],
+    "b": [
+     "Drawing room and guest room",
+     "Bed room and study room",
+     "Kitchen and bathroom"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Formal spaces are used to receive and entertain visitors",
+   "t": "Imagine guests knocking on your front door and walking into your sitting area. Formal spaces are places where we maintain formalities and receive visiting guests and friends. These areas include drawing rooms, dining rooms, guest rooms, driveways within home premises, and staircases.",
+   "ex": "When relatives visit your home in Rajshahi, you seat them in the drawing room and serve them tea.",
+   "slip": "Some think family members sleep and study in the drawing room. In fact, formal spaces are meant for guests and visitors, not private daily activities.",
+   "key": "Drawing and dining rooms are formal spaces for entertaining guests.",
+   "show": {
+    "k": "parts",
+    "title": "Formal spaces in a home",
+    "a": [
+     "Drawing room",
+     "Dining room",
+     "Guest room",
+     "Driveway and stairs"
+    ],
+    "b": [
+     "Receiving visitors",
+     "Sharing meals with guests",
+     "Accommodating staying guests",
+     "Accessing the house premises"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-9-1131009f.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 477,
+    "cap": "A formal space like a drawing room"
+   }
+  },
+  {
+   "h": "Informal spaces provide privacy for personal and private activities",
+   "t": "Close your bedroom door when you want quiet time to read or sleep. Informal spaces are areas where we perform personal and private activities like resting, sleeping, studying, dressing, and making-up. These private areas include bedrooms, study rooms, and dressing and make-up rooms.",
+   "ex": "You keep your school books and desk in your study room to maintain quiet privacy.",
+   "slip": "Some think bedrooms are meant for entertaining large groups of visitors. In fact, bedrooms are private informal spaces for personal rest and sleep.",
+   "key": "Bedrooms and study rooms are informal spaces ensuring personal privacy.",
+   "show": {
+    "k": "parts",
+    "title": "Informal spaces in a home",
+    "a": [
+     "Bed room",
+     "Study room",
+     "Dressing room"
+    ],
+    "b": [
+     "Resting and sleeping",
+     "Studying and reading textbooks",
+     "Dressing and personal care"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-10-cf73c73f.jpg",
+    "p": 10,
+    "w": 720,
+    "h": 302,
+    "cap": "An informal space like a bedroom"
+   }
+  },
+  {
+   "h": "Working spaces host cooking, cleansing, and household maintenance",
+   "t": "Step into the kitchen and watch how meals are prepared and cleaned up. Working spaces are places where heavy household chores like cooking, washing clothes, ironing, and cleaning are performed. Cooking involves cutting, sorting, washing, grinding spices, and storing utensils, while work spaces include kitchens, bathrooms, toilets, and store rooms.",
+   "ex": "Your mother cuts vegetables and uses the stove in the kitchen while laundry is washed in the bathroom.",
+   "slip": "Some think cooking can be done anywhere in the house. In fact, cooking requires specialized working spaces like the kitchen equipped with water and stoves.",
+   "key": "Kitchens and bathrooms are working spaces for cooking and cleaning chores.",
+   "show": {
+    "k": "flow",
+    "title": "Cooking and working activities",
+    "a": [
+     "Preparation",
+     "Actual cooking",
+     "Maintenance"
+    ],
+    "b": [
+     "Cutting vegetables, washing, and grinding spices",
+     "Cooking food using stoves, pots, and pans",
+     "Washing utensils, mopping floors, and storing items"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-11-60a5c8f3.jpg",
+    "p": 10,
+    "w": 639,
+    "h": 378,
+    "cap": "A working space like a kitchen"
+   }
+  },
+  {
+   "h": "A complete cleansing process keeps every part of your house hygienic",
+   "t": "Take a wet cloth and wipe dusty doors, windows, and ceilings to remove hidden dirt. Wash dirty clothes, mop slippery floors, and scrub bathrooms and toilets with soap and water to kill germs. Regular cleansing keeps sickness away from your family.",
+   "ex": "Using detergent to scrub the bathroom tiles in your home in Barisal stops bad odors and dangerous germs.",
+   "slip": "Some think sweeping the living room floor is enough cleaning. True cleansing includes washing clothes, mopping, and scrubbing toilets.",
+   "key": "Cleansing covers clothes, floors, furniture, and bathrooms.",
+   "show": {
+    "k": "parts",
+    "title": "The complete home cleansing routine",
+    "a": [
+     "Laundry and ironing",
+     "Floor mopping",
+     "Ceilings, doors, and windows",
+     "Bathrooms and toilets"
+    ],
+    "b": [
+     "Washing and pressing clothes",
+     "Cleaning dust from ground",
+     "Wiping high and low surfaces",
+     "Scrubbing wet areas germ-free"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Keeping household articles in proper places saves time and prevents accidents",
+   "t": "Imagine trying to find your school shoes in the dark when they are thrown on the floor. Habitual placement of every article in its proper place makes items easily available at your fingertips. This disciplined habit makes articles last longer and keeps the home neat. It prevents wasting time and energy while avoiding accidents caused by scattered objects.",
+   "ex": "Shahed places his school bag, textbooks, and shoes in their exact spots every afternoon so he never loses them.",
+   "slip": "Some think leaving books and toys scattered saves time. In fact, keeping things in proper places saves time and prevents tripping accidents.",
+   "key": "Putting articles in proper places saves time and prevents accidents.",
+   "show": {
+    "k": "flow",
+    "title": "Benefits of proper article placement",
+    "a": [
+     "Assigned place",
+     "Disciplined habit",
+     "No wastage"
+    ],
+    "b": [
+     "Every household article has a specific proper place",
+     "Family members return items to their places after use",
+     "No lost time, lower accident risks, and tidy rooms"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Cooking equipment and non-daily items have designated storage places",
+   "t": "Look at the pots, frying pans, spoons, knives, pressure cookers, blenders, ovens, and burners in your kitchen. Because you do not use every tool every hour, keep daily items handy and store non-daily special items safely in upper shelves or cabinets.",
+   "ex": "Keeping the big guest dinner pot on the top kitchen shelf in Chittagong keeps the counter free for daily cooking.",
+   "slip": "Many toss all cooking tools together in a large basket. Organizing them by frequency of use keeps the kitchen efficient.",
+   "key": "Store daily kitchen tools handy and non-daily items up high.",
+   "show": {
+    "k": "parts",
+    "title": "Kitchen equipment storage",
+    "a": [
+     "Pots and frying pans",
+     "Spoons and knives",
+     "Pressure cookers and blenders",
+     "Upper shelves or cabinets"
+    ],
+    "b": [
+     "Cooking main dishes",
+     "Cutting and stirring",
+     "Special electrical cooking tools",
+     "Storage for non-daily items"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Household equipment and supplies must be stored in designated locations",
+   "t": "Look at how different tools are stored in an organized home. Cooking appliances not for daily use are kept on upper shelves, while serving utensils stay in dining room shelves. Sewing machines sit in room corners with threads in boxes, garden tools are stored in store rooms, laundry items stay in bathrooms, and toiletries rest on dressing tables.",
+   "ex": "Buckets and washing machines are kept in the bathroom, while hard brooms are stored in the store room.",
+   "slip": "Some think first aid boxes should be hidden in bottom drawers. In fact, first aid boxes must be kept on an upper place visible to everyone.",
+   "key": "Store cooking tools in kitchens, laundry items in bathrooms, and first aid boxes high up.",
+   "show": {
+    "k": "compare",
+    "title": "Equipment type | Storage location",
+    "a": [
+     "Cooking appliances",
+     "Laundry appliances",
+     "Cleaning appliances",
+     "Toiletries"
+    ],
+    "b": [
+     "Kitchen shelves or upper cabinets",
+     "Bathroom and ironing board",
+     "Corner of the store room",
+     "Dressing table"
+    ],
+    "c": [
+     "Dining room shelves",
+     "Bathroom hooks and floor",
+     "Store room shelves",
+     "Dressing room"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-15-f8597e4d.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 175,
+    "cap": "Book-shelf, dressing table, and dress-stand"
+   }
+  },
+  {
+   "h": "Store regularly used garments and seasonal clothes in appropriate places",
+   "t": "Open your wardrobe and see your daily school uniform hanging neatly on a dress-stand. Pack away thick winter jackets in an almirah because you do not need them in the summer heat. Proper storage keeps your clothes clean and ready to wear.",
+   "ex": "Hanging your school shirt on a hanger in your bedroom in Dinajpur prevents wrinkles.",
+   "slip": "Some pile all clothes together on a chair. Separating daily garments from seasonal ones saves time and keeps clothes neat.",
+   "key": "Keep daily clothes on stands and seasonal clothes in almirahs.",
+   "show": {
+    "k": "compare",
+    "title": "Daily Clothes | Seasonal Clothes",
+    "a": [
+     "Where they are kept",
+     "How often you wear them",
+     "Purpose of storage"
+    ],
+    "b": [
+     "Dress-stands or wardrobes",
+     "Every single day",
+     "Easy daily access"
+    ],
+    "c": [
+     "Almirahs",
+     "Only during specific months",
+     "Protected long-term storage"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Keep stationeries in shelves near your study-table",
+   "t": "Reach out from your chair and grab a pencil or notebook from the shelf right beside your desk. When notebooks, pens, and geometry boxes have a fixed spot near your study-table, you never waste precious study time searching for them.",
+   "ex": "Placing your colored pens on the shelf next to your study-desk in Mymensingh helps you start homework instantly.",
+   "slip": "Many leave books and pens scattered all over the bed. Keeping stationeries on nearby shelves keeps your study area orderly.",
+   "key": "Keep stationeries on shelves right by your study-table.",
+   "p": 12
+  },
+  {
+   "h": "Planting trees around the home provides oxygen, beauty, shade, and nutrition",
+   "t": "Step outside into a courtyard filled with green leaves and colorful flowers. Planting trees and vegetable gardens around our homes provides fresh oxygen to breathe and nutritious fruits and vegetables. Beautiful flowers provide decoration, while large trees give cool shade making the environment comfortable.",
+   "ex": "Shumi grows vegetables and fruits in her courtyard and waters flower-plants along her verandah every day.",
+   "slip": "Some think plants around a house are only for decoration. In fact, they also supply oxygen, fruits, and cooling shade.",
+   "key": "Trees provide oxygen, nutritious fruits, beautiful flowers, and comfortable shade.",
+   "show": {
+    "k": "tree",
+    "title": "Benefits of planting trees",
+    "a": [
+     "Oxygen",
+     "Nutrition",
+     "Beauty",
+     "Shade"
+    ],
+    "b": [
+     "Fresh air to breathe",
+     "Vegetables and fruits",
+     "Flower-plants along verandah",
+     "Large trees for cool comfort"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-18-27a96dfc.jpg",
+    "p": 15,
+    "w": 720,
+    "h": 337,
+    "cap": "A beautiful garden in home courtyard"
+   }
+  },
+  {
+   "h": "Store miscellaneous items like old newspapers and toys inside a box",
+   "t": "Collect your scattered plastic toys and old newspapers from the floor and place them neatly inside a storage box. Putting miscellaneous items away in a closed box stops clutter from taking over your living space and prevents accidental trips.",
+   "ex": "Dropping old English newspapers into a storage box in your study room in Pabna keeps the floor clear.",
+   "slip": "Some leave old toys lying across the hallway. Placing them in a box keeps family members safe from tripping.",
+   "key": "Store scattered miscellaneous items inside a box.",
+   "p": 13
+  },
+  {
+   "h": "Use front and back courtyards for flower, vegetable, and fruit gardens",
+   "t": "Step outside into the bright sunlight of your open front courtyard to plant colorful flowering plants for beauty. Reserve your back courtyard for growing nutritious vegetables and sweet fruits to feed your family fresh produce.",
+   "ex": "Growing red roses in the front yard and green spinach in the back yard of your rural home in Jessore.",
+   "slip": "Many leave courtyards completely bare or full of junk. Planting gardens makes smart use of outdoor home space.",
+   "key": "Front yards grow flowers, back yards grow food.",
+   "show": {
+    "k": "compare",
+    "title": "Front courtyard | Back courtyard",
+    "a": [
+     "Main purpose",
+     "Type of plants grown",
+     "Primary benefit"
+    ],
+    "b": [
+     "Front courtyard",
+     "Flowering plants and decorative bushes",
+     "Beauty and pleasant entrance view"
+    ],
+    "c": [
+     "Back courtyard",
+     "Vegetables and edible fruits",
+     "Fresh nutrition for meals"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Courtyards and tubs are prepared with manured soil for planting saplings",
+   "t": "Dig your fingers into soft garden soil mixed with organic fertilizer. Plantation in courtyards or tubs is done by sowing seeds or planting saplings. Courtyard soil must be cleared of weeds, leveled, loosened with spades, and enriched with cow-dung manure. For tubs, place a sapling straight, add brick-bats and dry leaves for drainage, and fill with manured soil leaving two inches empty at the top.",
+   "ex": "You prepare a rooftop tub in Dhaka by placing brick-bats at the bottom and filling it with rich manured soil.",
+   "slip": "Some think plants can grow in hard, dry soil without fertilizer. In fact, soil must be loosened with spades and mixed with organic manure.",
+   "key": "Prepare planting sites by weeding, loosening soil, adding manure, and ensuring good drainage.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to plant in tubs",
+    "a": [
+     "Prepare tub",
+     "Add drainage",
+     "Fill soil",
+     "Plant sapling"
+    ],
+    "b": [
+     "Clean the tub and check size",
+     "Put brick-bats and dry leaves at the bottom",
+     "Fill with manured soil leaving 2 inches empty at top",
+     "Place sapling straight and water regularly"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-21-908ada80.jpg",
+    "p": 14,
+    "w": 720,
+    "h": 402,
+    "cap": "Flower and vegetable plants in tubs"
+   }
+  },
+  {
+   "h": "Plant large fruit trees and seasonal vegetables together in home courtyards",
+   "t": "Dig soil in your yard to plant sturdy large trees like mango, jackfruit, coconut, betel-nut, and guava. In the open spaces between these tall trees, plant quick-growing seasonal vegetables to make the absolute most of your garden space.",
+   "ex": "Planting a heavy mango tree and rows of fresh red pumpkins beneath it in a village courtyard in Rangpur.",
+   "slip": "Some think large trees take up too much space for no reason. They provide shade, beauty, and delicious fruits.",
+   "key": "Plant large fruit trees alongside seasonal vegetables in yards.",
+   "show": {
+    "k": "tree",
+    "title": "Courtyard plantation varieties",
+    "a": [
+     "Large fruit and palm trees",
+     "Seasonal vegetables",
+     "Nutritional benefit"
+    ],
+    "b": [
+     "Mango, jackfruit, coconut, betel-nut, guava",
+     "Leafy greens and gourds",
+     "Vitamins and fresh food for the family"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Healthy plants require regular watering, sunlight, weed removal, and care",
+   "t": "Check a potted chilli plant to see if its leaves are green and healthy. After planting a sapling, it needs regular watering, good water drainage, and soil loosening with a spoon or spatula. This lets sunlight and air reach the roots. Weeds must be removed immediately so they do not steal nutrients from the plant.",
+   "ex": "Anita's chilli plant failed to grow in her dark study room because it lacked adequate light, air, and proper care.",
+   "slip": "Some think keeping potted plants inside dark rooms is good for them. In fact, plants need adequate sunlight, fresh air, water, and manured soil to grow properly.",
+   "key": "Healthy plants need sunlight, water, air, manured soil, and regular weeding.",
+   "show": {
+    "k": "flow",
+    "title": "Care for growing plants",
+    "a": [
+     "Watering",
+     "Soil care",
+     "Weeding",
+     "Protection"
+    ],
+    "b": [
+     "Regular watering as seedlings emerge",
+     "Loosening soil with spatula for air and sun-rays",
+     "Removing weeds promptly to stop growth restriction",
+     "Applying insecticides against harmful insects"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW/p/1-23-ed76b8f5.jpg",
+    "p": 15,
+    "w": 720,
+    "h": 452,
+    "cap": "A creeper plant in a tub"
+   }
+  },
+  {
+   "h": "Tests check what you know about formal places and plant needs",
+   "t": "Look at the end of your chapter to find multiple-choice questions. These questions test your knowledge of formal places, reasons for primitive shelters, and plant growth. Read each question carefully and pick the right answer to show what you learned.",
+   "ex": "In your exam paper, tick the option that correctly names the growth requirements for a potted plant in Dhaka.",
+   "slip": "Some think guessing without reading is enough, but you must know the facts first.",
+   "key": "Multiple-choice questions test your exact knowledge of formal facts.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of a multiple-choice question",
+    "a": [
+     "Question sentence",
+     "Four choices",
+     "Correct answer"
+    ],
+    "b": [
+     "The problem to solve",
+     "Possible answers provided",
+     "The single right selection"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Short questions test your deep understanding of home and environment",
+   "t": "Your textbook includes creative and short answer questions about your daily life. These test your understanding of home definitions, learning environments, and household habits. They also ask about plant care, house interiors, courtyard planting, and first aid box items. Write clear and simple sentences to answer them fully.",
+   "ex": "Describe three items you must keep inside a household first aid box for emergencies.",
+   "slip": "Many write long and messy answers, but clear and short sentences are best.",
+   "key": "Short answer questions check your understanding of your living environment.",
+   "show": {
+    "k": "tree",
+    "title": "Topics in short answer questions",
+    "a": [
+     "Home and learning",
+     "House interiors",
+     "Courtyard and plants",
+     "First aid safety"
+    ],
+    "b": [
+     "Household habits and study spots",
+     "Clean rooms and proper ventilation",
+     "Growing green trees in the yard",
+     "Bandages and medicine box items"
+    ]
+   },
+   "p": 17
+  }
+ ],
+ "words": [
+  {
+   "w": "Home environment",
+   "m": "Everything within and around the home affecting family health and happiness"
+  },
+  {
+   "w": "Formal space",
+   "m": "Area of a home where formal activities and guest entertainment are performed"
+  },
+  {
+   "w": "Informal space",
+   "m": "Private area of a home used for resting, sleeping, and studying"
+  },
+  {
+   "w": "Working space",
+   "m": "Area of a home dedicated to cooking, cleansing, and household chores"
+  },
+  {
+   "w": "First Aid Box",
+   "m": "Specific box containing medical supplies kept in an upper accessible place"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What led primitive human beings to look for shelter?",
+   "a": "Self-defense from wild animals and protection from harsh weather conditions."
+  },
+  {
+   "q": "What are rural houses in Bangladesh typically made of?",
+   "a": "Tin, wood, bamboo, and clay."
+  },
+  {
+   "q": "Name three formal spaces in a home.",
+   "a": "Drawing room, dining room, and guest room."
+  },
+  {
+   "q": "What activities are performed in informal home spaces?",
+   "a": "Personal and private activities like resting, sleeping, and studying."
+  },
+  {
+   "q": "Where should laundry appliances like washing machines be kept?",
+   "a": "In the bathroom."
+  },
+  {
+   "q": "Why should a First Aid Box be kept on an upper place?",
+   "a": "So that everyone can easily see and be aware of its presence."
+  },
+  {
+   "q": "What two ways can plantation be made in courtyards or tubs?",
+   "a": "By sowing seeds or planting saplings."
+  },
+  {
+   "q": "Why must weeds be removed from the base of plants?",
+   "a": "Because weeds retard plant growth."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following was used by primitive humans for shelter?",
+   "o": [
+    "Brick apartments",
+    "Caves and large trees",
+    "Concrete buildings",
+    "Wooden duplexes"
+   ],
+   "a": 1,
+   "why": "Primitive humans sought safe shelters in forests, bushes, large trees, and caves before building homes.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What initiated the concept of 'Home' among human beings?",
+   "o": [
+    "Learning agriculture and living in family groups",
+    "Discovering iron tools",
+    "Traveling across oceans",
+    "Trading textiles"
+   ],
+   "a": 0,
+   "why": "As human beings learned agriculture, they began living in families and felt the necessity to build homes.",
+   "p": 7,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Which of the following is a primary need fulfilled at home?",
+   "o": [
+    "Rest, food, and comfort after work",
+    "Industrial factory production",
+    "Commercial crop selling",
+    "Public political meetings"
+   ],
+   "a": 0,
+   "why": "We come back home for rest and comfort, fulfilling our needs for food, clothing, education, and health.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "What is included in the home environment of a child?",
+   "o": [
+    "Only school classrooms",
+    "Everything within and around the home",
+    "Only playground equipment",
+    "Public shopping malls"
+   ],
+   "a": 1,
+   "why": "Home environment is the first environment of every child, comprised of everything within and around home.",
+   "p": 7,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "What materials are typically used to construct urban homes?",
+   "o": [
+    "Tin, wood, and bamboo",
+    "Bricks, sand, cement, and steel rods",
+    "Clay and straw",
+    "Dry leaves and mud"
+   ],
+   "a": 1,
+   "why": "Urban homes are constructed with bricks, sand, cement, and steel rods.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Which of the following is classified as a formal place in a home?",
+   "o": [
+    "Bedroom",
+    "Drawing room",
+    "Kitchen",
+    "Dressing room"
+   ],
+   "a": 1,
+   "why": "Drawing rooms and dining rooms are formal spaces used for receiving and entertaining guests.",
+   "p": 9,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "Why are informal spaces like bedrooms important in a home?",
+   "o": [
+    "To entertain large groups of guests",
+    "To cook meals for the family",
+    "To maintain privacy for personal activities like resting and sleeping",
+    "To store garden tools"
+   ],
+   "a": 2,
+   "why": "Informal spaces are where personal or private activities are performed so privacy is maintained.",
+   "p": 9,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Which activity is part of the cooking process in a working space?",
+   "o": [
+    "Entertaining visiting guests",
+    "Cutting vegetables and grinding spices",
+    "Studying textbooks",
+    "Ironing clothes"
+   ],
+   "a": 1,
+   "why": "Cooking process includes preparation like cutting fish, meat, and vegetables, washing, and grinding spices.",
+   "p": 10,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What is a major benefit of keeping articles in their proper places?",
+   "o": [
+    "It wastes valuable time",
+    "It prevents accidents and saves time in finding items",
+    "It makes rooms look cluttered",
+    "It increases dust accumulation"
+   ],
+   "a": 1,
+   "why": "Habitual placement ensures articles are easily available, avoiding wastage of time and preventing accidents.",
+   "p": 11,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "Where should laundry appliances like buckets and washing machines be kept?",
+   "o": [
+    "In the drawing room",
+    "In the bathroom",
+    "In the guest room",
+    "On the dining table"
+   ],
+   "a": 1,
+   "why": "Laundry appliances such as buckets, mugs, and washing machines are kept in the bathroom.",
+   "p": 12,
+   "lv": 1,
+   "s": 15
+  },
+  {
+   "q": "Where should the First Aid Box be stored in a home?",
+   "o": [
+    "Hidden in a bottom floor drawer",
+    "On an upper place so everyone can see and be aware of it",
+    "Inside the refrigerator",
+    "Underneath a bed"
+   ],
+   "a": 1,
+   "why": "The First Aid Box needs to be kept on an upper place so that everyone can see and be aware of its presence.",
+   "p": 13,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "What benefit do trees planted around the home provide?",
+   "o": [
+    "Smoke and pollution",
+    "Oxygen, nutrition, beauty, and shade",
+    "Darkness and dampness",
+    "Pests and weeds"
+   ],
+   "a": 1,
+   "why": "Trees provide oxygen we breathe, nutrition from fruits and vegetables, beauty, and comfortable shade.",
+   "p": 13,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "How should courtyard soil be prepared before planting saplings?",
+   "o": [
+    "Made hard and dry without water",
+    "Freed from weeds, leveled, and mixed with organic manure",
+    "Covered completely with plastic sheets",
+    "Paved with cement bricks"
+   ],
+   "a": 1,
+   "why": "Courtyards should be made free from weeds, leveled, loosened with spades, and mixed with cow-dung or organic manure.",
+   "p": 14,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "When planting a sapling in a tub, how much space should remain empty at the top?",
+   "o": [
+    "Half an inch",
+    "2 inches",
+    "10 inches",
+    "1 foot"
+   ],
+   "a": 1,
+   "why": "The tub should be filled with manured soil so that a space of 2 inches remains empty at the upper portion.",
+   "p": 14,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "Why must weeds growing at the base of plants be removed immediately?",
+   "o": [
+    "Because weeds help plants grow faster",
+    "Because weeds retard plant growth",
+    "Because weeds provide extra oxygen",
+    "Because weeds add fertilizer"
+   ],
+   "a": 1,
+   "why": "Weeds should be immediately removed because they retard plant growth.",
+   "p": 15,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "Anita planted a chilli sapling in a tub and kept it inside her dark study room, but it failed to grow. Why?",
+   "o": [
+    "Lack of adequate light and air",
+    "Too much fertilizer",
+    "Using a plastic tub",
+    "Watering too frequently"
+   ],
+   "a": 0,
+   "why": "Plants need light, air, water, and manured soil; keeping a plant inside a study room deprives it of adequate light and air.",
+   "p": 16,
+   "lv": 3,
+   "s": 23
+  }
+ ],
+ "fill": [
+  {
+   "t": "Primitive human beings used caves and large trees as safe ___.",
+   "o": [
+    "shelters",
+    "apartments",
+    "offices"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Home is one of our basic needs that provides rest and ___.",
+   "o": [
+    "comfort",
+    "stress",
+    "labor"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "A home environment must ensure the entry of sunlight and air ___.",
+   "o": [
+    "ventilation",
+    "pollution",
+    "smoke"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Urban houses are constructed with bricks, sand, cement, and steel ___.",
+   "o": [
+    "rods",
+    "bamboo",
+    "clay"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Internal home spaces are classified into formal, informal, and ___ spaces.",
+   "o": [
+    "working",
+    "storage",
+    "factory"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "We receive and entertain visiting guests in ___ spaces like the drawing room.",
+   "o": [
+    "formal",
+    "working",
+    "industrial"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "Bedrooms and study rooms are classified as ___ spaces.",
+   "o": [
+    "informal",
+    "formal",
+    "public"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "The kitchen and bathroom are examples of ___ spaces.",
+   "o": [
+    "working",
+    "formal",
+    "recreational"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "Keeping articles in proper places saves time and prevents ___.",
+   "o": [
+    "accidents",
+    "sleep",
+    "growth"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "First aid materials are kept inside a specific box known as a First Aid ___.",
+   "o": [
+    "Box",
+    "Cabinet",
+    "Carton"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "Planting trees around our homes provides fresh oxygen and nutritious ___.",
+   "o": [
+    "fruits",
+    "plastics",
+    "metals"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "Courtyard soil must be loosened with spades and enriched with organic ___.",
+   "o": [
+    "manure",
+    "cement",
+    "plastic"
+   ],
+   "a": 0,
+   "s": 21
+  },
+  {
+   "t": "Weeds growing at the base of plants should be immediately ___.",
+   "o": [
+    "removed",
+    "watered",
+    "fertilized"
+   ],
+   "a": 0,
+   "s": 23
+  }
+ ],
+ "match": [
+  [
+   "Drawing room",
+   "Formal space for receiving guests"
+  ],
+  [
+   "Bed room",
+   "Informal space for sleeping and resting"
+  ],
+  [
+   "Kitchen",
+   "Working space for cooking food"
+  ],
+  [
+   "Bathroom",
+   "Storage location for laundry appliances"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Formal Spaces",
+   "Working Spaces"
+  ],
+  "items": [
+   [
+    "Drawing room",
+    0
+   ],
+   [
+    "Dining room",
+    0
+   ],
+   [
+    "Guest room",
+    0
+   ],
+   [
+    "Kitchen",
+    1
+   ],
+   [
+    "Bathroom",
+    1
+   ],
+   [
+    "Store room",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to prepare a tub for planting a sapling",
+  "items": [
+   "Prepare the tub by cleaning and checking its size",
+   "Place a piece of sapling straight up the surface of the tub",
+   "Put brick-bats and dry leaves on for water drainage",
+   "Fill the tub with manured soil leaving 2 inches empty at the top"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Ranian leaves his school books and clothes scattered across the living room floor, while his sister Rupa maintains an organized study room and grows potted plants on her balcony.",
+   "parts": [
+    {
+     "q": "Define the term 'house'.",
+     "m": 1,
+     "a": "A house is a physical structure where human beings live."
+    },
+    {
+     "q": "In what kind of environment does a person learn responsibility and a sense of duty? Explain.",
+     "m": 2,
+     "a": "A person learns responsibility and a sense of duty in a neat, tidy, healthy, and disciplined home environment where daily activities are performed systematically."
+    },
+    {
+     "q": "What habit does Rayan lack? Give reasons for your answer.",
+     "m": 3,
+     "a": "Rayan lacks the habit of keeping articles in their proper places after use, because leaving belongings scattered leads to disorder, wasted time, and potential damage."
+    },
+    {
+     "q": "Did Rupa take proper care of her plants? Share your opinion with justification.",
+     "m": 4,
+     "a": "While Rupa watered her plants twice daily, she did not provide proper drainage in her pots, which caused root rot. Proper plant care requires both regular watering and adequate water drainage."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How is your own home environment arranged into formal and informal spaces, and what could be improved for better ventilation?",
+  "What types of plants or vegetables do you have in your courtyard or balcony, and how do you care for them weekly?"
+ ],
+ "scenes": [
+  {
+   "m": "house",
+   "at": 4,
+   "say": "Look at how a clean village home has open spaces for fresh air and sunlight."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 13,
+   "title": "What do you do?",
+   "text": "You finish reading your textbook and want to go outside to play. Where should you put your book?",
+   "options": [
+    {
+     "t": "Leave it open on the floor",
+     "ok": false,
+     "say": "Someone might step on it and tear the pages."
+    },
+    {
+     "t": "Put it back on the study shelf",
+     "ok": true,
+     "say": "Great job! Your room stays neat and you will find it easily later."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 9,
+   "title": "tap everything that is a formal space",
+   "text": "Choose the rooms where guests are normally received and entertained.",
+   "options": [
+    {
+     "t": "Drawing room",
+     "ok": true,
+     "say": "Yes, drawing rooms are used to receive visitors."
+    },
+    {
+     "t": "Bed room",
+     "ok": false,
+     "say": "No, bedrooms are private informal spaces."
+    },
+    {
+     "t": "Dining room",
+     "ok": true,
+     "say": "Yes, dining rooms are used to share meals with guests."
+    },
+    {
+     "t": "Kitchen",
+     "ok": false,
+     "say": "No, kitchens are working spaces for cooking."
+    },
+    {
+     "t": "Guest room",
+     "ok": true,
+     "say": "Yes, guest rooms are formal spaces for staying visitors."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 8,
+   "x": 0.333,
+   "y": 0.59,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 9,
+   "x": 0.71,
+   "y": 0.68,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 10,
+   "x": 0.71,
+   "y": 0.14,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 12,
+   "x": 0.23,
+   "y": 0.66,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 14,
+   "x": 0.55,
+   "y": 0.45,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 14,
+   "x": 0.79,
+   "y": 0.45,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 15,
+   "x": 0.31,
+   "y": 0.18,
+   "k": "q",
+   "i": 14
+  }
+ ]
+}

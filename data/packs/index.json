@@ -7625,8 +7625,11 @@
   ],
   "tv": 2,
   "tries": {
-   "1": 1
-  }
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "18724uu8V-e0uDdlqK1vJ8KFP9LJiK4aa": {
   "class": 5,
@@ -7993,7 +7996,13 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "tries": {
+   "1": 2
+  },
+  "skip": [
+   1
+  ]
  },
  "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD": {
   "class": 6,
@@ -8675,7 +8684,23 @@
  },
  "1yqGP-VWrruYmMBBpnAEVX4gH9i4GuQVR": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 7,
+    "miss": 1,
+    "again": 0,
+    "of": "1dr3TwF475Eca616Fo5eHR6-caA28QHOn"
+   }
+  ],
   "pages": 149,
   "toc": [
    {
@@ -8765,7 +8790,11 @@
   ],
   "tv": 2,
   "same": "1dr3TwF475Eca616Fo5eHR6-caA28QHOn",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1XES3ouf9s8jVWvSfwBx105_BRtkMle0M": {
   "class": 6,
@@ -8825,7 +8854,22 @@
  },
  "1UqL59f0nV2OOHingq8GDymv_By8D2Brz": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Natural Numbers and Fractions",
+    "from": 6,
+    "to": 49,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 3,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 182,
   "toc": [
    {
@@ -8877,11 +8921,30 @@
     "to": 176
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1dr3TwF475Eca616Fo5eHR6-caA28QHOn": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 7,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 149,
   "toc": [
    {
@@ -8969,7 +9032,11 @@
     "to": 148
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1kK8gdVDx5_w7A7tHZKT4lWYH8UisyTfC": {
   "class": 6,
@@ -9059,7 +9126,20 @@
  },
  "1QjWXfSpoPDFG6PMDPQDxPybosuG-kO8L": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "সমাজ বিবর্তনের ইতিহাস",
+    "from": 6,
+    "to": 9,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "pic": 3
+   }
+  ],
   "pages": 89,
   "toc": [
    {
@@ -9123,11 +9203,30 @@
     "to": 83
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1pQKrfAQvSX6TVkh6ZCIdEMj-q-PogRO8": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 6,
+    "to": 34,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 20,
+    "miss": 3,
+    "again": 0
+   }
+  ],
   "pages": 96,
   "toc": [
    {
@@ -9161,7 +9260,11 @@
     "to": 96
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1xxk5bgdttvTeYY8vaD990rP_yvr9u-9E": {
   "class": 6,
@@ -9203,7 +9306,22 @@
  },
  "1SXlP5Y-UoYPbMwyjQ8AsjQ8ymZVjaZQs": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+    "from": 6,
+    "to": 29,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 19,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 96,
   "toc": [
    {
@@ -9238,11 +9356,30 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1V_xcPn_LndlchoE45zX_4mnfsbxcfSRT": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "History of Social Evolution",
+    "from": 6,
+    "to": 16,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "pic": 7,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 102,
   "toc": [
    {
@@ -9306,11 +9443,28 @@
     "to": 101
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Xaeh3jL2j_Vb-NzS8bjBRJi6yrfBR9Vx": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 10
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -9327,11 +9481,30 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1zbwIPSDM-ZrtoOWAC5Fh5uz3tde8OVIT": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আমাদের জীবনে কৃষি",
+    "from": 6,
+    "to": 13,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 4,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 114,
   "toc": [
    {
@@ -9371,11 +9544,30 @@
     "to": 113
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Scientific Process and Measurement",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 92,
+    "pic": 7,
+    "miss": 2,
+    "again": 0
+   }
+  ],
   "pages": 166,
   "toc": [
    {
@@ -9463,11 +9655,28 @@
     "to": 166
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Jenq4pf83SLnVDiliWSJ_t1hD5z9B_oI": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 8
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -9562,11 +9771,28 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ewcmgWTV-Y0dDB8PB-JXNgs9Nn60cqnw": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "শরীরচর্চা ও সুস্থ জীবন",
+    "from": 6,
+    "to": 21,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 6
+   }
+  ],
   "pages": 82,
   "toc": [
    {
@@ -9600,11 +9826,28 @@
     "to": 81
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1M6QurY5pslbPi6IHjOXBphfMqKHAs712": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Physical Exercise and Healthy life",
+    "from": 6,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 88,
+    "pic": 6
+   }
+  ],
   "pages": 89,
   "toc": [
    {
@@ -9638,11 +9881,30 @@
     "to": 83
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Q_WpVjxMjKGqXJUSo_fH_U3s4En58SRQ": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "গৃহ ও গৃহ পরিবেশের প্রাথমিক ধারণা",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 6,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -9658,7 +9920,11 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1J281XfMUYyaUVQUCApVH1Zie7HxZnaND": {
   "class": 6,
@@ -9674,5 +9940,1196 @@
   ],
   "tv": 2,
   "same": 0
+ },
+ "1w7P9ow7Er8jXZv7P1y8nJyeVqpaCk6A2": {
+  "class": 6,
+  "chapters": [],
+  "pages": 120,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Agriculture in our life",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "Agricultural Technology & Equipment",
+    "from": 15,
+    "to": 34
+   },
+   {
+    "no": 3,
+    "title": "Agricultural Inputs",
+    "from": 35,
+    "to": 52
+   },
+   {
+    "no": 4,
+    "title": "Agriculture and Climate",
+    "from": 53,
+    "to": 65
+   },
+   {
+    "no": 5,
+    "title": "Agricultural Production",
+    "from": 66,
+    "to": 98
+   },
+   {
+    "no": 6,
+    "title": "Afforestation",
+    "from": 99,
+    "to": 119
+   }
+  ],
+  "tv": 2
+ },
+ "1Hp7LGZGJ9D4TM6Q9eQVAatKQOFN6UTil": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 3,
+    "of": "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g"
+   }
+  ],
+  "pages": 109,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 7,
+    "to": 15
+   },
+   {
+    "no": 2,
+    "title": "বাগ্‌যন্ত্র, ধ্বনি ও বর্্ণ",
+    "from": 16,
+    "to": 28
+   },
+   {
+    "no": 3,
+    "title": "সন্ধি",
+    "from": 29,
+    "to": 35
+   },
+   {
+    "no": 4,
+    "title": "শব্দ ও শব্দের গঠন",
+    "from": 36,
+    "to": 39
+   },
+   {
+    "no": 5,
+    "title": "নর ও নারীবাচক শব্দ (লিঙ্গ)",
+    "from": 40,
+    "to": 40
+   },
+   {
+    "no": 6,
+    "title": "বচন",
+    "from": 41,
+    "to": 41
+   },
+   {
+    "no": 7,
+    "title": "পক্ষ বা পুরুষ",
+    "from": 42,
+    "to": 45
+   },
+   {
+    "no": 8,
+    "title": "বাক্্য ও বাক্্যগঠন",
+    "from": 46,
+    "to": 48
+   },
+   {
+    "no": 9,
+    "title": "বাগর্্থ",
+    "from": 49,
+    "to": 53
+   },
+   {
+    "no": 10,
+    "title": "বানান",
+    "from": 54,
+    "to": 56
+   },
+   {
+    "no": 11,
+    "title": "বিরামচিহ্ন",
+    "from": 57,
+    "to": 60
+   },
+   {
+    "no": 12,
+    "title": "অভিধান",
+    "from": 61,
+    "to": 65
+   },
+   {
+    "no": 13,
+    "title": "অনুধাবন",
+    "from": 66,
+    "to": 67
+   },
+   {
+    "no": 14,
+    "title": "সারাংশ ও সারমর্্ম",
+    "from": 68,
+    "to": 73
+   },
+   {
+    "no": 15,
+    "title": "ভাবসম্প্রসারণ",
+    "from": 74,
+    "to": 78
+   },
+   {
+    "no": 16,
+    "title": "পত্র রচনা",
+    "from": 79,
+    "to": 83
+   },
+   {
+    "no": 17,
+    "title": "অনুচ্ছেদ রচনা",
+    "from": 84,
+    "to": 86
+   },
+   {
+    "no": 18,
+    "title": "প্রবন্ধ রচনা",
+    "from": 87,
+    "to": 109
+   }
+  ],
+  "tv": 2,
+  "same": "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g",
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1QVA6zJlH_RLd5HvJSFJ2nCT2TLWxEKSW": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Primary Concepts of Home and Home Environment",
+    "from": 7,
+    "to": 17,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 87,
+    "pic": 8
+   }
+  ],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Primary Concepts of Home and Home Environment",
+    "from": 7,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "Cleanliness of Home",
+    "from": 18,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "Home Management",
+    "from": 24,
+    "to": 31
+   },
+   {
+    "no": 4,
+    "title": "Family and Child",
+    "from": 32,
+    "to": 41
+   },
+   {
+    "no": 5,
+    "title": "Learning of Etiquette by the Children",
+    "from": 42,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "Development during Adolescence",
+    "from": 54,
+    "to": 64
+   },
+   {
+    "no": 7,
+    "title": "Changes During Adolescence and Maintaining Self-Security",
+    "from": 65,
+    "to": 71
+   },
+   {
+    "no": 8,
+    "title": "Food, Nutrition and Health",
+    "from": 72,
+    "to": 80
+   },
+   {
+    "no": 9,
+    "title": "Nutritional Value of Food",
+    "from": 81,
+    "to": 90
+   },
+   {
+    "no": 10,
+    "title": "Needs of Food",
+    "from": 91,
+    "to": 98
+   },
+   {
+    "no": 11,
+    "title": "Formation of Food Habit",
+    "from": 99,
+    "to": 107
+   },
+   {
+    "no": 12,
+    "title": "Basic Concept of Clothing and Textile",
+    "from": 108,
+    "to": 114
+   },
+   {
+    "no": 13,
+    "title": "The Concept of Textile Fibre",
+    "from": 115,
+    "to": 122
+   },
+   {
+    "no": 14,
+    "title": "Taking Care and Storage of Clothes",
+    "from": 123,
+    "to": 128
+   },
+   {
+    "no": 15,
+    "title": "Sewing Equipment and Various Stitches",
+    "from": 129,
+    "to": 137
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1FdODayYogT54vypwvp5sn4L3KHfGdear": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় কুরআন মাজিদের পরিচয় ও ইতিহাস",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 0
+   }
+  ],
+  "pages": 114,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় কুরআন মাজিদের পরিচয় ও ইতিহাস",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় কুরআন মাজিদ শিক্ষার গুরুত্ব ও ফজিলত",
+    "from": 13,
+    "to": 16
+   },
+   {
+    "no": 3,
+    "title": "দ্বিতীয় অধ্যায় তাজবিদসহ কুরআন পঠন এবং অর্থসহ মুখস্থকরণ",
+    "from": 17,
+    "to": 114
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1delPvCgrvlQwwzuK-J1deETmzUbWeBhE": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "চারু ও কারুকলার পরিচয়",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 85,
+    "pic": 4
+   }
+  ],
+  "pages": 70,
+  "toc": [
+   {
+    "no": 1,
+    "title": "চারু ও কারুকলার পরিচয়",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের চারু ও কারুকলা শিক্ষার ইতিহাস",
+    "from": 13,
+    "to": 17
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1YvVDFGd1--7u9FNk5HS1qmqbLmiFGpb_": {
+  "class": 6,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Introduction to Arts and Crafts",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "History of Arts and Crafts Education in Bangladesh",
+    "from": 14,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "Folk Arts and Crafts of Bangladesh",
+    "from": 20,
+    "to": 29
+   },
+   {
+    "no": 4,
+    "title": "Common Rules of Drawing, Tools and Media",
+    "from": 30,
+    "to": 46
+   },
+   {
+    "no": 5,
+    "title": "Practice of Drawing Pictures",
+    "from": 47,
+    "to": 55
+   },
+   {
+    "no": 6,
+    "title": "Crafts with Paper and Waste Materials",
+    "from": 56,
+    "to": 69
+   },
+   {
+    "no": 7,
+    "title": "Use of Colour",
+    "from": 70,
+    "to": 77
+   }
+  ],
+  "tv": 2
+ },
+ "1UM1VAlv2J_Pj7mS0rrET9ns53FyR02TL": {
+  "class": 6,
+  "chapters": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও দ্বীন",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 0
+   }
+  ],
+  "pages": 134,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আকাইদ ও দ্বীন",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "আল্লাহর প্রতি ইমান",
+    "from": 13,
+    "to": 16
+   }
+  ],
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
+ },
+ "1fp7q4q91Bv80k_9W1ov_AoYUUl4fzhAM": {
+  "class": 6,
+  "chapters": [],
+  "pages": 106,
+  "toc": [
+   {
+    "no": 1,
+    "title": "তাওহিদ",
+    "from": 6,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "কালিমা তায়্যিবা",
+    "from": 9,
+    "to": 9
+   },
+   {
+    "no": 3,
+    "title": "কালিমা শাহাদাত",
+    "from": 10,
+    "to": 11
+   },
+   {
+    "no": 4,
+    "title": "ঈমানে মুজমাল",
+    "from": 12,
+    "to": 12
+   },
+   {
+    "no": 5,
+    "title": "আল-আসমাউল হুসনা",
+    "from": 13,
+    "to": 14
+   },
+   {
+    "no": 6,
+    "title": "রিসালাত",
+    "from": 15,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1-HUOcSqt-gq0GgGi91qZ2gwjJGCTya1Q": {
+  "class": 6,
+  "chapters": [],
+  "pages": 117,
+  "toc": [
+   {
+    "no": 1,
+    "title": "‘AQAID",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "‘IBADAT",
+    "from": 19,
+    "to": 44
+   },
+   {
+    "no": 3,
+    "title": "The Study of the Qur'an and the Hadith",
+    "from": 45,
+    "to": 77
+   },
+   {
+    "no": 4,
+    "title": "AKHLAQ",
+    "from": 78,
+    "to": 95
+   },
+   {
+    "no": 5,
+    "title": "IDEAL LIVES",
+    "from": 96,
+    "to": 111
+   }
+  ],
+  "tv": 2
+ },
+ "16WeIe_yVinQJndXOIKvx_rC6sJIAW6hr": {
+  "class": 6,
+  "chapters": [],
+  "pages": 142,
+  "toc": [
+   {
+    "no": 1,
+    "title": "اَلْوَحْدَةُ الْأُوْلَى | قِسْمُ عِلْمِ الصَّرْفِ",
+    "from": 6,
+    "to": 7
+   },
+   {
+    "no": 2,
+    "title": "اَلْكَلِمَةُ وَأَقْسَامُهَا",
+    "from": 8,
+    "to": 10
+   },
+   {
+    "no": 3,
+    "title": "تَعْرِيفُ الزَّمَانِ وَأَقْسَامُهُ",
+    "from": 11,
+    "to": 12
+   },
+   {
+    "no": 4,
+    "title": "اَلْفِعْلُ وَأَقْسَامُهُ",
+    "from": 13,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1-j1aSV65XwpcVI4kpjWDSQmMV99hUkLj": {
+  "class": 6,
+  "chapters": [],
+  "pages": 93,
+  "toc": [
+   {
+    "no": 1,
+    "title": "স্রষ্টা ও সৃষ্টি",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "ধর্মগ্রন্থ",
+    "from": 13,
+    "to": 19
+   },
+   {
+    "no": 3,
+    "title": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস",
+    "from": 20,
+    "to": 31
+   },
+   {
+    "no": 4,
+    "title": "নিত্যকর্ম ও যোগাসন",
+    "from": 32,
+    "to": 41
+   },
+   {
+    "no": 5,
+    "title": "দেব-দেবী ও পূজা-পার্বণ",
+    "from": 42,
+    "to": 50
+   },
+   {
+    "no": 6,
+    "title": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা",
+    "from": 51,
+    "to": 59
+   },
+   {
+    "no": 7,
+    "title": "অবতার ও আদর্শ জীবনচরিত",
+    "from": 60,
+    "to": 74
+   },
+   {
+    "no": 8,
+    "title": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ",
+    "from": 75,
+    "to": 85
+   }
+  ],
+  "tv": 2
+ },
+ "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ": {
+  "class": 6,
+  "chapters": [],
+  "pages": 101,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Creator and Creation",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "Sacred Scriptures",
+    "from": 14,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "Nature and Faith of Hindu Religion",
+    "from": 28,
+    "to": 39
+   },
+   {
+    "no": 4,
+    "title": "Daily Religious Practices and Yogasana",
+    "from": 40,
+    "to": 49
+   },
+   {
+    "no": 5,
+    "title": "Deities & Puja-Festival",
+    "from": 50,
+    "to": 58
+   },
+   {
+    "no": 6,
+    "title": "Moral Education in the Religious Episodes",
+    "from": 59,
+    "to": 68
+   },
+   {
+    "no": 7,
+    "title": "Avatar and Ideal Lives",
+    "from": 69,
+    "to": 85
+   },
+   {
+    "no": 8,
+    "title": "Hindu Religion and Moral Values",
+    "from": 86,
+    "to": 98
+   }
+  ],
+  "tv": 2
+ },
+ "1snqB01C2kOlCbR1afOie-fTkvdvdZFHt": {
+  "class": 6,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমি ও আমরা",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "আমার স্বাস্থ্য, আমার পুষ্টি",
+    "from": 13,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "নিরাপদ থাকি, নিরাপদ রাখি",
+    "from": 23,
+    "to": 31
+   },
+   {
+    "no": 4,
+    "title": "প্রকৃতির সাথে খেলি",
+    "from": 32,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "নতুন কিছু করি",
+    "from": 43,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "পরিষ্কার থাকি, পরিচ্ছন্ন রাখি",
+    "from": 52,
+    "to": 57
+   },
+   {
+    "no": 7,
+    "title": "আমার দিন, বিশেষ দিন",
+    "from": 58,
+    "to": 65
+   },
+   {
+    "no": 8,
+    "title": "আনন্দে থাকি, আনন্দে রাখি",
+    "from": 66,
+    "to": 78
+   }
+  ],
+  "tv": 2,
+  "same": 0
+ },
+ "1V4HWnU-cxclfwu5ZtZFk1WVXPcf2NYk1": {
+  "class": 6,
+  "chapters": [],
+  "pages": 93,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরকে জানা",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "ঈশ্বরের সৃষ্টিকর্মের উদ্দেশ্য",
+    "from": 18,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "মানুষ সৃষ্টি",
+    "from": 26,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "স্বর্গদূত ও মানুষের পতন : পরিত্রাণের প্রতিশ্রুতি",
+    "from": 35,
+    "to": 40
+   },
+   {
+    "no": 5,
+    "title": "ঈশ্বরের আহ্বানে ইসাইয়ার/যিশাইয়ের সাড়াদান",
+    "from": 41,
+    "to": 47
+   },
+   {
+    "no": 6,
+    "title": "মুক্তিদাতা যীশুর জন্ম ও শৈশব",
+    "from": 48,
+    "to": 56
+   },
+   {
+    "no": 7,
+    "title": "প্রভু যীশুর আশ্চর্য কাজ",
+    "from": 57,
+    "to": 63
+   },
+   {
+    "no": 8,
+    "title": "খ্রীষ্টমণ্ডলীর জন্ম ও প্রেরণকর্ম",
+    "from": 64,
+    "to": 73
+   },
+   {
+    "no": 9,
+    "title": "সত্যবাদিতা, শৃঙ্খলা ও সেবা",
+    "from": 74,
+    "to": 84
+   },
+   {
+    "no": 10,
+    "title": "প্রিয়নাথ বৈরাগী",
+    "from": 85,
+    "to": 92
+   }
+  ],
+  "tv": 2
+ },
+ "1ztijpNtD0nQES-zywT7NsekAH7-EzDw3": {
+  "class": 6,
+  "chapters": [],
+  "pages": 78,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমি ও আমরা",
+    "from": 6,
+    "to": 12
+   },
+   {
+    "no": 2,
+    "title": "আমার স্বাস্থ্য, আমার পুষ্টি",
+    "from": 13,
+    "to": 22
+   },
+   {
+    "no": 3,
+    "title": "নিরাপদ থাকি, নিরাপদ রাখি",
+    "from": 23,
+    "to": 31
+   },
+   {
+    "no": 4,
+    "title": "প্রকৃতির সাথে খেলি",
+    "from": 32,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "নতুন কিছু করি",
+    "from": 43,
+    "to": 53
+   },
+   {
+    "no": 6,
+    "title": "পরিষ্কার থাকি, পরিচ্ছন্ন রাখি",
+    "from": 54,
+    "to": 57
+   },
+   {
+    "no": 7,
+    "title": "আমার দিন, বিশেষ দিন",
+    "from": 58,
+    "to": 65
+   },
+   {
+    "no": 8,
+    "title": "আনন্দে থাকি, আনন্দে রাখি",
+    "from": 66,
+    "to": 78
+   }
+  ],
+  "tv": 2
+ },
+ "12_0F5stFj7lhNBF5Fee2mibBT4UEJvk7": {
+  "class": 6,
+  "chapters": [],
+  "pages": 105,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Knowing God",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "The Purpose of God’s Creation",
+    "from": 19,
+    "to": 26
+   },
+   {
+    "no": 3,
+    "title": "Creation of Human Beings",
+    "from": 27,
+    "to": 36
+   },
+   {
+    "no": 4,
+    "title": "Fall of the Angels and the Human Beings: Promise of Salvation",
+    "from": 37,
+    "to": 44
+   },
+   {
+    "no": 5,
+    "title": "Isaiah’s Response to God’s Call",
+    "from": 45,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "The Birth and Childhood of Jesus, the Saviour",
+    "from": 52,
+    "to": 62
+   },
+   {
+    "no": 7,
+    "title": "Miracles of Jesus",
+    "from": 63,
+    "to": 71
+   },
+   {
+    "no": 8,
+    "title": "The Birth of the Church and Its Mission",
+    "from": 72,
+    "to": 83
+   },
+   {
+    "no": 9,
+    "title": "Truthfulness, Discipline and Service",
+    "from": 84,
+    "to": 96
+   },
+   {
+    "no": 10,
+    "title": "Priyonath Bairagi",
+    "from": 97,
+    "to": 104
+   }
+  ],
+  "tv": 2
+ },
+ "1om_i3WrilboJpE5YJdHs5uT8JOQWM0A2": {
+  "class": 6,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কারিগরি শিক্ষা পরিচিতি",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "চারপাশের প্রযুক্তি ও নতুন বিশ্ব",
+    "from": 15,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "যারা গড়ে, তারাই বদলায়",
+    "from": 24,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "সমস্যা দেখি ও সমাধান করি",
+    "from": 33,
+    "to": 40
+   },
+   {
+    "no": 5,
+    "title": "ছোটো উদ্যোগ, বড়ো সম্ভাবনা",
+    "from": 41,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "ভবিষ্যৎ পেশা ও দক্ষতা",
+    "from": 52,
+    "to": 60
+   },
+   {
+    "no": 7,
+    "title": "সবুজ প্রযুক্তি ও টেকসই জীবনযাপন",
+    "from": 61,
+    "to": 71
+   }
+  ],
+  "tv": 2,
+  "same": "1EJg6nnwnELj8zWhYObA5B2Kg1zqgTRcu",
+  "by": 0
+ },
+ "1RDc8NE8MxUSREQ1MLh5lxTFKltlpi2DL": {
+  "class": 6,
+  "chapters": [],
+  "pages": 105,
+  "toc": [
+   {
+    "no": 1,
+    "title": "গৌতম বুদ্ধের জীবপ্রেম",
+    "from": 6,
+    "to": 17
+   },
+   {
+    "no": 2,
+    "title": "বন্দনা",
+    "from": 18,
+    "to": 25
+   },
+   {
+    "no": 3,
+    "title": "শীল",
+    "from": 26,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "দান",
+    "from": 33,
+    "to": 39
+   },
+   {
+    "no": 5,
+    "title": "সূত্র ও নীতিগাথা",
+    "from": 40,
+    "to": 50
+   },
+   {
+    "no": 6,
+    "title": "চতুরার্য সত্য",
+    "from": 51,
+    "to": 55
+   },
+   {
+    "no": 7,
+    "title": "ধর্মীয় আচার-অনুষ্ঠান ও উৎসব",
+    "from": 56,
+    "to": 66
+   },
+   {
+    "no": 8,
+    "title": "চরিতমালা",
+    "from": 67,
+    "to": 78
+   },
+   {
+    "no": 9,
+    "title": "জাতক",
+    "from": 79,
+    "to": 88
+   },
+   {
+    "no": 10,
+    "title": "বাংলাদেশের বৌদ্ধ ঐতিহ্য ও দর্শনীয় স্থান",
+    "from": 89,
+    "to": 98
+   },
+   {
+    "no": 11,
+    "title": "বৌদ্ধধর্মে রাজন্যবর্গের অবদান: রাজা বিম্বিসার",
+    "from": 99,
+    "to": 104
+   }
+  ],
+  "tv": 2
+ },
+ "1bGKf2xDCC_yO6fyzq6tAf7zuHYJWjHj4": {
+  "class": 6,
+  "chapters": [],
+  "pages": 118,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Gautama Buddha's Love for All Living Beings",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "Vandanā",
+    "from": 19,
+    "to": 27
+   },
+   {
+    "no": 3,
+    "title": "Sila",
+    "from": 28,
+    "to": 34
+   },
+   {
+    "no": 4,
+    "title": "Dāna",
+    "from": 35,
+    "to": 42
+   },
+   {
+    "no": 5,
+    "title": "Sutta and Moral Verses",
+    "from": 43,
+    "to": 55
+   },
+   {
+    "no": 6,
+    "title": "The Four Noble Truths",
+    "from": 56,
+    "to": 61
+   },
+   {
+    "no": 7,
+    "title": "Religious Rituals and Festivals",
+    "from": 62,
+    "to": 75
+   },
+   {
+    "no": 8,
+    "title": "Caritamāla",
+    "from": 76,
+    "to": 89
+   },
+   {
+    "no": 9,
+    "title": "Jātaka",
+    "from": 90,
+    "to": 99
+   },
+   {
+    "no": 10,
+    "title": "The Buddhist Heritage and the Places to Visit",
+    "from": 100,
+    "to": 111
+   },
+   {
+    "no": 11,
+    "title": "The Contribution of the Kings in Buddhist Religion: King Bimbisara",
+    "from": 112,
+    "to": 117
+   }
+  ],
+  "tv": 2
+ },
+ "1EJg6nnwnELj8zWhYObA5B2Kg1zqgTRcu": {
+  "class": 6,
+  "chapters": [],
+  "pages": 74,
+  "toc": [
+   {
+    "no": 1,
+    "title": "কারিগরি শিক্ষা পরিচিতি",
+    "from": 6,
+    "to": 14
+   },
+   {
+    "no": 2,
+    "title": "চারপাশের প্রযুক্তি ও নতুন বিশ্ব",
+    "from": 15,
+    "to": 23
+   },
+   {
+    "no": 3,
+    "title": "যারা গড়ে, তারাই বদলায়",
+    "from": 24,
+    "to": 32
+   },
+   {
+    "no": 4,
+    "title": "সমস্যা দেখি ও সমাধান করি",
+    "from": 33,
+    "to": 40
+   },
+   {
+    "no": 5,
+    "title": "ছোটো উদ্যোগ, বড়ো সম্ভাবনা",
+    "from": 41,
+    "to": 51
+   },
+   {
+    "no": 6,
+    "title": "ভবিষ্যৎ পেশা ও দক্ষতা",
+    "from": 52,
+    "to": 60
+   },
+   {
+    "no": 7,
+    "title": "সবুজ প্রযুক্তি ও টেকসই জীবনযাপন",
+    "from": 61,
+    "to": 71
+   }
+  ],
+  "tv": 2
+ },
+ "1AH1ynl8iBoVkBOAmnoWalwLbyGO8_igG": {
+  "class": 6,
+  "chapters": []
  }
 }

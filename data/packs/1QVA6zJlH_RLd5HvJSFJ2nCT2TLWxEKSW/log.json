@@ -1,0 +1,115 @@
+{
+ "1": {
+  "at": "2027-01-02T00:00:11.996Z",
+  "title": "Primary Concepts of Home and Home Environment",
+  "from": 7,
+  "to": 17,
+  "pages": 11,
+  "read": 11,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 7,
+    "to": 17,
+    "steps": 26,
+    "q": 16,
+    "asked": 16,
+    "d3": 1
+   }
+  ],
+  "steps": 26,
+  "q": 16,
+  "d3": 1,
+  "pagesAdded": [
+   16,
+   17
+  ],
+  "facts": 42,
+  "added": 12,
+  "found": [
+   {
+    "p": 7,
+    "t": "Home environment is the first environment of every child, comprising everything within and around the home."
+   },
+   {
+    "p": 7,
+    "t": "Happiness, peace, and health of family members depend on the home environment."
+   },
+   {
+    "p": 7,
+    "t": "Home environment includes various rooms, roof or thatch, verandah, and courtyard or compound."
+   },
+   {
+    "p": 8,
+    "t": "People develop habits, tastes, and a sense of responsibility from their home environment."
+   },
+   {
+    "p": 8,
+    "t": "A home environment needs to be neat, tidy, healthy, and disciplined to help family members build an ideal nation."
+   },
+   {
+    "p": 10,
+    "t": "Cleansing process includes washing clothes, ironing, mopping floors, cleaning ceilings, doors, windows, bathrooms, and toilets."
+   },
+   {
+    "p": 11,
+    "t": "Cooking and serving equipment includes pots, frying pans, spoons, knives, pressure cookers, blenders, ovens, and burners, with non-daily items kept in upper shelves or cabinets."
+   },
+   {
+    "p": 12,
+    "t": "Regularly used garments are kept on dress-stands or wardrobes, while seasonal clothes are kept in almirahs."
+   },
+   {
+    "p": 12,
+    "t": "Stationeries are kept in shelves near study-tables."
+   },
+   {
+    "p": 13,
+    "t": "Miscellaneous items like old newspapers and toys are kept inside a box so they do not scatter."
+   },
+   {
+    "p": 13,
+    "t": "Open front courtyards can be used for flower gardens, and back courtyards for vegetable and fruit gardens."
+   },
+   {
+    "p": 14,
+    "t": "Large trees like mango, jackfruit, coconut, betel-nut, and guava can be planted in home courtyards alongside seasonal vegetables."
+   }
+  ],
+  "left": [],
+  "readIn": 23,
+  "writtenIn": 34,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    23,
+    0
+   ],
+   "3d": [
+    1,
+    8,
+    2
+   ],
+   "add": [
+    2,
+    10,
+    3
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ]
+  },
+  "score": 87,
+  "before": 76,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 23,
+  "ex": 26,
+  "v": 2
+ }
+}

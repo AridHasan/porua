@@ -1,0 +1,2430 @@
+{
+ "book": "1UqL59f0nV2OOHingq8GDymv_By8D2Brz",
+ "no": 1,
+ "title": "Natural Numbers and Fractions",
+ "lang": "en",
+ "from": 6,
+ "to": 49,
+ "by": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-01T23:48:24.142Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If you have 159 mangoes, 227 berries, and 401 litchis, how can you share them equally among the most friends possible without any left over?",
+ "goal": "You can identify prime numbers, find H.C.F. and L.C.M. for any numbers, and work with different types of fractions.",
+ "summary": [
+  {
+   "h": "Numbers are built from ten digits.",
+   "t": "We use ten symbols: 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9. These are called digits. We write larger numbers by placing digits side by side.",
+   "ex": "The number 45 uses two digits, 4 and 5.",
+   "key": "Digits build numbers.",
+   "p": 6
+  },
+  {
+   "h": "Numbers are written by placing digits side by side",
+   "t": "When we need to count more than nine, we place digits together. This way of writing numbers is called enumeration. Each position gives the digit a different value.",
+   "ex": "If you have 12 mangoes, the 1 and 2 side by side mean one ten and two ones.",
+   "slip": "Students often think digits are added together; they are placed side by side.",
+   "key": "Digits side by side create larger numbers.",
+   "p": 6
+  },
+  {
+   "h": "Place value shows the worth of a digit based on its position.",
+   "t": "Look at the number 333. Each 3 looks the same, but they represent different amounts. The 3 on the right is three, the middle is thirty, and the left is three hundred. Moving a digit one place to the left makes it ten times larger.",
+   "ex": "In the number 52, the 5 is in the tens place, so it represents 50, not 5.",
+   "slip": "Students often think a digit has the same value no matter where it sits in a number.",
+   "key": "Position determines value.",
+   "show": {
+    "k": "parts",
+    "title": "Place value of 333",
+    "a": [
+     "300",
+     "30",
+     "3"
+    ],
+    "b": [
+     "Hundreds",
+     "Tens",
+     "Ones"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The local system uses specific names for places",
+   "t": "In our local system, we name positions starting from the right. The places are Ones, Tens, Hundreds, Thousands, Ajut, Lac, Nijut, and Crore. Each step to the left is ten times larger than the last.",
+   "ex": "The number 25 has 5 in the ones place and 2 in the tens place.",
+   "slip": "Confusing Ajut with thousands; remember Ajut is ten thousand.",
+   "key": "Ones, Tens, Hundreds, Thousands, Ajut, Lac, Nijut, Crore.",
+   "show": {
+    "k": "parts",
+    "title": "Local System Places",
+    "a": [
+     "Ones",
+     "Tens",
+     "Hundreds",
+     "Thousands",
+     "Ajut",
+     "Lac",
+     "Nijut",
+     "Crore"
+    ],
+    "b": [
+     "1",
+     "10",
+     "100",
+     "1000",
+     "10000",
+     "100000",
+     "1000000",
+     "10000000"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Numbers from one to ninety-nine have specific names",
+   "t": "Look at the number 5. We call this five. When we reach 10, we start grouping. Numbers like 25 are named by their tens and ones parts. We say twenty-five to show two tens and five ones.",
+   "ex": "If you have 42 taka, you say forty-two. The forty represents four tens, and the two is the ones.",
+   "slip": "Students often say five-twenty for 25. Always say the tens part first.",
+   "key": "Say the tens value first, then the ones value.",
+   "show": {
+    "k": "parts",
+    "title": "Names of numbers",
+    "a": [
+     "5",
+     "10",
+     "25",
+     "99"
+    ],
+    "b": [
+     "Five",
+     "Ten",
+     "Twenty-five",
+     "Ninety-nine"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Large numbers use commas to make reading easier.",
+   "t": "When numbers get very long, they are hard to read. In our local system, we place a comma after the first three digits from the right, then every two digits after that. This groups the digits into chunks that are easier to see.",
+   "ex": "Seven crore five lac is written as 7, 05, 00, 000.",
+   "slip": "Students often forget to start counting the first three digits from the right side.",
+   "key": "Comma every two digits after the first three.",
+   "show": {
+    "k": "sum",
+    "title": "Writing 987547321 with commas",
+    "a": [
+     "987547321",
+     "98,754,7321",
+     "98,75,47,321"
+    ],
+    "b": [
+     "Start with the number",
+     "Place comma after three digits",
+     "Place commas after every two digits"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "We read thousands and lacs in pairs",
+   "t": "We group Thousands with Ajut, and Lacs with Nijut to read them together. This makes saying large numbers much easier. We put commas after every group to help us see them clearly.",
+   "ex": "Write 3 crore 2 lac 10 thousand 5 as 3,02,10,005.",
+   "slip": "Reading digits individually instead of as a pair like 'ninety' for 90.",
+   "key": "Group thousands and lacs together when reading.",
+   "show": {
+    "k": "sum",
+    "title": "Writing 7,05,90,007",
+    "a": [
+     "7 Crore",
+     "05 Lac",
+     "90 Thousand",
+     "007 Ones"
+    ],
+    "b": [
+     "Highest place",
+     "Read with Nijut",
+     "Read with Ajut",
+     "Remaining digits"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Writing large numbers using commas",
+   "t": "To write seven crore five lac ninety thousand seven, we use commas. Commas group digits into periods to make reading easier. We place them after the crore, lac, and thousand places.",
+   "ex": "Write three crore two lac ten thousand five as 3,02,10,005.",
+   "slip": "Do not put commas after every digit. Only group them by their place names.",
+   "key": "Use commas to separate crore, lac, and thousand groups.",
+   "show": {
+    "k": "sum",
+    "title": "Writing 7,05,90,007",
+    "a": [
+     "7,00,00,000",
+     "5,00,000",
+     "90,000",
+     "7",
+     "7,05,90,007"
+    ],
+    "b": [
+     "Seven crore",
+     "Five lac",
+     "Ninety thousand",
+     "Seven ones",
+     "Total number"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Arrange digits to create the greatest or smallest number.",
+   "t": "To make the largest number, put your digits in descending order from biggest to smallest. To make the smallest number, put them in ascending order from smallest to biggest. If you have a zero, it cannot be the first digit, or the number will not have the correct amount of places.",
+   "ex": "Using the digits 0, 5, 2, the smallest number is 205, not 025.",
+   "slip": "Students often put zero at the start of the smallest number.",
+   "key": "Descending for greatest, ascending for smallest.",
+   "p": 9
+  },
+  {
+   "h": "The greatest and smallest numbers have a fixed length",
+   "t": "The largest single digit is 9. For seven digits, the greatest number is 99,99,999. The smallest seven-digit number starts with 1 followed by six zeros, which is 10,00,000.",
+   "ex": "The greatest 3-digit number is 999, and the smallest is 100.",
+   "slip": "Thinking the smallest number starts with 0; it must start with 1.",
+   "key": "Greatest uses nines, smallest uses 1 and zeros.",
+   "p": 9
+  },
+  {
+   "h": "The international system groups by threes.",
+   "t": "This system uses ones, thousands, millions, and billions. Each group has three places. 1 million is 10 lac, and 1 billion is 100 crore.",
+   "ex": "500 crore is 5 billion.",
+   "key": "Groups of three in international counting.",
+   "p": 10
+  },
+  {
+   "h": "The international system groups by threes (more)",
+   "t": "In the international system, we group digits into threes from the right. We use names like thousands, millions, and billions. For 204,340,432,004, we read it as two hundred four billion three hundred forty million.",
+   "ex": "1,000,000 is one million in the international system.",
+   "slip": "Using local commas (2,2,3) instead of international (3,3,3).",
+   "key": "International system groups digits in threes.",
+   "show": {
+    "k": "parts",
+    "title": "International Groups",
+    "a": [
+     "204",
+     "340",
+     "432",
+     "004"
+    ],
+    "b": [
+     "Billions",
+     "Millions",
+     "Thousands",
+     "Ones"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Numbers are built from place values",
+   "t": "Look at the number 543. The 3 is ones, 4 is tens, 5 is hundreds. Each place is ten times the value of the place to its right. We write numbers using digits 0 to 9 in these specific spots.",
+   "ex": "In the number 802, the 8 is in the hundreds place. It represents 800.",
+   "slip": "Thinking 543 is just 5, 4, and 3 added together. It is 500 plus 40 plus 3.",
+   "key": "Each place to the left is ten times bigger.",
+   "show": {
+    "k": "parts",
+    "title": "Place values of 543",
+    "a": [
+     "5",
+     "4",
+     "3"
+    ],
+    "b": [
+     "5 hundreds",
+     "4 tens",
+     "3 ones"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Prime numbers have only two factors.",
+   "t": "A prime number can only be divided by 1 and itself. Composite numbers have more than two factors. Numbers with no common factor except 1 are co-prime.",
+   "ex": "8 and 15 are co-prime because they share no factors.",
+   "key": "Prime: only 1 and itself.",
+   "show": {
+    "k": "tree",
+    "title": "Number types",
+    "a": [
+     "Prime",
+     "Composite"
+    ],
+    "b": [
+     "2, 5, 13",
+     "6, 9, 12"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Divisibility rules help us check factors quickly.",
+   "t": "We can tell if a number is divisible by another without doing long division. For 3, add all the digits together. If that total sum is divisible by 3, the whole number is too.",
+   "ex": "For 45, 4+5=9. Since 9 is divisible by 3, 45 is also divisible by 3.",
+   "slip": "Students sometimes try to divide the whole number instead of summing the digits.",
+   "key": "Sum of digits for 3 and 9.",
+   "show": {
+    "k": "sum",
+    "title": "Is 123 divisible by 3?",
+    "a": [
+     "1 + 2 + 3 = 6",
+     "6 / 3 = 2",
+     "123 is divisible by 3"
+    ],
+    "b": [
+     "Sum the digits",
+     "Check if sum is divisible by 3",
+     "The rule is true"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Divisibility rules help us find factors quickly",
+   "t": "To see if a number is divisible by 3, add its digits together. If the sum is divisible by 3, the number is too. For 4, check if the last two digits form a number divisible by 4.",
+   "ex": "Is 729 divisible by 3? 7 plus 2 plus 9 is 18, which is divisible by 3.",
+   "slip": "Trying to divide the whole number every time. Use the rules to save time.",
+   "key": "Check digits to know if a number divides evenly.",
+   "p": 17
+  },
+  {
+   "h": "Divisibility rules help us check factors",
+   "t": "To see if a number is divisible by 3 or 9, add its digits. If the sum is divisible by 3 or 9, the number is too. For 4, look at the last two digits.",
+   "ex": "For 124, the last two digits 24 are divisible by 4, so 124 is.",
+   "slip": "Trying to divide the whole number instead of using the rule.",
+   "key": "Use digit sums for 3 and 9, last digits for 4.",
+   "p": 17
+  },
+  {
+   "h": "Testing divisibility by 3, 4, 6, and 9",
+   "t": "To check if a number is divisible, use these simple rules. For 3 and 9, add the digits; if the sum is divisible, the number is. For 4, look at the last two digits. For 6, the number must be divisible by both 2 and 3.",
+   "ex": "Is 126 divisible by 6? Yes, it is even and 1+2+6=9, which is divisible by 3.",
+   "slip": "Thinking 6 is only for even numbers. It must also be divisible by 3.",
+   "key": "Check digits for 3 and 9, last two for 4, and 2+3 for 6.",
+   "p": 17
+  },
+  {
+   "h": "Prime numbers are building blocks that cannot be split",
+   "t": "Look at the number 7. Can you divide 7 by 2, 3, 4, 5, or 6? No, only 1 and 7 work. A number that has only 1 and itself as factors is a prime number.",
+   "ex": "The number 11 is prime because no other number fits into it perfectly. Check 11 by dividing it by 2, 3, 4, 5, 6, 7, 8, 9, and 10.",
+   "slip": "Many think 1 is a prime number. It is not, because prime numbers must have exactly two different factors.",
+   "key": "A prime number has only two factors: 1 and itself.",
+   "show": {
+    "k": "parts",
+    "title": "Identifying a prime number",
+    "a": [
+     "7 divided by 1 is 7",
+     "7 divided by 2 is 3.5",
+     "7 divided by 7 is 1"
+    ],
+    "b": [
+     "Factor found",
+     "Not a whole number",
+     "Factor found"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Co-prime pairs share no common factors except 1",
+   "t": "Take 8 and 9. Factors of 8 are 1, 2, 4, 8. Factors of 9 are 1, 3, 9. They share only 1, so they are co-prime.",
+   "ex": "Are 6 and 10 co-prime? No, because both can be divided by 2 as well as 1.",
+   "slip": "Students think co-prime numbers must be prime themselves. They do not have to be prime, they just need to share no factors.",
+   "key": "Co-prime means the only common factor is 1.",
+   "p": 17
+  },
+  {
+   "h": "Find a missing digit to make a number divisible",
+   "t": "If a number like 4_2 must be divisible by 3, the sum of digits must be divisible by 3. 4 plus 2 is 6, so the blank could be 0, 3, 6, or 9.",
+   "ex": "For 5_1 to be divisible by 3, 5 plus 1 is 6. We need 3, 6, or 9 to make the total sum divisible by 3.",
+   "slip": "Students often guess numbers randomly. Always sum the known digits first to see what is missing.",
+   "key": "Sum the digits to check divisibility by 3 or 9.",
+   "show": {
+    "k": "sum",
+    "title": "Finding the missing digit",
+    "a": [
+     "4 + 0 + 2 = 6",
+     "6 / 3 = 2",
+     "402 is divisible by 3"
+    ],
+    "b": [
+     "Sum of digits",
+     "Check divisibility",
+     "Result"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "H.C.F. is the largest common divisor.",
+   "t": "The Highest Common Factor is the biggest number that divides two numbers exactly. We can find it by dividing the larger number by the smaller one, then dividing the previous divisor by the remainder until we reach zero.",
+   "ex": "To find the H.C.F. of 10 and 25, divide 25 by 10 to get remainder 5, then 10 by 5 to get remainder 0. The H.C.F. is 5.",
+   "slip": "Students often stop after the first division.",
+   "key": "H.C.F. is the last divisor.",
+   "show": {
+    "k": "sum",
+    "title": "H.C.F. of 12 and 30",
+    "a": [
+     "30 / 12 = 2, remainder 6",
+     "12 / 6 = 2, remainder 0",
+     "H.C.F. is 6"
+    ],
+    "b": [
+     "Divide 30 by 12",
+     "Divide 12 by the remainder 6",
+     "The last divisor is the H.C.F."
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "H.C.F. is the highest common factor",
+   "t": "The Highest Common Factor (H.C.F.) is the largest number that divides all given numbers. We find it by listing factors or using prime factors. For 28, 48, and 72, the common prime factors are 2 and 2.",
+   "ex": "The H.C.F. of 12 and 18 is 6.",
+   "slip": "Confusing H.C.F. with L.C.M.; H.C.F. is always smaller or equal.",
+   "key": "H.C.F. is the largest shared factor.",
+   "show": {
+    "k": "sum",
+    "title": "H.C.F. of 28, 48, 72",
+    "a": [
+     "28 = 2 x 2 x 7",
+     "48 = 2 x 2 x 2 x 2 x 3",
+     "72 = 2 x 2 x 2 x 3 x 3",
+     "Common = 2 x 2 = 4"
+    ],
+    "b": [
+     "Prime factors",
+     "Prime factors",
+     "Prime factors",
+     "H.C.F. is 4"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "L.C.M. is the smallest common multiple.",
+   "t": "The Lowest Common Multiple is the smallest number that is a multiple of two or more numbers. We find it by dividing all numbers by prime factors until no more common factors can be found. Then we multiply all the divisors and the remaining numbers together.",
+   "ex": "The multiples of 4 are 4, 8, 12, 16. The multiples of 6 are 6, 12, 18. The smallest one they share is 12.",
+   "slip": "Students might confuse L.C.M. with H.C.F.",
+   "key": "L.C.M. is the product of all divisors and remainders.",
+   "show": {
+    "k": "sum",
+    "title": "L.C.M. of 4 and 6",
+    "a": [
+     "4, 6 divided by 2 = 2, 3",
+     "2 * 3 * 2 = 12",
+     "L.C.M. is 12"
+    ],
+    "b": [
+     "Divide by common prime factor 2",
+     "Multiply divisors and remaining numbers",
+     "The result is the L.C.M."
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "L.C.M. is the lowest common multiple",
+   "t": "The Lowest Common Multiple (L.C.M.) is the smallest number that all given numbers divide into. We can use prime factors or Euclid's process. Euclid's process uses a row with commas to divide by common primes.",
+   "ex": "The L.C.M. of 3 and 5 is 15.",
+   "slip": "Multiplying all numbers together; this only works if they are co-prime.",
+   "key": "L.C.M. is the smallest shared multiple.",
+   "show": {
+    "k": "sum",
+    "title": "L.C.M. of 4, 6, 8",
+    "a": [
+     "4, 6, 8",
+     "2 | 2, 3, 4",
+     "2 | 1, 3, 2",
+     "2 x 2 x 3 x 2 = 24"
+    ],
+    "b": [
+     "Numbers",
+     "Divide by 2",
+     "Divide by 2",
+     "Multiply all divisors"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Finding the Lowest Common Multiple",
+   "t": "Multiples of 4 are 4, 8, 12, 16, 20, 24. Multiples of 6 are 6, 12, 18, 24. The smallest number they both share is 24, called the L.C.M.",
+   "ex": "The L.C.M. of 4, 6, and 8 is 24 because it is the first number in all three lists.",
+   "slip": "Confusing L.C.M. with the largest multiple. L.C.M. is the smallest one.",
+   "key": "L.C.M. is the smallest number that all given numbers divide into.",
+   "show": {
+    "k": "bars",
+    "title": "Multiples of 4, 6, 8",
+    "a": [
+     "4",
+     "6",
+     "8"
+    ],
+    "b": [
+     "4, 8, 12, 16, 20, 24",
+     "6, 12, 18, 24",
+     "8, 16, 24"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Using prime factors to find L.C.M.",
+   "t": "Break numbers into prime factors to find the L.C.M. For 4, 6, and 8, write them as 2x2, 2x3, and 2x2x2. Take the highest count of each prime factor and multiply them together.",
+   "ex": "To find L.C.M. of 10 and 30, use 10=2x5 and 30=2x3x5. The L.C.M. is 2x3x5=30.",
+   "slip": "Adding the factors instead of multiplying them. Always multiply the factors.",
+   "key": "Multiply the highest frequency of each prime factor to get L.C.M.",
+   "show": {
+    "k": "sum",
+    "title": "L.C.M. of 4, 6, 8",
+    "a": [
+     "4 = 2 x 2",
+     "6 = 2 x 3",
+     "8 = 2 x 2 x 2",
+     "2 x 2 x 2 x 3 = 24"
+    ],
+    "b": [
+     "Prime factors of 4",
+     "Prime factors of 6",
+     "Prime factors of 8",
+     "Multiply highest counts"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The Lowest Common Multiple is the first shared meeting point",
+   "t": "List the multiples of 4, 6, and 8. Multiples of 4 are 4, 8, 12, 16, 20, 24. The first number appearing in all lists is the L.C.M.",
+   "ex": "If you jump in steps of 4, 6, and 8, you will all land on 24 at the same time.",
+   "slip": "Students sometimes pick the largest number. The L.C.M. is the smallest number that all given numbers can divide into.",
+   "key": "L.C.M. is the smallest number that is a multiple of all.",
+   "show": {
+    "k": "bars",
+    "title": "Finding the L.C.M. of 4, 6, 8",
+    "a": [
+     "Multiples of 4",
+     "Multiples of 6",
+     "Multiples of 8",
+     "Lowest Common Multiple"
+    ],
+    "b": [
+     "4, 8, 12, 16, 20, 24",
+     "6, 12, 18, 24",
+     "8, 16, 24",
+     "24"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "The product of two numbers is equal to the product of their H.C.F. and L.C.M.",
+   "t": "Take two numbers like 12 and 18, find their H.C.F. and their L.C.M. Multiply the two original numbers together to get one big value. Multiply their H.C.F. and L.C.M. together to see what you get. You will find that both answers are exactly the same. This special rule always works for any pair of numbers.",
+   "ex": "If two numbers have an H.C.F. of 5 and an L.C.M. of 60, and one number is 15, you can find the other by multiplying 5 by 60 and dividing by 15.",
+   "slip": "Many think you add the H.C.F. and L.C.M. instead of multiplying them. Always multiply them to match the product of the numbers.",
+   "key": "Product of two numbers = H.C.F. x L.C.M.",
+   "show": {
+    "k": "sum",
+    "title": "Numbers 12 and 18",
+    "a": [
+     "H.C.F. of 12 and 18 is 6",
+     "L.C.M. of 12 and 18 is 36",
+     "12 x 18 = 216",
+     "6 x 36 = 216"
+    ],
+    "b": [
+     "Highest common factor",
+     "Lowest common multiple",
+     "Product of numbers",
+     "Product of H.C.F. and L.C.M."
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Prime factors of 30, 36 and 40 are determined to find their L.C.M.",
+   "t": "Write each number as a product of its prime factors to see what builds them up. List all the prime factors for 30, 36 and 40 side by side. Take the highest power of every prime that appears in any of the lists. Multiply those highest powers together to get the lowest common multiple.",
+   "ex": "At the New Market in Dhaka, three shopkeepers check their stock every 30, 36 and 40 days. They will all restock together after 360 days.",
+   "slip": "Some students add all the prime factors together instead of multiplying their highest powers. You must multiply the highest powers.",
+   "key": "L.C.M. comes from multiplying the highest power of each prime factor.",
+   "show": {
+    "k": "flow",
+    "title": "Finding L.C.M. of 30, 36 and 40",
+    "a": [
+     "30 = 2 x 3 x 5",
+     "36 = 2 x 2 x 3 x 3",
+     "40 = 2 x 2 x 2 x 5",
+     "Highest powers: 2 x 2 x 2 x 3 x 3 x 5",
+     "L.C.M. = 360"
+    ],
+    "b": [
+     "Prime factors of 30",
+     "Prime factors of 36",
+     "Prime factors of 40",
+     "Take maximum counts",
+     "Multiply to get 360"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Division method finds the L.C.M. when the last divisor is 2",
+   "t": "Write several numbers in a row and draw a dividing line above them. Find a prime number that divides at least two of the numbers without a remainder. Write that prime on the left, write the quotients below, and bring down numbers that do not divide. Keep dividing until no prime can divide two numbers, stopping when the last divisor is 2.",
+   "ex": "Bus routes from Gabtoli terminal leave every 42, 48 and 56 minutes. They start together and will meet again after 336 minutes.",
+   "slip": "Students often stop dividing when only one number can be divided. You must continue as long as at least two numbers share a common factor.",
+   "key": "Divide common parts until the final row has no common factors.",
+   "show": {
+    "k": "sum",
+    "title": "L.C.M. of 42, 48 and 56",
+    "a": [
+     "2 | 42, 48, 56",
+     "2 | 21, 24, 28",
+     "3 | 21, 12, 14",
+     "7 | 7, 4, 14",
+     "2 | 1, 4, 2",
+     "1, 2, 1",
+     "L.C.M. = 2 x 2 x 3 x 7 x 2 x 2 = 336"
+    ],
+    "b": [
+     "Divide by 2",
+     "Divide by 2 again",
+     "Divide by 3",
+     "Divide by 7",
+     "Divide by 2, last divisor",
+     "Remaining coprime row",
+     "Product of all divisors and leftovers"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "The division method for L.C.M.",
+   "t": "Write the numbers in a row with commas. Draw a line underneath and divide by a common prime factor. Keep dividing until no two numbers share a factor, then multiply all divisors and remaining numbers.",
+   "ex": "For 10 and 15, divide by 5 to get 2 and 3. Then 5x2x3=30.",
+   "slip": "Stopping too early. Continue until no two numbers share a factor.",
+   "key": "Divide by common factors until no more are possible, then multiply.",
+   "show": {
+    "k": "flow",
+    "title": "Division method",
+    "a": [
+     "Write numbers",
+     "Divide by prime",
+     "Repeat",
+     "Multiply all"
+    ],
+    "b": [
+     "4, 6, 8",
+     "Divide by 2: 2, 3, 4",
+     "Divide by 2: 1, 3, 2",
+     "2 x 2 x 1 x 3 x 2 = 24"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Break 360 into its smallest building blocks",
+   "t": "Take the number 360 and divide it by the smallest prime number 2. Keep dividing the result by 2 until you cannot anymore. Then use 3, 5, and other primes until you reach 1. This list of prime numbers multiplied together is the prime factorization.",
+   "ex": "Try to find the prime factors of 100 by dividing it repeatedly by 2 and 5.",
+   "slip": "Students often stop at non-prime numbers like 6 or 9. Remember, only use prime numbers.",
+   "key": "Prime factors are the smallest building blocks of any number.",
+   "show": {
+    "k": "sum",
+    "title": "Prime factorization of 360",
+    "a": [
+     "360 = 2 × 180",
+     "180 = 2 × 90",
+     "90 = 2 × 45",
+     "45 = 3 × 15",
+     "15 = 3 × 5",
+     "5 = 5 × 1",
+     "360 = 2 × 2 × 2 × 3 × 3 × 5"
+    ],
+    "b": [
+     "Divide by 2",
+     "Divide by 2",
+     "Divide by 2",
+     "Divide by 3",
+     "Divide by 3",
+     "Divide by 5",
+     "Final prime factors"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Solve word problems with H.C.F. and L.C.M.",
+   "t": "When you need to divide things equally, use H.C.F. to find the largest group. When you need to find a common future time or amount, use L.C.M. Always subtract remainders before finding H.C.F. to make the numbers divide perfectly.",
+   "ex": "If you have 57, 93, and 183 items, their H.C.F. is 3. This means 3 is the largest group size for all.",
+   "slip": "Forgetting to subtract the remainder first. You must subtract it to find the exact factor.",
+   "key": "Subtract remainders first, then find the H.C.F.",
+   "show": {
+    "k": "sum",
+    "title": "Finding the greatest divisor for 365 and 463 with remainder 5 and 7",
+    "a": [
+     "365 - 5 = 360",
+     "463 - 7 = 456",
+     "H.C.F. of 360 and 456 = 24"
+    ],
+    "b": [
+     "Remove remainder to get exact division",
+     "Remove remainder to get exact division",
+     "The greatest common divisor is 24"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Find the least number that leaves a specific remainder when divided",
+   "t": "Imagine sharing sweets among groups of 16, 24 and 32 children, with 5 sweets always left over in the basket. First find the L.C.M. of 16, 24 and 32, which is 96, to know the smallest amount that shares equally. Since 5 are left over each time, you must add 5 to 96, or if the problem asks for a remainder after division, subtract 5 from the L.C.M. to find the number that leaves that remainder. When a word problem gives three baskets with mangoes, blackberries and litchis, use similar steps to find common totals.",
+   "ex": "A teacher in Sylhet has pebbles that make exact rows of 16, 24 and 32, but always falls short by 5 for another row.",
+   "slip": "Many students add the leftover amount instead of subtracting when the problem asks for a number that leaves that remainder. Read carefully whether to add or subtract.",
+   "key": "Find the L.C.M. and adjust by the given remainder.",
+   "show": {
+    "k": "sum",
+    "title": "Least number for 16, 24, 32 leaving remainder",
+    "a": [
+     "L.C.M. of 16, 24, 32 = 96",
+     "Remainder = 5",
+     "96 - 5 = 91"
+    ],
+    "b": [
+     "Find exact multiple",
+     "Identify the leftover amount",
+     "Subtract to get the final required number"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Find the least number that leaves a remainder",
+   "t": "Imagine you have mangoes, berries, and litchis that never divide evenly into baskets. Find the L.C.M. of the basket counts first to see the common total. Subtract the remainder from this L.C.M. to find the number that fits the rule. This gives you the exact count needed for the baskets.",
+   "ex": "If you have 159 mangoes, 227 berries, and 401 litchis, find the smallest number that divides them with a remainder.",
+   "slip": "Students often add the remainder instead of subtracting it. Always subtract to find the number that fits.",
+   "key": "L.C.M. minus remainder equals the required number.",
+   "show": {
+    "k": "sum",
+    "title": "Finding the required number for 159, 227, 401",
+    "a": [
+     "L.C.M. of 16, 24, 32 = 96",
+     "96 - 5 = 91"
+    ],
+    "b": [
+     "Find the smallest common multiple",
+     "Subtract the remainder to get the answer"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Calculate the L.C.M. of large numbers like 150, 220, and 400",
+   "t": "When numbers are large, use the division method to find their L.C.M. quickly. Divide all numbers by a common prime factor until no more common factors exist. Multiply all the divisors and the remaining numbers at the bottom. This product is the lowest common multiple for the set.",
+   "ex": "Calculate the L.C.M. of 100, 200, and 300 using the same division method.",
+   "slip": "Students sometimes forget to include the final remaining numbers in the multiplication. Multiply everything on the outside.",
+   "key": "Multiply all divisors and remainders to get the L.C.M.",
+   "show": {
+    "k": "sum",
+    "title": "L.C.M. of 150, 220, 400",
+    "a": [
+     "10 | 150, 220, 400",
+     "2 | 15, 22, 40",
+     "15, 11, 20",
+     "10 × 2 × 15 × 11 × 20 = 13200"
+    ],
+    "b": [
+     "Divide by 10",
+     "Divide by 2",
+     "Remaining factors",
+     "Multiply all to get L.C.M."
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Use prime factors to solve complex distribution problems",
+   "t": "Prime factors are the building blocks of all numbers. To find the H.C.F. of large numbers like 156, 221, and 390, break them into primes. The common prime factors multiplied together give you the H.C.F.",
+   "ex": "If 13 boys share these items, everyone gets an equal amount without any left over.",
+   "slip": "Thinking H.C.F. is just any common factor. It must be the highest one.",
+   "key": "Prime factors reveal the hidden common divisors.",
+   "show": {
+    "k": "sum",
+    "title": "Finding H.C.F. of 156, 221, 390",
+    "a": [
+     "156 = 2 x 2 x 3 x 13",
+     "221 = 13 x 17",
+     "390 = 2 x 3 x 5 x 13",
+     "Common factor = 13"
+    ],
+    "b": [
+     "Prime factorization of 156",
+     "Prime factorization of 221",
+     "Prime factorization of 390",
+     "The highest common factor is 13"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Practice H.C.F. problems from your textbook",
+   "t": "The Highest Common Factor, or H.C.F., is the largest number that divides others evenly. Look at Exercise 1.3 to find these factors in different word problems. Always check if your answer is smaller than or equal to the smallest number. This confirms your H.C.F. is correct.",
+   "ex": "Solve the first three problems of Exercise 1.3 in your notebook today.",
+   "slip": "Students confuse H.C.F. and L.C.M. Remember: H.C.F. is for dividing, L.C.M. is for grouping.",
+   "key": "H.C.F. divides, L.C.M. collects.",
+   "p": 24
+  },
+  {
+   "h": "Fractions have three main types.",
+   "t": "Proper fractions have a small top number. Improper fractions have a large top number. Mixed fractions combine a whole number and a fraction.",
+   "ex": "1 2/3 is a mixed fraction.",
+   "key": "Numerator vs denominator size.",
+   "show": {
+    "k": "tree",
+    "title": "Fraction types",
+    "a": [
+     "Proper",
+     "Improper",
+     "Mixed"
+    ],
+    "b": [
+     "3/5",
+     "8/5",
+     "1 2/3"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Proper, improper, and mixed fractions describe parts of a whole",
+   "t": "Look at a slice of bread cut into equal pieces to see how parts make a whole. A proper fraction has a numerator, the top number, less than the denominator, the bottom number, like 3 over 5. An improper fraction has a numerator greater than the denominator, like 8 over 5. A mixed fraction has an integral part, a whole number, combined with a proper fraction part, like 1 whole 2 over 3.",
+   "ex": "At a tea stall in Chittagong, you drink 3 out of 5 cups, or 8 out of 5 cups across two pots, written as 1 whole 3 over 5.",
+   "slip": "Students often think a fraction can never be larger than 1. Improper and mixed fractions show amounts greater than 1 whole.",
+   "key": "Top smaller is proper; top bigger is improper; whole number plus fraction is mixed.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Fractions",
+    "a": [
+     "Proper Fraction",
+     "Improper Fraction",
+     "Mixed Fraction"
+    ],
+    "b": [
+     "Numerator less than denominator, e.g. 3 over 5",
+     "Numerator greater than denominator, e.g. 8 over 5",
+     "Whole number and proper fraction, e.g. 1 whole 2 over 3"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Equivalent fractions have equal cross-products and equal value",
+   "t": "Take two different paper strips, fold one into 7 parts and shade 5, and fold another into 21 parts and shade 15. Multiply the numerator of the first by the denominator of the second, and the denominator of the first by the numerator of the second to get cross-products. When these cross-products are equal, the fractions are equivalent. Multiplying or dividing the numerator and denominator by the same non-zero number always yields an equivalent fraction.",
+   "ex": "Sharing 5 out of 7 mangoes with friends is the exact same share as getting 15 out of 21 mangoes.",
+   "slip": "Many students multiply the top by one number and the bottom by a different number. Always multiply or divide both top and bottom by the exact same number.",
+   "key": "Multiply top and bottom by the same number to keep fractions equivalent.",
+   "show": {
+    "k": "compare",
+    "title": "5 over 7 | 15 over 21",
+    "a": [
+     "Fractions to check",
+     "First cross-product",
+     "Second cross-product",
+     "Scale rule"
+    ],
+    "b": [
+     "5 over 7 and 15 over 21",
+     "5 x 21 = 105",
+     "7 x 15 = 105",
+     "5 x 3 over 7 x 3 = 15 over 21"
+    ],
+    "c": [
+     "Equivalent check",
+     "Equal cross-product",
+     "Equal cross-product",
+     "Same multiplier on top and bottom"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Mixed fractions are converted to common fractions using a simple formula",
+   "t": "Take a mixed number like 2 whole 3 over 4, representing 2 full mango baskets and 3 extra pieces out of 4. Multiply the integer, the whole number, by the denominator of the fraction part. Then add the numerator to this product to find the total pieces. Put this sum over the same denominator to get an improper common fraction.",
+   "ex": "If you buy 3 whole watermelons and 2 slices out of 5 from a cart in Rajshahi, you have 17 over 5 watermelons in total.",
+   "slip": "Students often add the denominator instead of multiplying it with the integer first. Always multiply the whole number by the denominator.",
+   "key": "Integer into denominator plus numerator, all over denominator.",
+   "show": {
+    "k": "sum",
+    "title": "Convert 2 whole 3 over 4",
+    "a": [
+     "Integer = 2, Denominator = 4, Numerator = 3",
+     "Integer x Denominator = 2 x 4 = 8",
+     "Product + Numerator = 8 + 3 = 11",
+     "Result = 11 over 4"
+    ],
+    "b": [
+     "Identify parts of mixed fraction",
+     "Multiply whole number by denominator",
+     "Add numerator to the product",
+     "Place over original denominator"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Turn a mixed fraction into a common fraction by multiplying integer and denominator and adding numerator.",
+   "t": "When you have a mixed number like 2 whole 1 over 2, you multiply the whole number by the denominator and add the numerator. Put this total over the same denominator. This gives you a common fraction. The rule is Integer into Denominator plus Numerator over Denominator.",
+   "ex": "Express 3 whole 2 over 5 as a common fraction: 3 * 5 + 2 over 5 equals 17 over 5.",
+   "slip": "Many multiply the denominator by the numerator instead of the integer. Always multiply the integer by the denominator.",
+   "key": "Integer times denominator plus numerator over denominator.",
+   "show": {
+    "k": "formula",
+    "title": "Mixed to common fraction",
+    "a": [
+     "Integer",
+     "Denominator",
+     "Numerator"
+    ],
+    "b": [
+     "Whole part",
+     "Bottom number",
+     "Top part"
+    ],
+    "c": [
+     "a * b + c over b",
+     "Formula",
+     "Result"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Compare fractions by cross-multiplication or finding a common denominator using L.C.M.",
+   "t": "To see which of two fractions is bigger, you can cross-multiply their numerators and denominators. Another way is finding the least common multiple of their denominators to make them equal. If denominators are equal, the fraction with the greater numerator is larger.",
+   "ex": "Compare 2 over 3 and 3 over 4 by cross-multiplying 2*4=8 and 3*3=9, so 3 over 4 is greater.",
+   "slip": "Some think the fraction with bigger numbers overall is larger. Always compare using cross-multiplication or equal denominators.",
+   "key": "Equal denominators let you compare numerators directly.",
+   "show": {
+    "k": "sum",
+    "title": "Compare 1/3 and 2/7",
+    "a": [
+     "1 * 7 = 7",
+     "2 * 3 = 6",
+     "7 > 6",
+     "1/3 > 2/7"
+    ],
+    "b": [
+     "Cross multiply first",
+     "Cross multiply second",
+     "Compare products",
+     "Conclusion"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Convert fractions to equal denominators using the L.C.M. of the denominators.",
+   "t": "When denominators are different, you cannot add or compare them easily. Find the L.C.M. of the denominators to make them equal. For example, to arrange 1 over 8, 3 over 16, and 7 over 24, find the L.C.M. of denominators as 48.",
+   "ex": "Convert 1 over 2 and 1 over 3 to a common denominator of 6, getting 3 over 6 and 2 over 6.",
+   "slip": "Many multiply only the numerators when changing denominators. Multiply both numerator and denominator by the same number.",
+   "key": "L.C.M. of denominators gives the common denominator.",
+   "show": {
+    "k": "sum",
+    "title": "Equal denominators for 1/8, 3/16, 7/24",
+    "a": [
+     "L.C.M. of 8, 16, 24 = 48",
+     "1/8 = 6/48",
+     "3/16 = 9/48",
+     "7/24 = 14/48"
+    ],
+    "b": [
+     "Find L.C.M.",
+     "Multiply top and bottom",
+     "Multiply top and bottom",
+     "Multiply top and bottom"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "When numerators are equal, a larger denominator means a smaller fraction",
+   "t": "Imagine you share one cake among four people or eight people. Each person gets less cake when you share with eight people. So, one-eighth is smaller than one-fourth. Larger denominators split the same amount into more, smaller pieces.",
+   "ex": "If you have 5/6 of a bigha of land and your friend has 5/9, you have more land.",
+   "slip": "Students often think 8 is bigger than 4, so 1/8 must be bigger than 1/4.",
+   "key": "Same top, bigger bottom means smaller fraction.",
+   "p": 28
+  },
+  {
+   "h": "Add fractions with different denominators by finding a common base",
+   "t": "To add fractions like 1/6 and 3/16, you must make the bottom numbers match. Find the smallest number that both 6 and 16 divide into, which is 48. Change each fraction to have 48 as the denominator, then add the top numbers.",
+   "ex": "If you walk 1/4 of a kilometer and run 1/8 of a kilometer, you use 8 as the common denominator.",
+   "slip": "Adding denominators together is wrong; you must find the lowest common multiple.",
+   "key": "Match denominators first, then add the numerators.",
+   "show": {
+    "k": "sum",
+    "title": "Adding 1/6 and 3/16",
+    "a": [
+     "1/6 + 3/16",
+     "8/48 + 9/48",
+     "17/48"
+    ],
+    "b": [
+     "Problem",
+     "Convert to denominator 48",
+     "Add numerators"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Finding a common denominator for complex fractions",
+   "t": "Sometimes denominators are large, like 12 and 16. We find the least common multiple to make them match. For 12 and 16, the smallest number they both divide is 48. We multiply both parts of each fraction to reach 48.",
+   "ex": "If you have 1/8 of a cake and 1/6 of another, use 24 as the common denominator to add them.",
+   "slip": "Do not add denominators; they must stay the same size to be added.",
+   "key": "Match denominators first, then add the numerators.",
+   "show": {
+    "k": "sum",
+    "title": "Making denominators 48",
+    "a": [
+     "1/12 = (1*4)/(12*4) = 4/48",
+     "5/16 = (5*3)/(16*3) = 15/48",
+     "4/48 + 15/48 = 19/48"
+    ],
+    "b": [
+     "Multiply to get 48",
+     "Multiply to get 48",
+     "Add numerators"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Add fractions with the same denominator by adding their numerators.",
+   "t": "Imagine you have a cake cut into 9 equal slices. If you take 2 slices and your friend takes 4, you have 6 slices total. Because the size of each slice is the same, you just add the top numbers. Keep the bottom number the same because the slice size stays the same.",
+   "ex": "If you walk 1/8 km to the shop and 3/8 km to school, you walk 4/8 km in total.",
+   "slip": "Students often add the bottom numbers too. Remember, the bottom number only tells you the size of the piece.",
+   "key": "Keep the denominator, add the numerators.",
+   "show": {
+    "k": "sum",
+    "title": "Adding 2/9 and 4/9",
+    "a": [
+     "2/9 + 4/9",
+     "(2 + 4) / 9",
+     "6/9"
+    ],
+    "b": [
+     "Start with two fractions",
+     "Add only the numerators",
+     "Result with same denominator"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Subtract fractions with the same denominator by subtracting their numerators.",
+   "t": "If you have 7 pieces of a chocolate bar cut into 10 parts, and you eat 5, you have 2 left. The size of the pieces remains 10ths. Subtract the top number of the part you eat from the total parts you had. The bottom number stays the same.",
+   "ex": "You have 8/9 of a litre of milk and use 3/9 for tea, leaving 5/9 of a litre.",
+   "slip": "Do not subtract the bottom numbers. They describe the size of the pieces, not how many you have.",
+   "key": "Keep the denominator, subtract the numerators.",
+   "show": {
+    "k": "sum",
+    "title": "Subtracting 5/12 from 7/12",
+    "a": [
+     "7/12 - 5/12",
+     "(7 - 5) / 12",
+     "2/12"
+    ],
+    "b": [
+     "Start with two fractions",
+     "Subtract only the numerators",
+     "Result with same denominator"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Subtract fractions with different denominators",
+   "t": "Subtracting follows the same rule as addition. If you have 3/4 minus 1/16, find the common denominator of 16. Convert 3/4 into 12/16, then subtract the top number 1 from 12.",
+   "ex": "A farmer has 5/6 of a bigha of land and sells 1/12. He has 9/12 or 3/4 left.",
+   "slip": "Subtracting the denominators is a common mistake; always keep them the same.",
+   "key": "Find common denominators before subtracting.",
+   "show": {
+    "k": "sum",
+    "title": "Subtracting 3/4 - 1/16",
+    "a": [
+     "3/4 - 1/16",
+     "12/16 - 1/16",
+     "11/16"
+    ],
+    "b": [
+     "Problem",
+     "Convert to denominator 16",
+     "Subtract numerators"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Add mixed fractions by grouping integers and fractions or converting to improper fractions.",
+   "t": "When adding mixed numbers, you can group the whole numbers together and the fractions together. Alternatively, convert them into improper fractions first. Example 4 shows this with mixed fractions and regular fractions.",
+   "ex": "Simplify 2 whole 1 over 2 plus 3 whole 1 over 3 minus 4 whole 1 over 4 by grouping.",
+   "slip": "Students often forget to find a common denominator for the fractional parts. Always find L.C.M. for fractions.",
+   "key": "Group integers and add fractions separately.",
+   "show": {
+    "k": "sum",
+    "title": "Add 2 1/2 and 3 1/3",
+    "a": [
+     "(2 + 3) + (1/2 + 1/3)",
+     "5 + (3/6 + 2/6)",
+     "5 + 5/6",
+     "5 whole 5 over 6"
+    ],
+    "b": [
+     "Group integers and fractions",
+     "Add fractions using L.C.M.",
+     "Combine",
+     "Result"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Solve expressions with mixed fractions and subtractions",
+   "t": "When you see mixed fractions, turn them into improper fractions first. If the expression has subtractions, find a common denominator for all parts. Solve from left to right to keep your work clean.",
+   "ex": "A tailor has 3 1/2 meters of cloth and uses 1 3/4 meters for a shirt.",
+   "slip": "Forgetting to convert the whole number part into the fraction.",
+   "key": "Improper fractions make mixed number math easy.",
+   "show": {
+    "k": "sum",
+    "title": "Solving 2 1/2 - 1 1/4",
+    "a": [
+     "5/2 - 5/4",
+     "10/4 - 5/4",
+     "5/4 = 1 1/4"
+    ],
+    "b": [
+     "Convert to improper",
+     "Match denominators",
+     "Subtract and simplify"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Add mixed units of length by grouping metres and centimetres.",
+   "t": "When you add lengths, keep metres with metres and centimetres with centimetres. If you have 1 metre 20 cm and 2 metres 30 cm, add the metres first to get 3 metres. Then add the centimetres to get 50 cm, resulting in 3 metres 50 cm.",
+   "ex": "Adding 2m 1/4cm and 1m 1/2cm means adding 3m and 3/4cm.",
+   "slip": "Don't add centimetres to metres directly. Always keep the units separate.",
+   "key": "Add metres to metres, centimetres to centimetres.",
+   "show": {
+    "k": "sum",
+    "title": "Adding 1m 20cm and 2m 30cm",
+    "a": [
+     "1m + 2m = 3m",
+     "20cm + 30cm = 50cm",
+     "3m 50cm"
+    ],
+    "b": [
+     "Add whole units",
+     "Add fractional units",
+     "Combine results"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Solve word problems by adding fractions of distances.",
+   "t": "When you travel parts of a journey, you must find a common denominator to add them. If you walk 1/4 km and ride 1/2 km, you cannot add them yet. Change 1/2 to 2/4 so both have the same bottom number, then add the tops.",
+   "ex": "If you walk 1/3 km and cycle 1/6 km, change 1/3 to 2/6 to get 3/6 or 1/2 km total.",
+   "slip": "Adding fractions without a common denominator is like adding apples and oranges. Always match the denominators first.",
+   "key": "Common denominator first, then add.",
+   "show": {
+    "k": "sum",
+    "title": "Total distance of 1/4km and 1/2km",
+    "a": [
+     "1/4 + 2/4",
+     "(1 + 2) / 4",
+     "3/4 km"
+    ],
+    "b": [
+     "Use common denominator",
+     "Add numerators",
+     "Total distance"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Calculate total distance by adding multiple fractions",
+   "t": "When a journey has many parts, add all the fractions of the distance together. Use the L.C.M. of all denominators to find a common base. This gives you the total fraction of the trip completed.",
+   "ex": "You travel 1/3 by bus, 1/6 by rickshaw, and 1/2 by walking to reach school.",
+   "slip": "Adding fractions without finding a common denominator for all of them.",
+   "key": "Total distance is the sum of all parts.",
+   "show": {
+    "k": "sum",
+    "title": "Total distance 1/2 + 1/4 + 1/8",
+    "a": [
+     "4/8 + 2/8 + 1/8",
+     "7/8"
+    ],
+    "b": [
+     "Convert to denominator 8",
+     "Sum of parts"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Adding three different fractions together",
+   "t": "When you travel by walking, rickshaw, and bus, you add three fractions. First, find a common denominator for all three numbers. Then convert each fraction and add the numerators together carefully. This gives the total distance of your journey.",
+   "ex": "A farmer walks 1/2 km to the field, 1/4 km to the pond, and 1/8 km to the market.",
+   "slip": "Adding only two fractions and forgetting the third one is a common mistake.",
+   "key": "Common denominator works for any number of fractions.",
+   "show": {
+    "k": "sum",
+    "title": "Total path in kilometres",
+    "a": [
+     "1/6 + 1/8 + 1/24",
+     "4/24 + 3/24 + 1/24",
+     "(4+3+1)/24 = 8/24",
+     "8/24 = 1/3 km"
+    ],
+    "b": [
+     "The three parts",
+     "Convert to denominator 24",
+     "Add numerators",
+     "Simplify the fraction"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Multiply a fraction by an integer by multiplying the numerator.",
+   "t": "Multiplication is just repeated addition. If you have 3 bags each containing 2/7 kg of rice, you have 2/7 + 2/7 + 2/7. This is the same as 3 times 2, all over 7, which is 6/7 kg.",
+   "ex": "To find the weight of 5 bags of 1/4 kg sugar, calculate 5 * 1 / 4 = 5/4 kg.",
+   "slip": "Do not multiply the bottom number by the integer. The bottom number tells us the size of the unit, which stays the same.",
+   "key": "Multiply the top, keep the bottom.",
+   "show": {
+    "k": "sum",
+    "title": "Multiply 2/7 by 3",
+    "a": [
+     "2/7 * 3",
+     "(2 * 3) / 7",
+     "6/7"
+    ],
+    "b": [
+     "Fraction times integer",
+     "Multiply top by integer",
+     "Final result"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Solve complex word problems involving weights and distances",
+   "t": "Break long problems into small steps. List each weight or distance as a fraction. Find a common denominator to compare or add them easily. Check if your final fraction can be simplified.",
+   "ex": "A gold merchant has 1/2 kg, 1/4 kg, and 1/8 kg of gold. What is the total?",
+   "slip": "Trying to solve the whole problem in one line instead of step-by-step.",
+   "key": "One step at a time leads to the right answer.",
+   "show": {
+    "k": "parts",
+    "title": "Steps for word problems",
+    "a": [
+     "Identify fractions",
+     "Find common denominator",
+     "Perform operation",
+     "Simplify result"
+    ],
+    "b": [
+     "Write down all values",
+     "Use L.C.M. of denominators",
+     "Add or subtract as needed",
+     "Divide by common factors"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Solving word problems with fractions",
+   "t": "Read the problem to find the total weight or distance. Identify each fraction given in the text. Write them down and find the common denominator to add them. Always check if the final fraction can be simplified.",
+   "ex": "A gold merchant has 1/3 kg, 1/4 kg, and 1/6 kg of gold. How much total gold is there?",
+   "slip": "Students often forget to simplify the final fraction to its lowest terms.",
+   "key": "Identify, convert, add, and simplify.",
+   "show": {
+    "k": "parts",
+    "title": "Steps to solve",
+    "a": [
+     "Identify fractions",
+     "Find common denominator",
+     "Convert fractions",
+     "Add numerators",
+     "Simplify result"
+    ],
+    "b": [
+     "List all values",
+     "Use the L.C.M.",
+     "Multiply top and bottom",
+     "Sum the parts",
+     "Divide by common factor"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Multiply a fraction by a fraction by multiplying numerators and denominators.",
+   "t": "Imagine a square garden 1 metre by 1 metre. If you plant flowers in 1/2 of the length and 1/3 of the width, the area is 1/2 times 1/3. You multiply the tops together and the bottoms together to get 1/6 of the garden.",
+   "ex": "If you have 3/4 of a piece of land and use 1/2 of it for a pond, you use 3/8 of the total land.",
+   "slip": "Some try to find a common denominator like in addition. Multiplication is different; you multiply both parts.",
+   "key": "Top times top, bottom times bottom.",
+   "show": {
+    "k": "sum",
+    "title": "Multiply 1/2 by 1/3",
+    "a": [
+     "1/2 * 1/3",
+     "(1 * 1) / (2 * 3)",
+     "1/6"
+    ],
+    "b": [
+     "Multiply two fractions",
+     "Multiply tops and bottoms",
+     "Final area"
+    ]
+   },
+   "p": 34,
+   "pic": {
+    "f": "1UqL59f0nV2OOHingq8GDymv_By8D2Brz/p/1-61-f1e21ec8.jpg",
+    "p": 34,
+    "w": 528,
+    "h": 468,
+    "cap": "Multiplication of a fraction by a fraction"
+   }
+  },
+  {
+   "h": "Finding the total area by multiplying length and breadth",
+   "t": "To find the area of a rectangle, you multiply its length by its breadth. If length is 5/7 metre and breadth is 3/4 metre, multiply the fractions. Multiply the numerators together and the denominators together to get the area.",
+   "ex": "A small garden bed is 2/3 metre long and 1/5 metre wide, so its area is 2/15 square metres.",
+   "key": "Area = length times breadth.",
+   "show": {
+    "k": "sum",
+    "title": "Area of a rectangle",
+    "a": [
+     "(5/7) * (3/4)",
+     "(5 * 3) / (7 * 4)",
+     "15 / 28"
+    ],
+    "b": [
+     "Multiply length by breadth",
+     "Multiply numerators and denominators",
+     "Result in square metres"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "The word 'of' means multiplication.",
+   "t": "In math, 'of' is a shortcut for multiplication. If you need 1/2 of 10 taka, you are calculating 1/2 times 10. This equals 10 divided by 2, which is 5 taka.",
+   "ex": "If you have 20 mangoes and give away 1/4 of them, you give away 5 mangoes.",
+   "slip": "Do not add or divide unless the problem says so. 'Of' always means multiply.",
+   "key": "'Of' means multiply.",
+   "show": {
+    "k": "sum",
+    "title": "Find 1/2 of 10",
+    "a": [
+     "1/2 * 10",
+     "10 / 2",
+     "5"
+    ],
+    "b": [
+     "Translate 'of' to multiply",
+     "Divide by the denominator",
+     "Final amount"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Divide a fraction by a whole number by multiplying by its reciprocal.",
+   "t": "To divide a fraction by a whole number, multiply the fraction by the reciprocal of that number. The reciprocal of 4 is 1 over 4. Dividing 3 over 5 by 4 is the same as multiplying 3 over 5 by 1 over 4.",
+   "ex": "Divide 4 over 5 by 2 to get 4 over 10 which simplifies to 2 over 5.",
+   "slip": "Some divide the denominator by the whole number instead. Multiply by the reciprocal instead.",
+   "key": "Divide by a number by multiplying by its reciprocal.",
+   "show": {
+    "k": "sum",
+    "title": "Divide 3/5 by 4",
+    "a": [
+     "3/5 ÷ 4",
+     "3/5 * 1/4",
+     "3 / 20"
+    ],
+    "b": [
+     "Division problem",
+     "Multiply by reciprocal",
+     "Result"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Simplifying fractions by dividing parts",
+   "t": "If a region has 20 equal parts and 12 are dark, we write 12/20. Divide both numbers by their highest common factor, which is 4. This gives 3/5, representing the same dark area in simpler terms.",
+   "ex": "A basket has 15 mangoes out of 25, which simplifies to 3/5 of the basket.",
+   "key": "Divide top and bottom by the same number to simplify.",
+   "show": {
+    "k": "parts",
+    "title": "Simplifying 12/20",
+    "a": [
+     "12 divided by 4 is 3",
+     "20 divided by 4 is 5",
+     "Result is 3/5"
+    ],
+    "b": [
+     "New numerator",
+     "New denominator",
+     "Simplified fraction"
+    ]
+   },
+   "p": 35,
+   "pic": {
+    "f": "1UqL59f0nV2OOHingq8GDymv_By8D2Brz/p/1-65-4daf2bd1.jpg",
+    "p": 35,
+    "w": 591,
+    "h": 276,
+    "cap": "Division of fractions with dark part"
+   }
+  },
+  {
+   "h": "Divide a fraction by another fraction by multiplying by the reciprocal.",
+   "t": "To divide by a fraction, flip the second fraction upside down and multiply. Dividing by 1/4 is the same as multiplying by 4/1. This makes the math easier to solve.",
+   "ex": "If you have 1/2 kg of rice and put it into 1/8 kg bags, you get 1/2 * 8/1 = 4 bags.",
+   "slip": "Don't flip the first fraction. Only flip the second one, which is the one you are dividing by.",
+   "key": "Flip the second fraction and multiply.",
+   "show": {
+    "k": "sum",
+    "title": "Divide 3/4 by 1/2",
+    "a": [
+     "3/4 ÷ 1/2",
+     "3/4 * 2/1",
+     "6/4 = 3/2"
+    ],
+    "b": [
+     "Division problem",
+     "Multiply by reciprocal",
+     "Result simplified"
+    ]
+   },
+   "p": 36
+  },
+  {
+   "h": "Finding the total property value from a fraction",
+   "t": "If 1/8 of a property is worth 60,000 Taka, the whole is 8 times that. Multiply 60,000 by 8 to find the total value. The total property is 480,000 Taka.",
+   "ex": "If 1/5 of your savings is 200 Taka, your total savings are 1,000 Taka.",
+   "key": "Multiply the value by the denominator to find the whole.",
+   "show": {
+    "k": "sum",
+    "title": "Calculating total property",
+    "a": [
+     "1/8 of property = 60,000",
+     "1 property = 60,000 * 8",
+     "Total = 480,000"
+    ],
+    "b": [
+     "Given part",
+     "Multiply by the denominator",
+     "Total value in Taka"
+    ]
+   },
+   "p": 36
+  },
+  {
+   "h": "Calculate remaining parts of a whole property",
+   "t": "If a man gives away parts of his property, add those fractions first. Subtract the total given from 1, which represents the whole property. The result is the fraction that remains.",
+   "ex": "You have a cake and give 1/4 to a friend and 1/4 to your brother.",
+   "slip": "Thinking the remaining part is just the largest fraction given away.",
+   "key": "Whole minus sum of parts equals remainder.",
+   "show": {
+    "k": "sum",
+    "title": "Remaining 1 - (1/8 + 1/2 + 1/4)",
+    "a": [
+     "1 - (1/8 + 4/8 + 2/8)",
+     "1 - 7/8",
+     "1/8"
+    ],
+    "b": [
+     "Sum the parts",
+     "Subtract from whole",
+     "Remaining amount"
+    ]
+   },
+   "p": 36
+  },
+  {
+   "h": "Find H.C.F. of fractions by dividing H.C.F. of numerators by L.C.M. of denominators.",
+   "t": "To find the H.C.F. of given fractions, you take the H.C.F. of all their numerators and divide it by the L.C.M. of all their denominators. The formula is H.C.F. of numerators over L.C.M. of denominators.",
+   "ex": "Find H.C.F. of 4/5, 8/15, and 2/3 which equals 2 over 15.",
+   "slip": "Some try to find H.C.F. of numerators and denominators normally. Use H.C.F. on top and L.C.M. on bottom.",
+   "key": "H.C.F. of numerators over L.C.M. of denominators.",
+   "show": {
+    "k": "formula",
+    "title": "H.C.F. of Fractions",
+    "a": [
+     "Numerator H.C.F.",
+     "Denominator L.C.M."
+    ],
+    "b": [
+     "H.C.F. of top numbers",
+     "L.C.M. of bottom numbers"
+    ],
+    "c": [
+     "Top / Bottom",
+     "Formula"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Using H.C.F. to divide fractions",
+   "t": "To find the greatest number that divides fractions into integers, use the H.C.F. rule. Find the H.C.F. of the numerators and divide it by the L.C.M. of the denominators. This gives the largest common divisor for those fractions.",
+   "ex": "For 2/3 and 4/9, the H.C.F. of 2 and 4 is 2, and L.C.M. of 3 and 9 is 9, so H.C.F. is 2/9.",
+   "key": "H.C.F. of top divided by L.C.M. of bottom.",
+   "p": 38
+  },
+  {
+   "h": "Find L.C.M. of fractions by dividing L.C.M. of numerators by H.C.F. of denominators.",
+   "t": "To find the L.C.M. of fractions, calculate the L.C.M. of their numerators and divide it by the H.C.F. of their denominators. This gives the smallest number exactly divisible by those fractions.",
+   "ex": "For 7 1/5, 2 22/25, and 5 19/25, the L.C.M. is calculated as 28 4/5.",
+   "slip": "Many mix up the top and bottom operations. L.C.M. uses L.C.M. on top and H.C.F. on bottom.",
+   "key": "L.C.M. of numerators over H.C.F. of denominators.",
+   "show": {
+    "k": "formula",
+    "title": "L.C.M. of Fractions",
+    "a": [
+     "Numerator L.C.M.",
+     "Denominator H.C.F."
+    ],
+    "b": [
+     "L.C.M. of top numbers",
+     "H.C.F. of bottom numbers"
+    ],
+    "c": [
+     "Top / Bottom",
+     "Formula"
+    ]
+   },
+   "p": 39
+  },
+  {
+   "h": "Simplify expressions using the BODMAS order.",
+   "t": "When you have many operations, follow BODMAS: Brackets first, then Of, Division, Multiplication, Addition, and Subtraction. This ensures everyone gets the same answer. Solve inside parentheses first, then work outwards.",
+   "ex": "In 10 - (2 * 3), do 2*3 first to get 6, then 10-6=4.",
+   "slip": "Don't just go left to right. Multiplication and division must happen before addition and subtraction.",
+   "key": "Brackets, Of, Divide, Multiply, Add, Subtract.",
+   "show": {
+    "k": "flow",
+    "title": "BODMAS Order",
+    "a": [
+     "Brackets ()",
+     "Of",
+     "Division & Multiplication",
+     "Addition & Subtraction"
+    ],
+    "b": [
+     "Solve inside first",
+     "Multiply the values",
+     "Left to right",
+     "Left to right"
+    ]
+   },
+   "p": 40
+  },
+  {
+   "h": "Solving expressions with nested brackets",
+   "t": "When you see many brackets, solve them in a specific order. First solve the inner (), then the curly {}, and finally the square []. This keeps your work organized and prevents errors in long calculations.",
+   "ex": "In [5 + {3 - (2 + 1)}], first calculate 2+1=3, then 3-3=0, then 5+0=5.",
+   "slip": "Students often try to solve the outer brackets first, leading to wrong results.",
+   "key": "Solve brackets: round, then curly, then square.",
+   "show": {
+    "k": "flow",
+    "title": "Order of brackets",
+    "a": [
+     "First: ()",
+     "Second: {}",
+     "Third: []"
+    ],
+    "b": [
+     "Smallest round brackets",
+     "Middle curly brackets",
+     "Outer square brackets"
+    ]
+   },
+   "p": 40
+  },
+  {
+   "h": "Solve expressions with nested brackets",
+   "t": "Always solve the innermost brackets first. Work your way outwards step-by-step. Keep the numbers outside the brackets until the inside is one single value.",
+   "ex": "Calculate 10 - {5 - (2 + 1)}. First do 2+1=3, then 5-3=2, finally 10-2=8.",
+   "slip": "Trying to solve the outer brackets before the inner ones.",
+   "key": "Inside out is the way to go.",
+   "show": {
+    "k": "flow",
+    "title": "Order of brackets",
+    "a": [
+     "Innermost ( )",
+     "Middle { }",
+     "Outer [ ]"
+    ],
+    "b": [
+     "Solve these first",
+     "Solve these next",
+     "Solve these last"
+    ]
+   },
+   "p": 40
+  },
+  {
+   "h": "Nested brackets must be removed from the inside out",
+   "t": "Look at a set of boxes packed one inside another. You must open the innermost box first before you can open the next one. Math expressions also use round brackets, curly braces, and square boxes in layers. We call these nested brackets when they sit one inside another. Always solve the innermost round bracket first, then the middle curly brace, and finally the outer square bracket.",
+   "ex": "At the New Market in Dhaka, you unpack Russian nesting dolls by taking out the smallest wooden doll first.",
+   "slip": "Many students try to solve from left to right across all brackets. Always start from the very deepest nested part.",
+   "key": "Always open nested brackets from the inside out.",
+   "show": {
+    "k": "sum",
+    "title": "Solve 50 - [ 20 - { 10 - ( 5 - 2 ) } ]",
+    "a": [
+     "50 - [ 20 - { 10 - 3 } ]",
+     "50 - [ 20 - 7 ]",
+     "50 - 13",
+     "37"
+    ],
+    "b": [
+     "Remove innermost round brackets (5 - 2 = 3)",
+     "Remove middle curly braces {10 - 3 = 7}",
+     "Remove outer square brackets [20 - 7 = 13]",
+     "Final subtraction gives the answer"
+    ]
+   },
+   "p": 40
+  },
+  {
+   "h": "Add decimal fractions by aligning decimal points.",
+   "t": "Decimals represent parts of a whole. To add them, line up the decimal points like a column. This ensures you add tenths to tenths and hundredths to hundredths.",
+   "ex": "Adding 2.5 kg and 0.75 kg: write 2.50 + 0.75 = 3.25 kg.",
+   "slip": "Don't align numbers to the right. Always align the decimal point.",
+   "key": "Line up the dots.",
+   "show": {
+    "k": "sum",
+    "title": "Add 1.2 and 0.45",
+    "a": [
+     "1.20",
+     "+ 0.45",
+     "1.65"
+    ],
+    "b": [
+     "Add zero to match places",
+     "Align points",
+     "Sum"
+    ]
+   },
+   "p": 42
+  },
+  {
+   "h": "Match decimal places to compare or add",
+   "t": "When you have decimals like 10.5 and 16.745, they look different. Add zeros to the end of the shorter decimal so they have the same number of digits. Now 10.5 becomes 10.500, making it easy to compare.",
+   "ex": "Compare 0.2 and 0.15 by writing them as 0.20 and 0.15.",
+   "slip": "Thinking 10.5 is larger than 10.456 because it has fewer digits.",
+   "key": "Equal decimal places make math simple.",
+   "p": 42
+  },
+  {
+   "h": "Multiply decimals by counting total decimal places.",
+   "t": "Multiply decimals as if they were whole numbers. Then, count how many digits are after the decimal points in both original numbers. Place the decimal point in your answer so it has that many digits after it.",
+   "ex": "0.5 * 0.4 = 0.20, which is 0.2.",
+   "slip": "Don't forget to count the decimal places. If the answer is 6 but you need 2 places, write 0.06.",
+   "key": "Multiply, then count places.",
+   "show": {
+    "k": "sum",
+    "title": "Multiply 0.2 by 0.3",
+    "a": [
+     "2 * 3 = 6",
+     "1 + 1 = 2 places",
+     "0.06"
+    ],
+    "b": [
+     "Multiply as whole numbers",
+     "Count decimal digits",
+     "Place point"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Subtract decimal fractions by aligning their decimal points just like in addition",
+   "t": "When you buy loose rice at the local bazaar in Dhaka and pay with a twenty taka note, you subtract the cost carefully. Write the larger decimal on top and the smaller one right below it. Make sure the decimal points sit in a straight vertical line. Fill any empty spaces at the end with zeros so both numbers have equal lengths.",
+   "ex": "You have 15.75 kg of lentils and use 4.25 kg for kichuri. Subtract 4.25 from 15.75 to find what remains.",
+   "slip": "Some students align numbers from the right edge like whole numbers. Always align the decimal point first.",
+   "key": "Align decimal points before subtracting decimals.",
+   "show": {
+    "k": "sum",
+    "title": "Calculate remaining money after buying rice at the market",
+    "a": [
+     "20.000",
+     "- 12.500",
+     "7.500"
+    ],
+    "b": [
+     "Write the total money with decimal places",
+     "Align decimal points and subtract the cost of rice",
+     "The remaining money in your pocket"
+    ]
+   },
+   "p": 43
+  },
+  {
+   "h": "Divide decimal fractions by placing the decimal point after dividing the integral part.",
+   "t": "Division of decimal fractions is performed like division of integers. The decimal point is placed in the quotient after the integral part is divided. Add zeros to the right of the remainder to continue division.",
+   "ex": "Divide 9.6 by 3 to get 3.2.",
+   "slip": "Students often misplace the decimal point in the quotient. Place it right when you pass the whole number part.",
+   "key": "Place decimal point in quotient when whole part is done.",
+   "show": {
+    "k": "sum",
+    "title": "Divide 6.4 by 2",
+    "a": [
+     "6 ÷ 2 = 3",
+     "0.4 ÷ 2 = 0.2",
+     "3.2"
+    ],
+    "b": [
+     "Divide whole part",
+     "Divide decimal part",
+     "Quotient"
+    ]
+   },
+   "p": 44
+  },
+  {
+   "h": "Find H.C.F. and L.C.M. of decimals by converting to common fractions or equalizing decimal places.",
+   "t": "To find H.C.F. and L.C.M. of decimal fractions, you can convert them to common fractions first. Alternatively, make the number of decimal places equal and treat them as whole numbers.",
+   "ex": "Find H.C.F. of 0.6 and 0.12 by writing them as 0.60 and 0.12.",
+   "slip": "Some try to find H.C.F. without equalizing decimal places first. Equalize decimal places first.",
+   "key": "Equalize decimal places before finding H.C.F. or L.C.M.",
+   "show": {
+    "k": "flow",
+    "title": "Decimal H.C.F. Steps",
+    "a": [
+     "Make decimal places equal",
+     "Treat as whole numbers",
+     "Find H.C.F.",
+     "Put decimal back"
+    ],
+    "b": [
+     "Add zeros",
+     "Ignore points",
+     "Calculate",
+     "Adjust points"
+    ]
+   },
+   "p": 45
+  },
+  {
+   "h": "Solve daily market problems by combining addition and subtraction of decimals",
+   "t": "Imagine going to the market in Sylhet to buy rice, onions, and wheat for your family. First add the cost of all items together to find the total bill. Then subtract that total bill from your starting bank balance. This gives you the exact remaining amount left in your savings.",
+   "ex": "You withdraw 1000 taka, spend 350.50 on books and 125.25 on pens. Find your final balance.",
+   "slip": "Students often forget to add all items before subtracting. Always find the total expense first.",
+   "key": "Add expenses first, then subtract from the total.",
+   "show": {
+    "k": "sum",
+    "title": "Calculate remaining bank balance after grocery shopping",
+    "a": [
+     "125.50 + 45.25 + 30.00 = 200.75",
+     "500.00 - 200.75 = 299.25"
+    ],
+    "b": [
+     "Add cost of rice, onions, and wheat",
+     "Subtract total cost from bank balance"
+    ]
+   },
+   "p": 45
+  },
+  {
+   "h": "Solve word problems about sharing items and finding property values",
+   "t": "When dividing items among students in a Rajshahi school, divide the total quantity by the number of students. For fractional property parts, multiply the whole value by the given fraction. Read the problem slowly to decide whether to multiply or divide.",
+   "ex": "If 45 oranges are shared equally among 15 students, each student gets 3 oranges.",
+   "slip": "Many students multiply when they should divide. Check if the amount is being shared or grown.",
+   "key": "Sharing means division, fractional parts mean multiplication.",
+   "show": {
+    "k": "compare",
+    "title": "Sharing Oranges | Finding Property Value",
+    "a": [
+     "Operation needed",
+     "Step to take",
+     "Final result"
+    ],
+    "b": [
+     "Division",
+     "Divide total oranges by students",
+     "Oranges per student"
+    ],
+    "c": [
+     "Multiplication",
+     "Multiply total property by fraction",
+     "Value of the part"
+    ]
+   },
+   "p": 47
+  },
+  {
+   "h": "Identify fractional parts visually using shaded grids",
+   "t": "Look at a square grid drawn in your exercise book divided into many tiny equal squares. Count the total number of small squares to find the denominator. Count how many of those small squares are shaded with your pencil to find the numerator. This fraction shows the shaded part of the whole grid.",
+   "ex": "A window has 10 glass panes and 4 are painted green. The green fraction is 4 out of 10.",
+   "slip": "Students often count unshaded parts instead of shaded ones for the numerator. Always read the question carefully.",
+   "key": "Numerator is the shaded count, denominator is the total count.",
+   "show": {
+    "k": "parts",
+    "title": "A grid with 100 small squares where 35 are shaded",
+    "a": [
+     "Whole grid",
+     "Total small squares: 100",
+     "Shaded small squares: 35",
+     "Fraction: 35 / 100"
+    ],
+    "b": [
+     "The complete figure",
+     "Denominator of the fraction",
+     "Numerator of the fraction",
+     "The final fractional part"
+    ]
+   },
+   "p": 48,
+   "pic": {
+    "f": "1UqL59f0nV2OOHingq8GDymv_By8D2Brz/p/1-84-29dfb590.jpg",
+    "p": 48,
+    "w": 465,
+    "h": 486,
+    "cap": "A square divided into equal rectangles"
+   }
+  },
+  {
+   "h": "Calculate pole lengths from submerged parts and convert decimals",
+   "t": "Think of a bamboo pole planted firmly in the muddy pond of your village. Part of it is stuck deep in the mud, another part is under water, and the rest stands above water. Add the lengths of all these separate parts together to find the total length of the pole. To convert a decimal to a fraction, write the digits without the decimal point over a power of ten.",
+   "ex": "A jute stick has 0.2 meters in mud and 1.3 meters above. Total length is 1.5 meters.",
+   "slip": "Students forget to align decimals when adding mixed parts of a pole. Line up the dots.",
+   "key": "Total length is the sum of mud, water, and air parts.",
+   "show": {
+    "k": "sum",
+    "title": "Find total length of a bamboo pole",
+    "a": [
+     "0.5 m (mud) + 1.25 m (water) + 2.0 m (air)",
+     "0.50 + 1.25 + 2.00",
+     "3.75 meters"
+    ],
+    "b": [
+     "Add mud, water, and air parts",
+     "Align decimal points for addition",
+     "Total length of the bamboo pole"
+    ]
+   },
+   "p": 48
+  },
+  {
+   "h": "Find extreme numbers with constraints and calculate H.C.F.",
+   "t": "To find the greatest seven-digit number with specific rules, place the largest digits like 9 near the left. For the smallest number, place small digits like 1 or 0 near the left. Then use prime factorization or division to find the highest common factor for your given numbers.",
+   "ex": "Find the greatest seven-digit number using digits 7, 5, 0, 1 without repeating. It is 7510000.",
+   "slip": "Students put zero at the extreme left of the smallest number. Remember that a number cannot start with zero.",
+   "key": "Greatest puts big digits first, smallest puts small non-zero digits first.",
+   "show": {
+    "k": "compare",
+    "title": "Greatest Number | Smallest Number",
+    "a": [
+     "Digit arrangement",
+     "Starting digit placement",
+     "Example for 7 digits"
+    ],
+    "b": [
+     "Descending order for largest value",
+     "Highest possible digit on the left",
+     "9987654"
+    ],
+    "c": [
+     "Ascending order for smallest value",
+     "Lowest non-zero digit on the left",
+     "1002345"
+    ]
+   },
+   "p": 49
+  }
+ ],
+ "words": [
+  {
+   "w": "Digit",
+   "m": "A single symbol used to write numbers."
+  },
+  {
+   "w": "H.C.F.",
+   "m": "The largest number that divides others exactly."
+  },
+  {
+   "w": "L.C.M.",
+   "m": "The smallest number that is a common multiple."
+  },
+  {
+   "w": "Fraction",
+   "m": "A part of a whole number."
+  },
+  {
+   "w": "Numerator",
+   "m": "The top number of a fraction showing how many parts you have."
+  },
+  {
+   "w": "Denominator",
+   "m": "The bottom number showing total equal parts in the whole."
+  },
+  {
+   "w": "Mixed fraction",
+   "m": "A number combining a whole number and a fraction."
+  },
+  {
+   "w": "Reciprocal",
+   "m": "An inverted fraction obtained by swapping numerator and denominator."
+  },
+  {
+   "w": "BODMAS",
+   "m": "The order of operations: Brackets, Of, Division, Multiplication, Addition, Subtraction."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the smallest 7-digit number?",
+   "a": "10,00,000"
+  },
+  {
+   "q": "Is 13 a prime number?",
+   "a": "Yes, it has only two factors."
+  },
+  {
+   "q": "What is the H.C.F. of 12 and 30?",
+   "a": "6"
+  },
+  {
+   "q": "What is a proper fraction?",
+   "a": "Numerator is less than denominator."
+  },
+  {
+   "q": "What does the word 'of' mean in math?",
+   "a": "Multiplication."
+  },
+  {
+   "q": "How do you find the reciprocal of 4?",
+   "a": "1 over 4."
+  },
+  {
+   "q": "What is the formula for H.C.F. of fractions?",
+   "a": "H.C.F. of numerators over L.C.M. of denominators."
+  },
+  {
+   "q": "What does BODMAS stand for?",
+   "a": "Brackets, Of, Division, Multiplication, Addition, Subtraction."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the value of 5 in 520?",
+   "o": [
+    "5",
+    "50",
+    "500",
+    "5000"
+   ],
+   "a": 2,
+   "why": "The 5 is in the hundreds place, so it represents 500.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Which is the smallest number using 0, 3, 1?",
+   "o": [
+    "013",
+    "103",
+    "130",
+    "310"
+   ],
+   "a": 1,
+   "why": "The smallest number cannot start with zero, so 103 is the smallest.",
+   "p": 9,
+   "lv": 3,
+   "s": 8
+  },
+  {
+   "q": "Which is a prime number?",
+   "o": [
+    "4",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 2,
+   "why": "7 has only two factors: 1 and 7.",
+   "p": 13,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "Is 123 divisible by 3?",
+   "o": [
+    "Yes",
+    "No",
+    "Only by 2",
+    "Only by 9"
+   ],
+   "a": 0,
+   "why": "The sum of digits 1+2+3=6, which is divisible by 3.",
+   "p": 15,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "What is the H.C.F. of 12 and 6?",
+   "o": [
+    "2",
+    "3",
+    "6",
+    "12"
+   ],
+   "a": 2,
+   "why": "6 is the largest number that divides both 12 and 6.",
+   "p": 18,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "What type of fraction is 5/3?",
+   "o": [
+    "Proper",
+    "Improper",
+    "Mixed",
+    "Equivalent"
+   ],
+   "a": 1,
+   "why": "The numerator 5 is greater than the denominator 3.",
+   "p": 25,
+   "lv": 1,
+   "s": 39
+  },
+  {
+   "q": "What is 3 whole 1 over 2 expressed as a common fraction?",
+   "o": [
+    "7 over 2",
+    "6 over 2",
+    "3 over 2",
+    "5 over 2"
+   ],
+   "a": 0,
+   "why": "Multiply whole number 3 by denominator 2 and add numerator 1 to get 7 over 2. Option 7 over 2 is correct.",
+   "p": 27,
+   "lv": 2,
+   "s": 43
+  },
+  {
+   "q": "Which fraction is greater: 2 over 3 or 3 over 4?",
+   "o": [
+    "2 over 3",
+    "3 over 4",
+    "They are equal",
+    "Cannot be compared"
+   ],
+   "a": 1,
+   "why": "Cross-multiplying gives 2*4=8 and 3*3=9. Since 9 is greater, 3 over 4 is larger.",
+   "p": 27,
+   "lv": 2,
+   "s": 44
+  },
+  {
+   "q": "What is the L.C.M. of denominators 8, 16, and 24?",
+   "o": [
+    "24",
+    "48",
+    "96",
+    "8"
+   ],
+   "a": 1,
+   "why": "48 is the smallest number that is a multiple of 8, 16, and 24.",
+   "p": 28,
+   "lv": 2,
+   "s": 45
+  },
+  {
+   "q": "Add 1 over 8 and 3 over 8.",
+   "o": [
+    "4 over 16",
+    "4 over 8",
+    "1 over 8",
+    "3 over 64"
+   ],
+   "a": 1,
+   "why": "Keep the common denominator 8 and add numerators 1 + 3 = 4, giving 4 over 8.",
+   "p": 29,
+   "lv": 1,
+   "s": 49
+  },
+  {
+   "q": "What is 3 over 5 multiplied by 4?",
+   "o": [
+    "12 over 20",
+    "3 over 20",
+    "12 over 5",
+    "7 over 5"
+   ],
+   "a": 2,
+   "why": "Multiply numerator 3 by integer 4 to get 12 over 5.",
+   "p": 33,
+   "lv": 2,
+   "s": 58
+  },
+  {
+   "q": "What is 3 over 5 of 10?",
+   "o": [
+    "6",
+    "50 over 3",
+    "30 over 5",
+    "15"
+   ],
+   "a": 0,
+   "why": "'Of' means multiplication: 10 * 3/5 = 30/5 = 6.",
+   "p": 35,
+   "lv": 2,
+   "s": 63
+  },
+  {
+   "q": "What is 3 over 4 divided by 1 over 2?",
+   "o": [
+    "3 over 8",
+    "3 over 2",
+    "2 over 3",
+    "4 over 6"
+   ],
+   "a": 1,
+   "why": "Multiply 3 over 4 by the reciprocal of 1 over 2, which is 2 over 1, giving 6 over 4 or 3 over 2.",
+   "p": 36,
+   "lv": 3,
+   "s": 66
+  },
+  {
+   "q": "What is the formula for the H.C.F. of fractions?",
+   "o": [
+    "H.C.F. of numerators over L.C.M. of denominators",
+    "L.C.M. of numerators over H.C.F. of denominators",
+    "H.C.F. of denominators over L.C.M. of numerators",
+    "Product of numerators over product of denominators"
+   ],
+   "a": 0,
+   "why": "H.C.F. of fractions is found by taking H.C.F. of numerators divided by L.C.M. of denominators.",
+   "p": 38,
+   "lv": 1,
+   "s": 69
+  },
+  {
+   "q": "In BODMAS, which operation is performed first?",
+   "o": [
+    "Multiplication",
+    "Addition",
+    "Brackets",
+    "Division"
+   ],
+   "a": 2,
+   "why": "BODMAS stands for Brackets first, then Of, Division, Multiplication, Addition, Subtraction.",
+   "p": 40,
+   "lv": 1,
+   "s": 72
+  },
+  {
+   "q": "When adding decimal fractions like 10.5 and 16.745, what should you do first?",
+   "o": [
+    "Align decimal points vertically",
+    "Add numbers from left to right",
+    "Ignore decimal points",
+    "Multiply both numbers"
+   ],
+   "a": 0,
+   "why": "Aligning decimal points and adding zeros ensures correct place values.",
+   "p": 42,
+   "lv": 2,
+   "s": 76
+  }
+ ],
+ "fill": [
+  {
+   "t": "The number 9 is the greatest ___ digit number.",
+   "o": [
+    "single",
+    "two",
+    "three"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "A number is divisible by 2 if it ends in ___.",
+   "o": [
+    "0, 2, 4, 6, or 8",
+    "1, 3, 5",
+    "any odd number"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "To turn a mixed fraction into a common fraction, multiply integer by denominator and add ___.",
+   "o": [
+    "numerator",
+    "denominator",
+    "divisor"
+   ],
+   "a": 0,
+   "s": 43
+  },
+  {
+   "t": "The word 'of' in mathematics means ___.",
+   "o": [
+    "multiplication",
+    "addition",
+    "division"
+   ],
+   "a": 0,
+   "s": 63
+  },
+  {
+   "t": "To divide a fraction by another fraction, multiply by the ___ of the second fraction.",
+   "o": [
+    "reciprocal",
+    "numerator",
+    "denominator"
+   ],
+   "a": 0,
+   "s": 66
+  },
+  {
+   "t": "In BODMAS, brackets are solved before ___.",
+   "o": [
+    "addition",
+    "parentheses",
+    "integers"
+   ],
+   "a": 0,
+   "s": 72
+  }
+ ],
+ "match": [
+  [
+   "9",
+   "Greatest single digit"
+  ],
+  [
+   "10,00,000",
+   "Smallest 7-digit number"
+  ],
+  [
+   "3/5",
+   "Proper fraction"
+  ],
+  [
+   "8/5",
+   "Improper fraction"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Prime",
+   "Composite"
+  ],
+  "items": [
+   [
+    "2",
+    0
+   ],
+   [
+    "6",
+    1
+   ],
+   [
+    "13",
+    0
+   ],
+   [
+    "9",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to find H.C.F. by division",
+  "items": [
+   "Divide larger by smaller",
+   "Find remainder",
+   "Divide previous divisor by remainder",
+   "Last divisor is H.C.F."
+  ]
+ },
+ "written": [
+  {
+   "stem": "You have 12 apples and 18 oranges.",
+   "parts": [
+    {
+     "q": "List all factors of 12.",
+     "m": 1,
+     "a": "1, 2, 3, 4, 6, 12"
+    },
+    {
+     "q": "Find the H.C.F. of 12 and 18.",
+     "m": 2,
+     "a": "The factors of 18 are 1, 2, 3, 6, 9, 18. The common factors are 1, 2, 3, 6. The largest is 6."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim walks 3 over 4 km to school and rides a rickshaw for 1 over 2 km to the market.",
+   "parts": [
+    {
+     "q": "What fraction represents Rahim's walk to school?",
+     "m": 1,
+     "a": "3 over 4"
+    },
+    {
+     "q": "Convert 1 over 2 to an equivalent fraction with denominator 4.",
+     "m": 2,
+     "a": "2 over 4"
+    },
+    {
+     "q": "Calculate the total distance Rahim travels by adding both fractions.",
+     "m": 3,
+     "a": "3 over 4 plus 2 over 4 equals 5 over 4 km."
+    },
+    {
+     "q": "Express the total distance as a mixed fraction.",
+     "m": 4,
+     "a": "1 whole 1 over 4 km"
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at your school roll number; what is the place value of each digit?",
+  "If you have 12 pens and 18 pencils, what is the largest number of bags you can fill equally?",
+  "If you share 3 quarters of a loaf of bread equally among 2 friends, what fraction does each get?",
+  "When buying rice at the local market in Bangladesh, how do you add decimal weights of bags?"
+ ],
+ "lab": "fraction",
+ "scenes": [
+  {
+   "m": "fraction",
+   "of": "3/4",
+   "at": 39,
+   "say": "Look at how the cake is divided into four equal parts and three are taken."
+  },
+  {
+   "m": "fraction",
+   "of": "3/4",
+   "at": 43,
+   "say": "Look at how the cake is divided into 4 parts and 3 are taken."
+  },
+  {
+   "m": "fraction",
+   "of": "1/2",
+   "at": 66,
+   "say": "See how half a cake is divided into smaller pieces."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 8,
+   "title": "Making the smallest number",
+   "text": "You have the digits 0, 4, and 7. You want to make the smallest number possible. What do you do?",
+   "options": [
+    {
+     "t": "047",
+     "ok": false,
+     "say": "This is only a two-digit number, 47."
+    },
+    {
+     "t": "407",
+     "ok": true,
+     "say": "Correct! You put the smallest non-zero digit first."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 49,
+   "title": "Sharing Cake",
+   "text": "You have 2/8 of a cake and your sister has 3/8. How much do you have together?",
+   "options": [
+    {
+     "t": "5/16",
+     "ok": false,
+     "say": "No, that adds the denominators. Keep the size the same."
+    },
+    {
+     "t": "5/8",
+     "ok": true,
+     "say": "Correct! You add the pieces and keep the size."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.75,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 13,
+   "x": 0.3,
+   "y": 0.2,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 34,
+   "x": 0.5,
+   "y": 0.25,
+   "k": "3d",
+   "i": 1
+  },
+  {
+   "p": 35,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "q",
+   "i": 11
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Numbers are built from ten digits.",
+   "pages": [
+    6,
+    26
+   ]
+  },
+  {
+   "at": 43,
+   "h": "Turn a mixed fraction into a common fraction by multiplying integer and denominator and adding numerator.",
+   "pages": [
+    27,
+    49
+   ]
+  }
+ ]
+}

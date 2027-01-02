@@ -1,0 +1,1545 @@
+{
+ "book": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj",
+ "no": 1,
+ "title": "Scientific Process and Measurement",
+ "lang": "en",
+ "from": 6,
+ "to": 18,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-01T23:54:36.609Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If your friend says their height is 5 and your height is 16, whose height is actually greater and why is that number confusing?",
+ "goal": "You can explain scientific steps, measure length, mass, time, area, and volume using correct SI units, and calculate physical quantities.",
+ "summary": [
+  {
+   "h": "Measurement is finding out how much of a physical quantity we have",
+   "t": "Look at how your mother buys rice at the local bazaar in Dhaka. She checks how heavy the bag is by comparing it with a known metal piece called a standard. Measurement is this process of finding the ratio between an unknown amount and a known standard unit. Without it, we could not share goods fairly or cook properly.",
+   "ex": "When you buy 2 kilograms of potatoes in Karwan Bazar, you are comparing the potatoes' weight to a standard kilogram weight.",
+   "slip": "Many think measurement is just guessing an amount by eye. In fact, it is an exact comparison against a standard unit.",
+   "key": "Measurement is finding the ratio between an unknown and a standard unit.",
+   "show": {
+    "k": "compare",
+    "title": "Unknown Amount | Known Standard",
+    "a": [
+     "Rice at bazaar",
+     "Cloth at market",
+     "Time of day"
+    ],
+    "b": [
+     "Weight on scale",
+     "Metres measured",
+     "Hours on clock"
+    ],
+    "c": [
+     "Kilogram pieces",
+     "Metre scale",
+     "Clock ticks"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "We use measurement every day to buy food, make clothes, and live safely",
+   "t": "Think about how a tailor in your village cuts cloth for your school uniform. He must measure the exact length so the shirt fits your shoulders without being too tight. We depend on these exact numbers in daily life for buying rice, using oil, or building houses. Without measurement, trade and daily work would become complete confusion.",
+   "ex": "A carpenter in Sylhet measures wooden planks with a tape to make sure a school desk does not wobble.",
+   "slip": "Some think measurements are only needed in big science laboratories. In truth, we use them every single minute at home and markets.",
+   "key": "Measurement makes daily life, trade, and building orderly and safe.",
+   "show": {
+    "k": "flow",
+    "title": "Why we need measurement in daily life",
+    "a": [
+     "Buying food",
+     "Making clothes",
+     "Building a house"
+    ],
+    "b": [
+     "Weighing rice and oil",
+     "Measuring cloth length",
+     "Measuring wall height"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The scientific process uses careful experiments and observations to discover truth",
+   "t": "When you wonder why a plant in your courtyard grows faster in the sunlight than in the dark, you are starting a scientific inquiry. Science is specialized knowledge about nature obtained through careful experiments and honest observations. You test your ideas by changing one thing and watching what happens. This reliable method helps us understand how the natural world works.",
+   "ex": "Testing if salt dissolves faster in hot water than in cold water by timing both with a wristwatch.",
+   "slip": "Some believe scientific facts are just guesses made by clever people. In fact, they must be proven by repeated experiments.",
+   "key": "Science is specialized knowledge obtained through experiments and observations.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of the scientific process",
+    "a": [
+     "Observe nature",
+     "Ask a question",
+     "Test with experiment",
+     "Form conclusion"
+    ],
+    "b": [
+     "Notice plant growth",
+     "Why does light help?",
+     "Grow one in sun, one in dark",
+     "Light makes food for leaves"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Scientific attitude means thinking logically and always admitting mistakes",
+   "t": "Imagine you think heavy stones fall faster than light paper, but then you drop them and see air slow the paper down. A true scientist changes their mind when facts prove them wrong. Scientific attitude means thinking logically without bias and bravely admitting mistakes when new evidence appears. This honesty is what makes scientific discoveries reliable for everyone.",
+   "ex": "A student in a Khulna school thought plants do not need air, but after sealing one in a jar and watching it wilt, he admitted his error.",
+   "slip": "Many think being smart means never admitting you are wrong. In science, admitting a mistake is a sign of good training.",
+   "key": "Scientific attitude is logical thinking and readiness to admit mistakes.",
+   "p": 6
+  },
+  {
+   "h": "Fundamental units stand alone, while derived units are built from them",
+   "t": "Measure the length of your classroom floor with a metre scale to get a basic length. When you multiply length by width to find the area, you combine lengths to make a new unit. Fundamental units like the metre for length cannot be broken down into simpler units. Derived units like square metres for area are formed by combining these fundamental units together.",
+   "ex": "Calculating the volume of a brick in your room by multiplying length, width, and height gives a derived unit of cubic metres.",
+   "slip": "Some think all units can be measured directly with one simple tool. In fact, derived units must be calculated from fundamental ones.",
+   "key": "Fundamental units are basic, while derived units are combinations of them.",
+   "show": {
+    "k": "compare",
+    "title": "Fundamental Units | Derived Units",
+    "a": [
+     "What they are",
+     "Example unit",
+     "How they are made"
+    ],
+    "b": [
+     "Basic independent units",
+     "Metre for length",
+     "Cannot be broken down"
+    ],
+    "c": [
+     "Combined units",
+     "Square metre for area",
+     "Made from fundamental units"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Science is specialized knowledge about nature obtained through experiments and observations",
+   "t": "Look around at how plants grow and how it rains in your village. When we gather verified information and data about these natural phenomena through experiments, it becomes science. Imaginary stories about rain are not science because experiments do not support them. We call this systematic body of knowledge science.",
+   "ex": "Knowing that plants need water to make food is science, while believing plants grow overnight by magic is not.",
+   "slip": "Many think any interesting story about nature is science, but true science requires data and experiments.",
+   "key": "Science is verified knowledge about nature obtained through experiments and observations.",
+   "show": {
+    "k": "compare",
+    "title": "Science | Imagination",
+    "a": [
+     "Source",
+     "Testing",
+     "Result"
+    ],
+    "b": [
+     "Experiments and data",
+     "Tested in reality",
+     "Verified knowledge"
+    ],
+    "c": [
+     "Dreams and myths",
+     "Not tested",
+     "Imaginary stories"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Scientific attitude means thinking logically and admitting mistakes",
+   "t": "When you work with others, listening to their opinions and accepting when you are wrong is very important. This mindset of thinking logically and valuing others is called scientific attitude. Without this attitude, acquiring true scientific knowledge is impossible.",
+   "ex": "Admitting your calculation mistake in a group science project shows a strong scientific attitude.",
+   "slip": "Some think science is only about instruments and laboratories, but a scientific mindset is equally essential.",
+   "key": "Scientific attitude is the mindset of logical thinking and valuing others' opinions.",
+   "show": {
+    "k": "flow",
+    "title": "Building Scientific Attitude",
+    "a": [
+     "Listen",
+     "Think",
+     "Admit"
+    ],
+    "b": [
+     "Hear others speak",
+     "Use logical reason",
+     "Accept your mistakes"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Different scientists follow similar steps when discovering how nature works",
+   "t": "Think about how you solve a puzzle by trying different ideas in your head. Scientists also follow a shared path when they ask questions about the world. They observe, test, and check their thoughts carefully. This structured way of working is known as the scientific process.",
+   "ex": "When your bicycle tire goes flat, you first check for holes, then patch it, and finally test it by riding.",
+   "slip": "Many think science is just random guessing, but it follows very careful steps.",
+   "key": "Scientists use a shared set of steps to solve problems.",
+   "show": {
+    "k": "flow",
+    "title": "Steps in the scientific process",
+    "a": [
+     "Ask a question",
+     "Form a guess",
+     "Test by trial",
+     "Check the result"
+    ],
+    "b": [
+     "Notice something curious around you",
+     "Think of a possible answer",
+     "Run a careful test",
+     "See if your guess was right"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "The scientific process follows structured steps starting from a question",
+   "t": "When scientists investigate a problem, they follow a steady order of steps. First they select a question, gather information, form a hypothesis, and plan the experiment. Then they collect data, analyze it, accept or reject the findings, and finally disseminate the results.",
+   "ex": "Wondering why local pond fish die and testing the water step by step follows the scientific process.",
+   "slip": "Some jump straight to conclusions without gathering information or planning tests.",
+   "key": "The scientific process flows from selecting a problem to disseminating findings.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of Scientific Process",
+    "a": [
+     "Select question",
+     "Gather info",
+     "Hypothesis",
+     "Experiment plan",
+     "Collect data",
+     "Analyze"
+    ],
+    "b": [
+     "Find the problem",
+     "Read books",
+     "Guess outcome",
+     "Make tools ready",
+     "Observe facts",
+     "Check results"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-8-a5a65940.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 124,
+    "cap": "Flowchart showing steps of the scientific process"
+   }
+  },
+  {
+   "h": "Experiments change only one variable while keeping others constant",
+   "t": "Take two pots with similar soil and plants to test if water is necessary. Keep everything identical except water, so you can see the true cause and effect. Changing only one variable while keeping all other conditions constant is the main rule of an experiment.",
+   "ex": "Testing fertilizer growth by giving one plant extra food while keeping sunlight and water identical.",
+   "slip": "Some change multiple things at once, making it impossible to know which factor caused the result.",
+   "key": "Change only one variable in an experiment while keeping all others constant.",
+   "show": {
+    "k": "compare",
+    "title": "Test Plant | Control Plant",
+    "a": [
+     "Water given",
+     "Sunlight",
+     "Soil type"
+    ],
+    "b": [
+     "Water added",
+     "In the sun",
+     "Same soil"
+    ],
+    "c": [
+     "No water",
+     "In the sun",
+     "Same soil"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Testing plant growth needs one watered pot and one dry pot",
+   "t": "Take two small flower pots with dry soil and plant a small green shoot in each. Leave one pot with enough water and keep the other completely dry without sunlight. We change only water to see how the plant reacts.",
+   "ex": "In a Dhaka rooftop garden, putting water on one potted chilli plant while starving another shows the difference.",
+   "slip": "Some think plants survive without water if kept away from bright light.",
+   "key": "A plant test compares a watered pot against a dry one.",
+   "show": {
+    "k": "compare",
+    "title": "Watered plant | Dry plant",
+    "a": [
+     "Soil condition",
+     "Water given",
+     "Sunlight",
+     "Expected health"
+    ],
+    "b": [
+     "Moist earth",
+     "Regular water",
+     "Kept in shade",
+     "Stays fresh"
+    ],
+    "c": [
+     "Dry earth",
+     "No water",
+     "Kept in shade",
+     "Wilts away"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Looking at test numbers proves if our guess was correct",
+   "t": "Look closely at your two plant pots after a few days pass. You will see the dry soil plant withers and dies because it lacked water. This clear proof confirms your first idea was right.",
+   "ex": "Checking your test results shows why watering plants is necessary for life.",
+   "slip": "People sometimes guess without checking the actual plant state.",
+   "key": "Data analysis proves the hypothesis through real results.",
+   "p": 9
+  },
+  {
+   "h": "Sharing your discovery on the school notice board helps others learn",
+   "t": "Write down your plant experiment notes neatly on a big paper sheet. Hang this sheet on your school bulletin board for everyone to read. Sharing what you found helps your friends learn new facts.",
+   "ex": "Posting your science project in the classroom lets your classmates see your work.",
+   "key": "Results can be published on the school bulletin board.",
+   "p": 9
+  },
+  {
+   "h": "Accurate measuring is needed for daily life tasks and safety",
+   "t": "Watch your mother buy rice, your tailor cut cloth, or the clock ticking class time. Without correct numbers, you cannot build houses or take correct medicine doses. Valid measurement is necessary in daily life for purchasing food, making clothes, timing classes, building rooms, cooking spices, and manufacturing and taking life-saving medicines.",
+   "ex": "Taking half a spoon of cough syrup requires exact liquid measurement.",
+   "slip": "Some think you can cook or build well without any measuring tools.",
+   "key": "Measurement keeps daily life orderly and safe.",
+   "show": {
+    "k": "parts",
+    "title": "Uses of measurement in daily life",
+    "a": [
+     "Food purchase",
+     "Clothes making",
+     "Class timing",
+     "Room building",
+     "Spice cooking",
+     "Medicine taking"
+    ],
+    "b": [
+     "Buying rice",
+     "Cutting cloth",
+     "School periods",
+     "Brick walls",
+     "Recipe amounts",
+     "Health safety"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Measurement compares a physical quantity against a standard unit",
+   "t": "If you measure a rope using your hand, your friend gets a different number because hand sizes vary. To remove this confusion, we use a fixed standard amount called a unit of measurement. Determining the ratio of a physical quantity using this standard unit is called measurement.",
+   "ex": "Stating a bamboo pole is 5 metres long instead of saying it is 8 arm lengths long.",
+   "slip": "Some think personal body parts like hand spans are reliable units for buying cloth at the market.",
+   "key": "Measurement requires a standard unit so everyone gets the exact same result.",
+   "show": {
+    "k": "compare",
+    "title": "Hand Span | Standard Metre",
+    "a": [
+     "Your hand span",
+     "Your friend's hand",
+     "Metre rod"
+    ],
+    "b": [
+     "Different size",
+     "Different size",
+     "Always exact"
+    ],
+    "c": [
+     "Changes results",
+     "Changes results",
+     "Same everywhere"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Fundamental units are the seven basic independent units in the SI system",
+   "t": "Anything we measure directly has a basic unit that cannot be broken down further. The International System of Units, or SI system established in 1960, defines seven fundamental units. These are metre for length. They also include kilogram for mass and second for time. Other units include kelvin for temperature, candela for luminous intensity, mole for amount of substance, and ampere for electric current.",
+   "ex": "Measuring classroom time in seconds uses the fundamental unit of time.",
+   "slip": "Some think area or volume are fundamental units, but they are actually combined units.",
+   "key": "There are seven fundamental units in the SI system representing basic physical quantities.",
+   "show": {
+    "k": "tree",
+    "title": "Fundamental Units",
+    "a": [
+     "Length",
+     "Mass",
+     "Time",
+     "Temperature"
+    ],
+    "b": [
+     "Metre",
+     "Kilogram",
+     "Second",
+     "Kelvin"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Derived units are formed by combining fundamental units",
+   "t": "When you calculate the space of a classroom floor, you multiply length by breadth, combining two units of length. Quantities that require multiplying multiple fundamental units together use derived units. The SI unit of volume, cubic-metre, is a derived unit made by multiplying three lengths.",
+   "ex": "Measuring the volume of a water tank in cubic metres combines three length measurements.",
+   "slip": "Some believe every measurement unit stands completely alone without any combination.",
+   "key": "Derived units are formed by combining two or more fundamental units.",
+   "show": {
+    "k": "formula",
+    "title": "Derived Unit of Volume",
+    "a": [
+     "Length",
+     "Breadth",
+     "Height"
+    ],
+    "b": [
+     "First dimension",
+     "Second dimension",
+     "Third dimension"
+    ],
+    "c": [
+     "metre",
+     "metre",
+     "metre"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Units of length, mass, and time have standard multiples and sub-fractions",
+   "t": "To measure tiny things like pencil thickness, we use millimetres, while long highway distances use kilometres. Similarly, mass uses milligrams, grams, kilograms, and metric tons, while time uses seconds, minutes, hours, and days. These multiples and sub-fractions make measuring everyday objects practical.",
+   "ex": "Measuring your exercise book length in centimetres and your pencil width in millimetres.",
+   "slip": "Some think you must always measure cloth in kilometres or tiny insects in metres.",
+   "key": "Multiples and sub-fractions scale standard units up or down for convenient measurement.",
+   "show": {
+    "k": "compare",
+    "title": "Length Units | Multipliers",
+    "a": [
+     "Kilometre",
+     "Metre",
+     "Centimetre",
+     "Millimetre"
+    ],
+    "b": [
+     "1000 metres",
+     "1 metre",
+     "1/100 metre",
+     "1/1000 metre"
+    ],
+    "c": [
+     "100000 cm",
+     "100 cm",
+     "10 mm",
+     "1 mm"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Different systems of units organize how we measure things",
+   "t": "People in different times used different units to measure length and weight. Old systems like MKS, FPS, and CGS grouped units by metres, feet, or centimetres. These systems helped people trade goods before the world agreed on one standard.",
+   "ex": "Old markets in Bangladesh sometimes measured length in yards while science labs used centimetres.",
+   "slip": "Many think the whole world always used the same measuring units.",
+   "key": "Various systems of units include MKS, FPS, and CGS.",
+   "show": {
+    "k": "compare",
+    "title": "Unit systems | Basic units used",
+    "a": [
+     "MKS system",
+     "FPS system",
+     "CGS system"
+    ],
+    "b": [
+     "Metre, kilogram, second",
+     "Foot, pound, second",
+     "Centimetre, gram, second"
+    ],
+    "c": [
+     "Used for large science",
+     "Used in British trade",
+     "Used for smaller objects"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The SI system gives the world one common set of units",
+   "t": "Countries agreed in 1960 to use one worldwide system called the SI system. It uses metre for length, kilogram for mass, second for time, kelvin for temperature, coulomb for electric charge, candela for luminous intensity, and mole for amount of matter. This stops confusion between traders everywhere.",
+   "ex": "A thermometer made in Japan and one made in Bangladesh both read temperature using the same SI rules.",
+   "slip": "Some believe every country still invents its own unique measuring units.",
+   "key": "The SI system was introduced in 1960 for worldwide use.",
+   "show": {
+    "k": "tree",
+    "title": "The SI system of units",
+    "a": [
+     "Length",
+     "Mass",
+     "Time",
+     "Temperature",
+     "Electric charge",
+     "Luminous intensity"
+    ],
+    "b": [
+     "Metre",
+     "Kilogram",
+     "Second",
+     "Kelvin",
+     "Coulomb",
+     "Candela"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The metre is the standard SI unit for measuring length",
+   "t": "Look at a long wooden classroom scale to see one metre length. Scientists originally fixed this unit length using a special metal rod kept cold at zero degrees celsius. This metre length stays the same everywhere on Earth.",
+   "ex": "Cloth merchants in Dhaka use a metal metre rod to measure cotton fabrics.",
+   "slip": "Some think a metre was chosen by random guessing rather than a strict metal bar.",
+   "key": "The unit of length is the metre.",
+   "p": 11
+  },
+  {
+   "h": "The kilogram is the standard SI unit of mass",
+   "t": "Hold a heavy metal block of one kilogram in your hand to feel its mass. The true standard mass for this kilogram is kept safely in a vault in Sevres, France. We write this unit simply as kg.",
+   "ex": "Buying potatoes at a kitchen market in Sylhet usually starts with a one kilogram metal weight.",
+   "slip": "Many confuse mass with weight, but mass stays the same everywhere.",
+   "key": "The SI unit of mass is the kilogram, written as kg.",
+   "p": 12
+  },
+  {
+   "h": "Larger and smaller mass units connect by factors of one thousand",
+   "t": "We use grams for light things, while big trucks carry loads measured in tons. Remember that 1 metric ton equals 10 quintals, 1 quintal equals 100 kilograms, 1 kilogram equals 1000 grams, and 1 gram equals 1000 milligrams. These steps let us measure tiny pills or giant rice bags easily.",
+   "ex": "A truck carrying 5 metric tons of jute from Rajshahi holds 50 quintals.",
+   "slip": "Some think 1 metric ton is equal to 100 kilograms instead of 1000 kilograms.",
+   "key": "1 kg equals 1000 grams and 1 metric ton equals 10 quintals.",
+   "show": {
+    "k": "flow",
+    "title": "Mass units scale",
+    "a": [
+     "Milligram",
+     "Gram",
+     "Kilogram",
+     "Quintal",
+     "Metric ton"
+    ],
+    "b": [
+     "Tiny medicine dose",
+     "One coin mass",
+     "Bag of sugar",
+     "100 kilograms",
+     "10 quintals"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The second is our base time unit with larger units for days",
+   "t": "Count one beat of your heart to feel the passing of one second. Larger units help us measure our daily life, where 1 day equals 24 hours, 1 hour equals 60 minutes, and 1 minute equals 60 seconds. These time blocks rule our school periods and games.",
+   "ex": "A school class period lasting 45 minutes equals 2700 seconds.",
+   "slip": "Some forget that time units use sixties except for hours in a day.",
+   "key": "Time uses seconds, minutes, hours, and days.",
+   "show": {
+    "k": "parts",
+    "title": "Units of time",
+    "a": [
+     "1 day",
+     "1 hour",
+     "1 minute"
+    ],
+    "b": [
+     "24 hours",
+     "60 minutes",
+     "60 seconds"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Accurate length measurement requires correct eye positioning and coin piling",
+   "t": "When reading a scale with a ruler, placing your eye at an angle causes parallax errors. You must position your eye directly above the correct mark. To find the thickness of a very thin coin, pile up 50 identical coins. Then measure the total height, and divide by fifty.",
+   "ex": "Measuring a wooden pencil by keeping your eye straight above the ruler mark.",
+   "slip": "Some look at ruler markings from the side, which gives a false measurement reading.",
+   "key": "Position your eye vertically above the scale mark to ensure accurate length readings.",
+   "show": {
+    "k": "flow",
+    "title": "Measuring Coin Thickness",
+    "a": [
+     "Pile coins",
+     "Measure height",
+     "Divide count"
+    ],
+    "b": [
+     "Stack 50 coins",
+     "Use a ruler",
+     "Total divided by 50"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-24-6911fd85.jpg",
+    "p": 13,
+    "w": 720,
+    "h": 196,
+    "cap": "Correct and wrong methods for measuring length"
+   }
+  },
+  {
+   "h": "We measure marble mass by balancing it with a standard weight",
+   "t": "Place a standard 100 gram weight on one pan of a small beam balance. Put glass marbles on the other pan until the beam rests level. This simple balance lets you find the mass of a small marble.",
+   "ex": "Weighing 10 glass marbles in a school lab gives their combined mass.",
+   "slip": "Many think counting items gives their mass without using a scale.",
+   "key": "Mass of a marble is found by balancing weights.",
+   "show": {
+    "k": "sum",
+    "title": "Finding marble mass",
+    "a": [
+     "100g weight on pan A",
+     "20 marbles on pan B",
+     "Beam balances level",
+     "Mass of one marble = 5g"
+    ],
+    "b": [
+     "Known standard mass",
+     "Unknown items added",
+     "Pans match equally",
+     "100g divided by 20"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "A sun clock shows time by tracking a stick shadow",
+   "t": "Push a straight vertical stick into open soil under bright sunlight. Mark the tip of the shadow on the ground every single hour. As the sun moves across the sky, the shadow moves like a clock hand.",
+   "ex": "Ancient people in Bangladesh used sundials before pocket watches were invented.",
+   "slip": "Some think shadows stay in the same spot all day long.",
+   "key": "A sun clock tracks time using shadow movement.",
+   "show": {
+    "k": "flow",
+    "title": "Making a sun clock",
+    "a": [
+     "Vertical stick",
+     "Morning shadow",
+     "Noon shadow",
+     "Hourly marks"
+    ],
+    "b": [
+     "Placed in sunlight",
+     "Long and pointing west",
+     "Short and pointing north",
+     "Tracks sun movement"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-26-cb4728e7.jpg",
+    "p": 13,
+    "w": 482,
+    "h": 620,
+    "cap": "Sun clock showing shadow of a stick"
+   }
+  },
+  {
+   "h": "Area and volume measure 2D and 3D space respectively",
+   "t": "To find how many books fit on your table, you calculate surface space by multiplying length by breadth. This gives rectangular area equal to length times breadth. To find space occupied by a 3D object like a brick, you multiply area by height. This gives volume equal to length times breadth times height.",
+   "ex": "Calculating the floor mat area of your bedroom by multiplying room length and breadth.",
+   "slip": "Some confuse area with volume, forgetting that volume includes height and 3D space.",
+   "key": "Area is length times breadth, while volume is length times breadth times height.",
+   "show": {
+    "k": "formula",
+    "title": "Rectangular Area",
+    "a": [
+     "A",
+     "l",
+     "b"
+    ],
+    "b": [
+     "Area",
+     "Length",
+     "Breadth"
+    ],
+    "c": [
+     "square metre",
+     "metre",
+     "metre"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Liquid volume uses litres and millilitres with simple conversions",
+   "t": "Pour water into a glass cylinder to measure its liquid volume in litres. Remember that 1000 cc equals 1 litre and 1 cc equals 1 millilitre. These units help measure milk, oil, and water accurately.",
+   "ex": "A small medicine bottle holding 50 cc contains 50 millilitres of syrup.",
+   "slip": "Some confuse weight units with liquid volume units.",
+   "key": "1000 cc equals 1 litre and 1 cc equals 1 millilitre.",
+   "show": {
+    "k": "formula",
+    "title": "Volume unit conversion",
+    "a": [
+     "1 litre",
+     "1 cc",
+     "1 millilitre"
+    ],
+    "b": [
+     "Equal to 1000 cubic centimetres",
+     "Cubic centimetre volume",
+     "Equal to 1 cc"
+    ],
+    "c": [
+     "l",
+     "cc",
+     "ml"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Irregular solid volume is measured by water displacement in a flask",
+   "t": "You cannot easily use a ruler to find the volume of an irregular stone. Instead, take water in a measuring flask, and note the initial water level. Then immerse the stone using a thread. The rise in water level equals the exact volume of the stone.",
+   "ex": "Dropping a glass marble into a graduated cylinder of water to find its volume.",
+   "slip": "Some forget to subtract the initial water level from the final water level.",
+   "key": "The volume of an irregular solid equals the water volume displaced in a measuring flask.",
+   "show": {
+    "k": "sum",
+    "title": "Stone Volume Calculation",
+    "a": [
+     "Final water level = 15 cc",
+     "Initial water level = 10 cc",
+     "Stone volume = 15 cc minus 10 cc = 5 cc"
+    ],
+    "b": [
+     "Water and stone combined",
+     "Water alone before dropping stone",
+     "Displaced water equals stone volume"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-29-a077556f.jpg",
+    "p": 15,
+    "w": 609,
+    "h": 396,
+    "cap": "Measuring volume of a solid by displacement"
+   }
+  },
+  {
+   "h": "Accurate liquid reading needs flat surfaces and correct eye level",
+   "t": "Set your measuring flask vertically on a flat table top so it does not tilt. Bend down until your eyes are exactly parallel to the curved water surface. This stops reading errors caused by looking from above or below.",
+   "ex": "Looking sideways at a milk measuring jar in a dairy shop gives the true amount.",
+   "slip": "Many look down from above into the flask and read the wrong water level.",
+   "key": "Place flasks flat and keep eyes parallel to water.",
+   "show": {
+    "k": "flow",
+    "title": "Reading a measuring flask",
+    "a": [
+     "Place flask",
+     "Level table",
+     "Bend down",
+     "Read mark"
+    ],
+    "b": [
+     "Stand it upright",
+     "Keep surface flat",
+     "Match eye level",
+     "View liquid bottom curve"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Liquids have definite volume but take the shape of their container",
+   "t": "Pour water from a round glass into a long narrow tube to see it change shape. Liquids have definite volume but no fixed shape, and are measured using line-marked measuring flasks. The liquid spreads to fill whatever container holds it.",
+   "ex": "Pouring cooking oil from a square tin into a round pan changes its shape.",
+   "slip": "Some think liquids change their volume when you pour them into new shapes.",
+   "key": "Liquids have fixed volume but no fixed shape.",
+   "show": {
+    "k": "compare",
+    "title": "Water in glass | Water in tube",
+    "a": [
+     "Container shape",
+     "Liquid volume",
+     "Measurement tool"
+    ],
+    "b": [
+     "Short and round",
+     "Stays one litre",
+     "Marked glass flask"
+    ],
+    "c": [
+     "Tall and narrow",
+     "Stays one litre",
+     "Marked glass flask"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-31-371ca8fc.jpg",
+    "p": 15,
+    "w": 720,
+    "h": 327,
+    "cap": "Measuring cylinders for liquid volume"
+   }
+  },
+  {
+   "h": "Temperature measures hotness and is recorded using clinical or laboratory thermometers",
+   "t": "Temperature tells us how hot or cold an object or body is, with kelvin as the SI unit. We use celsius or fahrenheit daily. A clinical thermometer contains a mercury column. It rises when placed under the armpit or tongue for one minute, measuring body fever.",
+   "ex": "Checking a patient's fever with a clinical thermometer marked from 94 to 108 degrees Fahrenheit.",
+   "slip": "Some think body temperature is measured in metres or kilograms instead of degrees.",
+   "key": "A thermometer's mercury column rises with temperature to measure heat or fever.",
+   "show": {
+    "k": "compare",
+    "title": "Clinical Thermometer | Lab Thermometer",
+    "a": [
+     "Scale range",
+     "Where used",
+     "Purpose"
+    ],
+    "b": [
+     "94 to 108 Fahrenheit",
+     "At home or hospital",
+     "Check human body fever"
+    ],
+    "c": [
+     "0 to 100 Celsius",
+     "In science lab",
+     "Measure liquid temperature"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "We need exact numbers to talk about size and amount",
+   "t": "Imagine you want to buy cloth in a market in Dhaka. If you say 'a little bit', the shopkeeper might give too much or too little. We need a standard way to measure things so everyone agrees on the same amount. This exact way of measuring is called measurement. Without it, trading and building things would be very confusing.",
+   "ex": "A tailor in Bogra needs to know the exact length of your shirt. He uses a tape to measure you correctly.",
+   "slip": "Some think measurement is just about using a ruler. It is actually about using a standard unit that everyone agrees on.",
+   "key": "Measurement gives us exact numbers we can agree on.",
+   "p": 16
+  },
+  {
+   "h": "Fundamental units are the basic building blocks of all measurements",
+   "t": "Try to measure the length of your desk using only your hand span, then ask a friend. You will get different numbers because hand spans differ. Science needs a standard base that never changes, so we use fundamental units like the metre for length. These basic units do not depend on any other units to be measured.",
+   "ex": "When tailor Rahim measures cloth in Dhaka, he must use metres so the shirt fits you correctly every time.",
+   "slip": "Students think any body part makes a good measuring tool. In fact, body parts change, so we need fixed fundamental units.",
+   "key": "Fundamental units are basic and do not depend on others.",
+   "show": {
+    "k": "tree",
+    "title": "Fundamental Units",
+    "a": [
+     "Length",
+     "Mass",
+     "Time"
+    ],
+    "b": [
+     "Metre",
+     "Kilogram",
+     "Second"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Derived units are made by combining fundamental units together",
+   "t": "Look at the floor of your classroom and think about how to find its total size. You multiply the length by the width, using the metre unit twice. Because this unit is made from fundamental units multiplied together, we call it a derived unit.",
+   "ex": "A fish pond in Sylhet that is five metres long and three metres wide has an area measured in square metres.",
+   "slip": "Some think every unit is independent. In fact, derived units come from multiplying or dividing fundamental units.",
+   "key": "Derived units are created by combining fundamental units.",
+   "show": {
+    "k": "flow",
+    "title": "Making a Derived Unit",
+    "a": [
+     "Measure length",
+     "Measure width",
+     "Multiply units",
+     "Get area unit"
+    ],
+    "b": [
+     "In metres",
+     "In metres",
+     "Metre times metre",
+     "Square metre"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "The International System of Units keeps measurements the same everywhere",
+   "t": "Imagine buying mangoes in Rajshahi using one local unit and selling them in Chattogram using another. Confusion happens because people do not agree on the size. Scientists created the SI system, meaning International System, so everyone in the world uses the exact same units.",
+   "ex": "A scientist in Dhaka shares data with a scientist in London using SI units so they understand each other.",
+   "slip": "Many believe every country has its own science units. In fact, the SI system unites the whole world under one standard.",
+   "key": "The SI system is the universal standard for all measurements.",
+   "show": {
+    "k": "compare",
+    "title": "Local Units | SI System",
+    "a": [
+     "Who uses it",
+     "Is it standard",
+     "Causes confusion"
+    ],
+    "b": [
+     "Only one village or town",
+     "No, it varies",
+     "Yes"
+    ],
+    "c": [
+     "The whole world",
+     "Yes, strictly defined",
+     "No"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Very heavy loads use large units like quintals and metric tons",
+   "t": "Weighing a small book in grams is easy, but weighing a truck full of rice is too hard with small numbers. To count huge amounts easily, we use larger units. One quintal equals one hundred kilograms, and one metric ton equals one thousand kilograms.",
+   "ex": "A large cargo boat crossing the Padma River carries fifty metric tons of jute to export overseas.",
+   "slip": "Students think kilograms can measure anything easily. In fact, very heavy loads need tons to keep numbers small.",
+   "key": "One metric ton equals one thousand kilograms.",
+   "show": {
+    "k": "formula",
+    "title": "Metric Ton and Quintal",
+    "a": [
+     "1 T",
+     "1 q",
+     "1 kg"
+    ],
+    "b": [
+     "One metric ton",
+     "One quintal",
+     "One kilogram"
+    ],
+    "c": [
+     "1000 kg",
+     "100 kg",
+     "1 kg"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "We use SI units like kilogram, metre, and second everywhere in science",
+   "t": "If people in Dhaka used one length unit and people in Rajshahi used another, trading would fail. The International System of Units, or SI, gives everyone the exact same standard. The SI unit of mass is the kilogram, the unit of length is the metre, and the unit of time is the second. Using these standard units lets scientists all over the world share their results clearly.",
+   "ex": "A physics teacher in Chattogram writes down an object's mass as 5 kg instead of local traditional weights.",
+   "slip": "Many think local units like maunds are enough for science. Science requires standard SI units so everyone understands.",
+   "key": "SI units like kilogram, metre, and second are universal scientific standards.",
+   "show": {
+    "k": "formula",
+    "title": "SI Base Units",
+    "a": [
+     "Kilogram",
+     "Metre",
+     "Second"
+    ],
+    "b": [
+     "Mass of an object",
+     "Length of a path",
+     "Duration of an event"
+    ],
+    "c": [
+     "kg",
+     "m",
+     "s"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Units have multiples and submultiples to measure very big or small things",
+   "t": "Measuring the distance from Dhaka to Cox's Bazar in centimetres would give a huge, confusing number. We use kilometre, which is a multiple, to make big lengths easy to write. Similarly, millimetres are submultiples used to measure tiny insects or small pencil tips. Multiples and submultiples are necessary so we can use convenient numbers for any size.",
+   "ex": "Measuring the thickness of a notebook page in millimetres instead of metres because a metre is far too big.",
+   "slip": "Some think we only need one standard unit size for everything. In fact, multiples and submultiples are needed for extreme sizes.",
+   "key": "Multiples and submultiples make very large or small measurements easy to read.",
+   "show": {
+    "k": "compare",
+    "title": "Multiples | Submultiples",
+    "a": [
+     "Used for",
+     "Example",
+     "Why used"
+    ],
+    "b": [
+     "Very large amounts",
+     "Kilometre for long roads",
+     "Avoids huge numbers"
+    ],
+    "c": [
+     "Very small amounts",
+     "Millimetre for tiny bugs",
+     "Avoids tiny fractions"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Measuring the volume of a rectangular block requires multiplying three length units",
+   "t": "Take a rectangular wooden pencil box on your desk and look at its three dimensions. To find how much space it occupies, you measure its length, width, and height. Measuring volume of a rectangular block requires the multiplication of these three units of length together. The resulting unit is cubic metres or cubic centimetres, which is a derived unit.",
+   "ex": "Finding the volume of a brick by multiplying its length of 20 cm, width of 10 cm, and height of 5 cm to get 1000 cubic cm.",
+   "slip": "Some think you only need to measure the flat area of a box to find its volume. Volume needs all three dimensions multiplied.",
+   "key": "Volume of a rectangular block requires multiplying three units of length.",
+   "show": {
+    "k": "sum",
+    "title": "Volume of block with length 5cm, width 2cm, height 3cm",
+    "a": [
+     "Volume = length × width × height",
+     "Volume = 5 cm × 2 cm × 3 cm",
+     "Volume = 30 cubic cm"
+    ],
+    "b": [
+     "Formula for rectangular block volume",
+     "Substitute given side lengths",
+     "Multiply numbers and units together"
+    ]
+   },
+   "p": 17,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-40-d2c7e8dd.jpg",
+    "p": 17,
+    "w": 282,
+    "h": 237,
+    "cap": "Rectangular block for volume measurement"
+   }
+  },
+  {
+   "h": "We find stone volume by dropping it into a measuring cylinder with water",
+   "t": "An irregular stone like a pebble has sides that are hard to measure with a straight ruler. Drop the stone into a glass measuring cylinder filled partly with water and watch the water level rise. The stone pushes aside water equal to its own volume, so the volume of the stone equals the final water level minus the start level. This clever method lets us measure odd shapes easily.",
+   "ex": "Finding the volume of a glass marble by seeing water rise from 30 ml to 38 ml in a lab cylinder in Rajshahi.",
+   "slip": "Some think you cannot find the volume of a curved stone. You find it by measuring the water it pushes out.",
+   "key": "Stone volume is found by subtracting initial water level from final level in a cylinder.",
+   "show": {
+    "k": "flow",
+    "title": "Finding stone volume in a cylinder",
+    "a": [
+     "Note start water level",
+     "Drop stone in water",
+     "Read new water level",
+     "Subtract start from end"
+    ],
+    "b": [
+     "Example: 50 ml",
+     "Water level goes up to 65 ml",
+     "New level is 65 ml",
+     "65 ml - 50 ml = 15 ml stone volume"
+    ]
+   },
+   "p": 17,
+   "pic": {
+    "f": "1ejVFcgXwBMwvStqBJUO3DV5buL7x8KIj/p/1-41-02c3534b.jpg",
+    "p": 17,
+    "w": 315,
+    "h": 375,
+    "cap": "Measuring stone volume in a cylinder"
+   }
+  },
+  {
+   "h": "We can convert metric units like metric tons to kilograms using simple multiplication",
+   "t": "When a big truck brings rice to a Dhaka warehouse, its heavy load is measured in metric tons. One metric ton is equal to one thousand kilograms because the prefix kilo means one thousand. To convert metric tons to kilograms, you simply multiply the number of tons by one thousand. This lets us compare different heavy masses using the exact same unit.",
+   "ex": "Converting a 5 metric ton elephant weight to 5000 kilograms so scientists can compare it easily.",
+   "slip": "Some think a metric ton is the same as a normal ton in local markets. The SI metric ton is always exactly 1000 kg.",
+   "key": "One metric ton equals one thousand kilograms, converted by multiplying by 1000.",
+   "show": {
+    "k": "sum",
+    "title": "Convert 3 metric tons to kilograms",
+    "a": [
+     "3 metric tons = 3 × 1000 kg",
+     "3000 kg"
+    ],
+    "b": [
+     "One metric ton is 1000 kg",
+     "Product gives mass in kg"
+    ]
+   },
+   "p": 18
+  }
+ ],
+ "words": [
+  {
+   "w": "Science",
+   "m": "Specialized knowledge about nature and natural phenomena obtained through experiments."
+  },
+  {
+   "w": "Hypothesis",
+   "m": "A probable decision or educated guess made in the light of existing information."
+  },
+  {
+   "w": "Measurement",
+   "m": "The process of determining the ratio of a physical quantity using a standard unit."
+  },
+  {
+   "w": "Fundamental units",
+   "m": "The seven basic independent units like metre, kilogram, and second."
+  },
+  {
+   "w": "Derived units",
+   "m": "Combined units formed by multiplying two or more fundamental units together."
+  },
+  {
+   "w": "SI system",
+   "m": "The International System of Units introduced in 1960 for worldwide uniformity."
+  },
+  {
+   "w": "Volume",
+   "m": "The amount of 3D space occupied by a body, calculated as length times breadth times height."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is science?",
+   "a": "Knowledge about nature and natural phenomena obtained through experiments and observations."
+  },
+  {
+   "q": "What is a hypothesis?",
+   "a": "A probable decision or tentative answer formulated before conducting an experiment."
+  },
+  {
+   "q": "What is the SI unit of length?",
+   "a": "Metre"
+  },
+  {
+   "q": "What is the SI unit of mass?",
+   "a": "Kilogram"
+  },
+  {
+   "q": "What is the SI unit of time?",
+   "a": "Second"
+  },
+  {
+   "q": "How is rectangular area calculated?",
+   "a": "Length multiplied by breadth"
+  },
+  {
+   "q": "How is volume calculated?",
+   "a": "Length multiplied by breadth multiplied by height"
+  },
+  {
+   "q": "What instrument measures body temperature?",
+   "a": "Clinical thermometer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is considered true science?",
+   "o": [
+    "An imaginary story about rainfall",
+    "A verified explanation supported by experiments",
+    "A guess told by an elder person",
+    "A daydream about natural events"
+   ],
+   "a": 1,
+   "why": "Scientific knowledge must be obtained or supported by experiments and data, making option 1 correct.",
+   "p": 7,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What is an essential part of having a scientific attitude?",
+   "o": [
+    "Refusing to listen to others",
+    "Admitting one's own mistakes",
+    "Guessing answers without thinking",
+    "Ignoring data from experiments"
+   ],
+   "a": 1,
+   "why": "Admitting mistakes and valuing others' opinions define a scientific mindset.",
+   "p": 7,
+   "lv": 1,
+   "s": 6
+  },
+  {
+   "q": "What comes immediately after gathering information in the scientific process?",
+   "o": [
+    "Dissemination of findings",
+    "Probable result or hypothesis",
+    "Publication on bulletin board",
+    "Acceptance of findings"
+   ],
+   "a": 1,
+   "why": "After gathering information, scientists formulate a hypothesis or probable result.",
+   "p": 8,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "In an experiment testing plant growth with water, what must be done with other conditions?",
+   "o": [
+    "Change all conditions randomly",
+    "Keep all other conditions constant",
+    "Remove sunlight completely from both",
+    "Use different soils in each pot"
+   ],
+   "a": 1,
+   "why": "Only one variable should change while all other conditions remain constant.",
+   "p": 8,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "Why do we use a standard unit of measurement?",
+   "o": [
+    "To make measurements different for everyone",
+    "To remove differences caused by personal body measurements",
+    "To make calculations harder",
+    "To avoid using numbers"
+   ],
+   "a": 1,
+   "why": "Standard units remove discrepancies like differing hand or foot sizes.",
+   "p": 10,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Which of the following is a fundamental unit in the SI system?",
+   "o": [
+    "Square metre",
+    "Cubic metre",
+    "Kilogram",
+    "Newton"
+   ],
+   "a": 2,
+   "why": "Kilogram is one of the seven fundamental units, while square metre and cubic metre are derived.",
+   "p": 10,
+   "lv": 1,
+   "s": 15
+  },
+  {
+   "q": "Why is the unit of volume considered a derived unit?",
+   "o": [
+    "It is measured directly with one instrument",
+    "It is formed by multiplying three units of length",
+    "It has no relation to length",
+    "It is a fundamental SI unit"
+   ],
+   "a": 1,
+   "why": "Volume is length times breadth times height, combining three length units.",
+   "p": 11,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "How many metres are equal to 1 kilometre?",
+   "o": [
+    "10 metres",
+    "100 metres",
+    "1,000 metres",
+    "10,000 metres"
+   ],
+   "a": 2,
+   "why": "1 kilometre is defined as exactly 1,000 metres.",
+   "p": 12,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "What error happens if you view a ruler scale from an angle instead of directly above?",
+   "o": [
+    "Parallax error in length reading",
+    "Temperature increase",
+    "Mass reduction",
+    "Volume expansion"
+   ],
+   "a": 0,
+   "why": "Viewing from the side causes parallax errors in reading the correct measurement.",
+   "p": 13,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "If a study room has a length of 10 metres and breadth of 4 metres, what is its area?",
+   "o": [
+    "14 square metres",
+    "40 square metres",
+    "4 square metres",
+    "100 square metres"
+   ],
+   "a": 1,
+   "why": "Area is length times breadth, so 10 times 4 equals 40 square metres.",
+   "p": 14,
+   "lv": 3,
+   "s": 27
+  },
+  {
+   "q": "A measuring flask water level is 10 cc. After dropping a stone, the water level rises to 15 cc. What is the stone's volume?",
+   "o": [
+    "5 cc",
+    "10 cc",
+    "15 cc",
+    "25 cc"
+   ],
+   "a": 0,
+   "why": "Volume of the stone is the difference: 15 cc minus 10 cc equals 5 cc.",
+   "p": 15,
+   "lv": 3,
+   "s": 29
+  },
+  {
+   "q": "What liquid inside a clinical thermometer rises when temperature increases?",
+   "o": [
+    "Water",
+    "Mercury",
+    "Oil",
+    "Milk"
+   ],
+   "a": 1,
+   "why": "Clinical thermometers use a mercury column inside glass to show temperature changes.",
+   "p": 16,
+   "lv": 1,
+   "s": 32
+  },
+  {
+   "q": "Which year was the International System of Units (SI) introduced for worldwide use?",
+   "o": [
+    "1875",
+    "1947",
+    "1960",
+    "2000"
+   ],
+   "a": 2,
+   "why": "The SI system was introduced for all countries in 1960.",
+   "p": 11,
+   "lv": 1,
+   "s": 15
+  },
+  {
+   "q": "What is the mass of 1 metric ton in quintals?",
+   "o": [
+    "1 quintal",
+    "10 quintals",
+    "100 quintals",
+    "1,000 quintals"
+   ],
+   "a": 1,
+   "why": "1 metric ton is equal to 10 quintals.",
+   "p": 12,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "If you want to find the thickness of a single 50 paisa coin using a ruler, what is the best method?",
+   "o": [
+    "Measure one coin directly with a blurry eye",
+    "Make a pile of many coins, measure total height, and divide by the number of coins",
+    "Guess the thickness",
+    "Weigh the coin on a balance"
+   ],
+   "a": 1,
+   "why": "Piling up coins and dividing total height by the number of coins gives an accurate average thickness.",
+   "p": 13,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "Which unit is used in the CGS system for volume?",
+   "o": [
+    "Cubic metre",
+    "Cubic centimetre (cc)",
+    "Kilogram",
+    "Kelvin"
+   ],
+   "a": 1,
+   "why": "In the CGS system, the unit of volume is cubic-centimetre or cc.",
+   "p": 14,
+   "lv": 1,
+   "s": 16
+  }
+ ],
+ "fill": [],
+ "match": [
+  [
+   "Length",
+   "Metre"
+  ],
+  [
+   "Mass",
+   "Kilogram"
+  ],
+  [
+   "Time",
+   "Second"
+  ],
+  [
+   "Temperature",
+   "Kelvin"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Fundamental Units",
+   "Derived Units"
+  ],
+  "items": [
+   [
+    "Metre",
+    0
+   ],
+   [
+    "Kilogram",
+    0
+   ],
+   [
+    "Second",
+    0
+   ],
+   [
+    "Square metre",
+    1
+   ],
+   [
+    "Cubic metre",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of the Scientific Process",
+  "items": [
+   "Selection of question or problem",
+   "Gathering information",
+   "Probable result or hypothesis",
+   "Planning of experiment",
+   "Observation and data collection",
+   "Analysis of collected data"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rafi wants to find the volume of an irregular stone using a measuring flask containing water.",
+   "parts": [
+    {
+     "q": "What is the SI unit of volume?",
+     "m": 1,
+     "a": "Cubic-metre"
+    },
+    {
+     "q": "Why is a standard unit necessary in measurement?",
+     "m": 2,
+     "a": "A standard unit is necessary to remove differences and confusions in measurement caused by varying personal units like hand spans."
+    },
+    {
+     "q": "If the initial water level is 20 cc and the water level after dropping the stone is 35 cc, calculate the volume of the stone.",
+     "m": 3,
+     "a": "Volume of stone equals final water level minus initial water level, which is 35 cc minus 20 cc equals 15 cc."
+    },
+    {
+     "q": "Explain two precautions Rafi must take while recording readings from the measuring flask.",
+     "m": 4,
+     "a": "Firstly, the measuring flask must be placed vertically on a plane surface. Secondly, Rafi must position his eyes parallel to the water surface at the time of taking the reading to avoid parallax errors."
+    }
+   ]
+  },
+  {
+   "stem": "Farhan measures his study room and finds its length is 10 metres and area is 40 square metres.",
+   "parts": [
+    {
+     "q": "What is the SI unit of length?",
+     "m": 1,
+     "a": "Metre"
+    },
+    {
+     "q": "What type of unit is the unit of area? Explain.",
+     "m": 2,
+     "a": "The unit of area is a derived unit because it is formed by multiplying two units of length together."
+    },
+    {
+     "q": "Determine the breadth of Farhan's study room.",
+     "m": 3,
+     "a": "Rectangular area equals length times breadth. Therefore, breadth equals area divided by length, which is 40 square metres divided by 10 metres equals 4 metres."
+    },
+    {
+     "q": "Explain why accurate measurement is essential in our daily life.",
+     "m": 4,
+     "a": "Accurate measurement is essential in daily life for purchasing groceries, making clothes, timing classes, building houses, cooking with exact spice amounts, and manufacturing and taking life-saving medicines safely."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How would you measure the length of your classroom if you did not have a standard metre scale?",
+  "Why is it important to keep all conditions constant except water when testing plant growth?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 14,
+   "title": "What do you do?",
+   "text": "You want to buy cloth for a new shirt at the village market, but the shopkeeper uses his arm instead of a metre rod.",
+   "options": [
+    {
+     "t": "Accept his arm measurement",
+     "ok": false,
+     "say": "Your shirt might turn out too small or too big because arm lengths differ."
+    },
+    {
+     "t": "Ask for a standard metre rod",
+     "ok": true,
+     "say": "Great! A standard metre gives the exact same length anywhere in the world."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 15,
+   "title": "tap everything that is a fundamental unit",
+   "text": "Choose the units that cannot be broken down further.",
+   "options": [
+    {
+     "t": "Metre",
+     "ok": true,
+     "say": "Yes, length is a fundamental unit."
+    },
+    {
+     "t": "Square metre",
+     "ok": false,
+     "say": "No, this is a derived unit made of two lengths."
+    },
+    {
+     "t": "Kilogram",
+     "ok": true,
+     "say": "Yes, mass is a fundamental unit."
+    },
+    {
+     "t": "Second",
+     "ok": true,
+     "say": "Yes, time is a fundamental unit."
+    },
+    {
+     "t": "Cubic metre",
+     "ok": false,
+     "say": "No, this is a derived volume unit."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.2,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 15,
+   "x": 0.5,
+   "y": 0.4,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 16,
+   "x": 0.5,
+   "y": 0.68,
+   "k": "q",
+   "i": 11
+  }
+ ]
+}
