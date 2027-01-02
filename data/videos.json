@@ -124,16 +124,16 @@
   "d": "2027-01-02",
   "n": 10
  },
- "waiting": 76,
+ "waiting": 78,
  "skipped": {
   "en": 0,
   "weak": 1,
   "hidden": 0,
-  "voice": 123,
+  "voice": 121,
   "soon": 48
  },
  "state": "limit",
- "at": "2027-01-02T15:28:28.126Z",
+ "at": "2027-01-02T15:30:32.768Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -158,13 +158,83 @@
   ]
  },
  "ready": {
-  "1-dltT4ZYDatJtPQGqgOM93Q723FL-wTE:1": {
-   "at": "2027-01-02T01:44:36.182Z",
+  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh:1": {
+   "at": "2027-01-01T21:00:46.639Z",
+   "sec": [
+    277,
+    339
+   ],
+   "took": 65,
+   "cores": 4
+  },
+  "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY:1": {
+   "at": "2027-01-01T21:14:10.782Z",
    "sec": [
     479,
-    491
+    413,
+    380
    ],
-   "took": 118,
+   "took": 192,
+   "cores": 4
+  },
+  "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti:1": {
+   "at": "2027-01-01T21:39:28.300Z",
+   "sec": [
+    563,
+    493,
+    534
+   ],
+   "took": 503,
+   "cores": 4
+  },
+  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6:1": {
+   "at": "2027-01-01T21:52:36.535Z",
+   "sec": [
+    519,
+    539,
+    462
+   ],
+   "took": 530,
+   "cores": 4
+  },
+  "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK:1": {
+   "at": "2027-01-01T22:20:09.092Z",
+   "sec": [
+    440
+   ],
+   "took": 58,
+   "cores": 4
+  },
+  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr:1": {
+   "at": "2027-01-01T22:26:56.318Z",
+   "sec": [
+    321
+   ],
+   "took": 40,
+   "cores": 4
+  },
+  "1FD6BRuXHsmOatZdo-GIKZ2U76WMJk5ns:1": {
+   "at": "2027-01-01T22:31:13.243Z",
+   "sec": [
+    285
+   ],
+   "took": 37,
+   "cores": 4
+  },
+  "1JjfWj773DYucsu_eRFsujNceZZU-XQZe:1": {
+   "at": "2027-01-01T22:42:14.781Z",
+   "sec": [
+    433
+   ],
+   "took": 171,
+   "cores": 4
+  },
+  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M:1": {
+   "at": "2027-01-01T22:44:57.795Z",
+   "sec": [
+    288
+   ],
+   "took": 35,
    "cores": 4
   },
   "11osUVZ660vAZuwqfXUfi1cphng8SATlj:1": {
@@ -175,40 +245,13 @@
    "took": 28,
    "cores": 4
   },
-  "11oy9f-H9wr7ybuOzh2t2fAEUWcxPs0i0:1": {
-   "at": "2027-01-02T03:44:57.390Z",
+  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf:1": {
+   "at": "2027-01-01T23:05:54.094Z",
    "sec": [
-    391
+    481,
+    444
    ],
-   "took": 47,
-   "cores": 4
-  },
-  "14dVD8wr3oNC3c2euW03vYAOiv82YwPUB:1": {
-   "at": "2027-01-02T10:09:16.133Z",
-   "sec": [
-    346,
-    335,
-    382
-   ],
-   "took": 121,
-   "cores": 4
-  },
-  "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g:1": {
-   "at": "2027-01-02T08:34:04.452Z",
-   "sec": [
-    483,
-    577,
-    579
-   ],
-   "took": 518,
-   "cores": 4
-  },
-  "16WeIe_yVinQJndXOIKvx_rC6sJIAW6hr:1": {
-   "at": "2027-01-02T04:08:15.014Z",
-   "sec": [
-    286
-   ],
-   "took": 35,
+   "took": 358,
    "cores": 4
   },
   "17q5Hpf_GNq3H8IgIIfYwvtBtqZ9MOv_b:1": {
@@ -218,6 +261,96 @@
     441
    ],
    "took": 394,
+   "cores": 4
+  },
+  "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK:1": {
+   "at": "2027-01-01T23:25:14.222Z",
+   "sec": [
+    470,
+    422
+   ],
+   "took": 289,
+   "cores": 4
+  },
+  "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd:1": {
+   "at": "2027-01-01T23:51:18.960Z",
+   "sec": [
+    362,
+    440
+   ],
+   "took": 285,
+   "cores": 4
+  },
+  "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3:1": {
+   "at": "2027-01-02T00:08:28.328Z",
+   "sec": [
+    343,
+    388
+   ],
+   "took": 91,
+   "cores": 4
+  },
+  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp:1": {
+   "at": "2027-01-02T00:28:07.042Z",
+   "sec": [
+    339,
+    315
+   ],
+   "took": 80,
+   "cores": 4
+  },
+  "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf:1": {
+   "at": "2027-01-02T00:53:15.117Z",
+   "sec": [
+    477,
+    416
+   ],
+   "took": 694,
+   "cores": 4
+  },
+  "1r7YPakhshZ2hFdcXKd7YEGAb0jLobmyS:1": {
+   "at": "2027-01-02T01:18:54.361Z",
+   "sec": [
+    498,
+    534
+   ],
+   "took": 713,
+   "cores": 4
+  },
+  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi:1": {
+   "at": "2027-01-02T01:21:22.367Z",
+   "sec": [
+    543,
+    460
+   ],
+   "took": 121,
+   "cores": 4
+  },
+  "1cWVHe0b2_dMhpqpEdQel8Mz_KJfVGtKV:1": {
+   "at": "2027-01-02T01:32:07.859Z",
+   "sec": [
+    509,
+    414
+   ],
+   "took": 820,
+   "cores": 4
+  },
+  "1-dltT4ZYDatJtPQGqgOM93Q723FL-wTE:1": {
+   "at": "2027-01-02T01:44:36.182Z",
+   "sec": [
+    479,
+    491
+   ],
+   "took": 118,
+   "cores": 4
+  },
+  "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC:1": {
+   "at": "2027-01-02T01:57:28.370Z",
+   "sec": [
+    284,
+    275
+   ],
+   "took": 55,
    "cores": 4
   },
   "180Qb4w0afqIXC3BNnf0hNOYI3a5ld98M:1": {
@@ -230,23 +363,227 @@
    "took": 301,
    "cores": 4
   },
-  "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE:1": {
-   "at": "2027-01-02T09:06:13.295Z",
+  "1Z5HwPMDBDws7V1sZElU5MJMGxSO24hTQ:1": {
+   "at": "2027-01-02T03:09:09.824Z",
    "sec": [
-    285,
-    366,
-    361
+    462,
+    410,
+    356
+   ],
+   "took": 696,
+   "cores": 4
+  },
+  "1PuyFEgfGgrFQoSoBQvCXtOyaSpXkmQjb:2": {
+   "at": "2027-01-02T03:26:49.660Z",
+   "sec": [
+    528
+   ],
+   "took": 77,
+   "cores": 4
+  },
+  "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3:1": {
+   "at": "2027-01-02T03:37:54.063Z",
+   "sec": [
+    591
+   ],
+   "took": 296,
+   "cores": 4
+  },
+  "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH:1": {
+   "at": "2027-01-02T03:39:13.890Z",
+   "sec": [
+    484
+   ],
+   "took": 61,
+   "cores": 4
+  },
+  "11oy9f-H9wr7ybuOzh2t2fAEUWcxPs0i0:1": {
+   "at": "2027-01-02T03:44:57.390Z",
+   "sec": [
+    391
+   ],
+   "took": 47,
+   "cores": 4
+  },
+  "1TMp8MQbuD9QYH8i5YuNkcnpG87DfvAyJ:1": {
+   "at": "2027-01-02T03:47:54.763Z",
+   "sec": [
+    390
+   ],
+   "took": 48,
+   "cores": 4
+  },
+  "1fp7q4q91Bv80k_9W1ov_AoYUUl4fzhAM:1": {
+   "at": "2027-01-02T03:53:25.623Z",
+   "sec": [
+    573
+   ],
+   "took": 70,
+   "cores": 4
+  },
+  "16WeIe_yVinQJndXOIKvx_rC6sJIAW6hr:1": {
+   "at": "2027-01-02T04:08:15.014Z",
+   "sec": [
+    286
+   ],
+   "took": 35,
+   "cores": 4
+  },
+  "1nXq4NjK9e8wGRD2zzPpy-iLRbVgTpW82:1": {
+   "at": "2027-01-02T04:15:56.209Z",
+   "sec": [
+    397,
+    324
+   ],
+   "took": 95,
+   "cores": 4
+  },
+  "1WWpLlAkrcUsg8LuOBtmUsoGluIiQTwKo:1": {
+   "at": "2027-01-02T04:23:33.956Z",
+   "sec": [
+    320,
+    316
+   ],
+   "took": 84,
+   "cores": 4
+  },
+  "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD:1": {
+   "at": "2027-01-02T04:27:53.202Z",
+   "sec": [
+    325,
+    347
+   ],
+   "took": 85,
+   "cores": 4
+  },
+  "1oQd7Zkur5zaH8_CpCzD8Uw7DXJ_s1a_p:1": {
+   "at": "2027-01-02T04:45:53.657Z",
+   "sec": [
+    342,
+    356
+   ],
+   "took": 90,
+   "cores": 4
+  },
+  "1jnl0jV1QumQ-89CnSxQY90ttT31ckjlY:1": {
+   "at": "2027-01-02T05:06:11.036Z",
+   "sec": [
+    288,
+    369
+   ],
+   "took": 83,
+   "cores": 4
+  },
+  "1Ij3KK3EaODgNea5jL45fe1LBpbmvLvAm:2": {
+   "at": "2027-01-02T05:12:58.099Z",
+   "sec": [
+    314,
+    313
+   ],
+   "took": 78,
+   "cores": 4
+  },
+  "1QjWXfSpoPDFG6PMDPQDxPybosuG-kO8L:1": {
+   "at": "2027-01-02T05:27:31.829Z",
+   "sec": [
+    414,
+    504
+   ],
+   "took": 118,
+   "cores": 4
+  },
+  "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ:1": {
+   "at": "2027-01-02T05:43:58.281Z",
+   "sec": [
+    484,
+    440
    ],
    "took": 116,
    "cores": 4
   },
-  "1Bn9KWslTpmJ0-dyqbWMoDT0hiiH2hSnC:1": {
-   "at": "2027-01-02T01:57:28.370Z",
+  "1RDc8NE8MxUSREQ1MLh5lxTFKltlpi2DL:1": {
+   "at": "2027-01-02T06:08:54.941Z",
    "sec": [
-    284,
-    275
+    543,
+    510
    ],
-   "took": 55,
+   "took": 134,
+   "cores": 4
+  },
+  "1NFPUkVodkruItC_WjjJZcfn8gARIMECd:1": {
+   "at": "2027-01-02T06:36:14.098Z",
+   "sec": [
+    536,
+    552
+   ],
+   "took": 136,
+   "cores": 4
+  },
+  "1ztijpNtD0nQES-zywT7NsekAH7-EzDw3:1": {
+   "at": "2027-01-02T06:46:37.157Z",
+   "sec": [
+    438,
+    480
+   ],
+   "took": 114,
+   "cores": 4
+  },
+  "1_aRbyra6egJjVAyu8pBsp6hThqqaN0YW:1": {
+   "at": "2027-01-02T07:08:16.306Z",
+   "sec": [
+    573,
+    612
+   ],
+   "took": 343,
+   "cores": 4
+  },
+  "1xc5xOZV_fSFcLqarZxwNDRFs3en3eYuz:1": {
+   "at": "2027-01-02T07:59:43.894Z",
+   "sec": [
+    429,
+    453,
+    530
+   ],
+   "took": 371,
+   "cores": 4
+  },
+  "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0:1": {
+   "at": "2027-01-02T08:08:58.950Z",
+   "sec": [
+    364,
+    458,
+    460
+   ],
+   "took": 166,
+   "cores": 4
+  },
+  "14rY-6PhadSW7TT1jNbQwIzAaepH5MG6g:1": {
+   "at": "2027-01-02T08:34:04.452Z",
+   "sec": [
+    483,
+    577,
+    579
+   ],
+   "took": 518,
+   "cores": 4
+  },
+  "1YDuofM_20v4mL6UM6jG5qiBm2IFmlXeb:1": {
+   "at": "2027-01-02T08:41:22.085Z",
+   "sec": [
+    315,
+    404,
+    334
+   ],
+   "took": 99,
+   "cores": 4
+  },
+  "1JaERhupmf-kCDHjAz77t7RKy7vAPTLo8:1": {
+   "at": "2027-01-02T08:52:04.107Z",
+   "sec": [
+    328,
+    357
+   ],
+   "took": 77,
    "cores": 4
   },
   "1BoWwbX4morW9KHCCuQVGhluwtLQmDSBl:1": {
@@ -258,12 +595,14 @@
    "took": 81,
    "cores": 4
   },
-  "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK:1": {
-   "at": "2027-01-01T22:20:09.092Z",
+  "1a0TAa-98DuFsw2yG1DuwFtobhJlV95aE:1": {
+   "at": "2027-01-02T09:06:13.295Z",
    "sec": [
-    440
+    285,
+    366,
+    361
    ],
-   "took": 58,
+   "took": 116,
    "cores": 4
   },
   "1bYZ6EKC19Q1Gv7OX_yQr8kRzpx9xFhcv:1": {
@@ -276,12 +615,100 @@
    "took": 628,
    "cores": 4
   },
-  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M:1": {
-   "at": "2027-01-01T22:44:57.795Z",
+  "1raf7-yWoW8S-2uyBEmKtSFydICkY24vM:1": {
+   "at": "2027-01-02T09:40:48.529Z",
    "sec": [
-    288
+    473,
+    402,
+    533
    ],
-   "took": 35,
+   "took": 127,
+   "cores": 4
+  },
+  "14dVD8wr3oNC3c2euW03vYAOiv82YwPUB:1": {
+   "at": "2027-01-02T10:09:16.133Z",
+   "sec": [
+    346,
+    335,
+    382
+   ],
+   "took": 121,
+   "cores": 4
+  },
+  "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP:1": {
+   "at": "2027-01-02T10:54:20.688Z",
+   "sec": [
+    374,
+    349,
+    310
+   ],
+   "took": 114,
+   "cores": 4
+  },
+  "1Xaeh3jL2j_Vb-NzS8bjBRJi6yrfBR9Vx:1": {
+   "at": "2027-01-02T11:11:40.218Z",
+   "sec": [
+    426,
+    436,
+    493
+   ],
+   "took": 157,
+   "cores": 4
+  },
+  "1qRP_0VDvqCyYDhkCX9mksfWKhGQNVtOV:1": {
+   "at": "2027-01-02T11:31:17.712Z",
+   "sec": [
+    481,
+    367,
+    381
+   ],
+   "took": 121,
+   "cores": 4
+  },
+  "1W2cPX4XKw_AFwgrVf00uyr3oyRaYaiVe:1": {
+   "at": "2027-01-02T12:01:38.361Z",
+   "sec": [
+    400,
+    459,
+    337
+   ],
+   "took": 133,
+   "cores": 4
+  },
+  "1zUYbU537NO8fSeqQgNOvrPCt5OMdbMGo:1": {
+   "at": "2027-01-02T12:41:35.125Z",
+   "sec": [
+    349,
+    365,
+    413
+   ],
+   "took": 293,
+   "cores": 4
+  },
+  "1zbwIPSDM-ZrtoOWAC5Fh5uz3tde8OVIT:1": {
+   "at": "2027-01-02T13:37:14.909Z",
+   "sec": [
+    589,
+    614,
+    490
+   ],
+   "took": 872,
+   "cores": 4
+  },
+  "1U5nZs-K4E3pYkBFehPdr85ew3l2ahVFa:1": {
+   "at": "2027-01-02T14:03:59.533Z",
+   "sec": [
+    586
+   ],
+   "took": 69,
+   "cores": 4
+  },
+  "1uydJyH8HjT1lgeFHpjiL6p0xcRlsRGql:1": {
+   "at": "2027-01-02T14:06:55.011Z",
+   "sec": [
+    355
+   ],
+   "took": 53,
    "cores": 4
   },
   "1Cv232kDl_jlDS8hTd-N-U4QeVKWou_9S:1": {
@@ -292,13 +719,49 @@
    "took": 60,
    "cores": 4
   },
-  "1cWVHe0b2_dMhpqpEdQel8Mz_KJfVGtKV:1": {
-   "at": "2027-01-02T01:32:07.859Z",
+  "1o53bpMR9cDxJVngpHst8Q4qpIJFB8buH:1": {
+   "at": "2027-01-02T14:22:07.824Z",
    "sec": [
-    509,
-    414
+    311,
+    378
    ],
-   "took": 820,
+   "took": 94,
+   "cores": 4
+  },
+  "1PZ-CQQyOXYxQwGp8O5tciR91ThfuIuSq:1": {
+   "at": "2027-01-02T14:33:27.380Z",
+   "sec": [
+    480,
+    448
+   ],
+   "took": 114,
+   "cores": 4
+  },
+  "1yCTVxMsT0ArM1RQRxWlNoNlG6mXQ7QtN:1": {
+   "at": "2027-01-02T14:55:45.252Z",
+   "sec": [
+    426,
+    328
+   ],
+   "took": 93,
+   "cores": 4
+  },
+  "1lXJlDj0oNKSKqLeQlBwJN9Pq2ZCooQaN:1": {
+   "at": "2027-01-02T15:19:05.797Z",
+   "sec": [
+    504,
+    421
+   ],
+   "took": 89,
+   "cores": 4
+  },
+  "1no194Cu3J30Fb5xdo7vGARsUrg3phNjC:1": {
+   "at": "2027-01-02T15:19:40.607Z",
+   "sec": [
+    528,
+    553
+   ],
+   "took": 133,
    "cores": 4
   },
   "1DbGzdD085o5V-1XAP_-6rsAkXbAtbZJj:1": {
@@ -319,59 +782,6 @@
    "took": 88,
    "cores": 4
   },
-  "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3:1": {
-   "at": "2027-01-02T03:37:54.063Z",
-   "sec": [
-    591
-   ],
-   "took": 296,
-   "cores": 4
-  },
-  "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY:1": {
-   "at": "2027-01-01T21:14:10.782Z",
-   "sec": [
-    479,
-    413,
-    380
-   ],
-   "took": 192,
-   "cores": 4
-  },
-  "1f-SaCLISw3QMMjtArfN7SQOOfdVOhzaP:1": {
-   "at": "2027-01-02T10:54:20.688Z",
-   "sec": [
-    374,
-    349,
-    310
-   ],
-   "took": 114,
-   "cores": 4
-  },
-  "1FD6BRuXHsmOatZdo-GIKZ2U76WMJk5ns:1": {
-   "at": "2027-01-01T22:31:13.243Z",
-   "sec": [
-    285
-   ],
-   "took": 37,
-   "cores": 4
-  },
-  "1fp7q4q91Bv80k_9W1ov_AoYUUl4fzhAM:1": {
-   "at": "2027-01-02T03:53:25.623Z",
-   "sec": [
-    573
-   ],
-   "took": 70,
-   "cores": 4
-  },
-  "1g3Pgp6shk5_kd9u7pbYUw_qlFH-yXUCf:1": {
-   "at": "2027-01-02T00:53:15.117Z",
-   "sec": [
-    477,
-    416
-   ],
-   "took": 694,
-   "cores": 4
-  },
   "1GhYYCOrVcWsM492g8V2_73Tt2MIlaLAT:1": {
    "at": "2027-01-02T15:23:31.736Z",
    "sec": [
@@ -379,51 +789,6 @@
     360
    ],
    "took": 62,
-   "cores": 4
-  },
-  "1Ij3KK3EaODgNea5jL45fe1LBpbmvLvAm:2": {
-   "at": "2027-01-02T05:12:58.099Z",
-   "sec": [
-    314,
-    313
-   ],
-   "took": 78,
-   "cores": 4
-  },
-  "1JaERhupmf-kCDHjAz77t7RKy7vAPTLo8:1": {
-   "at": "2027-01-02T08:52:04.107Z",
-   "sec": [
-    328,
-    357
-   ],
-   "took": 77,
-   "cores": 4
-  },
-  "1JjfWj773DYucsu_eRFsujNceZZU-XQZe:1": {
-   "at": "2027-01-01T22:42:14.781Z",
-   "sec": [
-    433
-   ],
-   "took": 171,
-   "cores": 4
-  },
-  "1jnl0jV1QumQ-89CnSxQY90ttT31ckjlY:1": {
-   "at": "2027-01-02T05:06:11.036Z",
-   "sec": [
-    288,
-    369
-   ],
-   "took": 83,
-   "cores": 4
-  },
-  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6:1": {
-   "at": "2027-01-01T21:52:36.535Z",
-   "sec": [
-    519,
-    539,
-    462
-   ],
-   "took": 530,
    "cores": 4
   },
   "1Ka4FVdhdz57D238ggZntQS7U32HYuclR:2": {
@@ -435,42 +800,6 @@
    "took": 108,
    "cores": 4
   },
-  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp:1": {
-   "at": "2027-01-02T00:28:07.042Z",
-   "sec": [
-    339,
-    315
-   ],
-   "took": 80,
-   "cores": 4
-  },
-  "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3:1": {
-   "at": "2027-01-02T00:08:28.328Z",
-   "sec": [
-    343,
-    388
-   ],
-   "took": 91,
-   "cores": 4
-  },
-  "1lXJlDj0oNKSKqLeQlBwJN9Pq2ZCooQaN:1": {
-   "at": "2027-01-02T15:19:05.797Z",
-   "sec": [
-    504,
-    421
-   ],
-   "took": 89,
-   "cores": 4
-  },
-  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi:1": {
-   "at": "2027-01-02T01:21:22.367Z",
-   "sec": [
-    543,
-    460
-   ],
-   "took": 121,
-   "cores": 4
-  },
   "1ndPs7bGmYtmh_BmylQlb1k-osU-tUQXl:1": {
    "at": "2027-01-02T15:25:21.598Z",
    "sec": [
@@ -480,239 +809,13 @@
    "took": 86,
    "cores": 4
   },
-  "1NFPUkVodkruItC_WjjJZcfn8gARIMECd:1": {
-   "at": "2027-01-02T06:36:14.098Z",
+  "11XMAbQI93iXo6apCxLQJ1zBn_dLpGNzk:1": {
+   "at": "2027-01-02T15:28:27.871Z",
    "sec": [
-    536,
-    552
+    549,
+    518
    ],
-   "took": 136,
-   "cores": 4
-  },
-  "1no194Cu3J30Fb5xdo7vGARsUrg3phNjC:1": {
-   "at": "2027-01-02T15:19:40.607Z",
-   "sec": [
-    528,
-    553
-   ],
-   "took": 133,
-   "cores": 4
-  },
-  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr:1": {
-   "at": "2027-01-01T22:26:56.318Z",
-   "sec": [
-    321
-   ],
-   "took": 40,
-   "cores": 4
-  },
-  "1nXq4NjK9e8wGRD2zzPpy-iLRbVgTpW82:1": {
-   "at": "2027-01-02T04:15:56.209Z",
-   "sec": [
-    397,
-    324
-   ],
-   "took": 95,
-   "cores": 4
-  },
-  "1o53bpMR9cDxJVngpHst8Q4qpIJFB8buH:1": {
-   "at": "2027-01-02T14:22:07.824Z",
-   "sec": [
-    311,
-    378
-   ],
-   "took": 94,
-   "cores": 4
-  },
-  "1OhH5tYLMSyjHhcHiqXXFHf2vXk7ZH7KD:1": {
-   "at": "2027-01-02T04:27:53.202Z",
-   "sec": [
-    325,
-    347
-   ],
-   "took": 85,
-   "cores": 4
-  },
-  "1opPErY_MmM2veOmIBFt9sqdLsbAbhoJJ:1": {
-   "at": "2027-01-02T05:43:58.281Z",
-   "sec": [
-    484,
-    440
-   ],
-   "took": 116,
-   "cores": 4
-  },
-  "1oQd7Zkur5zaH8_CpCzD8Uw7DXJ_s1a_p:1": {
-   "at": "2027-01-02T04:45:53.657Z",
-   "sec": [
-    342,
-    356
-   ],
-   "took": 90,
-   "cores": 4
-  },
-  "1PuyFEgfGgrFQoSoBQvCXtOyaSpXkmQjb:2": {
-   "at": "2027-01-02T03:26:49.660Z",
-   "sec": [
-    528
-   ],
-   "took": 77,
-   "cores": 4
-  },
-  "1PZ-CQQyOXYxQwGp8O5tciR91ThfuIuSq:1": {
-   "at": "2027-01-02T14:33:27.380Z",
-   "sec": [
-    480,
-    448
-   ],
-   "took": 114,
-   "cores": 4
-  },
-  "1QjWXfSpoPDFG6PMDPQDxPybosuG-kO8L:1": {
-   "at": "2027-01-02T05:27:31.829Z",
-   "sec": [
-    414,
-    504
-   ],
-   "took": 118,
-   "cores": 4
-  },
-  "1qRP_0VDvqCyYDhkCX9mksfWKhGQNVtOV:1": {
-   "at": "2027-01-02T11:31:17.712Z",
-   "sec": [
-    481,
-    367,
-    381
-   ],
-   "took": 121,
-   "cores": 4
-  },
-  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf:1": {
-   "at": "2027-01-01T23:05:54.094Z",
-   "sec": [
-    481,
-    444
-   ],
-   "took": 358,
-   "cores": 4
-  },
-  "1r7YPakhshZ2hFdcXKd7YEGAb0jLobmyS:1": {
-   "at": "2027-01-02T01:18:54.361Z",
-   "sec": [
-    498,
-    534
-   ],
-   "took": 713,
-   "cores": 4
-  },
-  "1raf7-yWoW8S-2uyBEmKtSFydICkY24vM:1": {
-   "at": "2027-01-02T09:40:48.529Z",
-   "sec": [
-    473,
-    402,
-    533
-   ],
-   "took": 127,
-   "cores": 4
-  },
-  "1RDc8NE8MxUSREQ1MLh5lxTFKltlpi2DL:1": {
-   "at": "2027-01-02T06:08:54.941Z",
-   "sec": [
-    543,
-    510
-   ],
-   "took": 134,
-   "cores": 4
-  },
-  "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti:1": {
-   "at": "2027-01-01T21:39:28.300Z",
-   "sec": [
-    563,
-    493,
-    534
-   ],
-   "took": 503,
-   "cores": 4
-  },
-  "1TMp8MQbuD9QYH8i5YuNkcnpG87DfvAyJ:1": {
-   "at": "2027-01-02T03:47:54.763Z",
-   "sec": [
-    390
-   ],
-   "took": 48,
-   "cores": 4
-  },
-  "1U5nZs-K4E3pYkBFehPdr85ew3l2ahVFa:1": {
-   "at": "2027-01-02T14:03:59.533Z",
-   "sec": [
-    586
-   ],
-   "took": 69,
-   "cores": 4
-  },
-  "1uydJyH8HjT1lgeFHpjiL6p0xcRlsRGql:1": {
-   "at": "2027-01-02T14:06:55.011Z",
-   "sec": [
-    355
-   ],
-   "took": 53,
-   "cores": 4
-  },
-  "1W2cPX4XKw_AFwgrVf00uyr3oyRaYaiVe:1": {
-   "at": "2027-01-02T12:01:38.361Z",
-   "sec": [
-    400,
-    459,
-    337
-   ],
-   "took": 133,
-   "cores": 4
-  },
-  "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd:1": {
-   "at": "2027-01-01T23:51:18.960Z",
-   "sec": [
-    362,
-    440
-   ],
-   "took": 285,
-   "cores": 4
-  },
-  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh:1": {
-   "at": "2027-01-01T21:00:46.639Z",
-   "sec": [
-    277,
-    339
-   ],
-   "took": 65,
-   "cores": 4
-  },
-  "1WWpLlAkrcUsg8LuOBtmUsoGluIiQTwKo:1": {
-   "at": "2027-01-02T04:23:33.956Z",
-   "sec": [
-    320,
-    316
-   ],
-   "took": 84,
-   "cores": 4
-  },
-  "1Xaeh3jL2j_Vb-NzS8bjBRJi6yrfBR9Vx:1": {
-   "at": "2027-01-02T11:11:40.218Z",
-   "sec": [
-    426,
-    436,
-    493
-   ],
-   "took": 157,
-   "cores": 4
-  },
-  "1xc5xOZV_fSFcLqarZxwNDRFs3en3eYuz:1": {
-   "at": "2027-01-02T07:59:43.894Z",
-   "sec": [
-    429,
-    453,
-    530
-   ],
-   "took": 371,
+   "took": 91,
    "cores": 4
   },
   "1y0jvUSATfA6bUs2ahPcmaFn5cVhzaGH-:1": {
@@ -724,98 +827,13 @@
    "took": 98,
    "cores": 4
   },
-  "1yCTVxMsT0ArM1RQRxWlNoNlG6mXQ7QtN:1": {
-   "at": "2027-01-02T14:55:45.252Z",
+  "1DOPZ48UNy75knH514aCdCpk9rgJcW2cW:1": {
+   "at": "2027-01-02T15:30:13.488Z",
    "sec": [
-    426,
-    328
+    229,
+    416
    ],
-   "took": 93,
-   "cores": 4
-  },
-  "1YDuofM_20v4mL6UM6jG5qiBm2IFmlXeb:1": {
-   "at": "2027-01-02T08:41:22.085Z",
-   "sec": [
-    315,
-    404,
-    334
-   ],
-   "took": 99,
-   "cores": 4
-  },
-  "1YNSnfii2FXhlWBWii72i4O6zA2lOrflH:1": {
-   "at": "2027-01-02T03:39:13.890Z",
-   "sec": [
-    484
-   ],
-   "took": 61,
-   "cores": 4
-  },
-  "1Z5HwPMDBDws7V1sZElU5MJMGxSO24hTQ:1": {
-   "at": "2027-01-02T03:09:09.824Z",
-   "sec": [
-    462,
-    410,
-    356
-   ],
-   "took": 696,
-   "cores": 4
-  },
-  "1Z8MhKkbEnqMuJBoAYdvhm9bEckXEt5j0:1": {
-   "at": "2027-01-02T08:08:58.950Z",
-   "sec": [
-    364,
-    458,
-    460
-   ],
-   "took": 166,
-   "cores": 4
-  },
-  "1zbwIPSDM-ZrtoOWAC5Fh5uz3tde8OVIT:1": {
-   "at": "2027-01-02T13:37:14.909Z",
-   "sec": [
-    589,
-    614,
-    490
-   ],
-   "took": 872,
-   "cores": 4
-  },
-  "1ztijpNtD0nQES-zywT7NsekAH7-EzDw3:1": {
-   "at": "2027-01-02T06:46:37.157Z",
-   "sec": [
-    438,
-    480
-   ],
-   "took": 114,
-   "cores": 4
-  },
-  "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK:1": {
-   "at": "2027-01-01T23:25:14.222Z",
-   "sec": [
-    470,
-    422
-   ],
-   "took": 289,
-   "cores": 4
-  },
-  "1zUYbU537NO8fSeqQgNOvrPCt5OMdbMGo:1": {
-   "at": "2027-01-02T12:41:35.125Z",
-   "sec": [
-    349,
-    365,
-    413
-   ],
-   "took": 293,
-   "cores": 4
-  },
-  "1_aRbyra6egJjVAyu8pBsp6hThqqaN0YW:1": {
-   "at": "2027-01-02T07:08:16.306Z",
-   "sec": [
-    573,
-    612
-   ],
-   "took": 343,
+   "took": 86,
    "cores": 4
   }
  },
