@@ -19230,7 +19230,22 @@
  },
  "1Mlhf1YR1KwxzeRLA3JhphEaFl6KndawC": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Sense of Self",
+    "from": 6,
+    "to": 10,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 1,
+    "miss": 15,
+    "again": 0
+   }
+  ],
   "pages": 210,
   "toc": [
    {
@@ -19246,11 +19261,31 @@
     "to": 25
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ifGk-Ym0Y5_9KIDVrgK2ps_NQaSLDHU4": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Noun",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 3,
+    "miss": 4,
+    "again": 0,
+    "of": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli"
+   }
+  ],
   "pages": 322,
   "toc": [
    {
@@ -19382,11 +19417,30 @@
   ],
   "tv": 2,
   "same": "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1tUhWXTUXJJx1B1flqfpN2YbFhxE2-zli": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "The Noun",
+    "from": 6,
+    "to": 18,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 3,
+    "miss": 4,
+    "again": 0
+   }
+  ],
   "pages": 322,
   "toc": [
    {
@@ -19516,11 +19570,28 @@
     "to": 304
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "13R8tEEhXr7T2P5FRsRzWwZXrqvwcEX3r": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বাস্তব সংখ্যার মৌলিক ধারণা",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 0
+   }
+  ],
   "pages": 362,
   "toc": [
    {
@@ -19627,11 +19698,30 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1GoZZKpO2awT5-GEwhrfXTMz0uV4kUyyi": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বাস্তব সংখ্যার মৌলিক ধারণা (Fundamentals of Real Numbers)",
+    "from": 6,
+    "to": 25,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 97,
+    "pic": 0,
+    "miss": 16,
+    "again": 0
+   }
+  ],
   "pages": 362,
   "toc": [
    {
@@ -19737,7 +19827,11 @@
     "to": 349
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8": {
   "class": 9,
@@ -19951,7 +20045,9 @@
     "to": 260
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "same": "1NQwms1zMUUt6RcT01uPnsvaUHFG0r2XS",
+  "by": 1
  },
  "1NzlNrBjutJtt_bSY7iVVuSBWToXN_hxE": {
   "class": 9,
@@ -20256,36 +20352,547 @@
  "1NQwms1zMUUt6RcT01uPnsvaUHFG0r2XS": {
   "class": 9,
   "chapters": [],
-  "pages": 261
+  "pages": 261,
+  "toc": [
+   {
+    "no": 1,
+    "title": "পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭-১৯৭০ খ্রিস্টাব্দ)",
+    "from": 5,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "বাংলাদেশের স্বাধীনতা",
+    "from": 19,
+    "to": 36
+   },
+   {
+    "no": 3,
+    "title": "বাংলাদেশ রাষ্ট্রসত্তা বিনির্মাণের সুপৃতিবিন্দু",
+    "from": 37,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "সৌরজগৎ ও ভূমণ্ডল",
+    "from": 57,
+    "to": 79
+   },
+   {
+    "no": 5,
+    "title": "বাংলাদেশের ভূ-প্রকৃতি ও প্রাকৃতিক দুর্যোগ",
+    "from": 80,
+    "to": 103
+   },
+   {
+    "no": 6,
+    "title": "বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ",
+    "from": 104,
+    "to": 118
+   },
+   {
+    "no": 7,
+    "title": "রাষ্ট্র, নাগরিকতা ও আইন",
+    "from": 119,
+    "to": 130
+   },
+   {
+    "no": 8,
+    "title": "বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসনব্যবস্থা",
+    "from": 131,
+    "to": 145
+   },
+   {
+    "no": 9,
+    "title": "বাংলাদেশের গণতন্ত্র ও নির্বাচনব্যবস্থা",
+    "from": 146,
+    "to": 156
+   },
+   {
+    "no": 10,
+    "title": "জাতিসংঘ ও বাংলাদেশ",
+    "from": 157,
+    "to": 167
+   },
+   {
+    "no": 11,
+    "title": "জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা",
+    "from": 168,
+    "to": 182
+   },
+   {
+    "no": 12,
+    "title": "অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি",
+    "from": 183,
+    "to": 208
+   },
+   {
+    "no": 13,
+    "title": "বাংলাদেশ সরকারের অর্থ ও ব্যাংকব্যবস্থা",
+    "from": 209,
+    "to": 219
+   },
+   {
+    "no": 14,
+    "title": "বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ",
+    "from": 220,
+    "to": 235
+   },
+   {
+    "no": 15,
+    "title": "বাংলাদেশের সামাজিক পরিবর্তন",
+    "from": 236,
+    "to": 242
+   },
+   {
+    "no": 16,
+    "title": "বাংলাদেশের সামাজিক সমস্যা ও প্রতিকার",
+    "from": 243,
+    "to": 259
+   }
+  ],
+  "tv": 2
  },
  "1KjRb1Ck7ZFQCFUojPzkw6-yfq5Ec-fhM": {
   "class": 9,
   "chapters": [],
-  "pages": 170
+  "pages": 170,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সুস্থ জীবনের জন্য শারীরিক শিক্ষা",
+    "from": 5,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "শারীরিক সক্ষমতা",
+    "from": 12,
+    "to": 21
+   },
+   {
+    "no": 3,
+    "title": "মানসিক স্বাস্থ্য ও অবসাদ",
+    "from": 22,
+    "to": 28
+   },
+   {
+    "no": 4,
+    "title": "স্বাস্থ্যবিজ্ঞান ও স্বাস্থ্যসেবা",
+    "from": 29,
+    "to": 45
+   },
+   {
+    "no": 5,
+    "title": "স্বাস্থ্যের জন্য পুষ্টি",
+    "from": 46,
+    "to": 60
+   },
+   {
+    "no": 6,
+    "title": "মাদকাসক্তি ও এইডস",
+    "from": 61,
+    "to": 70
+   },
+   {
+    "no": 7,
+    "title": "বয়ঃসন্ধিকাল ও প্রজনন স্বাস্থ্য",
+    "from": 71,
+    "to": 85
+   },
+   {
+    "no": 8,
+    "title": "দলগত খেলা",
+    "from": 86,
+    "to": 127
+   },
+   {
+    "no": 9,
+    "title": "অ্যাথলেটিক্স ও সাঁতার",
+    "from": 128,
+    "to": 152
+   },
+   {
+    "no": 10,
+    "title": "খেলাধুলায় দুর্ঘটনা",
+    "from": 153,
+    "to": 164
+   }
+  ],
+  "tv": 2
  },
  "1QHCC1lVxOQeh4l_VJvLmsElinLZCMYnq": {
   "class": 9,
   "chapters": [],
-  "pages": 366
+  "pages": 366,
+  "toc": [
+   {
+    "no": 1,
+    "title": "ভৌত রাশি এবং তাদের পরিমাপ",
+    "from": 5,
+    "to": 31
+   },
+   {
+    "no": 2,
+    "title": "গতি",
+    "from": 32,
+    "to": 61
+   },
+   {
+    "no": 3,
+    "title": "বল",
+    "from": 62,
+    "to": 97
+   },
+   {
+    "no": 4,
+    "title": "কাজ, ক্ষমতা ও শক্তি",
+    "from": 98,
+    "to": 126
+   },
+   {
+    "no": 5,
+    "title": "পদার্থের অবস্থা ও চাপ",
+    "from": 127,
+    "to": 158
+   },
+   {
+    "no": 6,
+    "title": "বস্তুর উপর তাপের প্রভাব",
+    "from": 159,
+    "to": 185
+   },
+   {
+    "no": 7,
+    "title": "তরঙ্গ ও শব্দ",
+    "from": 186,
+    "to": 209
+   },
+   {
+    "no": 8,
+    "title": "আলোর প্রতিফলন",
+    "from": 210,
+    "to": 240
+   },
+   {
+    "no": 9,
+    "title": "আলোর প্রতিসরণ",
+    "from": 241,
+    "to": 269
+   },
+   {
+    "no": 10,
+    "title": "স্থির বিদ্যুৎ",
+    "from": 270,
+    "to": 297
+   },
+   {
+    "no": 11,
+    "title": "চল বিদ্যুৎ",
+    "from": 298,
+    "to": 328
+   },
+   {
+    "no": 12,
+    "title": "বিদ্যুতের চৌম্বক ক্রিয়া",
+    "from": 329,
+    "to": 345
+   },
+   {
+    "no": 13,
+    "title": "তেজস্ক্রিয়তা ও ইলেকট্রনিক্স",
+    "from": 346,
+    "to": 366
+   }
+  ],
+  "tv": 2
  },
  "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB": {
   "class": 9,
   "chapters": [],
-  "pages": 366
+  "pages": 366,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Physical Quantities and Their Measurements",
+    "from": 6,
+    "to": 35
+   },
+   {
+    "no": 2,
+    "title": "Motion",
+    "from": 36,
+    "to": 65
+   },
+   {
+    "no": 3,
+    "title": "Force",
+    "from": 66,
+    "to": 102
+   },
+   {
+    "no": 4,
+    "title": "Work, Power and Energy",
+    "from": 103,
+    "to": 131
+   },
+   {
+    "no": 5,
+    "title": "State of Matter and Pressure",
+    "from": 132,
+    "to": 164
+   },
+   {
+    "no": 6,
+    "title": "Effect of Heat on Matter",
+    "from": 165,
+    "to": 191
+   },
+   {
+    "no": 7,
+    "title": "Waves and Sound",
+    "from": 192,
+    "to": 215
+   },
+   {
+    "no": 8,
+    "title": "Reflection of Light",
+    "from": 216,
+    "to": 246
+   },
+   {
+    "no": 9,
+    "title": "Refraction of light",
+    "from": 247,
+    "to": 274
+   },
+   {
+    "no": 10,
+    "title": "Static Electricity",
+    "from": 275,
+    "to": 303
+   },
+   {
+    "no": 11,
+    "title": "Current Electricity",
+    "from": 304,
+    "to": 334
+   },
+   {
+    "no": 12,
+    "title": "Magnetic Effects of Current",
+    "from": 335,
+    "to": 351
+   },
+   {
+    "no": 13,
+    "title": "Radioactivity and Electronics",
+    "from": 352,
+    "to": 366
+   }
+  ],
+  "tv": 2
  },
  "1dcQaKDRrb20DAZe7wifKrDu-D5oa7txY": {
   "class": 9,
   "chapters": [],
-  "pages": 90
+  "pages": 90,
+  "toc": [
+   {
+    "no": 1,
+    "title": "আমি ও আমার ক্যারিয়ার",
+    "from": 5,
+    "to": 23
+   },
+   {
+    "no": 2,
+    "title": "ক্যারিয়ার গঠন: গুণ ও দক্ষতা",
+    "from": 24,
+    "to": 47
+   },
+   {
+    "no": 3,
+    "title": "ক্যারিয়ার গঠনে সংযোগ স্থাপন ও আচরণ",
+    "from": 48,
+    "to": 63
+   },
+   {
+    "no": 4,
+    "title": "আমি ও আমার কর্মক্ষেত্র",
+    "from": 64,
+    "to": 84
+   }
+  ],
+  "tv": 2
  },
  "1p2LR71E0GDYPw3fH-R8VVKSQnDC_6rcf": {
   "class": 9,
   "chapters": [],
-  "pages": 310
+  "pages": 310,
+  "toc": [
+   {
+    "no": 1,
+    "title": "রসায়নের ধারণা",
+    "from": 5,
+    "to": 20
+   },
+   {
+    "no": 2,
+    "title": "পদার্থের অবস্থা",
+    "from": 21,
+    "to": 38
+   },
+   {
+    "no": 3,
+    "title": "পদার্থের গঠন",
+    "from": 39,
+    "to": 62
+   },
+   {
+    "no": 4,
+    "title": "পর্যায় সারণি",
+    "from": 63,
+    "to": 85
+   },
+   {
+    "no": 5,
+    "title": "রাসায়নিক বন্ধন",
+    "from": 86,
+    "to": 112
+   },
+   {
+    "no": 6,
+    "title": "মোলের ধারণা ও রাসায়নিক গণনা",
+    "from": 113,
+    "to": 145
+   },
+   {
+    "no": 7,
+    "title": "রাসায়নিক বিক্রিয়া",
+    "from": 146,
+    "to": 171
+   },
+   {
+    "no": 8,
+    "title": "রসায়ন ও শক্তি",
+    "from": 172,
+    "to": 209
+   },
+   {
+    "no": 9,
+    "title": "অ্যাসিড-ক্ষারক সমতা",
+    "from": 210,
+    "to": 236
+   },
+   {
+    "no": 10,
+    "title": "খনিজ সম্পদ: ধাতু-অধাতু",
+    "from": 237,
+    "to": 264
+   },
+   {
+    "no": 11,
+    "title": "জৈবাশ্রয় জ্বালানী ও জৈব যোগ",
+    "from": 265,
+    "to": 290
+   },
+   {
+    "no": 12,
+    "title": "আমাদের জীবনে রসায়ন",
+    "from": 291,
+    "to": 310
+   }
+  ],
+  "tv": 2
  },
  "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt": {
   "class": 9,
   "chapters": [],
-  "pages": 290
+  "pages": 290,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Concepts of Chemistry",
+    "from": 5,
+    "to": 16
+   },
+   {
+    "no": 2,
+    "title": "States of Matter",
+    "from": 17,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "Structure of Matter",
+    "from": 34,
+    "to": 56
+   },
+   {
+    "no": 4,
+    "title": "Periodic Table",
+    "from": 57,
+    "to": 78
+   },
+   {
+    "no": 5,
+    "title": "Chemical Bond",
+    "from": 79,
+    "to": 103
+   },
+   {
+    "no": 6,
+    "title": "Concept of Mole and Chemical Counting",
+    "from": 104,
+    "to": 134
+   },
+   {
+    "no": 7,
+    "title": "Chemical Reactions",
+    "from": 135,
+    "to": 157
+   },
+   {
+    "no": 8,
+    "title": "Chemistry and Energy",
+    "from": 158,
+    "to": 192
+   },
+   {
+    "no": 9,
+    "title": "Acid-Base Balance",
+    "from": 193,
+    "to": 217
+   },
+   {
+    "no": 10,
+    "title": "Mineral Resource: Metal-Nonmetal",
+    "from": 218,
+    "to": 243
+   },
+   {
+    "no": 11,
+    "title": "Fossil Fuels and Organic Compound",
+    "from": 244,
+    "to": 267
+   },
+   {
+    "no": 12,
+    "title": "Chemistry in Our Lives",
+    "from": 268,
+    "to": 284
+   }
+  ],
+  "tv": 2
+ },
+ "1WbmX_qKJvVS5IuUHFN2GKffOPohNxTX4": {
+  "class": 9,
+  "chapters": [],
+  "pages": 170
+ },
+ "1pa00kVuc-p-iCYoPfgO_LuvkLeW2ACxp": {
+  "class": 9,
+  "chapters": [],
+  "pages": 90
  }
 }
