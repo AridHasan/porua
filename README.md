@@ -41,12 +41,9 @@ An interactive learning platform for Bangladeshi students, Class 1 to 12, built 
 | Secret | When it is used |
 | --- | --- |
 | `GEMINI_API_KEY` | Always first. Free, until today's share is used up. |
-| `GEMINI_API_KEY_PAID`, `GEMINI_API_KEY_PAID_2`, `GEMINI_API_KEY_PAID_3`, `GEMINI_API_KEY_PAID_4` | Optional, from projects with billing. They all work at the same time, next to the free key. One that reaches its limit at Google drops out, the others go on, and it is tried again every half hour. When all have stopped, the free Gemma writes. |
 | `GEMINI_API_KEY_BACKUP` | Optional. Only when Google refuses the first key, for example because it was deleted. |
 
 Several free keys do not give more: Google counts per project, not per key. Collecting free projects or accounts to get round the limits is against section 2(d) of the [Google APIs terms](https://developers.google.com/terms), and Google restricts projects for it. That is why the robot does not change keys when a limit is reached.
-
-*Setting up paid keys:* in Google AI Studio press **Set up billing** next to the project, make a key in it and add it as a GitHub secret with one of the names above. **Porua does not count what the keys cost.** Set a monthly limit for each project on the **Spend** page of AI Studio; that limit is what stops a key. The keys write lessons and record the teacher's voice, each key a lesson of its own. Nothing is asked about billing beforehand. If Google itself answers that a key is on the free tier, it is left out from then on. The switch **Use the paid keys** and how each key is doing are in the admin panel under **Lesson plan**.
 
 ### 3. Login, ranking, tutor and admin panel (Cloudflare and Gmail, free)
 
