@@ -14954,7 +14954,22 @@
  },
  "1TPiYXhvF-q0IUAKZhKbJWmy13Syxb2QF": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ঈশ্বরের অদ্বিতীয় পুত্র যীশু খ্রীষ্ট",
+    "from": 5,
+    "to": 8,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96,
+    "pic": 1,
+    "miss": 13,
+    "again": 0
+   }
+  ],
   "pages": 93,
   "toc": [
    {
@@ -14988,7 +15003,11 @@
     "to": 10
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1ndPs7bGmYtmh_BmylQlb1k-osU-tUQXl": {
   "class": 7,
@@ -16043,7 +16062,10 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "tries": {
+   "1": 1
+  }
  },
  "183Cy93ab-QHG86sVkboKgP4wqiXSOzNc": {
   "class": 8,
@@ -17859,7 +17881,10 @@
     "to": 129
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "tries": {
+   "1": 1
+  }
  },
  "1IYkfkNHO7FLRK_iYZBlJEZimqnbrveFq": {
   "class": 8,
@@ -18364,6 +18389,145 @@
  },
  "1r-UNnerluxErFR1JgygxASOYKNUZULm2": {
   "class": 8,
-  "chapters": []
+  "chapters": [],
+  "pages": 138,
+  "toc": [
+   {
+    "no": 1,
+    "title": "মহাবগ্গ",
+    "from": 6,
+    "to": 18
+   },
+   {
+    "no": 2,
+    "title": "জাতক",
+    "from": 19,
+    "to": 33
+   },
+   {
+    "no": 3,
+    "title": "ধম্মপদট্ঠকথা",
+    "from": 34,
+    "to": 48
+   },
+   {
+    "no": 4,
+    "title": "ক্ষুদক পাঠো ও লোকনীতি",
+    "from": 49,
+    "to": 53
+   },
+   {
+    "no": 5,
+    "title": "ধম্মপদ",
+    "from": 54,
+    "to": 61
+   },
+   {
+    "no": 6,
+    "title": "চরিয়া পিটক",
+    "from": 62,
+    "to": 65
+   },
+   {
+    "no": 7,
+    "title": "থেরগাথা ও থেরীগাথা",
+    "from": 66,
+    "to": 77
+   },
+   {
+    "no": 8,
+    "title": "কারক ও বিভক্তি",
+    "from": 78,
+    "to": 86
+   },
+   {
+    "no": 9,
+    "title": "শব্দরূপ",
+    "from": 87,
+    "to": 96
+   },
+   {
+    "no": 10,
+    "title": "ক্রিয়ার কাল ও ধাতুরূপ",
+    "from": 97,
+    "to": 106
+   },
+   {
+    "no": 11,
+    "title": "বাচ্য পরিবর্তন ও ক্রিয়া",
+    "from": 107,
+    "to": 110
+   },
+   {
+    "no": 12,
+    "title": "অসমাপিকা ক্রিয়া ও ক্রিয়াবাচক বিশেষণ",
+    "from": 111,
+    "to": 114
+   },
+   {
+    "no": 13,
+    "title": "উপসর্গ ও নিপাত",
+    "from": 115,
+    "to": 117
+   },
+   {
+    "no": 14,
+    "title": "সমাস",
+    "from": 118,
+    "to": 122
+   },
+   {
+    "no": 15,
+    "title": "অনুবাদ",
+    "from": 123,
+    "to": 128
+   }
+  ],
+  "tv": 2
+ },
+ "1OdlTV_M78sy3-qbhYw97NKlfRr1kvnZI": {
+  "class": 8,
+  "chapters": [],
+  "pages": 102,
+  "toc": [
+   {
+    "no": 1,
+    "title": "সংগীতের নীতি",
+    "from": 6,
+    "to": 13
+   },
+   {
+    "no": 2,
+    "title": "ইতিহাস",
+    "from": 14,
+    "to": 35
+   }
+  ],
+  "tv": 2
+ },
+ "12lPTKEW4dP5oI2Z5JO9_SEB5ipvJ58iJ": {
+  "class": 9,
+  "chapters": [],
+  "pages": 277,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রত্যুপকার",
+    "from": 6,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "ফুলের বিবাহ",
+    "from": 12,
+    "to": 16
+   }
+  ],
+  "tv": 2
+ },
+ "1fV4i18qHjovuqFmizECqlE6DjfW2LP32": {
+  "class": 9,
+  "chapters": [],
+  "pages": 277
  }
 }
