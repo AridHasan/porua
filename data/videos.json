@@ -124,16 +124,16 @@
   "d": "2027-01-02",
   "n": 10
  },
- "waiting": 73,
+ "waiting": 76,
  "skipped": {
   "en": 0,
   "weak": 1,
   "hidden": 0,
-  "voice": 126,
+  "voice": 123,
   "soon": 48
  },
  "state": "limit",
- "at": "2027-01-02T15:26:24.139Z",
+ "at": "2027-01-02T15:28:28.126Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -713,6 +713,15 @@
     530
    ],
    "took": 371,
+   "cores": 4
+  },
+  "1y0jvUSATfA6bUs2ahPcmaFn5cVhzaGH-:1": {
+   "at": "2027-01-02T15:26:33.201Z",
+   "sec": [
+    577,
+    551
+   ],
+   "took": 98,
    "cores": 4
   },
   "1yCTVxMsT0ArM1RQRxWlNoNlG6mXQ7QtN:1": {
