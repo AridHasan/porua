@@ -19835,7 +19835,22 @@
  },
  "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Fundamentals of Real Numbers",
+    "from": 6,
+    "to": 26,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 91,
+    "pic": 3,
+    "miss": 34,
+    "again": 0
+   }
+  ],
   "pages": 390,
   "toc": [
    {
@@ -19941,7 +19956,11 @@
     "to": 379
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1HN78dpD_Py-FDV70bGL-HkAP1cRQf9rC": {
   "class": 9,

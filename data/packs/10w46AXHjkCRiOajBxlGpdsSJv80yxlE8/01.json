@@ -1,0 +1,1136 @@
+{
+ "book": "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8",
+ "no": 1,
+ "title": "Fundamentals of Real Numbers",
+ "lang": "en",
+ "from": 6,
+ "to": 26,
+ "by": "gemma-4-26b-a4b-it",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T12:48:20.054Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If you divide 1 by 3 using long division, you get 0.333... and it never ends. But if you divide 1 by 2, you get 0.5 and it stops. Why do some numbers go on forever while others stop, and how can we add them together without getting lost?",
+ "goal": "You can classify real numbers, convert repeating decimals into fractions, and add dissimilar repeating decimals by making them similar.",
+ "summary": [
+  {
+   "h": "Real numbers cover everything on the number line.",
+   "t": "Imagine a long straight line. Every single point you can mark on that line, like 0, 1, -5, or even a tiny fraction, is a real number. We call this whole collection of numbers 'Real Numbers'.",
+   "ex": "Zero, 5, and -2 are all real numbers.",
+   "slip": "Some think real numbers only mean positive numbers. Actually, they include all negatives and zero too.",
+   "key": "Real numbers are any point on the number line.",
+   "show": {
+    "k": "tree",
+    "title": "The Family of Real Numbers",
+    "a": [
+     "Rational Numbers",
+     "Irrational Numbers"
+    ],
+    "b": [
+     "Can be written as p/q",
+     "Cannot be written as p/q"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Natural numbers are the counting numbers.",
+   "t": "When you count apples in a basket, you start with 1, 2, 3... These are called Natural numbers. They are the simplest kind of positive whole numbers.",
+   "ex": "If you count 5 students in a classroom, 5 is a natural number.",
+   "key": "Natural numbers are 1, 2, 3, and so on.",
+   "show": {
+    "k": "bars",
+    "title": "Natural Numbers",
+    "a": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "b": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Integers include zero and negative numbers.",
+   "t": "Think about a thermometer. Above zero is positive, and below zero is negative. Integers include all these whole numbers: positive, negative, and zero itself.",
+   "ex": "A temperature of -5 degrees is an integer.",
+   "slip": "Many think integers must be positive. But -10 is just as much an integer as 10.",
+   "key": "Integers are whole numbers: positive, negative, and zero.",
+   "p": 7
+  },
+  {
+   "h": "Rational numbers can be written as a fraction.",
+   "t": "If you can write a number as one integer divided by another (like 3/4), it is a rational number. The bottom number cannot be zero.",
+   "ex": "0.5 is rational because it is 1/2.",
+   "key": "Rational means it can be a ratio p/q.",
+   "show": {
+    "k": "formula",
+    "title": "Rational Number Form",
+    "a": [
+     "p",
+     "q",
+     "Condition"
+    ],
+    "b": [
+     "Numerator",
+     "Denominator",
+     "q is not 0"
+    ],
+    "c": [
+     "Integer",
+     "Integer",
+     ""
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Irrational numbers never end and never repeat.",
+   "t": "Some numbers are 'wild'. When you write them as decimals, they go on forever without any pattern. You cannot write these as a simple fraction.",
+   "ex": "The square root of 2 is an irrational number.",
+   "slip": "Students often think all infinite decimals are irrational. But if they repeat, like 0.333..., they are rational!",
+   "key": "Irrational means no pattern, no end.",
+   "show": {
+    "k": "flow",
+    "title": "Decimal Types",
+    "a": [
+     "Finite",
+     "Repeating",
+     "Non-repeating"
+    ],
+    "b": [
+     "0.5",
+     "0.333...",
+     "1.4142..."
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The classification of real numbers is a big tree.",
+   "t": "To keep things organized, mathematicians group numbers. Real numbers split into Rational and Irrational. Rational numbers then split into Integers, Fractions, and Decimals.",
+   "ex": "A prime number is a specific kind of rational number.",
+   "key": "Real numbers are either rational or irrational.",
+   "show": {
+    "k": "tree",
+    "title": "Real Number Tree",
+    "a": [
+     "Rational",
+     "Irrational"
+    ],
+    "b": [
+     "3/4, 5, -2",
+     "sqrt(2), pi"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8/p/1-5-8c8d829a.jpg",
+    "p": 9,
+    "w": 552,
+    "h": 620,
+    "cap": "classification chart of real numbers"
+   }
+  },
+  {
+   "h": "We can find irrational numbers between two numbers.",
+   "t": "If you have two numbers, say sqrt(3) and 4, you can always find 'wild' irrational numbers between them. We can do this by adding small amounts to the smaller number.",
+   "ex": "Between 2 and 3, you could find irrational numbers like sqrt(5).",
+   "key": "Add small values to a root to find more roots.",
+   "show": {
+    "k": "sum",
+    "title": "Finding Irrational Numbers",
+    "a": [
+     "a = sqrt(3) + 1",
+     "b = sqrt(3) + 2",
+     "Result",
+     "sqrt(3) < a < b < 4"
+    ],
+    "b": [
+     "First irrational number",
+     "Second irrational number",
+     "Both are between sqrt(3) and 4",
+     "Confirmed"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Every real number can be written as a decimal.",
+   "t": "We can use a decimal point to show parts of a whole. Some decimals stop (finite), some repeat (recurring), and some never stop and never repeat (irrational).",
+   "ex": "0.125 is a finite decimal fraction.",
+   "key": "Decimals can be finite, repeating, or non-repeating.",
+   "p": 11
+  },
+  {
+   "h": "We can turn a repeating decimal into a fraction.",
+   "t": "To turn 0.333... into a fraction, we use a trick with powers of 10. We multiply to move the decimal, then subtract to cancel the repeating part.",
+   "ex": "0.2424... can be converted to 24/99, which is 8/33.",
+   "slip": "Many try to guess the fraction. Use the subtraction method to be sure.",
+   "key": "Multiply, subtract, and solve.",
+   "show": {
+    "k": "sum",
+    "title": "Convert 0.3 to a fraction",
+    "a": [
+     "x = 0.333...",
+     "10x = 3.333...",
+     "10x - x = 3",
+     "9x = 3",
+     "x = 3/9 = 1/3"
+    ],
+    "b": [
+     "Let x be the decimal",
+     "Multiply by 10",
+     "Subtract equations",
+     "Solve for x",
+     "Final answer"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "There is a fast rule for repeating decimals.",
+   "t": "For a pure repeating decimal, the numerator is the number without the decimal point minus the non-repeating part. The denominator is all 9s for the repeating digits.",
+   "ex": "0.777... becomes 7/9.",
+   "key": "9s in the denominator for repeating digits.",
+   "show": {
+    "k": "formula",
+    "title": "Repeating Decimal Rule",
+    "a": [
+     "Numerator",
+     "Denominator",
+     "Condition"
+    ],
+    "b": [
+     "Total number minus non-repeating part",
+     "As many 9s as repeating digits",
+     "For pure repeating decimals"
+    ],
+    "c": [
+     "Integer",
+     "Integer",
+     ""
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "We can make dissimilar decimals similar.",
+   "t": "To add decimals like 0.666... and 0.34555..., we must make them 'similar'. This means they must have the same number of non-repeating digits and the same number of repeating digits.",
+   "ex": "If one has 2 non-repeating digits and the other has 1, make both have 2.",
+   "slip": "Don't just add the numbers as they are. You must make them similar first.",
+   "key": "Match the non-repeating count and the LCM of repeating counts.",
+   "show": {
+    "k": "flow",
+    "title": "How to make decimals similar",
+    "a": [
+     "Count non-repeating digits",
+     "Find LCM of repeating digits",
+     "Expand both to match",
+     "Add them"
+    ],
+    "b": [
+     "Find the max count",
+     "Use LCM for the pattern",
+     "Add more digits to match",
+     "Get the result"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Adding similar repeating decimals is easy.",
+   "t": "Once they are similar, just add them like normal numbers. If you have a long carry, you can add it to the repeating part at the end.",
+   "ex": "Adding 0.333... and 0.666... is just 0.999...",
+   "key": "Expand, match, then add.",
+   "show": {
+    "k": "sum",
+    "title": "Add 3.89(9) and 2.178(8)",
+    "a": [
+     "3.89898989",
+     "2.17878787",
+     "Sum = 11.97576576",
+     "Carry 2 to the repeating part",
+     "11.97576576"
+    ],
+    "b": [
+     "Expanded to similar form",
+     "Expanded to similar form",
+     "Initial sum",
+     "Add the carry",
+     "Final Answer"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Subtract repeating decimals by making them similar",
+   "t": "To subtract numbers with repeating parts, we first make them look the same length. We find a common length for the non-repeating and repeating parts. Then we write out enough digits to subtract normally. If the last digit we subtract is smaller than the one below it, we take 1 away from the result to be safe. This is called making similar repeating decimals.",
+   "ex": "Subtract 19.345... from 13.2349... by extending the digits until they match in length.",
+   "slip": "Students often forget to subtract 1 from the final digit if a carry was needed at the very end of the repeating cycle. This is needed because the repeating pattern continues forever.",
+   "key": "Make lengths equal, subtract, and check for the carry at the end.",
+   "show": {
+    "k": "sum",
+    "title": "Subtract 8.24333... from 5.2467333...",
+    "a": [
+     "8.24333434",
+     "5.24673673",
+     "2.99669761",
+     "2.99669760"
+    ],
+    "b": [
+     "Write out digits",
+     "Subtract",
+     "Initial result",
+     "Subtract 1 because of carry"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "A vertical line helps us see the repeating part clearly",
+   "t": "Imagine you are writing a long number like 0.333... on a board. It is hard to keep track of which digits repeat. If you draw a vertical line after the non-repeating part, you can see the pattern immediately. This method helps you separate the 'extra' digits from the 'repeating' ones during subtraction.",
+   "ex": "Write 0.12333... as 0.12|333... to see the pattern. This makes it easier to handle when subtracting.",
+   "slip": "Students often think the vertical line is part of the number. It is just a visual guide to help you organize your work.",
+   "key": "Use a vertical line to separate non-repeating and repeating parts.",
+   "show": {
+    "k": "parts",
+    "title": "Separating a decimal number",
+    "a": [
+     "0.333...",
+     "0.3|333..."
+    ],
+    "b": [
+     "The whole number",
+     "The non-repeating part | The repeating part"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8/p/1-13-0d3394da.jpg",
+    "p": 19,
+    "w": 522,
+    "h": 264,
+    "cap": "vertical line separating repeating part"
+   }
+  },
+  {
+   "h": "Multiply repeating decimals using fractions",
+   "t": "Multiplying repeating decimals directly is very hard. Instead, we turn them into common fractions first. Once they are fractions, we multiply them like any other fraction. Finally, we turn the result back into a decimal if needed. This is the safest way to get an exact answer.",
+   "ex": "Multiply 0.2888... by 42.1888... by converting both to fractions first.",
+   "slip": "Trying to multiply the decimals directly. This leads to errors because you can't multiply an infinite string of digits.",
+   "key": "Decimal to Fraction -> Multiply -> Decimal",
+   "show": {
+    "k": "sum",
+    "title": "Multiply 4.333... by 5.777...",
+    "a": [
+     "4.333... = 13/3",
+     "5.777... = 52/9",
+     "13/3 * 52/9 = 676/27",
+     "676/27 = 25.037..."
+    ],
+    "b": [
+     "Convert to fraction",
+     "Convert to fraction",
+     "Multiply fractions",
+     "Convert back to decimal"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Divide repeating decimals using fractions",
+   "t": "Just like multiplication, division is easiest when we use fractions. We turn the repeating decimals into fractions, then we flip the second fraction and multiply. This ensures we don't lose any precision. The result might be a repeating decimal or it might be a simple finite decimal.",
+   "ex": "Divide 9.45 by 2.86333... by turning them into fractions first.",
+   "slip": "Students often think the result of dividing two repeating decimals must always be a repeating decimal. In reality, it can be a simple decimal like 3.3.",
+   "key": "Convert to fractions, then divide.",
+   "show": {
+    "k": "sum",
+    "title": "Divide 7.3222... by 0.2777...",
+    "a": [
+     "7.3222... = 725/99",
+     "0.2777... = 5/18",
+     "725/99 / 5/18 = 725/99 * 18/5",
+     "290/11 = 26.3636...",
+     "26.36"
+    ],
+    "b": [
+     "Convert to fraction",
+     "Convert to fraction",
+     "Divide (multiply by reciprocal)",
+     "Simplify",
+     "Result"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Identify infinite non-repeating decimals",
+   "t": "Some decimals go on forever but never repeat a pattern. These are called infinite non-repeating decimals. You cannot write them as a simple fraction of two integers. These are the 'strange' numbers that fill the gaps between the rational numbers.",
+   "ex": "The number 5.134248513942301... is an example of an infinite non-repeating decimal.",
+   "slip": "Confusing repeating decimals (which are rational) with non-repeating infinite decimals (which are irrational).",
+   "key": "Infinite and no pattern = Irrational.",
+   "p": 22
+  },
+  {
+   "h": "Find square roots of non-perfect squares",
+   "t": "When a number is not a perfect square, its square root is an infinite non-repeating decimal. We use long division to find its value. We can keep going as long as we want to find more and more decimal places. This is how we find the approximate value of numbers like the square root of 2.",
+   "ex": "Find the square root of 13 up to 3 decimal places using long division.",
+   "slip": "Thinking that the square root of a non-perfect square is a finite decimal. It never ends.",
+   "key": "Use long division for square roots of non-perfect squares.",
+   "show": {
+    "k": "sum",
+    "title": "Square root of 2",
+    "a": [
+     "1 * 1 = 1",
+     "2 - 1 = 1",
+     "Bring down 00",
+     "1.4 * 10 = 14",
+     "14 * 4 = 56",
+     "1.41 * 20 = 282"
+    ],
+    "b": [
+     "First digit",
+     "Remainder",
+     "Decimal part",
+     "New divisor",
+     "Subtract",
+     "Next digit"
+    ]
+   },
+   "p": 22,
+   "pic": {
+    "f": "10w46AXHjkCRiOajBxlGpdsSJv80yxlE8/p/1-17-2af94a6e.jpg",
+    "p": 22,
+    "w": 424,
+    "h": 620,
+    "cap": "long division for square root"
+   }
+  },
+  {
+   "h": "Round to find approximate values",
+   "t": "Since infinite decimals never end, we often round them to a few places. If the next digit is 5 or more, we add 1 to the last digit we keep. If it is less than 5, we leave it alone. This gives us a 'close enough' value for practical use in the SSC exam.",
+   "ex": "Calculate the square root of 29 up to 2 decimal places and then approximate it.",
+   "slip": "Rounding up when the next digit is exactly 4, or rounding down when it is 5. Always check the digit to the right.",
+   "key": "5 or more? Round up. Less than 5? Stay same.",
+   "show": {
+    "k": "compare",
+    "title": "Value | Approximate Value",
+    "a": [
+     "1 decimal place",
+     "2 decimal places",
+     "3 decimal places",
+     "4 decimal places"
+    ],
+    "b": [
+     "4.4",
+     "4.46",
+     "4.462",
+     "4.4623"
+    ],
+    "c": [
+     "4.5",
+     "4.46",
+     "4.462",
+     "4.4624"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Distinguish between Rational and Irrational numbers",
+   "t": "A rational number is any number that can be written as a fraction p/q. This includes finite decimals and repeating decimals. An irrational number is any number that any number that cannot be written as a fraction. This includes infinite non-repeating decimals and square roots of non-perfect squares.",
+   "ex": "Is square root of 16/9 a rational or irrational number? (It is rational because it is 4/3).",
+   "slip": "Thinking that all square roots are irrational. Only square roots of non-perfect squares are irrational.",
+   "key": "Can it be a fraction? Yes = Rational. No = Irrational.",
+   "show": {
+    "k": "tree",
+    "title": "Real Numbers",
+    "a": [
+     "Rational",
+     "Irrational"
+    ],
+    "b": [
+     "Repeating decimals, 1/6",
+     "Square root of 5, Pi"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Prove a number is irrational",
+   "t": "To prove a number is irrational, we often show that it cannot be written as a fraction. For numbers like the square root of 5, we use a method called 'contradiction'. We assume it is rational and then show that this leads to a logical impossibility. This proves the number must be irrational.",
+   "ex": "Prove that the square root of 7 is an irrational number.",
+   "slip": "Thinking that a proof is irrational because it is a long process. A proof is a logical sequence of steps.",
+   "key": "Assume it is rational, then show it is impossible.",
+   "p": 24
+  }
+ ],
+ "words": [
+  {
+   "w": "Rational Number",
+   "m": "a number that can be written as a fraction p/q."
+  },
+  {
+   "w": "Irrational Number",
+   "m": "a number that cannot be written as a fraction of two integers."
+  },
+  {
+   "w": "Integer",
+   "m": "Whole numbers including positive, negative, and zero."
+  },
+  {
+   "w": "Recurring Decimal",
+   "m": "A decimal where digits repeat in a pattern."
+  },
+  {
+   "w": "Similar Decimals",
+   "m": "Decimals that have the same number of non-repeating and repeating digits."
+  },
+  {
+   "w": "Similar Repeating Decimals",
+   "m": "Decimals with the same length of non-repeating and repeating parts."
+  },
+  {
+   "w": "Infinite Non-repeating Decimal",
+   "m": "a decimal that goes on forever without any repeating pattern."
+  },
+  {
+   "w": "Approximate Value",
+   "m": "a value rounded to a few decimal places for practical use."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a rational number?",
+   "a": "A number that can be written as p/q where p and q are integers and q is not 0."
+  },
+  {
+   "q": "Is 0.333... rational or irrational?",
+   "a": "Rational, because it is a repeating decimal."
+  },
+  {
+   "q": "How do you make dissimilar decimals similar?",
+   "a": "Make the non-repeating part count equal to the maximum, and the repeating part count equal to the LCM."
+  },
+  {
+   "q": "What is the denominator for a pure repeating decimal like 0.777...?",
+   "a": "9"
+  },
+  {
+   "q": "What is the difference between a rational and irrational number?",
+   "a": "A rational number can be written as a fraction p/q. An irrational number cannot."
+  },
+  {
+   "q": "How do you multiply two repeating decimals?",
+   "a": "Convert them both to common fractions first, multiply the fractions, then convert back to decimal if needed."
+  },
+  {
+   "q": "How do you subtract two repeating decimals?",
+   "a": "t Convert them to similar repeating decimals by making their lengths match, then subtract as usual, and check for the carry at the end."
+  },
+  {
+   "q": "What happens to the square root of a non-perfect square?",
+   "a": "It becomes an infinite non-repeating decimal, which is an irrational number."
+  },
+  {
+   "q": "What is the result of dividing two repeating decimals?",
+   "a": "a It can be either a rational (finite or repeating) or an irrational number, but it is usually rational if the starting numbers are rational."
+  },
+  {
+   "q": "How do you round a decimal to 2 decimal places?",
+   "a": "a If the third decimal digit is 5 or more, add 1 to the last digit kept (the second digit). Otherwise, leave it as is."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If a number is written as 5/0, what is it?",
+   "o": [
+    "A real number",
+    "A rational number",
+    "An undefined number",
+    "An integer"
+   ],
+   "a": 2,
+   "why": "The denominator of a rational number cannot be zero. Option 0 is wrong because all real numbers must be defined.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these is a natural number?",
+   "o": [
+    "-5",
+    "0",
+    "1",
+    "0.5"
+   ],
+   "a": 2,
+   "why": "Natural numbers start from 1, 2, 3... Option 1 is wrong because zero is an integer but not a natural number.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "A student says -10 is not an integer because it is negative. Is this correct?",
+   "o": [
+    "Yes, integers are only positive",
+    "No, integers include negative whole numbers",
+    "Yes, integers include zero",
+    "No, integers are only natural numbers"
+   ],
+   "a": 1,
+   "why": "Integers include positive, negative, and zero. Option 0 is a common mistake.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "What type of number is 0.333...?",
+   "o": [
+    "Irrational",
+    "Rational",
+    "Finite decimal",
+    "Integer"
+   ],
+   "a": 1,
+   "why": "Repeating decimals can be written as fractions, making them rational. Option 0 is wrong because irrational numbers never repeat.",
+   "p": 8,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "Which of these is an irrational number?",
+   "o": [
+    "3/4",
+    "0.5",
+    "sqrt(2)",
+    "0.333..."
+   ],
+   "a": 2,
+   "why": "sqrt(2) has no pattern and never ends. Option 0 is a rational number in fraction form.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "If you want to find an irrational number between 2 and 3, which would work?",
+   "o": [
+    "sqrt(5)",
+    "sqrt(2)",
+    "sqrt(10)",
+    "2.5"
+   ],
+   "a": 0,
+   "why": "sqrt(5) is between 2 and 3 because 2 < sqrt(5) < 3. Option 3 is a rational number.",
+   "p": 10,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "What is the decimal form of 1/3?",
+   "o": [
+    "0.3",
+    "0.333...",
+    "0.33",
+    "0.3333"
+   ],
+   "a": 1,
+   "why": "1 divided by 3 results in a repeating decimal 0.333... Option 0 is a finite decimal, which is incorrect.",
+   "p": 11,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Using the fast rule, what is 0.777... as a fraction?",
+   "o": [
+    "7/10",
+    "7/9",
+    "7/99",
+    "7/7"
+   ],
+   "a": 1,
+   "why": "The rule says the numerator is 7 and the denominator is 9 because it is a single repeating digit. Option 0 is for finite decimals.",
+   "p": 15,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "What happens if you add 0.666... and 0.333...?",
+   "o": [
+    "0.9",
+    "0.99",
+    "0.999...",
+    "1.0"
+   ],
+   "a": 2,
+   "why": "Adding two repeating decimals results in another repeating decimal 0.999... Option 3 is a common error when people assume it must equal 1.",
+   "p": 11,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "To make 0.666... and 0.34555... similar, what should you do first?",
+   "o": [
+    "Add them directly",
+    "Match the non-repeating digits",
+    "Subtract them",
+    "Multiply by 100"
+   ],
+   "a": 1,
+   "why": "To add dissimilar decimals, you must first make them similar by matching the non-repeating and repeating patterns. Option 0 is the mistake students often make.",
+   "p": 17,
+   "lv": 2,
+   "s": 10
+  },
+  {
+   "q": "If a decimal is non-repeating and non-terminating, it is:",
+   "o": [
+    "A rational number",
+    "An integer",
+    "An irrational number",
+    "A natural number"
+   ],
+   "a": 2,
+   "why": "This is the definition of an irrational number. Option 0 is wrong because rational numbers must either terminate or repeat.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "When subtracting 5.2467333... from 8.24333..., what is the most important step to ensure accuracy?",
+   "o": [
+    "Convert both to fractions first",
+    "Make the repeating parts match in length",
+    "Round both to two decimal places",
+    "Subtract the digits directly without matching"
+   ],
+   "a": 1,
+   "why": "To subtract repeating decimals, you must make the lengths of the non-repeating and repeating parts similar. Converting to fractions is for multiplication/division.",
+   "p": 19,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "A student subtracts 5.2467333... from 8.24333... and gets 2.99669761. What mistake did they likely make?",
+   "o": [
+    "They forgot to make the lengths equal",
+    "They forgot to subtract 1 from the final digit because of the carry",
+    "They multiplied instead of subtracting",
+    "They rounded the number too early"
+   ],
+   "a": 1,
+   "why": "The step says if the last digit is smaller than the one below it, you must subtract 1 to account for the infinite carry. 2.99669761 is the result before the final adjustment.",
+   "p": 19,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "What is the safest way to multiply 4.333... and 5.777...?",
+   "o": [
+    "Multiply the digits directly",
+    "Convert both to fractions, multiply, then convert back",
+    "Round both to 2 decimal places and multiply",
+    "Use long division for the product"
+   ],
+   "a": 1,
+   "why": "Direct multiplication of infinite decimals is impossible and leads to errors. Converting to fractions is the recommended method.",
+   "p": 20,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "Which of these numbers is an infinite non-repeating decimal?",
+   "o": [
+    "0.333...",
+    "0.121212...",
+    "5.134248513942301...",
+    "4.5"
+   ],
+   "a": 2,
+   "why": "5.134248513942301... has no pattern and never ends, making it infinite and non-repeating. The others are repeating or finite.",
+   "p": 22,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "When finding the square root of 13 using long division, why can the process continue indefinitely?",
+   "o": [
+    "Because 13 is a perfect square",
+    "Because 13 is a non-perfect square",
+    "Because we want to find an approximate value",
+    "Because the remainder will always be zero"
+   ],
+   "a": 1,
+   "why": "The square root of a non-perfect square is an infinite non-repeating decimal, so the division never ends.",
+   "p": 22,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "Round the value 4.4623 to 3 decimal places.",
+   "o": [
+    "4.462",
+    "4.463",
+    "4.4624",
+    "4.4623"
+   ],
+   "a": 0,
+   "why": "The third decimal place is 2. The next digit is 3, which is less than 5, so we leave it alone.",
+   "p": 23,
+   "lv": 3,
+   "s": 18
+  },
+  {
+   "q": "Is the square root of 16/9 a rational or irrational number?",
+   "o": [
+    "Rational",
+    "Irrational",
+    "Both",
+    "Neither"
+   ],
+   "a": 0,
+   "why": "The square root of 16/9 is 4/3, which is a fraction of two integers, making it rational.",
+   "p": 24,
+   "lv": 2,
+   "s": 19
+  },
+  {
+   "q": "To prove that the square root of 7 is irrational, what is the first logical step?",
+   "o": [
+    "Show that 7 is a perfect square",
+    "Assume that it is rational",
+    "Multiply 7 by a fraction",
+    "Use long division to find the decimal"
+   ],
+   "a": 1,
+   "why": "The method of contradiction starts by assuming the opposite of what you want to prove (that it is rational).",
+   "p": 24,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "If a student says 'All square roots are irrational', they are making a mistake. Which number proves them wrong?",
+   "o": [
+    "Square root of 2",
+    "Square root of 5",
+    "Square root of 16/9",
+    "Square root of 13"
+   ],
+   "a": 2,
+   "why": "Square root of 16/9 is 4/3, which is a rational number. This disproves the statement.",
+   "p": 24,
+   "lv": 3,
+   "s": 19
+  }
+ ],
+ "fill": [
+  {
+   "t": "A number that cannot be written as p/q is called an ___ number.",
+   "o": [
+    "irrational",
+    "rational",
+    "integer"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "To add dissimilar repeating decimals, you must first make them ___.",
+   "o": [
+    "similar",
+    "different",
+    "finite"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "To subtract repeating decimals, we must first make them ___, similar repeating decimals.",
+   "o": [
+    "similar",
+    "different",
+    "equal"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "The best way to multiply repeating decimals is to convert them into ___, common fractions.",
+   "o": [
+    "fractions",
+    "decimals",
+    "integers"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "Division of repeating decimals is done by converting them to ___, then flipping the second one.",
+   "o": [
+    "fractions",
+    "decimals",
+    "integers"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "A decimal that goes on forever without a pattern is called an ___ decimal.",
+   "o": [
+    "infinite non-repeating",
+    "repeating",
+    "finite"
+   ],
+   "a": 0,
+   "s": 16
+  },
+  {
+   "t": "L_ a number that is not a perfect square, its square root is an ___ number.",
+   "o": [
+    "irrational",
+    "rational",
+    "easiest"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "When rounding, if the next digit is 5 or more, we ___, add 1 to the digit we keep.",
+   "o": [
+    "round up",
+    "round down",
+    "sleeve"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "A number that can be written as a fraction p/q is called a ___ number.",
+   "o": [
+    "rational",
+    "easiest",
+    "irrational"
+   ],
+   "a": 0,
+   "s": 19
+  },
+  {
+   "t": "To prove a number is irrational, we use a method called ___.",
+   "o": [
+    "rational",
+    "contradiction",
+    "simple"
+   ],
+   "a": 0,
+   "s": 20
+  }
+ ],
+ "match": [
+  [
+   "Natural Numbers",
+   "1, 2, 3..."
+  ],
+  [
+   "Integers",
+   "..., -1, 0, 1, ..."
+  ],
+  [
+   "Rational Numbers",
+   "p/q form"
+  ],
+  [
+   "Irrational Numbers",
+   "Non-repeating decimals"
+  ],
+  [
+   "Finite Decimals",
+   "0.5"
+  ],
+  [
+   "pi",
+   "Irrational"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Rational",
+   "Irrational"
+  ],
+  "items": [
+   [
+    "5",
+    0
+   ],
+   [
+    "-2",
+    0
+   ],
+   [
+    "0.5",
+    0
+   ],
+   [
+    "1/3",
+    0
+   ],
+   [
+    "sqrt(2)",
+    1
+   ],
+   [
+    "pi",
+    1
+   ],
+   [
+    "0.333...",
+    0
+   ],
+   [
+    "sqrt(5)",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Classification of Numbers",
+  "items": [
+   "Natural Numbers",
+   "Integers",
+   "Rational Numbers",
+   "Real Numbers"
+  ]
+ },
+ "written": [
+  {
+   "stem": "A student is organizing his collection of books. He labels them by type of number.",
+   "parts": [
+    {
+     "q": "Is the number 5 a natural number?",
+     "m": 1,
+     "a": "Yes, natural numbers are counting numbers starting from 1."
+    },
+    {
+     "q": "Convert 0.666... to a fraction.",
+     "m": 2,
+     "a": "Let x = 0.666...; 10x = 6.666...; 10x - x = 6; 9x = 6; x = 6/9 = 2/3."
+    },
+    {
+     "q": "Explain why 0.333... is a rational number.",
+     "m": 3,
+     "a": "0.333... is a rational number because it can be written as a fraction (1/3), and rational numbers are any numbers that can be expressed as p/q where q is not 0."
+    },
+    {
+     "q": "Find an irrational number between 3 and 4.",
+     "m": 4,
+     "a": "Since 3 is sqrt(9) and 4 is sqrt(16), any number like sqrt(10), sqrt(11), or sqrt(12) is an irrational number between 3 and 4."
+    }
+   ]
+  },
+  {
+   "stem": "A student is working with decimal numbers for a science project. They need to compare different types of real numbers.",
+   "parts": [
+    {
+     "q": "What is the difference between a rational and an irrational number?",
+     "m": 1,
+     "a": "A rational number can be written as a fraction p/q, while an irrational number cannot."
+    },
+    {
+     "q": "If a number is 3.14159... and it never repeats a pattern, does it belong to the rational or irrational category?",
+     "m": 2,
+     "a": "It is an irrational number because it is an infinite non-repeating decimal."
+    },
+    {
+     "q": "Find the square root of 13 up to 2 decimal places using long division.",
+     "m": 3,
+     "a": "Using long division, the square root of 13 is approximately 3.605... so up to 2 decimal places, it is 3.61."
+    },
+    {
+     "q": "Prove that the square root of 7 is an irrational number.",
+     "m": 4,
+     "a": "Assume the square root of 7 is rational, meaning it can be written as p/q. By showing this leads to a logical impossibility, we prove it must be irrational through contradiction."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "If you have 0.5 kg of sugar and 0.333... kg of flour, how would you describe these two amounts using the terms we learned?",
+  "Can you find any repeating decimals in the prices of items in your local market?",
+  "How many numbers between 1 and 2 are irrational? Can you find one using a square root?"
+ ],
+ "lab": "states",
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 12,
+   "title": "What do you do?",
+   "text": "You are at the market in Dhaka. You want to buy exactly 1.333... kg of sugar. The shopkeeper uses a digital scale that shows 1.33333333... kg. You need to know if this amount is a rational number or an irrational number to finish your calculation. What should you do?",
+   "options": [
+    {
+     "t": "Try to multiply the infinite digits directly.",
+     "ok": false,
+     "say": "That is too hard! You cannot multiply numbers that never end. You will get lost in the digits."
+    },
+    {
+     "t": "Convert the repeating decimals into fractions first.",
+     "ok": true,
+     "say": "Perfect! By turning them into fractions, you can work with exact numbers. This makes everything easy and certain."
+    },
+    {
+     "t": "Divide the decimals directly.",
+     "ok": false,
+     "say": "Wait! Dividing infinite digits is very messy and often leads to mistakes. Use the fraction method instead."
+    },
+    {
+     "t": "Do nothing and walk away.",
+     "ok": false,
+     "say": "That is not a good way to solve a math problem. Keep trying!"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.75,
+   "y": 0.42,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 22,
+   "x": 0.34,
+   "y": 0.75,
+   "k": "q",
+   "i": 14
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Real numbers cover everything on the number line.",
+   "pages": [
+    6,
+    18
+   ]
+  },
+  {
+   "at": 12,
+   "h": "Subtract repeating decimals by making them similar",
+   "pages": [
+    19,
+    26
+   ]
+  }
+ ]
+}
