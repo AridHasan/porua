@@ -133,7 +133,7 @@
   "soon": 27
  },
  "state": "limit",
- "at": "2027-01-02T03:25:41.285Z",
+ "at": "2027-01-02T03:27:46.929Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -315,6 +315,14 @@
     321
    ],
    "took": 40,
+   "cores": 4
+  },
+  "1PuyFEgfGgrFQoSoBQvCXtOyaSpXkmQjb:2": {
+   "at": "2027-01-02T03:26:49.660Z",
+   "sec": [
+    528
+   ],
+   "took": 77,
    "cores": 4
   },
   "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf:1": {
