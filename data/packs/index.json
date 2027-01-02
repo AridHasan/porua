@@ -13686,7 +13686,22 @@
  },
  "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Work and Humanity",
+    "from": 6,
+    "to": 28,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 14,
+    "miss": 6,
+    "again": 0
+   }
+  ],
   "pages": 70,
   "toc": [
    {
@@ -13708,7 +13723,11 @@
     "to": 69
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1sExd0u3Bxia5uLbk4jgQIvycEdq6nQ8o": {
   "class": 7,
@@ -13728,7 +13747,22 @@
  },
  "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Agriculture and Our Culture",
+    "from": 6,
+    "to": 23,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 7,
+    "miss": 42,
+    "again": 0
+   }
+  ],
   "pages": 142,
   "toc": [
    {
@@ -13768,7 +13802,11 @@
     "to": 141
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1dPkg9sAty3IZBRGwdOx0jbhiYZjWZCoV": {
   "class": 7,
@@ -13938,6 +13976,38 @@
     "title": "Neatness in Clothing and Personality",
     "from": 167,
     "to": 172
+   }
+  ],
+  "tv": 2
+ },
+ "1e2v1xwOeHqWojEGm0p1_fHSi04U7IzOT": {
+  "class": 7,
+  "chapters": [],
+  "pages": 146,
+  "toc": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় আল কুরআনের পরিচয় ও ইতিহাস",
+    "from": 5,
+    "to": 8
+   },
+   {
+    "no": 2,
+    "title": "দ্বিতীয় অধ্যায় তাজভীদসহ পাঠ ও অর্থসহ মুখস্থকরণ",
+    "from": 9,
+    "to": 9
+   },
+   {
+    "no": 3,
+    "title": "তৃতীয় অধ্যায় : আল কুরআন",
+    "from": 10,
+    "to": 10
+   },
+   {
+    "no": 4,
+    "title": "৪র্থ অধ্যায় তাজভীদ শিক্ষা",
+    "from": 11,
+    "to": 11
    }
   ],
   "tv": 2

@@ -1,0 +1,1797 @@
+{
+ "book": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj",
+ "no": 1,
+ "title": "Work and Humanity",
+ "lang": "en",
+ "from": 6,
+ "to": 28,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-31b-it, gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T02:07:12.952Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you imagine how people built giant pyramids thousands of years ago without modern machines like cranes or trucks?",
+ "goal": "you can explain the difference between manual and intellectual labour, appreciate their value in building human civilization, and respect all working people.",
+ "summary": [
+  {
+   "h": "Believing in yourself makes your work better",
+   "t": "Think of a time you tried a drawing. If you believe you can do it, you try harder and find new ways to make it beautiful. This feeling of trust in your own power is called self-confidence. When you use your imagination to make something new, you are being creative. Together, these help you do a better job every time.",
+   "ex": "A student in Dhaka believes they can fix a broken toy. They use a cardboard box and some string to make it work again.",
+   "slip": "Many think confidence is just being proud. It is actually about trusting your ability to actually get the work done.",
+   "key": "Trust yourself and be creative to improve your work.",
+   "show": {
+    "k": "flow",
+    "title": "How confidence and creativity work",
+    "a": [
+     "Self-confidence",
+     "Creativity",
+     "Better work"
+    ],
+    "b": [
+     "You believe you can do it",
+     "You try new, smart ways",
+     "The result is a high standard of work"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Manual labour is physical work done by our body",
+   "t": "Watch a rickshaw puller push his load. He uses his muscles to move the vehicle. This kind of work uses physical effort and energy. When we use our body to produce things or provide services, we call it manual labour.",
+   "ex": "A potter shaping clay on a wheel uses manual labour.",
+   "slip": "Some think only heavy lifting is manual labour. In fact, any physical work like sewing clothes is also manual labour.",
+   "key": "Manual labour is physical work done using muscle power.",
+   "p": 7
+  },
+  {
+   "h": "Everyday workers provide essential goods and services",
+   "t": "Look around your village or town at potters, weavers, iron smiths, and fishermen doing their daily tasks. Without farmers growing food or tailors sewing clothes, our daily life would stop. Their hard manual labour makes it possible for us to live comfortably with rice, fish, and clothing.",
+   "ex": "A fisherman casting a net into a river provides fish for our meals.",
+   "slip": "Some think food and clothes come automatically. In fact, they require the daily hard work of manual workers.",
+   "key": "Manual workers provide the essential food, clothes, and services we need.",
+   "show": {
+    "k": "tree",
+    "title": "Manual Workers in Society",
+    "a": [
+     "Farmers",
+     "Fishermen",
+     "Weavers"
+    ],
+    "b": [
+     "Grow crops",
+     "Catch fish",
+     "Make clothes"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Manual labour is done by people who earn money with their hands",
+   "t": "Look at the street. You see a man pulling a rickshaw or a potter making a clay pot. They use their muscles and body to earn a living. This kind of work is called manual labour. Many people in our country rely on this to feed their families.",
+   "ex": "A fisherman in Cox's Bazar casts his net into the sea to catch fish for the market.",
+   "key": "Manual labour is earning money using physical strength.",
+   "show": {
+    "k": "tree",
+    "title": "People who do manual labour",
+    "a": [
+     "Transport",
+     "Crafts",
+     "Food"
+    ],
+    "b": [
+     "Rickshaw-puller and van driver",
+     "Iron smith, potter, and weaver",
+     "Fisherman"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Physical work happens in fields and factories",
+   "t": "Imagine a farmer planting seeds in a rainy single-crop field. Or a tailor sewing a shirt up to the same size. They are using their hands and body to create something. This is all manual labour because it requires physical effort.",
+   "ex": "A woman in a village in Sylhet uses a(",
+   "key": "Planting, weaving, and sewing are manual labour.",
+   "p": 7
+  },
+  {
+   "h": "Technology reduces manual labour but keeps our body healthy",
+   "t": "Think about how people travelled five hundred years ago on foot or using animals compared to modern vehicles. Science and technology have reduced our physical burden, but regular manual labour and exercise remain vital. Physical work keeps us fit, prevents health problems, reduces heart disease risk, and boosts immunity.",
+   "ex": "Rowing a boat or walking to school gives your body healthy exercise.",
+   "slip": "Some think modern machines mean we should stop moving entirely. In fact, physical activity is necessary for health.",
+   "key": "Physical labour and exercise keep our body healthy and disease-free.",
+   "show": {
+    "k": "flow",
+    "title": "Benefits of Physical Activity",
+    "a": [
+     "Regular movement",
+     "Fit body",
+     "Strong immunity"
+    ],
+    "b": [
+     "Prevents health issues",
+     "Reduces heart risks",
+     "Fights diseases"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Cleanliness of our surroundings requires manual effort",
+   "t": "Examine your school campus and home surroundings to see how rubbish accumulates. Keeping only ourselves clean is not enough; we must clean our locality. Cleaning the school compound is a manual task that makes our environment sparkling and keeps us healthy.",
+   "ex": "Sweeping the classroom floor keeps dust away and maintains hygiene.",
+   "slip": "Some think cleaning is someone else's duty. In fact, keeping surroundings clean is everyone's manual responsibility.",
+   "key": "Cleaning our surroundings is manual labour that ensures a healthy environment.",
+   "p": 8
+  },
+  {
+   "h": "Technology changes how we move and work",
+   "t": "Five hundred years ago, people had to walk everywhere or use animals. They used cows, buffaloes, horses, or asses to carry heavy loads. Now, we have engines and cars. Scientific inventions, or technology, have made our physical work much easier.",
+   "ex": "Instead of rowing a boat by hand, a fisherman now uses a motorboat to reach the professores",
+   "slip": "Students often think technology is only computers. It also includes simple tools like the wheel or a motor.",
+   "key": "Technology reduces the need for hard physical work.",
+   "show": {
+    "k": "compare",
+    "title": "Past | Present",
+    "a": [
+     "Travel",
+     "Transport animals",
+     "Effort"
+    ],
+    "b": [
+     "Walking and rowing boats",
+     "Cows, buffaloes, horses, asses",
+     "High manual labour"
+    ],
+    "c": [
+     "Cars, buses, and planes",
+     "Engines and machines",
+     "Reduced manual labour"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Civilization is built on massive hard manual labour",
+   "t": "Look at ancient monuments like the Pyramids of Egypt, the Great Wall of China, and the Taj Mahal. Thousands of workers spent decades cutting heavy stones, moving them from far away, and setting them precisely. Without modern machinery, these wonders were built entirely through massive hard manual labour.",
+   "ex": "The Great Wall of China is 8852 kilometres long, built by millions of continuous workers.",
+   "slip": "Some think ancient monuments appeared naturally. In fact, they are monuments to the sweat and toil of millions of workers.",
+   "key": "Human civilization stands upon the hard manual labour of past generations.",
+   "show": {
+    "k": "time",
+    "title": "Ancient Marvels of Manual Labour",
+    "a": [
+     "Pyramids of Egypt",
+     "Great Wall of China",
+     "Taj Mahal of Agra"
+    ],
+    "b": [
+     "Built by 100,000 workers using huge stone blocks",
+     "8852 km wall built to protect from Mongols",
+     "Built with Mamore stones by thousands of workers"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-8-bb8704a0.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 422,
+    "cap": "The Great Pyramid of Giza"
+   }
+  },
+  {
+   "h": "Great monuments are built with hard physical work",
+   "t": "Imagine thousands of people pulling huge stones up a hill. They used their muscles and the knowledge of that time to build the Pyramids of Egypt. These structures are 4500 years old. They show how humans can achieve great things through hard manual labour.",
+   "ex": "100,000 people worked together to move stones from 500 kilometres away to build the great pyramid.",
+   "key": "The Pyramids show the power of combined manual labour.",
+   "show": {
+    "k": "bars",
+    "title": "Pyramid of Giza weight in tons",
+    "a": [
+     "Smallest block",
+     "Largest block"
+    ],
+    "b": [
+     "25",
+     "80"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Huge walls protect empires",
+   "t": "Imagine a wall of stone and earth that stretches across mountains. Millions of workers spent hundreds of years building the Great Wall of China. They started in the seventh century B.C. to protect their land from the Mongol attacks. This was a massive amount of manual labour over many generations.",
+   "ex": "The wall is 8852 km long, which is like walking from Dhaka to the border of several countries.",
+   "key": "The Great Wall of China was built by millions to protect the empire.",
+   "p": 9,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-10-acbb23d6.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 484,
+    "cap": "The Great Wall of China"
+   }
+  },
+  {
+   "h": "Beautiful buildings are made from far-off materials",
+   "t": "Look at the Taj Mahal in Agra. It is a memorial, a building made to remember someone. Emperor Shahjahan built it for his wife, Mumotaj. It is made of Mamore stones brought from far away. Thousands of people used their hands to cut and set these stones perfectly without modern machines.",
+   "ex": "A stone cutter in Agra used a hammer and chisel to shape a piece of Mamore stone by hand.",
+   "key": "The Taj Mahal was built with hard manual labour and far-off stones.",
+   "show": {
+    "k": "flow",
+    "title": "Building the Taj Mahal",
+    "a": [
+     "Mamore stones",
+     "Cutting stones",
+     "Setting stones",
+     "Taj Mahal"
+    ],
+    "b": [
+     "Brought from far away",
+     "Cut into shapes by hand",
+     "Set properly by hand",
+     "The final memorial"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-11-b651ea42.jpg",
+    "p": 10,
+    "w": 720,
+    "h": 602,
+    "cap": "The Taj Mahal in Agra"
+   }
+  },
+  {
+   "h": "We can learn from people who work with their hands.",
+   "t": "Look at a rickshaw puller or a mason in your village. They work hard every day to build or move things. By talking to them, we learn about their lives and dreams. This meeting with workers is a way to respect their hard work.",
+   "ex": "Invite a rickshaw puller to your class to hear his story. He might tell you about his children's schooling.",
+   "slip": "Some students think manual workers are less important than others. In fact, every job is needed to keep life moving.",
+   "key": "Respect every worker's story and hard work.",
+   "p": 11
+  },
+  {
+   "h": "Intellectual labour uses our brain and thinking power",
+   "t": "Consider how you solve a math problem or write an essay using your mind rather than muscles. The work we do using our intellect, knowledge, and thinking is called intellectual labour. Writing history, painting pictures, and composing poems are clear examples of intellectual labour.",
+   "ex": "An artist drawing a historical scene on canvas uses intellectual labour.",
+   "slip": "Some think only physical work counts as real labour. In fact, mental work is equally important.",
+   "key": "Intellectual labour is work done using our mind, knowledge, and creativity.",
+   "show": {
+    "k": "parts",
+    "title": "Forms of Intellectual Labour",
+    "a": [
+     "Writing history",
+     "Painting pictures",
+     "Composing songs"
+    ],
+    "b": [
+     "Recording human events",
+     "Depicting mass life",
+     "Preserving cultural memory"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-13-05768c91.jpg",
+    "p": 12,
+    "w": 671,
+    "h": 620,
+    "cap": "A person thinking about history"
+   }
+  },
+  {
+   "h": "Writing history and art preserve our past experiences",
+   "t": "Read history books or look at old paintings to see how people lived centuries ago. History summarizes political, social, and economic events, teaching us about ancient diets, games, and festivals. Through paintings and poems about the Liberation War, we learn about our heritage and national struggle.",
+   "ex": "Poems written during the Liberation War help us feel the spirit of freedom fighters.",
+   "slip": "Some think the past is gone forever. In fact, intellectual labour keeps past events alive in our minds.",
+   "key": "History and art keep the significant events of the past alive for us.",
+   "show": {
+    "k": "flow",
+    "title": "How History is Preserved",
+    "a": [
+     "Human events happen",
+     "Writers record history",
+     "We learn our past"
+    ],
+    "b": [
+     "Society experiences life",
+     "Intellectual labour records facts",
+     "Future generations read and understand"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Working together to celebrate professions",
+   "t": "You and your classmates can work together to make a wall magazine. You can draw pictures, write stories, or write poems and songs about a guest profession. This is a group activity that helps you learn about the work people do.",
+   "ex": "A group of students in a village school in Rajshahi draw a picture of a potter's wheel",
+   "key": "Group activities like wall magazines help us learn about work.",
+   "show": {
+    "k": "tree",
+    "title": "Wall Magazine Parts",
+    "a": [
+     "Art",
+     "Writing",
+     "Music"
+    ],
+    "b": [
+     "Drawings of tools",
+     "Stories about workers",
+     "Poems and songs"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "History tells us how people lived",
+   "t": "Imagine reading a book that tells you about your grandparents' grandparents. History is a summary of human events. It covers political, social, economic, cultural, and geographical issues. By reading history, we learn how ancient people lived, what they ate, and how they celebrated.",
+   "ex": "Reading about the ancient cities of//",
+   "slip": "Many think history is only about wars and kings. It is actually about every part of human life.",
+   "key": "History is a summary of all human events.",
+   "show": {
+    "k": "tree",
+    "title": "What History Covers",
+    "a": [
+     "Political",
+     "social",
+     "economic",
+     "cultural",
+     "geographical"
+    ],
+    "b": [
+     "Who ruled theC",
+     "How people lived together",
+     "How they earned money",
+     "Their art and songs",
+     "Where they lived"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Thinking and creating is also work",
+   "t": "Imagine a songwriter composing a song about the Liberation War. They are not using their muscles, but their brain. This is called intellectual labour. Writing songs, poems, and stories helps us understand our history and lead a better life. Reading books to learn is also intellectual labour.",
+   "ex": "A student in Dhaka reads a book about the 1971 war and writes a poem about our same",
+   "slip": "Students often think only physical work is 'real' work. Intellectual labour is just as important for civilization.",
+   "key": "Intellectual labour uses the brain to create and learn.",
+   "show": {
+    "k": "flow",
+    "title": "Intellectual Labour Process",
+    "a": [
+     "Reading books",
+     "Thinking",
+     "Creating",
+     "Understanding"
+    ],
+    "b": [
+     "Getting information",
+     "Processing the information",
+     "Writing a song or poem",
+     "Learning from the past to build a future"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Inventions and daily conveniences result from intellectual labour",
+   "t": "Look at your electric fan or your toothbrush. Someone had to think of how to make them work. They used scientific research and design to create these tools. This work of the mind is called intellectual labour.",
+   "ex": "The bicycle you ride to school was designed through engineering and intellectual labour.",
+   "slip": "Some think daily goods make themselves. In fact, human intellect invented every tool we use.",
+   "key": "All technological inventions and daily comforts result from intellectual labour.",
+   "show": {
+    "k": "compare",
+    "title": "Muscle | Mind",
+    "a": [
+     "Task",
+     "Tool"
+    ],
+    "b": [
+     "Pulling a rickshaw",
+     "Designing a rickshaw"
+    ],
+    "c": [
+     "Manual labour",
+     "Intellectual labour"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-18-a24e9507.jpg",
+    "p": 13,
+    "w": 720,
+    "h": 185,
+    "cap": "An artist painting a picture"
+   }
+  },
+  {
+   "h": "Discussing ideas helps us understand civilization",
+   "t": "Imagine a two-sided talk where you and your classmates discuss a point. This is called a debate. You can debate if intellectual labour is the key to human civilization. By talking and giving examples in speech bubbles, you can share your ideas.",
+   "ex": "Two students in a classroom in Comilla discuss if the wheel was an idea (intellectual) or just a physical act (manual).",
+   "key": "Debating and discussing helps us reveal the human civilization.",
+   "p": 14
+  },
+  {
+   "h": "Diaries and sketches document historical suffering and truth",
+   "t": "Imagine hiding in a secret room for years. Anne Frank wrote her feelings in a diary to keep a record. Zainul Abedin drew starving people to show the truth of the famine. These works use the mind to save history.",
+   "ex": "Zainul Abedin drew sketches of the 1350 famine to show the inhuman situation of starving people.",
+   "slip": "Some think personal diaries are unimportant. In fact, they provide invaluable evidence of historical eras.",
+   "key": "Diaries and artwork document historical struggles and preserve human truth.",
+   "show": {
+    "k": "compare",
+    "title": "Diary | Sketch",
+    "a": [
+     "Creator",
+     "Topic",
+     "Goal"
+    ],
+    "b": [
+     "Anne Frank",
+     "Nazi tyranny",
+     "Record truth"
+    ],
+    "c": [
+     "Zainul Abedin",
+     "Bengal famine",
+     "Show suffering"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Pictures can tell a story of suffering",
+   "t": "Casting your eyes on a picture of young people fighting in a war. You can learn a lot from historical pictures. For example, Shilpacharya Zainul Abedin drew pictures of the acute famine of 1176 and 1350. These drawings show the suffering of people during those times of hunger.",
+   "ex": "A drawing of a very thin person during the famine of 1350 shows how hard life was.",
+   "key": "Historical pictures and art show us the truth of the past.",
+   "p": 15
+  },
+  {
+   "h": "A diary can preserve the truth of tyranny",
+   "t": "Imagine a girl named Anne Frank. She lived in Germany in 1929 and had to hide in a secret annex to escape Nazi tyranny, which is cruel rule. She wrote a diary from 1942 to 1944. Her father published it as 'The Diary of a Young Girl' and it is now read in 70 languages.",
+   "ex": "Anne Frank wrote about her fear and the secret annex where she lived in hiding.",
+   "key": "Anne Frank's diary preserves the truth of Nazi tyranny.",
+   "show": {
+    "k": "time",
+    "title": "Anne Frank's Life",
+    "a": [
+     "12 June 1929",
+     "12 June 1942",
+     "1 August 1944",
+     "After War"
+    ],
+    "b": [
+     "Born in Germany",
+     "Started writing her diary in hiding",
+     "Stopped writing entries",
+     "Father published the diary"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Maintaining self-respect in our daily life and work",
+   "t": "When you act honestly and refuse bribes, you practice self-respect. People who take bribes or copy in exams lack self-respect and face criticism. Having self-respect means you never do unlawful deeds because you do not want to be hated or ashamed in society.",
+   "ex": "When you study hard for your own exams instead of copying, you show true self-respect.",
+   "slip": "Some think manual labour lowers your prestige, but in fact every honest work is respectful.",
+   "key": "Self-respect means refusing corruption, cheating, and dishonorable acts.",
+   "show": {
+    "k": "compare",
+    "title": "Self-respect | Lacking self-respect",
+    "a": [
+     "Taking bribes",
+     "Copying in exams",
+     "Doing manual labor",
+     "Unlawful deeds"
+    ],
+    "b": [
+     "Refusing bribes",
+     "Doing own work honestly",
+     "Respecting all labor",
+     "Avoiding crimes"
+    ],
+    "c": [
+     "Taking bribes for unlawful acts",
+     "Copying answers from friends",
+     "Avoiding one's own work",
+     "Doing corrupt deeds"
+    ]
+   },
+   "p": 17,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-23-eab9c749.jpg",
+    "p": 17,
+    "w": 720,
+    "h": 430,
+    "cap": "Man refusing a bribe"
+   }
+  },
+  {
+   "h": "Honesty in exams is part of self-respect.",
+   "t": "Look at your exam paper and your friend's paper. If you copy their answers, you are taking what is not yours. This kind of stealing shows you do not respect yourself. Doing your own work is the best way to show self-respect.",
+   "ex": "If you write an answer in a math problem in an exam, solve it yourself. Even if you wrong, being honest is better than stealing an answer.",
+   "slip": "Some students think copying is just a shortcut to get good marks. In reality, it is a theft of your own learning and your dignity.",
+   "key": "Do your own work to keep your honor.",
+   "p": 17,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-24-ee3b9da3.jpg",
+    "p": 17,
+    "w": 561,
+    "h": 447,
+    "cap": "Students studying in class"
+   }
+  },
+  {
+   "h": "The qualities of a person having self-respect",
+   "t": "Look at an honest person who never tells a lie and respects others. A person with self-respect never takes away things without permission and never quarrels. They are always aware of their dignity and stop others from earning through misdeeds gently.",
+   "ex": "If you find a lost wallet in your school yard, returning it to its owner shows self-respect.",
+   "slip": "Some think self-respect means fighting when insulted, but it actually means staying calm and honest.",
+   "key": "A person with self-respect speaks the truth and respects others.",
+   "show": {
+    "k": "parts",
+    "title": "Qualities of a person with self-respect",
+    "a": [
+     "Never tells a lie",
+     "Never takes things without permission",
+     "Always respects others",
+     "Never quarrels"
+    ],
+    "b": [
+     "Speaks the truth",
+     "Respects ownership",
+     "Treats people nicely",
+     "Maintains peace"
+    ]
+   },
+   "p": 18,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-25-203846f4.jpg",
+    "p": 18,
+    "w": 202,
+    "h": 620,
+    "cap": "A person with self-respect"
+   }
+  },
+  {
+   "h": "Building a Golden Bangladesh through self-respect",
+   "t": "Think about our country achieved through the blood of thirty lakh martyrs. To build a Golden Bangladesh, we need fearless patriots and honest citizens. A person with self-respect follows the laws of the country and fulfills the dreams of our freedom fighters.",
+   "ex": "When you follow school rules and love your homeland, you help build the nation.",
+   "slip": "Some think corruption does not matter, but it destroys our national assets and lacks self-respect.",
+   "key": "Honest citizens with self-respect are needed to build a Golden Bangladesh.",
+   "show": {
+    "k": "flow",
+    "title": "Path to a Golden Bangladesh",
+    "a": [
+     "Sacrifice of martyrs",
+     "Honest citizens",
+     "Following laws",
+     "Golden Bangladesh"
+    ],
+    "b": [
+     "Gained our own state",
+     "People with self-respect",
+     "Fearless patriots doing duty",
+     "A developed country"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "A person with self-respect does not want things from others",
+   "t": "Imagine a friend has a new toy or a piece of land. You feel happy for them, but you do not want to take it for yourself. You value your own hard work more than someone else's wealth. This lack of greed for other people's assets is a sign of self-respect.",
+   "ex": "A farmer in Bogra spends his day working his own field instead of wishing he had his neighbor's bigger plot of land.",
+   "slip": "Some think self-respect means only being proud of yourself. It also means not wanting what others have because you are content with your own value.",
+   "key": "Self-respect means wanting only what you earn yourself.",
+   "show": {
+    "k": "compare",
+    "title": "Greed | Self-Respect",
+    "a": [
+     "Goal",
+     "Feeling",
+     "Action"
+    ],
+    "b": [
+     "Wanting others' things",
+     "Jealousy",
+     "Trying to take it"
+    ],
+    "c": [
+     "Wanting your own success",
+     "Pride in own work",
+     "Working hard to earn"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Developing self-confidence through inspiring stories",
+   "t": "When you face repeated defeats, do not give up hope. Robert Bruce watched a spider climb a wall after falling many times, which brought back his self-confidence to win. Similarly, historical leaders like Bakhtiyar Khalzi won battles against huge numbers using strong self-confidence and strategy.",
+   "ex": "Sabuj studied hard without a private tutor and stood first in his village school.",
+   "slip": "Some confuse self-confidence with overconfidence, but true self-confidence means believing in your abilities through hard work.",
+   "key": "Self-confidence brings success in difficult tasks.",
+   "show": {
+    "k": "time",
+    "title": "Inspirations for self-confidence",
+    "a": [
+     "Robert Bruce",
+     "Spider's persistence",
+     "Bakhtiyar Khalzi"
+    ],
+    "b": [
+     "Defeated five times, took shelter in a cave",
+     "Climbed up after falling, restoring Bruce's hope",
+     "Won Nobodip with only 17 advanced soldiers"
+    ]
+   },
+   "p": 20,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-28-e6d87a05.jpg",
+    "p": 20,
+    "w": 555,
+    "h": 501,
+    "cap": "A spider climbing a wall"
+   }
+  },
+  {
+   "h": "Hard work and confidence can overcome poverty",
+   "t": "Think of a boy who has no money for books. He does not give up. He believes in himself and studies very hard. Because he believes he can succeed, he finds a way to get a stipend, which is money given to students who do well. This is how self-confidence helps a poor student succeed.",
+   "ex": "A girl in a small village in Sylhet studies by a kerosene lamp every night to win a scholarship for her school books.",
+   "key": "Confidence and hard work turn dreams into reality.",
+   "show": {
+    "k": "flow",
+    "title": "Sabuj's journey to success",
+    "a": [
+     "Poverty",
+     "Self-confidence",
+     "Hard study",
+     "Stipend"
+    ],
+    "b": [
+     "Fear of leaving school",
+     "Believing he can win",
+     "Studying every night",
+     "Money to continue school"
+    ]
+   },
+   "p": 21,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-29-068529e9.jpg",
+    "p": 21,
+    "w": 720,
+    "h": 458,
+    "cap": "A student studying by candlelight"
+   }
+  },
+  {
+   "h": "Comparing self-confident people and those with less self-confidence",
+   "t": "Observe how people react to mistakes and new challenges. Self-confident people accept changes, confess mistakes, and take risks carefully. On the other hand, people with less self-confidence believe everything others say without checking and keep their work pending.",
+   "ex": "Badal ran 5 kilometers to bring a doctor during a violent village storm, showing great self-confidence.",
+   "slip": "Some think listening to others means losing independence, but self-confident people respect opinions while thinking for themselves.",
+   "key": "Self-confident people embrace challenges and learn from mistakes.",
+   "show": {
+    "k": "compare",
+    "title": "Self-confident | Less self-confident",
+    "a": [
+     "Facing mistakes",
+     "New activities",
+     "Taking risks",
+     "Others' opinions"
+    ],
+    "b": [
+     "Confess and learn",
+     "Always prepared",
+     "Go ahead carefully",
+     "Respect opinions"
+    ],
+    "c": [
+     "Conceal mistakes",
+     "Fear participation",
+     "Avoid hazardous works",
+     "Fear to listen"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Self-confident people act with courage and honesty",
+   "t": "When you are sure of your own value, you do not worry about what others say. You are ready to try new things and admit when you are wrong. You listen to others' ideas and take careful risks to do more good for the world. These are the habits of a self-confident person.",
+   "ex": "A student admits they made a mistake in a math problem and asks the teacher for help to learn the right way.",
+   "slip": "Many think self-confident people never make mistakes. In fact, they are the only ones who truly admit their mistakes to learn from them.",
+   "key": "Confidence is about learning, not about being perfect.",
+   "show": {
+    "k": "tree",
+    "title": "Habits of a self-confident person",
+    "a": [
+     "Against others' opinions",
+     "New activities",
+     "Mistakes",
+     "Other's opinions",
+     "Risks",
+     "Good works"
+    ],
+    "b": [
+     "Not influenced by them",
+     "Always prepared to take part",
+     "Confess and learn from them",
+     "Respects them",
+     "Takes them carefully",
+     "Does more of them"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Confidence allows you to help others in danger",
+   "t": "Imagine a storm hits your village and people are hurt. While others are afraid, you decide to act. You run a long distance to the city to get a doctor and medicines. You believe you can make a difference. This courage to act in a crisis is powered by self-confidence.",
+   "ex": "A teenager in Khulna jumps into a river to save a drowning child during the monsoon rains.",
+   "key": "Confidence is the strength to act when others are afraid.",
+   "show": {
+    "k": "flow",
+    "title": "Badal's brave action",
+    "a": [
+     "Storm hits",
+     "Wounded people",
+     "Badal's decision",
+     "Doctor arrives"
+    ],
+    "b": [
+     "Village is in danger",
+     "People need help",
+     "Runs 5 km to the city",
+     "People are saved"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Creativity means finding new ways to do things",
+   "t": "Think of a way to carry more water using a bucket. You might add a handle or change its shape. When you invent a new tool or a better way to work, you are being creative. This is called creativity. It makes our lives easier, safer, and more comfortable.",
+   "ex": "Using an old plastic bottle to make a pencil holder for your desk. This is a new way to use waste material.",
+   "slip": "Some think copying others is creativity. In fact, true creativity is doing something in a completely new way.",
+   "key": "Creativity is making new things or doing work in new ways.",
+   "show": {
+    "k": "flow",
+    "title": "How a tool evolves",
+    "a": [
+     "Bicycle",
+     "Tricycle",
+     "Happenings",
+     "Motorcycle"
+    ],
+    "b": [
+     "A basic way to move faster than walking",
+     "Adding a wheel for more balance",
+     "Adding a motor for speed and power",
+     "A faster way to travel long distances"
+    ]
+   },
+   "p": 24,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-33-060c0c5a.jpg",
+    "p": 24,
+    "w": 600,
+    "h": 483,
+    "cap": "A bicycle and motorcycle"
+   }
+  },
+  {
+   "h": "Creativity makes life easier and safer",
+   "t": "Look at the things around you. Scientists observe how nature works and think of ways to make things better. They do not just accept things as they are. They try to create something new to make our lives more comfortable and safe. This process of thinking and creating is called creativity.",
+   "ex": "A scientist creates a new type of seed that can grow in salted water to help farmers in the south of Bangladesh.",
+   "slip": "Some think creativity is only about painting or drawing. In fact, it is about solving problems to make life better.",
+   "key": "Creativity is observing and improving life.",
+   "show": {
+    "k": "flow",
+    "title": "How scientists use creativity",
+    "a": [
+     "Observation",
+     "Thinking",
+     "Creating",
+     "Result"
+    ],
+    "b": [
+     "Seeing a problem in life",
+     "Finding a way to make it better",
+     "Making a new tool or medicine",
+     "Life becomes easier and safer"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Creativity helps human society move forward",
+   "t": "Imagine if we still lived in caves and ate raw roots. We use refrigerators to keep water cold in the hot summer. We use mobile phones to talk to family far away. These things exist because people thought of new ways to live. This is how creativity transforms human civilization.",
+   "ex": "Designing a school magazine with hand-drawn pictures and stories. This shows creativity in how you present information.",
+   "slip": "Some think inventions happen overnight. In fact, they result from days of hard work and creative thinking by many people.",
+   "key": "Creativity is essential for human comfort and progress.",
+   "show": {
+    "k": "tree",
+    "title": "Things we have because of creativity",
+    "a": [
+     "Cooling",
+     "Communication",
+     "fashions",
+     "Shelter"
+    ],
+    "b": [
+     "Refrigerators for cold water",
+     "Mobile phones for internet and calls",
+     "Colorful and varied dress designs",
+     "Safe and comfortable houses"
+    ]
+   },
+   "p": 25,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-35-304880ac.jpg",
+    "p": 25,
+    "w": 648,
+    "h": 519,
+    "cap": "Various mobile phones"
+   }
+  },
+  {
+   "h": "Many people work together to create new technology",
+   "t": "Hold your phone. It did not appear by magic. Hundreds of people spent days and years thinking of ways to talk, send messages and use the internet. Each person added a new idea to the 함께-work. Through this shared creativity, the mobile phone was developed.",
+   "ex": "A group of engineers in Dhaka creates a new app to help farmers check the price of crops in the price-market.",
+   "key": "Great inventions are the result of shared creativity.",
+   "show": {
+    "k": "tree",
+    "title": "What a mobile phone can do",
+    "a": [
+     "Communication",
+     "Information",
+     "Entertainment",
+     "Maths",
+     "Internet"
+    ],
+    "b": [
+     "Talking and sending messages",
+     "Searching for a news item",
+     "Listening to music",
+     "Using the calculator",
+     "Browsing the web"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Creativity shows in the way we build houses",
+   "t": "Walk through your village or city. You will see houses made of mud, tin, tin-sheds or bricks. Some are buildings with many floors. Some have designs that keep them cool in thesunsun. These different materials and designs are all results of human creativity.",
+   "ex": "A person in the coastal areas of Bangladesh builds a house on a high platform to keep it from flooding during a high tide.",
+   "key": "Creativity is seen in the design and design of our homes.",
+   "p": 26,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-37-299f6015.jpg",
+    "p": 26,
+    "w": 720,
+    "h": 184,
+    "cap": "Different styles of clothing"
+   }
+  },
+  {
+   "h": "Without creativity, humans would not have progressed",
+   "t": "Imagine a world where no one ever thought of a new way to do things. We would still be living in caves under hills. We would only eat fruits and roots from the wild. We would not have houses, clothes or medicine. Creativity is what moved humans from the caves to the cities.",
+   "ex": "Instead of just picking berries, early humans used creativity to create farming to grow their own rice.",
+   "key": "Creativity is the engine that moves human society forward.",
+   "show": {
+    "k": "compare",
+    "title": "Life without creativity | Life with creativity",
+    "a": [
+     "Home",
+     "Food",
+     "t",
+     "Health"
+    ],
+    "b": [
+     "Caves under hills",
+     "Fruits and roots",
+     "Hides of animals",
+     "No medicine"
+    ],
+    "c": [
+     "Modern houses",
+     "Cooked food and rice",
+     "Tailored clothes",
+     "Hospitals and clinics"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "We can practice our creativity by connecting ideas.",
+   "t": "Look at two different things and find a link. A leaf's shape can inspire a lamp's shade. A car's design can help you think of a pillow's shape. This matching of ideas is called the practice of creativity.",
+   "ex": "Try to match a leaf pattern with a pattern on a new bag. This helps your brain's creative ability.",
+   "slip": "Some think creativity is magic. In fact, it is a skill you can practice by seeing links between things.",
+   "key": "Creativity is a skill you can practice.",
+   "p": 27,
+   "pic": {
+    "f": "1_SQkrwhOMXwrLEdG6LFJ33S29rPCI-wj/p/1-39-87bce8a9.jpg",
+    "p": 27,
+    "w": 360,
+    "h": 264,
+    "cap": "Matching a leaf to a lamp"
+   }
+  },
+  {
+   "h": "You can find new ideas by linking things together",
+   "t": "Look at a leaf, a lamp, a lamp, a car, and a pillow. Think about what they all have in common or what they remind you of. When you connect two different things, you find a new way to use them. This is how you practice creativity.",
+   "ex": "Think of a leaf and a fan. Both move air and keep things cool, so you can imagine a new kind of fan that looks like a leaf.",
+   "slip": "Students often think creativity is only for artists. In fact, anyone can be creative by simply linking two things they see every day.",
+   "key": "Creativity is linking things together to find new ideas.",
+   "p": 27
+  },
+  {
+   "h": "You can learn from people who overcome hard things",
+   "t": "Look at someone who is sick or hurt. They may face many hard things every day. But they can still work hard and learn. This strength of mind is called self-confidence. It helps them reach their goals despite their pain.",
+   "ex": "Khalilur Rahman had polio, which means his legs did not work. He did not give up and studied hard to become a person of knowledge.",
+   "slip": "Some think people with disabilities cannot do great things. In fact, they can be the strongest and most successful people.",
+   "key": "Self-confidence is the strength to keep going despite any hardship.",
+   "show": {
+    "k": "flow",
+    "title": "How self-confidence works",
+    "a": [
+     "Hardship",
+     "Strong Mind",
+     "Hard Work",
+     "Success"
+    ],
+    "b": [
+     "A person faces a problem",
+     "They believe they can do it",
+     "They keep trying and learning",
+     "They reach their goal"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Your mind can do work that does not use muscles",
+   "t": "Some people carry heavy sacks of rice. Others sit and think of a way to make the rice move faster. The second person is using their brain to solve a problem. This work of the mind is called intellectual labour.",
+   "ex": "A teacher planning a lesson for you is doing intellectual labour to help you learn better.",
+   "slip": "Many believe only physical work is hard. Intellectual labour is also hard work because it uses the brain instead of muscles.",
+   "key": "Intellectual labour is work done by the mind.",
+   "p": 28
+  }
+ ],
+ "words": [
+  {
+   "w": "Manual labour",
+   "m": "Physical work done using bodily energy and muscles."
+  },
+  {
+   "w": "Intellectual labour",
+   "m": "Mental work done using brain power, knowledge, and creativity."
+  },
+  {
+   "w": "History",
+   "m": "A recorded summary of past human events and societal developments."
+  },
+  {
+   "w": "Dignity of labour",
+   "m": "Respect and honor given to all types of work, whether physical or mental."
+  },
+  {
+   "w": "Famine",
+   "m": "An extreme and widespread scarcity of food causing starvation."
+  },
+  {
+   "w": "Self-respect",
+   "m": "A feeling of honour and pride in oneself that stops you from doing unlawful deeds."
+  },
+  {
+   "w": "Corruption",
+   "m": "Dishonest or fraudulent conduct by those in power, typically involving bribery."
+  },
+  {
+   "w": "Self-confidence",
+   "m": "Confidence in one's own abilities and judgment."
+  },
+  {
+   "w": "Creativity",
+   "m": "The use of imagination or original ideas to create something new."
+  },
+  {
+   "w": "Patriot",
+   "m": "A person who vigorously supports their country and is prepared to defend it."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is manual labour?",
+   "a": "Physical work done using our body and muscles."
+  },
+  {
+   "q": "Give two examples of manual labour.",
+   "a": "Pulling a rickshaw and working in a crop field."
+  },
+  {
+   "q": "What is intellectual labour?",
+   "a": "Work done using our intellect, knowledge, and thinking power."
+  },
+  {
+   "q": "Who wrote 'The Diary of a Young Girl'?",
+   "a": "Anne Frank."
+  },
+  {
+   "q": "Why did Shilpacharya Zainul Abedin draw pictures of the famine?",
+   "a": "To show the terrible sufferings and pain of people during the famine."
+  },
+  {
+   "q": "What does a person with self-respect do when offered a bribe?",
+   "a": "They refuse it because bribery is a crime and punishable offence."
+  },
+  {
+   "q": "Who inspired Robert Bruce with self-confidence in the cave?",
+   "a": "A spider that kept trying to climb the wall until it succeeded."
+  },
+  {
+   "q": "Why did inventors add an extra wheel to a bicycle?",
+   "a": "To make a tricycle which is easier to balance and carry goods."
+  },
+  {
+   "q": "What would happen if there was no creativity in human society?",
+   "a": "People would still live in caves under hills and live on fruits and roots."
+  },
+  {
+   "q": "How did Badal show self-confidence during the village storm?",
+   "a": "He ran 5 kilometers to the city to get doctors and medicines for the wounded."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What type of work is pulling a rickshaw?",
+   "o": [
+    "Manual labour",
+    "Intellectual labour",
+    "Magical art",
+    "Scientific research"
+   ],
+   "a": 0,
+   "why": "Pulling a rickshaw requires physical muscle power, making it manual labour. Intellectual labour involves brain work.",
+   "p": 7,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which of the following is an example of a manual worker?",
+   "o": [
+    "A potter",
+    "A novelist",
+    "A historian",
+    "A software engineer"
+   ],
+   "a": 0,
+   "why": "A potter shapes clay with physical effort, whereas novelists and historians do intellectual work.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "How does regular physical labour help our body?",
+   "o": [
+    "Increases immunity and prevents health problems",
+    "Causes heart diseases",
+    "Makes muscles weak",
+    "Stops blood circulation"
+   ],
+   "a": 0,
+   "why": "Regular physical labour keeps us fit and increases immunity against diseases.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Why is cleaning the school campus important?",
+   "o": [
+    "It keeps our surroundings neat and clean for health",
+    "It is a waste of time",
+    "It replaces studying",
+    "It is an intellectual test"
+   ],
+   "a": 0,
+   "why": "Cleaning surroundings ensures cleanliness and health, which is a form of manual labour.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Approximately how old are the Egyptian pyramids?",
+   "o": [
+    "4500 years old",
+    "100 years old",
+    "200 years old",
+    "10000 years old"
+   ],
+   "a": 0,
+   "why": "The text states that Egyptian pyramids are about 4500 years old.",
+   "p": 9,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What is the primary nature of writing history?",
+   "o": [
+    "Intellectual labour",
+    "Manual farming",
+    "Brick breaking",
+    "Boat rowing"
+   ],
+   "a": 0,
+   "why": "Writing history requires thinking, analyzing events, and recording them, which is intellectual labour.",
+   "p": 12,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "What does history summarize in human life?",
+   "o": [
+    "Political, social, economic, and cultural events",
+    "Only math formulas",
+    "Only sports scores",
+    "Only weather forecasts"
+   ],
+   "a": 0,
+   "why": "History covers wide issues including political, social, economic, and cultural events.",
+   "p": 12,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Which of the following was created through intellectual labour?",
+   "o": [
+    "Electricity and toothpaste",
+    "Natural rivers",
+    "Wild forests",
+    "Cloud formations"
+   ],
+   "a": 0,
+   "why": "Electricity and toothpaste were invented and produced through scientific and intellectual labour.",
+   "p": 13,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "Where did Anne Frank write her famous diary?",
+   "o": [
+    "In a secret annex during World War II",
+    "In a school playground",
+    "In an open boat",
+    "In a crop field"
+   ],
+   "a": 0,
+   "why": "Anne Frank wrote her diary while in hiding in a secret annex in Amsterdam.",
+   "p": 16,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "What did Shilpacharya Zainul Abedin depict in his famous drawings?",
+   "o": [
+    "The famine and human suffering",
+    "Modern computer labs",
+    "Space travel",
+    "Pyramid construction tools"
+   ],
+   "a": 0,
+   "why": "Zainul Abedin drew pictures on the famine to show the sufferings and pain of people.",
+   "p": 16,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "Why do people criticize those who take bribes?",
+   "o": [
+    "Because they lack self-respect",
+    "Because they work too hard",
+    "Because they study too much",
+    "Because they travel a lot"
+   ],
+   "a": 0,
+   "why": "Taking bribes is an unlawful deed showing a lack of self-respect, for which people are criticized.",
+   "p": 17,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "What is considered a kind of stealing during examinations?",
+   "o": [
+    "Bringing a pen",
+    "Copying a friend's answers",
+    "Sitting quietly",
+    "Writing fast"
+   ],
+   "a": 1,
+   "why": "Copying answers from someone else during an exam is treated as stealing and violates self-respect.",
+   "p": 17,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "What characteristic is true for a self-confident person?",
+   "o": [
+    "They believe everything others say",
+    "They fear to accept any changes",
+    "They confess if they make a mistake and learn from it",
+    "They keep their work pending"
+   ],
+   "a": 2,
+   "why": "Self-confident people readily confess their mistakes and learn from them, unlike those with less confidence.",
+   "p": 22,
+   "lv": 2,
+   "s": 30
+  },
+  {
+   "q": "Why did scientists add a motor engine to a bicycle?",
+   "o": [
+    "To make a motorcycle",
+    "To make a tricycle",
+    "To make a boat",
+    "To make a fridge"
+   ],
+   "a": 0,
+   "why": "Adding a motor engine to a bicycle creates a motorcycle through creative engineering.",
+   "p": 24,
+   "lv": 1,
+   "s": 33
+  },
+  {
+   "q": "What invention was created to keep water cold on a scorching summer day?",
+   "o": [
+    "Mobile phone",
+    "Refrigerator",
+    "Television",
+    "Tricycle"
+   ],
+   "a": 1,
+   "why": "Creative men invented the refrigerator, commonly called a fridge, to provide cold water and preserve food.",
+   "p": 25,
+   "lv": 1,
+   "s": 35
+  },
+  {
+   "q": "What would happen if there was no creativity in human society?",
+   "o": [
+    "We would fly rockets everywhere",
+    "We would live in caves under the hills",
+    "We would all drive cars",
+    "We would build tall skyscrapers"
+   ],
+   "a": 1,
+   "why": "Without creativity, humanity would not have invented clothes or houses and would still live in caves.",
+   "p": 26,
+   "lv": 2,
+   "s": 35
+  },
+  {
+   "q": "How did Badal show self-confidence when his village was hit by a storm?",
+   "o": [
+    "He hid in his house",
+    "He ran 5 km to get doctors and medicines",
+    "He scolded the villagers",
+    "He refused to talk to anyone"
+   ],
+   "a": 1,
+   "why": "Badal volunteered to run 5 kilometers to bring doctors for the wounded villagers, demonstrating great self-confidence.",
+   "p": 23,
+   "lv": 2,
+   "s": 30
+  },
+  {
+   "q": "What did Sabuj do when he feared he could not go to school due to poverty?",
+   "o": [
+    "He left school forever",
+    "He studied hard and stood first",
+    "He blamed his teacher",
+    "He bought expensive guide books"
+   ],
+   "a": 1,
+   "why": "Sabuj became self-confident, studied attentively, stood first, and won the stipend without any guide books or tutors.",
+   "p": 21,
+   "lv": 2,
+   "s": 28
+  },
+  {
+   "q": "Which quality belongs to a person with less self-confidence?",
+   "o": [
+    "Respecting others' opinions",
+    "Taking risks carefully",
+    "Fearing to confess mistakes",
+    "Being prepared for new activities"
+   ],
+   "a": 2,
+   "why": "People with less self-confidence fear to confess their mistakes and try to conceal them.",
+   "p": 22,
+   "lv": 2,
+   "s": 30
+  }
+ ],
+ "fill": [
+  {
+   "t": "Manual labour is physical work that demands our ___ energy.",
+   "o": [
+    "physical",
+    "mental",
+    "magical"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Farmers and ___ provide us with food and crops.",
+   "o": [
+    "fishermen",
+    "pilots",
+    "astronauts"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Regular manual labour and physical exercise increase our ___ against diseases.",
+   "o": [
+    "immunity",
+    "weight",
+    "height"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Cleaning our school campus is an example of manual ___.",
+   "o": [
+    "labour",
+    "resting",
+    "sleeping"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "The Pyramids of Egypt are about ___ years old.",
+   "o": [
+    "4500",
+    "100",
+    "500"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Writing history is an example of ___ labour.",
+   "o": [
+    "intellectual",
+    "manual",
+    "physical"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "History is a summary of different events that happen everyday in ___ life.",
+   "o": [
+    "human",
+    "animal",
+    "plant"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "Electricity and toothpaste were made as a result of ___ labour.",
+   "o": [
+    "intellectual",
+    "accidental",
+    "idle"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "Anne Frank wrote a diary during World War II while in hiding in a secret ___.",
+   "o": [
+    "annex",
+    "tent",
+    "cave"
+   ],
+   "a": 0,
+   "s": 20
+  }
+ ],
+ "match": [
+  [
+   "Rickshaw puller",
+   "Manual labour"
+  ],
+  [
+   "Writing history",
+   "Intellectual labour"
+  ],
+  [
+   "Anne Frank",
+   "The Diary of a Young Girl"
+  ],
+  [
+   "Zainul Abedin",
+   "Famine sketches"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Manual Labour",
+   "Intellectual Labour"
+  ],
+  "items": [
+   [
+    "Pulling a rickshaw",
+    0
+   ],
+   [
+    "Writing history",
+    1
+   ],
+   [
+    "Farming in a field",
+    0
+   ],
+   [
+    "Composing a poem",
+    1
+   ],
+   [
+    "Weaving clothes",
+    0
+   ],
+   [
+    "Painting an artwork",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in studying historical events through diaries",
+  "items": [
+   "Living through significant historical events",
+   "Writing daily entries and reflections",
+   "Publishing the diary for readers worldwide",
+   "Learning about past human experiences"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim sees a day laborer carrying heavy sacks of rice at the local market, while his teacher writes an article about local history in the evening.",
+   "parts": [
+    {
+     "q": "What kind of work does the day laborer perform?",
+     "m": 1,
+     "a": "Manual labour."
+    },
+    {
+     "q": "What kind of work does Rahim's teacher perform when writing the article?",
+     "m": 2,
+     "a": "Intellectual labour."
+    },
+    {
+     "q": "Why are both types of labour important in our society?",
+     "m": 3,
+     "a": "Manual labour provides physical goods, food, and services like moving sacks, while intellectual labour records history, creates knowledge, and guides society."
+    },
+    {
+     "q": "Explain how technology has influenced manual labour over time.",
+     "m": 4,
+     "a": "Scientific inventions and technology have reduced heavy manual burdens compared to past centuries, allowing machines to do tasks that once required exhausting physical effort."
+    }
+   ]
+  },
+  {
+   "stem": "During a class discussion, students talk about how ancient monuments were built and how historical books are written.",
+   "parts": [
+    {
+     "q": "Give one example of an ancient monument built by hard manual labour.",
+     "m": 1,
+     "a": "The Pyramids of Egypt or the Great Wall of China."
+    },
+    {
+     "q": "What is history?",
+     "m": 2,
+     "a": "History is a summary of different events that happen everyday in human life."
+    },
+    {
+     "q": "How do history books help us lead a developed life?",
+     "m": 3,
+     "a": "History books help us know how ancient people lived, what they ate, played, and celebrated, allowing us to learn from past experiences and make our future better."
+    },
+    {
+     "q": "Describe the contribution of Anne Frank to intellectual labour.",
+     "m": 4,
+     "a": "Anne Frank wrote a compelling diary while in hiding during World War II, depicting Hitler's tyranny and her personal experiences, which was later published as 'The Diary of a Young Girl' and translated into 70 languages."
+    }
+   ]
+  },
+  {
+   "stem": "Rina is a student in class seven who always prepares her lessons on time, refuses to copy from others during tests, and recently designed a new bookshelf using old cardboard boxes.",
+   "parts": [
+    {
+     "q": "What is self-respect?",
+     "m": 1,
+     "a": "Self-respect is a strong feeling of honour and self-worth that prevents a person from doing unlawful or dishonest deeds."
+    },
+    {
+     "q": "Why is copying in exams considered a lack of self-respect?",
+     "m": 2,
+     "a": "Copying is a form of stealing. A student with self-respect relies on their own knowledge and hard work rather than cheating."
+    },
+    {
+     "q": "How does Rina's cardboard bookshelf show creativity?",
+     "m": 3,
+     "a": "Creativity means doing something in a new way and making something useful from imagination, just like Rina used old materials to build a new bookshelf."
+    },
+    {
+     "q": "Explain why self-respect and self-confidence are both necessary to build a successful life and a Golden Bangladesh.",
+     "m": 4,
+     "a": "Self-respect keeps a person honest, law-abiding, and free from corruption. Self-confidence gives them the courage to face challenges, take calculated risks, and achieve success. Together, honest and confident citizens are essential to build a prosperous Golden Bangladesh."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What kind of manual labour do people in your village or neighborhood do every day?",
+  "How does your teacher use intellectual labour to help you learn at school?",
+  "How can you show self-confidence when you find a difficult math problem in class?",
+  "What creative item can you make from waste plastic bottles or old paper at home?"
+ ],
+ "scenes": [
+  {
+   "m": "boat",
+   "at": 1,
+   "say": "Observe the wooden country boat and the physical effort required to row it."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 1,
+   "title": "What is manual labour?",
+   "text": "You see your neighbour sweeping the yard with a broom. Is this manual labour?",
+   "options": [
+    {
+     "t": "Yes, because they are using their muscles.",
+     "ok": true,
+     "say": "Correct! Any physical effort to get a job done is manual labour."
+    },
+    {
+     "t": "No, because it is not heavy lifting.",
+     "ok": false,
+     "say": "Actually, even light physical work like sweeping is manual labour."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 13,
+   "title": "tap everything that is intellectual labour",
+   "text": "Which of these tasks use the mind and knowledge rather than muscle power?",
+   "options": [
+    {
+     "t": "Writing a poem",
+     "ok": true,
+     "say": "Yes, this uses creativity and thought."
+    },
+    {
+     "t": "Digging a hole",
+     "ok": false,
+     "say": "No, this is manual labour."
+    },
+    {
+     "t": "Solving a math problem",
+     "ok": true,
+     "say": "Yes, this requires thinking power."
+    },
+    {
+     "t": "Pulling a van",
+     "ok": false,
+     "say": "No, this is physical work."
+    },
+    {
+     "t": "Designing a new bridge",
+     "ok": true,
+     "say": "Yes, this is engineering and intellectual labour."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 23,
+   "title": "What do you do?",
+   "text": "Your friend asks you to copy his answers during the science exam. He says it is easy and the teacher is not looking. What do you do?",
+   "options": [
+    {
+     "t": "Copy the answers to get a high mark",
+     "ok": false,
+     "say": "This shows a lack of self-respect. You are stealing knowledge and cheating yourself."
+    },
+    {
+     "t": "Refuse and write what you know",
+     "ok": true,
+     "say": "You have self-respect. You are proud of your own hard work and honest effort."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 25,
+   "title": "tap everything that shows self-respect",
+   "text": "Which of these actions show that a person has self-respect?",
+   "options": [
+    {
+     "t": "Returning a lost wallet to the owner",
+     "ok": true,
+     "say": "Honest people with self-respect do not take things without permission."
+    },
+    {
+     "t": "tells a lie to avoid punishment",
+     "ok": false,
+     "say": "A person with self-respect always speaks the truth."
+    },
+    {
+     "t": "Respecting a cleaner at school",
+     "ok": true,
+     "say": "Every honest work is respectful, regardless of the type of labor."
+    },
+    {
+     "t": "Taking a bribe to let someone skip the line",
+     "ok": true,
+     "say": "This is corruption and shows a lack of self-respect."
+    },
+    {
+     "t": "Staying calm during a quarrel",
+     "ok": false,
+     "say": "A person with self-respect avoids quarrels and respects others."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 30,
+   "title": "The storm",
+   "text": "A violent storm hits your village. People are wounded. The doctor is in the city 5 kilometres away. Who will go get him?",
+   "options": [
+    {
+     "t": "Wait for the ketua (village head) الواحد",
+     "ok": false,
+     "say": "This keeps the work pending. People with less self-confidence have fear of new activities."
+    },
+    {
+     "t": "t//run 5 kilometres to the city",
+     "ok": true,
+     "say": "Like Badal, you show great self-confidence by taking a risk carefully to help others."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.48,
+   "k": "3d",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.26,
+   "y": 0.82,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 7,
+   "x": 0.71,
+   "y": 0.82,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.63,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 9,
+   "x": 0.7,
+   "y": 0.42,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 12,
+   "x": 0.74,
+   "y": 0.27,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.23,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 16,
+   "x": 0.23,
+   "y": 0.21,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 16,
+   "x": 0.73,
+   "y": 0.67,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 17,
+   "x": 0.3,
+   "y": 0.35,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 17,
+   "x": 0.73,
+   "y": 0.55,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 21,
+   "x": 0.76,
+   "y": 0.23,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.18,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 25,
+   "x": 0.3,
+   "y": 0.24,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 26,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 15
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Believing in yourself makes your work better",
+   "pages": [
+    6,
+    16
+   ]
+  },
+  {
+   "at": 23,
+   "h": "Maintaining self-respect in our daily life and work",
+   "pages": [
+    17,
+    28
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1323 @@
+{
+ "book": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW",
+ "no": 1,
+ "title": "Agriculture and Our Culture",
+ "lang": "en",
+ "from": 6,
+ "to": 23,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-26b-a4b-it, gemma-4-31b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T01:43:33.348Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do farmers sow jute seeds only in April while other vegetables grow all year round?",
+ "goal": "You can explain how agriculture shaped human society, families, culture, and our daily dependence on farmers.",
+ "summary": [
+  {
+   "h": "Farming provides everything we need to live",
+   "t": "Look at your plate of rice and the cotton in your shirt. These things do not appear by magic. People grow them from the soil to satisfy their basic needs. This way of making food, clothes, and shelter is called agriculture.",
+   "ex": "A farmer in Bogra grows jute to make bags and rice to feed his family.",
+   "slip": "Some think agriculture is only about growing food. It also provides materials for our houses and clothes.",
+   "key": "Agriculture provides food, clothing, and housing.",
+   "show": {
+    "k": "tree",
+    "title": "Basic Needs from Agriculture",
+    "a": [
+     "Food",
+     "Clothing",
+     "Housing"
+    ],
+    "b": [
+     "Rice and fish",
+     "Cotton for shirts",
+     "Bamboo and wood"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Growing food helped humans build a society",
+   "t": "Long ago, people moved every day to find wild fruit. Once they learned to farm, they could stay in one place. This safety let them build families and then small villages. Over time, these villages grew into the states and laws we have today.",
+   "ex": "Early humans in the river valleys of Bangladesh stopped wandering when they found how to grow grains.",
+   "slip": "Many think governments came first and then farming. Actually, farming let people settle, which made governments possible.",
+   "key": "Farming led to families, societies, and states.",
+   "show": {
+    "k": "flow",
+    "title": "From Farming to State",
+    "a": [
+     "Farming",
+     "Staying in one place",
+     "Family and Village",
+     "The State"
+    ],
+    "b": [
+     "People grow their own food",
+     "No need to move for food",
+     "People live together in groups",
+     "Organized laws and government"
+    ]
+   },
+   "p": 6,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-1-57c1229d.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 346,
+    "cap": "People working in a rural village setting"
+   }
+  },
+  {
+   "h": "Our way of life is built on farming success",
+   "t": "Think about the festivals we celebrate and the tools we use. These traditions started because of how we farmed the land. Every new tool or method that makes production better becomes part of our history. We call these achievements human culture.",
+   "ex": "The Pahela Baishakh festival is linked to the start of the new farming year in Bengal.",
+   "slip": "Students often think culture is only music or dance. Culture includes any achievement in how we produce things to survive.",
+   "key": "Agricultural achievements create human culture.",
+   "show": {
+    "k": "compare",
+    "title": "Production | Culture",
+    "a": [
+     "The Action",
+     "The Result"
+    ],
+    "b": [
+     "Finding a better way to plant seeds",
+     "A festival celebrating the harvest"
+    ],
+    "c": [
+     "Using a pump for water",
+     "Knowledge of the best seasons"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Cave women initiated agriculture by observing seed germination",
+   "t": "Look at how plants grow when seeds drop in moist soil. Cave women watched nature closely while gathering food and noticed that discarded fruit seeds grew into new trees. They saved the best seeds and sowed them near their caves to grow food.",
+   "ex": "Planting a mango seed in your yard after eating the fruit is just like what ancient women did.",
+   "slip": "Many think men started farming first. In fact, cave women started agriculture while observing plants near their shelters.",
+   "key": "Observing seed germination led women to start agriculture.",
+   "show": {
+    "k": "flow",
+    "title": "How agriculture started",
+    "a": [
+     "Gathering fruits",
+     "Observing germination",
+     "Saving seeds",
+     "Sowing near caves"
+    ],
+    "b": [
+     "Humans collected food",
+     "Noticed seeds growing into trees",
+     "Kept seeds from best fruits",
+     "Planted them for easy harvest"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Farming led to long-term crop storage and family formation",
+   "t": "Feel how soft fruits rot quickly while dry grains last for months. Early humans needed storable foods, so they grew cereals like rice, wheat, and pulses. Farming women chose partners to build homes, creating the first human families.",
+   "ex": "Storing sacks of rice after harvest keeps food safe for the whole year.",
+   "slip": "Some think families existed before farming. In truth, farming created settled homes and permanent families.",
+   "key": "Cereal storage and farming created permanent human families.",
+   "p": 7
+  },
+  {
+   "h": "Division of labour formed ancient agro-based societies",
+   "t": "Watch how different workers do different jobs in a busy village market. In ancient times, family members shared chores by ability, creating a division of labour. Potters made pottery and blacksmiths forged iron tools to support village life.",
+   "ex": "In Bangladesh villages, potters shape clay into pitchers while blacksmiths make knives.",
+   "slip": "People think everyone did every job in ancient times. In fact, division of labour gave each person a specific role.",
+   "key": "Division of labour among villagers formed ancient agro-based societies.",
+   "show": {
+    "k": "tree",
+    "title": "Ancient village jobs",
+    "a": [
+     "Potters",
+     "Blacksmiths",
+     "Farmers"
+    ],
+    "b": [
+     "Made clay pottery",
+     "Made iron tools like sickles",
+     "Grew crops in fields"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-5-3dca3c8c.jpg",
+    "p": 8,
+    "w": 714,
+    "h": 519,
+    "cap": "People gathered in a social meeting"
+   }
+  },
+  {
+   "h": "Surplus production led to private ownership and feudalism",
+   "t": "Notice how extra food in a store can give power to its owner. When agricultural production surpassed annual needs, greedy leaders claimed extra portions for themselves. This created private ownership of land and a feudal system where tenants paid taxes to landlords.",
+   "ex": "Landlords in historical Bengal collected shares of crops from farmers who worked the fields.",
+   "slip": "Some believe land always belonged to individuals. In fact, private ownership started when leaders grabbed surplus crops.",
+   "key": "Crop surplus and power led to private land ownership and feudalism.",
+   "show": {
+    "k": "flow",
+    "title": "Rise of feudalism",
+    "a": [
+     "Surplus crops",
+     "Greed for extra",
+     "Private ownership",
+     "Feudal system"
+    ],
+    "b": [
+     "Crops exceeded needs",
+     "Leaders wanted more",
+     "Land became private property",
+     "Tenants paid rent to landlords"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Agriculture fulfils all basic human needs including health and culture",
+   "t": "Touch your cotton shirt and eat your daily rice to feel agriculture's role. Agriculture provides food, clothing fibers like jute and cotton, housing timber, and medicinal plants like Neem and Tulsi. It also inspires folk music and cultural festivals like Nobanno.",
+   "ex": "Drinking Tulsi leaf extract helps soothe a cough during winter.",
+   "slip": "Many think agriculture only provides food. In truth, it also supplies clothing, medicine, and cultural traditions.",
+   "key": "Agriculture provides our food, clothing, housing, health, and cultural traditions.",
+   "show": {
+    "k": "parts",
+    "title": "Needs met by agriculture",
+    "a": [
+     "Food",
+     "Clothing",
+     "Housing",
+     "Health",
+     "Culture"
+    ],
+    "b": [
+     "Rice and wheat",
+     "Jute and cotton",
+     "Timber and bamboo",
+     "Medicinal plants",
+     "Folk songs and festivals"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-7-76b8c387.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 208,
+    "cap": "Drawings of Neem, Aloevera, and Tulsi plants"
+   }
+  },
+  {
+   "h": "Bangladesh has three agricultural seasons shaped by geography",
+   "t": "Feel the cold winter breeze and the heavy summer monsoon rain in Bangladesh. The country has three agricultural seasons: Rabi in winter, Kharif-1 in summer, and Kharif-2 in the rainy season. The Himalayas block Siberian winds while the Bay of Bengal brings monsoon rain for rich plant diversity.",
+   "ex": "Winter in Bangladesh is the main time for growing cabbages, tomatoes, and beans in gardens.",
+   "slip": "Some think Bangladesh has six agricultural seasons because it has six calendar seasons. In fact, there are only three agricultural seasons.",
+   "key": "Three agricultural seasons and monsoon geography create rich plant diversity in Bangladesh.",
+   "show": {
+    "k": "compare",
+    "title": "first | second",
+    "a": [
+     "Seasons",
+     "Wind source",
+     "Rain source"
+    ],
+    "b": [
+     "3 Agricultural Seasons",
+     "Himalayas (blocks cold winds)",
+     "Bay of Bengal (brings rain)"
+    ],
+    "c": [
+     "6 Calendar Seasons",
+     "Siberian winds",
+     "Monsoon winds"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Field crop diversity includes rice and golden fiber jute",
+   "t": "Examine different grains and fibers grown across open fields in Bangladesh. Rice is the most widely grown field crop with hundreds of varieties, while jute is known as the golden fiber that earned foreign currency and supports national growth. This variety helps ensure food and income for the country.",
+   "ex": "Farmers in rural Bangladesh cultivate Aus and Boro rice varieties in flooded paddy fields.",
+   "slip": "People sometimes forget jute's historical importance. In fact, jute was called the golden fiber because of its high export value.",
+   "key": "Rice and jute are the primary diverse field crops grown in Bangladesh.",
+   "show": {
+    "k": "tree",
+    "title": "Field crops",
+    "a": [
+     "Rice",
+     "Jute",
+     "Wheat and Pulses"
+    ],
+    "b": [
+     "Staple food crop with many varieties",
+     "Golden fiber for export",
+     "Open field crops grown for food"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-9-8aca5695.jpg",
+    "p": 14,
+    "w": 720,
+    "h": 446,
+    "cap": "Diagram showing diversity in agricultural products"
+   }
+  },
+  {
+   "h": "Horticultural crops include fruits, flowers, vegetables, and spices",
+   "t": "Look at the variety of plants grown in gardens and fields around your home. Fruits like jackfruit and mangoes, flowers like roses, and vegetables like cauliflower are all horticultural crops. These are plants grown for food or beauty, rather than just for grains. They add many different types of food and income to our farming.",
+   "ex": "Strawberries are an exotic fruit that has recently become very popular in Bangladeshi soil.",
+   "slip": "Many think only field crops like rice matter, but horticultural crops provide vital daily nutrients and income.",
+   "key": "Horticultural crops include fruits, flowers, vegetables, and spices.",
+   "show": {
+    "k": "tree",
+    "title": "Horticultural crops",
+    "a": [
+     "Fruits",
+     "Flowers",
+     "Vegetables",
+     "Spices"
+    ],
+    "b": [
+     "Jackfruit",
+     "Rose",
+     "Cauliflower",
+     "Chilies"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Agricultural products provide fuel, oils, and medicines",
+   "t": "Check the dry stems and husks left after harvesting crops in your village. Dry plants of jute and rice husks are used as domestic fuel, while mustard and soyabeans produce edible oil. Plants like neem and aloevera are recognized as medicinal plants for healthcare.",
+   "ex": "Turmeric and garlic are used both as kitchen spices and as raw materials for medicines.",
+   "slip": "Some believe agriculture only gives us food, ignoring essential industrial raw materials and fuel.",
+   "key": "Agriculture provides fuel, oils, medicines, and building materials.",
+   "show": {
+    "k": "tree",
+    "title": "Non-food agricultural products",
+    "a": [
+     "Fuel",
+     "Edible oil",
+     "Medicinal plants",
+     "Building materials"
+    ],
+    "b": [
+     "Rice husks",
+     "Mustard",
+     "Neem",
+     "Bamboo"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Pisciculture is the profitable culture of fresh and saline water fish",
+   "t": "Visit a local pond in your area and watch fish swimming in the water. Because Bangladesh has many rivers and ponds, fish is a very popular food item alongside rice. Pisciculture or fish farming in water reservoirs is profitable and has led to a subsidiary fish feed industry.",
+   "ex": "Tiger shrimps are cultured in coastal saline water to earn foreign currency.",
+   "slip": "People often think fish are only caught in the wild, but most domestic fish now come from fish farms.",
+   "key": "Pisciculture is the important commercial culture of fish.",
+   "show": {
+    "k": "flow",
+    "title": "Fish culture development",
+    "a": [
+     "Natural waters",
+     "Pisciculture",
+     "Fish feed industry",
+     "Market export"
+    ],
+    "b": [
+     "Rivers and ponds",
+     "Farming carps and tilapia",
+     "Producing supplementary feed",
+     "Earning foreign currency"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Livestock and poultry farming provide meat, milk, and eggs",
+   "t": "Walk through your village and see the animals farmers keep. Some animals, like chickens and ducks, are called poultry. Others, like cows and goats, are called livestock. Farmers raise them because they give us protein-rich food like eggs, milk, and meat. They also give us hides for leather and help with heavy farm work.",
+   "ex": "The Black Bengal goat is a medium-sized animal known for its high-quality meat.",
+   "slip": "Some think cows are only for milk, but they are also the best large animals for farm labor and manure.",
+   "key": "Livestock and poultry supply protein, milk, and industrial raw materials.",
+   "show": {
+    "k": "compare",
+    "title": "Livestock | Poultry",
+    "a": [
+     "Products",
+     "Examples",
+     "Special Use"
+    ],
+    "b": [
+     "Milk, meat, hides",
+     "Cows, goats",
+     "Farm labor"
+    ],
+    "c": [
+     "Eggs, meat",
+     "Chickens, ducks",
+     "Quick income"
+    ]
+   },
+   "p": 18,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-13-be86f664.jpg",
+    "p": 18,
+    "w": 423,
+    "h": 387,
+    "cap": "Drawing of a chicken"
+   }
+  },
+  {
+   "h": "The harvest festival or Nobanno Utsob celebrates the new paddy harvest",
+   "t": "Imagine the joy when the new rice crop is brought home from the fields. This is the time for Nobanno Utsob, the harvest festival. Family members work together to clean and dry the paddy. Women use a Dheki, a traditional wooden pounder, to husk the rice and make flour for sweet cakes. This festival celebrates the hard work of the farmer and the gift of food.",
+   "ex": "Seasonal farm workers receive new dresses and gifts from the household chief during Nobanno.",
+   "slip": "Many think Nobanno is just an ordinary meal, but it is a grand cultural festival embracing all villagers.",
+   "key": "Nobanno Utsob is the joyous festival celebrating the new rice harvest.",
+   "show": {
+    "k": "flow",
+    "title": "Nobanno celebration steps",
+    "a": [
+     "Harvest paddy",
+     "Stack on yard",
+     "Process rice",
+     "Prepare festival"
+    ],
+    "b": [
+     "Bring crop home",
+     "Dry and store",
+     "Use Dheki for flour",
+     "Cook rice pudding and cakes"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-14-9140e53d.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 485,
+    "cap": "People celebrating the Nobanno Festival"
+   }
+  },
+  {
+   "h": "Bengali New Year and village fairs connect economics and culture",
+   "t": "Visit a local village fair, or Mela, during the Bengali New Year. You will see people buying earthen pots and clothes from local makers. Businessmen use this time for Halkhata, which means opening new account books. They invite customers to pay old debts and start the new year with sweets. These fairs are important because they help local traders earn money while villagers enjoy music and art.",
+   "ex": "Jatra and Palagaan are traditional plays performed in village fairs all night long.",
+   "slip": "Some consider village fairs only as shopping markets, but they are vital social and cultural gatherings.",
+   "key": "Village fairs unite economic trade with cultural entertainment.",
+   "show": {
+    "k": "tree",
+    "title": "Village fair stalls",
+    "a": [
+     "Weavers",
+     "Artisans",
+     "Ironsmiths",
+     "Entertainers"
+    ],
+    "b": [
+     "Sarees and lungi",
+     "Earthen pottery",
+     "Metal products",
+     "Jatra and Palagaan"
+    ]
+   },
+   "p": 20,
+   "pic": {
+    "f": "1wgYlKxtnIbxJpeFz8RV4Z_XqKh-487ZW/p/1-15-572295ad.jpg",
+    "p": 20,
+    "w": 720,
+    "h": 418,
+    "cap": "People at a social and cultural fair"
+   }
+  },
+  {
+   "h": "The honey-month brings rain and sweet fruits",
+   "t": "Imagine your grandfather arriving in a light rain with a basket of sweet fruits. This happens during madhumas, the honey-month of spring. The air is moist and the weather is mild. This special time makes the fruits juicy and sweet.",
+   "ex": "In a village in Rajshahi, mangoes become sweet and ripe during this spring season.",
+   "slip": "Some think madhumas is just about honey. It is actually the season when nature blooms and fruits ripen.",
+   "key": "Madhumas is the sweet spring season of drizzle and fruit.",
+   "show": {
+    "k": "flow",
+    "title": "The magic of Madhumas",
+    "a": [
+     "Spring air",
+     "Light drizzle",
+     "Fruit growth",
+     "Harvest"
+    ],
+    "b": [
+     "Warm and mild weather",
+     "Moisture feeds the plants",
+     "Fruits get juicy and sweet",
+     "Grandfather brings the harvest"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Field crops and garden crops are different",
+   "t": "Look at a huge field of golden rice and then a small garden of red chillies. The rice is grown in large areas to feed many people. The chillies are grown in small plots for variety and health. We call the large-scale crops field crops and the small-scale ones horticultural crops.",
+   "ex": "A farmer in Bogra grows boro rice in a big field and pumpkins in his backyard garden.",
+   "slip": "Students often think any plant is a field crop. Only those grown on a large scale for main food are field crops.",
+   "key": "Field crops feed the masses; horticultural crops add variety.",
+   "show": {
+    "k": "compare",
+    "title": "Field Crops | Horticultural Crops",
+    "a": [
+     "Scale",
+     "Purpose",
+     "Example"
+    ],
+    "b": [
+     "Large fields",
+     "Main food source",
+     "Rice or Wheat"
+    ],
+    "c": [
+     "Small gardens",
+     "Nutrition and taste",
+     "Vegetables or Flowers"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Navanna is a festival of gratitude for the harvest",
+   "t": "When the rice turns gold, farmers cut it and bring it home. They cook new rice and share it with neighbours and the poor. This celebration of the new harvest is called Navanna. It shows how agriculture brings people together in joy.",
+   "ex": "In a village in Mymensingh, families make pitha with the first rice of the season.",
+   "slip": "Some think Navanna is just a party. It is a ritual of thanking nature for the food.",
+   "key": "Navanna is the festival of the new harvest.",
+   "show": {
+    "k": "flow",
+    "title": "The path to Navanna",
+    "a": [
+     "Golden grain",
+     "Harvesting",
+     "Cooking new rice",
+     "Sharing"
+    ],
+    "b": [
+     "Rice is ready",
+     "Farmers cut the crop",
+     "First rice is cooked",
+     "Village celebrates together"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Agriculture supports every part of human life",
+   "t": "Think about your breakfast, your cotton shirt, and the medicine you take. All these come from plants grown by farmers. Without farming, we would have no food to eat or clothes to wear. This is why agriculture is the foundation of human society.",
+   "ex": "A tailor in Dhaka needs cotton from a farm to sew a dress.",
+   "slip": "Many think agriculture is only about rice. It also provides the raw materials for clothes and medicine.",
+   "key": "Agriculture provides food, clothing, and medicine for everyone.",
+   "show": {
+    "k": "tree",
+    "title": "Gifts of Agriculture",
+    "a": [
+     "Food",
+     "Clothing",
+     "Medicine"
+    ],
+    "b": [
+     "Rice and Lentils",
+     "Cotton for shirts",
+     "Tulsi and Neem leaves"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Saving seeds ensures next year's crop",
+   "t": "After the harvest, a farmer does not eat every single grain. He picks the healthiest, heaviest seeds and keeps them in a dry pot. These seeds will grow into strong plants next season. This process of seed collection keeps the farm alive.",
+   "ex": "A farmer in Comilla saves the best seeds from his autumn rice to plant in the next season.",
+   "slip": "Some think any seed from the field will work. Only the healthiest seeds produce the best crops.",
+   "key": "Save the best, healthiest seeds for the next crop.",
+   "show": {
+    "k": "flow",
+    "title": "Seed Collection Process",
+    "a": [
+     "Selection",
+     "Cleaning",
+     "Drying",
+     "Storage"
+    ],
+    "b": [
+     "Pick the best grains",
+     "Remove dust and stones",
+     "Remove moisture in sun",
+     "Keep in a dry container"
+    ]
+   },
+   "p": 23
+  }
+ ],
+ "words": [
+  {
+   "w": "Agriculture",
+   "m": "The science and practice of farming crops and raising animals."
+  },
+  {
+   "w": "Germination",
+   "m": "The process by which a seed begins to sprout and grow into a plant."
+  },
+  {
+   "w": "Division of labour",
+   "m": "The assignment of different tasks to different people in a society."
+  },
+  {
+   "w": "Feudalism",
+   "m": "A social system where landowners hold power over taxpaying tenant subjects."
+  },
+  {
+   "w": "Madhumas",
+   "m": "The Bengali month of Jaistha known for an abundance of fruits."
+  },
+  {
+   "w": "Golden fiber",
+   "m": "A historical nickname for jute due to its high export earnings."
+  },
+  {
+   "w": "Horticultural crops",
+   "m": "Fruits, flowers, vegetables, and spices grown by farmers."
+  },
+  {
+   "w": "Pisciculture",
+   "m": "The controlled breeding and rearing of fish."
+  },
+  {
+   "w": "Black Bengal",
+   "m": "The best local variety of goat known for quality meat."
+  },
+  {
+   "w": "Nobanno Utsob",
+   "m": "The traditional harvest festival celebrating new rice."
+  },
+  {
+   "w": "Halkhata",
+   "m": "The ceremony of opening a new book of accounts on New Year."
+  },
+  {
+   "w": "Dheki",
+   "m": "A traditional wooden pedal used for husking paddy."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who initiated agriculture in ancient times?",
+   "a": "Cave women who observed seed germination near their shelters."
+  },
+  {
+   "q": "What crops were stored long-term to decrease food crises?",
+   "a": "Cereals like rice, wheat, and pulses."
+  },
+  {
+   "q": "What are the three agricultural seasons of Bangladesh?",
+   "a": "Rabi (winter), Kharif-1 (summer), and Kharif-2 (rainy season)."
+  },
+  {
+   "q": "Why is the Bengali month of Jaistha called Madhumas?",
+   "a": "Because fruits grow in plenty during this month."
+  },
+  {
+   "q": "Which crop is known as the golden fiber of Bangladesh?",
+   "a": "Jute."
+  },
+  {
+   "q": "What is Bangladesh's national fruit?",
+   "a": "Jackfruit"
+  },
+  {
+   "q": "What is pisciculture?",
+   "a": "The artificial breeding and culture of fish in water reservoirs."
+  },
+  {
+   "q": "Which duck variety is popular for high egg production?",
+   "a": "Khaki Campbell"
+  },
+  {
+   "q": "What is the traditional ceremony of opening new business accounts called?",
+   "a": "Halkhata"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who observed seed germination and initiated agriculture?",
+   "o": [
+    "Hunters in forests",
+    "Cave women living near shelters",
+    "Village blacksmiths",
+    "Society chiefs"
+   ],
+   "a": 1,
+   "why": "Cave women had opportunities to observe nature closely and started sowing seeds, while hunters chased wild animals.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "Why were cereals like rice and wheat preferred for long-term storage over most fruits?",
+   "o": [
+    "Fruits rotted quickly after ripening",
+    "Cereals tasted sweeter",
+    "Fruits required too much water",
+    "Cereals grew only in caves"
+   ],
+   "a": 0,
+   "why": "Most fruits began to rot after ripening and could not be kept long, whereas cereals could be stored.",
+   "p": 7,
+   "lv": 2,
+   "s": 4
+  },
+  {
+   "q": "What role did blacksmiths play in ancient agrarian society?",
+   "o": [
+    "Made clay pottery",
+    "Made metallic tools like sickles and axes",
+    "Caught wild animals",
+    "Ruled as village chiefs"
+   ],
+   "a": 1,
+   "why": "Blacksmiths produced metallic tools like sickles, knives, spades, and axes for agricultural use.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What major societal change resulted from surplus agricultural production and muscle power?",
+   "o": [
+    "Equal sharing of all resources",
+    "Private ownership of land and feudalism",
+    "Return to cave dwelling",
+    "Abolition of all village rules"
+   ],
+   "a": 1,
+   "why": "Greed for surplus production led influential leaders to establish private ownership and inherited feudalism.",
+   "p": 10,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which plant extract is traditionally used for alleviating coughs?",
+   "o": [
+    "Neem and turmeric",
+    "Basok and Tulsi",
+    "Aloe vera and garlic",
+    "Thankuni and Patharkuchi"
+   ],
+   "a": 1,
+   "why": "Extracts from the leaves of Basok and Tulsi are utilized for alleviating coughs.",
+   "p": 11,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "How many agricultural seasons are recognized in Bangladesh despite having six calendar seasons?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "a": 1,
+   "why": "Bangladesh has three agricultural seasons: Rabi, Kharif-1, and Kharif-2.",
+   "p": 13,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What was jute historically called due to its foreign currency earnings?",
+   "o": [
+    "The green stalk",
+    "The golden fiber",
+    "The silver crop",
+    "The brown reed"
+   ],
+   "a": 1,
+   "why": "Jute was called the golden fiber of Bangladesh because it earned lots of foreign currency.",
+   "p": 14,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "If a farmer wants to grow crops that depend heavily on day length for sowing within April, which crop should they plant?",
+   "o": [
+    "Papaya",
+    "Jute",
+    "Banana",
+    "Tomato"
+   ],
+   "a": 1,
+   "why": "Jute is a crop that depends much on day length and must be sown within April.",
+   "p": 13,
+   "lv": 3,
+   "s": 9
+  },
+  {
+   "q": "What geographical feature acts as a wall to stop chilly Siberian winds from entering Bangladesh?",
+   "o": [
+    "The Bay of Bengal",
+    "The Himalayan ranges",
+    "The river delta",
+    "The red clay highlands"
+   ],
+   "a": 1,
+   "why": "The Himalayan ranges create an obstacle to stop chilly Siberian winds and save the area from extreme cold.",
+   "p": 13,
+   "lv": 2,
+   "s": 8
+  },
+  {
+   "q": "Where do jackfruits typically grow best in Bangladesh?",
+   "o": [
+    "In stagnant flood waters",
+    "In highlands where flood waters cannot be stagnant",
+    "In deep sea coastal areas",
+    "In dry desert sands"
+   ],
+   "a": 1,
+   "why": "Jackfruits grow in highlands where flood waters cannot stagnate. Stagnant water damages the plants.",
+   "p": 15,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Which fruit has recently become very popular for cultivation in Bangladesh?",
+   "o": [
+    "Strawberry",
+    "Apple",
+    "Peach",
+    "Cherry"
+   ],
+   "a": 0,
+   "why": "Strawberry cultivation has become very popular because our soil and environment are favourable.",
+   "p": 15,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Which crop is commonly used as a major oil crop in Bangladesh?",
+   "o": [
+    "Jute",
+    "Mustard",
+    "Bamboo",
+    "Cotton"
+   ],
+   "a": 1,
+   "why": "Mustard is a popular oil crop in Bangladesh, alongside sunflower and soyabeans.",
+   "p": 16,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "Which of these is a recognized medicinal plant in Bangladesh?",
+   "o": [
+    "Paddy",
+    "Jute",
+    "Aloevera",
+    "Cauliflower"
+   ],
+   "a": 2,
+   "why": "Plants like Neem, Tulsi, Aloevera, and Shotomuli are recognized medicinal plants.",
+   "p": 16,
+   "lv": 1,
+   "s": 11
+  },
+  {
+   "q": "What is pisciculture?",
+   "o": [
+    "Cultivation of flowers",
+    "Breeding and rearing of fish",
+    "Rearing of honeybees",
+    "Growing of timber trees"
+   ],
+   "a": 1,
+   "why": "Pisciculture is the culture of fish in ponds and reservoirs as an important branch of agriculture.",
+   "p": 17,
+   "lv": 1,
+   "s": 12
+  },
+  {
+   "q": "Which duck variety is especially popular for its high level egg production?",
+   "o": [
+    "Khaki Campbell",
+    "Black Bengal",
+    "Rui",
+    "Broiler"
+   ],
+   "a": 0,
+   "why": "Khaki Campbell is a popular domestic duck variety known for high level egg production.",
+   "p": 18,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "What is the best local variety of goat in Bangladesh?",
+   "o": [
+    "Australian dairy",
+    "Black Bengal",
+    "Gir cow",
+    "Leghorn"
+   ],
+   "a": 1,
+   "why": "Black Bengal is the best local variety of goat, known for non-violent nature and high-quality meat.",
+   "p": 18,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "What equipment is traditionally used by female family members to husk paddy during Nobanno?",
+   "o": [
+    "Tractor",
+    "Dheki",
+    "Fishing net",
+    "Weaving loom"
+   ],
+   "a": 1,
+   "why": "Female members remain busy with Dheki in husking the paddy to get fresh rice and flour.",
+   "p": 19,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "When does the Bengali New Year's Day (First of Boishakh) festival Mela usually begin?",
+   "o": [
+    "Chaitra Sankranti and morning of Boishakh",
+    "During Eid ul-Fitr",
+    "In the middle of Paus",
+    "During winter harvesting"
+   ],
+   "a": 0,
+   "why": "Mela starts on the last day of the Bengali year (Chaitra Sankranti) and the morning of Boishakh.",
+   "p": 20,
+   "lv": 2,
+   "s": 15
+  },
+  {
+   "q": "What is 'Halkhata' in Bengali culture?",
+   "o": [
+    "Opening a new book of accounts and entertaining customers with sweets",
+    "Harvesting new rice from the field",
+    "Ploughing land before monsoon",
+    "Weaving new sarees on looms"
+   ],
+   "a": 0,
+   "why": "Halkhata is the ceremony where businessmen entertain customers with sweets for paying previous dues.",
+   "p": 20,
+   "lv": 2,
+   "s": 15
+  }
+ ],
+ "fill": [
+  {
+   "t": "Cave women initiated agriculture by observing seed ___.",
+   "o": [
+    "germination",
+    "storage",
+    "harvest"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Crops like rice, wheat, and ___ could be stored for a long time.",
+   "o": [
+    "pulses",
+    "fruits",
+    "vegetables"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Potters and blacksmiths created a ___ of labour in ancient society.",
+   "o": [
+    "division",
+    "system",
+    "union"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Surplus production led to private ownership and ___.",
+   "o": [
+    "feudalism",
+    "democracy",
+    "socialism"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Extracts from Basok and Tulsi leaves are used for alleviating ___.",
+   "o": [
+    "coughs",
+    "fevers",
+    "headaches"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "The three agricultural seasons are Rabi, Kharif-1, and ___.",
+   "o": [
+    "Kharif-2",
+    "Monsoon",
+    "Summer"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Jute was historically called the ___ fiber of Bangladesh.",
+   "o": [
+    "golden",
+    "silver",
+    "green"
+   ],
+   "a": 0,
+   "s": 9
+  }
+ ],
+ "match": [
+  [
+   "Cave women",
+   "Initiated agriculture"
+  ],
+  [
+   "Blacksmiths",
+   "Made iron tools"
+  ],
+  [
+   "Basok and Tulsi",
+   "Alleviate coughs"
+  ],
+  [
+   "Jaistha",
+   "Madhumas"
+  ],
+  [
+   "Jute",
+   "Golden fiber"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Plant Products",
+   "Animal Products"
+  ],
+  "items": [
+   [
+    "Rice",
+    0
+   ],
+   [
+    "Jute fiber",
+    0
+   ],
+   [
+    "Milk",
+    1
+   ],
+   [
+    "Leather",
+    1
+   ],
+   [
+    "Timber",
+    0
+   ],
+   [
+    "Eggs",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in Early Human Society Formation",
+  "items": [
+   "Collecting wild fruits and hunting in groups",
+   "Cave women observing seed germination and starting agriculture",
+   "Storing cereal crops and forming permanent families",
+   "Developing division of labour with potters and blacksmiths",
+   "Accumulating surplus production and establishing feudalism"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Shampa's grandfather explains how ancient people transitioned from wandering hunters to settled farmers in Bangladesh, creating families and societies.",
+   "parts": [
+    {
+     "q": "Who initiated agriculture in early human history according to the chapter?",
+     "m": 1,
+     "a": "Cave women initiated agriculture by observing seed germination and sowing seeds near caves."
+    },
+    {
+     "q": "Why did early humans shift from collecting fruits to growing cereal crops like rice and wheat?",
+     "m": 2,
+     "a": "Most fruits began to rot quickly after ripening and could not be stored long, whereas cereals like rice and wheat could be stored for an extended period to decrease food crises."
+    },
+    {
+     "q": "How did the division of labour contribute to the formation of ancient agro-based society?",
+     "m": 3,
+     "a": "Family members distributed household responsibilities by their abilities, leading potters to make pottery, blacksmiths to make metallic tools, and everyone to have a specific role in an organized society."
+    },
+    {
+     "q": "Explain how surplus agricultural production led to private ownership and feudalism in society.",
+     "m": 4,
+     "a": "When agricultural production surpassed annual social requirements, influential leaders and cunning persons grabbed the surplus. Using muscle power, they claimed land ownership and made leadership inherited, establishing private ownership of land and a feudal system where tenants submitted produce to landlords."
+    }
+   ]
+  },
+  {
+   "stem": "Rafiq returned to his village after losing his business in town. He owned a small house, a medium-sized pond, and 50 decimals of crop land. Following his uncle's advice, he started working on his rural assets and made a handsome profit.",
+   "parts": [
+    {
+     "q": "What type of water body asset did Rafiq own?",
+     "m": 1,
+     "a": "Rafiq owned a medium-sized pond."
+    },
+    {
+     "q": "Name two agricultural sectors he could engage with his land and pond.",
+     "m": 2,
+     "a": "He could engage in crop cultivation on his crop land and pisciculture (fish farming) in his pond."
+    },
+    {
+     "q": "Explain how Rafiq's engagement with his pond helped meet family demands.",
+     "m": 3,
+     "a": "By culturing fish in his pond, Rafiq easily met the family demand for animal protein and earned a handsome profit by selling surplus fish."
+    },
+    {
+     "q": "Evaluate how utilizing rural assets like ponds and crop lands can transform an unemployed person's livelihood in Bangladesh.",
+     "m": 4,
+     "a": "Utilizing rural assets allows individuals to produce food independently. Crop land provides vegetables, grains, and oil crops, while ponds provide fish. Together, they supply family nutrition, generate commercial income, reduce market dependency, and ensure financial stability."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim Miah cultivated several kinds of field and horticultural crops in his fields, and all family members celebrated the harvest festival together.",
+   "parts": [
+    {
+     "q": "What is the traditional harvest festival in Bangladesh called?",
+     "m": 1,
+     "a": "Nobanno Utsob."
+    },
+    {
+     "q": "Give two examples of horticultural crops Rahim Miah might have grown.",
+     "m": 2,
+     "a": "Jackfruit and cauliflower (or any valid fruit, vegetable, or flower)."
+    },
+    {
+     "q": "Explain how cultivating diverse field and horticultural crops helps meet food demand.",
+     "m": 3,
+     "a": "Diverse crop cultivation ensures a steady supply of staple grains, vitamins from fruits and vegetables, and essential nutrients throughout different seasons."
+    },
+    {
+     "q": "Analyse the relationship between Rahim Miah's agricultural harvest activities and the celebration of the harvest festival.",
+     "m": 4,
+     "a": "Agricultural harvest is the direct cause of the festival. Successful harvesting of paddy brings relief from anxieties, provides food and rice flour via Dheki, and generates surplus income to buy festival items, uniting family and community in joy."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How do farmers in your local area decide when to plant rice and jute?",
+  "What medicinal plants like Tulsi or Neem do you have near your home?",
+  "What kind of vegetables do you see growing near your home during the winter season?",
+  "How does your family celebrate festivals like Nobanno or Bengali New Year in your village?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 4,
+   "title": "What do you do?",
+   "text": "You see an old jar of dried lentils in your kitchen. They have lasted for months without rotting. Why did they stay good while the fresh mangoes in the basket turned soft and mushy?",
+   "options": [
+    {
+     "t": "Think about how they were stored.",
+     "ok": true,
+     "say": "Correct! Dry grains like lentils and rice stay good for a long time because they have very little water in them."
+    },
+    {
+     "t": "Think about the fruit.",
+     "ok": false,
+     "say": "Not quite. Fruits have much more water and sugar, which makes them rot quickly."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 7,
+   "title": "Tap everything that comes from agriculture",
+   "text": "Look around your home. Which of these things were made using plants or animals from a farm?",
+   "options": [
+    {
+     "t": "A cotton t-shirt",
+     "ok": true,
+     "say": "Yes! Cotton comes from a plant grown on a farm."
+    },
+    {
+     "t": "A wooden table",
+     "ok": true,
+     "say": "Yes! Wood comes from trees grown for timber."
+    },
+    {
+     "t": "A plastic bottle",
+     "ok": false,
+     "say": "No, plastic is made from oil and chemicals."
+    },
+    {
+     "t": "A bowl of rice",
+     "ok": true,
+     "say": "Yes! Rice is a major crop from agriculture."
+    },
+    {
+     "t": "A metal spoon",
+     "ok": false,
+     "say": "No, metal comes from minerals in the earth."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 10,
+   "title": "What is it?",
+   "text": "Your uncle brings a basket of chilies, roses, and mangoes from his garden. What kind of crops are these?",
+   "options": [
+    {
+     "t": "Field crops",
+     "ok": false,
+     "say": "Field crops are usually grains like rice or wheat. These are from a garden!"
+    },
+    {
+     "t": "Horticultural crops",
+     "ok": true,
+     "say": "Correct! Fruits, flowers, vegetables, and spices are all horticultural crops."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 11,
+   "title": "tap everything that is a non-food agricultural product",
+   "text": "Which of these are used for things other than eating?",
+   "options": [
+    {
+     "t": "Rice husks for fuel",
+     "ok": true,
+     "say": "Yes, dry husks are burned for heat."
+    },
+    {
+     "t": "Mustard oil",
+     "ok": false,
+     "say": "We use oil for cooking food."
+    },
+    {
+     "t": "Neem leaves for medicine",
+     "ok": true,
+     "say": "Yes, neem is used for healthcare."
+    },
+    {
+     "t": "Bamboo for building",
+     "ok": true,
+     "say": "Yes, bamboo is used for houses and fences."
+    },
+    {
+     "t": "Mangoes",
+     "ok": false,
+     "say": "Mangoes are eaten as food."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.7,
+   "y": 0.21,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.73,
+   "y": 0.53,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.82,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 14,
+   "x": 0.5,
+   "y": 0.42,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 17,
+   "x": 0.75,
+   "y": 0.45,
+   "k": "q",
+   "i": 13
+  },
+  {
+   "p": 18,
+   "x": 0.75,
+   "y": 0.15,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 18,
+   "x": 0.75,
+   "y": 0.54,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 19,
+   "x": 0.7,
+   "y": 0.8,
+   "k": "q",
+   "i": 16
+  },
+  {
+   "p": 20,
+   "x": 0.7,
+   "y": 0.66,
+   "k": "q",
+   "i": 17
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Farming provides everything we need to live",
+   "pages": [
+    6,
+    14
+   ]
+  },
+  {
+   "at": 10,
+   "h": "Horticultural crops include fruits, flowers, vegetables, and spices",
+   "pages": [
+    15,
+    23
+   ]
+  }
+ ]
+}
