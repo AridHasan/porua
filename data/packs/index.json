@@ -394,9 +394,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 81,
-    "pic": 4,
-    "again": 1
+    "score": 88,
+    "pic": 5
    }
   ],
   "pages": 122,
@@ -4976,7 +4975,22 @@
  },
  "1E9Ui0d8La-tINZMjh13dhpKhad284PV1": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "প্রথম অধ্যায় : ঈশ্বরের দশ আজ্ঞা ও নৈতিক শিক্ষা",
+    "from": 8,
+    "to": 27,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 80,
+    "pic": 6,
+    "miss": 5,
+    "again": 0
+   }
+  ],
   "pages": 150,
   "toc": [
    {
@@ -5010,7 +5024,11 @@
     "to": 149
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1GWSDyP2ZG6JiWlJNcxY2y3c5B8eNylMA": {
   "class": 4,
