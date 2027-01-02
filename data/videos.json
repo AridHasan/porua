@@ -156,6 +156,19 @@
      "t": "ee852347"
     }
    ]
+  },
+  "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3:1": {
+   "s": "9a9fd45305:Sulafat2:1440p",
+   "d": "2027-01-03",
+   "at": "2027-01-02T18:13:56.829Z",
+   "v": [
+    {
+     "id": "kuY7REtWN5o",
+     "sec": 591,
+     "p": "public",
+     "t": "b4a079c4"
+    }
+   ]
   }
  },
  "lists": {
@@ -176,9 +189,9 @@
  },
  "day": {
   "d": "2027-01-03",
-  "n": 4
+  "n": 5
  },
- "waiting": 98,
+ "waiting": 97,
  "skipped": {
   "en": 0,
   "weak": 2,
@@ -187,7 +200,7 @@
   "soon": 51
  },
  "state": "limit",
- "at": "2027-01-02T18:13:50.127Z",
+ "at": "2027-01-02T18:13:58.481Z",
  "locked": false,
  "past": {
   "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG:1": [
@@ -437,14 +450,6 @@
     511
    ],
    "took": 124,
-   "cores": 4
-  },
-  "1DMwJGYODWnlSNMMKkJsP3UHERzpuFZn3:1": {
-   "at": "2027-01-02T03:37:54.063Z",
-   "sec": [
-    591
-   ],
-   "took": 296,
    "cores": 4
   },
   "1DOPZ48UNy75knH514aCdCpk9rgJcW2cW:1": {
