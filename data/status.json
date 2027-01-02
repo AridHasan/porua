@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-02T15:24:02.011Z",
+ "at": "2027-01-02T16:00:26.102Z",
  "running": true,
  "books": 461,
  "done": 254,
@@ -215,23 +215,23 @@
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
  "chapters": 254,
- "problems": 0,
+ "problems": 1,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 1268,
-   "tokens": 6408845
+   "calls": 1269,
+   "tokens": 6412436
   },
   "gemini-3.5-flash-lite": {
    "calls": 1151,
    "tokens": 6267383
   },
   "gemma-4-31b-it": {
-   "calls": 490,
-   "tokens": 1346447
+   "calls": 507,
+   "tokens": 1378806
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1412,
-   "tokens": 3476333
+   "calls": 1438,
+   "tokens": 3528756
   },
   "gemini-4-hydrogen": {
    "calls": 19,
@@ -242,60 +242,74 @@
    "tokens": 204294
   },
   "gemini-decision-2": {
-   "calls": 835,
-   "tokens": 4696102
+   "calls": 862,
+   "tokens": 4882078
   },
   "gemini-decision-1": {
-   "calls": 243,
-   "tokens": 1590708
+   "calls": 247,
+   "tokens": 1605653
   },
   "gemini-3.6-flash": {
    "calls": 21,
    "tokens": 121887
   },
   "gemini-3.1-flash-lite (paid)": {
-   "calls": 5,
-   "tokens": 31111
+   "calls": 17,
+   "tokens": 70089
   },
   "gemini-3.1-flash-lite (paid 2)": {
-   "calls": 5,
-   "tokens": 32111
+   "calls": 21,
+   "tokens": 100952
   },
   "gemini-3.1-flash-lite (paid 3)": {
    "calls": 0,
    "tokens": 0
   },
   "gemini-3.1-flash-lite (paid 4)": {
-   "calls": 15,
-   "tokens": 63524
+   "calls": 22,
+   "tokens": 115173
   },
   "gemini-3.5-flash-lite (paid 3)": {
    "calls": 0,
    "tokens": 0
   },
   "gemini-3.5-flash-lite (paid)": {
-   "calls": 1,
-   "tokens": 788
+   "calls": 15,
+   "tokens": 61943
   },
   "gemini-3.5-flash-lite (paid 2)": {
-   "calls": 2,
-   "tokens": 4235
+   "calls": 16,
+   "tokens": 82472
   },
   "gemini-3.5-flash-lite (paid 4)": {
-   "calls": 5,
-   "tokens": 22924
+   "calls": 9,
+   "tokens": 51532
+  },
+  "gemini-decision-2 (paid 3)": {
+   "calls": 0,
+   "tokens": 0
+  },
+  "gemini-decision-2 (paid)": {
+   "calls": 1,
+   "tokens": 2055
+  },
+  "gemini-decision-2 (paid 2)": {
+   "calls": 3,
+   "tokens": 14636
   }
  },
  "paid": {
-  "on": true,
+  "on": false,
   "keys": [
    {
-    "on": true,
-    "calls": 6
+    "on": false,
+    "calls": 33,
+    "why": "free"
    },
    {
-    "on": true,
-    "calls": 7
+    "on": false,
+    "calls": 40,
+    "why": "free"
    },
    {
     "on": false,
@@ -303,10 +317,17 @@
     "why": "limit"
    },
    {
-    "on": true,
-    "calls": 20
+    "on": false,
+    "calls": 31,
+    "why": "free"
    }
-  ]
+  ],
+  "no": [
+   "ab901799",
+   "1df87fad",
+   "25c5aa2d"
+  ],
+  "why": "free"
  },
  "log": [
   {
@@ -317,7 +338,7 @@
   }
  ],
  "pace": {
-  "each": 582,
-  "took": 1509
+  "each": 400,
+  "took": 314
  }
 }

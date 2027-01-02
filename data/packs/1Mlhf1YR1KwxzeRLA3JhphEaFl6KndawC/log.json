@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-02T14:25:16.040Z",
+  "at": "2027-01-02T15:24:18.133Z",
   "title": "Sense of Self",
   "from": 6,
   "to": 10,
@@ -13,70 +13,34 @@
    {
     "from": 6,
     "to": 10,
-    "steps": 11,
-    "q": 14,
+    "steps": 12,
+    "q": 16,
     "asked": 16,
-    "d3": 1
+    "d3": 0
    }
   ],
-  "steps": 11,
-  "q": 14,
-  "d3": 1,
+  "steps": 12,
+  "q": 16,
+  "d3": 0,
   "pagesAdded": [],
-  "facts": 33,
-  "added": 19,
+  "facts": 0,
+  "added": 9,
   "found": [
-   {
-    "p": 6,
-    "t": "Unit One is titled Sense of Self."
-   },
    {
     "p": 6,
     "t": "A young man is looking at his reflection in a large mirror, touching his chin."
    },
    {
-    "p": 7,
-    "t": "Moti is a story by Bangladeshi writer Rahad Abir."
-   },
-   {
-    "p": 7,
-    "t": "Ameen lets out the chickens and holds his 12-week-old cockerel, Moti, on the veranda."
-   },
-   {
-    "p": 7,
-    "t": "Sonabhan arranges two dozen eggs, a sheaf of areca nuts, and a bottle gourd for Ameen to sell at the bazaar a mile away."
-   },
-   {
-    "p": 7,
-    "t": "Ameen wears a short-sleeved floral shirt over his lungi and carries a rattan basket."
-   },
-   {
-    "p": 8,
-    "t": "Up to his fifteenth birthday, neighbours frequently complained about Ameen stealing date juice from hanging pots."
-   },
-   {
     "p": 8,
     "t": "At night, Sonabhan visits Ameen's room with a hurricane lamp, touches his sleeping face, and wishes she could cuddle him like a baby."
    },
    {
     "p": 8,
-    "t": "On Monday, Moti is found dead on his side with his kingly head down."
+    "t": "Old Chowkidar's young wife threatens Ameen over his rooster."
    },
    {
-    "p": 9,
-    "t": "With Moti's basket in her lap, Sonabhan remains motionless and buries Moti beside her husband's grave."
-   },
-   {
-    "p": 9,
-    "t": "Excerpts of Mr."
-   },
-   {
-    "p": 9,
-    "t": "Moti are selected from When the Mango Tree Blossomed: Fifty Short Stories from Bangladesh edited by Niaz Zaman."
-   },
-   {
-    "p": 9,
-    "t": "Exercise A lists questions about the story."
+    "p": 8,
+    "t": "Sonabhan grounds Moti for a day, feels guilty for his captivity, and lets him loose the next morning."
    },
    {
     "p": 9,
@@ -96,101 +60,36 @@
    },
    {
     "p": 10,
-    "t": "Exercise D is pair work on contractions like fill'd and renew'd."
-   },
-   {
-    "p": 10,
     "t": "Exercise E asks to write a summary of the poem."
    }
   ],
-  "left": [
-   {
-    "p": 7,
-    "t": "Moti is a story by Bangladeshi writer Rahad Abir."
-   },
-   {
-    "p": 7,
-    "t": "Sonabhan arranges two dozen eggs, a sheaf of areca nuts, and a bottle gourd for Ameen to sell at the bazaar a mile away."
-   },
-   {
-    "p": 7,
-    "t": "Ameen wears a short-sleeved floral shirt over his lungi and carries a rattan basket."
-   },
-   {
-    "p": 8,
-    "t": "Up to his fifteenth birthday, neighbours frequently complained about Ameen stealing date juice from hanging pots."
-   },
-   {
-    "p": 8,
-    "t": "At night, Sonabhan visits Ameen's room with a hurricane lamp, touches his sleeping face, and wishes she could cuddle him like a baby."
-   },
-   {
-    "p": 8,
-    "t": "On Monday, Moti is found dead on his side with his kingly head down."
-   },
-   {
-    "p": 9,
-    "t": "With Moti's basket in her lap, Sonabhan remains motionless and buries Moti beside her husband's grave."
-   },
-   {
-    "p": 9,
-    "t": "Excerpts of Mr."
-   },
-   {
-    "p": 9,
-    "t": "Exercise A lists questions about the story."
-   },
-   {
-    "p": 9,
-    "t": "Exercise B asks for a list of words with cultural connotations for conversation."
-   },
-   {
-    "p": 9,
-    "t": "Exercise C discusses the cultural belief that sons follow fathers and daughters follow mothers."
-   },
-   {
-    "p": 9,
-    "t": "Exercise D arranges a debate on Man is known by his work, not by his looks."
-   },
-   {
-    "p": 10,
-    "t": "Exercise C provides questions on the poem's themes and symbols."
-   },
-   {
-    "p": 10,
-    "t": "Exercise D is pair work on contractions like fill'd and renew'd."
-   },
-   {
-    "p": 10,
-    "t": "Exercise E asks to write a summary of the poem."
-   }
-  ],
+  "left": [],
   "readIn": 0,
-  "writtenIn": 1781,
+  "writtenIn": 630,
   "by": "gemini-3.5-flash-lite",
-  "checkedBy": "gemini-decision-2",
+  "checkedBy": "gemini-3.1-flash-lite (paid 4)",
   "clock": {
    "3d": [
     1,
-    200,
-    0
+    5,
+    252
    ],
    "check": [
-    5,
-    1,
-    0
+    2,
+    4,
+    344
    ],
    "add": [
-    10,
-    373,
-    819
+    1,
+    4,
+    1
    ]
   },
   "score": 100,
   "before": 100,
-  "better": "gemini-4-hydrogen",
-  "pics": 8,
-  "ex": 11,
+  "better": "gemini-3.1-flash-lite (paid 2)",
+  "pics": 10,
+  "ex": 12,
   "v": 2
  }
 }

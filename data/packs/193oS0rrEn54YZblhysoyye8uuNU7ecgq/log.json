@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-02T11:30:18.726Z",
+  "at": "2027-01-02T15:24:18.106Z",
   "title": "Sense of Self",
   "from": 7,
   "to": 12,
@@ -13,26 +13,22 @@
    {
     "from": 7,
     "to": 12,
-    "steps": 29,
+    "steps": 13,
     "q": 14,
     "asked": 16,
     "d3": 1
    }
   ],
-  "steps": 29,
+  "steps": 13,
   "q": 14,
   "d3": 1,
   "pagesAdded": [],
   "facts": 29,
-  "added": 17,
+  "added": 13,
   "found": [
    {
     "p": 7,
     "t": "Ameen is seventeen when the war breaks out."
-   },
-   {
-    "p": 7,
-    "t": "Sonabhan has arranged things for Ameen to sell at the bazaar: two dozen eggs, a sheaf of areca nuts, and a bottle gourd."
    },
    {
     "p": 7,
@@ -45,18 +41,6 @@
    {
     "p": 8,
     "t": "Sonabhan grounds Moti for an entire day, making him sad."
-   },
-   {
-    "p": 8,
-    "t": "Later, some boys ask Sonabhan to lend them Moti for cockfighting at a fair for pay, but she refuses, saying he is her son."
-   },
-   {
-    "p": 9,
-    "t": "Monday dawns without Moti's crowing; his cold body rests on its right side, dead."
-   },
-   {
-    "p": 9,
-    "t": "Sonabhan puts Moti to rest beside her husband's grave."
    },
    {
     "p": 9,
@@ -95,43 +79,33 @@
     "t": "Learning outcomes include demonstrating understanding and summarizing texts, asking and answering questions, taking part in debates and role playing, delivering lectures, writing letters to newspapers"
    }
   ],
-  "left": [
-   {
-    "p": 11,
-    "t": "Exercise C for the poem asks eight questions about the theme, recurring questions, useless years, age as an identity marker, sordid, plodding, faith, and contributing a verse."
-   }
-  ],
-  "readIn": 304,
-  "writtenIn": 1409,
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 31,
   "by": "gemini-3.5-flash-lite",
   "checkedBy": "gemini-decision-2",
   "clock": {
-   "read": [
-    1,
-    12,
-    292
-   ],
    "3d": [
     1,
-    4,
-    2
+    7,
+    0
    ],
    "check": [
-    5,
+    3,
     1,
     0
    ],
    "add": [
-    8,
-    32,
-    16
+    1,
+    12,
+    0
    ]
   },
   "score": 100,
   "before": 72,
-  "better": "gemini-3.5-flash-lite",
-  "pics": 26,
-  "ex": 29,
+  "better": "gemini-3.5-flash-lite (paid 4)",
+  "pics": 11,
+  "ex": 13,
   "v": 2
  }
 }
