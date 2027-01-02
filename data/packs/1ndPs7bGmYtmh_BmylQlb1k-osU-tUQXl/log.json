@@ -1,0 +1,101 @@
+{
+ "1": {
+  "at": "2027-01-02T09:05:48.547Z",
+  "title": "Lord Jesus Christ, God's Only Son",
+  "from": 5,
+  "to": 5,
+  "pages": 1,
+  "read": 1,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 5,
+    "to": 5,
+    "steps": 10,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 10,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 0,
+  "added": 8,
+  "found": [
+   {
+    "p": 5,
+    "t": "Chapter Two is titled \"God's Creation is Good\" and covers pages 10-17."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Three is titled \"Man: Body, Mind and Soul\" and covers pages 18-29."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Four is titled \"Sin\" and covers pages 30-40."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Five is titled \"Life and Work of Redeemer Jesus\" and covers pages 41-49."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Six is titled \"Mary's Response to God's Call\" and covers pages 50-59."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Seven is titled \"Miracles of Jesus and the Kingdom of God\" and covers pages 60-68."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Eight is titled \"The Church of Christ is one, Holy and Apostolic-\" and covers pages 69-76."
+   },
+   {
+    "p": 5,
+    "t": "Chapter Nine is titled \"\","
+   }
+  ],
+  "left": [
+   {
+    "p": 5,
+    "t": "Chapter Nine is titled \"\","
+   }
+  ],
+  "readIn": 0,
+  "writtenIn": 1666,
+  "by": "gemini-3.5-flash-lite",
+  "checkedBy": "gemma-4-31b-it",
+  "clock": {
+   "write": [
+    1,
+    8,
+    3
+   ],
+   "3d": [
+    1,
+    2,
+    5
+   ],
+   "check": [
+    2,
+    73,
+    1504
+   ],
+   "add": [
+    1,
+    5,
+    5
+   ]
+  },
+  "score": 100,
+  "before": 88,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 9,
+  "ex": 10,
+  "v": 2
+ }
+}

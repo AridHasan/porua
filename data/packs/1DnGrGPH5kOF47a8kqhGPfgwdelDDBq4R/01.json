@@ -1,0 +1,1376 @@
+{
+ "book": "1DnGrGPH5kOF47a8kqhGPfgwdelDDBq4R",
+ "no": 1,
+ "title": "A Glimpse of Our Culture",
+ "lang": "en",
+ "from": 6,
+ "to": 17,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:08:49.727Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do people in villages and cities sing different songs and eat different foods across Bangladesh?",
+ "goal": "You can read about folk music, traditional crafts, ethnic communities, and Bangladeshi cuisine, and answer questions about our cultural heritage.",
+ "summary": [
+  {
+   "h": "Culture is the way we live together.",
+   "t": "Think about the clothes you wear and the food you eat. These habits are shared by people in your village or city. This shared way of life is called culture. It includes our festivals, our language, and how we treat others.",
+   "ex": "In your home, you might eat rice with your hand. This is a small part of our Bangladeshi culture.",
+   "slip": "Some think culture is only old history. Culture is actually what we do every single day.",
+   "key": "Culture is the shared habits of a group of people.",
+   "show": {
+    "k": "tree",
+    "title": "Parts of our culture",
+    "a": [
+     "Food",
+     "Clothing",
+     "Festivals",
+     "Language"
+    ],
+    "b": [
+     "Panta bhat",
+     "Panjabi or sari",
+     "Eid or Puja",
+     "Bangla"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "We learn about culture by reading and observing.",
+   "t": "To understand our culture, we must look closely at our surroundings. We read texts to find new ideas about our past. We then talk about these ideas to see how they fit our lives today.",
+   "ex": "When you read a story about a village fair, think about the last fair you visited.",
+   "slip": "Some think reading is just for exams. Reading helps you understand who you are.",
+   "key": "Read to learn, think to understand, and write to share.",
+   "show": {
+    "k": "flow",
+    "title": "Learning about culture",
+    "a": [
+     "Read",
+     "Think",
+     "Discuss",
+     "Write"
+    ],
+    "b": [
+     "Look at the text",
+     "Find the meaning",
+     "Talk with friends",
+     "Share your thoughts"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "We explore our culture to understand who we are",
+   "t": "Think about the food you eat and the songs you hear. These habits are part of our culture, or the way we live together. In this unit, we will read and write to describe these traditions. You can learn to answer questions about our life by looking at these texts.",
+   "ex": "Try to list three things you do every day that you think are part of our culture.",
+   "key": "Culture is the shared way we live and express ourselves.",
+   "show": {
+    "k": "tree",
+    "title": "Unit One Goals",
+    "a": [
+     "Reading",
+     "Understanding",
+     "Describing",
+     "Writing"
+    ],
+    "b": [
+     "Read texts silently",
+     "Infer meaning from context",
+     "Talk about Bangladeshi culture",
+     "Write short compositions"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Folk music is passed down orally through generations",
+   "t": "When older people sing traditional tunes without written books, the songs travel from mouth to mouth. They reflect agriculture, food, ecology, seasons, and rituals of rural life. When people express their culture through traditional songs passed down like this, we call it folk music.",
+   "ex": "Palligiti and Bhatiwali are popular folk songs sung by boatmen and farmers in rural Bangladesh.",
+   "slip": "Some think folk music is written in books by modern artists, but it comes from oral tradition.",
+   "key": "Folk music is traditional music passed down orally through generations.",
+   "show": {
+    "k": "flow",
+    "title": "How folk music travels",
+    "a": [
+     "Old singers",
+     "Rural life",
+     "Oral tradition"
+    ],
+    "b": [
+     "Singing without books",
+     "Seasons and rituals",
+     "Passed to new singers"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Folk songs tell the story of our people",
+   "t": "Look at a postage stamp showing a traditional musical instrument. These stamps remind us of our folk songs, which is music made by common people. It is an oral tradition, meaning it passes from person to person by speaking or singing. This music is how we express our feelings and history.",
+   "ex": "On 21 July 2011, Bangladesh issued stamps showing instruments like the dotara and dhol.",
+   "key": "Folk music is the voice of our people passed down through time.",
+   "show": {
+    "k": "parts",
+    "title": "Folk Song Concepts",
+    "a": [
+     "People's music",
+     "Oral tradition",
+     "Self-expression",
+     "Instruments",
+     "Migration"
+    ],
+    "b": [
+     "Music of common folks",
+     "Passed down by voice",
+     "Showing inner feelings",
+     "Tools to make music",
+     "Moving to new places"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1DnGrGPH5kOF47a8kqhGPfgwdelDDBq4R/p/1-4-c3c469f8.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 286,
+    "cap": "Four stamps showing traditional musical instruments"
+   }
+  },
+  {
+   "h": "Our folk music has many beautiful styles",
+   "t": "Think of the different songs you hear at weddings or festivals. We have many genres, or types, of folk music across Bangladesh. From the river songs to the mystic songs, each style has a unique sound. Even in our hill tracts, ethnic groups use music to share their own stories.",
+   "ex": "Listen to a Bhatiwali song and imagine a boatman singing while rowing on the river.",
+   "key": "Diverse styles of music reflect the diverse life of our people.",
+   "show": {
+    "k": "parts",
+    "title": "Genres of Folk Music",
+    "a": [
+     "Palligiti",
+     "Bhatiwali",
+     "Jari",
+     "Sari",
+     "Gambhira",
+     "Lalon Giti",
+     "Paalagan",
+     "Hason Raja"
+    ],
+    "b": [
+     "Rural song",
+     "Boatman song",
+     "Lament song",
+     "Rowing song",
+     "Dramatic song",
+     "Mystic song",
+     "Story song",
+     "Mystic poetry"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "We explore our heritage through stamps and lessons",
+   "t": "Look at a postage stamp on an envelope. It tells a story about our country. Our lesson on folk songs shows us how music connects us all. We learn these things to value our roots.",
+   "ex": "Check if you have any old stamps at home showing musical instruments like the dotara.",
+   "slip": "Some think stamps are just for letters, but they are also records of our history.",
+   "key": "Stamps and lessons help us remember our traditions.",
+   "p": 7
+  },
+  {
+   "h": "Folk music changes and adapts to new surroundings",
+   "t": "When you travel from flatlands to hill tracts, you hear different languages and local sounds. People craft instruments from surrounding natural materials like animal skin, bamboo, and calabash. When traditional tunes adapt to these environments and find a place in modern albums, we see music evolution.",
+   "ex": "Traditional tunes are now sometimes featured in mainstream films and music albums.",
+   "slip": "Many think traditional music never changes, but it evolves with people's lifestyles.",
+   "key": "Folk music changes with the landscape and uses natural instruments.",
+   "show": {
+    "k": "compare",
+    "title": "Natural materials | Sound connection",
+    "a": [
+     "Instruments",
+     "Environment",
+     "Modern media"
+    ],
+    "b": [
+     "Bamboo and calabash",
+     "Hill tracts and rivers",
+     "Mainstream films"
+    ],
+    "c": [
+     "Animal skin",
+     "Rural surroundings",
+     "Music albums"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Music connects people across different ethnic groups",
+   "t": "Think of the music you hear in your village. In the hill tracts, people speak many different languages. Yet, they all use music to share feelings and stories. Music is a bridge between all our ethnic groups.",
+   "ex": "Listen to a song from the Chakma or Marma community and notice the rhythm.",
+   "slip": "Some think only one language has folk music, but every group has its own.",
+   "key": "Music is a language that everyone understands.",
+   "p": 8
+  },
+  {
+   "h": "Music sounds in the hills with many different languages",
+   "t": "Listen to songs from the hills in your village. People of different ethnic groups sing with their own unique mother tongues. Yet every group uses music for the exact same important role. We call this cultural expression shared across languages.",
+   "ex": "In the Chittagong Hill Tracts, different communities use melodies to tell their shared history.",
+   "slip": "Some think only one group owns a tune. In truth, various ethnic groups share the same musical purpose.",
+   "key": "Diverse languages sing the same cultural heart.",
+   "show": {
+    "k": "compare",
+    "title": "Language | Musical Role",
+    "a": [
+     "Chakma",
+     "Marma",
+     "Tripura"
+    ],
+    "b": [
+     "Singing folk tales",
+     "Praising nature",
+     "Celebrating harvest"
+    ],
+    "c": [
+     "Singing folk tales",
+     "Praising nature",
+     "Celebrating harvest"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Hason Raja was a prominent Bengali mystic poet",
+   "t": "Dewan Hason Raja Chowdhury was a famous Bengali mystic poet and song writer born in Sunamganj. Despite his riches, he felt a deep connection with common people and wrote songs collected in Hason Udas. When a person dedicates their life to writing mystic songs and helping society, they become a cultural icon like Hason Raja.",
+   "ex": "Hason Raja established schools and religious centres like mosques for his community.",
+   "slip": "Some think Hason Raja lived only for wealth, but he felt a deep connection with common people.",
+   "key": "Hason Raja was a mystic poet connected to the common people.",
+   "show": {
+    "k": "time",
+    "title": "Hason Raja's Life",
+    "a": [
+     "1854",
+     "1922",
+     "Today"
+    ],
+    "b": [
+     "Born in Sunamganj",
+     "Died on 6 December",
+     "Museum in Sylhet"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Hason Raja was a famous mystic poet",
+   "t": "Imagine a rich man who gives up his wealth to help others. Dewan Hason Raja Chowdhury was such a man, born in Sunamganj in 1854. He was a mystic poet, someone who writes about the deep connection between humans and the divine. He built schools and mosques because he felt close to common people.",
+   "ex": "Hason Raja's songs are still sung today, showing his lasting impact on our culture.",
+   "key": "Hason Raja connected his wealth to the service of common people.",
+   "p": 9
+  },
+  {
+   "h": "Hason Raja was a poet who loved the common people",
+   "t": "Dewan Hason Raja Chowdhury was born in Sunamganj in 1854. Though he was very rich, he did not live only for himself. He built schools and mosques to help his neighbors. He wrote beautiful songs about his love for the people.",
+   "ex": "Try to find the book Hason Udas in your school library to read his poems.",
+   "slip": "Many think rich people cannot be mystic poets, but Hason Raja proved otherwise.",
+   "key": "A true poet cares for the people around him.",
+   "show": {
+    "k": "parts",
+    "title": "The life of Hason Raja",
+    "a": [
+     "Born",
+     "Place",
+     "Kindness",
+     "Works"
+    ],
+    "b": [
+     "21 December 1854",
+     "Sunamganj",
+     "Built schools and mosques",
+     "Hason Udas and Shaukhin Bahar"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Nakshi Kantha is a beautiful traditional craft",
+   "t": "A Nakshi Kantha is an artistic quilt made with colorful patterns. It is a traditional craft, meaning it has been made for a long time. People love these quilts, so they are now sold in shops.",
+   "ex": "Ask your mother or grandmother if they have an old Nakshi Kantha at home.",
+   "slip": "Some think it is just a blanket, but it is actually a piece of art.",
+   "key": "Nakshi Kantha turns simple cloth into beautiful art.",
+   "show": {
+    "k": "tree",
+    "title": "Nakshi Kantha keywords",
+    "a": [
+     "Quilt",
+     "Artistic",
+     "Traditional",
+     "Demand"
+    ],
+    "b": [
+     "A warm bed cover",
+     "Full of beauty",
+     "Passed down by ancestors",
+     "Many people want to buy it"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Nakshi Kantha is a traditional embroidered quilt",
+   "t": "Take old or new cloth, colorful thread, and stitch artistic patterns by hand. The name comes from the Bangla word naksha, meaning artistic pattern. When women embroider these artistic patterns onto cloth for family use, they create a Nakshi Kantha.",
+   "ex": "You can find Nakshi Kanthas in expensive handicraft shops in cities today.",
+   "slip": "Some think Nakshi Kanthas are made only by machine, but they are traditionally hand-embroidered.",
+   "key": "Nakshi Kantha is an embroidered quilt named after artistic patterns.",
+   "show": {
+    "k": "tree",
+    "title": "Nakshi Kantha Craft",
+    "a": [
+     "Materials",
+     "Regions",
+     "Popularity"
+    ],
+    "b": [
+     "Cloth and thread",
+     "Mymensingh and Jashore",
+     "Poem by Jasimuddin"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Nakshi Kantha is an artistic traditional quilt",
+   "t": "Touch a quilt made with colourful stitches and patterns. We call this a Nakshi Kantha, a name from the word naksha meaning artistic pattern. It is an indigenous craft, meaning it started here long ago. Jasimuddin made this craft famous with his poem about the embroidered quilt.",
+   "ex": "Look for Nakshi Kantha in shops in Jamalpur or Jashore where it is very popular.",
+   "key": "Nakshi Kantha turns a simple quilt into a piece of art.",
+   "show": {
+    "k": "flow",
+    "title": "Nakshi Kantha Journey",
+    "a": [
+     "Origin",
+     "Meaning",
+     "Poem",
+     "Market"
+    ],
+    "b": [
+     "Indigenous craft",
+     "Artistic pattern",
+     "Jasimuddin's 1929 poem",
+     "Sold commercially"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Many districts are famous for making Nakshi Kantha",
+   "t": "Many places in Bangladesh make these quilts to sell commercially, or for money. Mymensingh, Jamalpur, and Rajshahi are very famous for this work. Faridpur, Bogura, and Jashore also make beautiful quilts. These shops sell them because many people want to buy them.",
+   "ex": "If you visit a handicraft shop, look for the unique patterns from these districts.",
+   "slip": "Some think only one village makes them, but many districts have this skill.",
+   "key": "Our culture is kept alive through local crafts.",
+   "show": {
+    "k": "bars",
+    "title": "Famous districts for Nakshi Kantha",
+    "a": [
+     "Mymensingh",
+     "Jamalpur",
+     "Rajshahi",
+     "Faridpur",
+     "Bogura",
+     "Jashore"
+    ],
+    "b": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Bangladesh has many small ethnic groups with distinct languages",
+   "t": "Look around Bangladesh and you will find more than 50 small ethnic groups including the Chakma, Marma, and Tripura. They live in flatlands and the Chittagong Hill Tracts, speaking at least 35 distinct languages. When distinct cultural groups live in a country, they add to its cultural richness.",
+   "ex": "Groups like the Chakma and Marma have their own unique economic practices and belief systems.",
+   "slip": "Some think everyone in Bangladesh speaks the same language, but ethnic groups speak 35 distinct languages.",
+   "key": "Ethnic groups contribute over 35 distinct languages to Bangladesh.",
+   "show": {
+    "k": "flow",
+    "title": "Ethnic diversity in Bangladesh",
+    "a": [
+     "50 plus groups",
+     "35 distinct languages",
+     "Cultural richness"
+    ],
+    "b": [
+     "Chakma, Marma, Tripura",
+     "Spoken in hill tracts and flatlands",
+     "Unique heritage for the nation"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1DnGrGPH5kOF47a8kqhGPfgwdelDDBq4R/p/1-17-e53c488b.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 606,
+    "cap": "Women from ethnic communities standing in line"
+   }
+  },
+  {
+   "h": "Our culture includes diverse ethnic groups and food",
+   "t": "Bangladesh is home to many ethnic communities living in flatlands and hills. They have their own distinct languages and traditions that add to our legacy. We also enjoy a rich cuisine, or style of cooking, full of spices. Rice and fish are our staples, while sweets and pithas make our culture delicious.",
+   "ex": "Try to name one ethnic group and one traditional pitha you have eaten.",
+   "key": "Our culture is a mix of ethnic traditions and tasty foods.",
+   "show": {
+    "k": "tree",
+    "title": "Our Cultural Wealth",
+    "a": [
+     "Ethnic Groups",
+     "Cuisine"
+    ],
+    "b": [
+     "Distinct languages and legacy",
+     "Rice, fish, spices, and sweets"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Lesson Three introduces ethnic groups and key words",
+   "t": "Open your book and look at Lesson Three about people who live differently from city folk. We call them ethnic communities because they share unique traditions. You will learn new words like flatlands for level ground, urbanisation for town growth, legacy for past gifts, hurdles for obstacles, and livelihood for earning a living. These words help us understand their special life.",
+   "ex": "People in Dhaka city see urbanisation every day with tall buildings rising where green fields once stood.",
+   "slip": "Some think ethnic groups live just like city people. In truth, they keep very old customs and distinct languages.",
+   "key": "Ethnic communities have distinct cultures and face special hurdles in daily life.",
+   "show": {
+    "k": "compare",
+    "title": "Town life | Ethnic life",
+    "a": [
+     "Where they live",
+     "Main work",
+     "Traditions"
+    ],
+    "b": [
+     "Crowded cities",
+     "Office jobs",
+     "Modern styles"
+    ],
+    "c": [
+     "Hills and forests",
+     "Farming and weaving",
+     "Ancient ways"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Ethnic languages face the threat of language death",
+   "t": "When families move to busy cities, children start speaking only the big city languages. Older speakers pass away, and the young ones stop learning their mother tongue. When native speakers stop teaching their tongue and it vanishes completely, we call this language death.",
+   "ex": "The UN warns that one ethnic language is dying every two weeks globally.",
+   "slip": "Some think languages never disappear, but ethnic languages are dying at an alarming rate.",
+   "key": "Urbanisation and migration are causing language death among ethnic groups.",
+   "show": {
+    "k": "flow",
+    "title": "Causes of language death",
+    "a": [
+     "Urbanisation",
+     "Modernisation",
+     "Migration",
+     "Language death"
+    ],
+    "b": [
+     "Moving to cities",
+     "Adopting new habits",
+     "Leaving native areas",
+     "Language disappears completely"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Ethnic communities played a role in resisting oppression",
+   "t": "Long ago under British colonial rule, taxes were heavy and life was very unfair for villagers. Ethnic minority groups stood up together and fought back through uprisings like the Santhal Rebellion led by Sidhu and Kanu. When brave local leaders fight against unjust rule, it is called a rebellion.",
+   "ex": "Sidhu and Kanu led the Santhal Rebellion to protest against colonial oppression.",
+   "slip": "Some think only mainstream groups fought the British, but ethnic groups also led major rebellions.",
+   "key": "Ethnic groups led rebellions like the Santhal uprising against colonial rule.",
+   "show": {
+    "k": "sum",
+    "title": "Anti-colonial resistance",
+    "a": [
+     "British rule oppression",
+     "Santhal Rebellion",
+     "Led by Sidhu and Kanu",
+     "Legacy of resistance"
+    ],
+    "b": [
+     "Unjust colonial control",
+     "Uprising by ethnic groups",
+     "Heroic local leaders",
+     "Historic anti-colonial contribution"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Ethnic groups face hurdles in education and livelihood",
+   "t": "The government is trying to include ethnic languages in primary education, but faces hurdles like a shortage of trained teachers. Furthermore, construction of the Kaptai Dam in 1957 relocated people, affecting their livelihood. When obstacles block progress, we call them hurdles.",
+   "ex": "The Kaptai Dam forced people in surrounding areas to move far from their homes and farmlands.",
+   "slip": "Some think ethnic education is fully funded, but there is a shortage of trained teachers and resources.",
+   "key": "Shortage of teachers and dam construction are major hurdles for ethnic groups.",
+   "show": {
+    "k": "compare",
+    "title": "Education hurdles | Livelihood impact",
+    "a": [
+     "Main problem",
+     "Resource issue",
+     "Historical event"
+    ],
+    "b": [
+     "Shortage of trained teachers",
+     "Lack of higher education resources",
+     "Kaptai Dam construction"
+    ],
+    "c": [
+     "Relocation of families",
+     "Impact on farming land",
+     "Disrupted local communities"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Bangladeshi cuisine features rice and fish as staples",
+   "t": "Sit down for a meal in Bangladesh and you will see bowls of steaming boiled rice on every table. Fish is the main protein source, with over 40 common varieties including carp, rui, katla, and hilsa. When a particular food forms the main daily diet of a region, it is called a staple food.",
+   "ex": "Panta ilish is a popular traditional platter served with fried hilsa slice on Pohela Boishakh.",
+   "slip": "Some think meat is the main protein, but fish is the primary protein source in Bangladesh.",
+   "key": "Rice is the staple food and fish is the primary protein in Bangladeshi cuisine.",
+   "show": {
+    "k": "tree",
+    "title": "Bangladeshi Meal Structure",
+    "a": [
+     "Staple food",
+     "Protein source",
+     "Traditional dishes"
+    ],
+    "b": [
+     "Boiled rice",
+     "Fish from ponds and rivers",
+     "Panta ilish with hilsa slice"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Rice is the heart of every meal in Bangladesh",
+   "t": "Look at your lunch plate; you will see a big pile of rice. Rice is our staple food, meaning it is the main part of our diet. We eat it with vegetables, curry, lentil soups, fish, and meat. It gives us the energy to play and study all day long.",
+   "ex": "In a village home in Bogra, a farmer eats rice with dal and mashed potatoes every single day.",
+   "slip": "Some think rice is just a side dish. It is actually the foundation of our daily food.",
+   "key": "Rice is the staple food that supports our daily life.",
+   "show": {
+    "k": "tree",
+    "title": "Parts of a Bengali meal",
+    "a": [
+     "Base",
+     "Side dishes",
+     "Protein"
+    ],
+    "b": [
+     "Boiled rice",
+     "Vegetables and lentils",
+     "Fish and meat"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Our rivers provide many kinds of delicious fish",
+   "t": "Think of the many fish you see at the local market. We have over forty types of fish in our rivers and ponds. These include carp, rui, katla, magur, chingri, and hilsa. Eating fish helps us stay healthy and strong.",
+   "ex": "My mother buys fresh hilsa from the river Meghna to cook a special lunch.",
+   "slip": "People often think all fish are the same. Each type has a unique taste and texture.",
+   "key": "Bangladesh is rich with many different types of fish.",
+   "show": {
+    "k": "parts",
+    "title": "Common fish in Bangladesh",
+    "a": [
+     "Carp",
+     "Rui",
+     "Katla",
+     "Magur",
+     "Chingri",
+     "Hilsa"
+    ],
+    "b": [
+     "Freshwater fish",
+     "Popular carp",
+     "Large river fish",
+     "Catfish type",
+     "Tasty shrimp",
+     "National fish"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Panta ilish is a special dish for our New Year",
+   "t": "On Pohela Boishakh, we celebrate our culture with a very special meal. This is panta ilish, which is steamed rice soaked in water overnight. We serve it with a crispy fried hilsa slice. It reminds us of our simple and beautiful rural traditions.",
+   "ex": "Families gather early on the first of Boishakh to share this cool, refreshing meal.",
+   "slip": "Some think panta is just leftover rice. It is a traditional cultural dish we prepare with care.",
+   "key": "Panta ilish connects us to our heritage on New Year.",
+   "p": 14
+  },
+  {
+   "h": "Lesson Four explores Bangladeshi cuisine",
+   "t": "Sit down at the dining table and smell the warm rice and curry before you. Every country has a style of cooking that we call cuisine. Lesson Four shows us the dishes that make our country famous. We use spices and fresh ingredients from our rivers and fields.",
+   "ex": "In every home in Sylhet or Barisal, a hot plate of rice and fish is ready at noon.",
+   "slip": "Many think cuisine means only expensive restaurant food. Actually, it means the everyday cooking style of a whole nation.",
+   "key": "Bangladeshi cuisine is the tasty art of cooking our local food.",
+   "show": {
+    "k": "flow",
+    "title": "From field to meal",
+    "a": [
+     "Growing crops",
+     "Catching fish",
+     "Cooking with spices",
+     "Serving the meal"
+    ],
+    "b": [
+     "Farmers grow rice in muddy fields",
+     "Fishermen pull hilsa from the river",
+     "Mothers mix turmeric and chili",
+     "The family eats a hot lunch together"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Sweets and Pithas are an important part of Bengali culture",
+   "t": "People of Bangladesh are fond of sweets and traditional cakes called pitha made from rice flour and molasses. During winter, people organise Pitha Utsab festivals. When communities celebrate with milk-based sweets like roshogolla and shondesh, it shows cultural joy.",
+   "ex": "Sweets like roshogolla, shondesh, and roshmalai are distributed during births and weddings.",
+   "slip": "Some think sweets are eaten only on holidays, but they are part of day-to-day life.",
+   "key": "Pithas and milk-based sweets are central to Bangladeshi festivals and life.",
+   "show": {
+    "k": "flow",
+    "title": "Pitha festival and sweets",
+    "a": [
+     "Winter season",
+     "Pitha Utsab festival",
+     "Milk-based sweets"
+    ],
+    "b": [
+     "Making cakes from rice flour",
+     "Organised by different groups",
+     "Distributed during births and weddings"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Pithas are sweet cakes made from rice flour",
+   "t": "When winter arrives, we celebrate with Pitha Utsab or a Pitha festival. A pitha is a traditional cake made from rice flour, sugar, syrup, molasses, and milk. These cakes come in many shapes and are a joy to eat.",
+   "ex": "My grandmother makes bhapa pitha using date molasses and steam in the cold winter air.",
+   "slip": "People think cakes must be baked in an oven. Pithas are often steamed or fried.",
+   "key": "Pithas are traditional winter cakes made from rice flour.",
+   "show": {
+    "k": "parts",
+    "title": "Ingredients for a Pitha",
+    "a": [
+     "Rice flour",
+     "Sweetener",
+     "Liquid base"
+    ],
+    "b": [
+     "The main body",
+     "Sugar or molasses",
+     "Milk or syrup"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Bengali sweets are mostly made from milk",
+   "t": "After a meal, we often enjoy a sweet treat. Most of our sweets are milk-based, meaning milk is the main ingredient. Examples include roshogolla, shondesh, roshmalai, gulab jam, kalo jam, and chomchom. They are famous for their soft and sugary taste.",
+   "ex": "I bought a box of shondesh for my friend's birthday celebration.",
+   "slip": "Some think sweets are just sugar. They are actually rich in milk and nutrition.",
+   "key": "Milk is the secret to our delicious traditional sweets.",
+   "show": {
+    "k": "parts",
+    "title": "Popular milk-based sweets",
+    "a": [
+     "Roshogolla",
+     "Shondesh",
+     "Roshmalai",
+     "Gulab jam",
+     "Kalo jam",
+     "Chomchom"
+    ],
+    "b": [
+     "Soft white ball",
+     "Milk fudge",
+     "Creamy milk",
+     "Fried ball",
+     "Dark sweet",
+     "Oval sweet"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The children's song asks for strength and noble heritage",
+   "t": "Read Rudyard Kipling's poem The Children's Songs where children pledge loyalty to their motherland. They ask for an undefiled heritage, strength to help the weak, and delight in simple things. When children promise to maintain pure traditions, they cherish their heritage.",
+   "ex": "The poem teaches children to seek strength to comfort man's distress rather than hurt the weak.",
+   "slip": "Some think the poem is only about fighting, but it asks for forgiveness and love for all men.",
+   "key": "The poem asks for an undefiled heritage and strength to help the weak.",
+   "show": {
+    "k": "parts",
+    "title": "Children's Song Themes",
+    "a": [
+     "Pledge",
+     "Heritage",
+     "Character",
+     "Simple joy"
+    ],
+    "b": [
+     "Promise to motherland",
+     "Pure and uncorrupted traditions",
+     "Strength to comfort the weak",
+     "Delight in simple things"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "The Children's Song teaches us about our responsibilities",
+   "t": "Lesson Five features a poem by Rudyard Kipling called The Children's Song. It is a prayer asking for strength to serve our country well. We learn to value our heritage, which is the history and traditions passed down to us.",
+   "ex": "When I study hard, I am fulfilling my promise to build a better future.",
+   "slip": "Some think 'bearing the yoke' means carrying a heavy bag. It means taking on a duty.",
+   "key": "We must work hard to protect our noble heritage.",
+   "show": {
+    "k": "flow",
+    "title": "The message of the poem",
+    "a": [
+     "Pledge",
+     "Toil",
+     "Heritage",
+     "Responsibility"
+    ],
+    "b": [
+     "Make a promise",
+     "Do hard work",
+     "Respect our history",
+     "Bear the yoke"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Word notes for Lesson Five explain important poem words",
+   "t": "Read a poem and you find old words that need clear meanings. A pledge is a solemn promise we make to do good. When people toil, they do very hard work with their hands. Lovest means love and thy means your in old speech. Something undefiled is pure and clean without any stain.",
+   "ex": "When you study hard for hours every night, you know what it means to toil.",
+   "slip": "Some think thy is a plural word. It actually means just one person, like your.",
+   "key": "Poetic words carry deep feelings from the past.",
+   "show": {
+    "k": "parts",
+    "title": "Poetic words and meanings",
+    "a": [
+     "Pledge",
+     "Toil",
+     "Thy",
+     "Undefiled"
+    ],
+    "b": [
+     "Make a firm promise",
+     "Work very hard",
+     "Your",
+     "Pure and clean"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "More word notes explain heritage, yoke, and bearing the yoke",
+   "t": "Look at the history and traditions passed down from our grandparents, which we call heritage. Farmers put a wooden bar called a yoke across two oxen to pull the plough. When we say bear the yoke, we mean we shoulder a great responsibility for our country.",
+   "ex": "Old nakshi kantha quilts handed down by our grandmothers are part of our rich heritage.",
+   "slip": "Some think a yoke is only an animal harness. In poems, it also means a heavy duty we carry.",
+   "key": "Heritage is our gift from the past, and bearing the yoke is our duty.",
+   "show": {
+    "k": "parts",
+    "title": "Deep meanings in the poem",
+    "a": [
+     "Heritage",
+     "Yoke",
+     "Bear the yoke"
+    ],
+    "b": [
+     "History passed down",
+     "Wood holding two oxen",
+     "Shoulder great duty"
+    ]
+   },
+   "p": 17
+  }
+ ],
+ "words": [
+  {
+   "w": "folk music",
+   "m": "traditional songs passed down orally for generations"
+  },
+  {
+   "w": "Nakshi Kantha",
+   "m": "traditional embroidered quilt with artistic patterns"
+  },
+  {
+   "w": "ethnic group",
+   "m": "distinct minority community with its own language and culture"
+  },
+  {
+   "w": "language death",
+   "m": "the complete disappearance of a spoken language"
+  },
+  {
+   "w": "staple food",
+   "m": "the main food eaten regularly in a community"
+  },
+  {
+   "w": "pitha",
+   "m": "traditional cake made from rice flour and molasses"
+  },
+  {
+   "w": "heritage",
+   "m": "traditions and history passed down from ancestors"
+  },
+  {
+   "w": "pledge",
+   "m": "a solemn promise or commitment"
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is folk music?",
+   "a": "Music consisting of tunes, lyrics, and knowledge passed down orally for generations."
+  },
+  {
+   "q": "What does naksha mean?",
+   "a": "Artistic pattern."
+  },
+  {
+   "q": "Who wrote the poem The Field of the Embroidered Quilt?",
+   "a": "Jasimuddin."
+  },
+  {
+   "q": "How many distinct languages do ethnic groups speak in Bangladesh?",
+   "a": "At least 35 distinct languages."
+  },
+  {
+   "q": "What caused the relocation of people in the hill tracts in 1957?",
+   "a": "The construction of the Kaptai Dam."
+  },
+  {
+   "q": "What is the staple food of Bangladesh?",
+   "a": "Boiled rice."
+  },
+  {
+   "q": "What is pitha?",
+   "a": "A traditional cake made from rice flour, sugar, syrup, and molasses."
+  },
+  {
+   "q": "Who wrote The Children's Songs poem?",
+   "a": "Rudyard Kipling."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the main source of folk music transmission across generations?",
+   "o": [
+    "Written textbooks",
+    "Oral tradition",
+    "Internet streaming",
+    "Government archives"
+   ],
+   "a": 1,
+   "why": "Folk music is passed down orally through generations. Textbooks or internet are not the primary historical vehicle.",
+   "p": 7,
+   "lv": 1,
+   "s": 3
+  },
+  {
+   "q": "What natural materials are commonly used to craft traditional instruments in hill tracts?",
+   "o": [
+    "Plastic and steel",
+    "Animal skin, bamboo, and calabash",
+    "Glass and copper",
+    "Fibreglass and nylon"
+   ],
+   "a": 1,
+   "why": "Instruments are crafted from surroundings such as animal skin, bamboo, and calabash.",
+   "p": 8,
+   "lv": 1,
+   "s": 7
+  },
+  {
+   "q": "Who was Dewan Hason Raja Chowdhury?",
+   "o": [
+    "A colonial governor",
+    "A Bengali mystic poet and song writer",
+    "A famous freedom fighter",
+    "An ethnic tribal leader"
+   ],
+   "a": 1,
+   "why": "Hason Raja was a renowned Bengali mystic poet and song writer.",
+   "p": 9,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "What does the Bangla word 'naksha' mean?",
+   "o": [
+    "Traditional song",
+    "Artistic pattern",
+    "Folk dance",
+    "Wooden craft"
+   ],
+   "a": 1,
+   "why": "Naksha means artistic pattern in Bangla.",
+   "p": 10,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "Which poet's work made the name Nakshi Kantha popular in 1929?",
+   "o": [
+    "Rabindranath Tagore",
+    "Jasimuddin",
+    "Kazi Nazrul Islam",
+    "Rudyard Kipling"
+   ],
+   "a": 1,
+   "why": "Jasimuddin's poem 'The Field of the Embroidered Quilt' popularized the name.",
+   "p": 10,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "Approximately how many small ethnic groups live in Bangladesh?",
+   "o": [
+    "Around 10 groups",
+    "More than 50 groups",
+    "Exactly 5 groups",
+    "Over 200 groups"
+   ],
+   "a": 1,
+   "why": "Bangladesh is home to more than 50 small ethnic groups.",
+   "p": 12,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "What is 'language death' primarily caused by?",
+   "o": [
+    "Learning too many alphabets",
+    "Urbanisation, modernisation, and migration",
+    "Writing too many books",
+    "Singing folk songs"
+   ],
+   "a": 1,
+   "why": "Urbanisation, modernisation, and migration lead to the endangerment and death of ethnic languages.",
+   "p": 12,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "Who led the Santhal Rebellion during the British colonial rule?",
+   "o": [
+    "Hason Raja and Jasimuddin",
+    "Sidhu and Kanu",
+    "Chakma and Marma",
+    "Fateh Lohani and Abbasuddin"
+   ],
+   "a": 1,
+   "why": "Leaders like Sidhu and Kanu led uprisings such as the Santhal Rebellion.",
+   "p": 12,
+   "lv": 1,
+   "s": 21
+  },
+  {
+   "q": "What major dam construction in 1957 relocated people in surrounding areas?",
+   "o": [
+    "Padma Bridge",
+    "Teesta Barrage",
+    "Kaptai Dam",
+    "Karnafuli Tunnel"
+   ],
+   "a": 2,
+   "why": "The construction of Kaptai Dam in 1957 relocated people living in surrounding areas.",
+   "p": 13,
+   "lv": 1,
+   "s": 22
+  },
+  {
+   "q": "What is the primary source of protein in Bangladeshi cuisine?",
+   "o": [
+    "Beef",
+    "Fish",
+    "Lentils",
+    "Potatoes"
+   ],
+   "a": 1,
+   "why": "Fish is the main source of protein in Bangladeshi cuisine.",
+   "p": 14,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "Which traditional dish is commonly eaten on Pohela Boishakh?",
+   "o": [
+    "Biryani and roast",
+    "Panta ilish",
+    "Chicken soup",
+    "Khichuri with beef"
+   ],
+   "a": 1,
+   "why": "Panta ilish is a popular traditional platter served on Pohela Boishakh.",
+   "p": 14,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "What is pitha made from?",
+   "o": [
+    "Wheat flour only",
+    "Rice flour, sugar, syrup, molasses, and milk",
+    "Corn meal and butter",
+    "Barley and honey"
+   ],
+   "a": 1,
+   "why": "Pitha is made from rice flour, sugar, syrup, molasses, and sometimes milk.",
+   "p": 15,
+   "lv": 1,
+   "s": 28
+  },
+  {
+   "q": "Who wrote the poem 'The Children's Songs'?",
+   "o": [
+    "William Wordsworth",
+    "Rudyard Kipling",
+    "John Keats",
+    "Shelley"
+   ],
+   "a": 1,
+   "why": "The poem is authored by Rudyard Kipling.",
+   "p": 17,
+   "lv": 1,
+   "s": 31
+  },
+  {
+   "q": "If an ethnic group stops passing down its native tongue to children due to migration, what is the resulting global issue?",
+   "o": [
+    "Economic inflation",
+    "Language death",
+    "Agricultural decline",
+    "Deforestation"
+   ],
+   "a": 1,
+   "why": "When ethnic languages disappear, it is referred to as language death.",
+   "p": 12,
+   "lv": 3,
+   "s": 20
+  },
+  {
+   "q": "Why are Nakshi Kanthas in high demand in city shops today?",
+   "o": [
+    "They are made of plastic",
+    "They feature colourful embroidered patterns and designs",
+    "They are mass-produced by machines",
+    "They are used as curtains"
+   ],
+   "a": 1,
+   "why": "They are in great demand because of their colourful patterns and designs embroidered on them.",
+   "p": 10,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Which of the following is NOT a traditional Bangladeshi sweet mentioned in the text?",
+   "o": [
+    "Roshogolla",
+    "Shondesh",
+    "Chocolate brownie",
+    "Chomchom"
+   ],
+   "a": 2,
+   "why": "Chocolate brownie is a Western dessert, whereas roshogolla, shondesh, and chomchom are traditional Bangladeshi sweets.",
+   "p": 15,
+   "lv": 2,
+   "s": 28
+  }
+ ],
+ "fill": [
+  {
+   "t": "Folk music consists of tunes and lyrics passed down ___ for generations.",
+   "o": [
+    "orally",
+    "digitally",
+    "secretly"
+   ],
+   "a": 0,
+   "s": 3
+  },
+  {
+   "t": "Nakshi Kantha is a kind of embroidered ___.",
+   "o": [
+    "quilt",
+    "carpet",
+    "blanket"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "Ethnic groups in Bangladesh speak at least 35 distinct ___.",
+   "o": [
+    "languages",
+    "dialects",
+    "codes"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "Many ethnic languages are now ___ owing to urbanisation and migration.",
+   "o": [
+    "endangered",
+    "flourishing",
+    "expanded"
+   ],
+   "a": 0,
+   "s": 20
+  },
+  {
+   "t": "Boiled rice is our ___ food served with curry and fish.",
+   "o": [
+    "staple",
+    "secondary",
+    "rare"
+   ],
+   "a": 0,
+   "s": 23
+  },
+  {
+   "t": "Pitha is a traditional cake made from rice ___ and molasses.",
+   "o": [
+    "flour",
+    "powder",
+    "grains"
+   ],
+   "a": 0,
+   "s": 28
+  }
+ ],
+ "match": [
+  [
+   "Palligiti",
+   "Folk song genre"
+  ],
+  [
+   "Naksha",
+   "Artistic pattern"
+  ],
+  [
+   "Santhal Rebellion",
+   "Led by Sidhu and Kanu"
+  ],
+  [
+   "Kaptai Dam",
+   "Built in 1957"
+  ],
+  [
+   "Panta ilish",
+   "Pohela Boishakh dish"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Musical Instruments",
+   "Food Items"
+  ],
+  "items": [
+   [
+    "Flute",
+    0
+   ],
+   [
+    "Ektara",
+    0
+   ],
+   [
+    "Dugdugi",
+    0
+   ],
+   [
+    "Boiled rice",
+    1
+   ],
+   [
+    "Roshogolla",
+    1
+   ],
+   [
+    "Pitha",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps in making and appreciating Nakshi Kantha",
+  "items": [
+   "Collecting old or new cloth and coloured thread",
+   "Folding the cloth",
+   "Embroidering artistic patterns line by line",
+   "Selling the finished quilt in expensive handicraft shops"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Cultural heritage includes folk music, traditional crafts, ethnic diversity, and traditional cuisine.",
+   "parts": [
+    {
+     "q": "What is folk music and how is it passed down?",
+     "m": 1,
+     "a": "Folk music consists of tunes and lyrics passed down orally for generations."
+    },
+    {
+     "q": "What does the word naksha mean and which poem popularized Nakshi Kantha?",
+     "m": 2,
+     "a": "Naksha means artistic pattern, and Jasimuddin's poem 'The Field of the Embroidered Quilt' popularized Nakshi Kantha."
+    },
+    {
+     "q": "Why are many ethnic languages in Bangladesh facing endangerment?",
+     "m": 3,
+     "a": "They face endangerment owing to urbanisation, modernisation, and migration."
+    },
+    {
+     "q": "Describe the traditional dish Panta ilish and when it is served.",
+     "m": 4,
+     "a": "Panta ilish is steamed rice soaked in water and served with a fried hilsa slice, dried fish, pickles, lentil soup, green chilies, and onion. It is served on Pohela Boishakh."
+    }
+   ]
+  },
+  {
+   "stem": "Ethnic communities and local traditions form a vital part of Bangladeshi culture.",
+   "parts": [
+    {
+     "q": "Name two ethnic groups mentioned in the textbook.",
+     "m": 1,
+     "a": "Chakma and Marma."
+    },
+    {
+     "q": "Who led the Santhal Rebellion during British colonial rule?",
+     "m": 2,
+     "a": "Sidhu and Kanu."
+    },
+    {
+     "q": "What hurdles does the government face in educating ethnic children?",
+     "m": 3,
+     "a": "A shortage of trained teachers and adequate resources for higher education."
+    },
+    {
+     "q": "Explain how the Kaptai Dam affected the people living in surrounding areas in 1957.",
+     "m": 4,
+     "a": "The people were relocated to areas far from their homes and farmlands, having a far-reaching impact on their life and livelihood."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "What kind of folk songs or traditional music do you hear in your local area or village?",
+  "What traditional foods or pithas does your family prepare during winter festivals?"
+ ],
+ "scenes": [
+  {
+   "m": "boat",
+   "at": 3,
+   "say": "Look at the wooden country boat where boatmen sing traditional folk songs on the river."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 3,
+   "title": "What do you do?",
+   "text": "You hear an old farmer singing a melody about the monsoon season that your grandfather also sang. How do you describe this music?",
+   "options": [
+    {
+     "t": "Call it pop music from the radio",
+     "ok": false,
+     "say": "Pop music is modern and written by studio artists, not passed down orally for generations."
+    },
+    {
+     "t": "Call it traditional folk music",
+     "ok": true,
+     "say": "Correct! Folk music consists of tunes passed down orally reflecting rural life and seasons."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 17,
+   "title": "tap everything that describes Bangladesh ethnic groups",
+   "text": "Identify the true facts about ethnic communities in Bangladesh from the options below.",
+   "options": [
+    {
+     "t": "Over 50 small ethnic groups",
+     "ok": true,
+     "say": "Bangladesh is home to more than 50 small ethnic groups."
+    },
+    {
+     "t": "Speak 35 distinct languages",
+     "ok": true,
+     "say": "They speak at least 35 distinct languages across the country."
+    },
+    {
+     "t": "Only live in capital city Dhaka",
+     "ok": false,
+     "say": "They live in flatlands and the Chittagong Hill Tracts, not just Dhaka."
+    },
+    {
+     "t": "Chakma, Marma and Tripura",
+     "ok": true,
+     "say": "These are prominent ethnic groups in Bangladesh."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.32,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.8,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.32,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 14,
+   "x": 0.5,
+   "y": 0.35,
+   "k": "q",
+   "i": 9
+  }
+ ]
+}

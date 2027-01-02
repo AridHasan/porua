@@ -1,0 +1,700 @@
+{
+ "book": "1ndPs7bGmYtmh_BmylQlb1k-osU-tUQXl",
+ "no": 1,
+ "title": "Lord Jesus Christ, God's Only Son",
+ "lang": "en",
+ "from": 5,
+ "to": 5,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemma-4-31b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:05:48.547Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "If a book lists Chapter One as Lord Jesus Christ, God's Only Son covering pages 1 to 9, what important content do you think those pages contain?",
+ "goal": "you can identify the structure and contents of Chapter One from the Christian Religion Studies textbook for Class 7.",
+ "summary": [
+  {
+   "h": "The textbook contains a contents page that lists all chapters and page numbers",
+   "t": "Open the front of your Class 7 textbook and look at the table of chapters. This list shows the title of each chapter and the exact page numbers where it begins and ends. We call this structured list the contents page.",
+   "ex": "In a school library book in Dhaka, checking the contents page helps you find the right topic without turning every single page.",
+   "slip": "Some students think the index at the back is the same as the contents page at the front. The contents page lists chapters in order at the beginning.",
+   "key": "The contents page lists chapters and their page numbers.",
+   "show": {
+    "k": "flow",
+    "title": "Structure of the textbook",
+    "a": [
+     "Chapter One",
+     "Chapter Two",
+     "Chapter Three"
+    ],
+    "b": [
+     "Lord Jesus Christ, God's Only Son",
+     "God's Creation is Good",
+     "Man: Body, Mind and Soul"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter One is titled Lord Jesus Christ, God's Only Son and spans pages 1 to 9",
+   "t": "Look at the very first entry on your contents page. It tells us that Chapter One has a specific title and covers a range of nine pages. This opening section is titled Lord Jesus Christ, God's Only Son.",
+   "ex": "When your teacher assigns reading from page 5, you know it falls inside this first chapter.",
+   "slip": "Some students confuse Chapter One with later chapters like Chapter Five. Chapter One is found right at the beginning on pages 1 to 9.",
+   "key": "Chapter One covers pages 1 through 9.",
+   "p": 5
+  },
+  {
+   "h": "The textbook includes multiple chapters covering various religious topics up to page 76",
+   "t": "Read down the full list of chapters in your book from Chapter One onward. You will see chapters about creation, man, sin, and the life of Jesus. These lessons continue up to page 76. This complete sequence forms the whole textbook.",
+   "ex": "Just like a Class 7 Bangla or English book has multiple indexed lessons, this religion book organizes lessons into distinct chapters.",
+   "slip": "Some students think the book ends at Chapter One. The textbook actually continues through several more chapters up to page 76.",
+   "key": "The textbook covers multiple chapters up to page 76.",
+   "show": {
+    "k": "bars",
+    "title": "Chapter Page Ranges",
+    "a": [
+     "Chapter 1",
+     "Chapter 2",
+     "Chapter 3",
+     "Chapter 4"
+    ],
+    "b": [
+     "9",
+     "8",
+     "12",
+     "11"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Two tells us about God's creation",
+   "t": "Look at the trees and rivers around your village in Bangladesh. They are all made by God and work together for us. This topic is named Chapter Two: God's Creation is Good, and it covers pages 10 to 17.",
+   "ex": "When you walk through a green paddy field in Sylhet, you see parts of God's good creation all around you.",
+   "slip": "Some think creation happened by itself. In truth, every part of it was made by God.",
+   "key": "Chapter Two covers pages 10 to 17 about God's good creation.",
+   "show": {
+    "k": "time",
+    "title": "Pages 10 to 17",
+    "a": [
+     "Page 10",
+     "Page 17"
+    ],
+    "b": [
+     "Chapter Two begins here",
+     "Chapter Two ends here"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Three teaches us about man's body, mind and soul",
+   "t": "Touch your hand, think about your schoolwork, and feel deep inside your heart. You are made of a physical body, a thinking mind, and an eternal soul. This is called Chapter Three: Man: Body, Mind and Soul, covering pages 18 to 29.",
+   "ex": "When you study hard at your desk in Dhaka, your body sits, your mind learns, and your soul prays.",
+   "slip": "Many think humans are only flesh and bones. Actually, we also have a mind and a soul.",
+   "key": "Chapter Three spans pages 18 to 29 on body, mind and soul.",
+   "show": {
+    "k": "parts",
+    "title": "Human nature parts",
+    "a": [
+     "Body",
+     "Mind",
+     "Soul"
+    ],
+    "b": [
+     "What we touch",
+     "What we think",
+     "What we feel inside"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Four explains what sin is",
+   "t": "Think of when you disobey your parents at home and feel bad inside. Going against God's loving rules breaks our friendship with Him. This is known as Chapter Four: Sin, spanning pages 30 to 40.",
+   "ex": "Taking a mango from a neighbour's tree without asking breaks trust, just like sin breaks our bond with God.",
+   "slip": "Some think mistakes are the same as sin. In fact, sin is knowing the right way and choosing to turn away.",
+   "key": "Chapter Four covers pages 30 to 40 and teaches about sin.",
+   "show": {
+    "k": "flow",
+    "title": "How sin happens",
+    "a": [
+     "God gives rules",
+     "We disobey",
+     "Friendship breaks",
+     "Sin enters"
+    ],
+    "b": [
+     "To keep us safe",
+     "We choose our own way",
+     "We feel separated from God",
+     "This is what sin is"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Five shows the life and work of Redeemer Jesus",
+   "t": "Read stories of how Jesus healed the sick and saved people from their troubles. He came to buy us back from our wrongdoings and bring us peace. This part is Chapter Five: Life and Work of Redeemer Jesus, on pages 41 to 49.",
+   "ex": "Just as a boatman helps you cross a flooded river in Barisal, Jesus redeems us from our sins.",
+   "slip": "Many think Jesus was only a good teacher. Actually, He is our Redeemer who saves us.",
+   "key": "Chapter Five on pages 41 to 49 is about Redeemer Jesus.",
+   "show": {
+    "k": "time",
+    "title": "Pages 41 to 49",
+    "a": [
+     "Page 41",
+     "Page 49"
+    ],
+    "b": [
+     "Chapter Five starts here",
+     "Chapter Five ends here"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Six tells of Mary's response to God's call",
+   "t": "Listen to how Mary said yes when God asked her to be the mother of Jesus. She trusted God completely and obeyed His special message. This is titled Chapter Six: Mary's Response to God's Call, spanning pages 50 to 59.",
+   "ex": "When your mother calls you to help in the kitchen and you answer right away, you respond like Mary did.",
+   "slip": "Some think Mary had to obey without a choice. In truth, she chose to say yes to God out of love.",
+   "key": "Chapter Six covers pages 50 to 59 on Mary's response.",
+   "show": {
+    "k": "flow",
+    "title": "Mary's response",
+    "a": [
+     "God calls Mary",
+     "Mary listens",
+     "Mary says yes",
+     "Jesus is born"
+    ],
+    "b": [
+     "An angel speaks to her",
+     "She hears God's plan",
+     "She obeys willingly",
+     "She becomes the mother of Jesus"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Seven teaches about the miracles of Jesus and the Kingdom of God",
+   "t": "Think of water turning into wine or the blind man seeing light again. These amazing acts show us God's power and rule on earth. This is Chapter Seven: Miracles of Jesus and the Kingdom of God, covering pages 60 to 68.",
+   "ex": "When a heavy storm suddenly stops over the Padma river, we see how powerful nature is, just like Jesus calmed the waves.",
+   "slip": "Many think miracles are just old stories. Actually, they are true signs of God's Kingdom.",
+   "key": "Chapter Seven spans pages 60 to 68 on miracles and God's Kingdom.",
+   "show": {
+    "k": "compare",
+    "title": "Normal acts | Miracles of Jesus",
+    "a": [
+     "Nature",
+     "Healing",
+     "Power"
+    ],
+    "b": [
+     "Takes time to grow",
+     "Medicines take days",
+     "Human limits"
+    ],
+    "c": [
+     "Water turns instantly to wine",
+     "Instant cure with a word",
+     "Kingdom of God shown"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Chapter Eight describes the Church of Christ",
+   "t": "Look at believers gathering together in unity to pray and help the poor. Christ's community is united, pure, and sent out to share the good news everywhere. This is Chapter Eight: The Church of Christ is one, Holy and Apostolic, on pages 69 to 76.",
+   "ex": "Christians gathering for Sunday prayer at a local church in Dhaka show the unity of the body of Christ.",
+   "slip": "Some think the church is only a brick building. In truth, it is the community of believers.",
+   "key": "Chapter Eight covers pages 69 to 76 on the one, holy, apostolic Church.",
+   "show": {
+    "k": "tree",
+    "title": "Marks of the Church",
+    "a": [
+     "One",
+     "Holy",
+     "Apostolic"
+    ],
+    "b": [
+     "United in faith",
+     "Set apart for God",
+     "Following the apostles' teachings"
+    ]
+   },
+   "p": 5
+  }
+ ],
+ "words": [
+  {
+   "w": "contents page",
+   "m": "A table showing the chapters and their corresponding page numbers."
+  },
+  {
+   "w": "Chapter One",
+   "m": "The first section of the textbook titled Lord Jesus Christ, God's Only Son."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is shown on the contents page?",
+   "a": "Chapters and their corresponding page numbers."
+  },
+  {
+   "q": "What is the title of Chapter One?",
+   "a": "Lord Jesus Christ, God's Only Son."
+  },
+  {
+   "q": "Which page numbers does Chapter One cover?",
+   "a": "Pages 1-9."
+  },
+  {
+   "q": "What is the title of Chapter Two?",
+   "a": "God's Creation is Good."
+  },
+  {
+   "q": "Which pages does Chapter Two cover?",
+   "a": "Pages 10-17."
+  },
+  {
+   "q": "What is the title of Chapter Three?",
+   "a": "Man: Body, Mind and Soul."
+  },
+  {
+   "q": "Which pages does Chapter Three cover?",
+   "a": "Pages 18-29."
+  },
+  {
+   "q": "Up to which page does Chapter Eight reach?",
+   "a": "Page 76."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What information does the contents page display in the textbook?",
+   "o": [
+    "Chapters and their corresponding page numbers",
+    "Only the glossary of difficult words",
+    "The names of all students in Class 7",
+    "Maps of Bangladesh and the world"
+   ],
+   "a": 0,
+   "why": "The notes state that the contents page is a table showing the chapters and their corresponding page numbers.",
+   "p": 5,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "What is the exact title of Chapter One?",
+   "o": [
+    "God's Creation is Good",
+    "Lord Jesus Christ, God's Only Son",
+    "Man: Body, Mind and Soul",
+    "Life and Work of Redeemer Jesus"
+   ],
+   "a": 1,
+   "why": "Chapter One is titled Lord Jesus Christ, God's Only Son according to page 1.",
+   "p": 5,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which page range is assigned to Chapter One?",
+   "o": [
+    "Pages 10-17",
+    "Pages 18-29",
+    "Pages 1-9",
+    "Pages 30-40"
+   ],
+   "a": 2,
+   "why": "Chapter One covers pages 1-9.",
+   "p": 5,
+   "lv": 1,
+   "s": 1
+  },
+  {
+   "q": "Which chapter follows Chapter One and covers pages 10 to 17?",
+   "o": [
+    "Chapter Two: God's Creation is Good",
+    "Chapter Four: Sin",
+    "Chapter Three: Man: Body, Mind and Soul",
+    "Chapter Five: Life and Work of Redeemer Jesus"
+   ],
+   "a": 0,
+   "why": "Chapter Two is titled God's Creation is Good and covers pages 10-17.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the title of Chapter Three?",
+   "o": [
+    "Mary's Response to God's Call",
+    "Miracles of Jesus and the Kingdom of God",
+    "Man: Body, Mind and Soul",
+    "Sin"
+   ],
+   "a": 2,
+   "why": "Chapter Three is titled Man: Body, Mind and Soul.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which chapter covers pages 30 to 40?",
+   "o": [
+    "Chapter Two",
+    "Chapter Three",
+    "Chapter Four",
+    "Chapter Five"
+   ],
+   "a": 2,
+   "why": "Chapter Four covers pages 30-40.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the title of Chapter Five?",
+   "o": [
+    "Life and Work of Redeemer Jesus",
+    "Miracles of Jesus and the Kingdom of God",
+    "The Church of Christ is one, Holy and Apostolic",
+    "God's Creation is Good"
+   ],
+   "a": 0,
+   "why": "Chapter Five is titled Life and Work of Redeemer Jesus.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which page range is covered by Chapter Six?",
+   "o": [
+    "Pages 41-49",
+    "Pages 50-59",
+    "Pages 60-68",
+    "Pages 69-76"
+   ],
+   "a": 1,
+   "why": "Chapter Six covers pages 50-59.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is the title of Chapter Seven?",
+   "o": [
+    "Mary's Response to God's Call",
+    "The Church of Christ is one, Holy and Apostolic",
+    "Miracles of Jesus and the Kingdom of God",
+    "Sin"
+   ],
+   "a": 2,
+   "why": "Chapter Seven is titled Miracles of Jesus and the Kingdom of God.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Up to which page does Chapter Eight reach?",
+   "o": [
+    "Page 49",
+    "Page 59",
+    "Page 68",
+    "Page 76"
+   ],
+   "a": 3,
+   "why": "Chapter Eight covers pages 69-76.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "If you need to read Chapter Three, which page numbers should you open to?",
+   "o": [
+    "Pages 1-9",
+    "Pages 10-17",
+    "Pages 18-29",
+    "Pages 30-40"
+   ],
+   "a": 2,
+   "why": "Chapter Three covers pages 18-29.",
+   "p": 5,
+   "lv": 3,
+   "s": 2
+  },
+  {
+   "q": "If a student wants to find Chapter Four in the textbook, where should they look first?",
+   "o": [
+    "The contents page at the beginning",
+    "The back cover",
+    "The middle of Chapter One",
+    "The teacher's desk"
+   ],
+   "a": 0,
+   "why": "The contents page lists chapters and corresponding page numbers.",
+   "p": 5,
+   "lv": 3,
+   "s": 0
+  },
+  {
+   "q": "What is Chapter Six titled in the textbook notes?",
+   "o": [
+    "Mary's Response to God's Call",
+    "God's Creation is Good",
+    "Sin",
+    "Lord Jesus Christ, God's Only Son"
+   ],
+   "a": 0,
+   "why": "Chapter Six is titled Mary's Response to God's Call.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which chapter covers pages 41 to 49?",
+   "o": [
+    "Chapter Three",
+    "Chapter Four",
+    "Chapter Five",
+    "Chapter Six"
+   ],
+   "a": 2,
+   "why": "Chapter Five covers pages 41-49.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Why is the contents page useful when studying the Christian Religion Studies textbook?",
+   "o": [
+    "It helps you locate chapters and their page numbers quickly",
+    "It tells stories about Jesus",
+    "It gives questions and answers for tests",
+    "It explains difficult English words"
+   ],
+   "a": 0,
+   "why": "The contents page shows chapters and their corresponding page numbers for easy navigation.",
+   "p": 5,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What does Chapter Eight cover in the textbook?",
+   "o": [
+    "Pages 69-76",
+    "Pages 60-68",
+    "Pages 50-59",
+    "Pages 41-49"
+   ],
+   "a": 0,
+   "why": "Chapter Eight covers pages 69-76.",
+   "p": 5,
+   "lv": 1,
+   "s": 2
+  }
+ ],
+ "fill": [
+  {
+   "t": "The table showing the chapters and their corresponding page numbers is called the ___.",
+   "o": [
+    "contents page",
+    "index",
+    "glossary"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Chapter One is titled ___.",
+   "o": [
+    "Lord Jesus Christ, God's Only Son",
+    "God's Creation is Good",
+    "Sin"
+   ],
+   "a": 0,
+   "s": 1
+  },
+  {
+   "t": "Chapter One covers pages ___.",
+   "o": [
+    "1-9",
+    "10-17",
+    "18-29"
+   ],
+   "a": 0,
+   "s": 2
+  }
+ ],
+ "match": [
+  [
+   "Chapter One",
+   "Lord Jesus Christ, God's Only Son"
+  ],
+  [
+   "Chapter Two",
+   "God's Creation is Good"
+  ],
+  [
+   "Chapter Three",
+   "Man: Body, Mind and Soul"
+  ],
+  [
+   "Chapter Four",
+   "Sin"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Pages 1 to 29",
+   "Pages 30 to 76"
+  ],
+  "items": [
+   [
+    "Chapter One",
+    0
+   ],
+   [
+    "Chapter Two",
+    0
+   ],
+   [
+    "Chapter Three",
+    0
+   ],
+   [
+    "Chapter Four",
+    1
+   ],
+   [
+    "Chapter Five",
+    1
+   ],
+   [
+    "Chapter Six",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Chapters in Order",
+  "items": [
+   "Chapter One: Lord Jesus Christ, God's Only Son",
+   "Chapter Two: God's Creation is Good",
+   "Chapter Three: Man: Body, Mind and Soul",
+   "Chapter Four: Sin"
+  ]
+ },
+ "written": [
+  {
+   "stem": "You are studying the Christian Religion Studies textbook in your Class 7 classroom in Dhaka and need to find Chapter One.",
+   "parts": [
+    {
+     "q": "What part of the textbook do you open first to find the chapter list?",
+     "m": 1,
+     "a": "The contents page."
+    },
+    {
+     "q": "What is the exact title of Chapter One listed on that page?",
+     "m": 2,
+     "a": "Lord Jesus Christ, God's Only Son."
+    },
+    {
+     "q": "What page numbers does Chapter One cover?",
+     "m": 3,
+     "a": "Pages 1 to 9."
+    },
+    {
+     "q": "Explain why the contents page is important for finding Chapter One quickly.",
+     "m": 4,
+     "a": "The contents page is a table showing all chapters and their corresponding page numbers, which allows you to locate Chapter One on pages 1-9 immediately without searching through the entire book."
+    }
+   ]
+  },
+  {
+   "stem": "Your friend asks you about the structure of the first few chapters in your Class 7 Christian Religion Studies book.",
+   "parts": [
+    {
+     "q": "What is the title of Chapter Two?",
+     "m": 1,
+     "a": "God's Creation is Good."
+    },
+    {
+     "q": "What page range does Chapter Two cover?",
+     "m": 2,
+     "a": "Pages 10 to 17."
+    },
+    {
+     "q": "Name the title and page range of Chapter Three.",
+     "m": 3,
+     "a": "Title is Man: Body, Mind and Soul, covering pages 18 to 29."
+    },
+    {
+     "q": "Describe how chapters are organized from Chapter One to Chapter Three in the textbook.",
+     "m": 4,
+     "a": "They are organized in sequential order on the contents page, starting with Chapter One on pages 1-9, followed by Chapter Two on pages 10-17, and Chapter Three on pages 18-29."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does looking at the contents page of your school textbook help you prepare for class?",
+  "Why is it useful for a Class 7 student to know the page numbers of each chapter in advance?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You want to read about the life of Jesus in your textbook.",
+   "options": [
+    {
+     "t": "Look at the contents page at the front",
+     "ok": true,
+     "say": "Correct! You find the exact page number quickly."
+    },
+    {
+     "t": "Open the book in the middle and guess",
+     "ok": false,
+     "say": "That will take too long."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 2,
+   "title": "tap everything that is in your textbook",
+   "text": "Identify features of your Class 7 textbook.",
+   "options": [
+    {
+     "t": "Contents page",
+     "ok": true,
+     "say": "Yes, it lists all chapters."
+    },
+    {
+     "t": "Chapter One on page 1",
+     "ok": true,
+     "say": "Yes, it starts the book."
+    },
+    {
+     "t": "Chapters up to page 76",
+     "ok": true,
+     "say": "Yes, the book contains multiple chapters."
+    },
+    {
+     "t": "A movie player",
+     "ok": false,
+     "say": "No, it is a printed book."
+    }
+   ]
+  }
+ ],
+ "spots": []
+}
