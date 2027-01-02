@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-02T03:16:50.285Z",
+  "at": "2027-01-02T08:28:10.577Z",
   "title": "Parts of Speech",
   "from": 6,
   "to": 11,
@@ -13,22 +13,34 @@
    {
     "from": 6,
     "to": 11,
-    "steps": 15,
-    "q": 13,
+    "steps": 13,
+    "q": 15,
     "asked": 16,
     "d3": 0
    }
   ],
-  "steps": 15,
-  "q": 13,
+  "steps": 13,
+  "q": 15,
   "d3": 0,
   "pagesAdded": [],
-  "facts": 16,
-  "added": 6,
+  "facts": 0,
+  "added": 8,
   "found": [
    {
     "p": 6,
     "t": "A noun names people, animals, objects, substances, states, events, ideas, or feelings."
+   },
+   {
+    "p": 7,
+    "t": "Add '-es' to nouns ending in 'ss', 'ch', 's', 'sh', or 'x'."
+   },
+   {
+    "p": 7,
+    "t": "Nouns ending in a vowel plus 'y' add 's'."
+   },
+   {
+    "p": 7,
+    "t": "Some nouns have irregular plurals like child to children, foot to feet, and mouse to mice."
    },
    {
     "p": 8,
@@ -43,46 +55,37 @@
     "t": "Personal pronouns have three forms: Subjective (I, we, you, they, he, she, it), Objective (me, us, you, them, him, her, it), and Possessive (my/mine, our/ours, your/yours, their/theirs, his, her/hers,"
    },
    {
-    "p": 10,
-    "t": "He and she refer to people and often animals."
-   },
-   {
     "p": 11,
-    "t": "Adjectives describe or modify nouns, such as pretty, big, digital, skilled, qualified, long, excellent, favourite, and caring."
+    "t": "Words ending in 'ing' can function as adjectives to describe feelings."
    }
   ],
-  "left": [
-   {
-    "p": 9,
-    "t": "Personal pronouns have three forms: Subjective (I, we, you, they, he, she, it), Objective (me, us, you, them, him, her, it), and Possessive (my/mine, our/ours, your/yours, their/theirs, his, her/hers,"
-   }
-  ],
+  "left": [],
   "readIn": 0,
-  "writtenIn": 92,
+  "writtenIn": 372,
   "by": "gemini-3.1-flash-lite",
-  "checkedBy": "gemini-decision-2",
+  "checkedBy": "gemma-4-31b-it",
   "clock": {
    "3d": [
     1,
-    44,
-    0
+    18,
+    240
    ],
    "check": [
-    5,
-    1,
+    2,
+    39,
     0
    ],
    "add": [
-    3,
-    11,
-    13
+    1,
+    71,
+    0
    ]
   },
   "score": 100,
   "before": 86,
-  "better": "gemini-4-hydrogen",
-  "pics": 12,
-  "ex": 15,
+  "better": "gemini-3.8-flash",
+  "pics": 13,
+  "ex": 13,
   "v": 2
  }
 }

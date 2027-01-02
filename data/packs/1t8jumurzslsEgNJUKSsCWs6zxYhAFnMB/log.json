@@ -1,6 +1,6 @@
 {
  "1": {
-  "at": "2027-01-01T20:25:15.609Z",
+  "at": "2027-01-02T08:26:04.750Z",
   "title": "Greetings and Farewells",
   "from": 7,
   "to": 16,
@@ -13,21 +13,21 @@
    {
     "from": 7,
     "to": 16,
-    "steps": 22,
-    "q": 16,
+    "steps": 19,
+    "q": 15,
     "asked": 16,
     "d3": 0
    }
   ],
-  "steps": 22,
-  "q": 16,
+  "steps": 19,
+  "q": 15,
   "d3": 0,
   "pagesAdded": [
    8,
    16
   ],
   "facts": 23,
-  "added": 9,
+  "added": 8,
   "found": [
    {
     "p": 7,
@@ -43,11 +43,7 @@
    },
    {
     "p": 9,
-    "t": "Students learn to use names when greeting, such as Good morning students, Good morning teacher, Good morning Tuly, and Good morning Kaiser."
-   },
-   {
-    "p": 10,
-    "t": "when meeting friends or teachers."
+    "t": "Using a person's name makes the greeting polite and personal."
    },
    {
     "p": 11,
@@ -66,43 +62,33 @@
     "t": "Students recite lines of the poem Two Little Blackbirds in groups as a chain drill."
    }
   ],
-  "left": [
-   {
-    "p": 11,
-    "t": "Children practice asking and answering health questions in pairs, saying Hello, Sakib, How are you?"
-   }
-  ],
-  "readIn": 65,
-  "writtenIn": 163,
+  "left": [],
+  "readIn": 0,
+  "writtenIn": 136,
   "by": "gemini-3.5-flash-lite",
   "checkedBy": "gemini-decision-2",
   "clock": {
-   "read": [
-    1,
-    15,
-    51
-   ],
    "3d": [
     1,
-    83,
+    59,
     0
    ],
    "add": [
-    3,
-    14,
-    4
+    2,
+    6,
+    0
    ],
    "check": [
-    4,
+    3,
     1,
     0
    ]
   },
-  "score": 78,
+  "score": 89,
   "before": 78,
-  "better": "gemini-3.6-flash",
-  "pics": 14,
-  "ex": 22,
+  "better": "gemini-3.8-flash",
+  "pics": 17,
+  "ex": 19,
   "v": 2
  }
 }

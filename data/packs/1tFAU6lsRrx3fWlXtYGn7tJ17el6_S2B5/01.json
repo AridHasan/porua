@@ -6,9 +6,9 @@
  "from": 6,
  "to": 11,
  "by": "gemini-3.1-flash-lite",
- "checkedBy": "gemini-decision-2",
+ "checkedBy": "gemma-4-31b-it",
  "made": "2027-01-02",
- "at": "2027-01-02T03:16:50.284Z",
+ "at": "2027-01-02T08:28:10.576Z",
  "checked": true,
  "reviewed": false,
  "full": true,
@@ -17,44 +17,40 @@
  "goal": "You can identify nouns, pronouns, and adjectives, use correct plural forms, and choose the right pronoun or verb to make sentences clear.",
  "summary": [
   {
-   "h": "Nouns name everything around us and are either countable or uncountable",
-   "t": "Look at the sentence: Rina drank cold water after a long race. Words like Rina, water, and race name people, animals, things, feelings, or events. Any naming word like this is called a noun. You can count books or races with numbers, so they are countable nouns. You cannot count water, air, or news with numbers, so they are uncountable.",
-   "ex": "In Sylhet, you can count two rickshaws on the road, so rickshaw is countable. You cannot count the rain falling on them, so rain is uncountable.",
-   "slip": "Many students think news is plural because it ends in s. Actually, news is uncountable, so we say the news is good, not are good.",
-   "key": "Nouns name things; count the countable ones, measure the uncountable ones.",
+   "h": "Nouns name things and can be countable or uncountable.",
+   "t": "Look at your desk. You see a pen, a book, and a bottle of water. Every naming word is a noun. You can count two pens, so pen is countable. You cannot count water by pieces, so water is uncountable.",
+   "ex": "At the shop, you buy five bananas, but you buy two litres of milk.",
+   "slip": "Many students think 'news' is plural because of 's', but it is uncountable.",
+   "key": "Countable nouns can be numbered; uncountable nouns cannot.",
    "show": {
     "k": "compare",
     "title": "Countable nouns | Uncountable nouns",
     "a": [
      "Can you count them?",
-     "Use numbers with them?",
-     "One or many forms?",
-     "Examples"
+     "Example with items",
+     "Do they take plural -s?"
     ],
     "b": [
-     "Yes",
-     "Yes, one pen, two pens",
-     "Yes, singular and plural",
-     "book, student, cat, race"
+     "Yes, one by one",
+     "One pen, two pens",
+     "Pens, books, bags"
     ],
     "c": [
-     "No",
-     "No, never two waters",
-     "Only one form",
-     "water, air, rice, news"
+     "No, you only measure",
+     "Water, milk, rice",
+     "No plural form"
     ]
    },
    "p": 6
   },
   {
-   "h": "Nouns name everything in our world",
-   "t": "Look around your room at your books, your cat, or your desk. Every person, animal, object, or feeling has a name we use. We call these naming words nouns. They even name ideas like joy or events like a fair.",
-   "ex": "In a Dhaka market, you see a farmer selling mangoes. Farmer, market, and mangoes are all nouns.",
-   "slip": "Some think nouns are only things you can touch. Nouns also name feelings like love or events like a festival.",
-   "key": "A noun is the name of any person, place, thing, or idea.",
+   "h": "Words name everything around us",
+   "t": "Look at your desk, your cat, or your own joy. Every person, animal, or feeling has a name. These names let us talk about specific things. We call these naming words Nouns.",
+   "ex": "The river Padma is a noun. The happiness of the children is also a noun.",
+   "key": "A noun is a naming word.",
    "show": {
     "k": "tree",
-    "title": "What nouns can name",
+    "title": "Kinds of Nouns",
     "a": [
      "People",
      "Animals",
@@ -64,307 +60,298 @@
      "Events"
     ],
     "b": [
-     "Teacher",
-     "Cow",
-     "Table",
+     "Rahim",
+     "Tiger",
+     "Pen",
      "Water",
-     "Happiness",
+     "Youth",
      "Eid"
     ]
    },
    "p": 6
   },
   {
-   "h": "Singular nouns change their endings or forms to become plural",
-   "t": "Look at the change from one watch to two watches. One thing is singular, while two or more things are plural. Most add -s; nouns ending in s, ss, sh, ch, x add -es. Change consonant plus -y to -ies, like ladies, while vowel plus -y takes -s. Some irregular nouns change differently, like child to children and foot to feet.",
-   "ex": "In a Dhaka market, you see one box of mangoes and three boxes of oranges. Two mice ran past five children near the stall.",
-   "slip": "Students often change every -y to -ies and write boies or daies. Only change -y to -ies after a consonant; after a vowel like o or a, just add -s.",
-   "key": "Add -s or -es by the ending, watch for -y, and learn irregular plurals.",
+   "h": "Make singular nouns plural by changing their endings.",
+   "t": "To turn one thing into many, we change the word. Most words just need an 's'. If a word ends in 'ch' or 'x', add 'es'. If it ends in a consonant and 'y', change 'y' to 'ies'.",
+   "ex": "A single lady becomes two ladies, but a single boy becomes two boys.",
+   "slip": "People often add 'es' to everything, but only use it for specific endings.",
+   "key": "Change the ending to show there is more than one.",
    "show": {
     "k": "tree",
-    "title": "How singular nouns become plural",
+    "title": "Rules for Plurals",
     "a": [
-     "Regular: add -s",
-     "Ends in s, ss, sh, ch, x: add -es",
-     "Consonant + y: change to -ies",
-     "Vowel + y: just add -s",
-     "Irregular: change the word"
+     "Add -s",
+     "Add -es",
+     "Change -y to -ies"
     ],
     "b": [
-     "book to books, pen to pens",
-     "bus to buses, glass to glasses, watch to watches",
-     "lady to ladies, country to countries",
-     "boy to boys, day to days",
-     "child to children, foot to feet, mouse to mice"
+     "Book to books",
+     "Watch to watches",
+     "Country to countries"
     ]
    },
    "p": 7
   },
   {
-   "h": "Practice using singular and plural nouns",
-   "t": "To speak well, you must know if you mean one or many. Changing singular nouns to plural helps us count things correctly. You must also match the noun with the right verb form.",
-   "ex": "If you say 'The student study hard', it is wrong. You must say 'The student studies' or 'The students study'.",
-   "slip": "Students often add 's' to verbs when they mean plural nouns. Remember, the 's' on a verb usually means the subject is singular.",
-   "key": "Match the verb to the number of the noun.",
-   "p": 8
-  },
-  {
-   "h": "Practice using singular and plural nouns correctly",
-   "t": "Sometimes we talk about one thing, and sometimes about many. We must pick the right form to match the number. We also check if our verbs match the singular or plural noun. This makes our grammar accurate and easy to understand.",
-   "ex": "Write 'The students study' instead of 'The students studies'. Always match the verb to the noun count.",
-   "slip": "Students often add 's' to verbs when the subject is plural. Remember: if the noun has an 's', the verb usually does not.",
-   "key": "One needs a singular verb; many need a plural verb.",
+   "h": "Some words need '-es' to become plural",
+   "t": "Say the word 'bus'. If you just add 's', it sounds like a long hiss. To make it easier to say, we add 'es' to words ending in certain sounds. This creates a new syllable for the plural form.",
+   "ex": "I have one box of mangoes. Now I have three boxes of mangoes.",
+   "slip": "Students often write 'bus s' instead of 'buses'. The 'e' is needed to separate the sounds.",
+   "key": "Ending in ss, ch, s, sh, or x? Add -es.",
    "show": {
-    "k": "sum",
-    "title": "Choosing the right form",
+    "k": "compare",
+    "title": "Ending | Plural",
     "a": [
-     "The boy plays.",
-     "The boys play.",
-     "A cat is here.",
-     "Cats are here."
+     "ss",
+     "ch",
+     "s",
+     "sh",
+     "x"
     ],
     "b": [
-     "One boy, singular verb",
-     "Many boys, plural verb",
-     "One cat, singular verb",
-     "Many cats, plural verb"
+     "glass",
+     "watch",
+     "bus",
+     "brush",
+     "box"
+    ],
+    "c": [
+     "glasses",
+     "watches",
+     "buses",
+     "brushes",
+     "boxes"
     ]
    },
-   "p": 8
+   "p": 7
   },
   {
-   "h": "Exercises help us practice changing singular nouns to plural and using them in sentences",
-   "t": "Look at your English notebook where you change one cat into many cats. We write these words in sentences to make our meaning clear. This practice makes your grammar strong for writing. These tasks are called noun exercises.",
-   "ex": "Change the singular noun child into children and write: The children play in the school yard.",
-   "slip": "Some students only change the word without checking if the whole sentence makes sense. Always read your finished sentence out loud.",
-   "key": "Practice changing words and using them correctly in sentences.",
+   "h": "Vowels before 'y' only need 's'",
+   "t": "Look at the word 'boy'. The 'o' is a vowel, and it comes right before the 'y'. Because the vowel is there, the word is easy to say. We only need to add 's' to make it plural.",
+   "ex": "The boy plays with his toys. Many boys play with their toys.",
+   "slip": "Some think all 'y' words change to 'ies'. That only happens if there is a consonant before the 'y'.",
+   "key": "Vowel + y = just add s.",
+   "show": {
+    "k": "compare",
+    "title": "Singular | Plural",
+    "a": [
+     "boy",
+     "key",
+     "day",
+     "toy",
+     "guy"
+    ],
+    "b": [
+     "boy",
+     "key",
+     "day",
+     "toy",
+     "guy"
+    ],
+    "c": [
+     "boys",
+     "keys",
+     "days",
+     "toys",
+     "guys"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Some nouns change their whole shape",
+   "t": "Most words follow a rule, but some are rebels. They do not add 's' or 'es' at all. Instead, they change their middle letters or become a new word entirely.",
+   "ex": "One mouse ran across the floor. Suddenly, ten mice appeared!",
+   "slip": "Students often say 'childrens'. Since 'children' is already plural, you do not need the 's'.",
+   "key": "Irregular nouns have their own special plural forms.",
+   "show": {
+    "k": "compare",
+    "title": "Singular | Plural",
+    "a": [
+     "child",
+     "foot",
+     "mouse",
+     "man",
+     "tooth"
+    ],
+    "b": [
+     "child",
+     "foot",
+     "mouse",
+     "man",
+     "tooth"
+    ],
+    "c": [
+     "children",
+     "feet",
+     "mice",
+     "men",
+     "teeth"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Practice makes plural nouns natural",
+   "t": "Now you must try it yourself. Change a single thing into many things. Then, put those words into a full sentence to see if they sound right.",
+   "ex": "Change 'leaf' to 'leaves'. Write: 'The leaves fell from the mango tree.'",
+   "key": "Apply the rule, then use it in a sentence.",
    "show": {
     "k": "flow",
-    "title": "Steps to solve noun exercises",
+    "title": "Learning Plurals",
     "a": [
-     "Read the singular noun",
-     "Change the word ending",
-     "Write the full sentence"
+     "Pick a word",
+     "Apply the rule",
+     "Check the sound",
+     "Write a sentence"
     ],
     "b": [
-     "Find if it needs s or es",
-     "Make the noun plural correctly",
-     "Check the whole sentence reads well"
+     "Example: 'Watch'",
+     "Add -es to get 'Watches'",
+     "Does it sound clear?",
+     "I have two watches."
     ]
    },
    "p": 8
   },
   {
-   "h": "Pronouns replace repeated nouns and change form by their job",
-   "t": "Read this: Anika is a student, and she likes math. Here, she replaces the noun Anika so we do not repeat her name. A word that takes the place of a noun is called a pronoun. Use subjective pronouns like I, we, he, she, they to do the action. Use objective pronouns like me, us, him, her, them to receive the action.",
-   "ex": "Kamal saw his pet cat and called it, or called him by name. We cheered for Kamal and helped him win the race.",
-   "slip": "Many students write 'Me and Rafiq went to school' because me sounds natural. Since the speaker is doing the action, always use the subjective pronoun: Rafiq and I went to school.",
-   "key": "Pronouns replace nouns: I, he, she do actions; me, him, her receive them.",
+   "h": "Match the noun to the action word",
+   "t": "A single person does one thing, but many people do things differently. The verb, or action word, must match the noun. If the noun is plural, the verb must change to fit it.",
+   "ex": "The cat sleeps on the mat. The cats sleep on the mat.",
+   "slip": "Students often add 's' to the verb when the noun is already plural. Only one of them usually gets the 's'.",
+   "key": "Singular nouns take singular verbs; plural nouns take plural verbs.",
    "show": {
-    "k": "parts",
-    "title": "She gave him a mango.",
+    "k": "compare",
+    "title": "Singular | Plural",
     "a": [
-     "She",
-     "gave",
-     "him",
-     "a mango"
+     "The boy",
+     "The boys"
     ],
     "b": [
-     "Subjective pronoun (does the action):",
-     "Action word (verb):",
-     "Objective pronoun (receives the action):",
-     "Noun (the thing given)"
+     "plays",
+     "play"
+    ],
+    "c": [
+     "Singular noun + s-verb",
+     "Plural noun + base verb"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Pronouns replace nouns to make sentences flow better.",
+   "t": "Instead of saying 'Anika is a student, Anika is smart', we say 'Anika is a student, she is smart'. 'She' is a pronoun. It takes the place of the noun 'Anika'.",
+   "ex": "If you talk about your brother, use 'he' instead of saying his name again.",
+   "slip": "Using the same noun over and over makes your writing sound repetitive.",
+   "key": "Pronouns are shortcuts for nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Pronoun usage",
+    "a": [
+     "Anika is smart",
+     "She is smart"
+    ],
+    "b": [
+     "Noun used",
+     "Pronoun replaces noun"
     ]
    },
    "p": 9
   },
   {
-   "h": "Personal pronouns take the place of nouns",
-   "t": "We use pronouns so we do not repeat the same noun constantly. They change their form depending on their job in a sentence. Use subjective forms to act, objective to receive, and possessive to own.",
-   "ex": "Instead of saying 'Rahim likes Rahim's book', say 'He likes his book'.",
-   "slip": "People often use 'me' as a subject. Say 'He and I went' instead of 'He and me went'.",
-   "key": "Pronouns replace nouns to make sentences flow better.",
+   "h": "Pronouns change based on their job",
+   "t": "A pronoun is a word that stands in for a noun. Depending on if the pronoun is doing the action or receiving it, the word changes. It also changes if it shows who owns something.",
+   "ex": "He (subject) gave the book to me (object). The book is mine (possessive).",
+   "slip": "Students often use 'me' as a subject, like 'Me and Rahim went'. It should be 'Rahim and I'.",
+   "key": "Use the right pronoun form for the pronoun's job in the sentence.",
    "show": {
-    "k": "parts",
-    "title": "Pronoun forms in action",
+    "k": "tree",
+    "title": "Personal Pronouns",
     "a": [
-     "I",
-     "Me",
-     "My",
-     "He",
-     "Him",
-     "His"
-    ],
-    "b": [
-     "Subjective",
-     "Objective",
-     "Possessive",
      "Subjective",
      "Objective",
      "Possessive"
+    ],
+    "b": [
+     "I, we, you, they, he, she, it",
+     "me, us, you, them, him, her, it",
+     "my/mine, our/ours, your/yours, their/theirs, his, her/hers, its"
     ]
    },
    "p": 9,
    "pic": {
-    "f": "1tFAU6lsRrx3fWlXtYGn7tJ17el6_S2B5/p/1-7-3c9c4c6e.jpg",
+    "f": "1tFAU6lsRrx3fWlXtYGn7tJ17el6_S2B5/p/1-9-72dbdad8.jpg",
     "p": 9,
     "w": 720,
-    "h": 318,
-    "cap": "Pronoun forms table"
+    "h": 392,
+    "cap": "Table showing subjective, objective, and possessive pronouns"
    }
   },
   {
-   "h": "Personal pronouns change their form based on their job in a sentence",
-   "t": "Look at how we talk about ourselves and others. We use different words depending on if we are the doer, the receiver, or the owner. These words are called personal pronouns. They help us avoid repeating the same noun over and over.",
-   "ex": "He gave the pen to her. It is his pen now.",
-   "slip": "Students often use 'me' as the doer, like 'Me went to school'. Always use 'I' when you are the doer.",
-   "key": "Choose your pronoun form by its job in the sentence.",
-   "p": 9
-  },
-  {
-   "h": "Personal pronouns change their form based on their job in the sentence",
-   "t": "Think about how you say I when you speak, but your friend calls you me. The pronoun changes its shape depending on what work it does. These are personal pronouns with three special forms. They are subjective, objective, and possessive.",
-   "ex": "Rahim gives a pen to me. Here I becomes me because it receives the pen.",
-   "slip": "Many think a pronoun stays the same every time we use it. In truth, it changes form for its job.",
-   "key": "Pronouns have subjective, objective, and possessive forms for different jobs.",
-   "show": {
-    "k": "parts",
-    "title": "Three forms of personal pronouns",
-    "a": [
-     "Subjective",
-     "Objective",
-     "Possessive"
-    ],
-    "b": [
-     "Does the action like I or we",
-     "Receives the action like me or us",
-     "Shows ownership like my or mine"
-    ]
-   },
-   "p": 9
-  },
-  {
-   "h": "Possessive words show ownership either before a noun or standing alone",
-   "t": "Compare these two sentences: This is my book, and this book is mine. Both my and mine are possessive words that show who owns something. Use my, our, your, his, her, its, or their right before a noun. Use mine, ours, yours, his, hers, or theirs alone without repeating the noun. Saying 'This is mine book' is wrong because mine never goes before nouns.",
-   "ex": "In Rajshahi, Tariq dropped his cricket bat, and Nabila found hers. Tariq asked Nabila, 'Is this bat yours or ours?'",
-   "slip": "Students often write an apostrophe like your's or her's to show ownership. Possessive pronouns like yours, hers, ours, theirs, and its never take an apostrophe.",
-   "key": "My goes with a noun; mine stands alone, and neither takes an apostrophe.",
+   "h": "Possessive pronouns show ownership without repeating the noun.",
+   "t": "Someone drops a pen on the floor. You pick it up and want to return it. You can ask whose pen it is. Instead of saying your pen, you say yours. A possessive pronoun replaces the owner and the thing.",
+   "ex": "Mina forgot her ruler, so Fahim offered his to her during the exam.",
+   "slip": "Many students write 'your's' with an apostrophe. Possessive pronouns never take an apostrophe.",
+   "key": "Possessive pronouns stand alone without a noun behind them.",
    "show": {
     "k": "compare",
-    "title": "Before a noun | Alone without a noun",
+    "title": "Possessive adjectives | Possessive pronouns",
     "a": [
-     "My / Mine",
-     "Our / Ours",
-     "Your / Yours",
-     "Her / Hers",
-     "Their / Theirs",
-     "His / Its"
+     "Followed by a noun",
+     "Example with pen",
+     "Example with bag"
     ],
     "b": [
-     "my pen",
-     "our school",
-     "your bag",
-     "her dress",
-     "their boat",
-     "his cap, its tail"
+     "Yes, always needs one",
+     "This is my pen",
+     "That is her bag"
     ],
     "c": [
-     "This pen is mine.",
-     "This school is ours.",
-     "Is this bag yours?",
-     "That dress is hers.",
-     "The boat is theirs.",
-     "This cap is his."
+     "No, stands alone",
+     "This pen is mine",
+     "That bag is hers"
     ]
    },
    "p": 10
   },
   {
-   "h": "Using he and she for people and animals",
-   "t": "We use he or she when we talk about specific people. You can also use these for animals if you know them well. Use he for a male and she for a female.",
-   "ex": "If your pet parrot is a boy, you can call him he. If it is a girl, call her she.",
-   "slip": "Some think we only use he/she for humans. You can use them for animals when you feel a bond.",
-   "key": "He is for males, she is for females.",
-   "p": 10
-  },
-  {
-   "h": "Adjectives describe nouns to show their size, quality, or feeling",
-   "t": "Read this: Our caring teacher built a big digital classroom in our school. The nouns are teacher, classroom, and school, while caring, big, and digital describe them. A word that describes a noun's size, quality, or kind is an adjective. Words ending in -ing, like caring or exciting, can also act as adjectives. Saying 'bigs books' is wrong because adjectives stay the same for plural nouns.",
-   "ex": "Chattogram has a long sea beach and qualified guides. Visitors enjoy the cool breeze and exciting boat rides.",
-   "slip": "Students sometimes add -s to adjectives before plural nouns and write goods friends. In English, adjectives never become plural; always write good friends.",
-   "key": "Adjectives describe nouns and never add -s for plural.",
+   "h": "Adjectives describe nouns to give more detail.",
+   "t": "A noun is just a thing, but an adjective makes it special. 'A girl' is plain, but 'a pretty girl' tells us more. Adjectives describe size, quality, or appearance.",
+   "ex": "Use 'big' to describe your school or 'skilled' to describe your teacher.",
+   "slip": "Adjectives do not change for plural nouns; we say 'big books', not 'bigs books'.",
+   "key": "Adjectives add colour to your sentences.",
    "show": {
     "k": "parts",
-    "title": "A skilled teacher told an exciting story.",
-    "a": [
-     "skilled",
-     "teacher",
-     "exciting",
-     "story"
-    ],
-    "b": [
-     "Adjective (describes quality):",
-     "Noun (person):",
-     "Adjective ending in -ing (describes feeling):",
-     "Noun (thing)"
-    ]
-   },
-   "p": 11
-  },
-  {
-   "h": "Adjectives add detail to nouns",
-   "t": "Adjectives are words that describe or modify nouns to give more information. They tell us about the size, quality, or feeling of a person or thing. Using them makes your writing much more interesting to read.",
-   "ex": "Instead of 'a teacher', say 'a caring, skilled teacher'.",
-   "slip": "Some think adjectives must come after the noun. They usually come before the noun they describe.",
-   "key": "Adjectives paint a picture of the noun.",
-   "show": {
-    "k": "tree",
-    "title": "Types of adjectives",
-    "a": [
-     "Size",
-     "Quality",
-     "Feeling",
-     "Ability"
-    ],
-    "b": [
-     "Long, big",
-     "Excellent, digital",
-     "Caring, favourite",
-     "Skilled, qualified"
-    ]
-   },
-   "p": 11
-  },
-  {
-   "h": "Adjectives add specific details to describe nouns",
-   "t": "Look around your classroom and notice the objects. We use special words to tell others about their size, quality, or feeling. These describing words are called adjectives. They make our sentences much clearer and more interesting to read.",
-   "ex": "The skilled farmer works in the big field. He is a caring person.",
-   "slip": "Some think adjectives must always come after the noun. In English, they usually come before the noun they describe.",
-   "key": "Adjectives paint a picture of the noun.",
-   "show": {
-    "k": "parts",
-    "title": "Adjectives describe nouns",
+    "title": "Adjective function",
     "a": [
      "Pretty",
-     "Big",
-     "Digital",
-     "Skilled",
-     "Qualified",
-     "Long",
-     "Excellent",
-     "Favourite",
-     "Caring"
+     "girl"
     ],
     "b": [
-     "A pretty flower",
-     "A big mango",
-     "A digital watch",
-     "A skilled player",
-     "A qualified teacher",
-     "A long road",
-     "An excellent result",
-     "My favourite food",
-     "A caring mother"
+     "Adjective",
+     "Noun described"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Some adjectives describe how things feel",
+   "t": "Some words describe a person or thing. When a word ends in 'ing', it can describe the feeling a thing gives to others. These words act as adjectives because they add detail to the noun.",
+   "ex": "The long journey to Dhaka was tiring. The cricket match was exciting.",
+   "slip": "Students confuse 'boring' with 'bored'. 'Boring' describes the thing; 'bored' describes the person feeling it.",
+   "key": "Words ending in -ing can be adjectives that describe feelings.",
+   "show": {
+    "k": "parts",
+    "title": "The movie is boring",
+    "a": [
+     "The movie",
+     "is",
+     "boring"
+    ],
+    "b": [
+     "Noun",
+     "Verb",
+     "Adjective"
     ]
    },
    "p": 11
@@ -459,7 +446,7 @@
    "why": "Nouns ending in 'x' take 'es' to form the plural.",
    "p": 7,
    "lv": 1,
-   "s": 6
+   "s": 8
   },
   {
    "q": "Which is the correct plural of 'lady'?",
@@ -473,7 +460,7 @@
    "why": "Nouns ending in a consonant plus 'y' change 'y' to 'ies'.",
    "p": 7,
    "lv": 1,
-   "s": 6
+   "s": 8
   },
   {
    "q": "Choose the correct pronoun: 'Anika is reading. ___ likes books.'",
@@ -501,7 +488,7 @@
    "why": "Mine is the possessive pronoun used when the noun is not mentioned.",
    "p": 10,
    "lv": 2,
-   "s": 12
+   "s": 11
   },
   {
    "q": "Which word is an adjective?",
@@ -529,7 +516,7 @@
    "why": "Mouse is an irregular noun; its plural is mice.",
    "p": 7,
    "lv": 1,
-   "s": 6
+   "s": 8
   },
   {
    "q": "Complete: 'The ___ are playing in the field.'",
@@ -543,7 +530,7 @@
    "why": "Children is the correct plural of child.",
    "p": 8,
    "lv": 2,
-   "s": 6
+   "s": 8
   },
   {
    "q": "Which pronoun replaces 'the students'?",
@@ -560,6 +547,20 @@
    "s": 10
   },
   {
+   "q": "Which adjective describes a feeling?",
+   "o": [
+    "Boring",
+    "Table",
+    "Run",
+    "Quickly"
+   ],
+   "a": 0,
+   "why": "Boring describes the effect something has on feelings.",
+   "p": 11,
+   "lv": 2,
+   "s": 0
+  },
+  {
    "q": "What is the plural of 'city'?",
    "o": [
     "Citys",
@@ -571,7 +572,7 @@
    "why": "City ends in a consonant and 'y', so it becomes cities.",
    "p": 7,
    "lv": 1,
-   "s": 6
+   "s": 8
   },
   {
    "q": "Which sentence is correct?",
@@ -586,6 +587,20 @@
    "p": 11,
    "lv": 3,
    "s": 0
+  },
+  {
+   "q": "Complete: 'The ___ is very tall.'",
+   "o": [
+    "tree",
+    "trees",
+    "treeies",
+    "treeses"
+   ],
+   "a": 0,
+   "why": "The verb 'is' shows we need a singular noun.",
+   "p": 8,
+   "lv": 2,
+   "s": 2
   },
   {
    "q": "Which noun is countable?",
@@ -728,99 +743,61 @@
   {
    "k": "pickall",
    "at": 0,
-   "title": "Tap every uncountable noun",
-   "text": "Check each word. Can you count it as one, two, three, or do you measure it instead?",
+   "title": "Tap all the countable nouns",
+   "text": "Look at the items bought from the bazaar in Dhaka. Tap all the countable nouns.",
    "options": [
     {
-     "t": "water",
+     "t": "Mango",
      "ok": true,
-     "say": "Correct! You cannot count one water or two waters; you measure it in glasses or litres."
+     "say": "You can count mangoes one by one."
     },
     {
-     "t": "news",
+     "t": "Water",
+     "ok": false,
+     "say": "Water is a liquid, so it is uncountable."
+    },
+    {
+     "t": "Book",
      "ok": true,
-     "say": "Correct! Even though news ends in s, it is uncountable and takes a singular verb."
+     "say": "You can count books: one book, two books."
     },
     {
-     "t": "rice",
+     "t": "Milk",
+     "ok": false,
+     "say": "Milk cannot be counted in pieces; it is uncountable."
+    },
+    {
+     "t": "Rickshaw",
      "ok": true,
-     "say": "Correct! You cannot count rice grain by grain in daily speech; you weigh it in kilos."
+     "say": "You can count rickshaws passing on the road."
     },
     {
-     "t": "rickshaw",
+     "t": "Oil",
      "ok": false,
-     "say": "Rickshaw is countable because you can say one rickshaw or three rickshaws."
-    },
-    {
-     "t": "mango",
-     "ok": false,
-     "say": "Mango is countable because you can count one mango or five mangoes."
-    },
-    {
-     "t": "student",
-     "ok": false,
-     "say": "Student is countable because you can count how many students sit in your class."
+     "say": "Cooking oil is a liquid and is uncountable."
     }
    ]
   },
   {
    "k": "story",
    "at": 10,
-   "title": "What do you write to your friend?",
-   "text": "After cricket practice in Khulna, your friend Tariq finds a bat and texts you: 'Is this your's or mine bat?' You want to reply clearly and fix both mistakes.",
+   "title": "Whose notebook is on the bench?",
+   "text": "Salma finds an English notebook under a desk at school in Rajshahi. She asks Arif about it.",
    "options": [
     {
-     "t": "It is yours, not my bat.",
+     "t": "Is this notebook your's, Arif?",
+     "ok": false,
+     "say": "Possessive pronouns never take an apostrophe. 'Your's' is incorrect."
+    },
+    {
+     "t": "Is this notebook yours, Arif?",
      "ok": true,
-     "say": "Great job! Yours stands alone with no apostrophe, and my goes right before the noun bat."
+     "say": "Correct! 'Yours' is a possessive pronoun and never takes an apostrophe."
     },
     {
-     "t": "It is your's, not mine bat.",
+     "t": "Is this your Arif?",
      "ok": false,
-     "say": "Wait! Possessive pronouns never take an apostrophe, and mine cannot sit before a noun."
-    },
-    {
-     "t": "It is your, not my bat.",
-     "ok": false,
-     "say": "Almost, but your needs a noun after it. When standing alone, use yours."
-    }
-   ]
-  },
-  {
-   "k": "pickall",
-   "at": 12,
-   "title": "Tap every phrase that uses an adjective correctly",
-   "text": "Remember what adjectives describe and how they behave with plural nouns.",
-   "options": [
-    {
-     "t": "caring teachers",
-     "ok": true,
-     "say": "Correct! The -ing word caring acts as an adjective and stays singular before a plural noun."
-    },
-    {
-     "t": "an exciting match",
-     "ok": true,
-     "say": "Correct! Exciting is an -ing adjective describing the feeling about the match."
-    },
-    {
-     "t": "long rivers",
-     "ok": true,
-     "say": "Correct! Long describes the rivers and does not add -s."
-    },
-    {
-     "t": "bigs schools",
-     "ok": false,
-     "say": "Incorrect! Adjectives never add -s for plural nouns; it should be big schools."
-    },
-    {
-     "t": "goods friends",
-     "ok": false,
-     "say": "Incorrect! Do not add -s to good; it should be good friends."
-    },
-    {
-     "t": "skilleds workers",
-     "ok": false,
-     "say": "Incorrect! Skilled describes workers, so it never takes an -s."
+     "say": "'Your' is an adjective and must have a noun right after it."
     }
    ]
   }

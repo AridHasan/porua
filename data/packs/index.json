@@ -215,10 +215,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 78,
-    "pic": 0,
-    "miss": 1,
-    "again": 1
+    "score": 89,
+    "pic": 7
    }
   ],
   "pages": 98,
@@ -2296,9 +2294,7 @@
     "full": 1,
     "v": 2,
     "score": 100,
-    "pic": 7,
-    "miss": 1,
-    "again": 0
+    "pic": 9
    }
   ],
   "pages": 166,
@@ -4260,9 +4256,9 @@
     "full": 1,
     "v": 2,
     "score": 100,
-    "pic": 8,
-    "miss": 4,
-    "again": 1
+    "pic": 6,
+    "miss": 1,
+    "again": 2
    }
   ],
   "pages": 122,
@@ -4838,7 +4834,20 @@
  },
  "1Ka4FVdhdz57D238ggZntQS7U32HYuclR": {
   "class": 4,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 2,
+    "title": "আদর্শ জীবনচরিত",
+    "from": 27,
+    "to": 39,
+    "file": "02.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 95,
+    "pic": 4
+   }
+  ],
   "pages": 94,
   "toc": [
    {
@@ -4878,7 +4887,11 @@
   },
   "skip": [
    1
-  ]
+  ],
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1m6rYlqKIzrfVLru6yR9sOIlA00rFli2D": {
   "class": 4,
@@ -6814,10 +6827,10 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 96,
-    "pic": 7,
-    "miss": 3,
-    "again": 1
+    "score": 100,
+    "pic": 8,
+    "miss": 2,
+    "again": 2
    }
   ],
   "pages": 170,
@@ -6937,10 +6950,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 100,
-    "pic": 6,
-    "miss": 2,
-    "again": 1
+    "score": 99,
+    "pic": 6
    }
   ],
   "pages": 170,
@@ -7051,7 +7062,22 @@
  },
  "1RuqKcAU_dwZ5fejc8lcSS6ywXkR3L5N_": {
   "class": 5,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "১ম অধ্যায় নাজেরা পঠন",
+    "from": 6,
+    "to": 60,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 0,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 98,
   "toc": [
    {
@@ -7082,6 +7108,10 @@
   "tv": 2,
   "tries": {
    "1": 1
+  },
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
   }
  },
  "16OeNk5KYyjqe5R6RFq1B9_BESpVRLDUz": {
@@ -8697,7 +8727,23 @@
  },
  "1UxzZLydVtgak2r33QC0cHaV-9uH6AGc2": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 6,
+    "to": 42,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 3,
+    "miss": 1,
+    "again": 0,
+    "of": "1XES3ouf9s8jVWvSfwBx105_BRtkMle0M"
+   }
+  ],
   "pages": 161,
   "toc": [
    {
@@ -8751,7 +8797,11 @@
   ],
   "tv": 2,
   "same": "1XES3ouf9s8jVWvSfwBx105_BRtkMle0M",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1yqGP-VWrruYmMBBpnAEVX4gH9i4GuQVR": {
   "class": 6,
@@ -8869,7 +8919,22 @@
  },
  "1XES3ouf9s8jVWvSfwBx105_BRtkMle0M": {
   "class": 6,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+    "from": 6,
+    "to": 42,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 99,
+    "pic": 3,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 161,
   "toc": [
    {
@@ -8921,7 +8986,11 @@
     "to": 154
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1UqL59f0nV2OOHingq8GDymv_By8D2Brz": {
   "class": 6,
@@ -9598,7 +9667,7 @@
     "score": 100,
     "pic": 7,
     "miss": 1,
-    "again": 1
+    "again": 2
    }
   ],
   "pages": 114,
@@ -9996,9 +10065,7 @@
     "full": 1,
     "v": 2,
     "score": 100,
-    "pic": 6,
-    "miss": 1,
-    "again": 0
+    "pic": 0
    }
   ],
   "pages": 122,
@@ -10069,10 +10136,10 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 98,
-    "pic": 8,
+    "score": 100,
+    "pic": 11,
     "miss": 1,
-    "again": 1
+    "again": 2
    }
   ],
   "pages": 120,
@@ -11514,7 +11581,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 98
+    "score": 98,
+    "pic": 11
    }
   ],
   "pages": 118,
@@ -12105,7 +12173,22 @@
  },
  "14xphjXgZH4KspwXzbfs_gfmb97xhwdUt": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা",
+    "from": 6,
+    "to": 14,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 98,
+    "pic": 0,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 134,
   "toc": [
    {
@@ -12176,7 +12259,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1YDuofM_20v4mL6UM6jG5qiBm2IFmlXeb": {
   "class": 7,
@@ -12391,9 +12478,7 @@
     "full": 1,
     "v": 2,
     "score": 100,
-    "pic": 1,
-    "miss": 1,
-    "again": 1
+    "pic": 1
    }
   ],
   "pages": 209,
@@ -13034,10 +13119,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 98,
-    "pic": 9,
-    "miss": 1,
-    "again": 1
+    "score": 100,
+    "pic": 6
    }
   ],
   "pages": 166,
@@ -13410,7 +13493,8 @@
     "d": "2027-01-02",
     "full": 1,
     "v": 2,
-    "score": 97
+    "score": 97,
+    "pic": 8
    }
   ],
   "pages": 182,
@@ -13649,7 +13733,20 @@
  },
  "1c2RUKsUlA_VmabbWS7l5zBZXfrB1QOH5": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "কৃষি এবং আমাদের সংস্কৃতি",
+    "from": 6,
+    "to": 19,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 8
+   }
+  ],
   "pages": 122,
   "toc": [
    {
@@ -13690,7 +13787,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1rY0kOZ2jKXbLFgsWdD-RzPI4GyQr8PWO": {
   "class": 7,
@@ -14184,7 +14285,22 @@
  },
  "1PO7GUgR9Z-ktP3KalKJaqhNmULjMPWj7": {
   "class": 7,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "বাংলাদেশে চারুকলা শিক্ষার ইতিহাস",
+    "from": 6,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 3,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 74,
   "toc": [
    {
@@ -14230,7 +14346,11 @@
     "to": 73
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Fz7QhkfhNQ7CcnhJUF56om153Rv2V2Yi": {
   "class": 7,
@@ -14247,7 +14367,7 @@
     "score": 100,
     "pic": 1,
     "miss": 2,
-    "again": 0
+    "again": 1
    }
   ],
   "pages": 74,
@@ -14994,6 +15114,36 @@
     "title": "অনুবাদ",
     "from": 105,
     "to": 110
+   }
+  ],
+  "tv": 2
+ },
+ "1ma4eSwPQI1f7fGdvyzAYZ_RG1ZVf2nhy": {
+  "class": 7,
+  "chapters": []
+ },
+ "1eoAX_RkCjVTIwQ4hHjRLeP-Kc0MMCekm": {
+  "class": 8,
+  "chapters": [],
+  "pages": 137,
+  "toc": [
+   {
+    "no": 1,
+    "title": "অতিথির স্মৃতি",
+    "from": 6,
+    "to": 11
+   },
+   {
+    "no": 2,
+    "title": "পড়ে পাওয়া",
+    "from": 12,
+    "to": 20
+   },
+   {
+    "no": 3,
+    "title": "ভাব ও কাজ",
+    "from": 21,
+    "to": 21
    }
   ],
   "tv": 2
