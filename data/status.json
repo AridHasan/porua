@@ -1,7 +1,7 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-02T02:38:05.631Z",
- "running": true,
+ "at": "2027-01-02T03:13:42.773Z",
+ "running": false,
  "books": 461,
  "done": 163,
  "whole": 5,
@@ -317,12 +317,12 @@
    "tokens": 4080275
   },
   "gemma-4-31b-it": {
-   "calls": 206,
-   "tokens": 580875
+   "calls": 221,
+   "tokens": 628954
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 347,
-   "tokens": 1065864
+   "calls": 435,
+   "tokens": 1277995
   },
   "gemini-4-hydrogen": {
    "calls": 8,
@@ -333,8 +333,8 @@
    "tokens": 118797
   },
   "gemini-decision-2": {
-   "calls": 420,
-   "tokens": 2419612
+   "calls": 431,
+   "tokens": 2488279
   },
   "gemini-decision-1": {
    "calls": 159,
@@ -360,7 +360,7 @@
   }
  ],
  "pace": {
-  "each": 182,
+  "each": 206,
   "took": 784
  }
 }
