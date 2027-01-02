@@ -1,0 +1,2586 @@
+{
+ "book": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p",
+ "no": 1,
+ "title": "Healthy Life, Better Living",
+ "lang": "en",
+ "from": 5,
+ "to": 37,
+ "by": "gemini-3.1-flash-lite",
+ "checkedBy": "gemini-3.5-flash-lite, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:04:45.339Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why does eating only rice make you feel energetic, but you still get sick if you never eat vegetables or fish?",
+ "goal": "You can identify food components, explain their roles in your body, and calculate energy needs for a healthy life.",
+ "summary": [
+  {
+   "h": "Your textbook organizes science knowledge into eleven distinct chapters.",
+   "t": "Look at the first page of your science book. You will see a list of eleven chapters covering everything from health to electricity. Chapter one is 'Healthy Life, Better Living' which starts on page one. Knowing this map helps you find exactly where to study for your SSC exam.",
+   "ex": "If you need to study about the heart, you can quickly flip to page 60 for Chapter Three.",
+   "key": "Use the table of contents to navigate your learning journey.",
+   "show": {
+    "k": "parts",
+    "title": "Science textbook structure",
+    "a": [
+     "Chapter 1",
+     "Chapter 2-3",
+     "Chapter 4-5",
+     "Chapter 6-7",
+     "Chapter 8-9",
+     "Chapter 10-11"
+    ],
+    "b": [
+     "Healthy Life",
+     "Water and Heart",
+     "Life and Light",
+     "Polymers and Acids",
+     "Resources and Disaster",
+     "Force and Electricity"
+    ]
+   },
+   "p": 5
+  },
+  {
+   "h": "Food provides the energy and materials your body needs to grow and repair itself.",
+   "t": "Think of your body like a machine. It needs fuel to move and parts to stay fixed. Food gives you this energy and building material. Digestion breaks food down into simple parts your cells can use. This keeps you alive and healthy every day.",
+   "ex": "Eating a meal of rice, lentils, and fish provides the fuel for your daily school activities.",
+   "key": "Food is fuel and building material for your body.",
+   "p": 6,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-1-d1c29a2b.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 440,
+    "cap": "Various types of healthy food items"
+   }
+  },
+  {
+   "h": "Your cells need oxygen to turn food into energy.",
+   "t": "When you breathe, oxygen enters your lungs and travels through your blood. Your red blood cells act like delivery trucks, carrying this oxygen to every cell. Inside the cell, oxygen reacts with glucose from your food to release energy. This energy keeps you alive and powers every biological activity.",
+   "ex": "When you run fast, your body needs more energy, so you breathe faster to get more oxygen to your cells.",
+   "slip": "Some think food itself is energy, but food is just the fuel; it needs oxygen to 'burn' and release that energy.",
+   "key": "Glucose + Oxygen = Energy for life.",
+   "show": {
+    "k": "flow",
+    "title": "Energy Release Process",
+    "a": [
+     "Inhale",
+     "Transport",
+     "Reaction",
+     "Energy"
+    ],
+    "b": [
+     "Oxygen enters lungs",
+     "Blood carries oxygen",
+     "Oxygen meets glucose",
+     "Energy is released"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "This chapter prepares you to make healthy life choices.",
+   "t": "In this chapter, you will learn how to build a healthy body and mind. We will explore what you eat, how to keep food safe, and why your body needs specific nutrients. You will also learn how to measure your fitness and avoid harmful habits like drugs. These skills will help you stay strong for your exams and your future.",
+   "ex": "You will learn why eating fresh vegetables is better than eating processed fast food.",
+   "key": "Healthy living requires knowledge of food, fitness, and avoiding harmful substances.",
+   "show": {
+    "k": "tree",
+    "title": "What you will master",
+    "a": [
+     "Nutrition",
+     "Food Safety",
+     "Fitness",
+     "Health Risks"
+    ],
+    "b": [
+     "Vitamins and BMI",
+     "Preservation and Chemicals",
+     "Exercise and Fiber",
+     "Tobacco and Drugs"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Carbohydrates are your body's main source of quick energy.",
+   "t": "Carbohydrates are simple compounds made of carbon, hydrogen, and oxygen. They give you the power to work and play. When you eat rice or potatoes, your body turns them into energy. Extra energy is stored as fat for later use.",
+   "ex": "Sugarcane juice contains sucrose, a quick-energy carbohydrate popular in Bangladesh.",
+   "slip": "Some think carbohydrates are only bad; actually, they are essential for daily energy.",
+   "key": "Carbohydrates provide energy for all body activities.",
+   "show": {
+    "k": "tree",
+    "title": "Sources of Carbohydrates",
+    "a": [
+     "Plant sources",
+     "Animal sources"
+    ],
+    "b": [
+     "Rice, wheat, fruits",
+     "Milk, liver, meat"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Your body uses food to grow, move, and stay healthy.",
+   "t": "Think of your body like a machine that needs fuel. You eat food, and your body breaks it down into tiny parts to build muscles or create energy. This entire process of taking in, digesting, and using food is called nutrition. Without these nutrients, your body cannot repair itself or fight off sickness.",
+   "ex": "When you eat a balanced meal of rice, lentils, and vegetables, your body uses these to repair skin cells and power your heartbeat.",
+   "slip": "Some think eating is just to stop hunger, but it is actually a complex chemical process for survival.",
+   "key": "Nutrition is the process of turning food into life and energy.",
+   "show": {
+    "k": "tree",
+    "title": "Functions of Food",
+    "a": [
+     "Growth and Repair",
+     "Energy Production",
+     "Disease Prevention"
+    ],
+    "b": [
+     "Building new cells",
+     "Fuel for movement",
+     "Keeping immunity strong"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Food is made of main and supplementary components.",
+   "t": "Your food contains different substances that do different jobs. Carbohydrates, proteins, and fats are your main components because you need them in large amounts for energy and structure. Vitamins, minerals, water, and fiber are supplementary components that help your body run smoothly like oil in an engine.",
+   "ex": "A plate of chicken curry with rice provides main components, while the salad on the side provides the supplementary ones.",
+   "slip": "People often think only the main components matter, but you will get sick without the supplementary ones.",
+   "key": "Main components build and fuel; supplementary components regulate.",
+   "p": 8,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-6-dc7be206.jpg",
+    "p": 8,
+    "w": 720,
+    "h": 228,
+    "cap": "Diagram showing components of food"
+   }
+  },
+  {
+   "h": "Energy in food is measured in kilocalories.",
+   "t": "We measure food energy in kilocalories (kcal). One kcal is the energy needed to heat one kilogram of water by one degree Celsius. Carbohydrates and proteins provide 4 kcal per gram, while fats provide 9 kcal. An adult man needs about 2500 kcal daily.",
+   "ex": "If you eat 10 grams of fat, you get 90 kcal of energy.",
+   "key": "Fats are the most concentrated energy source.",
+   "show": {
+    "k": "formula",
+    "title": "Energy Density",
+    "a": [
+     "Carbohydrates",
+     "Proteins",
+     "Fats"
+    ],
+    "b": [
+     "4 kcal/g",
+     "4 kcal/g",
+     "9 kcal/g"
+    ],
+    "c": [
+     "Energy",
+     "Energy",
+     "Energy"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Proteins are the building blocks that repair and grow your body tissues.",
+   "t": "Think of your muscles and hair like a brick wall that needs constant repair. Proteins are the bricks that build and fix these structures. When you eat protein, your body breaks it down into 20 types of amino acids. Your body can make some, but others called essential amino acids must come from food.",
+   "ex": "A bowl of dal (pulses) with rice is a common way to get plant protein in Bangladesh.",
+   "slip": "Some think protein is only for bodybuilders; it is actually needed by everyone for daily tissue repair.",
+   "key": "Protein builds and repairs every part of your body.",
+   "show": {
+    "k": "tree",
+    "title": "Protein Sources",
+    "a": [
+     "Animal Protein",
+     "Plant Protein"
+    ],
+    "b": [
+     "Fish, meat, eggs, milk",
+     "Pulses, beans, nuts"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Proteins are built from essential amino acids.",
+   "t": "Proteins are the building blocks of your body, making up half of your dry body weight. They are made of smaller units called amino acids. There are nine 'essential' amino acids that your body cannot make on its own. You must get these specific ones from the food you eat.",
+   "ex": "Eating a variety of pulses and soybeans ensures you get all these essential building blocks for your muscles.",
+   "slip": "People think all protein is the same, but plant proteins often lack some of these nine essential amino acids.",
+   "key": "Nine essential amino acids must come from your diet.",
+   "p": 10
+  },
+  {
+   "h": "Animal and plant sources provide different protein qualities.",
+   "t": "Animal proteins like meat and milk contain all the essential amino acids your body needs. Plant proteins are also good, but some lack specific essential amino acids. You can combine different plant foods, like pulses and maize, to get a complete set of these building blocks.",
+   "ex": "A meal of rice and dal is a smart choice because they complement each other to provide all essential amino acids.",
+   "slip": "Some think plant protein is useless, but it is very healthy if you eat a variety of plant sources.",
+   "key": "Animal protein is complete; plant protein needs variety.",
+   "p": 10
+  },
+  {
+   "h": "Fats store energy and help your body absorb vital vitamins.",
+   "t": "Fats act like a high-energy battery for your body. They also act like a sponge to help you soak up fat-soluble vitamins A, D, E, and K. Without enough fat, your body cannot use these vitamins even if you eat them. Fats keep your skin soft and provide a reserve of fuel.",
+   "ex": "Using a little mustard oil when cooking vegetables helps your body absorb the vitamins in those greens.",
+   "slip": "People think all fat makes you unhealthy, but your body needs healthy fats to function correctly.",
+   "key": "Fats store energy and unlock vitamins A, D, E, and K.",
+   "show": {
+    "k": "compare",
+    "title": "Fats | Oils",
+    "a": [
+     "State at room temperature",
+     "Source example",
+     "Common use"
+    ],
+    "b": [
+     "Solid",
+     "Butter or ghee",
+     "Cooking"
+    ],
+    "c": [
+     "Liquid",
+     "Mustard or soybean oil",
+     "Cooking"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Fats are made of fatty acids and glycerol.",
+   "t": "Fats are not just stored energy; they are complex molecules made of fatty acids and glycerol. There are 20 different types of fatty acids that determine how healthy a fat is for you. The quality of the fat you eat depends on which of these fatty acids it contains.",
+   "ex": "Vegetable oils have different fatty acids than animal butter, which is why they behave differently when you cook.",
+   "slip": "People think all fats are bad, but your body needs specific fatty acids to function correctly.",
+   "key": "Fat quality depends on the type of fatty acids.",
+   "show": {
+    "k": "formula",
+    "title": "Fat Structure",
+    "a": [
+     "F",
+     "FA",
+     "G"
+    ],
+    "b": [
+     "Fat molecule",
+     "Fatty acids",
+     "Glycerol"
+    ],
+    "c": [
+     "Unit",
+     "20 types",
+     "Base"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Vitamin A keeps your eyes and skin healthy.",
+   "t": "Vitamin A is essential for good vision and strong skin. It prevents night blindness and helps your body fight infections. You can find it in carrots, red amaranth, and liver.",
+   "ex": "Eating red amaranth (lal shak) is a great way to get Vitamin A.",
+   "slip": "Night blindness is not just about tired eyes; it is a sign of Vitamin A deficiency.",
+   "key": "Vitamin A is vital for healthy eyes and skin.",
+   "p": 13
+  },
+  {
+   "h": "Sunlight helps your skin produce Vitamin D for strong bones.",
+   "t": "Your body has a special trick: it can make Vitamin D using sunlight on your skin. This vitamin acts like a key that lets your body absorb calcium from food. Calcium is the hard material that makes your bones strong. Without Vitamin D, bones become soft and weak.",
+   "ex": "Playing outside in the morning sun for 15 minutes helps your body produce enough Vitamin D.",
+   "slip": "Many think you only get vitamins from eating; your body actually makes Vitamin D itself with sun.",
+   "key": "Sunlight + Skin = Vitamin D for strong bones.",
+   "show": {
+    "k": "flow",
+    "title": "Building Strong Bones",
+    "a": [
+     "Sunlight on skin",
+     "Vitamin D created",
+     "Calcium absorbed",
+     "Strong bones"
+    ],
+    "b": [
+     "Starts the process",
+     "Activates the process",
+     "Enters the blood",
+     "Healthy growth"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Vitamin B complex supports your nerves and brain.",
+   "t": "Vitamin B complex includes many types that help your body process energy. They are water-soluble, so you need them in your diet every day. They keep your nerves healthy and help you think clearly.",
+   "ex": "Thiamin (B1) deficiency can lead to beriberi, causing weak nerves and tiredness.",
+   "key": "Vitamin B complex is essential for nerve and brain function.",
+   "p": 14
+  },
+  {
+   "h": "Vitamins B3, B6, and B12 keep our nerves and blood healthy.",
+   "t": "Think of vitamins as tiny workers that keep your body's systems running smoothly. B3 prevents skin diseases, while B6 and B12 are vital for making blood and keeping your nerves working right. Without them, you might feel weak or lose your appetite. You find these in common foods like rice, fish, meat, and eggs.",
+   "ex": "Eating a variety of pulses and liver helps prevent conditions like pellagra and anaemia.",
+   "slip": "People think vitamins only come in pills, but they are naturally in your daily meals.",
+   "key": "B-vitamins are essential for blood, nerves, and skin health.",
+   "show": {
+    "k": "tree",
+    "title": "B-Vitamin Roles",
+    "a": [
+     "B3",
+     "B6",
+     "B12"
+    ],
+    "b": [
+     "Skin health",
+     "Appetite",
+     "Nervous system"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Deficiencies of B-vitamins cause specific health problems",
+   "t": "When your body lacks B3, B6, or B12, your nerves and blood struggle to function. B3 deficiency causes pellagra, marked by skin rashes, diarrhea, and confusion. B6 deficiency leads to vomiting and low blood count. B12 deficiency causes nerve damage and anemia, making you feel weak and dizzy.",
+   "ex": "A person with pellagra may have rough, dark skin patches and constant stomach upset. Eating whole grains and meat helps prevent these issues.",
+   "slip": "Some think these vitamins are only for energy, but they are vital for your brain and blood health too.",
+   "key": "B-vitamins are essential for healthy nerves and blood.",
+   "show": {
+    "k": "tree",
+    "title": "B-vitamin deficiencies",
+    "a": [
+     "Niacin (B3)",
+     "Pyridoxine (B6)",
+     "Cobalamin (B12)"
+    ],
+    "b": [
+     "Pellagra",
+     "Anemia",
+     "Nerve disorders"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Vitamin C repairs the body and keeps it strong.",
+   "t": "When you get a cut, Vitamin C helps your skin heal quickly and keeps your gums firm. It also helps your body use proteins and fats properly. You can get plenty of it from fresh fruits like amloki, lemon, and guava. It is not stored in the body, so you need it every day.",
+   "ex": "Adding a squeeze of lemon to your dal or eating a guava after lunch provides a great dose of Vitamin C.",
+   "slip": "Many think boiling vegetables keeps all vitamins; heat actually destroys Vitamin C.",
+   "key": "Vitamin C heals wounds and boosts immunity.",
+   "show": {
+    "k": "flow",
+    "title": "Vitamin C functions",
+    "a": [
+     "Intake",
+     "Absorption",
+     "Repair",
+     "Protection"
+    ],
+    "b": [
+     "Eat fresh fruit",
+     "Used in metabolism",
+     "Heals wounds",
+     "Boosts immunity"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Iron builds the hemoglobin that carries oxygen in your blood.",
+   "t": "Look at your inner eyelid; if it is very pale, you might lack iron. Iron is the key part of hemoglobin, which carries oxygen to every cell. Without enough iron, you feel tired and get headaches. You can find iron in spinach, liver, and red amaranth.",
+   "ex": "Eating green leafy vegetables like spine amaranth (kanta note) is a cheap way to boost your iron levels.",
+   "slip": "People think iron is only in meat; plants like lentils and spinach are also great sources.",
+   "key": "Iron is the building block of hemoglobin.",
+   "p": 16
+  },
+  {
+   "h": "Vitamin C and iron are vital for immunity and blood",
+   "t": "Vitamin C keeps your skin and gums healthy; without it, you get scurvy, causing sores and weak bones. Iron is needed for hemoglobin, which carries oxygen. If you lack iron, you get anemia, making your eyes look pale and your heart beat fast.",
+   "ex": "If a student feels tired and has a pale inner eyelid, they might need more iron-rich foods like spinach or liver.",
+   "slip": "People often ignore pale skin as just 'being fair', but it is a common sign of anemia.",
+   "key": "Vitamin C builds strength, iron builds blood.",
+   "p": 16
+  },
+  {
+   "h": "Calcium and phosphorus work together to make your bones and teeth hard.",
+   "t": "Feel your teeth and bones; they are hard because of calcium and phosphorus. Calcium is the most common mineral in your body and also helps your heart beat and blood clot. Phosphorus works alongside it to help your body produce energy. You can find both in milk, pulses, and small fish eaten whole.",
+   "ex": "Eating small fish like mola or dhela provides the bones needed to keep your own skeleton strong.",
+   "slip": "Some think only milk has enough calcium; small fish are actually a very rich source.",
+   "key": "Calcium and phosphorus are the foundation of your skeleton.",
+   "show": {
+    "k": "compare",
+    "title": "Calcium | Phosphorus",
+    "a": [
+     "Main job",
+     "Secondary job",
+     "Sources"
+    ],
+    "b": [
+     "Hardens bones",
+     "Heart/blood health",
+     "Milk, small fish"
+    ],
+    "c": [
+     "Hardens teeth",
+     "Energy production",
+     "Pulses, nuts"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Calcium and phosphorus build your skeleton",
+   "t": "These minerals harden your bones and teeth. Lack of calcium causes rickets in children or soft bones in elderly women. Phosphorus deficiency also causes weak bones and tooth decay, though it is rare if you eat enough protein and calcium.",
+   "ex": "Drinking milk daily provides both calcium and phosphorus to keep your bones strong as you grow.",
+   "slip": "Some believe bones stop needing minerals after childhood, but they need them throughout life to stay strong.",
+   "key": "Calcium and phosphorus make bones and teeth hard.",
+   "show": {
+    "k": "tree",
+    "title": "Bone health minerals",
+    "a": [
+     "Calcium",
+     "Phosphorus"
+    ],
+    "b": [
+     "Prevents rickets",
+     "Prevents tooth decay"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Water is the solvent that keeps your body functioning.",
+   "t": "Your body is mostly water, and it acts like a highway for nutrients to travel. It helps digest food, cools you down through sweat, and flushes out toxins like urea. If you lose too much water, you faint because your blood cannot circulate properly. Drink 2-3 liters of clean water daily.",
+   "ex": "On a hot day in Bangladesh, drinking homemade saline helps replace lost salt and water quickly.",
+   "slip": "People think thirst is the only sign of dehydration; by then, your body is already struggling.",
+   "key": "Water regulates temperature and carries nutrients.",
+   "p": 18
+  },
+  {
+   "h": "Water is essential for life and circulation",
+   "t": "Your body is mostly water, and losing 10% can be fatal. Severe loss causes thirst, poor blood flow, and acidosis, where your blood becomes too acidic. You can restore balance by drinking oral saline made of water, salt, and sugar.",
+   "ex": "During a hot day in Bangladesh, if someone feels faint, give them oral saline immediately to restore their body fluids.",
+   "slip": "Many think plain water is enough when dehydrated, but you need salt and sugar to help your body absorb it.",
+   "key": "Water loss is dangerous; replace it with oral saline.",
+   "show": {
+    "k": "sum",
+    "title": "Making oral saline",
+    "a": [
+     "1 glass boiled water",
+     "1 pinch of salt",
+     "1 handful of sugar"
+    ],
+    "b": [
+     "The solvent",
+     "Electrolyte balance",
+     "Energy source"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Roughage keeps your digestive system clean.",
+   "t": "Roughage is the fiber found in plant cell walls that we cannot digest. It acts like a broom, pushing waste through your intestines and preventing constipation. It also helps you feel full, which prevents overeating. Eat fruits with their peels and whole grains to get enough fiber.",
+   "ex": "Eating an apple with the skin on provides more roughage than drinking just the juice.",
+   "slip": "Some think fiber is a nutrient, but it provides no energy; its job is to clean and regulate.",
+   "key": "Fiber prevents constipation and keeps the gut healthy.",
+   "p": 19
+  },
+  {
+   "h": "Roughage keeps your digestive system moving",
+   "t": "Roughage is cellulose from plant cell walls that your body cannot digest. It acts like a broom, cleaning your intestines and preventing diseases like cancer and piles. You should eat 20-30 grams of fiber daily to stay healthy.",
+   "ex": "Eating the skin of fruits and green leafy vegetables gives you the roughage needed to prevent constipation.",
+   "slip": "Some think roughage is 'useless' because we don't digest it, but it is necessary for cleaning the gut.",
+   "key": "Roughage keeps the digestive tract clean.",
+   "p": 19
+  },
+  {
+   "h": "BMI helps you track if your weight matches your height.",
+   "t": "BMI tells you if you are at a healthy weight for your height. You calculate it by dividing your weight in kilograms by your height in meters squared. A result between 18.5 and 24.9 is considered normal. It is a quick way to check if you are underweight or obese.",
+   "ex": "If you weigh 50 kg and are 1.6 meters tall, your BMI is 50 / (1.6 * 1.6) = 19.5, which is healthy.",
+   "slip": "BMI is not a perfect measure of fitness because it does not distinguish between muscle and fat.",
+   "key": "BMI = weight / height squared.",
+   "show": {
+    "k": "formula",
+    "title": "BMI Calculation",
+    "a": [
+     "BMI = W / (H * H)",
+     "W",
+     "H"
+    ],
+    "b": [
+     "Body Mass Index",
+     "Weight",
+     "Height"
+    ],
+    "c": [
+     "kg/m^2",
+     "kg",
+     "meters"
+    ]
+   },
+   "p": 20,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-27-4bbe1acd.jpg",
+    "p": 20,
+    "w": 720,
+    "h": 276,
+    "cap": "Diagram showing BMI categories for men and women"
+   }
+  },
+  {
+   "h": "Energy needs change with age and activity",
+   "t": "Your height stops increasing after age 24. An active adult needs 2000-2500 kilocalories daily to work. Men usually need more energy than women, and pregnant women need extra nutrients for the baby's development.",
+   "ex": "A farmer working in the field needs more calories than a student sitting in a classroom.",
+   "slip": "People think everyone needs the same amount of food, but your work and gender change your needs.",
+   "key": "Eat according to your age, gender, and activity.",
+   "p": 20
+  },
+  {
+   "h": "A balanced diet contains specific proportions",
+   "t": "A healthy diet is not just about calories, but the right mix of nutrients. You need 15% protein, 15% carbohydrates, 60% fats, and 10% total fats split between saturated and unsaturated types. This balance keeps your body functioning perfectly.",
+   "ex": "A meal of rice, dal, fish, and vegetables provides a good balance of these nutrients.",
+   "slip": "Some think 'fat' is always bad, but your body needs specific amounts of healthy fats to function.",
+   "key": "Balance your nutrients for a healthy life.",
+   "show": {
+    "k": "parts",
+    "title": "Balanced diet composition",
+    "a": [
+     "15% Protein",
+     "15% Carbohydrates",
+     "60% Fats",
+     "10% Mixed Fats"
+    ],
+    "b": [
+     "Growth",
+     "Energy",
+     "Stored energy",
+     "Essential lipids"
+    ]
+   },
+   "p": 21,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-29-06ed144b.jpg",
+    "p": 21,
+    "w": 720,
+    "h": 399,
+    "cap": "Pie chart of balanced diet components"
+   }
+  },
+  {
+   "h": "A balanced diet provides all seven food elements in the right amounts.",
+   "t": "A balanced diet is not just about eating enough, but eating the right mix. You need carbohydrates for energy, proteins for growth, and fats for protection. Vitamins, minerals, and fiber are needed in smaller amounts but are critical for health. Always tailor your meals to your age and activity level.",
+   "ex": "A simple meal of rice, lentils, a piece of fish, and vegetables provides all necessary food groups.",
+   "slip": "Many believe a balanced diet must be expensive; simple local foods can be perfectly balanced.",
+   "key": "Balance your food groups for energy, growth, and health.",
+   "show": {
+    "k": "parts",
+    "title": "Balanced Diet Elements",
+    "a": [
+     "Carbs",
+     "Protein",
+     "Fat",
+     "Vitamins",
+     "Minerals",
+     "Water",
+     "Fiber"
+    ],
+    "b": [
+     "Energy",
+     "Growth",
+     "Protection",
+     "Regulation",
+     "Regulation",
+     "Solvent",
+     "Digestion"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "The food pyramid guides you on what to eat most.",
+   "t": "Look at the food pyramid to see what your body needs most. Carbohydrates like rice and bread are at the base because you need them in large quantities for energy. Proteins and vegetables sit in the middle, and fats are at the very top because you need them only in small amounts.",
+   "ex": "In Bangladesh, rice is our base, while ghee and oil are used sparingly at the top.",
+   "slip": "People often eat too many fats and sugars, which belong at the top of the pyramid.",
+   "key": "Eat more carbohydrates, less fat.",
+   "show": {
+    "k": "tree",
+    "title": "Food Pyramid",
+    "a": [
+     "Base",
+     "Middle",
+     "Top"
+    ],
+    "b": [
+     "Carbohydrates",
+     "Protein/Vitamins",
+     "Fats"
+    ]
+   },
+   "p": 24,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-31-824c816d.jpg",
+    "p": 24,
+    "w": 720,
+    "h": 428,
+    "cap": "Food pyramid showing balanced diet groups"
+   }
+  },
+  {
+   "h": "Food habits depend on where you live",
+   "t": "What you eat depends on your geography and the local climate. In Bangladesh, summer heat makes light, traditional breakfasts like chira and goor very healthy. These foods are easy to digest and provide energy for the day.",
+   "ex": "In the coastal areas of Bangladesh, people eat more fish because it is available, which is great for protein.",
+   "slip": "People think there is one 'perfect' diet for everyone, but local foods are often best for your environment.",
+   "key": "Eat local, seasonal food for the best health.",
+   "show": {
+    "k": "flow",
+    "title": "Factors affecting diet",
+    "a": [
+     "Geography",
+     "Climate",
+     "Personal choice"
+    ],
+    "b": [
+     "Available crops",
+     "Temperature needs",
+     "Health habits"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Plan your daily meals to include variety from all four food classes.",
+   "t": "Nutritionists group food into four classes: meat/pulses, fats, vegetables/fruits, and cereals. To stay healthy, pick at least one item from each group for your main meals. Breakfast should be light, and dinner should be easy to digest to help you sleep well. This simple planning ensures you get all nutrients without needing expensive ingredients.",
+   "ex": "Adding a banana or an egg to your morning tea makes a much healthier start than tea alone.",
+   "slip": "Some skip breakfast to save time, but it is the most important meal to start your day.",
+   "key": "Variety from all four food classes makes a balanced diet.",
+   "show": {
+    "k": "flow",
+    "title": "Daily Meal Planning",
+    "a": [
+     "Breakfast",
+     "Lunch",
+     "Dinner"
+    ],
+    "b": [
+     "Light and nutritious",
+     "Balanced main meal",
+     "Easy to digest"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Fast food lacks nutrition and harms your body.",
+   "t": "You eat a store burger and feel full, but your body gets little real nourishment. Fast foods like chips and soft drinks contain excess animal fat, sugar, and artificial chemicals. High sugar damages teeth and skin while converting into stored body fat. Natural home-cooked rice, lentils, and vegetables provide essential vitamins and minerals instead. Eating junk food regularly leads to obesity and severe vitamin deficiencies in growing children.",
+   "ex": "Eating a bowl of homemade khichuri gives long-lasting energy, while a packet of chips leaves you hungry again soon.",
+   "slip": "Many think fast food gives quick energy so it is healthy; actually, its high sugar creates a short spike followed by fat buildup.",
+   "key": "Choose fresh home meals over fast food to avoid obesity and skin problems.",
+   "show": {
+    "k": "compare",
+    "title": "Home Meals | Fast Food",
+    "a": [
+     "Vitamins",
+     "Fats",
+     "Body effect"
+    ],
+    "b": [
+     "Rich in essential vitamins",
+     "Healthy natural fats",
+     "Keeps body fit"
+    ],
+    "c": [
+     "Lacks vitamins",
+     "Excess unhealthy fats",
+     "Causes obesity"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Food spoils because of germs and enzymes.",
+   "t": "Leave cooked rice out on a hot humid day and it turns sour by evening. Bacteria and fungi like Mucor grow fast in warm conditions and secrete digestive enzymes. These microbes produce dangerous toxins that cause severe food poisoning when eaten. High heat and moisture speed up how fast these germs multiply. Keeping food dry and cool stops these micro-organisms from multiplying.",
+   "ex": "White or black fuzzy layers of Mucor fungus appear on bread kept in a damp plastic bag for two days.",
+   "slip": "People think food rots naturally on its own; actually, living germs and their enzymes decay the food.",
+   "key": "Heat and moisture help germs grow and spoil food.",
+   "show": {
+    "k": "flow",
+    "title": "How Germs Rot Unprotected Food",
+    "a": [
+     "Warm moist air",
+     "Germ multiplication",
+     "Enzyme secretion",
+     "Spoiled food"
+    ],
+    "b": [
+     "Creates ideal growth environment",
+     "Bacteria and fungi grow fast",
+     "Microbes break down food",
+     "Toxins cause food poisoning"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Yeast spoils sweet and liquid foods by making them smell sour",
+   "t": "Leave a glass of sweet sarbot or tomato sauce uncovered in your kitchen for a few days, and you will notice a sharp, unpleasant smell. Tiny single-celled fungi called yeast land in these foods and feed on the sugar inside them. Because they break down the sugars quickly, they produce waste gases and alcohol that ruin fruit juice, jelly, and sweet pickles. We call this type of fungal damage yeast spoilage.",
+   "ex": "A bottle of homemade tomato sauce left open in Dhaka will develop a sour bubbling layer within three days.",
+   "slip": "Some think a bad smell only comes from dirt, but yeast actively ferments clean sugar solutions.",
+   "key": "Yeast turns sugars in liquid foods into sour-smelling waste.",
+   "show": {
+    "k": "flow",
+    "title": "How yeast spoils liquid foods",
+    "a": [
+     "Yeast lands in food",
+     "Fungus feeds on sugar",
+     "Waste gases form",
+     "Bad sour smell"
+    ],
+    "b": [
+     "Spores drop from the kitchen air",
+     "The sweet liquid provides food",
+     "Chemical breakdown creates alcohol",
+     "Juice or sauce is ruined"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Mold fungi cover moist foods with fuzzy layers and cause them to rot",
+   "t": "Look at an orange or a piece of bread forgotten in a dark cupboard for a week, and you will see a fuzzy green or black patch growing on it. These are mold fungi like Mucor and Aspergillus spreading microscopic threads through the food to absorb its moisture and nutrients. As they digest the solid tissues of cheese, tomatoes, and pickles, the food softens and rots completely. We call this fungal attack mold decay.",
+   "ex": "An orange left in a school tiffin box in Sylhet becomes covered in green mold by the end of the week.",
+   "slip": "Many believe mold just sits on the surface, but its hidden roots spread deep inside to destroy the food.",
+   "key": "Mold fungi send thread-like roots deep into moist food to rot it.",
+   "show": {
+    "k": "tree",
+    "title": "Common mold foods and fungi",
+    "a": [
+     "Mucor mold",
+     "Aspergillus mold",
+     "Rotting foods"
+    ],
+    "b": [
+     "Grows on bread and oranges",
+     "Grows on cheese and pickles",
+     "Tomatoes and citrus fruits"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Preservation methods stop germs from growing.",
+   "t": "Drying fish under the hot sun removes moisture so fungi cannot survive. Refrigeration cools food to slow down germ growth for a few days. Freezing food at minus 18 degrees Celsius stops germ growth completely for months. These methods preserve seasonal fruits and crops for long periods without spoilage. Keeping moisture away and lowering temperature are key ways to save food.",
+   "ex": "Raw fish kept in a deep freezer at minus 18 degrees Celsius stays safe to eat for several months.",
+   "slip": "Some believe freezing kills all germs; actually, it only stops them from growing until the food warms up.",
+   "key": "Sun drying and cold storage preserve food by stopping germs.",
+   "show": {
+    "k": "tree",
+    "title": "Cold Preservation Methods",
+    "a": [
+     "Refrigeration",
+     "Freezing"
+    ],
+    "b": [
+     "Keeps food cool above zero",
+     "Maintains minus 18 degrees Celsius"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Food preservation lets us store seasonal crops to prevent shortages",
+   "t": "Think of how you enjoy sweet mangoes during the hot summer months, yet they completely disappear during winter. When farmers harvest huge amounts of crops all at once, much would spoil before people could eat it all. By treating and storing these foods properly, communities can enjoy seasonal fruits and vegetables throughout the year and manage sudden food shortages. We call this practice food preservation.",
+   "ex": "Storing dried jackfruit seeds in clay pots in rural villages helps families survive months when fresh vegetables are scarce.",
+   "slip": "Some think preservation is only for factories, but households have practiced it for generations.",
+   "key": "Preservation keeps seasonal crops edible all year and prevents shortages.",
+   "show": {
+    "k": "compare",
+    "title": "Without preservation | With preservation",
+    "a": [
+     "Availability",
+     "Waste level",
+     "Storage time"
+    ],
+    "b": [
+     "Only in crop season",
+     "High rotting rate",
+     "Short span"
+    ],
+    "c": [
+     "All year round",
+     "Low waste level",
+     "Long span"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Chemicals can preserve food but must be used carefully.",
+   "t": "Vinegar in mango pickles creates an acidic environment where bacteria cannot live. Vinegar is a 4 percent to 10 percent solution of acetic acid in water. Concentrated salt solution pulls water out of germ cells by exosmosis to prevent decay. Food preservers also use safe salts like sodium benzoate for fruit juices. Toxic chemicals like formalin cause liver and kidney damage and are strictly illegal.",
+   "ex": "Green mango slices placed in heavy salt solution do not rot because exosmosis shrinks the germ cells.",
+   "slip": "People think all chemical preservers are poisons; actually, vinegar and salt are safe when used properly.",
+   "key": "Safe preservers like vinegar stop germs, but toxic formalin is illegal.",
+   "show": {
+    "k": "parts",
+    "title": "Safe Chemical Preservatives",
+    "a": [
+     "Vinegar solution",
+     "Sodium benzoate",
+     "Brine solution"
+    ],
+    "b": [
+     "4 to 10 percent acetic acid",
+     "Salt of benzoic acid",
+     "Concentrated salt water"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Sulfate salts stop bacteria and fungi from growing in foods",
+   "t": "Look at the ingredient labels on bottled sauces or squashes bought from a grocery store in Bangladesh. Certain chemical salts, specifically sodium bisulfate and potassium meta-bisulfate, are added in tiny safe amounts to these products. These sulfate salts release chemical ions that poison the cellular machinery of microbes, blocking bacteria and fungi from multiplying. We call these helpful additives chemical food preservatives.",
+   "ex": "A bottle of lemon squash from a Rajshahi factory stays clear for months because it contains potassium meta-bisulfate.",
+   "slip": "Many think all chemicals in food are poisons, but specific sulfate salts are tested to stop germs safely.",
+   "key": "Sulfate salts halt fungal and bacterial growth in bottled drinks.",
+   "show": {
+    "k": "formula",
+    "title": "Sulfate salt action",
+    "a": [
+     "Salt",
+     "Target",
+     "Result"
+    ],
+    "b": [
+     "Sodium bisulfate",
+     "Fungus and bacteria cells",
+     "Stops microbial growth"
+    ],
+    "c": [
+     "Chemical additive",
+     "Living germs",
+     "Food stays safe"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Salts of propionic and sorbic acids protect packaged dairy and bakery items",
+   "t": "Check a loaf of sliced bread or a tub of processed cheese from the supermarket shelf. Without protection, moisture inside these soft items would attract mold within two days. Manufacturers mix specific organic chemicals called salts of propionic acid and sorbic acid into the dough or dairy mixture to disrupt microbial cell walls. We use these organic acid salts to preserve yogurt, sweets, cheese, butter, and bakery items.",
+   "ex": "Packaged birthday cakes bought in Chattogram stay soft and mold-free for days thanks to sorbic acid salts.",
+   "slip": "Some believe refrigeration alone keeps bakery items fresh, but chemical preservatives are essential for packaged shelf life.",
+   "key": "Propionic and sorbic salts protect soft dairy and baked goods from mold.",
+   "show": {
+    "k": "parts",
+    "title": "Protected foods list",
+    "a": [
+     "Yogurt",
+     "Sweets",
+     "Cheese",
+     "Butter",
+     "Bakery items"
+    ],
+    "b": [
+     "Fermented milk",
+     "Sugar confections",
+     "Aged dairy",
+     "Fat spread",
+     "Bread and cakes"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Sugar and salt solutions draw water out of microbes through exosmosis",
+   "t": "Drop a raw mango slice into a thick jar of salt brine or concentrated sugar syrup, and watch it shrink slightly over hours. The surrounding solution has a much higher concentration of dissolved particles than the tiny bodies of any invading bacteria. Water inside the microbial cells rushes outward through their semipermeable membranes to balance this difference, dehydrating and killing the germs. When water moves out of a cell like this, we call it exosmosis.",
+   "ex": "Traditional mixed mango pickle in mustard oil and heavy salt stays edible for years in a clay jar in Barishal.",
+   "slip": "Many think sugar just adds flavor, but in high amounts it removes the water microbes need to live.",
+   "key": "Exosmosis in heavy sugar or salt solutions drains water from microbes.",
+   "show": {
+    "k": "flow",
+    "title": "How high sugar or salt preserves food",
+    "a": [
+     "Thick brine or syrup",
+     "Higher outside pressure",
+     "Water leaves microbe",
+     "Germs die"
+    ],
+    "b": [
+     "Surrounds the food item",
+     "Draws moisture outward",
+     "Cells undergo exosmosis",
+     "Food cannot rot"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Visual and textural changes reveal when food has started to rot",
+   "t": "Inspect an old curry left in a pot on your stove overnight before feeding it to pets. You may notice odd color patches, a frothy swelling on top, fuzzy white or black powder layers, or a slimy slippery feeling when you touch the liquid. These physical alterations prove that bacteria and fungi have broken down the nutrients and released gases. We call these distinct warning signs the indicators of food rotting.",
+   "ex": "Boiled rice left in a warm cooker in Khulna develops a sticky slippery surface and foul odor by evening.",
+   "slip": "Some think food is safe if it smells normal, but slippery textures reveal dangerous bacterial colonies.",
+   "key": "Color changes, swelling, mold layers, and slime prove food is rotted.",
+   "show": {
+    "k": "parts",
+    "title": "Signs of rotted food",
+    "a": [
+     "Color changes",
+     "Swelling",
+     "White or black layers",
+     "Slippery surface"
+    ],
+    "b": [
+     "Pigment breakdown",
+     "Gas buildup inside",
+     "Fungal colonies",
+     "Bacterial slime film"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Formalin is a dangerous chemical that causes severe illness when used in food",
+   "t": "Walk through a fish market in Dhaka and notice how stiff and fresh some old river fish appear. Dishonest traders sometimes spray these fish with formalin, a toxic liquid solution of formaldehyde gas used normally to preserve dead laboratory specimens. When people eat formalin-treated food, the chemical destroys stomach linings and accumulates in organs over time. This illegal practice causes indigestion, chronic diarrhea, asthma, liver and kidney damage, cancer, and birth defects.",
+   "ex": "Market inspectors in Karwan Bazar seize and destroy truckloads of formalin-laced hilsa fish every year.",
+   "slip": "Some traders think washing fish removes formalin, but the chemical penetrates deep into the flesh.",
+   "key": "Formalin is a toxic preservative that causes cancer, organ damage, and birth defects.",
+   "show": {
+    "k": "flow",
+    "title": "Harmful effects of formalin ingestion",
+    "a": [
+     "Eating formalin food",
+     "Digestive damage",
+     "Organ failure",
+     "Long-term disease"
+    ],
+    "b": [
+     "Chemical enters body",
+     "Indigestion and diarrhea",
+     "Liver and kidney harm",
+     "Cancer and birth defects"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Artificial ripening chemicals are harmful to health.",
+   "t": "Unscrupulous traders spray raw mangoes with calcium carbide to make them turn yellow overnight. Calcium carbide reacts with moisture to produce acetylene gas, which transforms into toxic acetylene ethanol. Eating chemically ripened fruit leaves dangerous chemical residues in your stomach. If traders use ethylene gas, fruits must be sold after 7 to 8 days to be safe. Selling treated fruits within 2 days damages human internal organs.",
+   "ex": "A banana that looks bright yellow outside but remains hard and tasteless inside was ripened with calcium carbide.",
+   "slip": "Many think bright yellow fruit is always fresh; actually, artificially ripened fruits look ripe outside but lack taste inside.",
+   "key": "Avoid artificially ripened fruit to protect your organs from toxic chemicals.",
+   "show": {
+    "k": "flow",
+    "title": "Danger of Chemical Ripening",
+    "a": [
+     "Calcium carbide",
+     "Acetylene gas",
+     "Acetylene ethanol",
+     "Organ damage"
+    ],
+    "b": [
+     "Applied to green fruit",
+     "Forms on contact with moisture",
+     "Toxic compound absorbed by fruit",
+     "Harmful effects after eating"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Artificial ripening hormones like culter damage human health",
+   "t": "Examine bright yellow mangoes displayed in market stalls weeks before the natural summer harvesting season begins. Unscrupulous sellers often spray these unripe green fruits with artificial chemicals such as culter to force them to turn yellow and look ripe quickly. Because these hormones disrupt natural biological development, eating fruits ripened with them introduces toxic residues into your digestive tract. We call culter and similar substances harmful artificial ripening chemicals.",
+   "ex": "Mangoes forced to ripen early with chemicals in Rajshahi orchards often have green, hard, tasteless cores inside.",
+   "slip": "Many think bright skin color means fruit is healthy, but chemical ripening hides unripe, toxic flesh.",
+   "key": "Culter forces artificial fruit ripening but poisons the human body.",
+   "show": {
+    "k": "compare",
+    "title": "Natural ripening | Artificial culter",
+    "a": [
+     "Speed",
+     "Safety",
+     "Fruit quality"
+    ],
+    "b": [
+     "Slow sun ripening",
+     "Completely safe",
+     "Natural nutrients"
+    ],
+    "c": [
+     "Forced chemical change",
+     "Toxic to health",
+     "Artificial color"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Consumer laws, media campaigns, and government punishments stop food tampering",
+   "t": "Read the daily newspaper reports about court fines handed down to dishonest food warehouse owners. To protect citizens from toxic chemicals like formalin and culter, authorities enforce strict consumer rights laws and hand down heavy jail sentences. At the same time, television and radio broadcasts educate shoppers to spot chemically treated items in local markets. Together, government punishment, media awareness, and legal rights prevent dishonest sellers from poisoning the food supply.",
+   "ex": "Mobile court magistrates in Dhaka fine fruit vendors caught using artificial ripening chemicals during surprise market raids.",
+   "slip": "Some believe individual buyers are powerless against dishonest traders, but consumer laws and media campaigns give citizens protection.",
+   "key": "Laws, media, and court punishments stop dishonest food sellers.",
+   "show": {
+    "k": "tree",
+    "title": "Safeguards against food tampering",
+    "a": [
+     "Consumer laws",
+     "Media awareness",
+     "Government punishment"
+    ],
+    "b": [
+     "Protects buyer rights",
+     "Informs public on TV",
+     "Jails dishonest sellers"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Tobacco is prepared from dried leaves and branches of the tobacco plant",
+   "t": "Observe farmers in northern agricultural fields tending tall green plants with broad, sticky leaves. After harvesting these crops, workers dry the leaves and woody branches under the sun or in curing kilns until all moisture evaporates. They then chop and shred the dried plant material to pack into cigarettes, bidis, and chewing mixtures. We call this processed plant product tobacco.",
+   "ex": "Rural farmers in Rangpur cure harvested tobacco leaves on wooden racks beside their homesteads.",
+   "slip": "Many think tobacco is a manufactured chemical powder, but it is actually the dried leaf of a specific plant.",
+   "key": "Tobacco is made from dried leaves and branches of the tobacco plant.",
+   "show": {
+    "k": "flow",
+    "title": "Making tobacco products",
+    "a": [
+     "Plant growth",
+     "Harvesting",
+     "Drying process",
+     "Shredding"
+    ],
+    "b": [
+     "Broad leaves form",
+     "Cutting stems and leaves",
+     "Sun or kiln curing",
+     "Ready for cigarettes"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Smoking damages your lungs and heart.",
+   "t": "Lighting a cigarette releases toxic smoke containing addictive nicotine and poisonous carbon monoxide. Nicotine stimulates nerves temporarily but severely damages your blood vessels and heart. Toxic gases reduce the oxygen-carrying capacity of hemoglobin in red blood cells. Long-term smoking causes fatal lung cancer, bronchitis, and painful stomach ulcers. Secondhand smoke harms non-smokers nearby just as much as smoking directly.",
+   "ex": "Sitting near a smoker in a bus makes you cough because secondhand smoke damages your lungs too.",
+   "slip": "Some believe secondhand smoke is harmless; actually, non-smokers breathing tobacco smoke face severe lung risks.",
+   "key": "Smoking cuts blood oxygen and causes lung cancer and heart disease.",
+   "show": {
+    "k": "compare",
+    "title": "Clean Air | Tobacco Smoke",
+    "a": [
+     "Oxygen transport",
+     "Lungs status",
+     "Disease risk"
+    ],
+    "b": [
+     "Full hemoglobin capacity",
+     "Healthy elastic air sacs",
+     "Low risk of cancer"
+    ],
+    "c": [
+     "Reduced hemoglobin capacity",
+     "Irritated damaged air sacs",
+     "High risk of lung cancer"
+    ]
+   },
+   "p": 30,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-50-f3c4582e.jpg",
+    "p": 30,
+    "w": 720,
+    "h": 341,
+    "cap": "Lungs of a non-smoker and smoker"
+   }
+  },
+  {
+   "h": "Most lung cancer patients diagnosed with advanced disease die within five years",
+   "t": "Look at hospital respiratory wards where doctors examine elderly patients struggling for every breath. When tar and toxic smoke particles settle inside lung tissues over decades, healthy cells mutate into aggressive malignant tumors that block air passages. Because this disease often spreads silently before detection, most lung cancer patients lose their lives within five years of their diagnosis. We call this rapid fatal decline smoking-induced lung mortality.",
+   "ex": "A lifelong heavy cigarette smoker in Bogura develops a persistent bloody cough and passes away from lung cancer within months.",
+   "slip": "Some believe early treatment always cures cancer, but advanced lung cancer has extremely low survival rates.",
+   "key": "Most lung cancer patients die within five years due to late detection and aggressive tumors.",
+   "show": {
+    "k": "bars",
+    "title": "Survival rate after lung cancer diagnosis in years",
+    "a": [
+     "Surviving past 5 years",
+     "Dying within 5 years"
+    ],
+    "b": [
+     "15",
+     "85"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Governments ban smoking in public spaces to protect non-smokers",
+   "t": "Step inside a modern railway station waiting room or a long-distance bus in Bangladesh and look for the red circle with a slash across a cigarette. Breathing secondhand smoke exhaled by others forces innocent bystanders to inhale dangerous toxins against their will. To stop this health hazard, the government legally prohibits smoking in public places like buses, trains, restaurants, offices, hospitals, and rail stations.",
+   "ex": "Commuters waiting at Kamalapur railway station in Dhaka face legal fines if they light up a cigarette on the platform.",
+   "slip": "Many think smoking only harms the person smoking, but public bans protect everyone nearby from toxic secondhand fumes.",
+   "key": "Public smoking is banned in transport, offices, and hospitals to protect bystanders.",
+   "show": {
+    "k": "parts",
+    "title": "Prohibited public smoke zones",
+    "a": [
+     "Buses and trains",
+     "Restaurants",
+     "Offices",
+     "Hospitals and stations"
+    ],
+    "b": [
+     "Transport vehicles",
+     "Eating establishments",
+     "Workplace rooms",
+     "Health and travel hubs"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Tobacco packets must display graphic health warnings and disease images",
+   "t": "Pick up a packet of cigarettes sold in any local shop and examine its outer paper cover. Clean brand logos are no longer enough because tobacco companies must print mandatory graphic health warnings covering most of the surface. These packages feature horrific color photographs of diseased lungs and mouth cancers to shock buyers into realizing the physical cost of their habit. We call these deterrents mandatory tobacco warning labels.",
+   "ex": "A cigarette box bought in a Sylhet tea stall displays a stark photograph of a blackened cancerous throat.",
+   "slip": "Some think warning labels are ignored by everyone, but graphic photos make young buyers hesitate before starting.",
+   "key": "Tobacco packs must carry horrific disease images and health warnings.",
+   "show": {
+    "k": "compare",
+    "title": "Old tobacco pack | Modern tobacco pack",
+    "a": [
+     "Visual focus",
+     "Health message",
+     "Buyer impact"
+    ],
+    "b": [
+     "Shiny brand logo",
+     "Small text warning",
+     "Encourages purchase"
+    ],
+    "c": [
+     "Graphic diseased organ photo",
+     "Large bold warning",
+     "Shows real bodily harm"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Advertising tobacco products is illegal, especially near educational institutions",
+   "t": "Walk past a school or college gate in your town and notice the complete absence of colorful billboards promoting cigarette brands. Because advertisements glamorize smoking and trick teenagers into starting the habit, the law bans all tobacco marketing in the media. Furthermore, selling or advertising tobacco products within a specific radius near educational institutions is strictly prohibited.",
+   "ex": "Police in Rajshahi order a corner shop near a collegiate school to remove cigarette promotional posters immediately.",
+   "slip": "Some think shop owners can display tobacco signs freely, but laws forbid marketing near schools.",
+   "key": "Tobacco advertising is banned everywhere and strictly prohibited near schools.",
+   "show": {
+    "k": "flow",
+    "title": "Rules protecting students from tobacco ads",
+    "a": [
+     "Media ban",
+     "School boundary ban",
+     "Shop display ban",
+     "Result"
+    ],
+    "b": [
+     "No TV or billboard ads",
+     "No sales near campus",
+     "Hidden cigarette boxes",
+     "Teenagers stay protected"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Drug addiction ruins your life and health.",
+   "t": "Taking addictive drugs like heroin or cannabis creates a strong physical and mental dependency. Curiosity or bad company often leads young people into this destructive habit. Addicts suffer from red eyes, loss of appetite, severe laziness, and sleep trouble. The urge for drugs leads to stealing money and dropping out of school. Treatment requires medical care, gradual dose reduction, and sympathetic family support.",
+   "ex": "An addicted youth may sell personal belongings to buy drugs, neglecting studies and family.",
+   "slip": "People think an addict can quit instantly by willpower alone; actually, stopping suddenly is physically dangerous without medical aid.",
+   "key": "Drugs cause mental dependency and ruin health, studies, and family.",
+   "show": {
+    "k": "flow",
+    "title": "Path of Drug Dependency",
+    "a": [
+     "First trial",
+     "Dependency",
+     "Physical decline",
+     "Rehabilitation"
+    ],
+    "b": [
+     "Driven by curiosity or bad company",
+     "Body demands regular doses",
+     "Loss of appetite and isolation",
+     "Medical care and sympathy"
+    ]
+   },
+   "p": 31,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-55-656095ca.jpg",
+    "p": 31,
+    "w": 446,
+    "h": 620,
+    "cap": "A man suffering from drug addiction"
+   }
+  },
+  {
+   "h": "The WHO defines a drug as any substance altering normal biological behavior",
+   "t": "Take a medicine prescribed by a doctor when you have a high fever, and notice how it lowers your temperature and changes how your body feels. The World Health Organization (WHO) studies all chemical substances that interact with human physiology and affect daily functioning. They define a drug as any substance that alters one or more normal behaviors or physiological functions of a living organism.",
+   "ex": "A sleeping pill taken by an insomniac in Khulna alters normal brain wave activity to force unconsciousness.",
+   "slip": "Many think the word 'drug' only means illegal narcotics, but medically it includes any substance changing body behavior.",
+   "key": "The WHO defines a drug as any substance altering normal body behavior.",
+   "show": {
+    "k": "formula",
+    "title": "WHO Drug Definition",
+    "a": [
+     "Subject",
+     "Action",
+     "Outcome"
+    ],
+    "b": [
+     "Living organism",
+     "Consumes chemical substance",
+     "Alters normal behavior"
+    ],
+    "c": [
+     "Human or animal",
+     "Medicine or narcotic",
+     "Physiological change"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Addictive drugs include various narcotics, with heroin being the most harmful",
+   "t": "Look at police seizure reports listing illegal substances confiscated from criminal rings across the country. Addictive drugs include opium and its derivatives, heroin, wine, pethidine, barbiturates, cocaine, bang, charas, marijuana, and LSD. Among all these destructive substances, processed heroin damages the human nervous system and internal organs most severely. We call these substances habit-forming narcotic drugs.",
+   "ex": "Law enforcement officers in Dhaka destroy seized packets of heroin and marijuana worth crores of taka.",
+   "slip": "Some think cannabis is harmless because it is a plant, but all addictive drugs ruin mental stability.",
+   "key": "Addictive drugs include opium, cannabis, and synthetic substances, with heroin being worst.",
+   "show": {
+    "k": "parts",
+    "title": "List of addictive drugs",
+    "a": [
+     "Opium and heroin",
+     "Wine and pethidine",
+     "Barbiturates and cocaine",
+     "Bang, charas, marijuana",
+     "LSD"
+    ],
+    "b": [
+     "Poppy plant derivatives",
+     "Depressants and painkillers",
+     "Synthetic and plant stimulants",
+     "Cannabis plant products",
+     "Synthetic hallucinogen"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Environmental factors like easy drug availability and unemployment drive addiction",
+   "t": "Observe young people spending hours idling on street corners in neighborhoods plagued by crime and poor economic prospects. When narcotic substances are easily available nearby, and youths drop out of school early without jobs, they fall into despair. Environmental pressures like antisocial surroundings, local drug businesses, occupational stress, and bad neighborhood peer groups push vulnerable people into taking drugs.",
+   "ex": "Unemployed youths hanging around Dhaka transport terminals are frequently targeted by illegal drug peddlers.",
+   "slip": "Many think addiction is purely a lack of willpower, ignoring how neighborhood drug availability traps youth.",
+   "key": "Easy drug availability, unemployment, and bad neighborhoods cause addiction.",
+   "show": {
+    "k": "tree",
+    "title": "Environmental causes of drug use",
+    "a": [
+     "Economic stress",
+     "Bad surroundings",
+     "Social exposure"
+    ],
+    "b": [
+     "Unemployment and early school dropouts",
+     "High crime areas and local drug trade",
+     "Living near groups taking narcotics"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Family neglect, lack of control, and bad company drive young people to drugs",
+   "t": "Look inside homes where parents are too busy with work or personal conflicts to notice their children's emotional struggles. When a child faces extreme parental strictness or complete neglect, loneliness, and frustration, they seek comfort outside the home. Family causes like lack of parental control, indulging a reckless attitude, family separation, and bad peer companions push lonely youths toward drug use.",
+   "ex": "A lonely teenager in Chattogram whose parents work abroad starts taking drugs with delinquent school friends.",
+   "slip": "Some believe wealthy families are immune to addiction, but emotional neglect affects children in any economic class.",
+   "key": "Lack of parental control, loneliness, and bad company drive children to drugs.",
+   "show": {
+    "k": "flow",
+    "title": "How family breakdown leads to addiction",
+    "a": [
+     "Lack of attention",
+     "Child feels lonely",
+     "Frustration builds",
+     "Bad company"
+    ],
+    "b": [
+     "Parents busy or separated",
+     "No emotional support at home",
+     "Depression and mental pain",
+     "Turning to drug-using peers"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Drug use destroys personal health and creates severe family and social disorder",
+   "t": "Visit a household where a young family member has become dependent on expensive illegal narcotics every single day. The addict's physical health collapses rapidly, while constant lying and stealing to buy drugs destroys trust among relatives. Family savings vanish, leading to violent domestic quarrels and social isolation in the community. We call this widespread wreckage personal health decay and social disorder.",
+   "ex": "A father in a Rajshahi suburb sells his household furniture to pay for his son's recurring heroin debts.",
+   "slip": "Some think drug use only hurts the individual user, but it shatters family peace and social safety.",
+   "key": "Drug use is a personal health crisis that causes family and social collapse.",
+   "show": {
+    "k": "compare",
+    "title": "Healthy home | Home affected by drugs",
+    "a": [
+     "Family trust",
+     "Financial stability",
+     "Personal health"
+    ],
+    "b": [
+     "Strong mutual support",
+     "Savings for education",
+     "Fit and active body"
+    ],
+    "c": [
+     "Constant lies and theft",
+     "Bankruptcy from drug costs",
+     "Wasted body and mind"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Drug addiction blocks the progress and development of the entire nation",
+   "t": "Imagine a country where thousands of energetic young students and workers spend their days incapacitated by narcotic addiction. Instead of building schools, roads, and businesses, society must spend vast resources on rehabilitation clinics, police enforcement, and courts. When the youth population loses its ability to work and study, national productivity drops. Drug addiction thus hinders the progress of society and the country.",
+   "ex": "Regions plagued by rampant drug smuggling struggle to build local industries because skilled young labor is missing.",
+   "slip": "Many view addiction as a private private matter, ignoring how it drains national human resources.",
+   "key": "Addiction ruins young talent and halts national progress.",
+   "show": {
+    "k": "flow",
+    "title": "National impact of widespread addiction",
+    "a": [
+     "Youth addicted",
+     "Productivity falls",
+     "High crime cost",
+     "National lag"
+    ],
+    "b": [
+     "Students stop studying",
+     "Fewer skilled workers",
+     "State spends on police and rehab",
+     "Country's development slows down"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "AIDS is a fatal infectious disease that was first identified in America in 1981",
+   "t": "Open a modern medical history book and read about mysterious immune system failures reported by American doctors in 1981. Scientists discovered a terrifying new condition where a virus destroys the body's white blood cells, leaving patients defenseless against ordinary infections. Because this syndrome breaks down acquired immunity completely, medical science named it Acquired Immunodeficiency Syndrome, or AIDS.",
+   "ex": "Hospitals in New York treated the first documented cases of young patients dying from rare pneumonia linked to immune failure.",
+   "slip": "Some believe AIDS existed for centuries, but medical science first identified it in 1981.",
+   "key": "AIDS is a fatal immune-destroying disease first identified in America in 1981.",
+   "show": {
+    "k": "time",
+    "title": "Discovery of AIDS",
+    "a": [
+     "Before 1981",
+     "Year 1981",
+     "Aftermath"
+    ],
+    "b": [
+     "Virus unknown to medical science",
+     "First cases identified in America",
+     "Spread globally as a major syndrome"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "AIDS is a global fatal disease with the highest prevalence in African nations",
+   "t": "Look at world health maps showing how infectious diseases cross international borders to affect millions of human lives. While medical teams treat patients on every continent, public health data proves AIDS is a fatal disease worldwide. The highest concentration of infected individuals and struggling communities is found across sub-Saharan African countries. We call this widespread international crisis a global epidemic.",
+   "ex": "Villages in southern African nations have lost entire generations of working adults to untreated AIDS epidemics.",
+   "slip": "Some think AIDS only affects specific cities, but it remains a widespread global killer.",
+   "key": "AIDS is a worldwide fatal disease most prevalent in African nations.",
+   "show": {
+    "k": "bars",
+    "title": "Regional HIV prevalence comparison",
+    "a": [
+     "African region",
+     "Other global regions"
+    ],
+    "b": [
+     "70",
+     "30"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "HIV destroys your body's defense system.",
+   "t": "The Human Immunodeficiency Virus, or HIV, causes the deadly disease named AIDS. White blood cells called T-lymphocytes normally produce antibodies to fight off disease germs. HIV specifically attacks and destroys these T-lymphocytes, destroying your body's natural immunity. Without immune defense, simple infections become life-threatening to the patient. HIV spreads through infected blood, shared syringes, and mother's milk, but never through casual touch.",
+   "ex": "You cannot catch HIV by sharing a bench, shaking hands, or eating from the same plate with an infected person.",
+   "slip": "Many fear touching an AIDS patient; actually, HIV spreads only through blood and body fluids, not touch or air.",
+   "key": "HIV destroys T-lymphocytes, leaving the body defenceless against infections.",
+   "show": {
+    "k": "compare",
+    "title": "Healthy Immunity | HIV Infection",
+    "a": [
+     "T-lymphocytes",
+     "Antibody production",
+     "Protection"
+    ],
+    "b": [
+     "Abundant in blood",
+     "Fights off invading germs",
+     "Body resists common diseases"
+    ],
+    "c": [
+     "Destroyed by HIV",
+     "Fails to defend body",
+     "Simple infections become deadly"
+    ]
+   },
+   "p": 34,
+   "pic": {
+    "f": "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p/p/1-64-c5be8ad8.jpg",
+    "p": 34,
+    "w": 720,
+    "h": 582,
+    "cap": "Microscopic view of HIV virus"
+   }
+  },
+  {
+   "h": "HIV-infected people can remain symptom-free for a decade while acting as silent carriers",
+   "t": "Observe a healthy-looking person walking down the street who may carry a dangerous virus inside their bloodstreams. For the first 5 to 10 years after contracting the human immunodeficiency virus (HIV), patients often show no physical signs of illness. During this long hidden period, these infected people feel completely well yet act as unaware carriers who can transmit the virus to others. We call this the asymptomatic incubation phase.",
+   "ex": "An infected donor in a rural clinic gives blood feeling perfectly strong, unaware the virus is waiting to develop.",
+   "slip": "Many think infected people always look sick, but carriers can feel healthy for ten years.",
+   "key": "HIV-infected people show no symptoms for years while acting as silent carriers.",
+   "show": {
+    "k": "flow",
+    "title": "The silent carrier phase",
+    "a": [
+     "Initial infection",
+     "Years 1 to 10",
+     "Carrier state",
+     "Hidden spread"
+    ],
+    "b": [
+     "Virus enters blood",
+     "No visible symptoms appear",
+     "Person feels completely healthy",
+     "Can infect others unknowingly"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "Regular exercise keeps your body strong.",
+   "t": "Walking 8,000 to 10,000 steps daily keeps your heart, lungs, and blood vessels healthy. Exercise stimulates the nervous system, improves digestion, and boosts blood circulation. Physical effort builds muscle strength, while 8 to 9 hours of sleep lets body tissues recover. You can also rest your brain through a change of work, like gardening or drawing. Combining daily movement with sufficient sleep ensures a long, energetic, disease-free life.",
+   "ex": "Playing football for an hour after school sharpens your mind and improves digestion for night study.",
+   "slip": "Some think resting means doing nothing at all; actually, switching to a pleasant activity like gardening rests the mind.",
+   "key": "Walk 8,000 steps daily and get enough sleep for a healthy life.",
+   "show": {
+    "k": "bars",
+    "title": "Daily Sleep Needed by Age",
+    "a": [
+     "Adults",
+     "Teens",
+     "Children"
+    ],
+    "b": [
+     "6",
+     "8",
+     "10"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Experimental bone marrow transplants can completely cure some AIDS patients",
+   "t": "Visit advanced medical research laboratories where hematologists test daring procedures to rebuild ruined immune systems. By replacing a patient's diseased white blood cell-producing tissue with healthy donor bone marrow, doctors can sometimes wipe out the virus entirely. While this complex operation is still being tested, experimental bone marrow transplantation has successfully cured a small number of AIDS patients. We call this radical treatment a cellular immune replacement.",
+   "ex": "A specialized clinic in Berlin successfully cured a leukemia patient of HIV using a specific rare donor bone marrow transplant.",
+   "slip": "Some believe AIDS can never be cured under any circumstance, but rare bone marrow treatments have achieved complete recovery.",
+   "key": "Experimental bone marrow transplants can completely cure select AIDS patients.",
+   "show": {
+    "k": "flow",
+    "title": "Bone marrow cure process",
+    "a": [
+     "Diseased marrow",
+     "Surgical removal",
+     "Healthy donor cells",
+     "Complete cure"
+    ],
+    "b": [
+     "Infected blood cells formed",
+     "Clearing old marrow",
+     "Transplanting clean tissue",
+     "Virus eradicated in rare cases"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Oral medicines keep AIDS under control without providing a complete cure",
+   "t": "Talk to clinical specialists who manage chronic viral patients with daily pharmaceutical regimens. While a permanent cure remains difficult for most, modern antiviral tablets taken by mouth suppress the virus from multiplying in the bloodstream. These maintenance drugs allow patients to live long lives, though they do not completely eradicate the disease from the body. We call these treatments antiretroviral therapy.",
+   "ex": "An HIV-positive patient in Dhaka takes daily antiviral pills to maintain a healthy immune cell count for years.",
+   "slip": "Many think taking medicine for AIDS means the disease is permanently gone, but pills only control the virus.",
+   "key": "Oral medicines control AIDS symptoms and prolong life without curing it.",
+   "show": {
+    "k": "formula",
+    "title": "Oral medicine action",
+    "a": [
+     "Treatment",
+     "Effect",
+     "Limitation"
+    ],
+    "b": [
+     "Daily oral tablets",
+     "Suppresses viral multiplication",
+     "Does not cure disease"
+    ],
+    "c": [
+     "Antiviral drugs",
+     "Keeps viral load low",
+     "Requires lifelong intake"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Muscular activity is essential for maintaining overall human body health",
+   "t": "Feel your biceps harden when you lift a heavy school bag or push open a heavy iron gate. When you contract and move your skeletal muscles regularly, blood circulation increases, delivering fresh oxygen and nutrients to every organ. This physical exertion tones your tissues, strengthens your heart, and prevents sluggishness. We call this vital health maintenance regular muscular activity.",
+   "ex": "Students who walk briskly and play football after classes maintain stronger physiques than those who sit studying all day.",
+   "slip": "Some think resting all day keeps the body safe, but muscles weaken rapidly without active movement.",
+   "key": "Muscular activity boosts blood flow and maintains overall physical health.",
+   "show": {
+    "k": "flow",
+    "title": "Benefits of muscle movement",
+    "a": [
+     "Muscles contract",
+     "Blood circulation rises",
+     "Oxygen delivered",
+     "Strong body"
+    ],
+    "b": [
+     "Physical work or exercise",
+     "Heart pumps faster",
+     "Tissues receive nutrients",
+     "Overall health improves"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Physical exercise must match your age, body structure, and general health",
+   "t": "Compare how an elderly grandparent walks in the morning garden versus how a teenager sprints across a soccer field. A heavy weightlifting routine that builds muscle for a strong young adult would injure the joints of a growing child or a frail person. Therefore, physical exercise should be chosen carefully based on age, skeletal body structure, and general medical health. We call this personalized fitness planning.",
+   "ex": "A doctor advises an older patient in Sylhet to do gentle yoga stretching instead of heavy gym workouts.",
+   "slip": "Many think everyone should do the same intense workout, but exercise must fit individual body limits.",
+   "key": "Choose exercises matching your age, body build, and health condition.",
+   "show": {
+    "k": "tree",
+    "title": "Factors for choosing exercise",
+    "a": [
+     "Age",
+     "Body structure",
+     "General health"
+    ],
+    "b": [
+     "Child, adult, or elderly person",
+     "Slim, heavy, tall, or short frame",
+     "Heart condition or joint strength"
+    ]
+   },
+   "p": 36
+  },
+  {
+   "h": "Night-shift workers must get their daily rest during daylight hours",
+   "t": "Observe factory security guards, hospital nurses, and journalists who spend the dark night hours awake working under bright lights. Because the human body requires deep sleep to repair tissues and balance hormones, working through the night disrupts natural biological rhythms. To stay healthy, people who work night shifts must ensure they sleep soundly during daytime hours in a quiet, dark room. We call this adjusted rest scheduling.",
+   "ex": "A security guard working night shifts at a Dhaka garment factory sleeps in a darkened room every morning.",
+   "slip": "Some think night workers do not need daytime sleep, but recovery rest is vital for their organs.",
+   "key": "People working at night must get their required rest during daytime hours.",
+   "show": {
+    "k": "compare",
+    "title": "Day worker schedule | Night worker schedule",
+    "a": [
+     "Active hours",
+     "Rest hours",
+     "Biological challenge"
+    ],
+    "b": [
+     "Daytime work",
+     "Nighttime sleep",
+     "Natural circadian cycle"
+    ],
+    "c": [
+     "Nighttime work",
+     "Daytime sleep",
+     "Counter-natural schedule"
+    ]
+   },
+   "p": 36
+  },
+  {
+   "h": "Carrots are rich in carotene, which the body converts into vitamin A",
+   "t": "Slice open a bright orange carrot in your kitchen and look at its vibrant colored flesh. Carrots mainly contain a natural pigment called carotene, which gives the vegetable its striking orange hue. When you eat carrots, your digestive system absorbs this carotene and transforms it into vitamin A to protect your eyesight. We call carotene a vital plant-based vitamin precursor.",
+   "ex": "Children in rural Bangladesh are given mashed carrots and sweet potatoes to prevent night blindness.",
+   "slip": "Many think carrots contain ready-made vitamins directly, but the body converts carotene into vitamin A.",
+   "key": "Carrots contain carotene, which your body turns into vitamin A.",
+   "show": {
+    "k": "flow",
+    "title": "Carotene conversion in the body",
+    "a": [
+     "Eating carrots",
+     "Absorbing carotene",
+     "Liver conversion",
+     "Healthy eyesight"
+    ],
+    "b": [
+     "Chewing orange vegetable",
+     "Nutrient enters blood",
+     "Turns into vitamin A",
+     "Protects vision in dim light"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Vitamins A, D, E, and K dissolve in fats within the human body",
+   "t": "Mix a spoonful of oil with water in a glass and notice how certain substances dissolve easily in the oil layer while rejecting the water. Inside your digestive system, specific nutrients require dietary fats to travel across your intestinal walls and store in your liver and fatty tissues. These essential fat-soluble vitamins in the human body include vitamins A, D, E, and K. We call these organic compounds lipid-soluble vitamins.",
+   "ex": "Cooking vegetables with a little soybean oil helps your body absorb fat-soluble vitamins effectively.",
+   "slip": "Some believe all vitamins dissolve in water, but vitamins A, D, E, and K need fats for absorption.",
+   "key": "Vitamins A, D, E, and K are fat-soluble nutrients stored in body tissues.",
+   "show": {
+    "k": "parts",
+    "title": "Fat-soluble vitamins list",
+    "a": [
+     "Vitamin A",
+     "Vitamin D",
+     "Vitamin E",
+     "Vitamin K"
+    ],
+    "b": [
+     "Protects vision and skin",
+     "Builds strong bones",
+     "Acts as antioxidant",
+     "Aids blood clotting"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "A diet rich in home-cooked meals, fresh fruits, and fiber keeps skin smooth and fresh",
+   "t": "Observe the healthy, glowing complexion of someone who eats wholesome meals prepared at home rather than oily processed snacks. Fresh fruits, vegetables, fish, and fiber-rich foods provide antioxidants and clean water that nourish skin cells from within. By eating these balanced, proper quantities of natural foods daily, you maintain smooth and fresh skin. We call this wholesome regimen a skin-health diet.",
+   "ex": "Eating fresh papaya, green leafy vegetables, and small river fish daily helps teenagers maintain clear facial skin.",
+   "slip": "Many think expensive artificial cosmetic creams alone create healthy skin, but internal diet is what truly keeps skin fresh.",
+   "key": "Home-cooked meals, fresh fruits, and fiber-rich foods maintain smooth skin.",
+   "show": {
+    "k": "tree",
+    "title": "Foods for smooth and fresh skin",
+    "a": [
+     "Home-cooked meals",
+     "Fresh fruits and vegetables",
+     "Fish and fiber foods"
+    ],
+    "b": [
+     "Balanced nutrition without excess oil",
+     "Vitamins and natural water",
+     "Omega oils and smooth digestion"
+    ]
+   },
+   "p": 37
+  }
+ ],
+ "words": [
+  {
+   "w": "Digestion",
+   "m": "Breaking down food into simple substances."
+  },
+  {
+   "w": "Assimilation",
+   "m": "Absorbed food becoming part of body cells."
+  },
+  {
+   "w": "Kilocalorie",
+   "m": "A unit used to measure energy in food."
+  },
+  {
+   "w": "Amino Acid",
+   "m": "The building blocks that make up proteins."
+  },
+  {
+   "w": "Lipids",
+   "m": "Fats and oils that store energy."
+  },
+  {
+   "w": "Antioxidant",
+   "m": "Substances that protect cells from damage."
+  },
+  {
+   "w": "Hemoglobin",
+   "m": "The protein in red blood cells that carries oxygen."
+  },
+  {
+   "w": "Roughage",
+   "m": "Plant fiber that helps digestion and prevents constipation."
+  },
+  {
+   "w": "BMI",
+   "m": "A measure of body fat based on height and weight."
+  },
+  {
+   "w": "Balanced Diet",
+   "m": "A diet containing all seven food elements in correct proportions."
+  },
+  {
+   "w": "Preservation",
+   "m": "Methods used to stop food from rotting."
+  },
+  {
+   "w": "Addiction",
+   "m": "A physical or mental dependency on a harmful substance."
+  },
+  {
+   "w": "HIV",
+   "m": "A virus that destroys the body's disease-fighting ability."
+  },
+  {
+   "w": "Immunity",
+   "m": "The body's natural ability to resist germs."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the primary function of carbohydrates?",
+   "a": "To provide quick energy for the body."
+  },
+  {
+   "q": "How much energy does 1 gram of fat provide?",
+   "a": "9 kcal."
+  },
+  {
+   "q": "What happens if you lack Vitamin A?",
+   "a": "Night blindness and skin problems."
+  },
+  {
+   "q": "Which vitamin is synthesized by sunlight?",
+   "a": "Vitamin D."
+  },
+  {
+   "q": "What are the building blocks of protein?",
+   "a": "Amino acids."
+  },
+  {
+   "q": "What causes scurvy?",
+   "a": "Vitamin C deficiency."
+  },
+  {
+   "q": "Which mineral is vital for hemoglobin?",
+   "a": "Iron."
+  },
+  {
+   "q": "What is the main function of roughage?",
+   "a": "To help digestion and prevent constipation."
+  },
+  {
+   "q": "What is the healthy BMI range?",
+   "a": "18.5 to 24.9."
+  },
+  {
+   "q": "Why is fast food unhealthy?",
+   "a": "It lacks vitamins and has too much sugar and fat."
+  },
+  {
+   "q": "What is the main cause of food spoilage?",
+   "a": "Germs like bacteria and fungi."
+  },
+  {
+   "q": "How does smoking affect the blood?",
+   "a": "It reduces the oxygen-carrying capacity of hemoglobin."
+  },
+  {
+   "q": "How is HIV transmitted?",
+   "a": "Through blood, semen, and other body fluids."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which food component provides the most energy per gram?",
+   "o": [
+    "Carbohydrates",
+    "Proteins",
+    "Fats",
+    "Vitamins"
+   ],
+   "a": 2,
+   "why": "Fats provide 9 kcal/g, while carbohydrates and proteins provide only 4 kcal/g.",
+   "p": 10,
+   "lv": 2,
+   "s": 7
+  },
+  {
+   "q": "What is the main role of cellulose in the diet?",
+   "o": [
+    "Providing energy",
+    "Building muscle",
+    "Preventing constipation",
+    "Absorbing vitamins"
+   ],
+   "a": 2,
+   "why": "Cellulose is an indigestible fiber that helps move food through the digestive system.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "If an adult woman needs 2000 kcal, how many grams of fat would provide 900 kcal?",
+   "o": [
+    "100g",
+    "200g",
+    "10g",
+    "50g"
+   ],
+   "a": 0,
+   "why": "Since 1g of fat equals 9 kcal, 900 kcal / 9 kcal/g = 100g.",
+   "p": 10,
+   "lv": 3,
+   "s": 7
+  },
+  {
+   "q": "Which vitamin is synthesized in the skin?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin C"
+   ],
+   "a": 1,
+   "why": "Vitamin D is produced in the skin when exposed to ultraviolet rays from sunlight.",
+   "p": 13,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "What happens if you have a long-term deficiency of fatty substances?",
+   "o": [
+    "Skin becomes dry and rough",
+    "Increased muscle growth",
+    "Better eyesight",
+    "Faster digestion"
+   ],
+   "a": 0,
+   "why": "Fats keep the skin smooth; without them, the skin loses moisture and becomes rough.",
+   "p": 12,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "Which vitamin deficiency is most likely if someone has pale skin and poor appetite, but consumes enough protein?",
+   "o": [
+    "Vitamin C",
+    "Vitamin B6 and B12",
+    "Calcium",
+    "Vitamin B3"
+   ],
+   "a": 1,
+   "why": "B6 and B12 are specifically linked to appetite and nerve health. B3 is mainly for skin, but the combination of appetite loss points to B6/B12.",
+   "p": 15,
+   "lv": 3,
+   "s": 16
+  },
+  {
+   "q": "Why is it better to eat a raw guava than boiled vegetables for Vitamin C intake?",
+   "o": [
+    "Boiling destroys Vitamin C",
+    "Guava has more protein",
+    "Boiling adds too much sugar",
+    "Vegetables have no Vitamin C"
+   ],
+   "a": 0,
+   "why": "Vitamin C is heat-sensitive and destroyed by cooking. The tempting wrong answer is that vegetables lack it, but they often contain it until boiled.",
+   "p": 16,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "If a student feels tired and has headaches, which mineral should they add to their diet?",
+   "o": [
+    "Calcium",
+    "Phosphorus",
+    "Iron",
+    "Fiber"
+   ],
+   "a": 2,
+   "why": "Iron is essential for hemoglobin to carry oxygen; fatigue and headaches are classic signs of low oxygen transport. Calcium is for bones, not oxygen.",
+   "p": 16,
+   "lv": 3,
+   "s": 19
+  },
+  {
+   "q": "Why are small fish with bones an excellent source of minerals?",
+   "o": [
+    "They are cheaper than milk",
+    "They contain both calcium and phosphorus",
+    "They provide energy directly",
+    "They prevent dehydration"
+   ],
+   "a": 1,
+   "why": "Small fish eaten whole provide the structural minerals (calcium and phosphorus) needed for bones. Cost is not the primary nutritional reason.",
+   "p": 17,
+   "lv": 2,
+   "s": 21
+  },
+  {
+   "q": "A person faints on a hot day. What is the most likely cause related to body function?",
+   "o": [
+    "Lack of roughage",
+    "Excessive protein intake",
+    "Dehydration causing circulation failure",
+    "Low vitamin intake"
+   ],
+   "a": 2,
+   "why": "Water acts as a solvent for blood circulation; losing too much causes fainting. Roughage is for digestion, not immediate circulation.",
+   "p": 18,
+   "lv": 3,
+   "s": 23
+  },
+  {
+   "q": "Why is eating an apple with its peel better than drinking apple juice?",
+   "o": [
+    "The peel has more energy",
+    "The peel provides roughage",
+    "The juice has no vitamins",
+    "The juice causes constipation"
+   ],
+   "a": 1,
+   "why": "Roughage is found in plant cell walls (peel) and acts like a broom for the gut. Juice lacks this fiber.",
+   "p": 19,
+   "lv": 2,
+   "s": 25
+  },
+  {
+   "q": "Calculate the BMI of a person weighing 60 kg with a height of 1.5 meters.",
+   "o": [
+    "26.7",
+    "40.0",
+    "22.5",
+    "15.0"
+   ],
+   "a": 0,
+   "why": "BMI = 60 / (1.5 * 1.5) = 60 / 2.25 = 26.7. The student must use the formula correctly.",
+   "p": 20,
+   "lv": 3,
+   "s": 27
+  },
+  {
+   "q": "Which food group should form the base of your diet according to the food pyramid?",
+   "o": [
+    "Fats",
+    "Proteins",
+    "Carbohydrates",
+    "Vitamins"
+   ],
+   "a": 2,
+   "why": "Carbohydrates are at the base because they are needed in large quantities for energy. Fats are at the top.",
+   "p": 24,
+   "lv": 1,
+   "s": 31
+  },
+  {
+   "q": "What is the primary function of fiber in the human body?",
+   "o": [
+    "Providing energy for muscles",
+    "Regulating body temperature",
+    "Cleaning the digestive system",
+    "Building hemoglobin"
+   ],
+   "a": 2,
+   "why": "Fiber is not a nutrient that provides energy; its role is to regulate and clean the gut. Energy comes from carbs/fats.",
+   "p": 19,
+   "lv": 1,
+   "s": 25
+  },
+  {
+   "q": "Why is it a mistake to skip breakfast?",
+   "o": [
+    "It is the most important meal to start the day",
+    "It makes you gain weight",
+    "It is the most expensive meal",
+    "It prevents you from eating dinner"
+   ],
+   "a": 0,
+   "why": "Breakfast provides the necessary start to the day's metabolism. Skipping it is a common planning error.",
+   "p": 25,
+   "lv": 1,
+   "s": 33
+  },
+  {
+   "q": "Why is fast food bad for children?",
+   "o": [
+    "It has too many vitamins",
+    "It causes obesity",
+    "It is too expensive",
+    "It makes you sleep too much"
+   ],
+   "a": 1,
+   "why": "Fast food lacks nutrition and leads to obesity, which is a major health risk for children.",
+   "p": 26,
+   "lv": 2,
+   "s": 34
+  },
+  {
+   "q": "Which method stops germ growth by removing moisture?",
+   "o": [
+    "Freezing",
+    "Refrigeration",
+    "Drying",
+    "Adding sugar"
+   ],
+   "a": 2,
+   "why": "Drying removes the water that bacteria and fungi need to grow.",
+   "p": 27,
+   "lv": 1,
+   "s": 38
+  },
+  {
+   "q": "What is the danger of using calcium carbide on fruit?",
+   "o": [
+    "It makes fruit too sweet",
+    "It creates toxic acetylene gas",
+    "It kills all vitamins",
+    "It makes the fruit rot faster"
+   ],
+   "a": 1,
+   "why": "Calcium carbide reacts to form acetylene gas, which leaves harmful chemicals in the fruit.",
+   "p": 29,
+   "lv": 2,
+   "s": 46
+  },
+  {
+   "q": "How does smoking affect the blood?",
+   "o": [
+    "It increases oxygen",
+    "It makes blood thicker",
+    "It reduces oxygen-carrying capacity",
+    "It turns blood into fat"
+   ],
+   "a": 2,
+   "why": "Toxic gases in smoke bind to hemoglobin, preventing it from carrying oxygen effectively.",
+   "p": 29,
+   "lv": 2,
+   "s": 50
+  },
+  {
+   "q": "Which of these is a true statement about HIV?",
+   "o": [
+    "It spreads by touch",
+    "It spreads by mosquitoes",
+    "It spreads through blood",
+    "It spreads by eating together"
+   ],
+   "a": 2,
+   "why": "HIV is transmitted through specific body fluids like blood, not by casual contact.",
+   "p": 34,
+   "lv": 2,
+   "s": 64
+  }
+ ],
+ "fill": [
+  {
+   "t": "Carbohydrates are the primary source of ___ for the human body.",
+   "o": [
+    "energy",
+    "protein",
+    "vitamins"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "Fats provide ___ kcal per gram of energy.",
+   "o": [
+    "9",
+    "4",
+    "12"
+   ],
+   "a": 0,
+   "s": 7
+  },
+  {
+   "t": "Proteins are broken down into ___ during digestion.",
+   "o": [
+    "amino acids",
+    "glucose",
+    "fatty acids"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "Vitamin ___ deficiency leads to night blindness.",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Deficiency of Vitamin C causes ___ disease.",
+   "o": [
+    "scurvy",
+    "pellagra",
+    "anaemia"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "___ is the main element of bone and teeth.",
+   "o": [
+    "calcium",
+    "iron",
+    "sodium"
+   ],
+   "a": 0,
+   "s": 21
+  },
+  {
+   "t": "BMI is calculated by dividing weight by height ___.",
+   "o": [
+    "squared",
+    "doubled",
+    "halved"
+   ],
+   "a": 0,
+   "s": 27
+  },
+  {
+   "t": "Fast food often contains excessive ___.",
+   "o": [
+    "sugar",
+    "vitamins",
+    "minerals"
+   ],
+   "a": 0,
+   "s": 34
+  },
+  {
+   "t": "Freezing preserves food at ___ degrees Celsius or below.",
+   "o": [
+    "-18",
+    "0",
+    "10"
+   ],
+   "a": 0,
+   "s": 38
+  },
+  {
+   "t": "___ is a toxic chemical prohibited for food preservation.",
+   "o": [
+    "Formalin",
+    "Vinegar",
+    "Salt"
+   ],
+   "a": 0,
+   "s": 40
+  }
+ ],
+ "match": [
+  [
+   "Carbohydrates",
+   "Quick energy"
+  ],
+  [
+   "Proteins",
+   "Body building"
+  ],
+  [
+   "Fats",
+   "Vitamin storage"
+  ],
+  [
+   "Vitamin A",
+   "Eye health"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Plant Source",
+   "Animal Source"
+  ],
+  "items": [
+   [
+    "Rice",
+    0
+   ],
+   [
+    "Milk",
+    1
+   ],
+   [
+    "Potato",
+    0
+   ],
+   [
+    "Chicken",
+    1
+   ],
+   [
+    "Mustard oil",
+    0
+   ],
+   [
+    "Fish",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps of Nutrition",
+  "items": [
+   "Taking in food",
+   "Digestion",
+   "Absorption",
+   "Assimilation"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim eats a lot of rice but avoids vegetables and fish. He often feels tired and has dry skin.",
+   "parts": [
+    {
+     "q": "Why is Rahim's diet incomplete?",
+     "m": 1,
+     "a": "He lacks essential proteins and vitamins found in fish and vegetables."
+    },
+    {
+     "q": "What role do vegetables play in his health?",
+     "m": 2,
+     "a": "Vegetables provide vitamins and fiber, which prevent diseases and constipation."
+    }
+   ]
+  },
+  {
+   "stem": "A student wants to calculate the energy of their breakfast.",
+   "parts": [
+    {
+     "q": "If breakfast has 50g of carbohydrates and 10g of fat, calculate the total energy.",
+     "m": 3,
+     "a": "Carbs: 50g * 4 = 200 kcal. Fat: 10g * 9 = 90 kcal. Total = 290 kcal."
+    },
+    {
+     "q": "Why is it important to balance these nutrients?",
+     "m": 4,
+     "a": "A balance ensures energy, growth, and disease prevention, as no single nutrient does everything."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim is a 15-year-old student who often feels tired during sports and notices his inner eyelids are very pale. He usually eats only rice and potatoes.",
+   "parts": [
+    {
+     "q": "What is the likely mineral deficiency Rahim has?",
+     "m": 1,
+     "a": "Iron deficiency."
+    },
+    {
+     "q": "Explain why his food choice is insufficient.",
+     "m": 2,
+     "a": "Rice and potatoes are mostly carbohydrates. He lacks iron-rich foods like spinach, liver, or red amaranth needed for hemoglobin."
+    },
+    {
+     "q": "How does this deficiency affect his ability to play sports?",
+     "m": 3,
+     "a": "Low iron means low hemoglobin, which reduces oxygen transport to his muscles, causing fatigue and poor performance."
+    },
+    {
+     "q": "Suggest a plan to improve his health using local foods.",
+     "m": 4,
+     "a": "He should include green leafy vegetables like spine amaranth, lentils, and small fish in his daily meals to provide iron and other essential minerals."
+    }
+   ]
+  },
+  {
+   "stem": "Sumi is 1.6 meters tall and weighs 64 kg. She wants to know if her weight is healthy.",
+   "parts": [
+    {
+     "q": "Calculate Sumi's BMI.",
+     "m": 1,
+     "a": "64 / (1.6 * 1.6) = 25."
+    },
+    {
+     "q": "Is her BMI in the normal range?",
+     "m": 2,
+     "a": "No, the normal range is 18.5 to 24.9. Her BMI of 25 is slightly above the normal range."
+    },
+    {
+     "q": "Why is BMI not a perfect measure of health?",
+     "m": 3,
+     "a": "BMI does not distinguish between muscle mass and fat. A person with high muscle mass might have a high BMI but still be healthy."
+    },
+    {
+     "q": "What advice would you give her regarding her diet?",
+     "m": 4,
+     "a": "She should focus on a balanced diet with more roughage and vegetables, ensure she drinks enough water, and avoid excess fats as per the food pyramid."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim buys mangoes that look very yellow but have no smell and are hard inside. He suspects they were ripened artificially.",
+   "parts": [
+    {
+     "q": "What chemical is likely used?",
+     "m": 1,
+     "a": "Calcium carbide."
+    },
+    {
+     "q": "Why is this harmful?",
+     "m": 2,
+     "a": "It produces acetylene gas, which leaves toxic residues in the body."
+    }
+   ]
+  },
+  {
+   "stem": "A friend offers you a cigarette, saying it helps you relax.",
+   "parts": [
+    {
+     "q": "What is your response?",
+     "m": 1,
+     "a": "I would decline because tobacco contains nicotine and toxic gases."
+    },
+    {
+     "q": "List two health risks of smoking.",
+     "m": 2,
+     "a": "Lung cancer and heart disease."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at your lunch plate today. Which parts are carbohydrates and which are proteins?",
+  "Why do you think people living in very sunny climates might have less risk of Vitamin D deficiency?",
+  "Check the ingredients in your lunch today; does it include items from all four food classes?",
+  "Calculate your own BMI using your current height and weight. Is it in the healthy range?"
+ ],
+ "scenes": [
+  {
+   "m": "lungs",
+   "at": 7,
+   "say": "Watch how oxygen enters to help release energy from the food you eat."
+  },
+  {
+   "m": "plate",
+   "at": 30,
+   "say": "Observe how a balanced plate includes portions of protein, carbohydrates, and vegetables."
+  },
+  {
+   "m": "plate",
+   "at": 34,
+   "say": "Look at the balanced food plate with rice, fish, lentils, and vegetables needed for healthy growth."
+  },
+  {
+   "m": "virus",
+   "at": 64,
+   "say": "Look at the virus structure to see how HIV infects human blood cells."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 1,
+   "title": "What do you do?",
+   "text": "You feel tired and weak after playing football for two hours. What should you do to recover?",
+   "options": [
+    {
+     "t": "Drink only water",
+     "ok": false,
+     "say": "Water hydrates you, but it does not provide the fuel your muscles need to recover."
+    },
+    {
+     "t": "Eat a balanced meal with carbohydrates and protein",
+     "ok": true,
+     "say": "Correct! Carbohydrates provide quick energy and protein helps repair your tired muscles."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 4,
+   "title": "Tap everything that is a source of carbohydrates",
+   "text": "Identify which of these items provide your body with energy.",
+   "options": [
+    {
+     "t": "Rice",
+     "ok": true,
+     "say": "Yes, rice is a major source of starch."
+    },
+    {
+     "t": "Chicken",
+     "ok": false,
+     "say": "Chicken is primarily a source of protein."
+    },
+    {
+     "t": "Potato",
+     "ok": true,
+     "say": "Yes, potatoes are rich in starch."
+    },
+    {
+     "t": "Sugarcane juice",
+     "ok": true,
+     "say": "Yes, this contains sucrose."
+    },
+    {
+     "t": "Butter",
+     "ok": false,
+     "say": "Butter is a source of fat."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 27,
+   "title": "What is your health status?",
+   "text": "You are 1.5 meters tall and weigh 55 kg. Is your weight healthy?",
+   "options": [
+    {
+     "t": "Yes, I am healthy.",
+     "ok": true,
+     "say": "Correct! Your BMI is about 24.4, which is in the healthy range."
+    },
+    {
+     "t": "No, I am underweight.",
+     "ok": false,
+     "say": "Incorrect. Your BMI is well above 18.5."
+    },
+    {
+     "t": "No, I am obese.",
+     "ok": false,
+     "say": "Incorrect. Your BMI is well below 30."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 40,
+   "title": "Tap all safe chemical preservation methods",
+   "text": "Which of these chemical methods are safe for food preservation when used correctly?",
+   "options": [
+    {
+     "t": "Soaking mangoes in 4% to 10% vinegar",
+     "ok": true,
+     "say": "Vinegar is acetic acid which stops bacteria and fungi from growing safely."
+    },
+    {
+     "t": "Adding toxic formalin to fresh fish",
+     "ok": false,
+     "say": "Formalin is a dangerous poison that causes kidney failure and cancer."
+    },
+    {
+     "t": "Preserving fruit juice with sodium benzoate",
+     "ok": true,
+     "say": "Sodium benzoate is a safe preservative salt when used in allowed amounts."
+    },
+    {
+     "t": "Spraying calcium carbide on raw fruits",
+     "ok": false,
+     "say": "Calcium carbide produces toxic acetylene ethanol which damages internal organs."
+    },
+    {
+     "t": "Soaking vegetables in concentrated salt brine",
+     "ok": true,
+     "say": "High salt concentration removes water from germ cells through exosmosis."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 50,
+   "title": "Smoking around family",
+   "text": "Rahim smokes cigarettes inside his house near his younger sister. What happens to his sister?",
+   "options": [
+    {
+     "t": "She is completely safe because she is not holding the cigarette.",
+     "ok": false,
+     "say": "Secondhand smoke carries toxic nicotine and carbon monoxide into her lungs as well."
+    },
+    {
+     "t": "She breathes in secondhand smoke which harms her lungs and oxygen levels.",
+     "ok": true,
+     "say": "Non-smokers who inhale secondhand smoke face severe risks of bronchitis and lung disease."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.815,
+   "k": "q",
+   "i": 1
+  },
+  {
+   "p": 16,
+   "x": 0.144,
+   "y": 0.526,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 20,
+   "x": 0.42,
+   "y": 0.295,
+   "k": "q",
+   "i": 11
+  },
+  {
+   "p": 21,
+   "x": 0.415,
+   "y": 0.788,
+   "k": "3d",
+   "i": 1
+  },
+  {
+   "p": 24,
+   "x": 0.488,
+   "y": 0.434,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 26,
+   "x": 0.14,
+   "y": 0.455,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 34,
+   "x": 0.735,
+   "y": 0.475,
+   "k": "3d",
+   "i": 3
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Your textbook organizes science knowledge into eleven distinct chapters.",
+   "pages": [
+    5,
+    14
+   ]
+  },
+  {
+   "at": 16,
+   "h": "Vitamins B3, B6, and B12 keep our nerves and blood healthy.",
+   "pages": [
+    15,
+    25
+   ]
+  },
+  {
+   "at": 34,
+   "h": "Fast food lacks nutrition and harms your body.",
+   "pages": [
+    26,
+    37
+   ]
+  }
+ ]
+}

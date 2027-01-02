@@ -1,0 +1,2068 @@
+{
+ "book": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB",
+ "no": 1,
+ "title": "Physical Quantities and Their Measurements",
+ "lang": "en",
+ "from": 6,
+ "to": 35,
+ "by": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+ "checkedBy": "gemini-3.1-flash-lite, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T17:06:40.534Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Why do we need exact measurements instead of just guessing how hot or heavy things are when doing science?",
+ "goal": "You can explain the history and scope of physics, identify fundamental and derived physical quantities, and state exact SI unit definitions.",
+ "summary": [
+  {
+   "h": "Science is how we learn about the world through observation and logic",
+   "t": "Think about how you know if a mango is ripe by its color and smell. Science is just a formal way of doing this using observation, logic, and experiments. We look at nature, think why it happens, and then test our ideas. This is the true essence of science that helps us understand everything around us.",
+   "ex": "When you see a light bulb flicker, you check the switch and the wire to find the cause. That is science in your own home.",
+   "slip": "People think science is just memorizing facts. It is actually a way of thinking and testing ideas.",
+   "key": "Science is observing, thinking, and testing.",
+   "show": {
+    "k": "flow",
+    "title": "The scientific process",
+    "a": [
+     "Observation",
+     "Logic",
+     "Experiment",
+     "Understanding"
+    ],
+    "b": [
+     "Notice something happening",
+     "Think about why it happens",
+     "Test your idea in a lab",
+     "Know the truth of nature"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "An atomic clock measures time with extreme precision",
+   "t": "Imagine a wall clock that loses one second every day. Scientists need much better accuracy for experiments and GPS navigation. They use atomic clocks that track the vibrations of atoms instead of swinging pendulums. These clocks are so precise they would not lose a second for millions of years.",
+   "ex": "The GPS on your phone uses signals from satellites that carry atomic clocks to tell you exactly where you are.",
+   "slip": "Some think all clocks are equally accurate. In reality, the method of counting time determines the precision.",
+   "key": "Atomic clocks use atomic vibrations for perfect time.",
+   "p": 6,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-1-d0211968.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 459,
+    "cap": "An atomic clock for measuring time accurately"
+   }
+  },
+  {
+   "h": "Physics grows through the work of theorists and experimentalists",
+   "t": "Physics is not just one person's work; it is a team effort across generations. Theoretical scientists use math to predict how nature behaves before we see it. Experimental scientists build machines to test those predictions in the real world. Together, they expand our knowledge of the universe.",
+   "ex": "Einstein predicted gravity bends light using math, and later, astronomers proved it by watching stars during an eclipse.",
+   "slip": "Students think physics is only done in labs. It is actually a mix of deep thinking and physical testing.",
+   "key": "Theory predicts and experiments prove.",
+   "show": {
+    "k": "tree",
+    "title": "How physics advances",
+    "a": [
+     "Theoretical Physics",
+     "Experimental Physics"
+    ],
+    "b": [
+     "Using math to predict laws",
+     "Testing laws in the laboratory"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "We measure physical quantities to describe the world",
+   "t": "Everything you can measure, like length, mass, or time, is a physical quantity. To describe a mango, you say its mass is 200 grams. Without these numbers, we cannot communicate clearly about the world. We will learn how to define, measure, and change units for these quantities.",
+   "ex": "When you buy rice at the market in Dhaka, you ask for a specific mass in kilograms.",
+   "slip": "Some think a number alone is enough. A measurement is meaningless without a unit like meters or seconds.",
+   "key": "Physical quantity = Number × Unit.",
+   "show": {
+    "k": "parts",
+    "title": "A physical measurement",
+    "a": [
+     "200",
+     "grams"
+    ],
+    "b": [
+     "The numerical value",
+     "The unit of measurement"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Physics is the fundamental branch of science studying matter and energy",
+   "t": "Look around you at the visible things and tiny particles like atoms and electrons. The branch of science that tries to understand matter, energy, and their interactions is called physics. Because other sciences are built upon its foundation, physics is the most fundamental branch of science.",
+   "ex": "Studying how an electric fan uses electrical energy to move air involves physics.",
+   "slip": "Some think physics only studies large machines, but it also studies subatomic particles like electrons and quarks.",
+   "key": "Physics is the fundamental study of matter, energy, and their interactions.",
+   "show": {
+    "k": "tree",
+    "title": "Branches of Science",
+    "a": [
+     "Physics",
+     "Chemistry",
+     "Biology"
+    ],
+    "b": [
+     "Matter and energy",
+     "Based on physics",
+     "Based on chemistry and physics"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Classical physics and modern physics divide the study of nature",
+   "t": "Drop a cricket ball or boil a kettle of water on a stove. These familiar things move at everyday speeds and follow rules established centuries ago. Classical physics explains their motion, sound, heat, light, and magnetism through direct observations. However, tiny atoms and objects travelling near light speed behave in surprising new ways. Physicists created modern physics using quantum theory and relativity to explain this tiny world.",
+   "ex": "A diesel engine in a river launch uses classical thermodynamics to turn propellers. Microchips in your smartphone depend entirely on modern quantum physics.",
+   "slip": "Many believe classical physics is outdated and wrong today. In fact, it remains completely accurate for ordinary objects and everyday speeds.",
+   "key": "Classical physics studies everyday objects, while modern physics studies the atomic and relativistic realm.",
+   "show": {
+    "k": "tree",
+    "title": "Divisions of Physics",
+    "a": [
+     "Classical Physics",
+     "Modern Physics"
+    ],
+    "b": [
+     "Mechanics, heat, sound, light, magnetism",
+     "Quantum theory and relativity"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Physics branches out to explain different parts of our world",
+   "t": "Physics is not just one subject; it connects with other sciences to explain complex systems. When physics meets biology, we study life; when it meets stars, we study the universe. These interdisciplinary fields help us understand everything from the human body to distant galaxies. We call these fields astrophysics, biophysics, chemical physics, geophysics, and medical physics.",
+   "ex": "Doctors in Dhaka use medical physics to treat patients with X-ray machines and radiation therapy.",
+   "key": "Physics connects with all sciences to explain nature.",
+   "show": {
+    "k": "tree",
+    "title": "Interdisciplinary Physics",
+    "a": [
+     "Astrophysics",
+     "Biophysics",
+     "Chemical Physics",
+     "Geophysics",
+     "Medical Physics"
+    ],
+    "b": [
+     "Stars and planets",
+     "Living organisms",
+     "Molecular reactions",
+     "Earth structure",
+     "Hospital equipment"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Modern physics explores the tiny world of atoms and the vast universe",
+   "t": "Modern physics relies on two big ideas: quantum mechanics for the tiny and relativity for the huge. It looks at the building blocks of matter like particles and nuclei. By studying these, we understand how solid objects and molecules behave. This field includes atomic, nuclear, solid-state, and particle physics.",
+   "ex": "Your smartphone screen uses solid-state physics to show clear images.",
+   "key": "Modern physics uses quantum mechanics and relativity.",
+   "show": {
+    "k": "parts",
+    "title": "Modern Physics Pillars",
+    "a": [
+     "Quantum Mechanics",
+     "Relativity",
+     "Atomic Physics",
+     "Nuclear Physics",
+     "Solid-state Physics"
+    ],
+    "b": [
+     "Tiny particles",
+     "Gravity and space",
+     "Electron orbits",
+     "The nucleus",
+     "Crystal structures"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Early civilizations contributed to the initial stage of science",
+   "t": "Look back at ancient times when Greek, Indian, Chinese, and Muslim scholars observed the stars and nature. Thales predicted a solar eclipse, Pythagoras studied geometry, Democritus proposed atoms, and Aryabhata introduced zero. This organized curiosity formed the initial stage of science.",
+   "ex": "Al-Khwarizmi wrote Al-Jabr, which gave us modern algebra.",
+   "slip": "Ancient science was not just guesswork; scholars like Aryabhata used systematic observations and mathematics.",
+   "key": "Ancient Greek, Indian, Chinese, and Muslim civilizations built the early foundations of science.",
+   "show": {
+    "k": "time",
+    "title": "Early Discoveries",
+    "a": [
+     "624 BC",
+     "527 BC",
+     "460 BC"
+    ],
+    "b": [
+     "Thales predicts solar eclipse",
+     "Pythagoras studies geometry",
+     "Democritus proposes atoms"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-8-69b9e05a.jpg",
+    "p": 10,
+    "w": 720,
+    "h": 445,
+    "cap": "Archimedes and Al-Khwarizmi"
+   }
+  },
+  {
+   "h": "Ancient thinkers first tried to explain what the world is made of",
+   "t": "Long ago, people looked at nature and guessed its composition. Aristotle suggested that everything we see is made of four elements: earth, water, air, and fire. While this was not scientifically accurate, it was an early attempt to classify matter. It shows how humans have always been curious about the world around them.",
+   "ex": "Think of a burning candle: Aristotle would say it has fire, air, and wax as earth.",
+   "key": "Aristotle proposed four basic elements for all matter.",
+   "show": {
+    "k": "parts",
+    "title": "Aristotle's Four Elements",
+    "a": [
+     "Earth",
+     "Water",
+     "Air",
+     "Fire"
+    ],
+    "b": [
+     "Solid ground",
+     "Liquid seas",
+     "Invisible gas",
+     "Burning energy"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The European Renaissance built experimental science and mechanics",
+   "t": "Look at the stars gliding across the clear night sky. People once believed our stationary Earth sat at the center of everything. Copernicus used geometric models to show planets actually revolve around the Sun. Galileo tested these ideas by dropping weights and watching moons through a telescope. Then Isaac Newton discovered universal gravity and mechanics to explain how forces create motion. This breakthrough started modern experimental science through careful testing rather than blind belief.",
+   "ex": "Dropping a stone from a Dhaka rooftop follows Newton's exact gravitational laws discovered during this era.",
+   "slip": "Some think Galileo merely imagined falling objects. He actually timed rolling balls repeatedly using water clocks.",
+   "key": "Experimental observation and Newtonian mechanics transformed scientific discovery during the Renaissance.",
+   "show": {
+    "k": "time",
+    "title": "Milestones of the Scientific Revolution",
+    "a": [
+     "1543",
+     "1632",
+     "1687"
+    ],
+    "b": [
+     "Copernicus shows planets orbit Sun",
+     "Galileo uses experimental observations",
+     "Newton publishes laws of gravity"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Early scientists used observation to understand the sky and liquids",
+   "t": "Ancient scholars made bold discoveries by watching nature closely. Aristarchus suggested the Earth moves around the Sun, not the other way around. Archimedes found that objects float in liquids because of an upward force, and he used mirrors to focus sunlight. These ideas laid the groundwork for future scientific inquiry.",
+   "ex": "When you jump into a pond in your village, you feel the buoyant force pushing you up.",
+   "key": "Archimedes and Aristarchus used observation to explain nature.",
+   "p": 11
+  },
+  {
+   "h": "Great thinkers advanced mathematics, astronomy, and the study of light",
+   "t": "Knowledge grew as scholars in India and the Middle East made new discoveries. Brahmagupta and Bhaskara solved complex problems in mathematics and mapped the stars. Ibn al-Haytham studied how we see, becoming the architect of optics. Their work helped bridge the gap between ancient guesses and modern science.",
+   "ex": "Every time you use a camera or glasses, you are using the principles of optics from Ibn al-Haytham.",
+   "key": "Math, astronomy, and optics grew through these scholars.",
+   "show": {
+    "k": "tree",
+    "title": "Contributions to Science",
+    "a": [
+     "Brahmagupta",
+     "Bhaskara",
+     "Ibn al-Haytham"
+    ],
+    "b": [
+     "Mathematics",
+     "Astronomy",
+     "Optics"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The nineteenth century united electricity and magnetism into waves",
+   "t": "Rub a plastic comb on dry hair and watch it attract small paper scraps. In 1800, Alessandro Volta created the battery to push steady electric current through wires. Later, Michael Faraday discovered that moving a magnet near a coil creates electricity. James Clerk Maxwell showed that changing electric and magnetic fields travel together through space. He proved light itself is an electromagnetic wave traveling across the universe.",
+   "ex": "Cell phone towers across Bangladesh send messages by beaming these electromagnetic waves through the air.",
+   "slip": "Many students assume electricity and magnetism are separate forces. They are actually two connected faces of one electromagnetic force.",
+   "key": "Electricity and magnetism join together to form electromagnetic waves like light and radio.",
+   "show": {
+    "k": "flow",
+    "title": "Unification of Electromagnetism",
+    "a": [
+     "Electric Battery",
+     "Electromagnetic Induction",
+     "Maxwell Equations"
+    ],
+    "b": [
+     "Volta produces steady current in 1800",
+     "Faraday generates current from magnets in 1831",
+     "Electricity and magnetism unite as waves in 1864"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Modern physics unlocked the power of atoms and quantum energy",
+   "t": "Warm coals glow red and then bright yellow as heat rises. Classical theories could not explain why hot objects emit light at specific colors. Max Planck showed energy transfers in tiny discrete packets called quanta. Albert Einstein then proved that mass and energy can transform into each other. Ernest Rutherford revealed that atoms contain dense positive nuclei circled by electrons. These discoveries launched modern quantum physics and unlocked immense nuclear energy.",
+   "ex": "The nuclear power plant at Rooppur will turn tiny quantities of uranium fuel into massive electrical power.",
+   "slip": "Some believe converted mass vanishes into nothing. Einstein showed mass changes directly into pure energy following E = mc squared.",
+   "key": "Matter and energy are interchangeable, and atomic energy arrives in tiny quantum packets.",
+   "show": {
+    "k": "formula",
+    "title": "Einstein Mass-Energy Equivalence",
+    "a": [
+     "E",
+     "m",
+     "c"
+    ],
+    "b": [
+     "Released energy",
+     "Mass converted",
+     "Speed of light"
+    ],
+    "c": [
+     "joule (J)",
+     "kilogram (kg)",
+     "meter per second (m/s)"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-14-af9be57a.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 280,
+    "cap": "Copernicus, Galileo, and Newton"
+   }
+  },
+  {
+   "h": "Scientists discovered that energy and electricity shape our world",
+   "t": "In the 18th and 19th centuries, physics moved into the laboratory. Count Rumford proved heat is energy, and Lord Kelvin defined the laws of thermodynamics. Meanwhile, Coulomb measured electric forces, and Oersted showed that electricity creates magnetism. These discoveries showed that unseen forces drive our machines.",
+   "ex": "An electric fan works because electricity creates a magnetic field that turns the motor.",
+   "key": "Heat, electricity, and magnetism are forms of energy.",
+   "show": {
+    "k": "time",
+    "title": "18th and 19th Century Physics",
+    "a": [
+     "1778",
+     "1820",
+     "1850"
+    ],
+    "b": [
+     "Coulomb's electric force",
+     "Oersted's current magnetism",
+     "Kelvin's thermodynamics laws"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The study of atoms revealed the hidden structure of matter",
+   "t": "Scientists began to look inside matter to find its smallest parts. Dalton proposed that everything is made of atoms. Later, Thomson found electrons, and Rutherford discovered the dense nucleus at the center. These steps allowed us to understand how matter is built from tiny, charged particles.",
+   "ex": "The gold foil experiment by Rutherford showed that atoms are mostly empty space with a hard center.",
+   "key": "Atoms contain electrons and a central nucleus.",
+   "show": {
+    "k": "flow",
+    "title": "Discovering the Atom",
+    "a": [
+     "Dalton",
+     "Thomson",
+     "Rutherford"
+    ],
+    "b": [
+     "Proposed atoms",
+     "Found electrons",
+     "Found nucleus"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Quantum theory and radiation changed our view of the universe",
+   "t": "New discoveries in the 20th century showed that nature is stranger than it looks. Bohr used quantum theory to explain why atoms are stable. Scientists like Curie and Becquerel discovered radioactivity, while Röntgen found X-rays. Dirac later predicted antiparticles, showing that matter has a mirror image.",
+   "ex": "Hospitals use X-rays to see inside the human body without surgery.",
+   "key": "Quantum theory and radioactivity define modern physics.",
+   "show": {
+    "k": "tree",
+    "title": "Modern Discoveries",
+    "a": [
+     "Bohr",
+     "Curie/Becquerel",
+     "Röntgen",
+     "Dirac"
+    ],
+    "b": [
+     "Atomic stability",
+     "Radioactivity",
+     "X-rays",
+     "Antiparticles"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-17-0f6f3778.jpg",
+    "p": 13,
+    "w": 720,
+    "h": 277,
+    "cap": "Maxwell, Rutherford, and Marie Curie"
+   }
+  },
+  {
+   "h": "We now study the expansion of the universe and its hidden mass",
+   "t": "Today, we know the universe is expanding from a Big Bang that happened 14 billion years ago. Hubble showed us that galaxies are moving away from each other. However, we can only see 4 percent of the universe; the rest is mysterious dark matter and dark energy.",
+   "ex": "The Higgs Boson, discovered in 2012, helps explain why matter has mass.",
+   "key": "The universe is mostly dark matter and energy.",
+   "show": {
+    "k": "parts",
+    "title": "The Universe Composition",
+    "a": [
+     "Visible Matter",
+     "Dark Matter",
+     "Dark Energy"
+    ],
+    "b": [
+     "4 percent",
+     "Invisible mass",
+     "Invisible force"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Jagadish Chandra Bose pioneered wireless waves and plant electrophysiology",
+   "t": "Ring a wireless doorbell and a chime sounds instantly across the room. In 1895, Acharya Sir Jagadish Chandra Bose sent microwave radio signals through walls in Kolkata. He shrank electromagnetic wavelengths down to millimeters to improve signal detection. He used semiconductor crystal detectors, creating an early forerunner of modern radio receivers. Bose also invented the Cresograph to measure minute movements in living plant tissues. His experiments proved plants respond to external stimuli using electrical impulses, just like animals.",
+   "ex": "Bose demonstrated his wireless spark transmitter publicly at Town Hall in Kolkata without seeking any commercial patent.",
+   "slip": "Many think plants only react chemically to their environment. Bose proved their tissue responses generate measurable electrical signals.",
+   "key": "Jagadish Chandra Bose pioneered millimeter microwave communication and proved plants respond electrically to stimuli.",
+   "show": {
+    "k": "compare",
+    "title": "Wireless Signals | Plant Biology",
+    "a": [
+     "Discovery",
+     "Key Instrument",
+     "Scientific Impact"
+    ],
+    "b": [
+     "Millimeter waves in 1895",
+     "Crystal radio detector",
+     "Pioneered wireless communication"
+    ],
+    "c": [
+     "Electrical response to stimuli",
+     "Cresograph measurement",
+     "Linked plant and animal physiology"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-19-049b1b21.jpg",
+    "p": 15,
+    "w": 393,
+    "h": 525,
+    "cap": "Acharya Sir Jagadish Chandra Bose"
+   }
+  },
+  {
+   "h": "Physics discovers nature laws to create beneficial technology",
+   "t": "Drop a pen and it always falls directly toward the floor. Physics observes such events to discover fundamental rules that never change. First, it seeks the hidden mysteries of particles and universal forces. Next, it tests hypotheses with experiments to confirm mathematical laws of nature. Finally, engineers apply these proven laws to build technologies that improve human life. We must use conscience so new technology helps society without creating pollution.",
+   "ex": "Understanding semiconductor physics allowed scientists to design the silicon processors powering laptops across Bangladesh.",
+   "slip": "Some assume technology is always harmless. Powerful inventions like nuclear energy require careful ethics to prevent pollution and devastation.",
+   "key": "Physics uncovers natural laws and transforms them into helpful technologies with ethical responsibility.",
+   "show": {
+    "k": "flow",
+    "title": "The Three Aims of Physics",
+    "a": [
+     "Uncover Mysteries",
+     "Understand Laws",
+     "Develop Technologies"
+    ],
+    "b": [
+     "Explore forces, atoms, and celestial bodies",
+     "Formulate mathematical rules through experiments",
+     "Build useful tools like medical scanners"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Physics seeks to unify the four fundamental forces of nature",
+   "t": "Everything in the universe happens because of four forces. These are electromagnetic, weak nuclear, gravitational, and strong nuclear forces. Physicists are trying to find one single theory that explains all of them together. This quest for unification is the ultimate goal of modern physics.",
+   "ex": "The strong nuclear force acts like a glue to hold protons and neutrons inside the nucleus.",
+   "key": "Four forces govern all interactions in nature.",
+   "show": {
+    "k": "tree",
+    "title": "Four Fundamental Forces",
+    "a": [
+     "Electromagnetic",
+     "Weak Nuclear",
+     "Gravitational",
+     "Strong Nuclear"
+    ],
+    "b": [
+     "Charges",
+     "Radioactive decay",
+     "Planetary motion",
+     "Holding nuclei"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Matter is built from molecules, atoms, and quarks",
+   "t": "If you zoom into any object, you see molecules made of atoms. Inside atoms, there are nuclei containing protons and neutrons. Even deeper, we find that protons and neutrons are made of tiny particles called quarks. Understanding these tiny parts allows us to build things like transistors for electronics.",
+   "ex": "Semiconductor physics uses these tiny structures to power your computer.",
+   "key": "Matter is made of atoms, which contain quarks.",
+   "show": {
+    "k": "parts",
+    "title": "Structure of Matter",
+    "a": [
+     "Molecule",
+     "Atom",
+     "Nucleus",
+     "Quarks"
+    ],
+    "b": [
+     "Group of atoms",
+     "Nucleus and electrons",
+     "Protons and neutrons",
+     "Building blocks"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Physical quantities require exact measurement using SI units",
+   "t": "Step onto a bathroom scale or measure your height against a door frame. Anything in our physical world that can be measured is called a physical quantity. Describing an object as heavy or light is not enough for science. Scientists need exact numbers accompanied by standard reference amounts called units. The world adopted the International System of Units, known as SI units, for global agreement. Every measurement across the globe relies on seven fundamental physical base units.",
+   "ex": "Buying five kilograms of rice at a grocery shop in Sylhet uses the standard SI unit of mass.",
+   "slip": "Feelings like happiness or anger are not physical quantities because no device can directly measure them in units.",
+   "key": "Any measurable property of nature is a physical quantity measured in standard SI units.",
+   "show": {
+    "k": "bars",
+    "title": "Fundamental Quantities | Count",
+    "a": [
+     "Length",
+     "Mass",
+     "Time",
+     "Current",
+     "Temperature",
+     "Substance",
+     "Luminous intensity"
+    ],
+    "b": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Fundamental quantities combine together to form derived quantities",
+   "t": "Check your speedometer while riding a bus through the streets. Speed tells how many meters the bus travels during each second. Quantities that stand alone without needing any other quantity are fundamental quantities. Length and time are base quantities because nothing simpler makes them up. Quantities built by multiplying or dividing base quantities are called derived quantities. Because speed combines distance and time, it is an example of a derived quantity.",
+   "ex": "Calculating the floor area of a classroom by multiplying length by width gives a derived quantity in square meters.",
+   "slip": "Many learners think derived quantities require entirely new base measurements. They are simply mathematical combinations of fundamental quantities.",
+   "key": "Derived quantities are built by combining seven independent fundamental quantities.",
+   "show": {
+    "k": "compare",
+    "title": "Fundamental Quantities | Derived Quantities",
+    "a": [
+     "Definition",
+     "Dependence",
+     "Standard Examples"
+    ],
+    "b": [
+     "Independent base measurements",
+     "Need no other units",
+     "Length (m), Mass (kg), Time (s)"
+    ],
+    "c": [
+     "Built from base measurements",
+     "Depend on fundamental units",
+     "Velocity (m/s), Area (m squared), Force (N)"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Universal physical constants establish unchanging measurement standards",
+   "t": "Notice how metal expands in warm summer weather and shrinks in winter cold. Old standards used physical metal bars to define the meter and kilogram. Because physical objects wear down, scratch, or shift size with temperature, they proved unreliable. Modern physics instead fixes units to unchanging natural properties called fundamental physical constants. Light always travels through a vacuum at exactly 299,792,458 meters every second. Anchoring units to nature constants ensures measurement accuracy anywhere in the universe.",
+   "ex": "A laboratory in Chittagong can reproduce an exact meter by timing laser light without traveling to Paris.",
+   "slip": "Some think standard kilograms are still defined by a metal cylinder in France. Since 2019, SI units depend strictly on physical constants.",
+   "key": "SI units are anchored to unchanging universal physical constants rather than fragile human-made artifacts.",
+   "show": {
+    "k": "compare",
+    "title": "Old Metal Prototypes | Universal Natural Constants",
+    "a": [
+     "Reference Object",
+     "Stability",
+     "Accessibility"
+    ],
+    "b": [
+     "Metal bars stored in vaults",
+     "Can change with temperature and age",
+     "Available only at one physical location"
+    ],
+    "c": [
+     "Universal constants of nature",
+     "Completely unchanging across time and space",
+     "Reproducible in any physics laboratory"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "The seven SI units have exact definitions based on nature",
+   "t": "Look at a wall clock ticking second after second. A swinging pendulum slows down, so scientists look inside atoms for steady ticks. Cesium-133 atoms emit radiation that vibrates at an exact, unvarying frequency. One second is defined as the time taken for exactly 9,192,631,770 of these vibrations. Other SI units rely on the speed of light, Planck constant, and electron charge. Using atomic phenomena guarantees that every standard unit remains identical forever.",
+   "ex": "GPS satellites orbiting Earth depend on cesium atomic clocks to measure your location within centimeters.",
+   "slip": "Many assume one second is simply 1/86400 of a solar day. Earth's rotation fluctuates slightly, making atomic vibrations far more precise.",
+   "key": "Atomic frequencies and universal constants provide unchanging, reproducible definitions for all SI units.",
+   "show": {
+    "k": "flow",
+    "title": "Defining the Standard Second",
+    "a": [
+     "Cesium-133 Atom",
+     "Stable Vibration",
+     "Exact Second Count"
+    ],
+    "b": [
+     "Atom absorbs radiation energy",
+     "Emits microwaves at fixed rate",
+     "9,192,631,770 oscillations make one second"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "SI units are defined by universal constants of nature",
+   "t": "To measure things accurately, we use SI units based on unchanging constants. For example, the meter is defined by how far light travels in a vacuum. The kilogram uses the Planck constant, and the ampere uses elementary charge. These definitions ensure that a measurement in Bangladesh is the same as one in any other country.",
+   "ex": "If you measure 1 meter of cloth in Dhaka, it is exactly the same length as 1 meter in London.",
+   "slip": "Some think units are just arbitrary; they are actually tied to fundamental constants of nature.",
+   "key": "SI units are based on universal physical constants.",
+   "show": {
+    "k": "formula",
+    "title": "SI Unit Definitions",
+    "a": [
+     "Meter",
+     "Kilogram",
+     "Ampere",
+     "Mole",
+     "Kelvin",
+     "Candela"
+    ],
+    "b": [
+     "Light in vacuum",
+     "Planck constant",
+     "Elementary charge",
+     "Avogadro constant",
+     "Boltzmann constant",
+     "Luminous efficacy"
+    ],
+    "c": [
+     "m",
+     "kg",
+     "A",
+     "mol",
+     "K",
+     "cd"
+    ]
+   },
+   "p": 20,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-27-78579b5d.jpg",
+    "p": 20,
+    "w": 665,
+    "h": 620,
+    "cap": "Diagram of SI units and constants"
+   }
+  },
+  {
+   "h": "You can estimate measurements using your own body and common objects.",
+   "t": "Physics is not just in books; it is in your daily life. A person from feet to stomach is about one meter long. A one-liter bottle has a mass of nearly one kilogram. Saying three short words takes about one second. These simple references help you guess measurements when you do not have a tool.",
+   "ex": "Try counting 'one thousand one' to see if it takes exactly one second.",
+   "slip": "People often think measurements must be exact; estimation is a vital skill for quick checks.",
+   "key": "Use your body and common items to estimate physical quantities.",
+   "show": {
+    "k": "parts",
+    "title": "Daily measurement references",
+    "a": [
+     "Body height to stomach",
+     "Water bottle",
+     "Three words spoken"
+    ],
+    "b": [
+     "One meter",
+     "One kilogram",
+     "One second"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Electric power is the rate of using energy",
+   "t": "Think of a fan spinning fast or a phone charging. They use energy every second. We call this rate of energy use electric power. It is calculated by multiplying voltage by current.",
+   "ex": "A small mobile charger uses 5 Watts because it draws 1 Ampere at 5 Volts.",
+   "slip": "People often confuse energy with power. Power is how fast energy is used, not the total amount.",
+   "key": "Power in Watts equals Volts times Amperes.",
+   "show": {
+    "k": "sum",
+    "title": "Calculating power for a fan",
+    "a": [
+     "Voltage = 220 V",
+     "Current = 1 A",
+     "Power = 220 V * 1 A",
+     "Power = 220 W"
+    ],
+    "b": [
+     "Given value",
+     "Given value",
+     "Formula P = V * I",
+     "Result in Watts"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Temperature and amount of substance have specific units",
+   "t": "When you feel a friend's forehead, you sense a change in heat. We measure this tiny change in Kelvin. For counting atoms, we use the mole, where a large spoon of water holds about one mole.",
+   "ex": "A cup of water contains about ten moles of molecules, which is ten times more than a spoon.",
+   "slip": "Some think a mole is a weight. It is actually a count of particles, like a dozen.",
+   "key": "Kelvin measures temperature, mole counts particles, candela measures light.",
+   "show": {
+    "k": "compare",
+    "title": "Scientific units | Daily life",
+    "a": [
+     "Temperature change",
+     "Amount of water",
+     "Light intensity"
+    ],
+    "b": [
+     "1 Kelvin",
+     "1 mole in a spoon",
+     "1 candela"
+    ],
+    "c": [
+     "Fever detection",
+     "Many molecules",
+     "Single candle light"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "SI prefixes help us write very large or very small numbers easily.",
+   "t": "Writing many zeros is confusing, so we use prefixes to make numbers compact. For example, one thousand meters is one kilometer, and one-hundredth of a liter is ten milliliters. These prefixes represent powers of ten, like kilo for ten to the power three. This way, a galaxy distance is easy to write.",
+   "ex": "A nucleus radius is 0.000000000000001 meters, which we write as 1 femtometer.",
+   "slip": "Don't confuse prefixes; mega is 10^6, but milli is 10^-3.",
+   "key": "Prefixes replace large powers of ten with short names.",
+   "p": 22
+  },
+  {
+   "h": "Large prefixes scale numbers up",
+   "t": "Sometimes we have huge numbers like a billion. Instead of writing many zeros, we use prefixes. These act like shorthand for powers of ten.",
+   "ex": "A Giga-watt is one billion watts, often used for power plants in Bangladesh.",
+   "slip": "Mixing up capital and small letters. Large prefixes like Giga must always be capital G.",
+   "key": "Large prefixes use capital letters and positive powers.",
+   "show": {
+    "k": "parts",
+    "title": "Large prefixes",
+    "a": [
+     "Deca (da) 10^1",
+     "Hecto (h) 10^2",
+     "Giga (G) 10^9",
+     "Tera (T) 10^12",
+     "Peta (P) 10^15",
+     "Exa (E) 10^18"
+    ],
+    "b": [
+     "Ten",
+     "Hundred",
+     "Billion",
+     "Trillion",
+     "Quadrillion",
+     "Quintillion"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Small prefixes scale numbers down",
+   "t": "For tiny things like atoms, we use small prefixes. These represent fractions of a unit. They use small letters and negative powers of ten.",
+   "ex": "A nanometer is used to measure the width of tiny virus particles.",
+   "slip": "Thinking 10^-2 is larger than 10^-1. Negative powers mean the number gets smaller.",
+   "key": "Small prefixes use small letters and negative powers.",
+   "show": {
+    "k": "parts",
+    "title": "Small prefixes",
+    "a": [
+     "Deci (d) 10^-1",
+     "Centi (c) 10^-2",
+     "Nano (n) 10^-9",
+     "Pico (p) 10^-12",
+     "Femto (f) 10^-15",
+     "Atto (a) 10^-18"
+    ],
+    "b": [
+     "Tenth",
+     "Hundredth",
+     "Billionth",
+     "Trillionth",
+     "Quadrillionth",
+     "Quintillionth"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Follow strict international rules when writing unit symbols.",
+   "t": "Symbols are a language, so we must write them correctly. Always leave a space between a number and its unit, like 2.21 kg. Never add an 's' to a unit symbol, as 25 kg is correct, not 25 kgs. Use capital letters only for units named after scientists, like N for Newton.",
+   "ex": "Write 50 meters as 50 m, never 50ms or 50 meters.",
+   "slip": "Students often write 'kgs' for kilograms, but symbols are never pluralized.",
+   "key": "Space between number and unit; symbols are never plural.",
+   "show": {
+    "k": "flow",
+    "title": "Rules for unit symbols",
+    "a": [
+     "Number and unit",
+     "Plural form",
+     "Scientist names"
+    ],
+    "b": [
+     "Leave a space",
+     "Never add an s",
+     "Use capital letters"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Follow international rules for writing units",
+   "t": "To be understood everywhere, we follow rules. Symbols for quantities are italics, but unit symbols are always straight. Prefixes attach directly to the unit without any space.",
+   "ex": "Write 50 kilometers as 50 km, not 50 k m.",
+   "slip": "Putting a space between a prefix and a unit. Always keep them together.",
+   "key": "Straight font for units, no space for prefixes.",
+   "show": {
+    "k": "compare",
+    "title": "Correct writing | Incorrect writing",
+    "a": [
+     "Prefix attachment",
+     "Quantity symbol",
+     "Unit symbol",
+     "Special symbols"
+    ],
+    "b": [
+     "km (no space)",
+     "v (italics)",
+     "m (straight)",
+     "45° (no space)"
+    ],
+    "c": [
+     "k m (with space)",
+     "v (straight)",
+     "m (italics)",
+     "45 ° (with space)"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Derived units combine base units",
+   "t": "When we multiply or divide units, we create derived units. Use a space for multiplication. For division, use a slash or a negative power.",
+   "ex": "Speed is measured in m/s, which is a derived unit.",
+   "slip": "Forgetting that m s^-1 is the same as m/s.",
+   "key": "Space for multiplication, slash or negative power for division.",
+   "show": {
+    "k": "compare",
+    "title": "Multiplication | Division",
+    "a": [
+     "Example",
+     "Rule",
+     "Result"
+    ],
+    "b": [
+     "2.35 N m",
+     "Use a space",
+     "Newton meters"
+    ],
+    "c": [
+     "m/s or m s^-1",
+     "Use slash or negative",
+     "Meters per second"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Measuring mass and time",
+   "t": "We often find mass by weighing an object. For time, a stopwatch is best. It records intervals, but remember that your thumb's reaction time causes a small delay.",
+   "ex": "If you time a race, your start is always a fraction of a second late.",
+   "slip": "Thinking mass is the same as weight. Mass is the amount of matter, weight is the force.",
+   "key": "Mass is found via weight; stopwatches have reaction delays.",
+   "show": {
+    "k": "tree",
+    "title": "Measurement tools",
+    "a": [
+     "Mass",
+     "Time",
+     "Length"
+    ],
+    "b": [
+     "Found by weight",
+     "Stopwatch interval",
+     "Inches (1 inch = 2.54 cm)"
+    ]
+   },
+   "p": 24,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-37-158510a1.jpg",
+    "p": 27,
+    "w": 624,
+    "h": 489,
+    "cap": "Digital weight machine"
+   }
+  },
+  {
+   "h": "A vernier scale helps measure fractions of a millimeter.",
+   "t": "A standard ruler only shows millimeters, but what if a length falls between marks? A vernier scale slides along the main scale to help. It divides a millimeter into smaller parts. The vernier constant is the smallest value it can measure, found by dividing the main scale division by the number of vernier marks.",
+   "ex": "If 1 mm is divided into 10 parts, the VC is 0.1 mm.",
+   "slip": "The vernier scale does not measure alone; it must be used with the main scale.",
+   "key": "VC = Smallest main division / Number of vernier divisions.",
+   "show": {
+    "k": "formula",
+    "title": "Vernier Constant (VC)",
+    "a": [
+     "VC",
+     "S",
+     "n"
+    ],
+    "b": [
+     "Vernier constant",
+     "Smallest main scale division",
+     "Total vernier divisions"
+    ],
+    "c": [
+     "mm",
+     "mm",
+     "number"
+    ]
+   },
+   "p": 25,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-38-23b80205.jpg",
+    "p": 25,
+    "w": 720,
+    "h": 276,
+    "cap": "Main scale and movable vernier scale"
+   }
+  },
+  {
+   "h": "A screw gauge measures very small thicknesses accurately.",
+   "t": "A screw gauge uses a rotating screw to measure tiny objects. One full rotation moves the screw forward by one millimeter, called the pitch. Since the circular head has 100 divisions, one division is one-hundredth of a millimeter. This allows for very precise measurements of thin wires or paper.",
+   "ex": "Use a screw gauge to measure the thickness of a single sheet of your physics book.",
+   "slip": "Students think the screw gauge is for long distances; it is only for very small thicknesses.",
+   "key": "Screw gauge precision is 0.01 mm.",
+   "show": {
+    "k": "parts",
+    "title": "Screw gauge parts",
+    "a": [
+     "Pitch",
+     "Circular scale",
+     "Least count"
+    ],
+    "b": [
+     "Distance per rotation",
+     "100 equal parts",
+     "0.01 millimeters"
+    ]
+   },
+   "p": 26,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-39-95786e30.jpg",
+    "p": 26,
+    "w": 720,
+    "h": 192,
+    "cap": "Slide calipers and a screw gauge"
+   }
+  },
+  {
+   "h": "Every measurement has an uncertainty and an error.",
+   "t": "No measurement is perfect because instruments have limits. If you measure 4.0 cm with 0.5 cm uncertainty, the real value is between 3.5 and 4.5 cm. Absolute error is the difference from the true value, and relative error shows this as a percentage of the total.",
+   "ex": "If you measure a 10 cm book with 1 cm error, your relative error is 10%.",
+   "slip": "Error does not mean you made a mistake; it means the instrument has a limit.",
+   "key": "Relative error = Absolute error / Measured value.",
+   "show": {
+    "k": "sum",
+    "title": "Calculating relative error",
+    "a": [
+     "Measured = 7 mm",
+     "Error = 0.5 mm",
+     "Relative Error = 0.5 / 7",
+     "Result = 7.1%"
+    ],
+    "b": [
+     "Given value",
+     "Absolute uncertainty",
+     "Formula used",
+     "Final percentage"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Use your body and familiar items to estimate measurements",
+   "t": "Look at your own body before picking up any measuring tool. The distance from your feet to your stomach is about one metre. One litre bottle of drinking water has a mass of about one kilogram. Saying the words one thousand one out loud takes about one second. These quick everyday checks give you an intuitive feel for physical quantities.",
+   "ex": "A normal mug of water holds about 250 grams, which is a quarter of a kilogram.",
+   "slip": "Many students think estimation is guessing. Real estimation uses known everyday benchmarks to test if measured values make sense.",
+   "key": "Familiar everyday objects give you an instant check for reasonable measurements.",
+   "show": {
+    "k": "compare",
+    "title": "Body and home | Standard unit",
+    "a": [
+     "Feet to waist",
+     "One litre water bottle",
+     "Saying 'one thousand one'",
+     "Light of single candle"
+    ],
+    "b": [
+     "Body height",
+     "Bottle mass",
+     "Spoken words",
+     "Candle flame"
+    ],
+    "c": [
+     "About 1 m",
+     "About 1 kg",
+     "About 1 s",
+     "About 1 cd"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Use SI prefixes to express very large or tiny quantities",
+   "t": "Writing eighteen zeros for the width of an atom takes too long. Scientists place standard prefixes before base units to scale them easily. Each prefix stands for a specific power of ten multiplying the unit. A kilometre means one thousand metres, while a millimetre means one thousandth of a metre. Capital letters represent huge multipliers, while lowercase letters represent smaller parts.",
+   "ex": "The road distance across Dhaka city is about 30 km instead of 30,000 m.",
+   "slip": "Many students think milli means million because both start with m. Milli actually means one thousandth.",
+   "key": "Prefixes scale large and small numbers by exact powers of ten.",
+   "show": {
+    "k": "tree",
+    "title": "Common SI prefixes",
+    "a": [
+     "kilo (k)",
+     "Mega (M)",
+     "milli (m)",
+     "micro (mu)"
+    ],
+    "b": [
+     "10^3 (thousand)",
+     "10^6 (million)",
+     "10^-3 (thousandth)",
+     "10^-6 (millionth)"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Dimensions reveal the fundamental quantities inside any derived quantity",
+   "t": "Every complex physical quantity is built from basic foundations like length, mass, and time. We write length as L, mass as M, and time as T. Speed is distance divided by time, so its dimension is written as L T^-1. We always enclose the symbol of the quantity in square brackets. Checking dimensions ensures your physics equations balance correctly on both sides.",
+   "ex": "Acceleration is velocity divided by time, giving the dimension [a] = L T^-2.",
+   "slip": "Many students confuse units with dimensions. Units change between systems, but dimensions depend strictly on physical nature.",
+   "key": "Dimensions show the fundamental base quantities that build a measurement.",
+   "show": {
+    "k": "formula",
+    "title": "[F] = M L T^-2",
+    "a": [
+     "M",
+     "L",
+     "T^-2"
+    ],
+    "b": [
+     "Mass",
+     "Length",
+     "Time squared in denominator"
+    ],
+    "c": [
+     "kg",
+     "m",
+     "s^-2"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Follow strict international rules when writing unit symbols (more)",
+   "t": "Every scientific measurement must be written in a standard way worldwide. Always leave a single space between the number and its unit symbol. Never add an s to make a unit plural, because symbols are not words. Never put a full stop after a unit symbol unless it ends a sentence. Capital letters are reserved only for units named after famous scientists.",
+   "ex": "Write five newtons of force as 5 N, leaving one space before the capital letter.",
+   "slip": "Many students write 10 kgs for ten kilograms. Unit symbols are mathematical signs, so they never take a plural s.",
+   "key": "Symbols never take plurals, never take dots, and use capitals only for scientists.",
+   "show": {
+    "k": "compare",
+    "title": "Correct writing | Incorrect writing",
+    "a": [
+     "Spacing",
+     "Plural form",
+     "Punctuation",
+     "Scientist name"
+    ],
+    "b": [
+     "5 m",
+     "10 kg",
+     "25 N",
+     "100 J"
+    ],
+    "c": [
+     "5m",
+     "10 kgs",
+     "25 N.",
+     "100 j"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Use a vernier scale to measure fractions of a millimetre",
+   "t": "A normal wooden ruler only marks lengths down to one single millimetre. If an object falls between marks, you must guess the remaining fraction. A slide caliper solves this by adding a sliding vernier scale. The vernier divides nine millimetres of the main scale into ten equal parts. Each vernier mark is slightly smaller than a full main scale mark.",
+   "ex": "When measuring a one-taka coin, the vernier reveals fractions of a millimetre that rulers miss.",
+   "slip": "Students often think vernier divisions are larger than millimetre marks. Each vernier division is actually one tenth of a millimetre smaller.",
+   "key": "The tiny difference between two scales allows precise fraction measurement.",
+   "show": {
+    "k": "compare",
+    "title": "Main scale division | Vernier division",
+    "a": [
+     "Total length span",
+     "Number of divisions",
+     "Size of one division",
+     "Difference from 1 mm"
+    ],
+    "b": [
+     "9 mm span",
+     "9 divisions",
+     "1.0 mm",
+     "0.0 mm"
+    ],
+    "c": [
+     "9 mm span",
+     "10 divisions",
+     "0.9 mm",
+     "0.1 mm"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Calculate the vernier constant to find total length",
+   "t": "The difference between one main division and one vernier division is the vernier constant. Divide the smallest main division, one millimetre, by the total vernier divisions, ten. This gives a vernier constant of zero point one millimetres. Read the main scale mark just before the vernier zero line. Then find which vernier mark aligns perfectly with any main scale line. Multiply that mark by the vernier constant and add it to the main reading.",
+   "ex": "If the main scale reads 12 mm and vernier mark 4 lines up, length is 12.4 mm.",
+   "slip": "Students often multiply the coinciding main scale number instead of the vernier scale number. Always count the line on the vernier scale.",
+   "key": "Total reading equals main scale reading plus vernier coincidence times vernier constant.",
+   "show": {
+    "k": "sum",
+    "title": "Measuring a rod with slide calipers",
+    "a": [
+     "Main scale reading (M)",
+     "Vernier coincidence (V)",
+     "Vernier constant (VC)",
+     "Total length L = M + (V * VC)"
+    ],
+    "b": [
+     "4.0 cm = 40 mm",
+     "Mark 7 aligns with main scale",
+     "1 mm / 10 = 0.1 mm",
+     "40 mm + (7 * 0.1 mm) = 40.7 mm"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Use a screw gauge to measure microscopic thicknesses",
+   "t": "A thin wire is too narrow even for a slide caliper to measure well. A screw gauge moves forward by turning a circular screw thread. One complete turn advances the spindle by one millimetre, called the pitch. The circular collar is divided into one hundred equal parts. Turning by one mark moves the screw by only zero point zero one millimetres. This tiny distance is called the least count of the screw gauge.",
+   "ex": "A screw gauge can accurately measure the diameter of a single copper wire in a fan coil.",
+   "slip": "Students confuse pitch with least count. Pitch is distance per full turn, while least count is pitch divided by circular divisions.",
+   "key": "The least count of a hundred-division screw gauge is 0.01 mm.",
+   "show": {
+    "k": "flow",
+    "title": "How a screw gauge measures",
+    "a": [
+     "Turn circular thimble",
+     "One complete rotation",
+     "One circular division",
+     "Final measurement"
+    ],
+    "b": [
+     "Screw advances smoothly",
+     "Advances by pitch = 1 mm",
+     "Advances by least count = 0.01 mm",
+     "Linear reading + circular reading"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Measure mass and time accurately with modern electronic instruments",
+   "t": "Traditional balance beams compare an unknown weight against known physical metal blocks. Modern electronic balances use sensitive digital pressure sensors to display mass instantly. Always press the tare button to zero the balance before adding your sample. Digital stopwatches record time intervals down to one hundredth of a second. Even with digital clocks, human finger reaction time introduces a small human delay.",
+   "ex": "A digital stopwatch on a smartphone easily times a runner in a school race down to 0.01 s.",
+   "slip": "Students think digital displays eliminate all errors. Human reaction time still causes uncertainty when pressing the start or stop button.",
+   "key": "Electronic instruments provide high precision but still depend on careful human handling.",
+   "show": {
+    "k": "compare",
+    "title": "Digital balance | Digital stopwatch",
+    "a": [
+     "Physical quantity",
+     "Primary sensor",
+     "Display unit",
+     "Source of uncertainty"
+    ],
+    "b": [
+     "Mass",
+     "Electronic pressure sensor",
+     "Grams or milligrams",
+     "Air currents and calibration"
+    ],
+    "c": [
+     "Time interval",
+     "Quartz crystal oscillator",
+     "Seconds and hundredths",
+     "Human reaction time"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Every physical measurement carries an unavoidable uncertainty",
+   "t": "No measurement in science is ever completely exact. When you measure with a standard ruler, you judge between neighbouring millimetre marks. If marks are one centimetre apart, the maximum reading uncertainty is half a centimetre. We write measurements as measured value plus or minus the absolute error. Writing four plus or minus zero point five centimetres defines a true range.",
+   "ex": "A board measured as 15.0 ± 0.5 cm means its true length is between 14.5 cm and 15.5 cm.",
+   "slip": "Many students think measurement error means someone was careless. Error is a natural limit of every measuring instrument.",
+   "key": "Every measurement lives within an uncertainty range of plus or minus its error limit.",
+   "show": {
+    "k": "parts",
+    "title": "Format of an uncertain measurement: (4.0 ± 0.5) cm",
+    "a": [
+     "4.0",
+     "±",
+     "0.5",
+     "cm"
+    ],
+    "b": [
+     "Measured best estimate",
+     "Plus or minus sign",
+     "Absolute error limit",
+     "Unit of measurement"
+    ]
+   },
+   "p": 35,
+   "pic": {
+    "f": "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB/p/1-49-889a0c38.jpg",
+    "p": 30,
+    "w": 657,
+    "h": 354,
+    "cap": "Ruler measuring a small object"
+   }
+  },
+  {
+   "h": "Calculate relative and percentage error to evaluate measurement quality",
+   "t": "An error of one centimetre matters very little on a football field. That same one centimetre error completely ruins the measurement of a matchbox. Relative error compares the absolute error directly against the measured value. Multiplying relative error by one hundred gives the percentage error. When calculating area, the percentage error roughly doubles that of length.",
+   "ex": "Measuring a 5 cm pencil with 0.5 cm error gives a high 10% error, while measuring 50 cm gives only 1%.",
+   "slip": "Students think absolute error alone shows measurement quality. A small absolute error can still be a huge percentage error on small objects.",
+   "key": "Percentage error shows how significant an error is compared to the total size.",
+   "show": {
+    "k": "sum",
+    "title": "Finding percentage error of a 10 cm book",
+    "a": [
+     "Measured length (L)",
+     "Absolute error (delta L)",
+     "Relative error = delta L / L",
+     "Percentage error = 0.05 * 100%"
+    ],
+    "b": [
+     "10 cm",
+     "0.5 cm",
+     "0.5 cm / 10 cm = 0.05",
+     "5%"
+    ]
+   },
+   "p": 35
+  }
+ ],
+ "words": [
+  {
+   "w": "Physics",
+   "m": "Branch of science studying matter, energy, and their interactions"
+  },
+  {
+   "w": "Classical Physics",
+   "m": "Traditional branches like mechanics, heat, light, and sound"
+  },
+  {
+   "w": "Modern Physics",
+   "m": "Physics built upon quantum mechanics and relativity"
+  },
+  {
+   "w": "Fundamental Quantity",
+   "m": "Basic physical quantity independent of other quantities"
+  },
+  {
+   "w": "Derived Quantity",
+   "m": "Quantity expressed using fundamental quantities"
+  },
+  {
+   "w": "SI Units",
+   "m": "International system of units used worldwide"
+  },
+  {
+   "w": "Dimension",
+   "m": "The fundamental units that make up a physical quantity."
+  },
+  {
+   "w": "Vernier Constant",
+   "m": "The smallest value that can be measured by a vernier scale."
+  },
+  {
+   "w": "Absolute Error",
+   "m": "The difference between a measured value and the actual value."
+  },
+  {
+   "w": "Relative Error",
+   "m": "The ratio of absolute error to the measured value."
+  },
+  {
+   "w": "Pitch",
+   "m": "The distance a screw advances in one full rotation."
+  },
+  {
+   "w": "Least Count",
+   "m": "The smallest measurement possible with an instrument."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is physics?",
+   "a": "The branch of science that tries to understand matter, energy, and their interactions."
+  },
+  {
+   "q": "Who wrote the book Al-Jabr?",
+   "a": "Al-Khwarizmi."
+  },
+  {
+   "q": "What equation did Einstein derive in his theory of relativity?",
+   "a": "E equals mc squared."
+  },
+  {
+   "q": "How many fundamental physical quantities are there in SI units?",
+   "a": "Seven fundamental quantities."
+  },
+  {
+   "q": "What is the SI unit of electric current?",
+   "a": "Ampere."
+  },
+  {
+   "q": "What is the dimension of velocity?",
+   "a": "LT^-1"
+  },
+  {
+   "q": "How do you write 25 kilograms correctly?",
+   "a": "25 kg"
+  },
+  {
+   "q": "What is the vernier constant formula?",
+   "a": "Smallest main scale division / number of vernier divisions"
+  },
+  {
+   "q": "What is the percentage error formula?",
+   "a": "(Absolute error / Measured value) * 100"
+  },
+  {
+   "q": "What is the pitch of a screw gauge?",
+   "a": "The distance moved in one full rotation (1 mm)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which branch of science is considered the most fundamental because other disciplines build upon its foundation?",
+   "o": [
+    "Chemistry",
+    "Biology",
+    "Physics",
+    "Astronomy"
+   ],
+   "a": 2,
+   "why": "Physics is the fundamental branch studying matter and energy upon which other sciences rely.",
+   "p": 8,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "Which field is part of classical physics?",
+   "o": [
+    "Quantum mechanics",
+    "Mechanics and acoustics",
+    "Particle physics",
+    "Relativity"
+   ],
+   "a": 1,
+   "why": "Mechanics and acoustics are classic branches, whereas quantum and particle physics belong to modern physics.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Who is recognized for writing the book Al-Jabr, which originated algebra?",
+   "o": [
+    "Aryabhata",
+    "Al-Khwarizmi",
+    "Thales",
+    "Pythagoras"
+   ],
+   "a": 1,
+   "why": "Al-Khwarizmi wrote Al-Jabr, establishing the basis for modern algebra.",
+   "p": 11,
+   "lv": 1,
+   "s": 8
+  },
+  {
+   "q": "What significant publication did Isaac Newton release in 1687?",
+   "o": [
+    "The heliocentric model",
+    "Three laws of mechanics and law of gravitation",
+    "Quantum theory",
+    "Electromagnetic equations"
+   ],
+   "a": 1,
+   "why": "Newton published the three laws of mechanics and law of universal gravitation in 1687.",
+   "p": 11,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "Who brought changing electric and magnetic fields together into a unified set of equations for electromagnetic waves?",
+   "o": [
+    "Volta",
+    "Oersted",
+    "Maxwell",
+    "Faraday"
+   ],
+   "a": 2,
+   "why": "Maxwell formulated equations showing electric and magnetic fields form electromagnetic waves.",
+   "p": 12,
+   "lv": 1,
+   "s": 13
+  },
+  {
+   "q": "In Einstein equation E equals mc squared, what does c represent?",
+   "o": [
+    "Charge",
+    "Velocity of light in vacuum",
+    "Current",
+    "Celsius"
+   ],
+   "a": 1,
+   "why": "In E equals mc squared, c stands for the velocity of light.",
+   "p": 13,
+   "lv": 1,
+   "s": 14
+  },
+  {
+   "q": "What device did Jagadish Chandra Bose invent to record plant growth and responses to stimuli?",
+   "o": [
+    "Microscope",
+    "Cresograph",
+    "Telescope",
+    "Galvanometer"
+   ],
+   "a": 1,
+   "why": "Bose invented the Cresograph to measure plant growth and detect very minor movements.",
+   "p": 15,
+   "lv": 1,
+   "s": 19
+  },
+  {
+   "q": "Which of the following is NOT listed as an objective of physics?",
+   "o": [
+    "Unfolding the mystery of nature",
+    "Understanding the laws of nature",
+    "Developing technology",
+    "Manufacturing artificial weather"
+   ],
+   "a": 3,
+   "why": "The text lists unfolding nature, understanding laws, and developing technology as objectives, not manufacturing artificial weather.",
+   "p": 15,
+   "lv": 2,
+   "s": 20
+  },
+  {
+   "q": "How many fundamental physical quantities are defined in SI units?",
+   "o": [
+    "Five",
+    "Six",
+    "Seven",
+    "Ten"
+   ],
+   "a": 2,
+   "why": "There are seven fundamental physical quantities in SI units as shown in Table 1.01.",
+   "p": 18,
+   "lv": 1,
+   "s": 23
+  },
+  {
+   "q": "Why is velocity considered a derived quantity rather than a fundamental quantity?",
+   "o": [
+    "It cannot be measured",
+    "It is expressed using distance and time",
+    "It has no unit",
+    "It is a universal constant"
+   ],
+   "a": 1,
+   "why": "Velocity is distance divided by time, making it derived from fundamental quantities.",
+   "p": 18,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "What physical constant has an exact magnitude of 2,99,792,458 meters per second?",
+   "o": [
+    "Planck constant",
+    "Velocity of light",
+    "Gravitational constant",
+    "Boltzmann constant"
+   ],
+   "a": 1,
+   "why": "The velocity of light in vacuum is defined as exactly 2,99,792,458 meters per second.",
+   "p": 19,
+   "lv": 1,
+   "s": 25
+  },
+  {
+   "q": "One second is officially defined by the vibration frequency of which atom?",
+   "o": [
+    "Hydrogen-1",
+    "Carbon-12",
+    "Cesium-133",
+    "Uranium-235"
+   ],
+   "a": 2,
+   "why": "One second is defined by 9,192,631,770 vibrations of a Cesium-133 atom.",
+   "p": 20,
+   "lv": 1,
+   "s": 26
+  },
+  {
+   "q": "What is the dimension of velocity?",
+   "o": [
+    "LT",
+    "LT^-1",
+    "LT^-2",
+    "L/T^2"
+   ],
+   "a": 1,
+   "why": "Velocity is distance (L) divided by time (T), which is LT^-1.",
+   "p": 35,
+   "lv": 2,
+   "s": 43
+  },
+  {
+   "q": "Which is the correct way to write 10 meters?",
+   "o": [
+    "10m",
+    "10 m",
+    "10 ms",
+    "10 M"
+   ],
+   "a": 1,
+   "why": "There must be a space between the number and the unit, and units are not plural.",
+   "p": 35,
+   "lv": 1,
+   "s": 44
+  },
+  {
+   "q": "If 1 mm is divided into 10 vernier divisions, what is the VC?",
+   "o": [
+    "1 mm",
+    "0.1 mm",
+    "0.01 mm",
+    "10 mm"
+   ],
+   "a": 1,
+   "why": "VC = 1 mm / 10 = 0.1 mm.",
+   "p": 35,
+   "lv": 2,
+   "s": 46
+  },
+  {
+   "q": "What is the least count of a screw gauge with 100 circular divisions and 1 mm pitch?",
+   "o": [
+    "1 mm",
+    "0.1 mm",
+    "0.01 mm",
+    "0.001 mm"
+   ],
+   "a": 2,
+   "why": "Least count = Pitch / divisions = 1 mm / 100 = 0.01 mm.",
+   "p": 35,
+   "lv": 2,
+   "s": 47
+  },
+  {
+   "q": "If a measurement is 5.0 ± 0.2 cm, what is the range?",
+   "o": [
+    "4.8 to 5.2",
+    "5.0 to 5.2",
+    "4.8 to 5.0",
+    "4.0 to 6.0"
+   ],
+   "a": 0,
+   "why": "The range is 5.0 - 0.2 to 5.0 + 0.2.",
+   "p": 35,
+   "lv": 2,
+   "s": 49
+  },
+  {
+   "q": "What is the percentage error if absolute error is 0.5 cm and measured value is 10 cm?",
+   "o": [
+    "0.5%",
+    "5%",
+    "50%",
+    "0.05%"
+   ],
+   "a": 1,
+   "why": "(0.5 / 10) * 100 = 5%.",
+   "p": 35,
+   "lv": 2,
+   "s": 50
+  },
+  {
+   "q": "Which unit is named after a scientist?",
+   "o": [
+    "meter",
+    "second",
+    "Pascal",
+    "kilogram"
+   ],
+   "a": 2,
+   "why": "Pascal is named after Blaise Pascal, so it is capitalized.",
+   "p": 35,
+   "lv": 1,
+   "s": 44
+  },
+  {
+   "q": "What does a dimension of MLT^-2 represent?",
+   "o": [
+    "Velocity",
+    "Acceleration",
+    "Force",
+    "Distance"
+   ],
+   "a": 2,
+   "why": "Force = mass * acceleration = M * LT^-2 = MLT^-2.",
+   "p": 35,
+   "lv": 3,
+   "s": 43
+  },
+  {
+   "q": "Why is the vernier scale used?",
+   "o": [
+    "To measure mass",
+    "To measure time",
+    "To measure fractions of a mm",
+    "To measure temperature"
+   ],
+   "a": 2,
+   "why": "Vernier scales are specifically for measuring lengths smaller than the smallest main scale division.",
+   "p": 35,
+   "lv": 1,
+   "s": 45
+  },
+  {
+   "q": "If relative error in length is 10%, what is the approximate relative error in volume?",
+   "o": [
+    "10%",
+    "20%",
+    "30%",
+    "100%"
+   ],
+   "a": 2,
+   "why": "Relative error in volume is approximately three times the error in length.",
+   "p": 35,
+   "lv": 3,
+   "s": 50
+  }
+ ],
+ "fill": [
+  {
+   "t": "The dimension of acceleration is ___.",
+   "o": [
+    "LT^-2",
+    "LT^-1",
+    "L/T"
+   ],
+   "a": 0,
+   "s": 43
+  },
+  {
+   "t": "The unit symbol for Newton is ___.",
+   "o": [
+    "N",
+    "n",
+    "newton"
+   ],
+   "a": 0,
+   "s": 44
+  },
+  {
+   "t": "Relative error is absolute error divided by ___ value.",
+   "o": [
+    "measured",
+    "actual",
+    "total"
+   ],
+   "a": 0,
+   "s": 50
+  }
+ ],
+ "match": [
+  [
+   "Length",
+   "meter"
+  ],
+  [
+   "Mass",
+   "kilogram"
+  ],
+  [
+   "Time",
+   "second"
+  ],
+  [
+   "Electric current",
+   "ampere"
+  ],
+  [
+   "Temperature",
+   "kelvin"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Fundamental Quantity",
+   "Derived Quantity"
+  ],
+  "items": [
+   [
+    "Length",
+    0
+   ],
+   [
+    "Mass",
+    0
+   ],
+   [
+    "Time",
+    0
+   ],
+   [
+    "Velocity",
+    1
+   ],
+   [
+    "Area",
+    1
+   ],
+   [
+    "Electric current",
+    0
+   ]
+  ]
+ },
+ "order": {
+  "title": "Stages in the History of Physics",
+  "items": [
+   "Initial Stage of Greek, Indian, Chinese, and Muslim Civilization",
+   "Rising Stage of Science and European Renaissance",
+   "Emergence of Modern Physics with Quantum Theory and Relativity",
+   "Contemporary Physics and the Standard Model"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Physics is the fundamental science of matter and energy, evolving from ancient observations into modern SI unit measurements.",
+   "parts": [
+    {
+     "q": "What is physics?",
+     "m": 1,
+     "a": "Physics is the branch of science that tries to understand matter and energy and the interaction between them."
+    },
+    {
+     "q": "State two main divisions of physics.",
+     "m": 2,
+     "a": "The two main divisions are classical physics and modern physics."
+    },
+    {
+     "q": "Explain the difference between fundamental quantities and derived quantities with examples.",
+     "m": 3,
+     "a": "Fundamental quantities are independent base quantities like length and mass. Derived quantities are expressed using fundamental quantities, such as velocity and area."
+    },
+    {
+     "q": "Describe how the SI unit of time (second) is defined using atomic constants.",
+     "m": 4,
+     "a": "One second is defined as the time required to complete exactly 9,192,631,770 vibrations by a Cesium-133 atom."
+    }
+   ]
+  },
+  {
+   "stem": "Rashed measures a pencil as 11.73 cm. His friend says this is inaccurate because the ruler only shows mm.",
+   "parts": [
+    {
+     "q": "What is the smallest division on the ruler?",
+     "m": 1,
+     "a": "1 mm or 0.1 cm."
+    },
+    {
+     "q": "Why is 11.73 cm an impossible reading for a standard ruler?",
+     "m": 2,
+     "a": "A standard ruler only measures to 0.1 cm (1 mm), so the '3' is a guess."
+    },
+    {
+     "q": "How can Rashed measure more accurately?",
+     "m": 3,
+     "a": "By using a vernier scale or slide calipers."
+    },
+    {
+     "q": "If he uses a vernier scale with VC 0.005 cm, what is the correct reading?",
+     "m": 4,
+     "a": "He would record the main scale reading and the vernier coincidence, then calculate M + (V * 0.005)."
+    }
+   ]
+  },
+  {
+   "stem": "A student measures a box as 20 cm, 15 cm, and 10 cm.",
+   "parts": [
+    {
+     "q": "What is the volume of the box?",
+     "m": 1,
+     "a": "20 * 15 * 10 = 3000 cm^3."
+    },
+    {
+     "q": "If the ruler has a 0.5 cm error, what is the absolute error in length?",
+     "m": 2,
+     "a": "0.5 cm."
+    },
+    {
+     "q": "Calculate the relative error in the length of 20 cm.",
+     "m": 3,
+     "a": "0.5 / 20 = 0.025 or 2.5%."
+    },
+    {
+     "q": "Explain why the error in volume is larger than the error in length.",
+     "m": 4,
+     "a": "Volume is the product of three dimensions, so errors in each dimension multiply, making the total relative error roughly triple the length error."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How does measuring time accurately help buses and trains run on schedule in Dhaka?",
+  "Why is it important to use science and technology with a good conscience?",
+  "If you measure the length of your classroom with a short ruler, why is the error likely to be large?",
+  "Why do we use different instruments like a screw gauge instead of a ruler for small objects?"
+ ],
+ "scenes": [
+  {
+   "m": "atom",
+   "of": "1",
+   "at": 14,
+   "say": "Look at the nucleus and electron shell that transformed our understanding of matter."
+  },
+  {
+   "m": "balance",
+   "at": 48,
+   "say": "Notice how both balance pans level out only when the masses on either side are identical."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 23,
+   "title": "Measuring a cricket pitch",
+   "text": "You want to mark an exact cricket pitch on the school ground, but your team has no measuring tape. A classmate suggests pacing it out with footsteps. What do you do?",
+   "options": [
+    {
+     "t": "Use footsteps, since all adult strides are identical.",
+     "ok": false,
+     "say": "Everyone has different leg lengths, so footsteps vary and cause disputes during the match."
+    },
+    {
+     "t": "Find a calibrated meter tape to use standard SI units.",
+     "ok": true,
+     "say": "Standard units give exact, reproducible lengths that everyone agrees on."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 24,
+   "title": "Tap all fundamental physical quantities",
+   "text": "Pick the quantities that are fundamental base quantities and do not depend on others.",
+   "options": [
+    {
+     "t": "Length",
+     "ok": true,
+     "say": "Length is an independent fundamental base quantity measured in meters."
+    },
+    {
+     "t": "Speed",
+     "ok": false,
+     "say": "Speed is distance divided by time, making it a derived quantity."
+    },
+    {
+     "t": "Mass",
+     "ok": true,
+     "say": "Mass is an independent fundamental base quantity measured in kilograms."
+    },
+    {
+     "t": "Area",
+     "ok": false,
+     "say": "Area is length times width, so it is a derived quantity."
+    },
+    {
+     "t": "Time",
+     "ok": true,
+     "say": "Time is an independent fundamental base quantity measured in seconds."
+    },
+    {
+     "t": "Force",
+     "ok": false,
+     "say": "Force is mass times acceleration, making it a derived quantity."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 42,
+   "title": "Tap all prefixes that make a unit bigger than its base",
+   "text": "Choose the SI prefixes that represent multiples of ten or more.",
+   "options": [
+    {
+     "t": "kilo",
+     "ok": true,
+     "say": "Kilo multiplies the base unit by 1,000."
+    },
+    {
+     "t": "milli",
+     "ok": false,
+     "say": "Milli divides the base unit by 1,000."
+    },
+    {
+     "t": "Mega",
+     "ok": true,
+     "say": "Mega multiplies the base unit by 1,000,000."
+    },
+    {
+     "t": "micro",
+     "ok": false,
+     "say": "Micro divides the base unit by 1,000,000."
+    },
+    {
+     "t": "Giga",
+     "ok": true,
+     "say": "Giga multiplies the base unit by 1,000,000,000."
+    },
+    {
+     "t": "nano",
+     "ok": false,
+     "say": "Nano divides the base unit by one billion."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 44,
+   "title": "What do you do?",
+   "text": "Your lab partner writes 'The mass of 4 stones was 20 kgs. and each had 5 Newtons of weight' in your report. How do you correct this before submitting?",
+   "options": [
+    {
+     "t": "Write 20 kg without 's' or full stop, and write 5 N with a capital letter.",
+     "ok": true,
+     "say": "Spot on! Unit symbols are mathematical signs that never take plurals or dots, and names named after scientists use capital letters."
+    },
+    {
+     "t": "Leave 20 kgs because there are 4 stones, but change Newtons to newton.",
+     "ok": false,
+     "say": "Unit symbols never take an 's' for plural, even when there are multiple items."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 12,
+   "x": 0.5,
+   "y": 0.2,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 13,
+   "x": 0.5,
+   "y": 0.3,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 15,
+   "x": 0.72,
+   "y": 0.38,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.48,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.32,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 20,
+   "x": 0.75,
+   "y": 0.8,
+   "k": "q",
+   "i": 11
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Science is how we learn about the world through observation and logic",
+   "pages": [
+    6,
+    20
+   ]
+  },
+  {
+   "at": 28,
+   "h": "You can estimate measurements using your own body and common objects.",
+   "pages": [
+    21,
+    35
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "1": {
+  "at": "2027-01-02T17:06:40.534Z",
+  "title": "Physical Quantities and Their Measurements",
+  "from": 6,
+  "to": 35,
+  "pages": 30,
+  "read": 30,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 20,
+    "steps": 28,
+    "q": 12,
+    "asked": 12,
+    "d3": 1
+   },
+   {
+    "from": 21,
+    "to": 35,
+    "steps": 23,
+    "q": 10,
+    "asked": 10,
+    "d3": 1
+   }
+  ],
+  "steps": 51,
+  "q": 22,
+  "d3": 2,
+  "pagesAdded": [
+   6,
+   7,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "facts": 0,
+  "added": 45,
+  "found": [
+   {
+    "p": 8,
+    "t": "The scope of physics is vast, giving rise to interdisciplinary fields like astrophysics, biophysics, chemical physics, geophysics, and medical physics."
+   },
+   {
+    "p": 9,
+    "t": "Modern physics is built upon quantum mechanics and the theory of relativity, encompassing molecular, atomic, nuclear, solid-state, and particle physics."
+   },
+   {
+    "p": 10,
+    "t": "Aristotle stated everything is made of earth, water, air, and fire."
+   },
+   {
+    "p": 11,
+    "t": "Aristarchus proposed a heliocentric solar system, and Archimedes discovered buoyant force in liquids and used spherical mirrors to focus sunlight."
+   },
+   {
+    "p": 11,
+    "t": "Indian mathematicians like Brahmagupta and Bhaskara worked in mathematics and astronomy, and Ibn al-Haytham is the architect of optics."
+   },
+   {
+    "p": 12,
+    "t": "Count Rumford showed heat is a form of energy, and Lord Kelvin introduced two laws of thermodynamics in 1850."
+   },
+   {
+    "p": 12,
+    "t": "Coulomb discovered the force between electric charges in 1778, and Oersted showed magnetic effects of currents in 1820."
+   },
+   {
+    "p": 12,
+    "t": "Dalton introduced atomic theory, Thomson discovered electrons, and Rutherford found the atomic nucleus."
+   },
+   {
+    "p": 13,
+    "t": "Niels Bohr used quantum theory to explain atomic stability, and Satyendra Nath Bose applied quantum statistics to radiation."
+   },
+   {
+    "p": 13,
+    "t": "Dirac hypothesized antiparticles in 1931, and Wilhelm Röntgen discovered X-rays in 1895."
+   },
+   {
+    "p": 13,
+    "t": "Becquerel, Pierre Curie, and Marie Curie discovered radioactivity in 1896 and 1899."
+   },
+   {
+    "p": 14,
+    "t": "Contemporary physics uses particle accelerators and the Standard Model, proposing the Higgs Boson in 2012 to explain mass."
+   },
+   {
+    "p": 14,
+    "t": "Hubble showed galaxies are moving away, indicating universe expansion from a Big Bang 14 billion years ago."
+   },
+   {
+    "p": 14,
+    "t": "Only 4 percent of the universe is visible, while dark matter and dark energy make up the rest."
+   },
+   {
+    "p": 16,
+    "t": "To unfold the mystery of nature, physics studies electromagnetic force, weak nuclear force, gravitational force, and strong nuclear force, seeking their unification."
+   },
+   {
+    "p": 16,
+    "t": "Matter consists of molecules, atoms with positive nuclei and electrons, and neutrons and protons made of quarks."
+   },
+   {
+    "p": 17,
+    "t": "Semiconductor physics and transistors enabled modern electronics."
+   },
+   {
+    "p": 19,
+    "t": "Table 1.02 shows very big to very small quantities of distance, mass, and time, ranging from nearest galaxies to radius of protons."
+   },
+   {
+    "p": 20,
+    "t": "One meter is defined by light travel distance in vacuum, one kilogram by Planck constant, one ampere by elementary charge, one mole by Avogadro constant, one kelvin by Boltzmann constant, and one cand"
+   },
+   {
+    "p": 21,
+    "t": "Three mobile phones charging use one ampere of electric current at five volts, consuming five watts."
+   },
+   {
+    "p": 21,
+    "t": "Residential lights, fans, and refrigerators running at two hundred twenty volts using one ampere consume two hundred twenty watts."
+   },
+   {
+    "p": 21,
+    "t": "Touching someone with a fever reveals a temperature increase of one Kelvin."
+   },
+   {
+    "p": 21,
+    "t": "A large spoon filled with water contains about one mole of water molecules, while a cup contains about ten moles."
+   },
+   {
+    "p": 21,
+    "t": "Light from a single candle is one candela."
+   },
+   {
+    "p": 22,
+    "t": "Deca is da with ten to the power one."
+   },
+   {
+    "p": 22,
+    "t": "Hecto is h with ten to the power two."
+   },
+   {
+    "p": 22,
+    "t": "Giga is G with ten to the power nine."
+   },
+   {
+    "p": 22,
+    "t": "Tera is T with ten to the power twelve."
+   },
+   {
+    "p": 22,
+    "t": "Peta is P with ten to the power fifteen."
+   },
+   {
+    "p": 22,
+    "t": "Exa is E with ten to the power eighteen."
+   },
+   {
+    "p": 22,
+    "t": "Deci is d with ten to the power minus one."
+   },
+   {
+    "p": 22,
+    "t": "Centi is c with ten to the power minus two."
+   },
+   {
+    "p": 22,
+    "t": "Nano is n with ten to the power minus nine."
+   },
+   {
+    "p": 22,
+    "t": "Pico is p with ten to the power minus twelve."
+   },
+   {
+    "p": 22,
+    "t": "Femto is f with ten to the power minus fifteen."
+   },
+   {
+    "p": 22,
+    "t": "Atto is a with ten to the power minus eighteen."
+   },
+   {
+    "p": 23,
+    "t": "Percent signs follow the same rule, but degree, minute, and second symbols have no space."
+   },
+   {
+    "p": 23,
+    "t": "Derived units produced by multiplication use a space between two units, such as two point three five Newton meters."
+   },
+   {
+    "p": 23,
+    "t": "Derived units produced by division use negative powers or a slash, such as meters per second inverse or meters per second."
+   },
+   {
+    "p": 23,
+    "t": "Unit symbols are written in straight font, while quantity symbols are written in italics or curved font."
+   }
+  ],
+  "left": [
+   {
+    "p": 19,
+    "t": "Table 1.02 shows very big to very small quantities of distance, mass, and time, ranging from nearest galaxies to radius of protons."
+   },
+   {
+    "p": 27,
+    "t": "Section 1.6.2 discusses the balance. Mass is measured indirectly by determining weight. Saying an object has a mass of one gram or one kilogram means its weight is compared with a known weight. Modern"
+   },
+   {
+    "p": 28,
+    "t": "Figure 1.11 illustrates the step-by-step process of constructing a slide caliper using paper. The process involves folding the paper along specific lines to create the main scale and the vernier scale"
+   },
+   {
+    "p": 29,
+    "t": "The objective of Investigation 1.01 is to determine the volume of an object like a matchbox using a slide caliper. To measure length, place the object between the jaws of the slide caliper. The main s"
+   },
+   {
+    "p": 33,
+    "t": "This page contains multiple-choice questions. Question 1 asks who first proposed the quantum theory, with options Planck, Einstein, Rutherford, and Heisenberg. Question 2 asks about the origin of the "
+   },
+   {
+    "p": 34,
+    "t": "Question 4 asks for the length of a rod measured with a slide caliper where the main scale reading is 4 cm, the vernier super-imposition is 7, and the vernier constant is 0.1 mm. Questions 5 and 6 are"
+   }
+  ],
+  "readIn": 511,
+  "writtenIn": 768,
+  "by": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "checkedBy": "gemini-3.1-flash-lite, gemma-4-26b-a4b-it",
+  "clock": {
+   "read": [
+    4,
+    62,
+    421
+   ],
+   "3d": [
+    2,
+    281,
+    48
+   ],
+   "add": [
+    4,
+    19,
+    58
+   ],
+   "check": [
+    4,
+    33,
+    929
+   ]
+  },
+  "score": 100,
+  "before": 82,
+  "better": "gemini-3.8-flash",
+  "pics": 48,
+  "ex": 51,
+  "v": 2
+ }
+}

@@ -1,18 +1,13 @@
 {
  "day": "2027-01-02",
- "at": "2027-01-02T17:00:02.339Z",
+ "at": "2027-01-02T17:17:31.414Z",
  "running": true,
  "books": 461,
- "done": 258,
+ "done": 264,
  "whole": 7,
  "waiting": [
   "1HN78dpD_Py-FDV70bGL-HkAP1cRQf9rC",
-  "1chUAGyXaXIA5_a5OyDMf8SWTbTs8BIqa",
-  "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p",
-  "1QHCC1lVxOQeh4l_VJvLmsElinLZCMYnq",
-  "1u-9GQgS7G0C7DTas6n86nia6hUf-9DVB",
   "1dcQaKDRrb20DAZe7wifKrDu-D5oa7txY",
-  "1p2LR71E0GDYPw3fH-R8VVKSQnDC_6rcf",
   "1o-7ZhcPqv_Q7yAFbAaI1Ii6Vghw9lrkt",
   "11hx5d6MtdEb4VPFsXy_MXKIlU_itJ0h7",
   "1IO9sNInbokTI2mSUZqFJQusTc9tVGLnj",
@@ -21,7 +16,6 @@
   "1albyVfH1kNN_wYd1cIfQoWQ-DlwcJAUN",
   "1-ZOC9095bvvISqBEqH47MPM12_40pWEy",
   "1A0k0agTjSRvHvhnMiqYjToeaACV_O1rL",
-  "1SR50Ry_fNpEDsFL0MD5_aX_E_V2NcJRV",
   "1oLEm6SuhC4kg1iH4I2XzUe1nL1AzpBYn",
   "1tiGhESve4aiIdmEaIDmDHGs9ksgKIsxP",
   "11NpfqQsdfikP-qZrRizYcg2yoqzWhvy6",
@@ -210,56 +204,56 @@
   "14pdVb6T_SSDezxBTBJE0wXxUfWS_9pIN",
   "1h4XZmnxSRwLUGWjVRBv1ztP0isJmgUbj"
  ],
- "chapters": 258,
+ "chapters": 264,
  "problems": 2,
  "models": {
   "gemini-3.1-flash-lite": {
-   "calls": 1409,
-   "tokens": 6891657
+   "calls": 1510,
+   "tokens": 7366358
   },
   "gemini-3.5-flash-lite": {
-   "calls": 1208,
-   "tokens": 6541753
+   "calls": 1247,
+   "tokens": 6719872
   },
   "gemma-4-31b-it": {
    "calls": 511,
    "tokens": 1392263
   },
   "gemma-4-26b-a4b-it": {
-   "calls": 1462,
-   "tokens": 3606876
+   "calls": 1469,
+   "tokens": 3639673
   },
   "gemini-4-hydrogen": {
    "calls": 26,
    "tokens": 206670
   },
   "gemini-3.8-flash": {
-   "calls": 41,
-   "tokens": 261868
+   "calls": 45,
+   "tokens": 290937
   },
   "gemini-decision-2": {
-   "calls": 925,
-   "tokens": 5366830
+   "calls": 952,
+   "tokens": 5576261
   },
   "gemini-decision-1": {
-   "calls": 259,
-   "tokens": 1732392
+   "calls": 268,
+   "tokens": 1829664
   },
   "gemini-3.6-flash": {
-   "calls": 31,
-   "tokens": 177430
+   "calls": 34,
+   "tokens": 196787
   }
  },
  "log": [
   {
    "d": "2027-01-02",
-   "books": 258,
+   "books": 264,
    "of": 454,
-   "chapters": 258
+   "chapters": 264
   }
  ],
  "pace": {
-  "each": 128,
-  "took": 779
+  "each": 141,
+  "took": 904
  }
 }
