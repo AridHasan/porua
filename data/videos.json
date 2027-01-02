@@ -129,11 +129,11 @@
   "en": 0,
   "weak": 1,
   "hidden": 0,
-  "voice": 103,
+  "voice": 106,
   "soon": 19
  },
  "state": "limit",
- "at": "2027-01-02T01:20:34.143Z",
+ "at": "2027-01-02T01:22:39.160Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -270,6 +270,15 @@
     388
    ],
    "took": 91,
+   "cores": 4
+  },
+  "1m8-DE-WrjWJXGMECQ1oHS8eGNOf0BIgi:1": {
+   "at": "2027-01-02T01:21:22.367Z",
+   "sec": [
+    543,
+    460
+   ],
+   "took": 121,
    "cores": 4
   },
   "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr:1": {
