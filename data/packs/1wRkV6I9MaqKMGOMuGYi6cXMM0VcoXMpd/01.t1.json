@@ -1,0 +1,431 @@
+{
+ "by": "gemini-4-hydrogen",
+ "made": "2027-01-02",
+ "quiz": [
+  {
+   "q": "Who do you see and greet nicely right after you wake up?",
+   "o": [
+    "Your family",
+    "Your classmates",
+    "Your bus driver",
+    "Your shopkeeper"
+   ],
+   "a": 0,
+   "why": "The lesson says you see your family when you wake up and greet them nicely.",
+   "p": 7,
+   "lv": 1
+  },
+  {
+   "q": "Why do you say 'Good morning' to your family when you wake up?",
+   "o": [
+    "To tell them your age",
+    "To ask where they live",
+    "To greet them nicely",
+    "To say you have to go"
+   ],
+   "a": 2,
+   "why": "You say 'Good morning' to greet your family nicely at the start of the day.",
+   "p": 7,
+   "lv": 2
+  },
+  {
+   "q": "Jamal sees his mother and says 'Good morning' nicely. When is Jamal most likely saying this?",
+   "o": [
+    "Right after he wakes up",
+    "When he leaves school",
+    "Before going to sleep",
+    "During a circle game"
+   ],
+   "a": 0,
+   "why": "You say 'Good morning' after waking up and seeing your family.",
+   "p": 7,
+   "lv": 3
+  },
+  {
+   "q": "What should you do with your face and voice when you say 'Hello' or 'Hi'?",
+   "o": [
+    "Look down and whisper",
+    "Smile and speak clearly",
+    "Wave and walk away",
+    "Laugh and shout loudly"
+   ],
+   "a": 1,
+   "why": "The lesson teaches you to smile and speak clearly when saying 'Hello' or 'Hi'.",
+   "p": 8,
+   "lv": 1
+  },
+  {
+   "q": "When can you greet someone using 'Hello' or 'Hi'?",
+   "o": [
+    "Only before breakfast",
+    "Only when leaving school",
+    "Anytime during the day",
+    "Only in the Hello game"
+   ],
+   "a": 2,
+   "why": "You can greet anyone during the day with 'Hello' or 'Hi'.",
+   "p": 8,
+   "lv": 2
+  },
+  {
+   "q": "How should you answer when someone asks for your name?",
+   "o": [
+    "By waving silently",
+    "By answering politely",
+    "By asking their age",
+    "By saying Goodbye"
+   ],
+   "a": 1,
+   "why": "When someone asks your name, you should answer politely.",
+   "p": 7,
+   "lv": 1
+  },
+  {
+   "q": "Lima says, 'My name is Lima. I live in Gazipur.' What two things did someone ask Lima?",
+   "o": [
+    "Her age and her health",
+    "Her game and her rhyme",
+    "Her name and where she lives",
+    "Her greeting and her farewell"
+   ],
+   "a": 2,
+   "why": "Saying 'My name is' and 'I live in' answers questions about your name and where you live.",
+   "p": 7,
+   "lv": 3
+  },
+  {
+   "q": "Why do you ask someone where they live?",
+   "o": [
+    "To find out their age",
+    "To find their home",
+    "To see if they are happy",
+    "To make them laugh"
+   ],
+   "a": 1,
+   "why": "The lesson says to ask where they live to find a home.",
+   "p": 7,
+   "lv": 2
+  },
+  {
+   "q": "Monir tells his friend, 'I live in Sonapur.' What is Sonapur?",
+   "o": [
+    "Monir's village name",
+    "Monir's family name",
+    "Monir's favourite game",
+    "Monir's school friend"
+   ],
+   "a": 0,
+   "why": "After saying 'I live in', you say your village name.",
+   "p": 7,
+   "lv": 2
+  },
+  {
+   "q": "How do students stand when they play the Hello game?",
+   "o": [
+    "In two straight lines",
+    "In small pairs",
+    "In a big circle",
+    "Behind their desks"
+   ],
+   "a": 2,
+   "why": "In the Hello game, you stand in a big circle with your friends.",
+   "p": 7,
+   "lv": 1
+  },
+  {
+   "q": "What do students do while taking turns saying their names in the Hello game?",
+   "o": [
+    "They wave",
+    "They sit down",
+    "They clap",
+    "They jump"
+   ],
+   "a": 0,
+   "why": "Students take turns saying their name and waving in the Hello game.",
+   "p": 7,
+   "lv": 1
+  },
+  {
+   "q": "How does playing the Hello game help the students?",
+   "o": [
+    "It helps them remember animal rhymes",
+    "It helps everyone learn who is in the class",
+    "It helps them tell their age",
+    "It helps them leave school early"
+   ],
+   "a": 1,
+   "why": "The Hello game helps everyone learn who is in the class.",
+   "p": 7,
+   "lv": 2
+  },
+  {
+   "q": "The teacher asks the class to stand in a big circle, wave, and say their names one by one. Which game are they playing?",
+   "o": [
+    "The Goodbye game",
+    "The Animal Rhyme game",
+    "The Village game",
+    "The Hello game"
+   ],
+   "a": 3,
+   "why": "Standing in a big circle, saying your name, and waving is how you play the Hello game.",
+   "p": 7,
+   "lv": 3
+  },
+  {
+   "q": "Why do you ask a friend, 'How are you today?'",
+   "o": [
+    "To know where your friend lives",
+    "To know if your friend is happy",
+    "To know your friend's age",
+    "To know if your friend is leaving"
+   ],
+   "a": 1,
+   "why": "You ask 'How are you today?' when you want to know if a friend is happy.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "When someone asks 'How are you today?', what are they asking about?",
+   "o": [
+    "Your name",
+    "Your village",
+    "Your health",
+    "Your age"
+   ],
+   "a": 2,
+   "why": "The lesson explains that you reply when someone asks about your health.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "Raju asks Mina, 'How are you today?' Mina answers, 'I am just fine.' How is Mina doing?",
+   "o": [
+    "She is going home now",
+    "She is in good health",
+    "She is eight years old",
+    "She is learning a new game"
+   ],
+   "a": 1,
+   "why": "Saying 'I am just fine' is how you reply when your health is good.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "Which two words begin your answer when you tell someone your age?",
+   "o": [
+    "My name",
+    "I live",
+    "I am",
+    "See you"
+   ],
+   "a": 2,
+   "why": "You answer the age question by saying 'I am' and then your age.",
+   "p": 9,
+   "lv": 1
+  },
+  {
+   "q": "Nadia tells her teacher, 'My name is Nadia. I am eight.' What two things did Nadia share?",
+   "o": [
+    "Her name and her age",
+    "Her village and her health",
+    "Her greeting and her farewell",
+    "Her age and her village"
+   ],
+   "a": 0,
+   "why": "'My name is Nadia' gives her name, and 'I am eight' gives her age.",
+   "p": 9,
+   "lv": 3
+  },
+  {
+   "q": "When do you use parting words like 'Goodbye' or 'Bye'?",
+   "o": [
+    "When you wake up in the morning",
+    "When you start the Hello game",
+    "When you leave school or part with friends",
+    "When you ask a friend's age"
+   ],
+   "a": 2,
+   "why": "You use parting words like 'Goodbye' or 'Bye' when leaving school or parting with friends.",
+   "p": 10,
+   "lv": 1
+  },
+  {
+   "q": "The school bell rings and Anis tells his friends, 'I have to go now.' What does Anis mean?",
+   "o": [
+    "He wants to play a circle game",
+    "He must go home",
+    "He is feeling happy today",
+    "He wants to know their names"
+   ],
+   "a": 1,
+   "why": "Saying 'I have to go now' tells your friends that you must go home.",
+   "p": 10,
+   "lv": 3
+  },
+  {
+   "q": "What are parting words like 'See you soon' and 'See you later' called?",
+   "o": [
+    "Morning greetings",
+    "Age answers",
+    "Circle games",
+    "Farewell phrases"
+   ],
+   "a": 3,
+   "why": "Words you say when leaving to show you will meet again are called farewell phrases.",
+   "p": 11,
+   "lv": 1
+  },
+  {
+   "q": "Farida says 'See you later' to her friend at the school gate. What is Farida telling her friend?",
+   "o": [
+    "That she will see her friend again",
+    "That she does not know her name",
+    "That she lives in a big village",
+    "That she just woke up"
+   ],
+   "a": 0,
+   "why": "Fun farewell phrases like 'See you later' tell your friend that you will see them again.",
+   "p": 11,
+   "lv": 3
+  },
+  {
+   "q": "Why should you use a fun phrase when saying goodbye?",
+   "o": [
+    "To ask where your friend lives",
+    "To be kind and make friends smile",
+    "To tell your friend your age",
+    "To start a morning greeting"
+   ],
+   "a": 1,
+   "why": "Using a fun goodbye phrase is kind and makes your friends smile.",
+   "p": 11,
+   "lv": 2
+  },
+  {
+   "q": "What can you add after a farewell phrase to make a goodbye fun?",
+   "o": [
+    "A village name",
+    "A number for your age",
+    "An animal name",
+    "The word Hello"
+   ],
+   "a": 2,
+   "why": "You can make goodbye fun by adding an animal name after a phrase.",
+   "p": 11,
+   "lv": 1
+  },
+  {
+   "q": "Rashed says a goodbye phrase and adds a funny animal name at the end. What does it sound like?",
+   "o": [
+    "A morning greeting",
+    "A question about health",
+    "A polite age answer",
+    "A funny rhyme"
+   ],
+   "a": 3,
+   "why": "Adding an animal name to a farewell sounds like a funny rhyme and makes your friend laugh.",
+   "p": 11,
+   "lv": 3
+  }
+ ],
+ "tf": [
+  [
+   "You say 'Good morning' to your family after you wake up.",
+   1
+  ],
+  [
+   "You should frown and whisper when you say 'Hello' or 'Hi'.",
+   0
+  ],
+  [
+   "In the Hello game, students sit quietly in straight lines without waving.",
+   0
+  ],
+  [
+   "Asking 'How are you today?' helps you know if your friend is happy.",
+   1
+  ],
+  [
+   "When someone asks about your health, you can answer 'I am just fine.'",
+   1
+  ],
+  [
+   "You use parting words like 'Goodbye' or 'Bye' when it is time to leave school.",
+   1
+  ],
+  [
+   "All fun goodbye words have the exact same short length.",
+   0
+  ],
+  [
+   "Adding an animal name to a goodbye phrase can make your friend smile and laugh.",
+   1
+  ],
+  [
+   "Farewell phrases tell your friend that you will never see them again.",
+   0
+  ]
+ ],
+ "pairs": [
+  [
+   "Good morning",
+   "Greeting for your family when you wake up"
+  ],
+  [
+   "Hello game",
+   "Stand in a big circle, wave, and say your name"
+  ],
+  [
+   "I live in...",
+   "Words used before telling your village name"
+  ],
+  [
+   "How are you today?",
+   "Question to ask if a friend is happy"
+  ],
+  [
+   "I am just fine",
+   "Reply when someone asks about your health"
+  ],
+  [
+   "I have to go now",
+   "Words to say when you must go home"
+  ],
+  [
+   "Adding a funny animal name",
+   "Sounds like a funny rhyme and makes friends laugh"
+  ]
+ ],
+ "written": [
+  {
+   "stem": "Your class is playing the Hello game to meet new friends.",
+   "parts": [
+    {
+     "q": "How do the students stand, and what two actions do they take in this game?",
+     "m": 3,
+     "a": "Students stand in a big circle, and they take turns saying their names and waving."
+    },
+    {
+     "q": "How does this game help everyone in the class?",
+     "m": 1,
+     "a": "It helps everyone learn who is in the class."
+    }
+   ]
+  },
+  {
+   "stem": "School is over and it is time to part with your friends.",
+   "parts": [
+    {
+     "q": "Besides saying 'Goodbye' or 'Bye', why should you use a fun farewell phrase when you leave?",
+     "m": 2,
+     "a": "To be kind, show that you will see your friend again, and make your friend smile."
+    },
+    {
+     "q": "What happens when you pair a farewell phrase with an animal name?",
+     "m": 2,
+     "a": "It sounds like a funny rhyme and makes your friend smile and laugh."
+    }
+   ]
+  }
+ ]
+}

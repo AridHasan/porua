@@ -1,0 +1,343 @@
+{
+ "by": "gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "quiz": [
+  {
+   "q": "What do you say when you meet someone early in the morning?",
+   "o": [
+    "Good afternoon",
+    "Good evening",
+    "Good morning",
+    "Good night"
+   ],
+   "a": 2,
+   "why": "The lesson says to say Good morning when you see someone early in the day.",
+   "p": 7,
+   "lv": 1
+  },
+  {
+   "q": "If you want to know a person's name, what should you ask?",
+   "o": [
+    "What is your name?",
+    "How are you?",
+    "Where are you?",
+    "Who are you?"
+   ],
+   "a": 0,
+   "why": "To know who they are, you ask What is your name.",
+   "p": 7,
+   "lv": 2
+  },
+  {
+   "q": "If you want to ask a friend what they like best, how do you start?",
+   "o": [
+    "What is your name?",
+    "Who are you?",
+    "How are you?",
+    "What is your favourite game?"
+   ],
+   "a": 3,
+   "why": "To ask about their choice, use the word 'favourite'.",
+   "p": 10,
+   "lv": 2
+  },
+  {
+   "q": "If the sun has moved past midday, what is the correct greeting?",
+   "o": [
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "Good night"
+   ],
+   "a": 1,
+   "why": "When the sun moves past midday, you say Good afternoon.",
+   "p": 12,
+   "lv": 2
+  },
+  {
+   "q": "If you meet someone for the first time, what do you say to be kind?",
+   "o": [
+    "Nice to meet you",
+    "Hello friend",
+    "Goodbye",
+    "See you later"
+   ],
+   "a": 0,
+   "why": "You say Nice to meet you when you talk to someone new.",
+   "p": 17,
+   "lv": 2
+  },
+  {
+   "q": "If you are leaving your friend and will see them again soon, what do you say?",
+   "o": [
+    "Good night",
+    "Goodbye, see you later",
+    "Good morning",
+    "Hello"
+   ],
+   "a": 1,
+   "why": "The lesson teaches saying goodbye and 'see you later' when parting ways.",
+   "p": 17,
+   "lv": 3
+  },
+  {
+   "q": "If you see a friend on the street, what can you ask to find out where they are going?",
+   "o": [
+    "How are you?",
+    "Who are you?",
+    "Where are you going?",
+    "What is your name?"
+   ],
+   "a": 2,
+   "why": "You can ask 'Where are you going' to find out their destination.",
+   "p": 15,
+   "lv": 2
+  },
+  {
+   "q": "If it is time to sleep, what do you say to your friend?",
+   "o": [
+    "Good night",
+    "Good evening",
+    "Good afternoon",
+    "Goodbye"
+   ],
+   "a": 0,
+   "why": "When the day is ending and it is time to sleep, you say Good night.",
+   "p": 16,
+   "lv": 1
+  },
+  {
+   "q": "What is the word for a sport you play for fun?",
+   "o": [
+    "Favourite",
+    "Subject",
+    "Game",
+    "Lesson"
+   ],
+   "a": 2,
+   "why": "A game is defined as a sport you play for fun.",
+   "p": 11,
+   "lv": 1
+  },
+  {
+   "q": "If a student wants to tell their age and class, what should they say?",
+   "o": [
+    "I am 8 years old and in class Three",
+    "I am 8 years old and in class One",
+    "I am 8 years old and in class Two",
+    "I am 8 years old and in class Four"
+   ],
+   "a": 0,
+   "why": "The text says Jerin is 8 years old and in class Three.",
+   "p": 21,
+   "lv": 2
+  },
+  {
+   "q": "If you want to introduce a friend to your class, how do you do it?",
+   "o": [
+    "Say 'Meet my friend, [Name]'",
+    "Say 'Who is he?'",
+    "Say 'His name is [Name]'",
+    "Say 'Hello class'"
+   ],
+   "a": 0,
+   "why": "The lesson suggests standing beside your friend and saying 'Meet my friend, [Name]'.",
+   "p": 23,
+   "lv": 2
+  },
+  {
+   "q": "What is the number 13 in words?",
+   "o": [
+    "Twelve",
+    "Thirteen",
+    "Fourteen",
+    "Ten"
+   ],
+   "a": 1,
+   "why": "The text lists thirteen as a number word.",
+   "p": 24,
+   "lv": 1
+  },
+  {
+   "q": "q: If you are in a circle and sharing favourites, what should you do next?",
+   "o": [
+    "Sit down",
+    "The next student shares",
+    "The teacher speaks",
+    "The first student stops"
+   ],
+   "a": 1,
+   "why": "In a chain drill, the next student shares their favourites.",
+   "p": 9,
+   "lv": 2
+  },
+  {
+   "q": "If a friend asks 'How are you?', what is the most polite response?",
+   "o": [
+    "I am fine, thank you",
+    "I am okay",
+    "I am fine",
+    "I am fine thanks"
+   ],
+   "a": 0,
+   "why": "The lesson advises adding 'thank you' after telling someone how you feel.",
+   "p": 17,
+   "lv": 3
+  },
+  {
+   "q": "If you see a friend walking on a path, what can you call out?",
+   "o": [
+    "Hello",
+    "Good morning",
+    "Good night",
+    "Goodbye"
+   ],
+   "a": 0,
+   "why": "The lesson says you can call out 'Hello' when you seeing a friend on a path.",
+   "p": 17,
+   "lv": 3
+  },
+  {
+   "q": "If someone asks 'Who is she?', what are you answering?",
+   "o": [
+    "Their name",
+    "Their destination",
+    "Their health",
+    "Their age"
+   ],
+   "a": 0,
+   "why": "To know their name, you ask 'Who is she?'",
+   "p": 13,
+   "lv": 2
+  },
+  {
+   "q": "If you are leaving school and the teacher says 'Goodbye students', what do you say?",
+   "o": [
+    "Goodbye teacher",
+    "Good morning teacher",
+    "Good afternoon teacher",
+    "Hello teacher"
+   ],
+   "a": 0,
+   "why": "The lesson says students reply 'Goodbye teacher'.",
+   "p": 14,
+   "lv": 3
+  },
+  {
+   "q": "q: If you want to know the previous number of 12, what is it?",
+   "o": [
+    "11",
+    "13",
+    "10",
+    "14"
+   ],
+   "a": 0,
+   "why": "The number before 12 is 11.",
+   "p": 20,
+   "lv": 2
+  },
+  {
+   "q": "q: If you want to know the next number of 29, what is it?",
+   "o": [
+    "30",
+    "28",
+    "21",
+    "25"
+   ],
+   "a": 0,
+   "why": "The next number after 29 is 30.",
+   "p": 20,
+   "lv": 3
+  },
+  {
+   "q": "q: If you want to know the previous number of 21, what is it?",
+   "o": [
+    "20",
+    "22",
+    "19",
+    "25"
+   ],
+   "a": 0,
+   "why": "The number before 21 is 20.",
+   "p": 20,
+   "lv": 3
+  },
+  {
+   "q": "q: If you want to know the next number of 19, what is it?",
+   "o": [
+    "20",
+    "18",
+    "19",
+    "21"
+   ],
+   "a": 0,
+   "why": "The number after 19 is 10, wait, 19 is followed by 20.",
+   "p": 20,
+   "lv": 3
+  },
+  {
+   "q": "q: If you want to know the next number of 15, what is it?",
+   "o": [
+    "16",
+    "14",
+    "15",
+    "17"
+   ],
+   "a": 0,
+   "why": "The number after 15 is 16.",
+   "p": 20,
+   "lv": 3
+  }
+ ],
+ "tf": [
+  [
+   "You say Good morning when you see someone early in the day.",
+   1
+  ],
+  [
+   "A game is a sport you play for fun.",
+   1
+  ],
+  [
+   "You say Good evening when you meet someone late in the day.",
+   1
+  ],
+  [
+   "การ์ตูน is a favourite thing.",
+   0
+  ],
+  [
+   "You say Nice to meet you when talking to someone new.",
+   1
+  ],
+  [
+   "The number before 10 is 11.",
+   0
+  ],
+  [
+   "Every number from 21 to 29 starts with 'twenty-'.",
+   1
+  ],
+  [
+   "You say Good afternoon when the sun moves past midday.",
+   1
+  ]
+ ],
+ "pairs": [],
+ "written": [
+  {
+   "parts": [
+    {
+     "q": "Write the number 12 in words.",
+     "m": 2,
+     "a": "twelve"
+    },
+    {
+     "q": "Write the number 28 in words.",
+     "m": 2,
+     "a": "twenty-eight"
+    }
+   ]
+  }
+ ]
+}
