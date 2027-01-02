@@ -133,7 +133,7 @@
   "soon": 15
  },
  "state": "limit",
- "at": "2027-01-02T00:27:37.388Z",
+ "at": "2027-01-02T00:29:40.024Z",
  "locked": false,
  "past": {
   "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
@@ -158,43 +158,21 @@
   ]
  },
  "ready": {
-  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh:1": {
-   "at": "2027-01-01T21:00:46.639Z",
+  "11osUVZ660vAZuwqfXUfi1cphng8SATlj:1": {
+   "at": "2027-01-01T22:47:43.377Z",
    "sec": [
-    277,
-    339
+    310
    ],
-   "took": 65,
+   "took": 38,
    "cores": 4
   },
-  "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY:1": {
-   "at": "2027-01-01T21:14:10.782Z",
+  "17q5Hpf_GNq3H8IgIIfYwvtBtqZ9MOv_b:1": {
+   "at": "2027-01-01T23:13:45.007Z",
    "sec": [
-    479,
-    413,
-    380
+    369,
+    441
    ],
-   "took": 192,
-   "cores": 4
-  },
-  "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti:1": {
-   "at": "2027-01-01T21:39:28.300Z",
-   "sec": [
-    563,
-    493,
-    534
-   ],
-   "took": 503,
-   "cores": 4
-  },
-  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6:1": {
-   "at": "2027-01-01T21:52:36.535Z",
-   "sec": [
-    519,
-    539,
-    462
-   ],
-   "took": 530,
+   "took": 228,
    "cores": 4
   },
   "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK:1": {
@@ -205,12 +183,22 @@
    "took": 58,
    "cores": 4
   },
-  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr:1": {
-   "at": "2027-01-01T22:26:56.318Z",
+  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M:1": {
+   "at": "2027-01-01T22:44:57.795Z",
    "sec": [
-    321
+    288
    ],
-   "took": 40,
+   "took": 35,
+   "cores": 4
+  },
+  "1eXJ-OfQkbn-YRs-zDIBscPJYyZMtnYdY:1": {
+   "at": "2027-01-01T21:14:10.782Z",
+   "sec": [
+    479,
+    413,
+    380
+   ],
+   "took": 192,
    "cores": 4
   },
   "1FD6BRuXHsmOatZdo-GIKZ2U76WMJk5ns:1": {
@@ -229,56 +217,23 @@
    "took": 103,
    "cores": 4
   },
-  "1CMfVLWg2thKBBkLeX7LAoT0TjLIXmW0M:1": {
-   "at": "2027-01-01T22:44:57.795Z",
+  "1jYKOIIq4_hMTP3Y29oJK2k7Km2hksfA6:1": {
+   "at": "2027-01-01T21:52:36.535Z",
    "sec": [
-    288
+    519,
+    539,
+    462
    ],
-   "took": 35,
+   "took": 530,
    "cores": 4
   },
-  "11osUVZ660vAZuwqfXUfi1cphng8SATlj:1": {
-   "at": "2027-01-01T22:47:43.377Z",
+  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp:1": {
+   "at": "2027-01-02T00:27:11.724Z",
    "sec": [
-    310
+    339,
+    315
    ],
-   "took": 38,
-   "cores": 4
-  },
-  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf:1": {
-   "at": "2027-01-01T23:03:44.557Z",
-   "sec": [
-    481,
-    444
-   ],
-   "took": 214,
-   "cores": 4
-  },
-  "17q5Hpf_GNq3H8IgIIfYwvtBtqZ9MOv_b:1": {
-   "at": "2027-01-01T23:13:45.007Z",
-   "sec": [
-    369,
-    441
-   ],
-   "took": 228,
-   "cores": 4
-  },
-  "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK:1": {
-   "at": "2027-01-01T23:24:07.786Z",
-   "sec": [
-    470,
-    422
-   ],
-   "took": 291,
-   "cores": 4
-  },
-  "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd:1": {
-   "at": "2027-01-01T23:51:18.960Z",
-   "sec": [
-    362,
-    440
-   ],
-   "took": 285,
+   "took": 81,
    "cores": 4
   },
   "1l5fvgx1P8HlkVpAXGyVBlKiUQk7qlbe3:1": {
@@ -290,13 +245,58 @@
    "took": 91,
    "cores": 4
   },
-  "1keFDo9EkFVRL1vIdo-NY9npdoJPXoRAp:1": {
-   "at": "2027-01-02T00:27:11.724Z",
+  "1nQnzWj3eV94ezAvUQWunxr_511WQyKfr:1": {
+   "at": "2027-01-01T22:26:56.318Z",
    "sec": [
-    339,
-    315
+    321
    ],
-   "took": 81,
+   "took": 40,
+   "cores": 4
+  },
+  "1R6JvoEdzJ0_z-V_s9muntZfs-xKMpJEf:1": {
+   "at": "2027-01-01T23:03:44.557Z",
+   "sec": [
+    481,
+    444
+   ],
+   "took": 214,
+   "cores": 4
+  },
+  "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti:1": {
+   "at": "2027-01-01T21:39:28.300Z",
+   "sec": [
+    563,
+    493,
+    534
+   ],
+   "took": 503,
+   "cores": 4
+  },
+  "1wRkV6I9MaqKMGOMuGYi6cXMM0VcoXMpd:1": {
+   "at": "2027-01-01T23:51:18.960Z",
+   "sec": [
+    362,
+    440
+   ],
+   "took": 285,
+   "cores": 4
+  },
+  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh:1": {
+   "at": "2027-01-01T21:00:46.639Z",
+   "sec": [
+    277,
+    339
+   ],
+   "took": 65,
+   "cores": 4
+  },
+  "1ZtriTSgYCfCbfxgJHF3zJCA2xyGzyZVK:1": {
+   "at": "2027-01-01T23:24:07.786Z",
+   "sec": [
+    470,
+    422
+   ],
+   "took": 291,
    "cores": 4
   }
  },
