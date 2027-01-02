@@ -18646,7 +18646,20 @@
  },
  "1KvRyMf1gWheUC5ides4Y_IlTAtytn3c1": {
   "class": 8,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "بِرُّ الْوَالِدَيْنِ",
+    "from": 6,
+    "to": 11,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 89,
+    "pic": 0
+   }
+  ],
   "pages": 149,
   "toc": [
    {
@@ -18662,7 +18675,11 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1hNmXY89xRvDzg8g83eoLPLdsL99D65n_": {
   "class": 8,
@@ -18952,7 +18969,19 @@
  },
  "1MZRSEJDIdstrRafU3MHs0Tgce9qIMjoh": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "১৯৭১",
+    "from": 16,
+    "to": 72,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 96
+   }
+  ],
   "pages": 106,
   "toc": [
    {
@@ -18968,11 +18997,29 @@
     "to": 101
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Juj3UljbFY64RZRCf7XSVgK1-w8MWiIa": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 6,
+    "to": 7,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "pic": 0,
+    "of": "1PZ-CQQyOXYxQwGp8O5tciR91ThfuIuSq"
+   }
+  ],
   "pages": 217,
   "toc": [
    {
@@ -19002,11 +19049,28 @@
   ],
   "tv": 2,
   "same": "1PZ-CQQyOXYxQwGp8O5tciR91ThfuIuSq",
-  "by": 0
+  "by": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1PZ-CQQyOXYxQwGp8O5tciR91ThfuIuSq": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "ভাষা ও বাংলা ভাষা",
+    "from": 6,
+    "to": 7,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 93,
+    "pic": 0
+   }
+  ],
   "pages": 217,
   "toc": [
    {
@@ -19034,11 +19098,30 @@
     "to": 16
    }
   ],
-  "tv": 2
+  "tv": 2,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "193oS0rrEn54YZblhysoyye8uuNU7ecgq": {
   "class": 9,
-  "chapters": [],
+  "chapters": [
+   {
+    "no": 1,
+    "title": "Sense of Self",
+    "from": 7,
+    "to": 12,
+    "file": "01.json",
+    "d": "2027-01-02",
+    "full": 1,
+    "v": 2,
+    "score": 100,
+    "pic": 1,
+    "miss": 1,
+    "again": 0
+   }
+  ],
   "pages": 214,
   "toc": [
    {
@@ -19139,7 +19222,11 @@
    }
   ],
   "tv": 2,
-  "same": 0
+  "same": 0,
+  "day": {
+   "d": "2027-01-02",
+   "n": 1
+  }
  },
  "1Mlhf1YR1KwxzeRLA3JhphEaFl6KndawC": {
   "class": 9,
@@ -20021,16 +20108,155 @@
  "1chUAGyXaXIA5_a5OyDMf8SWTbTs8BIqa": {
   "class": 9,
   "chapters": [],
-  "pages": 254
+  "pages": 254,
+  "toc": [
+   {
+    "no": 1,
+    "title": "উন্নততর জীবনধারা",
+    "from": 5,
+    "to": 32
+   },
+   {
+    "no": 2,
+    "title": "জীবনের জন্য পানি",
+    "from": 33,
+    "to": 56
+   },
+   {
+    "no": 3,
+    "title": "হৃদযন্ত্রের যত কথা এবং অন্যান্য",
+    "from": 57,
+    "to": 84
+   },
+   {
+    "no": 4,
+    "title": "নবজীবনের সূচনা",
+    "from": 85,
+    "to": 114
+   },
+   {
+    "no": 5,
+    "title": "দেখতে হলে আলো চাই",
+    "from": 115,
+    "to": 128
+   },
+   {
+    "no": 6,
+    "title": "পলিমার",
+    "from": 129,
+    "to": 144
+   },
+   {
+    "no": 7,
+    "title": "অস্ম, স্ফারক ও লবণের ব্যবহার",
+    "from": 145,
+    "to": 164
+   },
+   {
+    "no": 8,
+    "title": "আমাদের সম্পদ",
+    "from": 165,
+    "to": 183
+   },
+   {
+    "no": 9,
+    "title": "দুর্্যোগের সাথে বসবাস",
+    "from": 184,
+    "to": 211
+   },
+   {
+    "no": 10,
+    "title": "এসো বলতে জানি",
+    "from": 212,
+    "to": 229
+   },
+   {
+    "no": 11,
+    "title": "প্রাত্যহিক জীবনে তড়িৎ",
+    "from": 230,
+    "to": 248
+   }
+  ],
+  "tv": 2
  },
  "17BeyrgmThCkHB3lW7p6zq9WOugAgOg3p": {
   "class": 9,
   "chapters": [],
-  "pages": 262
+  "pages": 262,
+  "toc": [
+   {
+    "no": 1,
+    "title": "Healthy Life, Better Living",
+    "from": 5,
+    "to": 37
+   },
+   {
+    "no": 2,
+    "title": "Water for Life",
+    "from": 38,
+    "to": 63
+   },
+   {
+    "no": 3,
+    "title": "All about Heart and others",
+    "from": 64,
+    "to": 92
+   },
+   {
+    "no": 4,
+    "title": "Starting a New Life",
+    "from": 93,
+    "to": 122
+   },
+   {
+    "no": 5,
+    "title": "Light for Sight",
+    "from": 123,
+    "to": 136
+   },
+   {
+    "no": 6,
+    "title": "Polymer",
+    "from": 137,
+    "to": 153
+   },
+   {
+    "no": 7,
+    "title": "Use of Acid, Base and Salt",
+    "from": 154,
+    "to": 174
+   },
+   {
+    "no": 8,
+    "title": "Our Resources",
+    "from": 175,
+    "to": 193
+   },
+   {
+    "no": 9,
+    "title": "Living with Disaster",
+    "from": 194,
+    "to": 224
+   },
+   {
+    "no": 10,
+    "title": "Let Us Know Force",
+    "from": 225,
+    "to": 242
+   },
+   {
+    "no": 11,
+    "title": "Electricity in Daily Life",
+    "from": 243,
+    "to": 260
+   }
+  ],
+  "tv": 2
  },
  "1NQwms1zMUUt6RcT01uPnsvaUHFG0r2XS": {
   "class": 9,
-  "chapters": []
+  "chapters": [],
+  "pages": 261
  },
  "1KjRb1Ck7ZFQCFUojPzkw6-yfq5Ec-fhM": {
   "class": 9,
