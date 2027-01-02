@@ -129,29 +129,15 @@
   "en": 0,
   "weak": 1,
   "hidden": 0,
-  "voice": 123,
-  "soon": 46
+  "voice": 126,
+  "soon": 47
  },
  "state": "limit",
- "at": "2027-01-02T17:35:04.114Z",
+ "at": "2027-01-02T17:37:44.691Z",
  "locked": false,
  "past": {
-  "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy:1": [
-   "i_GeQ7-fS1I"
-  ],
-  "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3:1": [
-   "iiUoMowpV1w"
-  ],
-  "1hY6Hjdw9Tr2R7fjQmbZMc_jeP0qJHEEA:1": [
-   "fDSAVFTdhGE"
-  ],
   "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG:1": [
    "aUQmC_RLLrw"
-  ],
-  "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy:1": [
-   "ZllVXN_LQa4",
-   "1ZLgDGghpdM",
-   "aWEfcP5Odoc"
   ],
   "1Je1KylPoJBiYt-lW5qqaH8BszIk0VJVz:1": [
    "_d72z5QMJIQ"
@@ -280,12 +266,12 @@
    "cores": 4
   },
   "193oS0rrEn54YZblhysoyye8uuNU7ecgq:1": {
-   "at": "2027-01-02T16:46:33.468Z",
+   "at": "2027-01-02T16:52:54.188Z",
    "sec": [
     507,
     577
    ],
-   "took": 217,
+   "took": 214,
    "cores": 4
   },
   "19u-ym8UAEUBnCKWJwWwXU-E9ZTbVYYW8:1": {
@@ -849,13 +835,13 @@
    "cores": 4
   },
   "1snqB01C2kOlCbR1afOie-fTkvdvdZFHt:1": {
-   "at": "2027-01-02T16:38:22.884Z",
+   "at": "2027-01-02T16:47:04.235Z",
    "sec": [
     371,
     369,
     382
    ],
-   "took": 511,
+   "took": 503,
    "cores": 4
   },
   "1SwSuHvOzreHwo9PBXPSfSXWdQU_qS_ti:1": {
@@ -1093,12 +1079,12 @@
    "cores": 4
   },
   "1ZZPSvraVdr0HzL1z_akzfSPBaeiKPKzl:1": {
-   "at": "2027-01-02T17:14:07.646Z",
+   "at": "2027-01-02T17:15:20.906Z",
    "sec": [
     519,
     460
    ],
-   "took": 291,
+   "took": 459,
    "cores": 4
   },
   "1_aRbyra6egJjVAyu8pBsp6hThqqaN0YW:1": {
@@ -1112,5 +1098,19 @@
   }
  },
  "tried": "2027-01-02T17:22:49.370Z",
- "say": "YouTube answered 400: uploadLimitExceeded The user has exceeded the number of videos they may upload."
+ "say": "YouTube answered 400: uploadLimitExceeded The user has exceeded the number of videos they may upload.",
+ "named": {
+  "1hf-W5GVlAy3cHstFlozNBuE2oz7u9YXy": "b5c8e9e3",
+  "1XKPmmrgK1vVSjybgbzu_RZMCOVXqFHH3": "c1796d49",
+  "1ZnVluNrViWEBFXNLHdgRA_GBneXFPqWG": "07daff6f",
+  "1UX9fbOBUKrf3mMh6E0I-Gw2emoQV-XWy": "0cce2598",
+  "1BQBhIgU0yMflPBllm-HcTE80gzL3ArOK": "80d16623",
+  "1juxm-8ZgKlW4m2twGcN_WxCOIxgutFsI": "f757d7b3",
+  "1Gle2UMu8UaJAujE0LbJDKc08cUUfVmLw": "4a5bcb06",
+  "1WWmFnJMvPYOqCp9vt2k2eFooID6CIcYq": "27d18feb",
+  "1BfE-8JEoi5Fak5lpMqrn03NRvVatMf6J": "21986e6b",
+  "1AZs8wYh19ugRxAIBR3P1TKUYhDw3cD9Z": "8fbf496d",
+  "12aoIzvQn2PzfnyiZnHmDqptsKc_Lw_-5": "716be715",
+  "1Wve7YpqREUzQqUlN7NWCorSCmx4RWqSh": "2310e964"
+ }
 }
