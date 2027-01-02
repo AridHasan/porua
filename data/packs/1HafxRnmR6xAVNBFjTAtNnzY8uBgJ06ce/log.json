@@ -1,0 +1,68 @@
+{
+ "1": {
+  "at": "2027-01-02T09:23:09.725Z",
+  "title": "মহাবগ্গ",
+  "from": 5,
+  "to": 14,
+  "pages": 10,
+  "read": 10,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 5,
+    "to": 14,
+    "steps": 10,
+    "q": 16,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 10,
+  "q": 16,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 11,
+  "added": 0,
+  "found": [],
+  "left": [],
+  "readIn": 255,
+  "writtenIn": 1138,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    8,
+    99
+   ],
+   "write": [
+    2,
+    14,
+    121
+   ],
+   "3d": [
+    1,
+    112,
+    2
+   ],
+   "check": [
+    2,
+    0,
+    1
+   ],
+   "quiz": [
+    2,
+    475,
+    333
+   ]
+  },
+  "score": 97,
+  "before": 79,
+  "better": "gemini-3.6-flash",
+  "pics": 10,
+  "ex": 10,
+  "v": 2
+ }
+}

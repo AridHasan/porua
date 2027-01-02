@@ -1,0 +1,78 @@
+{
+ "1": {
+  "at": "2027-01-02T09:18:15.308Z",
+  "title": "গৌতম বুদ্ধের নৈতিক শিক্ষা",
+  "from": 5,
+  "to": 6,
+  "pages": 2,
+  "read": 2,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 5,
+    "to": 6,
+    "steps": 5,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 5,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 8,
+  "added": 1,
+  "found": [
+   {
+    "p": 5,
+    "t": "এই বইটিতে এগারোটি অধ্যায় আছে।"
+   }
+  ],
+  "left": [],
+  "readIn": 14,
+  "writtenIn": 907,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    6,
+    0
+   ],
+   "write": [
+    2,
+    34,
+    38
+   ],
+   "3d": [
+    1,
+    2,
+    4
+   ],
+   "check": [
+    2,
+    0,
+    0
+   ],
+   "add": [
+    1,
+    1,
+    3
+   ],
+   "quiz": [
+    3,
+    604,
+    162
+   ]
+  },
+  "score": 93,
+  "before": 84,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 3,
+  "ex": 5,
+  "v": 2
+ }
+}

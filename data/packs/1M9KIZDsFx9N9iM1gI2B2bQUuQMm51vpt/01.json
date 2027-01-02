@@ -1,0 +1,1241 @@
+{
+ "book": "1M9KIZDsFx9N9iM1gI2B2bQUuQMm51vpt",
+ "no": 1,
+ "title": "Patterns",
+ "lang": "en",
+ "from": 6,
+ "to": 16,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2, gemma-4-26b-a4b-it",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:19:41.285Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Look at the numbers 1, 4, 9, 16, 25. Can you guess what the next number is, and why?",
+ "goal": "You can find missing numbers in sequences, add up consecutive numbers quickly, test for prime numbers, and use algebraic expressions for geometric patterns.",
+ "summary": [
+  {
+   "h": "Patterns are regular arrangements of numbers, shapes, or designs",
+   "t": "Look at the designs on a nakshi kantha or the tiles on a floor. You will see things repeating in an orderly way. This regular arrangement of numbers, shapes, or designs is what we call a pattern.",
+   "ex": "Multiples of 5 like 5, 10, 15, 20 always end in 0 or 5.",
+   "slip": "Some think patterns are only found in math books. In fact, they are everywhere in nature and our daily lives.",
+   "key": "A pattern is a regular arrangement of numbers or shapes.",
+   "p": 6
+  },
+  {
+   "h": "Numbers and shapes around us follow regular rules",
+   "t": "Look at the floor tiles in your room or the grill on your window. You will see shapes repeating over and over again. Numbers also follow rules, like counting 5, 10, 15, and 20 by adding 5. We call these ordered arrangements patterns. They help us understand how things repeat and grow.",
+   "ex": "Brick walls on a Dhaka building show rows of identical shapes placed next to each other.",
+   "slip": "Some think patterns are only found in math books. In fact, they are all around us in nature and art.",
+   "key": "A pattern is a repeating order of numbers or shapes.",
+   "show": {
+    "k": "parts",
+    "title": "Types of patterns in daily life",
+    "a": [
+     "Counting numbers",
+     "Multiples of 5",
+     "Geometric designs"
+    ],
+    "b": [
+     "1, 2, 3, 4, 5",
+     "5, 10, 15, 20, 25",
+     "Designs on Nakshi kantha"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Patterns exist in numbers and shapes",
+   "t": "Look at the tiles on your floor or the leaves on a tree. You see shapes repeating in a regular order. We call these regular arrangements patterns. We can study these patterns using numbers or geometric shapes.",
+   "ex": "Think of the pattern on a Nakshi Kantha quilt. The same flower shape repeats across the cloth in a set order.",
+   "slip": "Some think patterns are only for art. In math, patterns help us predict what comes next.",
+   "key": "A pattern is a rule that repeats.",
+   "p": 6
+  },
+  {
+   "h": "Sequences grow by a constant rule of adding or doubling",
+   "t": "Count by threes starting from one, and you get 1, 4, 7, 10, 13. Each step adds 3 to the previous number. If you double each number instead, you get 2, 4, 8, 16, 32. This ordered list of numbers following a rule is a sequence.",
+   "ex": "In Dhaka bus stops, if ticket prices follow 10, 20, 30, 40, each step adds 10.",
+   "slip": "Many think sequences are completely random numbers. Every sequence follows a clear mathematical rule.",
+   "key": "Find the rule of addition or multiplication to continue a sequence.",
+   "show": {
+    "k": "flow",
+    "title": "Sequence with adding 3",
+    "a": [
+     "1",
+     "4",
+     "7",
+     "10",
+     "13"
+    ],
+    "b": [
+     "Start",
+     "1 + 3",
+     "4 + 3",
+     "7 + 3",
+     "10 + 3"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Prime numbers have no factors other than 1 and themselves",
+   "t": "Take the number 5. You can only make it by 1 times 5. Numbers greater than 1 with no other factors except 1 and themselves are called prime numbers.",
+   "ex": "The number 7 is prime, but 9 can be made by 3 times 3 so it is not prime.",
+   "slip": "Some think all odd numbers are prime. In fact, 9 and 15 are odd but not prime.",
+   "key": "Prime numbers are greater than 1 and divisible only by 1 and themselves.",
+   "p": 7
+  },
+  {
+   "h": "The Sieve of Eratosthenes finds primes by crossing out multiples",
+   "t": "Write numbers from 1 to 100 on a grid. Cross out 1, then cross out all multiples of 2, 3, 5, and 7. The numbers left untouched are primes, and this ancient method is the Sieve of Eratosthenes.",
+   "ex": "When sorting mangoes in Rajshahi, removing bad ones leaves only good ones, just like the sieve leaves primes.",
+   "slip": "Many try to test every single number by division. The sieve crosses out many numbers quickly.",
+   "key": "Cross out multiples to reveal prime numbers using the Sieve of Eratosthenes.",
+   "show": {
+    "k": "flow",
+    "title": "Sieve of Eratosthenes",
+    "a": [
+     "List numbers",
+     "Cross 1",
+     "Cross multiples of 2, 3, 5, 7",
+     "Remaining are prime"
+    ],
+    "b": [
+     "Write 1 to 100",
+     "1 is not prime",
+     "Remove composite numbers",
+     "Primes are found"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "1M9KIZDsFx9N9iM1gI2B2bQUuQMm51vpt/p/1-5-a68fa89b.jpg",
+    "p": 7,
+    "w": 582,
+    "h": 620,
+    "cap": "Sieve of Eratosthenes grid for prime numbers"
+   }
+  },
+  {
+   "h": "Find the next numbers in a sequence using the difference",
+   "t": "Look at the numbers 3, 10, 17, 24, 31. Subtract each number from the one after it to find the difference of 7. To find the next terms, keep adding this difference.",
+   "ex": "If a rickshaw puller saves 20 taka on day one, 40 on day two, the difference helps predict day three.",
+   "slip": "Some guess numbers without checking the gap. Always find the difference between consecutive terms first.",
+   "key": "Difference between consecutive terms gives the rule for the next numbers.",
+   "show": {
+    "k": "sum",
+    "title": "Next terms for 3, 10, 17, 24, 31",
+    "a": [
+     "31 + 7 = 38",
+     "38 + 7 = 45"
+    ],
+    "b": [
+     "Add difference to last term",
+     "Add difference again"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Triangular numbers grow by adding rows of dots",
+   "t": "Draw one dot at the top, then two dots below it, then three dots below that. Count the total dots in each new shape as it grows downwards. Each new row adds one more dot than the row before it. These special shapes are called triangular number patterns.",
+   "ex": "Arranging oranges in a fruit stall in a triangular stack follows this exact dot rule.",
+   "slip": "Do not just count the bottom row for the total sum. You must add all the dots from every row together.",
+   "key": "Triangular numbers add the next counting number to the total.",
+   "show": {
+    "k": "flow",
+    "title": "Growing a triangular pattern",
+    "a": [
+     "First row",
+     "Second row",
+     "Third row",
+     "Fourth row"
+    ],
+    "b": [
+     "1 dot",
+     "1 + 2 = 3 dots",
+     "3 + 3 = 6 dots",
+     "6 + 4 = 10 dots"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Triangular numbers build a growing shape",
+   "t": "Imagine stacking coins in a triangle with one at the top. Add two coins below it, then three, then four. Each new row adds a larger number to the total. This creates a sequence of triangular numbers.",
+   "ex": "If you have 10 pebbles, you can arrange them in a perfect triangle with 4 pebbles at the base.",
+   "slip": "Students often add the same number every time. Remember, the number you add increases by one each step.",
+   "key": "Triangular numbers grow by adding the next counting number.",
+   "show": {
+    "k": "sum",
+    "title": "Building triangular numbers",
+    "a": [
+     "1",
+     "1 + 2 = 3",
+     "3 + 3 = 6",
+     "6 + 4 = 10"
+    ],
+    "b": [
+     "Start with one",
+     "Add two to the first",
+     "Add three to the previous",
+     "Add four to the previous"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "A triangle of dots can grow by adding new rows at the bottom",
+   "t": "Look at a small pile of dots on your desk. You can add one dot, then three more, then five more to make a bigger triangle. Each new row adds more dots to make the shape grow. These special numbers that build triangles are called triangular numbers.",
+   "ex": "If you arrange 6 dots in a triangle, you have made the triangular number 6. This is the second triangular number after 1.",
+   "slip": "Students often think a triangle must have three sides. In patterns, a triangular number is just a count of dots in a triangle shape.",
+   "key": "Triangular numbers grow by adding rows.",
+   "show": {
+    "k": "parts",
+    "title": "Building a triangular number",
+    "a": [
+     "Row 1",
+     "Row 2",
+     "Row 3",
+     "Row 4"
+    ],
+    "b": [
+     "1 dot",
+     "3 dots",
+     "2 dots",
+     "5 dots"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Increasing differences appear in square number sequences",
+   "t": "Look at 1, 4, 9, 16, 25. The gaps between them are 3, 5, 7, 9, which grow by 2 each time. When the difference between numbers increases by a fixed amount, it is a square pattern.",
+   "ex": "Planting trees in growing square plots increases the number of saplings in each border row.",
+   "slip": "Some assume gaps are always equal. In square sequences, the gaps themselves form a sequence of odd numbers.",
+   "key": "Growing differences in a sequence often point to square numbers.",
+   "show": {
+    "k": "compare",
+    "title": "Sequence | Growing Differences",
+    "a": [
+     "1 to 4",
+     "4 to 9",
+     "9 to 16",
+     "16 to 25"
+    ],
+    "b": [
+     "Difference is 3",
+     "Difference is 5",
+     "Difference is 7",
+     "Difference is 9"
+    ],
+    "c": [
+     "Gaps grow by 2",
+     "Gaps grow by 2",
+     "Gaps grow by 2",
+     "Gaps grow by 2"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1M9KIZDsFx9N9iM1gI2B2bQUuQMm51vpt/p/1-10-09c31fac.jpg",
+    "p": 8,
+    "w": 543,
+    "h": 156,
+    "cap": "Sequence of square numbers with differences"
+   }
+  },
+  {
+   "h": "Fibonacci numbers are made by adding the two previous numbers together",
+   "t": "Look at a sequence where each number is the sum of the two before. Start with 0 and 1. Add them to get 1. Then add 1 and 1 to get 2. Keep adding the last two numbers to find the next one.",
+   "ex": "The number of petals on many flowers like sunflowers follows this sequence: 3, 5, 8, 13.",
+   "slip": "Some try to multiply numbers to get the next one. Always use addition.",
+   "key": "Add the two previous numbers to get the next Fibonacci number.",
+   "show": {
+    "k": "sum",
+    "title": "Finding the next Fibonacci number",
+    "a": [
+     "0 + 1 = 1",
+     "1 + 1 = 2",
+     "1 + 2 = 3",
+     "2 + 3 = 5"
+    ],
+    "b": [
+     "Start with 0 and 1",
+     "Add 0 and 1",
+     "Add 1 and 1",
+     "Add 1 and 2"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Pairing numbers makes adding a long list much faster",
+   "t": "Try adding 1 to 10. Pair 1 with 10 to get 11. Pair 2 with 9 to get 11. Because you pair them, you get the same sum every time.",
+   "ex": "If you have 10 rows of chairs, pairing the first and last row helps.",
+   "slip": "Some add every number one by one. Pairing is faster and safer.",
+   "key": "Pair the first and last numbers to find the sum quickly.",
+   "show": {
+    "k": "sum",
+    "title": "Sum of 1 to 10",
+    "a": [
+     "1 + 10 = 11",
+     "2 + 9 = 11",
+     "5 pairs total",
+     "11 * 5 = 55"
+    ],
+    "b": [
+     "First pair",
+     "Second pair",
+     "Total pairs",
+     "Final sum"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "The formula for the sum of consecutive numbers",
+   "t": "To sum numbers from 1 to any number, use a simple rule. Add the first and last number. Multiply this by the total count of numbers. Divide the result by two to get the total.",
+   "ex": "If you read 50 pages, add 1 and 50, multiply by 50, then divide by 2.",
+   "slip": "Some forget to divide by 2. Always divide the final product by 2.",
+   "key": "Sum = (First + Last) * Count / 2.",
+   "show": {
+    "k": "compare",
+    "title": "Manual Addition | Formula",
+    "a": [
+     "1+2+3+4+5",
+     "Sum",
+     "Method"
+    ],
+    "b": [
+     "15",
+     "15",
+     "Add one by one"
+    ],
+    "c": [
+     "(1+5) * 5 / 2",
+     "15",
+     "Use the formula"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The sum of the first n consecutive odd numbers is n squared",
+   "t": "Add 1 and 3 to get 4, which is 2 squared. Add 1, 3, and 5 to get 9, which is 3 squared. The sum of the first n consecutive odd numbers is always n squared.",
+   "ex": "Laying out square mosaic tiles in odd numbered rows gives total tiles as a square number.",
+   "slip": "Some use the general sum formula for odd numbers. Squaring the count of terms is much faster.",
+   "key": "Sum of first n odd numbers equals n squared.",
+   "show": {
+    "k": "sum",
+    "title": "Sum of first four odd numbers",
+    "a": [
+     "1 + 3 + 5 + 7 = 16",
+     "4 terms total",
+     "4 squared = 16"
+    ],
+    "b": [
+     "Add odd numbers",
+     "Count terms n = 4",
+     "Square the number of terms"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1M9KIZDsFx9N9iM1gI2B2bQUuQMm51vpt/p/1-14-2afdce03.jpg",
+    "p": 9,
+    "w": 720,
+    "h": 142,
+    "cap": "Geometric pattern of square numbers"
+   }
+  },
+  {
+   "h": "Adding the first ten odd numbers gives a square total",
+   "t": "Write down the first ten odd numbers from 1 up to 19 in a line. Add them one by one and watch the total grow larger. Notice how the total always matches the count of numbers multiplied by itself. This special property is why ten odd numbers add up to 100.",
+   "ex": "Adding 1, 3, and 5 gives 9, which is 3 squared.",
+   "slip": "Some add the numbers out of order. Always add them in sequence from left to right.",
+   "key": "The sum of the first n odd numbers is n squared.",
+   "show": {
+    "k": "sum",
+    "title": "Sum of the first ten odd numbers",
+    "a": [
+     "1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 19",
+     "4 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 19",
+     "9 + 7 + 9 + 11 + 13 + 15 + 17 + 19",
+     "16 + 9 + 11 + 13 + 15 + 17 + 19",
+     "25 + 11 + 13 + 15 + 17 + 19",
+     "36 + 13 + 15 + 17 + 19",
+     "49 + 15 + 17 + 19",
+     "64 + 17 + 19",
+     "81 + 19"
+    ],
+    "b": [
+     "Add first two numbers",
+     "Add next number",
+     "Add next number",
+     "Add next number",
+     "Add next number",
+     "Add next number",
+     "Add next number",
+     "Add next number",
+     "Add next number"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Numbers can be expressed as sums or differences of squares",
+   "t": "Take the number 2, which equals 1 squared plus 1 squared. Take 3, which equals 2 squared minus 1 squared. Some numbers can be expressed as the sum or difference of squares of two natural numbers.",
+   "ex": "The number 50 can be written as 1 squared plus 7 squared, or 5 squared plus 5 squared.",
+   "slip": "Some think every number has only one square pair. Many numbers can be expressed in multiple ways.",
+   "key": "Some numbers equal the sum or difference of two squared numbers.",
+   "show": {
+    "k": "sum",
+    "title": "Expressing 5 as sum of squares",
+    "a": [
+     "1 squared + 2 squared = 1 + 4",
+     "Equal to 5"
+    ],
+    "b": [
+     "Square 1 and 2 and add",
+     "Match target number"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "A magic square has equal sums in rows, columns, and diagonals",
+   "t": "Draw a grid of 9 small squares for order 3. Fill it so every horizontal, vertical, and diagonal row adds up to 15. This balanced grid is a magic square.",
+   "ex": "Arranging weights on a balanced scale in a village bazaar so all directions weigh the same.",
+   "slip": "Some check only horizontal rows. A magic square must have equal sums across columns and diagonals too.",
+   "key": "Magic squares have matching sums across all rows, columns, and diagonals.",
+   "show": {
+    "k": "compare",
+    "title": "Order 3 | Order 4",
+    "a": [
+     "Grid size",
+     "Row sum",
+     "Diagonal sum"
+    ],
+    "b": [
+     "9 squares",
+     "15",
+     "15"
+    ],
+    "c": [
+     "16 squares",
+     "34",
+     "34"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Interchanging digits creates numbers with special divisibility",
+   "t": "Take a two-digit number, swap its digits, and add it to the original number. The result is always divisible by 11. If you subtract them instead, the difference is divisible by 9.",
+   "ex": "Choosing 83, reversing to 38, adding gives 121, which divided by 11 is 11.",
+   "slip": "Some think subtraction gives multiples of 11. Subtracting swapped digits gives multiples of 9.",
+   "key": "Swapping digits and adding gives a multiple of 11; subtracting gives a multiple of 9.",
+   "show": {
+    "k": "flow",
+    "title": "Digit interchange rule",
+    "a": [
+     "Take number",
+     "Swap digits",
+     "Add or subtract",
+     "Check division"
+    ],
+    "b": [
+     "e.g., 47",
+     "Make 74",
+     "47 + 74 = 121",
+     "Divisible by 11"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Interchanging digits creates numbers with special divisibility rules",
+   "t": "Take any two-digit number like 47 and reverse its digits to make 74. Add them together to get 121, which divides evenly by 11. Subtract the smaller from the larger to get 27, which divides by 9. These tricks work because place values shift neatly when digits swap.",
+   "ex": "Take 82, reverse to 28, add them to get 110, and see that 110 divides by 11.",
+   "slip": "Do not subtract the larger number from the smaller one. Always take the smaller number away from the larger.",
+   "key": "Swapping digits creates sums and differences with fixed divisors.",
+   "show": {
+    "k": "compare",
+    "title": "Reversing digits | Result and rule",
+    "a": [
+     "Add reversed two-digit number",
+     "Subtract reversed two-digit number",
+     "Subtract reversed three-digit number"
+    ],
+    "b": [
+     "Sum is always divisible by 11",
+     "Difference is always divisible by 9",
+     "Difference is always divisible by 99"
+    ],
+    "c": [
+     "Example: 47 + 74 = 121",
+     "Example: 74 - 47 = 27",
+     "Example: 842 - 248 = 594"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Algebraic expressions represent patterns with a rule",
+   "t": "A pattern of matchstick houses grows by a set amount each time. If the rule is 5n+1, n is the house number. This expression tells you how many sticks you need for any house.",
+   "ex": "For the 10th house, use the rule: 5 times 10 plus 1 equals 51.",
+   "slip": "Some count sticks one by one. Using the expression is much faster.",
+   "key": "Use algebraic expressions to find any term in a pattern.",
+   "show": {
+    "k": "compare",
+    "title": "House Number | Stick Count",
+    "a": [
+     "1st House",
+     "2nd House",
+     "3rd House"
+    ],
+    "b": [
+     "5(1)+1 = 6",
+     "5(2)+1 = 11",
+     "5(3)+1 = 16"
+    ],
+    "c": [
+     "6 sticks",
+     "11 sticks",
+     "16 sticks"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1M9KIZDsFx9N9iM1gI2B2bQUuQMm51vpt/p/1-20-558b87fa.jpg",
+    "p": 13,
+    "w": 720,
+    "h": 164,
+    "cap": "Geometric figures formed with sticks"
+   }
+  },
+  {
+   "h": "Matchstick patterns grow by a fixed rule",
+   "t": "Build square shapes using matchsticks on your table and count every stick carefully. Each new square added to the row needs extra sticks joined to it. For the fourth pattern, multiply 5 sticks by 4 and add 1 to get 21 sticks. Geometric patterns like this use line segments to form clear shapes.",
+   "ex": "Building triangular shapes with matchsticks in class shows a similar growing rule.",
+   "slip": "Many forget to add the starting stick at the end. Always include the base addition.",
+   "key": "Matchstick patterns follow a rule of multiplication and addition.",
+   "show": {
+    "k": "sum",
+    "title": "Sticks for the 4th pattern",
+    "a": [
+     "5 times 4",
+     "20 plus 1",
+     "21"
+    ],
+    "b": [
+     "Multiply sticks per unit by position",
+     "Add the starting extra stick",
+     "Total matchsticks needed"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1M9KIZDsFx9N9iM1gI2B2bQUuQMm51vpt/p/1-21-f509f135.jpg",
+    "p": 12,
+    "w": 720,
+    "h": 388,
+    "cap": "Geometric patterns made of line segments"
+   }
+  },
+  {
+   "h": "Find the total sum of a series using the formula",
+   "t": "To find the total sticks for 50 houses, first find the sticks in the first house. Then find the sticks in the 50th house. Use the sum formula to add them all up.",
+   "ex": "If you build 50 houses, you need 6425 sticks in total for the pattern.",
+   "slip": "Some forget to calculate the last term first. Always find the last term.",
+   "key": "Total = (First + Last) * Number of terms / 2.",
+   "show": {
+    "k": "sum",
+    "title": "Total sticks for 50 houses",
+    "a": [
+     "First = 6",
+     "Last = 5(50)+1 = 251",
+     "Sum = (6 + 251) * 50 / 2",
+     "Sum = 257 * 25",
+     "Sum = 6425"
+    ],
+    "b": [
+     "Find first term",
+     "Find 50th term",
+     "Apply sum formula",
+     "Multiply terms",
+     "Final answer"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Find the difference between consecutive numbers in a pattern",
+   "t": "Look at the row of benches in your classroom as numbers grow step by step. Subtract the first number from the second to see how much it grows. When you always add the same amount to go from one number to the next, we call this the common difference. Always check every pair of neighbours to be sure the jump is the same.",
+   "ex": "In a Dhaka bus queue, 2 people stand at first, then 5, then 8, then 11. The jump between each stop is 3 people.",
+   "slip": "Many think looking at the first two numbers is enough. In fact you must test every pair to confirm a true pattern.",
+   "key": "Consecutive difference equals later term minus earlier term.",
+   "show": {
+    "k": "sum",
+    "title": "Find difference for 3, 7, 11, 15",
+    "a": [
+     "7 - 3 = 4",
+     "11 - 7 = 4",
+     "15 - 11 = 4",
+     "Difference is 4"
+    ],
+    "b": [
+     "Subtract first pair",
+     "Subtract second pair",
+     "Subtract third pair",
+     "Common difference found"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Express a number as the sum of two squares",
+   "t": "Take 25 marbles and arrange them in a big square of 5 by 5 on your floor. Sometimes a single whole number can be split into the addition of two smaller square numbers. Multiply a number by itself to make its square, like 3 times 3 makes 9. When we write a number as addition of two such products, we call it expressing as a sum of squares.",
+   "ex": "At the market in Sylhet, 25 oranges can sit as 16 in a square plus 9 in another square.",
+   "slip": "Students often add any two numbers that make the total. Remember both parts must be products of a number multiplied by itself.",
+   "key": "Sum of squares means one square number plus another.",
+   "show": {
+    "k": "sum",
+    "title": "Express 50 as sum of squares",
+    "a": [
+     "50",
+     "25 + 25",
+     "5 x 5 + 5 x 5",
+     "5^2 + 5^2"
+    ],
+    "b": [
+     "Starting total",
+     "Split into two equal parts",
+     "Write as multiplication",
+     "Sum of two squares"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Check magic squares by adding rows and columns",
+   "t": "Draw a square grid in your notebook and fill it with nine numbers from your mind. Add all three numbers across any row, down any column, and along the diagonal corners. When every single line adds up to the exact same total, we call it a magic square.",
+   "ex": "A tile worker in Rajshahi lays bricks in a 3 by 3 grid so every straight line counts to twelve.",
+   "slip": "Many only check the rows and forget the diagonals. A true magic square must have equal sums across rows, columns, and diagonals.",
+   "key": "Every row, column, and diagonal sums to the same magic number.",
+   "show": {
+    "k": "sum",
+    "title": "Check magic square with sum 15",
+    "a": [
+     "8 + 1 + 6 = 15",
+     "3 + 5 + 7 = 15",
+     "4 + 9 + 2 = 15",
+     "8 + 5 + 2 = 15"
+    ],
+    "b": [
+     "First row total",
+     "Second row total",
+     "Third row total",
+     "Diagonal total"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Find the missing number in a magic square",
+   "t": "Look at an incomplete grid of numbers on your page where one box is empty. Add the numbers in the complete row right next to it to find the target sum. Subtract the known numbers in the incomplete line from that target sum to find the missing value. When you fill the empty space this way, we call it solving a magic square.",
+   "ex": "In a game at a Khulna school, one number tile fell out of a 3 by 3 grid, leaving a blank space.",
+   "slip": "Some guess a random number for the empty box. Always use the rule that every line shares the exact same total sum.",
+   "key": "Target sum minus known line sum equals missing number.",
+   "show": {
+    "k": "sum",
+    "title": "Find missing middle number",
+    "a": [
+     "Target sum = 15",
+     "Known numbers in line = 8 and 6",
+     "Sum of known = 14",
+     "15 - 14 = 1"
+    ],
+    "b": [
+     "From complete row",
+     "From incomplete line",
+     "Add known parts",
+     "Missing number found"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Determine the algebraic expression for a growing pattern",
+   "t": "Count the matchsticks you need to make one triangle, then two connected triangles, then three. Write down how much the stick count grows at each step to find the multiplier. Multiply that common jump by an English letter like n, then add or subtract to fit the first shape. When we write this rule with letters and numbers, we call it an algebraic expression.",
+   "ex": "Drawing flower rows in a Chittagong notebook where each new flower adds four petals to the total count.",
+   "slip": "Students often just write the jump number alone. You must include the letter n to show how the pattern grows for any step.",
+   "key": "Algebraic expression equals jump times n plus or minus adjustment.",
+   "show": {
+    "k": "sum",
+    "title": "Find expression for 3, 5, 7 matchsticks",
+    "a": [
+     "Jump is 2",
+     "Write 2n",
+     "Test for n = 1: 2(1) = 2",
+     "Add 1 to get 3: 2n + 1"
+    ],
+    "b": [
+     "Find common difference",
+     "Start expression with jump",
+     "Check with first term",
+     "Adjust to match start"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Calculate the sum of terms in a pattern",
+   "t": "List the first few terms of a growing number pattern in your notebook. Add the first term and the last term together, then multiply by how many terms there are. Divide that total product by two to get the final result. When we add all terms of a sequence together like this, we call it finding the sum of a series.",
+   "ex": "Saving 5 taka on day one, 10 taka on day two, up to 25 taka on day five in a Comilla piggy bank.",
+   "slip": "Many students add every single number slowly by hand. Using the first and last term rule saves time and avoids mistakes.",
+   "key": "Sum equals first plus last times count divided by two.",
+   "show": {
+    "k": "sum",
+    "title": "Sum of 2, 4, 6, 8, 10",
+    "a": [
+     "First term = 2, Last term = 10",
+     "Number of terms = 5",
+     "(2 + 10) x 5 = 60",
+     "60 / 2 = 30"
+    ],
+    "b": [
+     "Identify ends",
+     "Count total items",
+     "Multiply sum of ends by count",
+     "Divide by two for final sum"
+    ]
+   },
+   "p": 16
+  }
+ ],
+ "words": [
+  {
+   "w": "Pattern",
+   "m": "A regular arrangement of numbers, shapes, or designs."
+  },
+  {
+   "w": "Sequence",
+   "m": "An ordered list of numbers following a specific rule."
+  },
+  {
+   "w": "Prime number",
+   "m": "A number greater than 1 with no factors other than 1 and itself."
+  },
+  {
+   "w": "Fibonacci numbers",
+   "m": "A sequence where the sum of two consecutive numbers equals the next number."
+  },
+  {
+   "w": "Magic square",
+   "m": "A grid where horizontal, vertical, and diagonal rows sum to the same number."
+  },
+  {
+   "w": "Algebraic expression",
+   "m": "A combination of numbers and letters used to find any term in a pattern."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a pattern?",
+   "a": "A regular arrangement of numbers, shapes, or designs."
+  },
+  {
+   "q": "What is a prime number?",
+   "a": "A number greater than 1 with no factors other than 1 and itself."
+  },
+  {
+   "q": "What rule defines Fibonacci numbers?",
+   "a": "The sum of two consecutive numbers equals the next number."
+  },
+  {
+   "q": "What is the sum of the first n odd numbers?",
+   "a": "n squared"
+  },
+  {
+   "q": "What is the row sum in a 3 by 3 magic square?",
+   "a": "15"
+  },
+  {
+   "q": "What is the formula for the sum of consecutive natural numbers?",
+   "a": "(first number + last number) times number of terms divided by 2"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the next number in the sequence 3, 10, 17, 24, 31?",
+   "o": [
+    "37",
+    "38",
+    "40",
+    "45"
+   ],
+   "a": 1,
+   "why": "The difference between consecutive terms is 7. Adding 7 to 31 gives 38.",
+   "p": 7,
+   "lv": 3,
+   "s": 6
+  },
+  {
+   "q": "Which of these is a prime number?",
+   "o": [
+    "9",
+    "15",
+    "17",
+    "21"
+   ],
+   "a": 2,
+   "why": "17 has no factors other than 1 and itself, making it prime.",
+   "p": 7,
+   "lv": 1,
+   "s": 4
+  },
+  {
+   "q": "What is the sum of the first 5 odd numbers (1, 3, 5, 7, 9)?",
+   "o": [
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "a": 2,
+   "why": "The sum of the first n odd numbers is n squared. Here n = 5, so 5 squared equals 25.",
+   "p": 9,
+   "lv": 3,
+   "s": 14
+  },
+  {
+   "q": "What is the sum of consecutive natural numbers from 1 to 10?",
+   "o": [
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "a": 2,
+   "why": "Using pairs (1+10), (2+9) etc., there are 5 pairs of 11, giving 55.",
+   "p": 8,
+   "lv": 3,
+   "s": 12
+  },
+  {
+   "q": "What is the row sum in a magic square of order 3?",
+   "o": [
+    "12",
+    "15",
+    "34",
+    "45"
+   ],
+   "a": 1,
+   "why": "A magic square of order 3 has 9 small squares and each horizontal, vertical, and diagonal row adds up to 15.",
+   "p": 11,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "Interchanging digits of a two-digit number and adding it to the original number results in a sum divisible by what number?",
+   "o": [
+    "9",
+    "10",
+    "11",
+    "99"
+   ],
+   "a": 2,
+   "why": "Adding a two-digit number to its digit-reversed number always produces a sum divisible by 11.",
+   "p": 12,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "If the number of sticks in a house pattern follows 5n + 1, how many sticks are in the 4th figure?",
+   "o": [
+    "16",
+    "20",
+    "21",
+    "25"
+   ],
+   "a": 2,
+   "why": "Substitute n = 4 into 5n + 1 to get 5 times 4 plus 1, which equals 21.",
+   "p": 13,
+   "lv": 3,
+   "s": 20
+  },
+  {
+   "q": "What is the row sum in a magic square of order 4?",
+   "o": [
+    "15",
+    "30",
+    "34",
+    "64"
+   ],
+   "a": 2,
+   "why": "A magic square of order 4 has 16 small squares and each horizontal, vertical, and diagonal row sums to 34.",
+   "p": 11,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "Which method is used to find prime numbers by crossing out multiples?",
+   "o": [
+    "Pythagoras theorem",
+    "Sieve of Eratosthenes",
+    "Fibonacci rule",
+    "Magic square method"
+   ],
+   "a": 1,
+   "why": "The Sieve of Eratosthenes crosses out multiples of 2, 3, 5, and 7 to reveal prime numbers.",
+   "p": 7,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "What do you get when you subtract a two-digit number from its digit-reversed counterpart (larger minus smaller)?",
+   "o": [
+    "Divisible by 9",
+    "Divisible by 11",
+    "Divisible by 10",
+    "Divisible by 5"
+   ],
+   "a": 0,
+   "why": "Subtracting a two-digit number from its reverse always yields a difference divisible by 9.",
+   "p": 12,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "What is the next number in the doubling sequence 2, 4, 8, 16, 32?",
+   "o": [
+    "48",
+    "60",
+    "64",
+    "72"
+   ],
+   "a": 2,
+   "why": "Each term doubles the previous one, so 32 times 2 equals 64.",
+   "p": 7,
+   "lv": 2,
+   "s": 3
+  },
+  {
+   "q": "Which of these numbers can be expressed as the sum of two squares in multiple ways?",
+   "o": [
+    "2",
+    "3",
+    "5",
+    "50"
+   ],
+   "a": 3,
+   "why": "50 can be expressed as 1 squared plus 7 squared, and also as 5 squared plus 5 squared.",
+   "p": 10,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "What is the next number in the Fibonacci sequence after 0, 1, 1, 2, 3, 5, 8, 13, 21?",
+   "o": [
+    "32",
+    "34",
+    "35",
+    "42"
+   ],
+   "a": 1,
+   "why": "Add the two previous numbers, 13 plus 21, to get 34.",
+   "p": 8,
+   "lv": 2,
+   "s": 11
+  },
+  {
+   "q": "What is the difference when reversing digits of a three-digit number and subtracting smaller from larger?",
+   "o": [
+    "Divisible by 9",
+    "Divisible by 11",
+    "Divisible by 99",
+    "Divisible by 100"
+   ],
+   "a": 2,
+   "why": "Reversing digits of a three-digit number and finding the difference results in a number divisible by 99.",
+   "p": 12,
+   "lv": 2,
+   "s": 18
+  },
+  {
+   "q": "What is the sum of terms for a series where first term is 6, last term is 251, and there are 50 terms?",
+   "o": [
+    "5200",
+    "6125",
+    "6425",
+    "7000"
+   ],
+   "a": 2,
+   "why": "Using the series formula (6 + 251) times 50 divided by 2 gives 6425.",
+   "p": 14,
+   "lv": 3,
+   "s": 22
+  },
+  {
+   "q": "What are the differences between consecutive terms in the square number sequence 1, 4, 9, 16, 25?",
+   "o": [
+    "2, 3, 4, 5",
+    "3, 5, 7, 9",
+    "4, 4, 4, 4",
+    "1, 2, 3, 4"
+   ],
+   "a": 1,
+   "why": "The differences are 4-1=3, 9-4=5, 16-9=7, and 25-16=9, which are consecutive odd numbers.",
+   "p": 8,
+   "lv": 2,
+   "s": 10
+  }
+ ],
+ "fill": [
+  {
+   "t": "A pattern is a regular arrangement of numbers, shapes, or ___.",
+   "o": [
+    "designs",
+    "colors",
+    "letters"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Numbers greater than 1 with no factors other than 1 and themselves are ___ numbers.",
+   "o": [
+    "prime",
+    "even",
+    "composite"
+   ],
+   "a": 0,
+   "s": 4
+  },
+  {
+   "t": "The Sieve of Eratosthenes finds prime numbers by crossing out ___.",
+   "o": [
+    "multiples",
+    "factors",
+    "squares"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Fibonacci numbers follow the rule that the sum of two consecutive numbers equals the ___ number.",
+   "o": [
+    "next",
+    "previous",
+    "first"
+   ],
+   "a": 0,
+   "s": 11
+  },
+  {
+   "t": "The sum of the first n consecutive odd numbers is n ___.",
+   "o": [
+    "squared",
+    "cubed",
+    "doubled"
+   ],
+   "a": 0,
+   "s": 14
+  },
+  {
+   "t": "A magic square of order 3 has a row sum equal to ___.",
+   "o": [
+    "15",
+    "10",
+    "34"
+   ],
+   "a": 0,
+   "s": 17
+  }
+ ],
+ "match": [
+  [
+   "Fibonacci sequence",
+   "Sum of two consecutive numbers equals next number"
+  ],
+  [
+   "Prime numbers",
+   "Greater than 1 with no factors other than 1 and itself"
+  ],
+  [
+   "Magic square order 3",
+   "Row sum equals 15"
+  ],
+  [
+   "Magic square order 4",
+   "Row sum equals 34"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Prime Numbers",
+   "Composite Numbers"
+  ],
+  "items": [
+   [
+    "2",
+    0
+   ],
+   [
+    "9",
+    1
+   ],
+   [
+    "11",
+    0
+   ],
+   [
+    "15",
+    1
+   ],
+   [
+    "17",
+    0
+   ],
+   [
+    "21",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to find prime numbers using Sieve of Eratosthenes",
+  "items": [
+   "Write numbers from 1 to 100",
+   "Cross out number 1",
+   "Cross out multiples of 2, 3, 5, and 7",
+   "Identify remaining numbers as primes"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rafi arranges matchsticks to build a pattern of triangular huts. The number of matchsticks in each figure follows the algebraic expression 3n + 1.",
+   "parts": [
+    {
+     "q": "What is a pattern?",
+     "m": 1,
+     "a": "A pattern is a regular arrangement of numbers, shapes, or designs."
+    },
+    {
+     "q": "How many matchsticks are needed for the 3rd figure in the pattern?",
+     "m": 2,
+     "a": "Substitute n = 3 into 3n + 1 to get 3 times 3 plus 1, which equals 10 matchsticks."
+    },
+    {
+     "q": "Find the difference between consecutive terms if the pattern sequence starts at 4, 7, 10, 13.",
+     "m": 3,
+     "a": "Subtracting consecutive terms gives 7 - 4 = 3, 10 - 7 = 3, and 13 - 10 = 3. The constant difference is 3."
+    },
+    {
+     "q": "Calculate the sum of matchsticks for the first 20 figures using the series sum formula.",
+     "m": 4,
+     "a": "First term (n=1) is 4. Last term (n=20) is 3 times 20 plus 1 equals 61. Sum = (4 + 61) times 20 divided by 2 = 650."
+    }
+   ]
+  },
+  {
+   "stem": "Sadia is studying number patterns and creates a sequence of numbers starting with 3, 10, 17, 24, 31.",
+   "parts": [
+    {
+     "q": "What is a sequence?",
+     "m": 1,
+     "a": "An ordered list of numbers following a specific rule."
+    },
+    {
+     "q": "What are the next two numbers in Sadia's sequence?",
+     "m": 2,
+     "a": "The common difference is 7. The next numbers are 31 + 7 = 38 and 38 + 7 = 45."
+    },
+    {
+     "q": "Explain how to check if 17 is a prime number.",
+     "m": 3,
+     "a": "17 is greater than 1 and has no positive divisors other than 1 and 17, so it is a prime number."
+    },
+    {
+     "q": "If Sadia takes the first 10 consecutive natural numbers starting from 1, use the pairing method to find their total sum.",
+     "m": 4,
+     "a": "Pair 1 with 10, 2 with 9, 3 with 8, 4 with 7, 5 with 6. Each pair equals 11. There are 5 such pairs, so 11 times 5 equals 55."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at the brick pattern on a school building wall in your village. Can you find the repeating unit?",
+  "Count the petals on flowers in your garden. Do any of them match the Fibonacci sequence numbers?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You see a pattern of tiles in your school floor: 2, 4, 6, 8. What is the next number?",
+   "options": [
+    {
+     "t": "9",
+     "ok": false,
+     "say": "That is not following the rule of adding 2."
+    },
+    {
+     "t": "10",
+     "ok": true,
+     "say": "Correct! You added 2 to 8 to get 10."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 9,
+   "x": 0.5,
+   "y": 0.85,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 11,
+   "x": 0.5,
+   "y": 0.85,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 12,
+   "x": 0.3,
+   "y": 0.7,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 13,
+   "x": 0.4,
+   "y": 0.35,
+   "k": "q",
+   "i": 6
+  }
+ ]
+}

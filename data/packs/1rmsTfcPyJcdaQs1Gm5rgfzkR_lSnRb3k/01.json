@@ -1,0 +1,1619 @@
+{
+ "book": "1rmsTfcPyJcdaQs1Gm5rgfzkR_lSnRb3k",
+ "no": 1,
+ "title": "Colonial Age and the Liberation War of Bengal",
+ "lang": "en",
+ "from": 6,
+ "to": 18,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:22:47.743Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Do you know why the British came to Bengal as traders but stayed to rule for nearly two hundred years?",
+ "goal": "You will be able to explain how European traders established colonial rule in Bengal, the exploitation they caused, the renaissance and anti-British movements, and how Pakistan and India were created in 1947.",
+ "summary": [
+  {
+   "h": "A colony is a foreign-controlled territory used for wealth.",
+   "t": "Imagine a stranger enters your home and takes your food. They claim they are now the boss of your house. They use your things to make themselves rich. This is called colonisation. A land controlled this way by a foreign country is a colony.",
+   "ex": "Britain took control of Bengal to take its cotton and spices to sell in Europe.",
+   "slip": "Some think a colony is just a place to trade. It is actually a place where a foreign power makes all the rules.",
+   "key": "A colony is a region controlled by a foreign state for profit.",
+   "show": {
+    "k": "flow",
+    "title": "How a colony is formed",
+    "a": [
+     "Foreigners arrive",
+     "They take control",
+     "They take resources",
+     "Colony is formed"
+    ],
+    "b": [
+     "Traders enter a land",
+     "They seize power",
+     "They extract wealth",
+     "The land is a colony"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The colonial age lasted for nearly two centuries",
+   "t": "Think of a house where someone else decides what you can do. From 1757 until 1947, Britain controlled Bengal's government and resources. This long period of foreign control is called the colonial age. It began with the defeat of Nawab Siraj-ud-Daulah and ended in 1947.",
+   "ex": "Imagine your school being run by people from another country who take your books. This is how the British controlled the wealth of Bengal.",
+   "slip": "Some think colonial rule started immediately after the Mughals left, but it specifically began after the 1757 battle.",
+   "key": "Colonial rule means foreign control over a land's government and wealth.",
+   "show": {
+    "k": "time",
+    "title": "Timeline of British Colonial Rule",
+    "a": [
+     "1757",
+     "1757 to 1947",
+     "1947"
+    ],
+    "b": [
+     "Battle of Plassey",
+     "Colonial Age",
+     "End of British rule"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Ancient and pre-colonial rulers shaped Bengal before European arrival",
+   "t": "Human inhabitation began long ago in resource-rich Bengal. Aryan speakers arrived before the Christian era. Emperor Ashoka occupied northern Bengal in the 3rd century BC. This land was called a province under the Mauryas. Many dynasties like the Guptas, Palas, and Senas ruled here before Muslims arrived.",
+   "ex": "Shashanka established the very first independent state in Bengal during the 7th century after the fall of the Guptas.",
+   "slip": "Some think the British were the very first rulers of Bengal. In fact, Bengal was ruled by Mauryas, Guptas, independent kings, Palas, Senas, Sultans, and Mughals for centuries before them.",
+   "key": "Bengal was ruled by diverse native and Muslim dynasties before British colonial rule.",
+   "show": {
+    "k": "time",
+    "title": "Pre-colonial rulers of Bengal",
+    "a": [
+     "3rd Century BC",
+     "7th Century",
+     "Middle 8th Century",
+     "1204 AD"
+    ],
+    "b": [
+     "Maurya rule under Ashoka",
+     "First independent state under Shashanka",
+     "Pala dynasty rule begins",
+     "Muslim rule introduced by Bakhtiar Khiljee"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Early dynasties built the foundations of Bengal",
+   "t": "Look at a map of ancient Bengal to see how power shifted. The Gupta dynasty ruled for four centuries, followed by King Shashanka in the 7th century. He created the first independent state, while the region of Banga grew in the east. Later, the Pala kings ruled for four hundred years starting in the 8th century.",
+   "ex": "The Pala kings were famous for building many Buddhist monasteries, which you can still see ruins of today.",
+   "slip": "People often think Bengal was always one country, but it was formed by these different ruling groups.",
+   "key": "Ancient dynasties like the Guptas and Palas shaped early Bengal.",
+   "show": {
+    "k": "tree",
+    "title": "Early Rulers of Bengal",
+    "a": [
+     "Gupta Dynasty",
+     "Shashanka",
+     "Pala Dynasty"
+    ],
+    "b": [
+     "North and South-East Bengal",
+     "First independent state",
+     "Four centuries of rule"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Muslim rule began with the arrival of the Turks",
+   "t": "Imagine a new force arriving from the west to change local leadership. In the 11th century, Sena kings from Karnataka took power. Then, in 1204, General Bakhtiar Khiljee defeated King Lakshman Sen. This introduced Muslim rule to Nadiya and northern Bengal until 1206.",
+   "ex": "Bakhtiar Khiljee's arrival changed the culture and administration of northern Bengal forever.",
+   "slip": "Muslim rule did not happen all at once; it started with specific military victories in the north.",
+   "key": "Bakhtiar Khiljee started Muslim rule in Bengal in 1204.",
+   "show": {
+    "k": "flow",
+    "title": "The Shift to Muslim Rule",
+    "a": [
+     "Sena Dynasty",
+     "Bakhtiar Khiljee",
+     "Muslim Rule"
+    ],
+    "b": [
+     "Kings from Karnataka",
+     "Defeated Lakshman Sen",
+     "Started in 1204"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Sultani and Mughal dynasties ruled Bengal until the mid-18th century",
+   "t": "Fakhruddin Mubarak Shah declared independence in 1338. This started the independent Sultani dynasty. Later, Mughal emperors took control of the region. They defeated local rulers known as the Baro Bhuiyans in 1610. They named Dhaka as Jahangirnagar and ruled until the mid-18th century.",
+   "ex": "Sultan Alauddin Husen Shah made a tremendous contribution to religious harmony, arts, and literature.",
+   "slip": "Many believe the Mughals conquered all of Bengal instantly. In fact, the twelve Zamindars known as Baro Bhuiyans resisted Mughal attacks for a long time until Islam Khan defeated them in 1610.",
+   "key": "Sultani and Mughal dynasties governed Bengal before the British East India Company took power.",
+   "show": {
+    "k": "flow",
+    "title": "Rise of Sultani and Mughal rule",
+    "a": [
+     "1338 AD",
+     "1538 AD",
+     "1610 AD",
+     "Mid-18th Century"
+    ],
+    "b": [
+     "Independent Sultani dynasty begins",
+     "Mughals enter Bengal under Humayun",
+     "Islam Khan defeats Baro Bhuiyans and takes Dhaka",
+     "Mughal rule ends with the fall of Siraj-ud-Daulah"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Sultans and Mughals expanded their control",
+   "t": "Think of how a large empire is divided into smaller, manageable pieces. The Delhi Sultanate set up provinces in Lakhnout, Satgaon, and Sonargaon. Later, Sultan Shamsuddin Ilias Shah united these areas, calling himself Shah-E-Bangala. The Mughals also fought for this land, eventually defeating the Afghans at the battle of Sirhind.",
+   "ex": "The title Shah-E-Bangala shows that the ruler saw Bengal as a distinct, unified kingdom.",
+   "slip": "The Mughals did not win every battle; they had to fight hard against the Afghans to gain control.",
+   "key": "Ilias Shah united Bengal, while Mughals later secured it through battle.",
+   "show": {
+    "k": "parts",
+    "title": "The Rise of Sovereignty",
+    "a": [
+     "Lakhnout, Satgaon, Sonargaon",
+     "Shamsuddin Ilias Shah",
+     "Battle of Sirhind"
+    ],
+    "b": [
+     "Sultanate provinces",
+     "United Bengal",
+     "Mughals defeated Afghans"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Akbar and the Baro Bhuiyans shaped the Mughal era",
+   "t": "Imagine a powerful emperor trying to take over a region that resists him. In 1576, Emperor Akbar brought western and northern Bengal under Mughal rule. However, the Baro Bhuiyans, a group of local landlords, united to fight back in the east. This shows how Bengal had strong local leaders who defended their land.",
+   "ex": "The Baro Bhuiyans are still remembered today as heroes who protected East Bengal from outside rule.",
+   "slip": "Some think the Mughals took all of Bengal easily, but the Baro Bhuiyans resisted for a long time.",
+   "key": "Akbar took the west, but the Baro Bhuiyans held the east.",
+   "p": 8
+  },
+  {
+   "h": "Sher Khan challenged Mughal rule in Bengal",
+   "t": "Imagine a ruler losing his throne to a local rival. In 1538, Mughal Emperor Humayun captured Gaura. However, Sher Khan from Bihar defeated him and took control. This shifted power from the Mughals to the Afghans in Bengal.",
+   "ex": "Sher Khan's victory shows how quickly control changed before the British arrived.",
+   "slip": "Some think the Mughals held Bengal continuously, but local Afghan leaders fought them.",
+   "key": "Sher Khan drove the Mughals out of Bengal in 1538.",
+   "show": {
+    "k": "time",
+    "title": "Power shift in 1538",
+    "a": [
+     "1538 Early",
+     "1538 Late"
+    ],
+    "b": [
+     "Humayun captures Gaura",
+     "Sher Khan drives Mughals out"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "European traders competed for Bengal's silk and spices",
+   "t": "Look at how Vasco-de-Gama reached India in 1498, sparking a competition among European nations. Dutch, Danish, British, and French East India Companies established offices in the 17th century, attracted by Bengal's silk and fine clothes. Foreign merchants set up big industries and employed local workers for massive profits. Job Charnok bought Kolkata, Sutanoti, and Gobindopur for 1200 taka in 1690, causing trade centres like Kolkata and Kashimbazar to flourish rapidly while capital was transferred illegally.",
+   "ex": "French tourist Francois Barnyard recorded that Dutch silk factories at Kashimbazar employed hundreds of workers.",
+   "slip": "Some think Europeans came only to visit India. In fact, they came for trade and commerce, established industries, and extracted immense wealth.",
+   "key": "European companies competed for Bengal's wealth by establishing factories and trade centres.",
+   "show": {
+    "k": "compare",
+    "title": "European Trade | British Dominance",
+    "a": [
+     "Attractions",
+     "Key figures",
+     "Methods"
+    ],
+    "b": [
+     "Silk and spices",
+     "Vasco-de-Gama, Barnyard",
+     "Establishing industries and factories"
+    ],
+    "c": [
+     "Monopolising trade",
+     "Job Charnok, Robert Clive",
+     "Buying villages, building Kuthis, deploying armies"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "European traders built factories and transferred wealth",
+   "t": "Think of a busy market where foreign ships arrive to buy local goods. In 1498, Vasco-de-Gama reached India, opening trade routes. Soon, cities like Kolkata and Kashimbazar grew as trading hubs. The Dutch, for example, hired hundreds of workers to produce silk for export, while wealth was illegally sent to England.",
+   "ex": "The silk factory in Kashimbazar was so large it employed 800 people, showing how valuable Bengal's silk was.",
+   "slip": "Trade was not always fair; it often involved taking wealth out of Bengal without giving back.",
+   "key": "European traders built factories and took Bengal's wealth to Europe.",
+   "show": {
+    "k": "bars",
+    "title": "Growth of Trading Cities",
+    "a": [
+     "Kolkata",
+     "Chandannagar",
+     "Chuchura",
+     "Kashimbazar"
+    ],
+    "b": [
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "European sailors and traders arrived in India",
+   "t": "Think of the first time you saw a stranger from a distant land. In 1498, the Portuguese sailor Vasco-de-Gama reached the port of Kalikot. This opened a sea route for Europeans to trade in India. Soon, many nations came seeking wealth.",
+   "ex": "Vasco-de-Gama's arrival changed how goods moved between Asia and Europe forever.",
+   "slip": "People often think Europeans were always here, but they arrived by sea in 1498.",
+   "key": "Vasco-de-Gama reached Kalikot in 1498, starting European trade.",
+   "p": 9
+  },
+  {
+   "h": "European factories created massive wealth in Bengal",
+   "t": "Look at a busy factory today with many workers. In 1666, the Dutch had a silk factory at Kashimbazar. They employed up to 800 workers to produce 22,000 bales of silk. Places like Kolkata and Chuchura grew rich from this trade.",
+   "ex": "The Dutch used Bengal's skilled weavers to supply silk to all of Europe.",
+   "slip": "Some think factories were small, but they were large centers of mass production.",
+   "key": "European factories like Kashimbazar produced huge amounts of goods for export.",
+   "show": {
+    "k": "bars",
+    "title": "Kashimbazar silk production",
+    "a": [
+     "Workers",
+     "Bales of silk"
+    ],
+    "b": [
+     "800",
+     "22000"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The Battle of Plassey in 1757 established British political power",
+   "t": "Young Nawab Siraj-ud-Daulah faced strong opposition from the English. Traitorous commander Mir Jafar helped the British conspire against the Nawab. On 23rd June 1757, Siraj was defeated at the Battle of Plassey because Mir Jafar's troops stayed inactive. Real ruling power went to British General Robert Clive.",
+   "ex": "Jagat Sheth and Umichand were influential Marwari businessmen who conspired with the English against Nawab Siraj-ud-Daulah.",
+   "slip": "Many assume the Nawab lost solely due to lack of soldiers. In fact, a major section of the Nawab's army led by Mir Jafar remained inactive due to treason and conspiracy.",
+   "key": "Betrayal at the Battle of Plassey in 1757 gave the British political dominance over Bengal.",
+   "show": {
+    "k": "flow",
+    "title": "Causes and result of Plassey",
+    "a": [
+     "Conspiracies",
+     "Inactive army",
+     "Battle of Plassey",
+     "British rule"
+    ],
+    "b": [
+     "Mir Jafar and elites plot against Siraj",
+     "Mir Jafar's troops stay inactive during battle",
+     "Nawab Siraj-ud-Daulah is defeated and killed in 1757",
+     "Robert Clive and East India Company take real power"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Siraj-ud-Daulah faced many internal and external threats",
+   "t": "Imagine being a young leader surrounded by people wanting your job. At age 22, Siraj-ud-Daulah became the Nawab of Bengal after Alibardi Khan. He faced attacks from Marathas and secret plots by his own family and wealthy businessmen. These conspiracies made his rule very difficult to maintain.",
+   "ex": "Think of a captain in a game whose own teammates refuse to pass the ball. This is how Siraj-ud-Daulah felt when his own general Mir Jafar plotted against him.",
+   "slip": "Some think Siraj-ud-Daulah lost because he was weak, but he was actually surrounded by powerful traitors.",
+   "key": "A leader is only as strong as the loyalty of his people.",
+   "show": {
+    "k": "parts",
+    "title": "Threats to Nawab Siraj-ud-Daulah",
+    "a": [
+     "Maratha attacks",
+     "Ghosety Begum",
+     "Mir Jafar",
+     "Jagat Sheth",
+     "Umichand"
+    ],
+    "b": [
+     "External invaders",
+     "Family rival",
+     "Traitorous general",
+     "Wealthy banker",
+     "Wealthy merchant"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The British used internal conflict to gain control",
+   "t": "Why did the British win when they were far from home? Bengal had political weakness and constant internal fighting among leaders. The British had better weapons, smarter battle plans, and strong leadership. During the battle, Mir Jafar kept his army inactive, helping the British win.",
+   "ex": "If two brothers fight over a toy, a stranger can easily take it away. That is exactly what happened to Bengal's power.",
+   "slip": "People often think the British won solely due to numbers, but it was mostly due to strategy and local betrayal.",
+   "key": "Internal division is the easiest way for outsiders to take control.",
+   "show": {
+    "k": "flow",
+    "title": "Why the British succeeded",
+    "a": [
+     "Political weakness",
+     "Internal conflicts",
+     "British military",
+     "Inactive army"
+    ],
+    "b": [
+     "Nawab lacked support",
+     "Leaders fought each other",
+     "Superior weapons and plans",
+     "Mir Jafar did not fight"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "The Battle of Buxar cemented British administrative power",
+   "t": "After the British made Mir Jafar the Nawab, Robert Clive held the real power. Later, Mir Kashim fought the British at the Battle of Buxar in 1764. When Mir Kashim lost, the British stopped pretending and took formal control of administration. This changed Bengal from a local kingdom to a British-ruled territory.",
+   "ex": "Think of a puppet show where the puppet moves, but the person behind the curtain pulls the strings. The British were the ones pulling the strings.",
+   "slip": "Students often confuse the Battle of Plassey with the Battle of Buxar; Plassey started the influence, Buxar established the formal power.",
+   "key": "The Battle of Buxar ended the era of independent Nawabs.",
+   "show": {
+    "k": "time",
+    "title": "The shift to British rule",
+    "a": [
+     "1757",
+     "1764"
+    ],
+    "b": [
+     "Mir Jafar becomes Nawab under British influence",
+     "Battle of Buxar makes British rule official"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Dual administration and the Great Famine brought extreme suffering",
+   "t": "A 1765 treaty established a system called dual administration. This gave power to both the Nawab and the East India Company. The English increased taxes ruthlessly during a severe three-year drought. This caused the devastating 'Chhiyattor-er-Monnontar' famine of Bangla year 1176. One third of Bengal's population died of hunger.",
+   "ex": "Governor General Warren Hastings officially declared Kolkata as the capital of British India in 1772.",
+   "slip": "Some think the company provided relief during the drought. In fact, they continued collecting heavy taxes while one third of the population perished in the great famine.",
+   "key": "Dual administration and ruthless tax collection caused the catastrophic famine of 1176 Bangla year.",
+   "show": {
+    "k": "compare",
+    "title": "Dual Administration | Great Famine",
+    "a": [
+     "Who held power",
+     "Tax collection",
+     "Result for people"
+    ],
+    "b": [
+     "Nawab and East India Company shared rule",
+     "Company increased taxes ruthlessly",
+     "Severe suffering and poverty"
+    ],
+    "c": [
+     "Company controlled revenue and defence",
+     "Taxes remained unrelaxed during drought",
+     "One third of population died in famine"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Dual administration split the power of Bengal",
+   "t": "In 1765, the East India Company made a deal with Shah Alam II. They created a dual administration system where power was divided. The Nawab kept the job of running courts and daily administration. The Company kept all the money and the power to control the army.",
+   "ex": "Imagine a student doing all the homework while another student takes all the credit and the marks. That is how the dual system worked.",
+   "slip": "Many think the Nawab still had power, but he was just a figurehead without an army or money.",
+   "key": "Dual administration gave the Company power without responsibility.",
+   "p": 11
+  },
+  {
+   "h": "The British reorganized the government and land",
+   "t": "As the British grew stronger, they changed how they ruled. In 1773, the Governor became the Governor General, with leaders like Warren Hastings and Lord Cornwallis. They moved the capital to Kolkata in 1772. They also created the Permanent Settlement in 1793 to make Zamindars, or large landowners, loyal to them.",
+   "ex": "A Zamindar was like a local manager who collected rent for the British. If they kept the British happy, they kept their land.",
+   "slip": "Some think the Zamindars were always there, but the British created this specific system to secure their own control.",
+   "key": "British laws were designed to keep them in power forever.",
+   "show": {
+    "k": "parts",
+    "title": "British administrative changes",
+    "a": [
+     "1772",
+     "1773",
+     "1793"
+    ],
+    "b": [
+     "Capital moved to Kolkata",
+     "Governor General position created",
+     "Permanent Settlement with Zamindars"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "British rule changed education and social life",
+   "t": "Leaders like Lord William Bentinck and Lord Hardinge brought new ideas to Bengal. They expanded modern education and taught science. They also fought against harmful traditions like early marriage and supported widow-marriage. These changes aimed to modernize society, though they also served British interests.",
+   "ex": "Before these laws, many girls were married as children. These reforms were the first steps toward changing how families lived in Bengal.",
+   "slip": "People think these reforms were purely out of kindness, but they were also meant to create a class of people who thought like the British.",
+   "key": "Modern education and social reform changed the face of Bengal.",
+   "show": {
+    "k": "tree",
+    "title": "Social reforms",
+    "a": [
+     "Education",
+     "Social Rights",
+     "Science"
+    ],
+    "b": [
+     "Modern schools",
+     "Widow-marriage support",
+     "New scientific knowledge"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The British reorganized Bengal's land and capital",
+   "t": "Think about how a new boss changes the rules of a school. In 1772, Warren Hastings moved the capital to Kolkata to manage trade better. In 1793, the Permanent Settlement created Zamindars, or landlords, who collected taxes. By 1858, new laws tightened British administrative control over the land.",
+   "ex": "The Zamindars became loyal to the British to keep their land rights.",
+   "slip": "Students often think land rules were always the same, but they were changed by law.",
+   "key": "British laws like the Permanent Settlement changed land ownership and control.",
+   "show": {
+    "k": "time",
+    "title": "British administrative changes",
+    "a": [
+     "1772",
+     "1793",
+     "1858"
+    ],
+    "b": [
+     "Capital moved to Kolkata",
+     "Permanent Settlement created Zamindars",
+     "New land management laws"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "The Sepoy Mutiny of 1857 ended Company rule and brought direct British control",
+   "t": "Social reformers fought against old social evils in Bengal. After a hundred years of oppressive Company rule, a sepoy mutiny erupted in 1857 across military barracks. The British brutally suppressed it with weapons. Consequently, the British Parliament passed a new act on 2nd August 1858 to take direct control.",
+   "ex": "Sepoy Mongol Pandey and Habildar Rajob Ali bravely led the 1857 mutiny in Bengal.",
+   "slip": "Many believe Company rule lasted until 1947. In fact, the Crown took direct control in 1858 following the 1857 Sepoy Mutiny.",
+   "key": "The 1857 Sepoy Mutiny led to the end of East India Company rule and direct British Government control.",
+   "show": {
+    "k": "time",
+    "title": "Transition to Crown Rule",
+    "a": [
+     "Company Rule",
+     "1857",
+     "2nd August 1858",
+     "British Rule"
+    ],
+    "b": [
+     "Century of exploitation and heavy taxes",
+     "Sepoy Mutiny breaks out in barracks",
+     "Government of India Act passed in Parliament",
+     "Direct control taken by the British Government"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "The colonial economy exploited the people of Bengal",
+   "t": "After Mughal power declined, the British took over. Most people were farmers, while a few Zamindars owned the land. The British destroyed the local cotton industry and cottage industries to sell their own goods. India became an exploited colony, meaning its wealth was taken to make Britain rich.",
+   "ex": "Think of a garden where the owner picks all the fruit and leaves none for the gardener. That is how the British treated Bengal's resources.",
+   "slip": "Students often think the British built the economy, but they actually dismantled the existing local industries.",
+   "key": "Colonial rule means taking wealth from one place to enrich another.",
+   "p": 12
+  },
+  {
+   "h": "The Bengal Renaissance spread modern education and social reform",
+   "t": "The British established colleges like Kolkata Alia Madrasa in 1780. They wanted to create a loyal educated working class. Visionaries like Raja Rammohun Roy and Ishwar Chandra Vidyasagar reformed society. They helped eliminate Sateedah and promoted widow-marriage. Luminaries like Rabindranath Tagore also advanced Bangla literature.",
+   "ex": "Kolkata University was established in 1857 to serve as a major hub for higher education and research.",
+   "slip": "Some think the British promoted education purely out of kindness. In fact, they initially wanted to create an English-educated clerical class loyal to their administration.",
+   "key": "Education and social reform movements transformed Bengal society and inspired nationalism.",
+   "show": {
+    "k": "tree",
+    "title": "Pillars of Bengal Renaissance",
+    "a": [
+     "Education Institutions",
+     "Social Reformers",
+     "Literature Pioneers"
+    ],
+    "b": [
+     "Kolkata Alia Madrasa and Sanskrit College",
+     "Raja Rammohun Roy and Vidyasagar",
+     "Rabindranath Tagore and Kazi Nazrul Islam"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "New institutions spread modern education",
+   "t": "Warren Hastings opened the Kolkata Alia Madrasa in 1780 to train Muslims in English. Later, a Sanskrit College was opened in 1791 for Hindu students. Sir William Carey helped develop Bangla grammar and brought printing presses to the region. The Shreerampur Printing Press in 1821 made books and newspapers available to more people.",
+   "ex": "Before printing presses, books were handwritten and very rare. Printing allowed thousands of copies to be made, spreading knowledge quickly.",
+   "slip": "Some think these schools were for everyone, but they were designed to create a specific loyal class of educated people.",
+   "key": "Printing presses and schools were tools for spreading new ideas.",
+   "show": {
+    "k": "time",
+    "title": "Growth of education and printing",
+    "a": [
+     "1780",
+     "1791",
+     "1821"
+    ],
+    "b": [
+     "Kolkata Alia Madrasa",
+     "Sanskrit College",
+     "Shreerampur Printing Press"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Reformers and writers shaped modern Bangla identity",
+   "t": "Many thinkers like Raja Rammohun Roy and Ishwar Chandra Vidyasagar worked to reform society. They were joined by writers like Rabindranath Tagore and Kazi Nazrul Islam. These people used the Bangla language to write books and poems that inspired the people. Their work helped create a modern sense of pride in Bengal.",
+   "ex": "You can see their influence today in the books you read and the songs you hear. They turned Bangla into a powerful language for modern ideas.",
+   "slip": "Students often think these writers only wrote for fun, but they were actually fighting for social change and national identity.",
+   "key": "Great thinkers and writers define the culture of a nation.",
+   "show": {
+    "k": "parts",
+    "title": "Famous reformers and writers",
+    "a": [
+     "Rammohun Roy",
+     "Vidyasagar",
+     "Tagore",
+     "Nazrul Islam"
+    ],
+    "b": [
+     "Social reformer",
+     "Education reformer",
+     "Poet and writer",
+     "Rebel poet"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Social reformers changed education in Bengal",
+   "t": "Imagine a group of people working to teach everyone to read and write. Leaders like Raja Rammohun Roy and Ishwar Chandra Vidyasagar fought for modern education. Others like Nawab Abdul Latif and Syed Ameer Ali also led social reforms. They wanted to improve society through new knowledge.",
+   "ex": "These reformers opened schools that taught science and modern subjects to children.",
+   "slip": "Some think only one person led reforms, but many worked together for change.",
+   "key": "Reformers like Roy and Vidyasagar spread modern education across Bengal.",
+   "show": {
+    "k": "tree",
+    "title": "Key social reformers",
+    "a": [
+     "Education",
+     "Social Reform"
+    ],
+    "b": [
+     "Vidyasagar and Derozio",
+     "Rammohun Roy and Ameer Ali"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Writers developed the modern Bangla language",
+   "t": "Think of the books you enjoy reading in your own language. Famous writers like Rabindranath Tagore and Kazi Nazrul Islam wrote beautiful stories and poems. Others like Bankim Chandra and Mir Mosharrof Hossain helped grow our literature. Their work defined the modern Bangla identity we have today.",
+   "ex": "Kazi Nazrul Islam's poems inspired people to stand up for their rights.",
+   "slip": "Some think Bangla literature was always modern, but these writers created its current form.",
+   "key": "Writers like Tagore and Nazrul shaped modern Bangla literature and identity.",
+   "show": {
+    "k": "parts",
+    "title": "Great Bangla writers",
+    "a": [
+     "Vidyasagar",
+     "Bankim Chandra",
+     "Madhusudan Dutt",
+     "Tagore",
+     "Mosharrof Hossain",
+     "Nazrul Islam"
+    ],
+    "b": [
+     "Language pioneer",
+     "Novelist",
+     "Poet",
+     "Nobel laureate",
+     "Social writer",
+     "Rebel poet"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Great writers built the foundation of modern Bangla literature",
+   "t": "Think of the books you read in school that tell our stories. These writers used new styles to make Bangla a rich language. They wrote poems, novels, and plays that reflect our culture and feelings. This work helped us feel proud of our own identity and language.",
+   "ex": "When you read a poem by Kazi Nazrul Islam, you feel the strength of his words. These writers made it possible for us to express complex ideas in our mother tongue.",
+   "slip": "Some think literature is only for entertainment. It is actually a tool to define and protect our national identity.",
+   "key": "These seven writers transformed Bangla into a powerful language of modern expression.",
+   "show": {
+    "k": "parts",
+    "title": "Key writers of the Bangla Renaissance",
+    "a": [
+     "Ishwar Chandra Vidyasagar",
+     "Bankim Chandra Chattopadhyay",
+     "Michael Madhusudan Dutt",
+     "Rabindranath Tagore",
+     "Mir Mosharrof Hossain",
+     "Sarat Chandra Chattopadhyay",
+     "Kazi Nazrul Islam"
+    ],
+    "b": [
+     "Simplified Bangla prose",
+     "Wrote early novels",
+     "Introduced the sonnet",
+     "Won the Nobel Prize",
+     "Wrote Bishad Sindhu",
+     "Wrote about social life",
+     "The Rebel Poet"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "The 1905 Partition of Bengal sparked nationalist movements and communal divide",
+   "t": "Lord Curzon proposed the Partition of Bengal in 1905. He created a new province called East Bengal with Dhaka as its capital. He claimed this was for better administrative efficiency. However, the real motive was to divide the anti-British movement. This political rift led Muslim leaders to form the Muslim League in 1906.",
+   "ex": "The Partition of Bengal in 1905 was a direct application of the British 'Divide and Rule' policy.",
+   "slip": "Many think partition was done solely to help backward regions. In fact, its primary political goal was to weaken the nationalist movement by dividing Hindus and Muslims.",
+   "key": "The 1905 Partition of Bengal divided communities and led to the creation of the Muslim League.",
+   "show": {
+    "k": "flow",
+    "title": "Partition of Bengal in 1905",
+    "a": [
+     "Proposal",
+     "Division",
+     "Reaction",
+     "Consequence"
+    ],
+    "b": [
+     "Lord Curzon suggests dividing large Bengal",
+     "East Bengal formed with Dhaka as capital",
+     "Hindu leaders protest; Muslims welcome development",
+     "Muslim League formed in Dhaka in 1906"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Modern education fueled the desire for freedom",
+   "t": "Think of how learning new ideas at school changes your view of the world. During colonial rule, modern education introduced concepts like democracy and rights. These ideas made people realize they deserved to govern themselves. This growing patriotism eventually led to the organized struggle for independence.",
+   "ex": "Just as learning about your rights helps you stand up for yourself, these students used their education to challenge the British.",
+   "slip": "Some think education was only for jobs, but it was actually the foundation for political awareness.",
+   "key": "Modern education taught people they had the right to be free.",
+   "show": {
+    "k": "flow",
+    "title": "Path to Independence",
+    "a": [
+     "Modern Education",
+     "New Ideas",
+     "Patriotism",
+     "Independence"
+    ],
+    "b": [
+     "Schools opened",
+     "Democracy and rights",
+     "Love for country",
+     "Freedom movement"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Early protests lacked unity among religious groups",
+   "t": "Imagine trying to solve a classroom problem without asking your friends for their input. When the Indian National Congress protested against the British, Hindu leaders often acted without consulting Muslim leaders. This lack of unity created a divide that weakened the overall movement for independence.",
+   "ex": "If your school team makes rules without asking half the players, the team will likely lose the game.",
+   "slip": "People often think all Indians worked together, but early political groups struggled with internal divisions.",
+   "key": "Protests without unity among all groups are rarely successful.",
+   "p": 14
+  },
+  {
+   "h": "Resistance movements and armed revolutions challenged British rule",
+   "t": "Examine how Bangalees constantly resisted British rule through the Fakir-Sannyasi Rebellion, Titumir's peasant uprising, and Haji Shariatullah's Faraizi Movement. The 1905 partition sparked the Swadeshi and Boycott movements, leading to its annulment in 1911. Educated youth formed armed revolutionary groups like Jugantar and Anushilan. Brave martyrs like Khudiram, Bagha Jatin, Masterda Suryasen, and Pritilata Waddedar—the first female martyr—sacrificed their lives, alongside national campaigns like Non-cooperation and Quit India led by figures like Netaji Subhash Bose and Sher-e-Bangla A.K. Fazlul Hoque.",
+   "ex": "Pritilata Waddedar made history as the first female martyr of the Anti-British Movement.",
+   "slip": "Some believe Indians accepted foreign subjugation passively. In fact, continuous rebellions, peasant uprisings, and armed revolutionary acts were fought throughout the colonial period.",
+   "key": "Bangalees fought British rule through peasant uprisings, Swadeshi campaigns, and armed revolutions.",
+   "show": {
+    "k": "tree",
+    "title": "Anti-British Resistance Movements",
+    "a": [
+     "Early Rebellions",
+     "Swadeshi Era",
+     "Armed Revolutionaries"
+    ],
+    "b": [
+     "Fakir-Sannyasi and Titumir's uprising",
+     "Swadeshi and Boycott movements",
+     "Jugantar, Anushilan, and martyrs like Pritilata"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Brave leaders rose up to fight British rule",
+   "t": "Many people in Bengal fought hard against foreign control in different ways. The Fakir-Sannyasi Rebellion and Titumir's peasant uprising were early attempts to regain control. Haji Shariatullah started the Faraizi Movement to protect religious and social rights. These efforts showed that the people would not accept foreign rule quietly.",
+   "ex": "Think of these movements like small fires that eventually joined to become a massive flame of revolution.",
+   "slip": "Some think resistance only started in 1947, but it began much earlier with these local movements.",
+   "key": "Many different groups fought early on to end British rule.",
+   "show": {
+    "k": "tree",
+    "title": "Early Resistance Movements",
+    "a": [
+     "Fakir-Sannyasi",
+     "Titumir's Uprising",
+     "Faraizi Movement"
+    ],
+    "b": [
+     "Rebellion against taxes",
+     "Peasant struggle",
+     "Social reform movement"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The 1857 Sepoy Mutiny was a major revolt",
+   "t": "The Sepoy Mutiny was a massive armed uprising against the British army. In Bengal, Sepoy Mongol Pandey and Habildar Rajob Ali led the charge. They were supported by leaders like Queen Lakshmibai, Tatiya Tupee, and Bahadur Shah Zafar. It was a time when soldiers and rulers united to challenge the British.",
+   "ex": "This was like a giant strike where the workers refused to follow the boss anymore.",
+   "slip": "Many think this was just a small fight, but it was a widespread war for independence.",
+   "key": "The 1857 Mutiny was a united armed revolt against British power.",
+   "show": {
+    "k": "parts",
+    "title": "1857 Mutiny Leaders",
+    "a": [
+     "Bengal Leaders",
+     "National Supporters"
+    ],
+    "b": [
+     "Mongol Pandey, Rajob Ali",
+     "Lakshmibai, Tatiya Tupee, Bahadur Shah Zafar"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The 1905 Partition changed the political landscape",
+   "t": "When the British divided Bengal in 1905, the people were very angry. This led to the Swadeshi movement, where people used only local goods. They also launched Boycott, Swaraj, and Armed movements to demand their rights. These actions were so strong that the British had to annul or cancel the partition in 1911.",
+   "ex": "If someone took half your desk, you would refuse to use their pens until they gave it back.",
+   "slip": "Some think the partition was permanent, but the people's protests forced the British to change their minds.",
+   "key": "The 1905 Partition sparked movements that forced the British to cancel it.",
+   "show": {
+    "k": "flow",
+    "title": "The 1905 Partition Cycle",
+    "a": [
+     "Partition",
+     "Protest",
+     "Annulment"
+    ],
+    "b": [
+     "Bengal divided",
+     "Swadeshi and Boycott",
+     "Partition cancelled"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "National movements brought many leaders together",
+   "t": "Big movements like Non-cooperation, Khilafat, and Quit India involved the whole country. Famous leaders like Netaji Subhash Bose and Chittaranjan Das helped organize these protests. Others like Hossain Shaheed Suhrawardy and Sher-e-Bangla A.K. Fazlul Huq also played vital roles. They worked to mobilize the masses against the British.",
+   "ex": "These leaders acted like captains of a team, guiding the people toward the goal of independence.",
+   "slip": "People often remember only one leader, but many worked together in these movements.",
+   "key": "Many great leaders guided the people through national movements.",
+   "show": {
+    "k": "tree",
+    "title": "National Movement Leaders",
+    "a": [
+     "Netaji Subhash Bose",
+     "Chittaranjan Das",
+     "Hossain Shaheed Suhrawardy",
+     "A.K. Fazlul Huq"
+    ],
+    "b": [
+     "Organized armed resistance",
+     "Political activism",
+     "Mobilized the people",
+     "Fought for peasant rights"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "The Lahore Resolution and the 1947 Partition created India and Pakistan",
+   "t": "Trace how Sher-e-Bangla A.K. Fazlul Hoque presented the historic Lahore Resolution in 1940, calling for states with Muslim majority areas in India. This was later amended into the Pakistan Resolution. In 1947, British rule ended, and British India was partitioned into two independent states: India and Pakistan. Bengal was also divided, with Muslim-majority East Bengal joining Pakistan and Hindu-dominated West Bengal joining India, though leaders like Sarat Bose and Hossain Shaheed Suhrawardy unsuccessfully fought for a united Bengal.",
+   "ex": "Sher-e-Bangla A.K. Fazlul Hoque played a monumental role by placing the Lahore Resolution in 1940.",
+   "slip": "Many think Bengal remained a single united province in 1947. In fact, Bengal was partitioned alongside India, with East Bengal joining Pakistan.",
+   "key": "The 1940 Lahore Resolution led to the 1947 partition of India and Bengal into two nations.",
+   "show": {
+    "k": "time",
+    "title": "Path to Partition in 1947",
+    "a": [
+     "1940",
+     "Early 1940s",
+     "1947",
+     "Post-1947"
+    ],
+    "b": [
+     "Lahore Resolution presented by A.K. Fazlul Hoque",
+     "Resolution amended into Pakistan Resolution",
+     "British rule ends; India and Pakistan created",
+     "East Bengal becomes part of Pakistan"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "The dream of a united Bengal failed",
+   "t": "Sarat Bose and Hossain Shaheed Suhrawardy wanted to create a single, independent Bengal state. They believed this would keep the people together after the British left. However, this plan failed and Bengal was divided again. This left the people of East Bengal without the true independence they had hoped for.",
+   "ex": "It is like trying to build a house together, but the materials are taken away before you finish.",
+   "slip": "Some think the partition was inevitable, but there were real efforts to keep Bengal united.",
+   "key": "The failure to unite Bengal left the people without full independence.",
+   "p": 16
+  },
+  {
+   "h": "The century without a king in ancient Bengal brought lawlessness and chaos",
+   "t": "Look at a pond where big fish quickly swallow tiny fish when nobody watches over them. After King Shashanka died, Bengal had no strong ruler for one hundred years. People suffered because strong regional lords fought constantly and oppressed the weak without any law. Historians call this dark time of anarchy and disorder the Matsyanyaya period.",
+   "ex": "Think of a school playground without teachers where older students take the smaller children's games by force.",
+   "slip": "Some think Matsyanyaya was a time of good trade. It was actually total lawlessness.",
+   "key": "Matsyanyaya means anarchy where the strong swallow the weak.",
+   "show": {
+    "k": "flow",
+    "title": "How Matsyanyaya destroyed peace",
+    "a": [
+     "King Shashanka dies",
+     "No central ruler",
+     "Lords fight for power",
+     "Weak people suffer"
+    ],
+    "b": [
+     "The throne remains empty",
+     "Anarchy spreads everywhere",
+     "Larger forces swallow smaller ones",
+     "Lack of good governance"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "The Nawab held the title of ruler but the Company took all the money",
+   "t": "Imagine a shopkeeper who must run the store but someone else keeps the cash box locked. Under the Dual Administration system, the Nawab of Bengal remained liable for ruling and keeping order. However, he depended completely on the British East India Company for all money and expenditure. This unfair split left the Nawab powerless and poor while foreign rulers collected all the revenue.",
+   "ex": "A village chairman who must clean the roads but the central government refuses to give him any budget.",
+   "slip": "Many think the Nawab ruled freely after Plassey. The Dual Administration made him a puppet without funds.",
+   "key": "Dual Administration gave rule to the Nawab and money to the Company.",
+   "show": {
+    "k": "compare",
+    "title": "Nawab's Duty | Company's Power",
+    "a": [
+     "Responsibility",
+     "Money control",
+     "Actual rule"
+    ],
+    "b": [
+     "Nawab must govern",
+     "Nawab has no funds",
+     "Nawab looks weak"
+    ],
+    "c": [
+     "Company avoids blame",
+     "Company takes revenue",
+     "Company rules directly"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Greedy tax collection by foreign rulers caused terrible public suffering and rebellion",
+   "t": "Touch your empty pocket when someone takes your last coin and leaves you nothing to eat. The transfer of revenue collection authority to greedy foreign agents ruined the farmers of Bengal. Severe public suffering grew as taxes rose while fields dried up without help. This misery caused deep anger, leading to rising rebellious sentiments among ordinary villagers.",
+   "ex": "In 1770, the great famine known as Chhiyattorer Monnontar starved millions while tax collectors demanded more grain.",
+   "slip": "Some believe famines happened only by natural drought. Unfair British tax rules turned drought into mass starvation.",
+   "key": "Unfair revenue collection and suffering spark rebellion.",
+   "show": {
+    "k": "flow",
+    "title": "Path to rebellion",
+    "a": [
+     "Revenue transferred",
+     "Taxes increase",
+     "People starve",
+     "Anger grows"
+    ],
+    "b": [
+     "Foreign agents take control",
+     "Farmers lose all crops",
+     "Severe public suffering",
+     "Rising rebellious sentiments"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Dual Administration caused suffering for the people",
+   "t": "In the Dual Administration, the Nawab was the ruler in name only. He had the responsibility to rule, but the British Company held all the money. Because the Company controlled the revenue, the Nawab could not help the people. This led to terrible poverty, hunger, and public anger.",
+   "ex": "Imagine being the captain of a team but having no say in how the equipment is bought.",
+   "slip": "People think the Nawab was just lazy, but he was actually trapped by the Company's control.",
+   "key": "Dual Administration meant the ruler had no power to help the people.",
+   "show": {
+    "k": "sum",
+    "title": "The Dual Administration Problem",
+    "a": [
+     "Nawab has responsibility",
+     "Company has money",
+     "Result: No money for public",
+     "Outcome: Suffering and rebellion"
+    ],
+    "b": [
+     "Expected to rule",
+     "Controls the taxes",
+     "Nawab is powerless",
+     "People rise up"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Dual Administration caused public suffering",
+   "t": "Imagine being responsible for a task but having no money to do it. The Nawab was the ruler, but the British Company controlled all the money. This Dual Administration meant the Nawab could not help the people. This led to high taxes and many rebellions.",
+   "ex": "When the people could not pay, the Company took their land and crops.",
+   "slip": "Some think the Nawab was still powerful, but he was a puppet without money.",
+   "key": "Dual Administration gave the Nawab responsibility but the Company all the money.",
+   "p": 17
+  },
+  {
+   "h": "Foreign rule that extracts local wealth for a distant country is called colonial rule",
+   "t": "Pretend a stranger enters your house, takes your room, and sends all your food to his own family far away. When a powerful foreign nation takes over a weaker land to control its trade and govern its people, we call it colonial rule. British rule in Bengal is known by this name because they sent our wealth back to London.",
+   "ex": "The British built railways in Dhaka not to help locals travel, but to carry jute quickly to ships bound for Europe.",
+   "slip": "Many think colonists came to help us modernize. They came solely to extract wealth.",
+   "key": "Colonial rule means a foreign power exploits local resources.",
+   "p": 18
+  },
+  {
+   "h": "Dividing regions by majority rule mirrors the painful Partition of Bengal",
+   "t": "Draw a line across a shared classroom table to separate friends based on which side of the room they sit on. The passage describes Saorail Union divided based on majority rule, creating separate zones. This painful separation parallels the historic Partition of Bengal that tore communities apart. Such divisions ignore human bonds and create permanent walls between neighbors.",
+   "ex": "Dividing a village playground so that children from one para cannot play with children from another para.",
+   "slip": "Some think political lines unite people. Forced majority divisions always separate families and friends.",
+   "key": "Majority-based borders divide communities just like the Partition of Bengal.",
+   "show": {
+    "k": "compare",
+    "title": "Local Division | Bengal Partition",
+    "a": [
+     "Basis",
+     "Result",
+     "Feeling"
+    ],
+    "b": [
+     "Majority rule in Saorail",
+     "Communities separated",
+     "Local confusion"
+    ],
+    "c": [
+     "Majority religion in Bengal",
+     "Provinces split apart",
+     "Mass migration and sorrow"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "British rule is defined as colonial rule because it extracts local wealth",
+   "t": "Think of a shopkeeper who takes your money but gives you nothing back. When a foreign power controls a land only to send its resources to their own country, we call this colonial rule. The British did this to Bengal to enrich Britain while keeping our people poor. This extraction of wealth is the core of their colonial system.",
+   "ex": "Imagine a farmer growing jute that is sold to factories in England instead of being used in our local mills.",
+   "slip": "Some think colonial rule is just about having a foreign king. It is actually about the systematic removal of a country's wealth.",
+   "key": "Colonial rule means taking local wealth to benefit a distant country.",
+   "show": {
+    "k": "flow",
+    "title": "The cycle of colonial extraction",
+    "a": [
+     "Foreign control",
+     "Resource collection",
+     "Wealth export",
+     "Local poverty"
+    ],
+    "b": [
+     "British take power",
+     "They take crops and taxes",
+     "Money sent to Britain",
+     "Bengal loses its wealth"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "The British established their rule by using trade as a cover for power",
+   "t": "The British East India Company first came to Bengal only to trade goods. They slowly built forts and hired soldiers to protect their business interests. By winning battles like Plassey, they turned their trading posts into a government. They used their military strength to force local rulers to obey them.",
+   "ex": "Think of a guest who slowly takes over the whole house until the owner has no say in their own home.",
+   "slip": "People often think the British were invited to rule. They actually forced their way in through trade and military might.",
+   "key": "Trade was the mask, but military force was the reality of British rule.",
+   "show": {
+    "k": "time",
+    "title": "Steps to British establishment",
+    "a": [
+     "1600s",
+     "1757",
+     "Post-1757"
+    ],
+    "b": [
+     "Company starts trading",
+     "Battle of Plassey won",
+     "Company becomes the ruler"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "The Nawab became powerless because the Company controlled the money and army",
+   "t": "Imagine a captain of a ship who has no control over the steering wheel. The Nawab held the title of ruler, but the British held the 'Diwani' or the right to collect taxes. Without money and without command of the soldiers, the Nawab could not enforce his own laws. He was a ruler in name only, while the Company held the real power.",
+   "ex": "This is like a teacher who is told they are in charge, but the students are given all the power to decide the rules.",
+   "slip": "Some think the Nawab was just lazy. He was actually stripped of all tools needed to govern effectively.",
+   "key": "The Nawab had the title, but the Company had the purse and the sword.",
+   "p": 18
+  },
+  {
+   "h": "The Great Famine of 1770 was caused by greedy tax collection",
+   "t": "Look at a field where the farmer is forced to give away all his seeds. In 1770, or 1176 in the Bengali calendar, the British demanded high taxes even when crops failed. They took the food meant for the people to pay these taxes. This heartless greed led to the Great Famine, known as Chhiyattorer Monnontar, where millions starved.",
+   "ex": "If you take all the grain from a granary during a dry season, there is nothing left to eat when the winter comes.",
+   "slip": "Some think the famine was only caused by nature. It was actually made 'great' and deadly by the British tax policies.",
+   "key": "Greedy tax collection during a crop failure caused the Great Famine.",
+   "show": {
+    "k": "flow",
+    "title": "Causes of the Great Famine",
+    "a": [
+     "Crop failure",
+     "High taxes demanded",
+     "Food taken away",
+     "Mass starvation"
+    ],
+    "b": [
+     "Nature caused low yield",
+     "Company ignored the crisis",
+     "People had no food left",
+     "Millions died in 1770"
+    ]
+   },
+   "p": 18
+  }
+ ],
+ "words": [
+  {
+   "w": "Colony",
+   "m": "A geographical area under political dominance and administrative control of a foreign state."
+  },
+  {
+   "w": "Matsyanyaya",
+   "m": "An age of anarchy following the death of King Shashanka."
+  },
+  {
+   "w": "Diarchy",
+   "m": "A system of dual administration where power is shared between the Nawab and the Company."
+  },
+  {
+   "w": "Chhiyattor-er-Monnontar",
+   "m": "The great famine of Bangla year 1176 that killed millions."
+  },
+  {
+   "w": "Permanent Settlement",
+   "m": "A 1793 land management system that created a loyal Zamindar class."
+  },
+  {
+   "w": "Swadeshi Movement",
+   "m": "A nationalist movement promoting local products and boycotting British goods."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a colony?",
+   "a": "A geographical area under political dominance and administrative control of a foreign sovereign state."
+  },
+  {
+   "q": "When did the Battle of Plassey take place?",
+   "a": "23rd June 1757."
+  },
+  {
+   "q": "Who defeated Nawab Siraj-ud-Daulah at Plassey?",
+   "a": "The British East India Company led by Robert Clive."
+  },
+  {
+   "q": "What was the Chhiyattor-er-Monnontar?",
+   "a": "The catastrophic famine of Bangla year 1176 that killed one third of Bengal's population."
+  },
+  {
+   "q": "When was the Partition of Bengal enacted?",
+   "a": "1905, by British Viceroy Lord Curzon."
+  },
+  {
+   "q": "Who founded the All-India Muslim League in Dhaka?",
+   "a": "Muslim leaders in 1906."
+  },
+  {
+   "q": "Who placed the Lahore Resolution in 1940?",
+   "a": "Sher-e-Bangla A.K. Fazlul Hoque."
+  },
+  {
+   "q": "When was British rule in India ended and partitioned?",
+   "a": "1947."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the primary definition of a colony?",
+   "o": [
+    "An independent trading nation",
+    "A geographical area under political dominance and administrative control of a foreign sovereign state",
+    "A cultural exchange centre",
+    "A military cantonment"
+   ],
+   "a": 1,
+   "why": "A colony is explicitly defined as a territory under foreign political dominance and administrative control.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "Who established the first independent state in Bengal in the 7th century?",
+   "o": [
+    "Shashanka",
+    "Ashoka",
+    "Bakhtiar Khiljee",
+    "Siraj-ud-Daulah"
+   ],
+   "a": 0,
+   "why": "Shashanka established the first independent state in Bengal after the fall of the Guptas.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What does the Sanskrit term 'Matsyanyaya' signify in Bengal's history?",
+   "o": [
+    "A golden age of peace",
+    "An age of anarchy and lawlessness",
+    "A period of maritime trade",
+    "A religious festival"
+   ],
+   "a": 1,
+   "why": "Matsyanyaya refers to the century of anarchy following Shashanka's death where larger forces swallowed smaller ones.",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Who defeated the Baro Bhuiyans and occupied Dhaka in 1610?",
+   "o": [
+    "Man Singh",
+    "Islam Khan",
+    "Humayun",
+    "Sher Khan"
+   ],
+   "a": 1,
+   "why": "Mughal Subedar Islam Khan defeated the Baro Bhuiyans in 1610 during Jahangir's reign and occupied Dhaka.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Which European sailor reached Kalikot port in South India in 1498?",
+   "o": [
+    "Job Charnok",
+    "Vasco-de-Gama",
+    "Robert Clive",
+    "Francois Barnyard"
+   ],
+   "a": 1,
+   "why": "Vasco-de-Gama reached Kalikot port in 1498, sparking trade competition in India.",
+   "p": 9,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "For how much money did Job Charnok buy Kolkata, Sutanoti, and Gobindopur in 1690?",
+   "o": [
+    "1200 taka",
+    "22 thousand taka",
+    "1757 taka",
+    "1858 taka"
+   ],
+   "a": 0,
+   "why": "Job Charnok bought the three villages for 1200 taka in 1690.",
+   "p": 9,
+   "lv": 1,
+   "s": 9
+  },
+  {
+   "q": "Who became the all-in-all ruling power after the Battle of Plassey in 1757?",
+   "o": [
+    "Mir Jafar",
+    "Robert Clive",
+    "Siraj-ud-Daulah",
+    "Alibardi Khan"
+   ],
+   "a": 1,
+   "why": "Although Mir Jafar was made Nawab, English General Robert Clive held the real ruling power.",
+   "p": 10,
+   "lv": 2,
+   "s": 13
+  },
+  {
+   "q": "What was the main outcome of the dual administration established in 1765?",
+   "o": [
+    "Economic prosperity for farmers",
+    "Severe tax oppression and the Great Famine",
+    "Complete freedom for local merchants",
+    "Equal sharing of power and wealth"
+   ],
+   "a": 1,
+   "why": "Dual administration led to aggressive tax collection by the company, causing widespread suffering and the Great Famine.",
+   "p": 11,
+   "lv": 2,
+   "s": 17
+  },
+  {
+   "q": "Which famine occurred in Bangla year 1176 and killed one third of Bengal's population?",
+   "o": [
+    "Chhiyattor-er-Monnontar",
+    "Bengal Famine of 1943",
+    "Great Indian Famine",
+    "Drought of 1857"
+   ],
+   "a": 0,
+   "why": "The famine of Bangla year 1176 is historically known as 'Chhiyattor-er-Monnontar'.",
+   "p": 11,
+   "lv": 1,
+   "s": 17
+  },
+  {
+   "q": "When did the British Crown take direct control of India, ending East India Company rule?",
+   "o": [
+    "1757",
+    "1765",
+    "1858",
+    "1947"
+   ],
+   "a": 2,
+   "why": "Following the 1857 mutiny, the Government of India Act on 2nd August 1858 transferred direct control to the British Government.",
+   "p": 12,
+   "lv": 1,
+   "s": 22
+  },
+  {
+   "q": "Who established the Kolkata Alia Madrasa in 1780?",
+   "o": [
+    "Warren Hastings",
+    "Lord Curzon",
+    "Raja Rammohun Roy",
+    "Ishwar Chandra Vidyasagar"
+   ],
+   "a": 0,
+   "why": "Warren Hastings established Kolkata Alia Madrasa in 1780 to create job opportunities and satisfy Muslims.",
+   "p": 13,
+   "lv": 1,
+   "s": 24
+  },
+  {
+   "q": "What was the official stated reason given by Lord Curzon for the Partition of Bengal in 1905?",
+   "o": [
+    "To divide Muslims and Hindus",
+    "Administrative reorganization and public welfare",
+    "To promote local textile industries",
+    "To establish Kolkata as the sole capital"
+   ],
+   "a": 1,
+   "why": "The British rulers explained partition as administrative reorganization for good governance in a very large area.",
+   "p": 14,
+   "lv": 2,
+   "s": 30
+  },
+  {
+   "q": "In which year was the All-India Muslim League (AIML) formed in Dhaka?",
+   "o": [
+    "1905",
+    "1906",
+    "1911",
+    "1940"
+   ],
+   "a": 1,
+   "why": "AIML was formed in Dhaka in 1906 after Muslim leaders realised the need for their own political platform.",
+   "p": 14,
+   "lv": 1,
+   "s": 30
+  },
+  {
+   "q": "Who was the first female martyr of the Anti-British Movement?",
+   "o": [
+    "Ghosety Begum",
+    "Queen Lakshmibai",
+    "Pritilata Waddedar",
+    "Begum Rokeya"
+   ],
+   "a": 2,
+   "why": "Pritilata Waddedar sacrificed her life and became the first female martyr of the Anti-British Movement.",
+   "p": 15,
+   "lv": 1,
+   "s": 33
+  },
+  {
+   "q": "Who placed the historic Lahore Resolution in 1940?",
+   "o": [
+    "Sher-e-Bangla A.K. Fazlul Hoque",
+    "Hossain Shaheed Suhrawardy",
+    "Netaji Subhash Bose",
+    "Sarat Bose"
+   ],
+   "a": 0,
+   "why": "Sher-e-Bangla A.K. Fazlul Hoque placed the resolution at Lahore in 1940 calling for states with Muslim majority areas.",
+   "p": 16,
+   "lv": 1,
+   "s": 38
+  },
+  {
+   "q": "Into how many independent states was British India divided in 1947?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "a": 1,
+   "why": "India was divided in 1947 giving birth to two independent states, India and Pakistan.",
+   "p": 16,
+   "lv": 1,
+   "s": 38
+  }
+ ],
+ "fill": [
+  {
+   "t": "A ___ is a geographical area under the political dominance of a foreign state.",
+   "o": [
+    "colony",
+    "province",
+    "kingdom"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "The century following King Shashanka's death is known as the age of ___.",
+   "o": [
+    "Matsyanyaya",
+    "Sultanate",
+    "Mughal"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Sultan Shamsuddin Ilias Shah took the title Shah-E-___.",
+   "o": [
+    "Bangala",
+    "India",
+    "Delhi"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Job Charnok bought Kolkata, Sutanoti, and Gobindopur in the year ___.",
+   "o": [
+    "1690",
+    "1757",
+    "1498"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "The Battle of Plassey was fought on 23rd June ___.",
+   "o": [
+    "1757",
+    "1764",
+    "1857"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "The great famine of Bangla year 1176 is known as Chhiyattor-er-___.",
+   "o": [
+    "Monnontar",
+    "Durbhikksha",
+    "Manthan"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "The Sepoy Mutiny took place in the year ___.",
+   "o": [
+    "1857",
+    "1905",
+    "1757"
+   ],
+   "a": 0,
+   "s": 22
+  },
+  {
+   "t": "Kolkata Alia Madrasa was established by Warren Hastings in ___.",
+   "o": [
+    "1780",
+    "1791",
+    "1821"
+   ],
+   "a": 0,
+   "s": 24
+  },
+  {
+   "t": "The Partition of Bengal was carried out in ___ by Lord Curzon.",
+   "o": [
+    "1905",
+    "1911",
+    "1947"
+   ],
+   "a": 0,
+   "s": 30
+  },
+  {
+   "t": "Pritilata Waddedar was the first female ___ of the Anti-British Movement.",
+   "o": [
+    "martyr",
+    "leader",
+    "writer"
+   ],
+   "a": 0,
+   "s": 33
+  },
+  {
+   "t": "The Lahore Resolution was placed by A.K. Fazlul Hoque in ___.",
+   "o": [
+    "1940",
+    "1947",
+    "1905"
+   ],
+   "a": 0,
+   "s": 38
+  }
+ ],
+ "match": [
+  [
+   "Battle of Plassey",
+   "1757"
+  ],
+  [
+   "Kolkata Alia Madrasa",
+   "1780"
+  ],
+  [
+   "Partition of Bengal",
+   "1905"
+  ],
+  [
+   "Lahore Resolution",
+   "1940"
+  ],
+  [
+   "Partition of India",
+   "1947"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Pre-Colonial Rulers",
+   "British Colonial Period"
+  ],
+  "items": [
+   [
+    "Maurya Dynasty",
+    0
+   ],
+   [
+    "Gupta Dynasty",
+    0
+   ],
+   [
+    "Pala Dynasty",
+    0
+   ],
+   [
+    "Sena Dynasty",
+    0
+   ],
+   [
+    "East India Company",
+    1
+   ],
+   [
+    "British Crown Government",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Chronology of historical events in Bengal",
+  "items": [
+   "Maurya rule under Ashoka in 3rd century BC",
+   "Shashanka establishes the first independent state in 7th century",
+   "Battle of Plassey in 1757",
+   "Sepoy Mutiny in 1857",
+   "Partition of Bengal in 1905",
+   "Partition of India and Bengal in 1947"
+  ]
+ },
+ "written": [
+  {
+   "stem": "The transition of Bengal from independent sultanates and Mughal provinces into a British colony transformed its political, economic, and social landscape.",
+   "parts": [
+    {
+     "q": "What is a colony?",
+     "m": 1,
+     "a": "A colony is a geographical area under the political dominance and administrative control of a foreign sovereign state."
+    },
+    {
+     "q": "Why did European traders come to Bengal initially?",
+     "m": 2,
+     "a": "European traders came to Bengal for the purpose of trade and commerce, attracted especially by silk, fine clothes, and spices."
+    },
+    {
+     "q": "Explain the causes behind the defeat of Nawab Siraj-ud-Daulah at the Battle of Plassey.",
+     "m": 3,
+     "a": "The defeat was caused by political weakness, internal conspiracies involving Ghosety Begum and Marwari businessmen like Jagat Sheth, betrayal by commander-in-chief Mir Jafar whose army remained inactive during battle, and the military strength of the British."
+    },
+    {
+     "q": "Analyze the consequences of the Dual Administration and the Great Famine on the people of Bengal.",
+     "m": 4,
+     "a": "Dual administration gave financial and revenue authority to the East India Company while the Nawab held empty ruling responsibility. The company ruthlessly increased taxes. When a severe drought caused a three-year famine known as Chhiyattor-er-Monnontar in Bangla year 1176, millions died—amounting to one third of the population—while the company refused to relax taxes, proving it to be an extreme curse for Bengal."
+    }
+   ]
+  },
+  {
+   "stem": "The 200 years of British rule witnessed both severe economic exploitation and a cultural renaissance that eventually led to anti-British movements and the 1947 partition.",
+   "parts": [
+    {
+     "q": "When did direct British Crown rule begin in India?",
+     "m": 1,
+     "a": "Direct British Crown rule began on 2nd August 1858 following the suppression of the 1857 Sepoy Mutiny."
+    },
+    {
+     "q": "State two positive reforms introduced during the British period in Bengal.",
+     "m": 2,
+     "a": "Two positive reforms were the abolition of Sateedah by social reformers and the expansion of modern education through institutions like Kolkata University and printing presses."
+    },
+    {
+     "q": "Explain the real objective behind the Partition of Bengal in 1905.",
+     "m": 3,
+     "a": "Although the British claimed partition was for administrative reorganization and public welfare in a large region, its real objective was to divide the growing Anti-British nationalist movement and breach Hindu-Muslim communal harmony through 'Divide and Rule'."
+    },
+    {
+     "q": "Analyze how the Lahore Resolution and subsequent events led to the partition of India and Bengal in 1947.",
+     "m": 4,
+     "a": "Sher-e-Bangla A.K. Fazlul Hoque introduced the Lahore Resolution in 1940 calling for states with Muslim majority areas, which was later amended into the Pakistan Resolution. This momentum culminated in 1947 with the end of British rule, dividing India into India and Pakistan and splitting Bengal into East Bengal for Pakistan and West Bengal for India."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How did local trade and markets change in your region from ancient times to the colonial era?",
+  "Why is remembering historical resistance movements important for our national identity today?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 13,
+   "title": "What do you do?",
+   "text": "Imagine you are a local commander during a battle and your general orders you to stay inactive while allies fight. What should you do?",
+   "options": [
+    {
+     "t": "Follow orders to remain inactive out of greed",
+     "ok": false,
+     "say": "This leads to betrayal and your side loses the battle."
+    },
+    {
+     "t": "Fight bravely to defend your homeland",
+     "ok": true,
+     "say": "You protect your nation from foreign control."
+    }
+   ]
+  }
+ ],
+ "spots": []
+}

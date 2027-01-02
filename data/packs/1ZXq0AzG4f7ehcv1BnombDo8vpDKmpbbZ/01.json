@@ -1,0 +1,1958 @@
+{
+ "book": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ",
+ "no": 1,
+ "title": "Classification of The Animal World",
+ "lang": "en",
+ "from": 6,
+ "to": 20,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:26:28.927Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Look around you at a crow, a fish, and an earthworm. How can we organize millions of different animals without getting confused?",
+ "goal": "You can classify animals into invertebrate phyla and vertebrate classes, and explain why scientific classification is necessary.",
+ "summary": [
+  {
+   "h": "Classification groups similar animals together",
+   "t": "Look at the insects, birds, and fish around your home. Because there are over 1.5 million animal species, we arrange them step by step based on their characteristics. This systematic arrangement is called classification, and the science studying this is Taxonomy.",
+   "ex": "Biologists group cats and tigers together because they share similar bone structures and teeth.",
+   "slip": "Some think classification is just listing animal names, but it is grouping them based on evolutionary relationships and body structure.",
+   "key": "Classification is the step-wise grouping of animals based on their characteristics.",
+   "show": {
+    "k": "flow",
+    "title": "Steps of animal study",
+    "a": [
+     "Observe animals",
+     "Compare features",
+     "Group into taxons",
+     "Apply taxonomy"
+    ],
+    "b": [
+     "Notice shapes and habits",
+     "Find similarities and differences",
+     "Place in taxonomic ranks",
+     "Systematically study life"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "Animals vary greatly in size and where they live",
+   "t": "Look at a tiny ant and a large cow in your village. Animals range from microscopic creatures like Amoeba to huge whales in the ocean. This variety exists because different environments provide different food and homes. We study these differences to organize the animal world into groups.",
+   "ex": "In a pond in Bangladesh, you might find tiny water fleas and large fish living together.",
+   "key": "Environmental diversity leads to animal diversity.",
+   "p": 6,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-1-f0631512.jpg",
+    "p": 6,
+    "w": 720,
+    "h": 195,
+    "cap": "Diverse animals like lizards, insects, and starfish."
+   }
+  },
+  {
+   "h": "Binomial nomenclature gives every animal a scientific name",
+   "t": "Common names for animals change from one language to another. Carolus Linnaeus, the father of taxonomy, introduced binomial nomenclature. This is a two-part scientific name in Latin or English. The first part is the Genus and the second is the Species.",
+   "ex": "Humans are called Homo sapiens everywhere in the world, avoiding local language confusion.",
+   "slip": "Many think scientific names are only in English, but they are written in Latin or Latinized English.",
+   "key": "Binomial nomenclature gives every animal a two-part name for Genus and Species.",
+   "show": {
+    "k": "formula",
+    "title": "Binomial nomenclature format",
+    "a": [
+     "Homo",
+     "sapiens"
+    ],
+    "b": [
+     "Genus name",
+     "Species name"
+    ],
+    "c": [
+     "Latin or English",
+     "Latin or English"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Scientists use specific traits to classify animals",
+   "t": "Think of how you sort your school books by subject. Scientists like Aristotle, John Ray, and Carolus Linnaeus did this for animals. They looked at shapes, body structures, and how animals move using legs, wings, or fins. This helps us understand how different animals relate to each other.",
+   "ex": "A bird uses wings to fly, while a fish uses fins to swim in the river.",
+   "slip": "People think classification is just naming; it is actually grouping by shared traits.",
+   "key": "Classification groups animals by their body and life traits.",
+   "show": {
+    "k": "parts",
+    "title": "How we group animals",
+    "a": [
+     "Shape",
+     "Structure",
+     "Movement",
+     "Habitat"
+    ],
+    "b": [
+     "Body form",
+     "Internal organs",
+     "How they travel",
+     "Where they live"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Kingdom Animalia contains 33 phyla divided into major and non-major groups",
+   "t": "All animals belong to Kingdom Animalia, while protozoa are in Protista. There are 33 animal phyla in total. Nine are major phyla based on species count, where the first eight are invertebrates and the last is vertebrates.",
+   "ex": "Sponges and insects are invertebrates in the first eight phyla, while birds and humans are in Chordata.",
+   "slip": "Some think all animals have backbones, but most animal phyla are actually invertebrates.",
+   "key": "Animalia has 33 phyla with eight major invertebrate phyla and one chordate phylum.",
+   "show": {
+    "k": "tree",
+    "title": "Kingdom Animalia phyla",
+    "a": [
+     "Invertebrate major phyla",
+     "Vertebrate major phylum"
+    ],
+    "b": [
+     "First 8 phyla",
+     "Phylum Chordata"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Phylum Porifera are the simplest multicellular marine sponges",
+   "t": "Touch a sea sponge or look at a Spongilla in water. These are the simplest multicellular animals that do not form true tissues. Their body is covered with tiny holes called pores through which water, oxygen, and food enter.",
+   "ex": "Spongilla lives attached to submerged objects in fresh water ponds and canals.",
+   "slip": "Some think sponges are plants because they do not move, but they are multicellular animals.",
+   "key": "Porifera are pore-bearing multicellular animals without true tissues.",
+   "show": {
+    "k": "parts",
+    "title": "Spongilla body features",
+    "a": [
+     "Pores",
+     "Body wall",
+     "Colony"
+    ],
+    "b": [
+     "Small holes for water entry",
+     "No proper tissues or organs",
+     "Usually live together in water"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "All animals are part of Kingdom Animalia",
+   "t": "In modern science, every animal belongs to the large group called Kingdom Animalia. You might hear about protozoa, but these belong to a different group called Protista. This system keeps animals separate from plants and other living things. It creates a clear map of life on Earth.",
+   "ex": "A tiger is in Kingdom Animalia, but a tiny amoeba is in Kingdom Protista.",
+   "slip": "Some think all tiny things are animals; protozoa are actually in a different kingdom.",
+   "key": "All animals belong to Kingdom Animalia.",
+   "show": {
+    "k": "tree",
+    "title": "The Living World",
+    "a": [
+     "Kingdom Animalia",
+     "Kingdom Protista"
+    ],
+    "b": [
+     "All multicellular animals",
+     "Protozoa"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Sponges are simple animals that live in water",
+   "t": "Look at a kitchen sponge and imagine a living one in the sea. Phylum Porifera includes animals like Spongilla and Scypha that stay attached to rocks. They are very simple and do not have complex organs. They filter water to get their food.",
+   "ex": "You can find sponges growing on underwater structures in the Bay of Bengal.",
+   "key": "Porifera are simple, water-dwelling animals.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of Porifera",
+    "a": [
+     "Spongilla",
+     "Scypha"
+    ],
+    "b": [
+     "Freshwater sponge",
+     "Marine sponge"
+    ]
+   },
+   "p": 8,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-7-f5070831.jpg",
+    "p": 8,
+    "w": 582,
+    "h": 345,
+    "cap": "A Spongilla, a simple aquatic animal."
+   }
+  },
+  {
+   "h": "Protozoa are not animals in modern classification",
+   "t": "Look at a drop of pond water under a microscope. You see tiny single-celled organisms moving around. Scientists used to call these animals, but now they belong to the Protista kingdom. Kingdom Animalia is only for complex, multicellular animals. We classify them as a separate subkingdom because they are not multicellular like true animals.",
+   "ex": "An Amoeba is a protozoan found in Bangladesh ponds, not an animal.",
+   "slip": "People think anything that moves is an animal, but single-celled life is different.",
+   "key": "Protozoa are Protista, not Animalia.",
+   "p": 8
+  },
+  {
+   "h": "Phylum Cnidaria possess stinging cells and a coelenteron cavity",
+   "t": "Examine a freshwater Hydra swaying in a pond. Its body has two embryonic layers, an outer ectoderm and inner endoderm, enclosing a central cavity called coelenteron for digestion. The ectoderm bears stinging cells called cnidocytes used for defense and catching prey.",
+   "ex": "Obelia and sea anemones use cnidocytes to paralyze small swimming water creatures.",
+   "slip": "Many think coelenteron is a separate organ, but it is a simple body cavity acting for digestion and circulation.",
+   "key": "Cnidarians have cnidocyte cells and a coelenteron cavity.",
+   "show": {
+    "k": "flow",
+    "title": "Cnidaria defense and digestion",
+    "a": [
+     "Ectoderm layer",
+     "Cnidocyte cells",
+     "Coelenteron cavity"
+    ],
+    "b": [
+     "Outer embryonic layer",
+     "Fire stinging thread to catch prey",
+     "Digest food and circulate nutrients"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Phylum Platyhelminthes are flatworms with flame cells",
+   "t": "Look at a liver fluke or tapeworm living inside another animal. These flatworms have a flat body covered with a thick cuticle, often living as parasites with hooks and suckers. They remove waste using special structures called flame cells.",
+   "ex": "Fasciola lives as a parasite in the liver of sheep and cattle.",
+   "slip": "Some think all flatworms are free-living, but many are harmful parasites.",
+   "key": "Platyhelminthes are flatworms equipped with flame cells and hooks.",
+   "show": {
+    "k": "compare",
+    "title": "Flatworm lifestyle | Flatworm organs",
+    "a": [
+     "Habitat",
+     "Waste removal",
+     "Digestive system"
+    ],
+    "b": [
+     "Ecto-parasite or endo-parasite",
+     "Flame cells",
+     "Incomplete or absent"
+    ],
+    "c": [
+     "Free-living in fresh or salt water",
+     "Flame cells",
+     "Incomplete or absent"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-10-393de46f.jpg",
+    "p": 10,
+    "w": 654,
+    "h": 348,
+    "cap": "Fasciola and Taenia flatworms."
+   }
+  },
+  {
+   "h": "Cnidarians have stinging cells to catch food",
+   "t": "Phylum Cnidaria was once called Coelenterata, but now we name them for their cnidocyte cells. These cells act like tiny harpoons to sting and catch prey. They live in the sea, either alone or in groups called colonies. Their body is made of two simple layers of skin.",
+   "ex": "Jellyfish are common cnidarians that float in the ocean.",
+   "slip": "Some think they are plants because they look like flowers, but they are animals.",
+   "key": "Cnidarians use stinging cells to survive.",
+   "show": {
+    "k": "flow",
+    "title": "Cnidarian Life",
+    "a": [
+     "Cnidocyte",
+     "Sting",
+     "Prey"
+    ],
+    "b": [
+     "Stinging cell",
+     "Harpoon action",
+     "Captured food"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-11-d6a691bc.jpg",
+    "p": 9,
+    "w": 240,
+    "h": 540,
+    "cap": "A Hydra, a simple aquatic animal."
+   }
+  },
+  {
+   "h": "Flatworms are simple parasites with special waste cells",
+   "t": "Phylum Platyhelminthes are flatworms that often live inside other animals. They are hermaphrodite, meaning one worm has both male and female parts. They use flame cells to remove waste from their bodies. They often have hooks or suckers to hold onto their host.",
+   "ex": "Fasciola and Taenia are flatworms that can live in the human liver or gut.",
+   "slip": "People think all worms are the same; flatworms are very different from roundworms.",
+   "key": "Flatworms use flame cells and suckers.",
+   "show": {
+    "k": "parts",
+    "title": "Flatworm Features",
+    "a": [
+     "Flat body",
+     "Flame cells",
+     "Hermaphrodite"
+    ],
+    "b": [
+     "Thin shape",
+     "Waste removal",
+     "Both sexes in one"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Phylum Nematoda are cylindrical roundworms with a complete gut",
+   "t": "Observe an Ascaris roundworm in biological specimens. They have a tubular cylindrical body covered with thick skin. They possess a complete digestive system with both mouth and anus. However, they lack respiratory and circulatory systems completely.",
+   "ex": "Ascaris lumbricoides lives as an unsegmented roundworm parasite in human intestines.",
+   "slip": "Many confuse Nematoda with Platyhelminthes, but Nematodes are round and tubular with a complete gut.",
+   "key": "Nematodes are cylindrical roundworms with a complete digestive system and no true coelom.",
+   "show": {
+    "k": "parts",
+    "title": "Nematode body structure",
+    "a": [
+     "Tubular body",
+     "Mouth and anus",
+     "Coelom"
+    ],
+    "b": [
+     "Cylindrical shape with thick skin",
+     "Complete digestive system",
+     "True coelom is absent"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-13-5dd0a35b.jpg",
+    "p": 10,
+    "w": 221,
+    "h": 620,
+    "cap": "An Ascaris roundworm."
+   }
+  },
+  {
+   "h": "Phylum Annelida are segmented worms with nephridia and setae",
+   "t": "Dig in damp garden soil and look at an earthworm. Their long tube-shaped body is divided into tiny ring-like segments. They have excretory organs called nephridia and tiny bristle-like hairs called setae on each segment to help them crawl.",
+   "ex": "Leeches are annelids that live in freshwater ponds and attach to skin to feed on blood.",
+   "slip": "Some think leeches have setae like earthworms, but leeches lack setae.",
+   "key": "Annelids are segmented worms moving with setae and excreting via nephridia.",
+   "show": {
+    "k": "flow",
+    "title": "Earthworm movement",
+    "a": [
+     "Body segments",
+     "Setae bristles",
+     "Muscle contraction"
+    ],
+    "b": [
+     "Divided into ring-like parts",
+     "Grip the soil surface",
+     "Push the body forward"
+    ]
+   },
+   "p": 10,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-14-170c1c2e.jpg",
+    "p": 11,
+    "w": 450,
+    "h": 333,
+    "cap": "An earthworm and a leech."
+   }
+  },
+  {
+   "h": "Nematodes are thread-like worms that can cause disease",
+   "t": "Phylum Nematoda are also called thread worms because they look like thin threads. Some live freely in soil, but many are endoparasites living inside human intestines. They can cause sickness by taking nutrients from our bodies. They are distinct from the flatworms we just learned.",
+   "ex": "Ascaris is a common roundworm found in the human intestine.",
+   "key": "Nematoda are thread-like worms.",
+   "p": 10
+  },
+  {
+   "h": "Annelids are worms with segments like rings",
+   "t": "Phylum Annelida comes from a word meaning little ring. Their bodies are divided into many repeating segments. This structure helps them move and burrow through the soil. They are more complex than the flatworms and roundworms we studied earlier.",
+   "ex": "Earthworms in your garden are classic examples of Annelida.",
+   "slip": "Some think earthworms are insects, but they are segmented worms.",
+   "key": "Annelids have segmented, ringed bodies.",
+   "show": {
+    "k": "parts",
+    "title": "Annelid Body",
+    "a": [
+     "Segments",
+     "Ring-like shape",
+     "Body structure"
+    ],
+    "b": [
+     "Repeating parts",
+     "Distinct rings",
+     "Segmented body"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Annelids live in many different places on Earth",
+   "t": "Look at the wet soil in your garden after rain. You might see earthworms moving through the dirt. These animals live in damp soil, fresh water, and even the sea. They dig holes in rocks and soil to find food.",
+   "ex": "You can find these worms in the soil of a paddy field in Bangladesh.",
+   "slip": "People think worms only live in mud, but they also live in the ocean.",
+   "key": "Annelids thrive in water, soil, and rocky homes.",
+   "show": {
+    "k": "parts",
+    "title": "Where Annelids live",
+    "a": [
+     "Damp soil",
+     "Fresh water",
+     "Shallow sea",
+     "Rocks"
+    ],
+    "b": [
+     "Burrowing in mud",
+     "Swimming in ponds",
+     "Living in salt water",
+     "Making tunnels in stone"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Nematode worms like Ascaris cause human diseases",
+   "t": "Think of thin, thread-like worms that live inside other living things. These roundworms have a complete gut for digesting food. Some common types are Ascaris, Wuchereria, and Loa loa.",
+   "ex": "Wuchereria is spread by mosquitoes in tropical areas like Bangladesh.",
+   "slip": "Some think all worms are the same, but roundworms are distinct from flatworms.",
+   "key": "Nematodes are thread-like worms with a complete gut.",
+   "show": {
+    "k": "parts",
+    "title": "Common Nematode Examples",
+    "a": [
+     "Ascaris",
+     "Wuchereria",
+     "Loa loa"
+    ],
+    "b": [
+     "Common roundworm",
+     "Causes filariasis",
+     "Eye worm"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Phylum Arthropoda is the largest phylum with jointed legs and chitin",
+   "t": "Catch a grasshopper or cockroach in your yard. Arthropoda is the largest animal phylum. Their body has a head, thorax, and abdomen, covered by a hard exoskeleton made of chitin. Inside, they have a blood cavity called haemocoel.",
+   "ex": "Butterflies, crabs, and prawns all belong to Arthropoda.",
+   "slip": "Many think insects breathe through lungs, but they use trachea and have blood-filled haemocoel cavities.",
+   "key": "Arthropods have jointed legs, chitin exoskeletons, and a haemocoel body cavity.",
+   "show": {
+    "k": "tree",
+    "title": "Arthropod body parts",
+    "a": [
+     "Head",
+     "Thorax",
+     "Abdomen"
+    ],
+    "b": [
+     "Compound eyes and antennae",
+     "Legs and wings attached",
+     "Internal organs and haemocoel blood"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-19-6dc95a52.jpg",
+    "p": 11,
+    "w": 375,
+    "h": 576,
+    "cap": "A cockroach and a butterfly."
+   }
+  },
+  {
+   "h": "Phylum Mollusca have soft bodies usually protected by hard shells",
+   "t": "Look at a snail crawling slowly on a wall or a mussel in water. Molluscs have soft unsegmented bodies because they lack internal ring divisions. They are usually covered by a hard calcium shell for protection. They use a muscular foot beneath to crawl along.",
+   "ex": "Octopuses and freshwater mussels are molluscs found in aquatic environments.",
+   "slip": "Some think all molluscs live on land, but most species are marine.",
+   "key": "Molluscs are soft-bodied animals with muscular feet and usually hard shells.",
+   "show": {
+    "k": "parts",
+    "title": "Snail anatomy",
+    "a": [
+     "Hard shell",
+     "Soft body",
+     "Muscular foot"
+    ],
+    "b": [
+     "Protects internal organs",
+     "Unsegmented soft tissue",
+     "Crawls along surfaces"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-20-f946b817.jpg",
+    "p": 12,
+    "w": 597,
+    "h": 414,
+    "cap": "A snail with a shell."
+   }
+  },
+  {
+   "h": "Arthropods have a hard outer shell and jointed legs",
+   "t": "Look at a grasshopper; its body has three parts: head, thorax, and abdomen. It has compound eyes to see and antennae to feel. A hard chitin exoskeleton protects its soft body like armor. Inside, blood fills the body cavity called a haemocoel.",
+   "ex": "A cockroach in your kitchen is an arthropod with these exact body parts.",
+   "slip": "Some think the shell is bone, but it is actually made of chitin.",
+   "key": "Arthropods have jointed legs and a hard chitin shell.",
+   "show": {
+    "k": "parts",
+    "title": "Arthropod body features",
+    "a": [
+     "Head",
+     "Thorax",
+     "Abdomen",
+     "Chitin shell",
+     "Haemocoel"
+    ],
+    "b": [
+     "Has eyes and antennae",
+     "Middle part for legs",
+     "Back part for organs",
+     "Hard outer protection",
+     "Blood-filled body space"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Mollusks are soft-bodied animals with a muscular foot",
+   "t": "Pick up a snail shell; the animal inside is very soft. This phylum is called Mollusca, meaning soft body. They use a muscular foot to crawl slowly. Most live in the sea, but some live on hills or forests.",
+   "ex": "Snails in your garden are mollusks that carry their own hard home.",
+   "slip": "Mollusks are not just in the sea; they also live on land.",
+   "key": "Mollusks have soft bodies and a muscular foot.",
+   "p": 11
+  },
+  {
+   "h": "Arthropods have a hard shell and jointed legs",
+   "t": "Look at a grasshopper; its body has three parts: head, thorax, and abdomen. It has compound eyes and antennae to sense the world. A hard chitin exoskeleton protects its soft body, while Malpighian tubules remove waste.",
+   "ex": "The blood of these insects flows in an open space called haemocoel.",
+   "slip": "People think insects have bones, but they have a hard outer shell instead.",
+   "key": "Arthropods use chitin shells and Malpighian tubules.",
+   "show": {
+    "k": "parts",
+    "title": "Arthropod Body Features",
+    "a": [
+     "Head",
+     "Thorax",
+     "Abdomen",
+     "Exoskeleton",
+     "Malpighian tubules"
+    ],
+    "b": [
+     "Contains eyes",
+     "Holds legs",
+     "Contains organs",
+     "Hard chitin cover",
+     "Excretory organs"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Phylum Echinodermata are marine animals with a pentamerous body plan",
+   "t": "Observe a starfish on a marine beach or picture. Echinoderms are exclusively marine with small spines on their skin. They have a five-part pentamerous body plan and move using tube feet powered by a water-vascular system.",
+   "ex": "Sea cucumbers and starfish live entirely in saltwater oceans.",
+   "slip": "Some look for a head on a starfish, but adult echinoderms have no identifiable head.",
+   "key": "Echinoderms are spiny marine animals with water-vascular systems and tube feet.",
+   "show": {
+    "k": "flow",
+    "title": "Echinoderm movement",
+    "a": [
+     "Water-vascular system",
+     "Tube feet",
+     "Locomotion"
+    ],
+    "b": [
+     "Pumps water inside body canals",
+     "Extend and grip the sea floor",
+     "Glide slowly across rocks"
+    ]
+   },
+   "p": 12,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-24-95311085.jpg",
+    "p": 12,
+    "w": 498,
+    "h": 528,
+    "cap": "A starfish with five arms."
+   }
+  },
+  {
+   "h": "Echinoderms have spiny skin and live only in the sea",
+   "t": "Imagine an animal covered in sharp spines living deep in the ocean. These are Echinoderms, which means spiny skin. They are only found in salt water, never in ponds or on land. They live at all depths of the ocean floor.",
+   "ex": "A starfish is a common echinoderm found in the Bay of Bengal.",
+   "slip": "Some think starfish are fish, but they are actually echinoderms.",
+   "key": "Echinoderms have spiny skin and live only in oceans.",
+   "show": {
+    "k": "parts",
+    "title": "Echinoderm facts",
+    "a": [
+     "Name meaning",
+     "Skin type",
+     "Habitat"
+    ],
+    "b": [
+     "Spiny skin",
+     "Rough and prickly",
+     "Only salt water oceans"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Chordates live in every environment on Earth",
+   "t": "Look at a fish, a bird, or a human; all are chordates. The name comes from chorda, meaning a cord or duct inside the body. They are very successful and live everywhere, from deep caves to the high sky.",
+   "ex": "Humans, toads, and Rui fish are all examples of chordates.",
+   "slip": "Chordates are not just animals with backbones, but all with a notochord.",
+   "key": "Chordates have a notochord and live in all environments.",
+   "show": {
+    "k": "tree",
+    "title": "Chordate habitats",
+    "a": [
+     "Land",
+     "Water",
+     "Air",
+     "Extreme"
+    ],
+    "b": [
+     "Forests and deserts",
+     "Oceans and rivers",
+     "Flying birds",
+     "Polar and caves"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Phylum Chordata possess a notochord, nerve cord, and gill slits",
+   "t": "Feel your own backbone and think of fish and birds. Chordates are animals that feature a flexible rod-like notochord. They also have a single hollow dorsal nerve cord and pharyngeal gill slits at some stage of life. These structures help support their body and nervous system.",
+   "ex": "Rui fish, frogs, birds, and humans are all chordates.",
+   "slip": "Many think all chordates have backbones forever, but invertebrate chordates have a notochord without bone.",
+   "key": "Chordates feature a notochord, dorsal nerve cord, and gill slits.",
+   "show": {
+    "k": "tree",
+    "title": "Phylum Chordata sub-phyla",
+    "a": [
+     "Urochordata",
+     "Cephalochordata",
+     "Vertebrata"
+    ],
+    "b": [
+     "Notochord in tail of larva (Ascidia)",
+     "Notochord along entire body (Branchiostoma)",
+     "Vertebral column replacing notochord"
+    ]
+   },
+   "p": 13,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-27-3841ac21.jpg",
+    "p": 13,
+    "w": 402,
+    "h": 435,
+    "cap": "An Ascidia, a simple chordate."
+   }
+  },
+  {
+   "h": "Chordates live in every part of the world",
+   "t": "Chordates are animals with a backbone or notochord. You can find them in forests, deserts, caves, or even flying in the sky. Some live in the ocean, while others live as parasites on other animals.",
+   "ex": "A bat is a flying chordate, while a polar bear lives in the cold.",
+   "slip": "Some think chordates only live on land, but they occupy every environment.",
+   "key": "Chordates exist in all global environments.",
+   "show": {
+    "k": "tree",
+    "title": "Chordate Habitats",
+    "a": [
+     "Land",
+     "Water",
+     "Air",
+     "Extreme"
+    ],
+    "b": [
+     "Terrestrial and arboreal",
+     "Fresh water and ocean",
+     "Flying forms",
+     "Desert, polar, cave"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Vertebrates are divided into seven classes from jawless fish to mammals",
+   "t": "Examine a fish, a toad, a lizard, a bird, and a cat. In vertebrates, the embryonic notochord is replaced by a hard bony vertebral column. They are divided into seven classes: Cyclostomata, Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves, and Mammalia.",
+   "ex": "A Bengal tiger is a mammal while a pigeon is a bird belonging to Aves.",
+   "slip": "Some think whales are fish because they swim, but they are warm-blooded mammals.",
+   "key": "Vertebrates have spinal columns and are divided into seven specialized classes.",
+   "show": {
+    "k": "flow",
+    "title": "Seven vertebrate classes",
+    "a": [
+     "Fish groups",
+     "Land transition",
+     "Warm-blooded"
+    ],
+    "b": [
+     "Cyclostomata, Chondrichthyes, Osteichthyes",
+     "Amphibia and Reptilia",
+     "Aves and Mammalia"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Fish are divided into three different classes",
+   "t": "We group fish by their skeletons and mouths. Cyclostomata have no jaws and long bodies. Chondrichthyes have skeletons made of cartilage, not bone. Osteichthyes are bony fish that usually live in fresh water.",
+   "ex": "The Hilsa fish you eat is an Osteichthyes because it has bones.",
+   "slip": "Sharks are fish, but they have no bones, only flexible cartilage.",
+   "key": "Fish classes differ by jaw, skeleton, and water type.",
+   "p": 14
+  },
+  {
+   "h": "Cyclostomata are jawless fish with long bodies",
+   "t": "Imagine a fish that looks like an eel but has no jaws. These animals have circular mouths and no paired fins for swimming. They breathe through gills and have a long, slender body shape.",
+   "ex": "Petromyzon is a famous example of this jawless fish group.",
+   "slip": "Many think all fish have jaws, but Cyclostomata are jawless.",
+   "key": "Cyclostomata are jawless, elongated fish.",
+   "show": {
+    "k": "parts",
+    "title": "Cyclostomata Traits",
+    "a": [
+     "Body shape",
+     "Mouth",
+     "Fins",
+     "Breathing"
+    ],
+    "b": [
+     "Elongated",
+     "Circular and jawless",
+     "No paired fins",
+     "Through gills"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-31-f1063f60.jpg",
+    "p": 14,
+    "w": 720,
+    "h": 188,
+    "cap": "A Petromyzon, a jawless fish."
+   }
+  },
+  {
+   "h": "Chondrichthyes are fish with skeletons made of cartilage",
+   "t": "These are marine fish that feel rubbery because they lack hard bones. Their skeleton is made of cartilage, and their mouth is on the underside. They have 5-7 gill slits and placoid scales on their skin.",
+   "ex": "Sharks and hammerhead fish are common members of this group.",
+   "slip": "Some think all fish have bone skeletons, but these have cartilage.",
+   "key": "Chondrichthyes have cartilage skeletons and no operculum.",
+   "show": {
+    "k": "parts",
+    "title": "Chondrichthyes Features",
+    "a": [
+     "Skeleton",
+     "Mouth",
+     "Scales",
+     "Gills"
+    ],
+    "b": [
+     "Cartilage",
+     "Underside",
+     "Placoid",
+     "5-7 slits"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-32-e65a3c8c.jpg",
+    "p": 14,
+    "w": 720,
+    "h": 289,
+    "cap": "A hammer fish."
+   }
+  },
+  {
+   "h": "Bony fish have hard scales and gills covered by a lid",
+   "t": "Look at a Hilsa fish from the market. Its body has hard, flat plates called cycloid or ctenoid scales. It breathes through four pairs of gills hidden under a hard flap called an operculum. This flap protects the delicate gills while the fish swims in fresh water.",
+   "ex": "The Sea horse is a unique bony fish that swims upright in the water.",
+   "slip": "People think all fish have the same skeleton. Bony fish have hard bones, unlike sharks that have soft cartilage.",
+   "key": "Bony fish use an operculum to protect their gills.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of a bony fish",
+    "a": [
+     "Terminal mouth",
+     "Cycloid scales",
+     "Operculum",
+     "Homocercal tail"
+    ],
+    "b": [
+     "Mouth at the front",
+     "Hard protective plates",
+     "Gill cover flap",
+     "Symmetrical tail fin"
+    ]
+   },
+   "p": 14,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-33-c3a92e7b.jpg",
+    "p": 14,
+    "w": 534,
+    "h": 288,
+    "cap": "A Hilsa fish."
+   }
+  },
+  {
+   "h": "Fish have different types of scales and body shapes",
+   "t": "Look at the skin of a fish at the market. You see small, hard plates called scales. Different fish have different scale shapes like cycloid or ganoid. These shapes help us tell one type of fish from another.",
+   "ex": "The Hilsa fish in the Padma river has cycloid scales.",
+   "slip": "People often think all fish scales are the same. They vary greatly in shape and hardness.",
+   "key": "Fish are identified by their unique scales and body shapes.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of fish",
+    "a": [
+     "Shark",
+     "Sword fish",
+     "Hammer fish"
+    ],
+    "b": [
+     "Cartilage skeleton",
+     "Long pointed snout",
+     "Wide flat head"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Amphibians live in water and on land",
+   "t": "A frog starts as a tadpole in water with gills to breathe. As it grows, it moves to land and develops lungs. Its skin is thin, moist, and has no scales. They are cold-blooded, meaning their body temperature changes with the air.",
+   "ex": "A common toad in your yard is an amphibian that needs moisture.",
+   "slip": "Amphibians do not have scales like snakes or fish.",
+   "key": "Amphibians live in water and land during their life.",
+   "show": {
+    "k": "flow",
+    "title": "Life of an amphibian",
+    "a": [
+     "Egg",
+     "Tadpole",
+     "Adult"
+    ],
+    "b": [
+     "Laid in water",
+     "Breathes with gills",
+     "Moves to land"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-35-89d766af.jpg",
+    "p": 15,
+    "w": 477,
+    "h": 435,
+    "cap": "A toad."
+   }
+  },
+  {
+   "h": "Reptiles crawl on the ground with dry, scaly skin",
+   "t": "Look at a lizard on a wall or a crocodile in a pond. They move by crawling because their limbs are weak. Their skin is dry and covered in hard scales to keep water inside. They have four legs, each with five toes ending in sharp claws.",
+   "ex": "A house lizard in your room is a reptile that uses its claws to climb walls. A snake is also a reptile but has lost its legs over time.",
+   "slip": "Some think reptiles are slimy like frogs, but they are actually dry.",
+   "key": "Reptiles have dry, scaly skin and crawl on four clawed legs.",
+   "show": {
+    "k": "parts",
+    "title": "Reptile body features",
+    "a": [
+     "Dry skin",
+     "Hard scales",
+     "Four legs",
+     "Five toes",
+     "Sharp claws"
+    ],
+    "b": [
+     "Prevents water loss",
+     "Protects the body",
+     "Used for crawling",
+     "On each foot",
+     "Helps with gripping"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-36-fff358ce.jpg",
+    "p": 15,
+    "w": 624,
+    "h": 441,
+    "cap": "A lizard."
+   }
+  },
+  {
+   "h": "Birds are built for flight with feathers and light bones",
+   "t": "Observe a crow or a duck; they have feathers and wings for flying. Their bones are hollow and light to reduce weight in the sky. They use air sacs connected to their lungs to breathe easily while flying. They are warm-blooded, meaning their body heat stays constant regardless of the weather.",
+   "ex": "The Doel bird in your garden is a member of Aves with light bones for quick flight.",
+   "slip": "People think all birds fly, but penguins and ostriches are birds that cannot fly.",
+   "key": "Birds have feathers, wings, and light bones to fly.",
+   "show": {
+    "k": "tree",
+    "title": "Class Aves adaptations",
+    "a": [
+     "Feathers",
+     "Hollow bones",
+     "Air sacs",
+     "Beak"
+    ],
+    "b": [
+     "For flight",
+     "Lightweight structure",
+     "Extra oxygen supply",
+     "Feeding tool"
+    ]
+   },
+   "p": 15,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-37-e8f735eb.jpg",
+    "p": 15,
+    "w": 468,
+    "h": 429,
+    "cap": "A magpie bird."
+   }
+  },
+  {
+   "h": "Classification helps us study millions of species and understand evolution",
+   "t": "Imagine trying to study 1.5 million animals without order. Classification organizes animals across seven hierarchical steps from Kingdom down to Species. This structured system enables scientists to discover evolutionary relationships and identify new creatures easily.",
+   "ex": "Botanists and zoologists use these seven steps globally to catalogue newly discovered insects in rainforests.",
+   "slip": "Some think classification is just for filing books, but it reveals real genetic and evolutionary ties between living animals.",
+   "key": "Classification uses seven hierarchical steps to organize knowledge and reveal evolutionary relationships.",
+   "show": {
+    "k": "flow",
+    "title": "Hierarchical taxonomic steps",
+    "a": [
+     "Kingdom",
+     "Phylum to Order",
+     "Family, Genus, Species"
+    ],
+    "b": [
+     "Broadest group of life",
+     "Intermediate structural steps",
+     "Most specific individual grouping"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Mammals feed their young with milk and have fur",
+   "t": "Look at a cat or a cow; their bodies are covered in fur or hair. They give birth to live babies and feed them with their own milk. They have different types of teeth to chew various foods. Their heart has four chambers to pump blood efficiently.",
+   "ex": "Humans are mammals because we have hair, give birth to live young, and feed them milk.",
+   "slip": "Some think whales are fish, but they are mammals because they breathe air and nurse young.",
+   "key": "Mammals have fur, give birth, and feed young with milk.",
+   "show": {
+    "k": "parts",
+    "title": "Mammal characteristics",
+    "a": [
+     "Fur or hair",
+     "Live birth",
+     "Maternal milk",
+     "Four-chambered heart"
+    ],
+    "b": [
+     "Keeps body warm",
+     "Viviparous nature",
+     "Nourishes the young",
+     "Efficient blood flow"
+    ]
+   },
+   "p": 16,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-39-a4de0f22.jpg",
+    "p": 16,
+    "w": 720,
+    "h": 302,
+    "cap": "A Royal Bengal Tiger."
+   }
+  },
+  {
+   "h": "Mammals are warm-blooded animals that feed their young milk",
+   "t": "Think of a cat or a human. We have fur or hair and our body temperature stays steady. Mothers feed their babies with milk from special glands. Our hearts have four chambers to pump blood efficiently to our bodies.",
+   "ex": "A camel in the desert and a tiger in the Sundarbans are both mammals.",
+   "slip": "Some think all mammals give birth to live young. The platypus is a rare mammal that lays eggs.",
+   "key": "Mammals have fur, four-chambered hearts, and produce milk.",
+   "show": {
+    "k": "tree",
+    "title": "Mammal features",
+    "a": [
+     "Body covering",
+     "Feeding",
+     "Heart",
+     "Birth"
+    ],
+    "b": [
+     "Fur or hair",
+     "Maternal milk",
+     "Four chambers",
+     "Live young"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Mammals share unique traits like milk production",
+   "t": "Think of a cat feeding her kittens. She produces milk to nourish them. Humans, camels, and tigers all do this. These animals are mammals and share this special way of caring for young.",
+   "ex": "A cow in a village is a mammal that provides milk for its calf.",
+   "slip": "Some think only humans have complex care for young. Many mammals show strong parental bonds.",
+   "key": "Mammals feed their young with milk.",
+   "show": {
+    "k": "tree",
+    "title": "Examples of mammals",
+    "a": [
+     "Human",
+     "Camel",
+     "Tiger"
+    ],
+    "b": [
+     "Walks upright",
+     "Lives in desert",
+     "Striped hunter"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Animals have different body plans based on their internal spaces",
+   "t": "Look at a balloon filled with water inside a box. The space between the wall and the center is like a coelom. This fluid-filled space protects your inner organs from bumps. Some animals have a blood-filled space called a haemocoel instead. Others use a coelenteron, which acts as both stomach and heart.",
+   "ex": "A snail has a soft body covered by a mantle and moves using a muscular foot.",
+   "slip": "Students often think all animals have a heart like ours. Many invertebrates use simple cavities instead.",
+   "key": "Body spaces like coelom or haemocoel hold and protect internal organs.",
+   "show": {
+    "k": "parts",
+    "title": "Internal body spaces",
+    "a": [
+     "Coelom",
+     "Haemocoel",
+     "Coelenteron"
+    ],
+    "b": [
+     "Fluid-filled space between gut and wall",
+     "Blood-filled cavity",
+     "Cavity for digestion and circulation"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Symmetry helps us group animals by their body shape",
+   "t": "Take a round orange and cut it through the center in any direction. You get two equal halves every time, which we call radial symmetry. A starfish shows this pattern clearly in the sea. Other animals can only be split into two equal left and right sides.",
+   "ex": "A jellyfish in the Bay of Bengal shows beautiful radial symmetry.",
+   "slip": "Radial symmetry does not mean the animal is a perfect circle, just that it is balanced.",
+   "key": "Radial symmetry allows equal division in many planes.",
+   "p": 17
+  },
+  {
+   "h": "Chordates are defined by their support structures",
+   "t": "Feel the hard bone running down your back. This is your vertebral column. In younger stages, this was a flexible rod called a notochord. All chordates have this rod, a nerve cord, and gill slits at some stage.",
+   "ex": "A Rui fish uses its gill slits to breathe underwater throughout its life.",
+   "slip": "Not all chordates have bones; some like Branchiostoma keep the notochord forever.",
+   "key": "Chordates have a notochord, nerve cord, and gill slits.",
+   "show": {
+    "k": "flow",
+    "title": "Chordate development",
+    "a": [
+     "Notochord",
+     "Nerve cord",
+     "Gill slits"
+    ],
+    "b": [
+     "Flexible rod for support",
+     "Becomes the brain and spine",
+     "Used for breathing in water"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Scientific terms help us name and group animals",
+   "t": "Scientists use taxonomy to name and group living things. Binomial nomenclature is a system using two names for each species. A species is a group of animals that can breed together. These words help us understand how animals are related.",
+   "ex": "The scientific name for a tiger is Panthera tigris, which is used by scientists everywhere.",
+   "slip": "People think common names are enough, but scientific names prevent confusion between countries.",
+   "key": "Taxonomy uses specific names to group animals clearly.",
+   "p": 17
+  },
+  {
+   "h": "Scientists use special words to name and describe animal bodies",
+   "t": "Taxonomy is the science of naming animals. We use binomial nomenclature to give every animal a two-part scientific name. A coelom is a body cavity where organs sit, while germ layers are the early tissues that grow into those organs.",
+   "ex": "The scientific name for a human is Homo sapiens.",
+   "slip": "Students confuse the coelom with the gut. The coelom is the space around the gut.",
+   "key": "Taxonomy helps us organize all living things systematically.",
+   "show": {
+    "k": "parts",
+    "title": "Key biological terms",
+    "a": [
+     "Taxonomy",
+     "Coelom",
+     "Notochord",
+     "Germ layers"
+    ],
+    "b": [
+     "Naming system",
+     "Body cavity",
+     "Support rod",
+     "Organ tissues"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "The brain is protected by a hard skull",
+   "t": "Feel your own head to find your hard skull. Inside this bone, your nerve cord swells to form a complex brain. This skull acts like a helmet to keep your brain safe from injury.",
+   "ex": "All vertebrates like fish, birds, and humans have this protective skull.",
+   "slip": "Some think the brain is just a loose organ. It is firmly encased in bone.",
+   "key": "The skull protects the brain which develops from the nerve cord.",
+   "show": {
+    "k": "flow",
+    "title": "Brain protection",
+    "a": [
+     "Nerve cord",
+     "Swelling",
+     "Brain formation",
+     "Skull"
+    ],
+    "b": [
+     "Long nerve path",
+     "Cord gets thicker",
+     "Control center grows",
+     "Hard bone cover"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Scientific terms help us describe animal bodies",
+   "t": "Scientists use special words to describe body parts accurately. Taxonomy is the science of naming and grouping animals. Binomial nomenclature is the system of giving two-part names to every species.",
+   "ex": "A tiger is named Panthera tigris using binomial nomenclature.",
+   "slip": "Students often guess names. Scientists use specific terms to avoid confusion.",
+   "key": "Scientific terms provide a universal language for biology.",
+   "show": {
+    "k": "parts",
+    "title": "Scientific vocabulary",
+    "a": [
+     "Taxonomy",
+     "Binomial nomenclature",
+     "Species",
+     "Notochord",
+     "Coelom"
+    ],
+    "b": [
+     "Science of classification",
+     "Two-part naming system",
+     "Group of similar animals",
+     "Support rod in body",
+     "Internal body cavity"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "More scientific terms describe body structures",
+   "t": "We use specific words for internal spaces and structures. Haemocoel is a blood-filled cavity, while setae are tiny hair-like bristles. These terms help us define exactly how an animal is built.",
+   "ex": "Earthworms use setae to grip the soil as they move.",
+   "slip": "Do not confuse coelenteron with a stomach. It is a simple digestive space.",
+   "key": "Anatomy terms describe how animals function and move.",
+   "show": {
+    "k": "parts",
+    "title": "More vocabulary",
+    "a": [
+     "Coelenteron",
+     "Haemocoel",
+     "Setae",
+     "Larva",
+     "Cycloid",
+     "Ganoid"
+    ],
+    "b": [
+     "Digestive cavity",
+     "Blood cavity",
+     "Bristle for movement",
+     "Young stage",
+     "Round scale type",
+     "Hard scale type"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "We identify animals by their unique physical features",
+   "t": "Scientists use specific traits to sort animals into groups. Arthropoda is the largest group, often having jointed legs and hard shells. Birds have feathers and air sacs for flight. Fish use scales and fins to swim.",
+   "ex": "A prawn is an arthropod because it has a hard shell and jointed limbs.",
+   "slip": "People often call all crawling things insects, but only those with six legs are true insects.",
+   "key": "Specific traits like feathers or scales help us classify animals correctly.",
+   "show": {
+    "k": "tree",
+    "title": "Animal identification traits",
+    "a": [
+     "Arthropoda",
+     "Aves (Birds)",
+     "Pisces (Fish)"
+    ],
+    "b": [
+     "Grasshopper",
+     "Magpie-robin (Doel)",
+     "Rui fish"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "We can identify animals by their unique body features",
+   "t": "Look at an animal and check its features to group it. A mussel has a shell, while a bird has feathers and air sacs for flight. Cold-blooded animals like reptiles lay eggs and rely on the sun for heat.",
+   "ex": "A starfish is an invertebrate, meaning it lacks a backbone.",
+   "slip": "People think all animals with wings are birds. Insects also have wings but no feathers.",
+   "key": "Check for feathers, scales, or backbones to identify animals.",
+   "p": 18
+  },
+  {
+   "h": "Molluscs have soft bodies often protected by a hard shell",
+   "t": "Look at a mussel shell on a beach in Cox's Bazar. Inside that hard, protective cover lives a very soft, fleshy animal. We call these animals Mollusca because they have soft bodies without any bones. They use a muscular foot to move slowly along the sandy ground.",
+   "ex": "Snails in your garden are also molluscs with a single spiral shell.",
+   "slip": "People often think all shelled animals are the same, but molluscs are distinct from crustaceans like crabs.",
+   "key": "Molluscs are soft-bodied animals often hidden inside a hard shell.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of a Mollusc",
+    "a": [
+     "Hard shell",
+     "Soft body",
+     "Muscular foot"
+    ],
+    "b": [
+     "Protects the animal",
+     "The living fleshy part",
+     "Used for crawling"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Simple animals like Scypha and Hydra have two basic body layers",
+   "t": "A sponge like Scypha or a Hydra looks like a simple tube. They are diploblastic, meaning their body is made of only two layers of cells. They lack complex organs like hearts or lungs because they are very simple.",
+   "ex": "Hydra can be found in clean pond water in your village.",
+   "slip": "Students think all animals have organs, but these simple creatures do not.",
+   "key": "Diploblastic animals have only two layers of cells.",
+   "p": 18
+  },
+  {
+   "h": "Animals are classified by their unique flight and body features",
+   "t": "We look at body parts to group animals. Wings and a hollow body space called a haemocoel help insects fly. Birds use feathers and air sacs to breathe and fly high. Fish use scales and fins to swim through the water.",
+   "ex": "A grasshopper is an insect, while a sparrow is a bird.",
+   "slip": "Some think wings make a bird, but insects have wings too.",
+   "key": "Body parts like wings, feathers, or scales define an animal's group.",
+   "show": {
+    "k": "tree",
+    "title": "Animal Body Features",
+    "a": [
+     "Insect",
+     "Bird",
+     "Fish"
+    ],
+    "b": [
+     "Wings and haemocoel",
+     "Feathers and air sacs",
+     "Scales and fins"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Animals have special body parts that show their phylum",
+   "t": "Look at a grasshopper in your garden and a bird in a tree. They have different body structures like wings or legs for their life. We group them into phyla based on these unique body parts. This helps us organize all animals in the world.",
+   "ex": "A grasshopper has jointed legs, which puts it in the Arthropoda phylum.",
+   "slip": "Students often think all animals are the same group, but body parts define their phylum.",
+   "key": "Unique body features tell us which phylum an animal belongs to.",
+   "show": {
+    "k": "tree",
+    "title": "Group animals by body parts",
+    "a": [
+     "Grasshopper",
+     "Bird",
+     "Tiger"
+    ],
+    "b": [
+     "Jointed legs",
+     "Feathers",
+     "Fur and milk"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-55-72fdd600.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 152,
+    "cap": "A grasshopper, a bird, and a tiger."
+   }
+  },
+  {
+   "h": "Some worms live inside others as parasites",
+   "t": "A snail moves freely, but a tapeworm lives inside another animal's body. The tapeworm is a parasite that steals food from its host. We classify them differently because their way of life is not the same.",
+   "ex": "The tapeworm (O) is a parasite, while the snail (N) is a free-living mollusc.",
+   "slip": "People think all worms are the same, but parasites have special hooks to stay inside.",
+   "key": "Parasites live inside hosts and have special organs to stay attached.",
+   "p": 19,
+   "pic": {
+    "f": "1ZXq0AzG4f7ehcv1BnombDo8vpDKmpbbZ/p/1-56-9904ece1.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 199,
+    "cap": "A worm, a snail, and a tapeworm."
+   }
+  },
+  {
+   "h": "Parasitic worms live inside other animals to get food",
+   "t": "Some worms like the tapeworm live inside the gut of other animals. They are parasites because they steal nutrients from their host. They have special cells called flame cells to remove their liquid waste.",
+   "ex": "Tapeworms can grow very long inside the human intestine.",
+   "slip": "Worms are not just earthworms; many are harmful parasites.",
+   "key": "Parasites live inside hosts and use flame cells for waste.",
+   "show": {
+    "k": "flow",
+    "title": "Life of a Parasite",
+    "a": [
+     "Entry",
+     "Attachment",
+     "Feeding",
+     "Waste removal"
+    ],
+    "b": [
+     "Enters the host",
+     "Hooks onto the gut",
+     "Absorbs digested food",
+     "Uses flame cells"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Cnidocytes are stinging cells used for protection",
+   "t": "Touch a jellyfish and you might feel a sting. They have special cells called cnidocytes on their tentacles. These cells shoot out a tiny thread to catch food or defend themselves.",
+   "ex": "Hydra in a pond also uses these stinging cells to catch small water fleas.",
+   "slip": "Some think cnidocytes are just for biting, but they are actually stinging cells.",
+   "key": "Cnidocytes are stinging cells used by Cnidaria to catch prey.",
+   "show": {
+    "k": "parts",
+    "title": "The cnidocyte cell",
+    "a": [
+     "Trigger",
+     "Stinging thread",
+     "Poison sac"
+    ],
+    "b": [
+     "Senses the prey",
+     "Shoots out quickly",
+     "Paralyzes the victim"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Scientific names give every animal one clear identity",
+   "t": "A bird might have many local names in different villages of Bangladesh. Scientists use one unique scientific name for each animal globally. This prevents confusion when researchers talk about the same species.",
+   "ex": "The Doel is called Copsychus saularis by scientists all over the world.",
+   "slip": "Students think local names are enough, but scientific names are needed for global clarity.",
+   "key": "Scientific names provide a single, universal identity for every animal.",
+   "p": 20
+  },
+  {
+   "h": "We can identify animals by looking at their physical traits",
+   "t": "Pick up an earthworm and a prawn from your local market. Look at their segments, legs, and shell to decide their group. By checking these traits, you can classify any animal you find.",
+   "ex": "A rui fish has a backbone, so it belongs to the Chordata phylum.",
+   "slip": "Many guess the phylum, but you must look for specific traits like a shell or segments.",
+   "key": "Observe specific body traits to correctly identify an animal's phylum.",
+   "show": {
+    "k": "tree",
+    "title": "Identifying animals",
+    "a": [
+     "Earthworm",
+     "Prawn",
+     "Mussel"
+    ],
+    "b": [
+     "Soft segmented body",
+     "Jointed legs and shell",
+     "Hard outer shell"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Scientific names provide a single identity for every animal",
+   "t": "Local names for animals change from village to village in Bangladesh. Scientists use one universal scientific name so everyone knows exactly which animal is meant. Branchiostoma is a chordate that scientists place in the group Cephalochordata.",
+   "ex": "The scientific name for a tiger is Panthera tigris worldwide.",
+   "slip": "Names are not just labels; they are a code for classification.",
+   "key": "Scientific names stop confusion by giving one name to one animal.",
+   "show": {
+    "k": "parts",
+    "title": "Why Scientific Names",
+    "a": [
+     "Universal",
+     "Clear",
+     "Standard"
+    ],
+    "b": [
+     "Same everywhere",
+     "No confusion",
+     "Used by scientists"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "You can find different types of animals in your garden or pond.",
+   "t": "Look at a grasshopper in the grass or a fish in a pond. Each animal has a unique body shape and parts. These parts help them survive in their environment. We call these special features the characteristics of an animal.",
+   "ex": "A grasshopper's hard outer shell protects it. A snail'g's soft body is inside a soft shell.",
+   "slip": "Students often think all insects are in theflow-through phylum. They are actually in theflow-g's phyla.",
+   "key": "Body parts define an animal's phylum.",
+   "show": {
+    "k": "tree",
+    "title": "Animal characteristics and phyla",
+    "a": [
+     "Earthworm",
+     "Prawn",
+     "Grasshopper",
+     "Snail",
+     "Mussel",
+     "Rui fish"
+    ],
+    "b": [
+     "Annelida",
+     "Arthropoda",
+     "Arthropoda",
+     "Mollusca",
+     "Mollusca",
+     "Chordata"
+    ]
+   },
+   "p": 20
+  }
+ ],
+ "words": [
+  {
+   "w": "Taxonomy",
+   "m": "The branch of biology concerned with classification."
+  },
+  {
+   "w": "Binomial nomenclature",
+   "m": "A two-part scientific naming system using Genus and Species."
+  },
+  {
+   "w": "Coelenteron",
+   "m": "The body cavity in cnidarians that aids digestion and circulation."
+  },
+  {
+   "w": "Haemocoel",
+   "m": "A blood-filled body cavity found in arthropods."
+  },
+  {
+   "w": "Notochord",
+   "m": "A soft, flexible, rod-like structure found in chordates."
+  },
+  {
+   "w": "Nephridia",
+   "m": "Excretory organs found in annelids like earthworms."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is the father of taxonomy?",
+   "a": "Carolus Linnaeus."
+  },
+  {
+   "q": "What does Porifera mean?",
+   "a": "Pore-bearing sponges."
+  },
+  {
+   "q": "What cells do Cnidarians use for defense?",
+   "a": "Cnidocyte cells."
+  },
+  {
+   "q": "What excretory cells do flatworms have?",
+   "a": "Flame cells."
+  },
+  {
+   "q": "Which phylum has jointed legs and chitin?",
+   "a": "Arthropoda."
+  },
+  {
+   "q": "What body plan do Echinoderms have?",
+   "a": "Pentamerous five-part body plan."
+  },
+  {
+   "q": "What are the three chordate sub-phyla?",
+   "a": "Urochordata, Cephalochordata, and Vertebrata."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the primary purpose of biological classification?",
+   "o": [
+    "To easily study and understand vast animal diversity",
+    "To increase the total number of animal species",
+    "To change animal habitats artificially",
+    "To rename plants as animals"
+   ],
+   "a": 0,
+   "why": "Classification simplifies studying millions of species systematically. The other options are incorrect.",
+   "p": 6,
+   "lv": 1,
+   "s": 0
+  },
+  {
+   "q": "In the scientific name Homo sapiens, what does sapiens represent?",
+   "o": [
+    "Genus name",
+    "Species name",
+    "Family name",
+    "Phylum name"
+   ],
+   "a": 1,
+   "why": "In binomial nomenclature, the first part is Genus (Homo) and the second part is Species (sapiens).",
+   "p": 7,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which animal phylum is characterized by porous bodies and lacks true tissues?",
+   "o": [
+    "Porifera",
+    "Cnidaria",
+    "Annelida",
+    "Chordata"
+   ],
+   "a": 0,
+   "why": "Porifera means pore-bearing sponges, which are the simplest multicellular animals without proper tissues.",
+   "p": 8,
+   "lv": 1,
+   "s": 5
+  },
+  {
+   "q": "Which structure helps flatworms remove waste?",
+   "o": [
+    "Nephridia",
+    "Flame cells",
+    "Malpighian tubules",
+    "Tube feet"
+   ],
+   "a": 1,
+   "why": "Platyhelminthes possess specialized flame cells to help remove bodily waste.",
+   "p": 10,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "How do earthworms primarily move across surfaces?",
+   "o": [
+    "Using jointed legs and wings",
+    "Using muscular feet and shells",
+    "Using setae bristle hairs on each segment",
+    "Using a water-vascular system"
+   ],
+   "a": 2,
+   "why": "Earthworm segments have tiny bristle-like setae that grip soil to assist movement.",
+   "p": 11,
+   "lv": 2,
+   "s": 14
+  },
+  {
+   "q": "Which phylum is recognized as the largest in the animal kingdom?",
+   "o": [
+    "Mollusca",
+    "Arthropoda",
+    "Chordata",
+    "Nematoda"
+   ],
+   "a": 1,
+   "why": "Arthropoda is the largest phylum, containing insects, crabs, and spiders.",
+   "p": 11,
+   "lv": 1,
+   "s": 19
+  },
+  {
+   "q": "What type of body symmetry and plan do adult Echinoderms display?",
+   "o": [
+    "Asymmetrical body with a distinct head",
+    "Pentamerous five-part body plan without a distinct head",
+    "Bilateral body with jointed legs",
+    "Cylindrical body with ringed segments"
+   ],
+   "a": 1,
+   "why": "Echinoderms like starfish have a pentamerous body plan and no identifiable head.",
+   "p": 12,
+   "lv": 2,
+   "s": 24
+  },
+  {
+   "q": "Which feature is mandatory for all animals in Phylum Chordata at some life stage?",
+   "o": [
+    "Hard bony vertebral column",
+    "A dorsal notochord",
+    "Jointed chitinous legs",
+    "Feathers and wings"
+   ],
+   "a": 1,
+   "why": "Chordates are defined by having a notochord, dorsal nerve cord, and pharyngeal gill slits.",
+   "p": 13,
+   "lv": 2,
+   "s": 27
+  },
+  {
+   "q": "In which vertebrate class does a Hilsa fish belong?",
+   "o": [
+    "Chondrichthyes",
+    "Osteichthyes",
+    "Cyclostomata",
+    "Amphibia"
+   ],
+   "a": 1,
+   "why": "Hilsa is a freshwater/marine bony fish with an operculum covering its gills, placing it in Osteichthyes.",
+   "p": 14,
+   "lv": 2,
+   "s": 29
+  },
+  {
+   "q": "What is a characteristic feature of Class Amphibia?",
+   "o": [
+    "Dry skin covered in scales",
+    "Thin, soft, moist skin without scales",
+    "Feathers and wings for flight",
+    "Body covered in thick fur"
+   ],
+   "a": 1,
+   "why": "Amphibians like frogs and toads have thin, moist, gland-filled skin without scales.",
+   "p": 15,
+   "lv": 1,
+   "s": 29
+  },
+  {
+   "q": "Which class of vertebrates gives birth to live young and nourishes offspring with milk?",
+   "o": [
+    "Aves",
+    "Reptilia",
+    "Mammalia",
+    "Amphibia"
+   ],
+   "a": 2,
+   "why": "Mammals are viviparous and feed their young with maternal milk.",
+   "p": 16,
+   "lv": 1,
+   "s": 29
+  },
+  {
+   "q": "How many hierarchical steps are used when matching animal characteristics in classification?",
+   "o": [
+    "Three steps",
+    "Five steps",
+    "Seven steps",
+    "Ten steps"
+   ],
+   "a": 2,
+   "why": "Animals are classified across seven hierarchical steps: Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+   "p": 16,
+   "lv": 1,
+   "s": 38
+  },
+  {
+   "q": "If an animal has a haemocoel and jointed legs, to which phylum does it belong?",
+   "o": [
+    "Annelida",
+    "Arthropoda",
+    "Mollusca",
+    "Porifera"
+   ],
+   "a": 1,
+   "why": "Haemocoel blood cavities and jointed legs are key characteristics of arthropods.",
+   "p": 11,
+   "lv": 3,
+   "s": 19
+  },
+  {
+   "q": "Why are scientific names written in Latin or English rather than local names?",
+   "o": [
+    "To make names longer and harder to remember",
+    "To ensure universal understanding across different languages and regions",
+    "Because Latin animals are larger than others",
+    "To prevent animals from moving habitats"
+   ],
+   "a": 1,
+   "why": "Scientific names provide a universally accepted standard name, preventing confusion caused by local dialects.",
+   "p": 7,
+   "lv": 2,
+   "s": 2
+  },
+  {
+   "q": "Which of the following organisms is an example of an Echinoderm?",
+   "o": [
+    "Earthworm",
+    "Snail",
+    "Starfish",
+    "Hydra"
+   ],
+   "a": 2,
+   "why": "Starfish and sea cucumbers are marine animals belonging to Echinodermata.",
+   "p": 12,
+   "lv": 1,
+   "s": 24
+  }
+ ],
+ "fill": [],
+ "match": [
+  [
+   "Porifera",
+   "Pore-bearing sponges"
+  ],
+  [
+   "Cnidaria",
+   "Stinging cnidocyte cells"
+  ],
+  [
+   "Platyhelminthes",
+   "Flatworms with flame cells"
+  ],
+  [
+   "Annelida",
+   "Segmented worms with setae"
+  ],
+  [
+   "Arthropoda",
+   "Jointed legs and chitin exoskeleton"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Invertebrate Phyla",
+   "Vertebrate Classes"
+  ],
+  "items": [
+   [
+    "Porifera",
+    0
+   ],
+   [
+    "Arthropoda",
+    0
+   ],
+   [
+    "Mollusca",
+    0
+   ],
+   [
+    "Amphibia",
+    1
+   ],
+   [
+    "Aves",
+    1
+   ],
+   [
+    "Mammalia",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Taxonomic hierarchy from broadest to most specific",
+  "items": [
+   "Kingdom",
+   "Phylum",
+   "Class",
+   "Order",
+   "Family",
+   "Genus",
+   "Species"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rahim observes a grasshopper in his garden and a pigeon on his roof, noticing both can move around actively.",
+   "parts": [
+    {
+     "q": "What is classification?",
+     "m": 1,
+     "a": "Classification is the step-wise systematic arrangement of organisms into groups based on their characteristics and similarities."
+    },
+    {
+     "q": "What is a coelenteron? Explain.",
+     "m": 2,
+     "a": "Coelenteron is the central body cavity found in cnidarians. It acts as both a digestive and circulatory system to distribute food and nutrients."
+    },
+    {
+     "q": "To which phylum does the grasshopper belong? Explain.",
+     "m": 3,
+     "a": "The grasshopper belongs to Phylum Arthropoda because it has jointed legs, a body divided into head, thorax, and abdomen, and a hard chitin exoskeleton."
+    },
+    {
+     "q": "Analyze why the grasshopper and pigeon belong to different phyla.",
+     "m": 4,
+     "a": "The grasshopper is an invertebrate lacking a vertebral column or notochord, possessing an exoskeleton and haemocoel. In contrast, the pigeon is a chordate vertebrate belonging to Phylum Chordata and Class Aves, possessing bones with air cavities, feathers, and a spinal column."
+    }
+   ]
+  },
+  {
+   "stem": "Sifat finds an earthworm in damp garden soil and a roundworm parasite inside an animal specimen.",
+   "parts": [
+    {
+     "q": "What is a radially symmetrical animal?",
+     "m": 1,
+     "a": "A radially symmetrical animal is one whose body can be divided into equal halves along the central axis in more than one plane, such as a starfish."
+    },
+    {
+     "q": "What is a flame cell? Explain.",
+     "m": 2,
+     "a": "A flame cell is a specialized excretory cell found in flatworms (Platyhelminthes) that helps remove waste products from their bodies."
+    },
+    {
+     "q": "To which phylum does the earthworm belong? Explain.",
+     "m": 3,
+     "a": "The earthworm belongs to Phylum Annelida because its body is long and tube-shaped, divided into ring-like segments, and features setae and nephridia."
+    },
+    {
+     "q": "Although both roundworms and flatworms can be parasitic, why do they belong to different phyla? Analyze.",
+     "m": 4,
+     "a": "Flatworms belong to Platyhelminthes, possessing flat unsegmented bodies, flame cells, and incomplete or absent digestive systems. Roundworms belong to Nematoda, featuring tubular cylindrical bodies with thick skin and complete digestive systems with both mouth and anus."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look at an ant and a spider in your courtyard. How can you tell they belong to Phylum Arthropoda?",
+  "Why is it easier for scientists around the world to study animals using scientific binomial names instead of local names?"
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You find an unknown insect in your garden and want to study it. What is your first step?",
+   "options": [
+    {
+     "t": "Group it with similar insects based on its legs and body structure.",
+     "ok": true,
+     "say": "Correct! Classification starts by grouping similar features."
+    },
+    {
+     "t": "Give it a random local name.",
+     "ok": false,
+     "say": "Local names change, so we use systematic classification instead."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 4,
+   "title": "tap everything that belongs to Kingdom Animalia",
+   "text": "Identify which of the following organisms are true multicellular animals.",
+   "options": [
+    {
+     "t": "Spongilla",
+     "ok": true,
+     "say": "It is a multicellular marine sponge in Kingdom Animalia."
+    },
+    {
+     "t": "Amoeba",
+     "ok": false,
+     "say": "Amoeba is a single-celled protozoan in Protista."
+    },
+    {
+     "t": "Hydra",
+     "ok": true,
+     "say": "Hydra is a multicellular cnidarian animal."
+    },
+    {
+     "t": "Earthworm",
+     "ok": true,
+     "say": "Earthworms are segmented invertebrate animals."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 6,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 8,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 2
+  },
+  {
+   "p": 10,
+   "x": 0.71,
+   "y": 0.14,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 11,
+   "x": 0.76,
+   "y": 0.2,
+   "k": "q",
+   "i": 4
+  },
+  {
+   "p": 11,
+   "x": 0.71,
+   "y": 0.63,
+   "k": "q",
+   "i": 5
+  },
+  {
+   "p": 12,
+   "x": 0.74,
+   "y": 0.14,
+   "k": "q",
+   "i": 6
+  },
+  {
+   "p": 12,
+   "x": 0.77,
+   "y": 0.51,
+   "k": "q",
+   "i": 14
+  },
+  {
+   "p": 13,
+   "x": 0.79,
+   "y": 0.56,
+   "k": "q",
+   "i": 7
+  },
+  {
+   "p": 14,
+   "x": 0.69,
+   "y": 0.18,
+   "k": "q",
+   "i": 8
+  },
+  {
+   "p": 15,
+   "x": 0.78,
+   "y": 0.36,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 16,
+   "x": 0.7,
+   "y": 0.2,
+   "k": "q",
+   "i": 10
+  }
+ ]
+}

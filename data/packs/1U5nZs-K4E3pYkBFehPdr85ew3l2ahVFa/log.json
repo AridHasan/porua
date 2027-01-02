@@ -1,0 +1,78 @@
+{
+ "1": {
+  "at": "2027-01-02T09:26:35.832Z",
+  "title": "কাকতাড়ুয়া",
+  "from": 6,
+  "to": 12,
+  "pages": 7,
+  "read": 7,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 6,
+    "to": 12,
+    "steps": 8,
+    "q": 15,
+    "asked": 16,
+    "d3": 0
+   }
+  ],
+  "steps": 8,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 13,
+  "added": 1,
+  "found": [
+   {
+    "p": 6,
+    "t": "মৃগাঙ্কবাবু শান্ত মানুষ হলেও মাঠের মাঝে একা বসে থাকতে বিরক্ত বোধ করেন।"
+   }
+  ],
+  "left": [],
+  "readIn": 23,
+  "writtenIn": 1208,
+  "by": "gemma-4-31b-it",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "read": [
+    1,
+    7,
+    16
+   ],
+   "write": [
+    2,
+    12,
+    7
+   ],
+   "3d": [
+    1,
+    4,
+    3
+   ],
+   "check": [
+    3,
+    1,
+    0
+   ],
+   "add": [
+    3,
+    379,
+    1
+   ],
+   "quiz": [
+    4,
+    567,
+    83
+   ]
+  },
+  "score": 100,
+  "before": 100,
+  "better": "gemini-3.5-flash-lite",
+  "pics": 7,
+  "ex": 8,
+  "v": 2
+ }
+}

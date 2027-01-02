@@ -1,0 +1,82 @@
+{
+ "1": {
+  "at": "2027-01-02T09:18:07.165Z",
+  "title": "Gautama Buddha’s Moral Education",
+  "from": 5,
+  "to": 5,
+  "pages": 1,
+  "read": 1,
+  "again": [],
+  "blank": [],
+  "unread": [],
+  "parts": [
+   {
+    "from": 5,
+    "to": 5,
+    "steps": 5,
+    "q": 15,
+    "asked": 15,
+    "d3": 0
+   }
+  ],
+  "steps": 5,
+  "q": 15,
+  "d3": 0,
+  "pagesAdded": [],
+  "facts": 2,
+  "added": 2,
+  "found": [
+   {
+    "p": 5,
+    "t": "The contents table lists the following chapters and page numbers: One, Gautama Buddha’s Moral Education, pages 1-11; Two, Homage (Vandanā), pages  lessons-18; Three, Precepts (Sīla), pages 19-30; Four"
+   },
+   {
+    "p": 5,
+    "t": "The table is organized by Chapter, Title, and Pages."
+   }
+  ],
+  "left": [
+   {
+    "p": 5,
+    "t": "The contents table lists the following chapters and page numbers: One, Gautama Buddha’s Moral Education, pages 1-11; Two, Homage (Vandanā), pages  lessons-18; Three, Precepts (Sīla), pages 19-30; Four"
+   }
+  ],
+  "readIn": 0,
+  "writtenIn": 897,
+  "by": "gemini-3.1-flash-lite",
+  "checkedBy": "gemini-decision-2",
+  "clock": {
+   "write": [
+    2,
+    9,
+    178
+   ],
+   "3d": [
+    1,
+    97,
+    0
+   ],
+   "check": [
+    4,
+    1,
+    0
+   ],
+   "add": [
+    2,
+    27,
+    2
+   ],
+   "quiz": [
+    2,
+    369,
+    159
+   ]
+  },
+  "score": 100,
+  "before": 89,
+  "better": "gemini-3.6-flash",
+  "pics": 5,
+  "ex": 5,
+  "v": 2
+ }
+}

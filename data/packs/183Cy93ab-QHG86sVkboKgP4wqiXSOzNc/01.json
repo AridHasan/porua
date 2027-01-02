@@ -1,0 +1,2954 @@
+{
+ "book": "183Cy93ab-QHG86sVkboKgP4wqiXSOzNc",
+ "no": 1,
+ "title": "Parts of Speech",
+ "lang": "en",
+ "from": 6,
+ "to": 52,
+ "by": "gemini-3.5-flash-lite",
+ "checkedBy": "gemini-decision-2, gemini-3.1-flash-lite",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:19:18.402Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "Can you spot why the word 'well' changes its job in 'He is not well', 'She sings well', and 'Well, let us start'?",
+ "goal": "You can identify all eight parts of speech, classify different types of nouns, and correctly use countable and uncountable nouns in English sentences.",
+ "summary": [
+  {
+   "h": "Words in a sentence belong to eight parts of speech according to their roles.",
+   "t": "Read the sentence 'Sumona is a brilliant student'. Every single word in this sentence does a unique job. For example, 'Sumona' names a person, 'is' states something, and 'brilliant' describes. We divide all English words into eight groups called parts of speech.",
+   "ex": "In 'A frightened man was seeking help desperately', every word has a specific role.",
+   "slip": "Students think words always stay in the same group. In fact, a word's job changes depending on the sentence.",
+   "key": "Words have different jobs, forming eight parts of speech.",
+   "show": {
+    "k": "parts",
+    "title": "Sumona is a brilliant student",
+    "a": [
+     "Sumona",
+     "is",
+     "brilliant",
+     "student"
+    ],
+    "b": [
+     "Noun",
+     "Verb",
+     "Adjective",
+     "Noun"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "You can learn to identify and use the eight parts of speech correctly.",
+   "t": "Look at a sentence and see the different roles words play. Each word has a job to do. These jobs are called parts of speech. Learning them helps you speak and write better.",
+   "ex": "A farmer in Bogra is working hard.",
+   "slip": "Many students think a single word is always the same part of speech. In reality, a word's job changes depending on the sentence.",
+   "key": "Every word has a specific role in a sentence.",
+   "show": {
+    "k": "tree",
+    "title": "The Eight Parts of Speech",
+    "a": [
+     "Noun",
+     "Pronoun",
+     "Adjective",
+     "Verb",
+     "Adverb",
+     "Preposition"
+    ],
+    "b": [
+     "Name a thing",
+     "Replace a name",
+     "Describe a thing",
+     "Show action",
+     "Describe an action",
+     "Show relation"
+    ]
+   },
+   "p": 6
+  },
+  {
+   "h": "The eight parts of speech help us build sentences.",
+   "t": "Think of a house built with different materials like bricks and wood. Similarly, every word in a sentence has a special job to do. We call these jobs the eight parts of speech. They help us read, write, and speak clearly.",
+   "ex": "In the sentence 'Rahul reads quickly', Rahul is the name, reads is the action, and quickly tells us how.",
+   "slip": "Some think words are fixed, but the same word can change its job depending on the sentence.",
+   "key": "Every word in a sentence has a specific job.",
+   "show": {
+    "k": "tree",
+    "title": "The eight parts of speech",
+    "a": [
+     "Naming",
+     "Replacing",
+     "Describing",
+     "Action",
+     "Modifying",
+     "Connecting"
+    ],
+    "b": [
+     "Noun",
+     "Pronoun",
+     "Adjective",
+     "Verb",
+     "Adverb",
+     "Preposition"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Adverbs tell us how an action happens",
+   "t": "Watch a turtle crawl slowly and a rabbit run quickly across the field. The word 'slowly' describes the action of crawling. When a word adds detail to an action, we call it an adverb. These words help us understand the manner of any movement.",
+   "ex": "The students in our class write neatly in their notebooks. The word 'neatly' is an adverb describing how they write.",
+   "slip": "Some think adverbs only describe speed. They actually describe any way an action is performed.",
+   "key": "Adverbs tell us how, when, or where an action happens.",
+   "show": {
+    "k": "parts",
+    "title": "Adverbs in action",
+    "a": [
+     "The turtle crawls slowly.",
+     "The rabbit runs quickly."
+    ],
+    "b": [
+     "Action: crawls, How: slowly",
+     "Action: runs, How: quickly"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Conjunctions join words and phrases together",
+   "t": "You can have tea and biscuits for breakfast. The word 'and' joins two different things into one thought. We use conjunctions to connect words or groups of words. They make our sentences flow smoothly without needing many short stops.",
+   "ex": "I want to play cricket or football today. The word 'or' is a conjunction joining two choices.",
+   "slip": "Some think conjunctions are only for lists. They also join full ideas and phrases.",
+   "key": "Conjunctions act like glue for words and sentences.",
+   "show": {
+    "k": "parts",
+    "title": "Joining with conjunctions",
+    "a": [
+     "Bread and butter",
+     "Run fast but miss the bus"
+    ],
+    "b": [
+     "Joining word: and",
+     "Joining word: but"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Nouns name things and pronouns take their place to avoid repeating names.",
+   "t": "Point at your pencil or table; these naming words are nouns. To avoid repeating names like 'Elina', we use words like 'she' or 'her', which are pronouns. Pronouns make our sentences smooth and easy to read.",
+   "ex": "Instead of saying 'Rina took Rina's bag', we say 'Rina took her bag'.",
+   "slip": "Some confuse nouns and pronouns, but pronouns only stand in place of nouns.",
+   "key": "Nouns name things, and pronouns take their place.",
+   "show": {
+    "k": "compare",
+    "title": "Noun | Pronoun",
+    "a": [
+     "Job",
+     "Example"
+    ],
+    "b": [
+     "Names a person or thing",
+     "Elina, Dhaka, pencil"
+    ],
+    "c": [
+     "Replaces a noun",
+     "he, she, her"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Adjectives describe nouns and verbs show action or being.",
+   "t": "Touch a smooth desk or a smart uniform; words that describe them are adjectives. When you run, jump, or state that someone is intelligent, those action or being words are verbs. Verbs and adjectives give life and detail to our sentences.",
+   "ex": "In 'Matin is intelligent', 'is' is a linking verb connecting the subject to an adjective.",
+   "slip": "Many think verbs must show physical movement, but linking verbs like 'is' express a state of being.",
+   "key": "Adjectives describe nouns, and verbs express action or being.",
+   "show": {
+    "k": "compare",
+    "title": "Adjective | Verb",
+    "a": [
+     "Job",
+     "Example"
+    ],
+    "b": [
+     "Describes a noun",
+     "smart student, happy"
+    ],
+    "c": [
+     "Shows action or state",
+     "runs, is, intelligent"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Nouns name people, places, things, and ideas.",
+   "t": "Look around your classroom at the students, the desks, and the books. Each of these has a name, which we call a noun. Nouns can also be ideas you cannot touch, like honesty or peace.",
+   "ex": "In the story of Bubbly the rabbit, Bubbly, forest, deer, and bear are all nouns.",
+   "slip": "People often forget that ideas like 'courage' are nouns just like 'pencil'.",
+   "key": "A noun is a name for anything.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of nouns",
+    "a": [
+     "Rahul",
+     "Japan",
+     "Pencil",
+     "Honesty"
+    ],
+    "b": [
+     "Person",
+     "Place",
+     "Thing",
+     "Idea"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Adjectives describe nouns and pronouns.",
+   "t": "If you see a rabbit, you might call it a 'fast rabbit'. The word fast adds detail to the noun rabbit. These describing words are adjectives, and they usually sit right before the noun.",
+   "ex": "In the sentence 'The brown dog barked', brown is the adjective describing the dog.",
+   "slip": "Adjectives do not just come before nouns; they can also follow linking verbs like 'feel'.",
+   "key": "Adjectives give more information about nouns.",
+   "p": 8
+  },
+  {
+   "h": "Adverbs modify verbs, prepositions connect words, conjunctions join them, and interjections show feelings.",
+   "t": "Watch how a teacher checks homework carefully. The word 'carefully' is an adverb. Words like 'on' show relations as prepositions, 'and' joins parts as a conjunction, and 'Wow!' is an interjection.",
+   "ex": "Say 'Ouch!' when you accidentally pinch your finger to express a strong feeling.",
+   "slip": "Students mix up adverbs and adjectives; adverbs modify verbs, adjectives modify nouns.",
+   "key": "Adverbs, prepositions, conjunctions, and interjections complete our sentences.",
+   "show": {
+    "k": "tree",
+    "title": "Other Parts of Speech",
+    "a": [
+     "Adverb",
+     "Preposition",
+     "Conjunction",
+     "Interjection"
+    ],
+    "b": [
+     "carefully",
+     "on, in",
+     "and, but",
+     "Oh!, Wow!"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Prepositions link nouns to the rest of the sentence.",
+   "t": "Place your pen on the table or put it in your bag. Words like 'on' and 'in' show where the pen is. These are prepositions, and they connect nouns to other words to show relations.",
+   "ex": "Bubbly the rabbit hid under a bush to escape the dogs.",
+   "slip": "Prepositions are not just for location; they also show purpose like 'a gift for you'.",
+   "key": "Prepositions show the relation between words.",
+   "show": {
+    "k": "parts",
+    "title": "Common prepositions",
+    "a": [
+     "on",
+     "in",
+     "at",
+     "with",
+     "about",
+     "for",
+     "to",
+     "through"
+    ],
+    "b": [
+     "position",
+     "position",
+     "location",
+     "accompaniment",
+     "subject",
+     "purpose",
+     "direction",
+     "movement"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Conjunctions join words and ideas together.",
+   "t": "If you want to say you like mangoes and apples, you use 'and'. If you like one but not the other, you use 'but'. These joining words are called conjunctions.",
+   "ex": "Bubbly asked the deer and the bear for help, but they could not assist him.",
+   "slip": "Conjunctions join not just words, but also whole phrases or clauses.",
+   "key": "Conjunctions connect parts of a sentence.",
+   "show": {
+    "k": "parts",
+    "title": "Joining words",
+    "a": [
+     "and",
+     "but",
+     "therefore"
+    ],
+    "b": [
+     "Adding",
+     "Contrasting",
+     "Result"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "Interjections show strong feelings.",
+   "t": "When you are surprised or hurt, you might shout 'Ouch!' or 'Wow!'. These words express sudden emotions and stand apart from the main sentence. We call these interjections.",
+   "ex": "Hark! The rabbit is running away from the wild dogs.",
+   "slip": "Interjections are not part of the sentence structure; they are added for emotion.",
+   "key": "Interjections express sudden feelings.",
+   "show": {
+    "k": "parts",
+    "title": "Expressing feelings",
+    "a": [
+     "Oh!",
+     "Wow!",
+     "Ouch!",
+     "Oops!",
+     "Hey!"
+    ],
+    "b": [
+     "Surprise",
+     "Wonder",
+     "Pain",
+     "Mistake",
+     "Attention"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "The same word can function as different parts of speech based on its context.",
+   "t": "Look at the word 'well'. In 'He does not look well', it describes a state as an adjective. In 'The student did well', it modifies an action as an adverb. Context decides the part of speech.",
+   "ex": "A word's part of speech depends entirely on its job in that specific sentence.",
+   "slip": "Some think every word has only one permanent label. Context decides the part of speech.",
+   "key": "Sentence context determines a word's part of speech.",
+   "show": {
+    "k": "parts",
+    "title": "The word well",
+    "a": [
+     "He does not look well",
+     "The student did well",
+     "Well, I don't know"
+    ],
+    "b": [
+     "Adjective",
+     "Adverb",
+     "Interjection"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "Prepositions show the relationship between words",
+   "t": "Place your pen in your bag or put it on the desk. The words 'in' and 'on' show where the pen is located. These are prepositions that stand before a noun to show its position. They connect objects to the rest of the sentence.",
+   "ex": "My house is near the school in Dhaka. 'Near' and 'in' are prepositions showing where things are.",
+   "slip": "People often confuse prepositions with verbs. Remember, prepositions show location or relation, not action.",
+   "key": "Prepositions link nouns to other words by showing position.",
+   "show": {
+    "k": "parts",
+    "title": "Positioning with prepositions",
+    "a": [
+     "The book is on the table.",
+     "The cat sits under the tree."
+    ],
+    "b": [
+     "Relationship: on",
+     "Relationship: under"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Interjections express strong feelings",
+   "t": "When you see a beautiful bird, you might say 'Wow!'. The word 'Wow' is an interjection showing surprise or joy. These words stand alone to express sudden, strong emotions. They are like a shout of feeling before you speak.",
+   "ex": "Ouch! I pricked my finger on a rose thorn. 'Ouch' is an interjection for pain.",
+   "slip": "Interjections are not part of the sentence structure. They are extra words for emotion.",
+   "key": "Interjections are exclamation points for your feelings.",
+   "show": {
+    "k": "parts",
+    "title": "Expressing feelings",
+    "a": [
+     "Hark! A deer is coming.",
+     "Alas! The flower is dead."
+    ],
+    "b": [
+     "Feeling: surprise",
+     "Feeling: sadness"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "Finding nouns in a story",
+   "t": "Look at the people, places, and things in a story. Each name is a noun. When you read, underline every word that names a person or thing. This helps you see how authors build their world.",
+   "ex": "In the story of a rainy day in Dhaka, underline words like 'rain', 'Rickshaw', 'street', and 'student'. These are all nouns.",
+   "slip": "Students often underline verbs or adjectives by mistake. Only underline names of things, people, or places.",
+   "key": "A noun is just a name for a thing, person, or place.",
+   "p": 11,
+   "pic": {
+    "f": "183Cy93ab-QHG86sVkboKgP4wqiXSOzNc/p/1-16-f578188d.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 441,
+    "cap": "A wild rabbit and a deer talking"
+   }
+  },
+  {
+   "h": "Nouns can name various categories including professions, animals, and qualities.",
+   "t": "Think of people like teachers, animals like zebras, places like Dhaka, or qualities like kindness. All these naming words are nouns used in stories and daily speech to identify things around us.",
+   "ex": "Bubbly the rabbit hiding under a bush in the forest contains many naming words.",
+   "slip": "Students often think nouns are only physical objects, forgetting abstract qualities and measurements.",
+   "key": "Nouns name people, places, animals, objects, and qualities.",
+   "show": {
+    "k": "tree",
+    "title": "Types of Nouns by Meaning",
+    "a": [
+     "Person",
+     "Animal",
+     "Place",
+     "Quality"
+    ],
+    "b": [
+     "Alam, teacher",
+     "rat, zebra",
+     "house, Dhaka",
+     "kindness, beauty"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Common nouns are general names while proper nouns name specific items with capital letters.",
+   "t": "Say 'writer' for any author, which is a general common noun. Say 'Rabindranath Tagore' for one specific writer, which is a proper noun starting with a capital letter. Proper nouns give exact names to people and places.",
+   "ex": "Dhaka is a proper noun for a specific city, while 'city' is a common noun.",
+   "slip": "Many forget to capitalize proper nouns like names of people and specific places.",
+   "key": "Common nouns are general; proper nouns are specific and capitalized.",
+   "show": {
+    "k": "compare",
+    "title": "Common Noun | Proper Noun",
+    "a": [
+     "Definition",
+     "Example"
+    ],
+    "b": [
+     "General name for any person or place",
+     "city, writer, school"
+    ],
+    "c": [
+     "Specific name starting with a capital letter",
+     "Dhaka, Rabindranath Tagore, Ideal High School"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Common nouns are general, while proper nouns are specific.",
+   "t": "A 'boy' is a common name for any boy, but 'Shubho' is a specific name. We use capital letters for proper nouns like names of people or cities. Common nouns stay lowercase unless they start a sentence.",
+   "ex": "Dhaka is a proper noun because it is the name of a specific city.",
+   "slip": "Every specific name, like a brand or a person, must start with a capital letter.",
+   "key": "Proper nouns name specific things with capitals.",
+   "p": 13
+  },
+  {
+   "h": "Abstract nouns name ideas we cannot touch",
+   "t": "You can touch a mango, but you cannot touch 'peace'. Peace is an idea or a quality we feel inside. We call these abstract nouns because they represent things without a physical body. They describe life experiences that exist only in our minds.",
+   "ex": "The speed of the train is very high. 'Speed' is an abstract noun because you see the effect, not the speed itself.",
+   "slip": "Many think all nouns are things you can hold. Abstract nouns are real, but they have no shape.",
+   "key": "If you cannot touch or see it, it is likely an abstract noun.",
+   "show": {
+    "k": "tree",
+    "title": "Abstract noun examples",
+    "a": [
+     "Peace",
+     "Courage",
+     "Liberty",
+     "Warmth",
+     "Leisure",
+     "Taste"
+    ],
+    "b": [
+     "Feeling calm",
+     "Being brave",
+     "Being free",
+     "Feeling heat",
+     "Free time",
+     "Flavor of food"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "Common names versus specific names",
+   "t": "A common noun is a general name for any member of a group. A proper noun is the specific name of one person or place. Proper nouns always start with a capital letter to show they are unique.",
+   "ex": "If you say 'city', that is common. If you say 'Sylhet', that is a proper noun.",
+   "slip": "Many think all names are common nouns. Remember, if it is a specific name, it is a proper noun.",
+   "key": "Common is general, proper is specific.",
+   "p": 13
+  },
+  {
+   "h": "Abstract nouns cannot be touched or seen, unlike concrete nouns.",
+   "t": "Touch your wooden table; this physical object is a concrete noun. Now think of 'peace' or 'courage'. You cannot touch or see them with your five senses, making them abstract nouns.",
+   "ex": "Honesty is an abstract noun because you cannot hold it in your hand.",
+   "slip": "Students think if something exists it must be concrete; abstract ideas exist as concepts.",
+   "key": "Abstract nouns lack physical existence; concrete nouns can be sensed.",
+   "show": {
+    "k": "compare",
+    "title": "Abstract Noun | Concrete Noun",
+    "a": [
+     "Existence",
+     "Examples"
+    ],
+    "b": [
+     "Cannot be touched or seen",
+     "peace, courage, honesty"
+    ],
+    "c": [
+     "Can be experienced physically",
+     "table, cow, building"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Collective nouns refer to groups of things as a single unit.",
+   "t": "When many soldiers gather together, we call them an 'army'. Words like 'audience', 'class', and 'family' group many individuals into one collective noun to show them acting together.",
+   "ex": "Junaid is the captain of the school cricket team, where 'team' is a collective noun.",
+   "slip": "Some treat collective nouns as always plural, but they usually take a singular verb as a single unit.",
+   "key": "Collective nouns name groups of people or things.",
+   "show": {
+    "k": "tree",
+    "title": "Collective Nouns",
+    "a": [
+     "People",
+     "Animals or Groups"
+    ],
+    "b": [
+     "army, audience, class, family",
+     "team, herd, flock"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Abstract nouns are ideas, while concrete nouns are physical things.",
+   "t": "You can touch a table or see a cow; these are concrete nouns. You cannot touch 'peace' or 'honesty', but they are still nouns. These are called abstract nouns.",
+   "ex": "Courage is an abstract noun because you feel it, but you cannot hold it.",
+   "slip": "Abstract nouns are real things, even if they have no physical body.",
+   "key": "Concrete nouns exist physically; abstract nouns are ideas.",
+   "p": 14
+  },
+  {
+   "h": "Collective nouns name a whole group as one single unit",
+   "t": "Think of your class at school; it is many students acting as one. When we name a group like this, we call it a collective noun. Words like team, family, or army describe many individuals acting together as one body.",
+   "ex": "The cricket team practiced hard all morning at the stadium in Dhaka. My family ate dinner together after the long day.",
+   "slip": "People think collective nouns are always plural, but they act as a single unit.",
+   "key": "A collective noun names a group acting as one.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of collective nouns",
+    "a": [
+     "Class",
+     "Team",
+     "Family",
+     "Army",
+     "Audience",
+     "Committee"
+    ],
+    "b": [
+     "Students in a room",
+     "Players in a match",
+     "People in a home",
+     "Soldiers in a war",
+     "People watching a show",
+     "People making decisions"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Concrete nouns are things you can touch or see",
+   "t": "Look at the horns of a cow in a field. You can touch them and see them clearly. Any object that exists physically is a concrete noun. These are things you can experience with your senses.",
+   "ex": "The desk you sit at and the pen in your hand are concrete nouns. You can touch both of them.",
+   "slip": "People often think feelings are concrete because they feel them inside. Feelings are abstract, not physical.",
+   "key": "If you can touch it, it is concrete.",
+   "p": 14
+  },
+  {
+   "h": "Collective nouns name a whole group as one unit",
+   "t": "Think of your class sitting together in one room. We call this group a class even though many students are there. A collective noun names a group of people or things as one single unit.",
+   "ex": "A fleet of ships sails in the Bay of Bengal. Fleet is the collective noun for the ships.",
+   "slip": "Students think a collective noun must be plural. It is singular because it acts as one group.",
+   "key": "Many individuals, one collective name.",
+   "show": {
+    "k": "tree",
+    "title": "Examples of Collective Nouns",
+    "a": [
+     "People",
+     "Work",
+     "Groups"
+    ],
+    "b": [
+     "Class, Army, Audience, Jury",
+     "Board, Committee, Council, Faculty",
+     "Family, Team, Troupe, Company"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Abstract ideas versus concrete things",
+   "t": "Concrete nouns are things you can touch, see, or hold in your hand. Abstract nouns are ideas or feelings that exist only in your mind. You cannot touch kindness, but you can see a table.",
+   "ex": "You can touch a book, so it is concrete. You cannot touch the 'truth' of the story, so it is abstract.",
+   "slip": "Students think if a word is a noun, it must be a physical object. Abstract nouns are nouns too.",
+   "key": "Concrete is for touching, abstract is for thinking.",
+   "p": 14
+  },
+  {
+   "h": "Collective nouns name a whole group as one single unit (more)",
+   "t": "Look at your class in the room; many students make one group. We call this a collective noun because it names many as one. Words like army, team, or family act just like this. They treat a collection of people or things as one unit.",
+   "ex": "The cricket team plays at the stadium in Dhaka. The whole family sits together to watch the match.",
+   "slip": "People think a collective noun must be plural. It is a single unit, so we use it with singular verbs.",
+   "key": "A collective noun is one word for a whole group.",
+   "show": {
+    "k": "parts",
+    "title": "Examples of collective nouns",
+    "a": [
+     "Class",
+     "Team",
+     "Army",
+     "Family",
+     "Jury",
+     "Crowd"
+    ],
+    "b": [
+     "Students together",
+     "Players together",
+     "Soldiers together",
+     "Relatives together",
+     "Judges together",
+     "People together"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Nouns perform different grammatical jobs such as subjects and objects in sentences.",
+   "t": "In 'Maya kicked the ball', 'Maya' is the subject doing the action, and 'ball' is the direct object receiving it. Nouns take these different roles to show who does what in a sentence.",
+   "ex": "In 'Junaid is the captain', Junaid acts as the subject of the sentence.",
+   "slip": "Students confuse direct objects with indirect objects; direct objects receive the verb's action directly.",
+   "key": "Nouns act as subjects, direct objects, indirect objects, or objects of prepositions.",
+   "show": {
+    "k": "parts",
+    "title": "Maya kicked the ball to Joya",
+    "a": [
+     "Maya",
+     "kicked",
+     "ball",
+     "to Joya"
+    ],
+    "b": [
+     "Subject",
+     "Verb",
+     "Direct Object",
+     "Object of Preposition"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Countable nouns can be counted with numbers and have singular and plural forms.",
+   "t": "Hold one orange, then two oranges in your hand; you can count them. Countable nouns take numbers and add an 's' to become plural, helping us show amounts clearly.",
+   "ex": "I need to buy four new suitcases for my trip to Sylhet.",
+   "slip": "Many try to count uncountable nouns like music, which is incorrect.",
+   "key": "Countable nouns can be counted with numbers and have plurals.",
+   "show": {
+    "k": "compare",
+    "title": "Singular | Plural Countable",
+    "a": [
+     "Suitcase",
+     "Orange",
+     "Song"
+    ],
+    "b": [
+     "suitcase",
+     "orange",
+     "song"
+    ],
+    "c": [
+     "suitcases",
+     "oranges",
+     "songs"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Countable nouns are things you can count with numbers",
+   "t": "Look at your pens; you can say one, two, or three pens. If you can put a number before it, it is a countable noun. We use these for things that exist as separate, distinct items.",
+   "ex": "I bought five oranges at the market today. Can you see those three suitcases by the door?",
+   "slip": "Some think all nouns are countable, but music or sugar cannot be counted.",
+   "key": "If you can count it, it is countable.",
+   "p": 17
+  },
+  {
+   "h": "Countable nouns are things you can count with numbers (more)",
+   "t": "Hold two pens in your hand and count them: one, two. Because you can count them, they are countable nouns. We use them with numbers like four suitcases or five oranges.",
+   "ex": "I have three books in my bag. Books is a countable noun.",
+   "slip": "Some think everything is countable. You cannot count music or water with numbers.",
+   "key": "If you can say 'one, two, three', it is countable.",
+   "show": {
+    "k": "parts",
+    "title": "Counting items",
+    "a": [
+     "Four",
+     "new",
+     "suitcases"
+    ],
+    "b": [
+     "Number",
+     "Adjective",
+     "Countable noun"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Uncountable nouns cannot be counted",
+   "t": "Think of music playing on the radio. You cannot say one music or two musics. These are uncountable nouns and they always take a singular verb.",
+   "ex": "The water in the river is deep. Water is an uncountable noun.",
+   "slip": "Students try to add 's' to uncountable nouns. Never say 'musics' or 'furnitures'.",
+   "key": "Uncountable nouns have no plural form.",
+   "show": {
+    "k": "sum",
+    "title": "Uncountable noun rules",
+    "a": [
+     "The furniture was new.",
+     "Is 250gm of sugar enough?",
+     "He is praised for honesty."
+    ],
+    "b": [
+     "Furniture is uncountable, use was.",
+     "Sugar is uncountable, use is.",
+     "Honesty is abstract, use is."
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Countable nouns can be measured with numbers",
+   "t": "Hold one pen, then add another; you have two pens. We call these countable nouns because we count them with numbers. You can say four suitcases or five oranges clearly. If you can put a number before it, it is countable.",
+   "ex": "I have three books in my bag. My mother bought two mangoes from the market.",
+   "slip": "Some think all nouns are countable. You cannot count music or water, so they are not countable.",
+   "key": "If you can count it with a number, it is countable.",
+   "show": {
+    "k": "parts",
+    "title": "Counting items",
+    "a": [
+     "Four suitcases",
+     "Five oranges"
+    ],
+    "b": [
+     "Number plus noun",
+     "Number plus noun"
+    ]
+   },
+   "p": 17
+  },
+  {
+   "h": "Uncountable nouns represent things we cannot count",
+   "t": "Think of music playing; you cannot count one music or two musics. We call these uncountable nouns because they represent a mass or idea. We use words like 'a lot of' to describe them instead. They stay the same even if there is a lot or a little.",
+   "ex": "There is a lot of rain today. I enjoy the music of our country.",
+   "slip": "Students try to add 's' to uncountable nouns. You cannot say 'musics', just keep it as 'music'.",
+   "key": "Uncountable nouns cannot be counted, so use 'a lot of'.",
+   "p": 17
+  },
+  {
+   "h": "Determiners help us point to or count singular nouns",
+   "t": "When you talk about one countable thing, you need a helper word. Use 'a' or 'an' for any one item, like 'a book'. Use 'my', 'this', or 'the' to show which specific one you mean.",
+   "ex": "Where is my watch? I want to read a good book today.",
+   "slip": "Students often forget the article before a singular noun.",
+   "key": "Use a, an, or specific words before singular countable nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Helpers for singular nouns",
+    "a": [
+     "a / an",
+     "the",
+     "my",
+     "this"
+    ],
+    "b": [
+     "Any one item",
+     "The specific one",
+     "Belonging to me",
+     "The one near me"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Quantifiers show how many countable items we have",
+   "t": "When you have a group of things, use words to show the amount. 'Some' means a few, while 'many' means a large number. Use 'any' when you are asking a question about them.",
+   "ex": "I have a few friends coming over. Do you have any pencils in your bag?",
+   "slip": "Using 'much' for countable nouns is wrong; use 'many' instead.",
+   "key": "Use quantifiers to describe the number of countable items.",
+   "show": {
+    "k": "tree",
+    "title": "Quantifiers for countable nouns",
+    "a": [
+     "Some",
+     "Any",
+     "A few",
+     "Many"
+    ],
+    "b": [
+     "I have some coins",
+     "Have you any pens?",
+     "I have a few coins",
+     "I haven't many pens"
+    ]
+   },
+   "p": 18
+  },
+  {
+   "h": "Regular nouns form plurals by adding s or es, while others change y to ies.",
+   "t": "Take a regular noun like 'house' and add 's' to make 'houses'. For nouns ending in 'ch' like 'pitch', add 'es' to get 'pitches'. For words ending in consonant-y like 'baby', drop 'y' and add 'ies' for 'babies'.",
+   "ex": "The city of Dhaka has many busy bus stations.",
+   "slip": "Students add 's' to baby to make babys, forgetting the rule for consonant-y.",
+   "key": "Add s, es, or change y to ies to form regular plurals.",
+   "show": {
+    "k": "flow",
+    "title": "Regular Plural Rules",
+    "a": [
+     "house",
+     "bus",
+     "baby"
+    ],
+    "b": [
+     "ends in normal letter",
+     "ends in s, x, ch, sh",
+     "ends in consonant + y"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Regular nouns add s or es to become plural",
+   "t": "Most nouns just need an 's' to show there is more than one. If the word ends in a hissing sound like 'sh' or 'ch', add 'es'. This makes the word easier to say.",
+   "ex": "The river has many boats. The city has many buses and busy streets.",
+   "slip": "Adding 's' to words ending in 'y' without changing to 'ies' is a common mistake.",
+   "key": "Regular plurals follow simple spelling rules.",
+   "show": {
+    "k": "flow",
+    "title": "Making regular plurals",
+    "a": [
+     "Ends in s, x, ch, sh",
+     "Ends in consonant + y",
+     "All other nouns"
+    ],
+    "b": [
+     "Add es (bus to buses)",
+     "Drop y add ies (city to cities)",
+     "Add s (cat to cats)"
+    ]
+   },
+   "p": 19
+  },
+  {
+   "h": "Irregular nouns change their forms significantly or stay the same in plurals.",
+   "t": "Look at the word 'child'; its plural is 'children', not childs. Words like 'woman' change to 'women', while words like 'sheep' stay exactly the same. These irregular forms must be memorized.",
+   "ex": "The farmer counted three sheep grazing in the green field.",
+   "slip": "Many students mistakenly write sheeps or tooths instead of sheep and teeth.",
+   "key": "Irregular nouns change completely or remain unchanged in plural form.",
+   "show": {
+    "k": "compare",
+    "title": "Singular | Irregular Plural",
+    "a": [
+     "Child",
+     "Tooth",
+     "Sheep"
+    ],
+    "b": [
+     "child",
+     "tooth",
+     "sheep"
+    ],
+    "c": [
+     "children",
+     "teeth",
+     "sheep"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Irregular nouns change their form to become plural",
+   "t": "Some words do not follow the 's' rule; they change their middle letters. Others stay exactly the same whether there is one or many. You must learn these special words by heart.",
+   "ex": "The sheep are grazing in the field. The children have sharp teeth.",
+   "slip": "Writing 'sheeps' or 'mens' is incorrect; these words change internally.",
+   "key": "Irregular nouns change form or stay the same.",
+   "p": 20
+  },
+  {
+   "h": "Irregular nouns change their form to become plural (more)",
+   "t": "Some words do not just add 's' to become plural. A woman becomes women, and a child becomes children. These are irregular nouns because they change their spelling completely.",
+   "ex": "The farmer has many sheep in the field. Sheep is the same in singular and plural.",
+   "slip": "Students often add 's' to irregular nouns. Never write 'childs' or 'sheeps'.",
+   "key": "Irregular nouns change their form or stay the same.",
+   "show": {
+    "k": "parts",
+    "title": "Irregular Plural Changes",
+    "a": [
+     "Woman to women",
+     "Man to men",
+     "Tooth to teeth",
+     "Foot to feet",
+     "Mouse to mice",
+     "Leaf to leaves"
+    ],
+    "b": [
+     "Vowel change",
+     "Vowel change",
+     "Vowel change",
+     "Vowel change",
+     "Vowel change",
+     "f to ves"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Irregular nouns change their spelling to become plural",
+   "t": "Most words add 's' for plural, but some are rebels. These irregular nouns change their whole spelling instead. Look at how 'man' becomes 'men' or 'child' becomes 'children'. You must learn these special forms by heart.",
+   "ex": "The children are playing in the field. My brother brushed his teeth this morning.",
+   "slip": "Students often add 's' to these words. Never write 'childs' or 'mens', always use the irregular form.",
+   "key": "Irregular nouns do not use 's', they change their spelling.",
+   "show": {
+    "k": "parts",
+    "title": "Irregular plural changes",
+    "a": [
+     "Woman to women",
+     "Man to men",
+     "Child to children",
+     "Tooth to teeth",
+     "Foot to feet",
+     "Person to people"
+    ],
+    "b": [
+     "Vowel change",
+     "Vowel change",
+     "New ending",
+     "Vowel change",
+     "Vowel change",
+     "New word"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Some irregular nouns change endings like f to ves",
+   "t": "Some nouns ending in 'f' or 'fe' change to 'ves' in plural. Think of a knife; you have one knife but two knives. This rule applies to words like leaf, wife, and life. It makes the word easier to say in the plural.",
+   "ex": "The tree has many green leaves. Please put the knives in the kitchen drawer.",
+   "slip": "Students write 'leafs' instead of 'leaves'. Remember the 'ves' ending for these specific words.",
+   "key": "Nouns ending in f or fe often change to ves.",
+   "show": {
+    "k": "parts",
+    "title": "Ending changes",
+    "a": [
+     "Leaf to leaves",
+     "Knife to knives",
+     "Wife to wives",
+     "Life to lives",
+     "Elf to elves",
+     "Loaf to loaves"
+    ],
+    "b": [
+     "f to ves",
+     "fe to ves",
+     "fe to ves",
+     "fe to ves",
+     "f to ves",
+     "f to ves"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Some nouns stay the same in singular and plural",
+   "t": "Look at a single sheep in a field and then a whole flock. We still call them sheep, not sheeps. Some words do not change their shape when counting more than one. This helps us talk about groups without adding extra letters.",
+   "ex": "I saw one deer near the Sundarbans yesterday. Today I saw three deer in the same spot.",
+   "slip": "Students often add an s to these words because they think all plurals need one. Remember that these special nouns never change their spelling.",
+   "key": "Some nouns look exactly the same for one or many.",
+   "show": {
+    "k": "parts",
+    "title": "Nouns that stay the same",
+    "a": [
+     "Sheep",
+     "Fish",
+     "Deer",
+     "Species",
+     "Aircraft"
+    ],
+    "b": [
+     "One or many",
+     "One or many",
+     "One or many",
+     "One or many",
+     "One or many"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Some nouns are always singular or always plural, and uncountable nouns take singular verbs.",
+   "t": "Listen to 'the news is on'; 'news' ends in 's' but is always singular. Conversely, 'trousers' is always plural. Uncountable nouns like 'furniture' have only a singular form and take singular verbs.",
+   "ex": "The new wooden furniture was expensive to buy.",
+   "slip": "Students think nouns ending in s must be plural, but news and athletics are singular.",
+   "key": "Certain nouns have fixed singular or plural forms with matching verbs.",
+   "show": {
+    "k": "compare",
+    "title": "Always Singular | Always Plural",
+    "a": [
+     "Examples",
+     "Verb Type"
+    ],
+    "b": [
+     "news, athletics, furniture",
+     "Takes singular verb"
+    ],
+    "c": [
+     "trousers, jeans, glasses",
+     "Takes plural verb"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Uncountable nouns represent mass or abstract ideas",
+   "t": "Some things cannot be counted, like sugar, furniture, or happiness. They do not have a plural form and always take a singular verb. You treat them as a single, inseparable mass.",
+   "ex": "The furniture in the room is new. His patience is very helpful.",
+   "slip": "Thinking 'information' or 'advice' can be pluralized as 'informations' is wrong.",
+   "key": "Uncountable nouns are singular and cannot be counted.",
+   "show": {
+    "k": "tree",
+    "title": "Types of uncountable nouns",
+    "a": [
+     "General mass",
+     "Abstract ideas"
+    ],
+    "b": [
+     "Furniture, gold, cotton",
+     "Advice, happiness, patience"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "Uncountable nouns are divided into general categories and abstract ideas.",
+   "t": "Materials and general items like 'equipment', 'machinery', and 'gold' cannot be counted. Abstract concepts like 'advice', 'help', and 'knowledge' are also uncountable nouns because they have no physical parts to count.",
+   "ex": "Teachers give valuable advice to students preparing for exams.",
+   "slip": "Many treat uncountable nouns like advice or information as plural by adding s.",
+   "key": "Uncountable nouns include general materials and abstract concepts.",
+   "show": {
+    "k": "tree",
+    "title": "Uncountable Noun Categories",
+    "a": [
+     "General Materials",
+     "Abstract Concepts"
+    ],
+    "b": [
+     "equipment, machinery, gold, cotton",
+     "advice, help, knowledge, progress"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Specific words identify countable nouns",
+   "t": "Use 'a' and 'many' only when you can count the items. 'Few' and 'a few' also point to countable things. These words help others know you are talking about distinct, separate objects.",
+   "ex": "I have a doctor friend. There are few questions left to solve.",
+   "slip": "Do not use 'few' with uncountable nouns like 'water' or 'sugar'.",
+   "key": "Use a, many, and few only for countable nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Countable identifiers",
+    "a": [
+     "a",
+     "many",
+     "few",
+     "a few"
+    ],
+    "b": [
+     "One item",
+     "Large number",
+     "Not many",
+     "Some amount"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "General uncountable nouns represent things we cannot count individually",
+   "t": "Look at the furniture in your classroom or the clothing you wear. We do not say one furniture or two clothings because they represent a mass. These general uncountable nouns describe things as a whole group. They include homework, equipment, luggage, clothing, furniture, machinery, gold, silver, cotton, glass, and jewelry.",
+   "ex": "You have a lot of luggage when you travel to Dhaka by bus. We never say I have three luggages.",
+   "slip": "Students often try to add an s to these words. Remember, they are always singular.",
+   "key": "General uncountable nouns are treated as a single mass.",
+   "show": {
+    "k": "tree",
+    "title": "General Uncountable Nouns",
+    "a": [
+     "Materials",
+     "Objects",
+     "Abstract collections"
+    ],
+    "b": [
+     "Gold, silver, cotton, glass",
+     "Furniture, machinery, clothing, luggage",
+     "Homework, equipment, jewelry"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Abstract uncountable nouns describe feelings or ideas we cannot touch",
+   "t": "Think about the happiness you feel when school closes for holidays. You cannot hold happiness or measure advice with a ruler. These abstract uncountable nouns represent ideas, feelings, or states of being. They include advice, help, fun, recreation, enjoyment, information, knowledge, news, patience, happiness, and progress.",
+   "ex": "Your teacher gives you good advice about your studies. We never say she gave me three advices.",
+   "slip": "People often think news is plural because it ends in s. It is always singular.",
+   "key": "Abstract nouns are ideas, not physical objects.",
+   "show": {
+    "k": "parts",
+    "title": "Abstract Uncountable Nouns",
+    "a": [
+     "Advice",
+     "Happiness",
+     "Knowledge",
+     "Patience",
+     "Information"
+    ],
+    "b": [
+     "A suggestion",
+     "A feeling",
+     "What you know",
+     "Ability to wait",
+     "Facts learned"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Specific determiners are used exclusively with countable or uncountable nouns.",
+   "t": "Use 'many' only with countable nouns like 'many books', because you can count books. Use 'much' only with uncountable nouns like 'much money', because you cannot count money. Choosing the right determiner keeps your sentences correct.",
+   "ex": "I have spent much time studying grammar today.",
+   "slip": "Students often say 'much books', confusing uncountable determiners with countable ones.",
+   "key": "Use many and few for countable nouns; use much and little for uncountable nouns.",
+   "show": {
+    "k": "compare",
+    "title": "Countable Only | Uncountable Only",
+    "a": [
+     "Determiners",
+     "Examples"
+    ],
+    "b": [
+     "a, many, few, a few",
+     "many cups, few tables"
+    ],
+    "c": [
+     "much, little, a little bit of",
+     "much money, little equipment"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Use much, little, and a little bit of only with uncountable nouns",
+   "t": "Think of measuring water in a pond where you cannot count single drops. We use specific words like much water or little time for things we measure instead of counting. When you speak about things you cannot count, use much, little, and a little bit of. This rule helps you talk about uncountable nouns clearly.",
+   "ex": "Rahim spent much time fixing his bicycle with little trouble because he had a little bit of help.",
+   "slip": "Students often use much with countable nouns like much books. Remember that much only describes uncountable things.",
+   "key": "Much, little, and a little bit of go with uncountable nouns only.",
+   "p": 23
+  },
+  {
+   "h": "Use the word the with both countable and uncountable nouns",
+   "t": "Look at the specific monkeys playing on the big banyan tree in your school yard. When you point to particular things that everyone can see, you use the definite article the. This handy word works just as well with countable nouns like monkeys as it does with uncountable machinery. We call this special pointer the word the.",
+   "ex": "The students loaded the heavy luggage onto the bus before visiting the factory.",
+   "slip": "Some think the only goes with one kind of noun. It pairs with both countable and uncountable nouns.",
+   "key": "The word the points to specific countable or uncountable nouns.",
+   "p": 23
+  },
+  {
+   "h": "Use specific words to describe the amount of uncountable nouns",
+   "t": "When you have a small amount of sleep, you feel tired. Use much, little, or a little bit of to describe uncountable things. These words tell us about the quantity of mass or abstract ideas. Use them for money, time, trouble, equipment, confidence, or sleep.",
+   "ex": "I have little time before the exam starts. She has a little bit of confidence to speak.",
+   "slip": "Do not use much with countable nouns like pens. Use many for those.",
+   "key": "Much and little only describe uncountable masses.",
+   "show": {
+    "k": "formula",
+    "title": "Quantifiers for Uncountable Nouns",
+    "a": [
+     "Much",
+     "Little",
+     "A little bit of"
+    ],
+    "b": [
+     "A large amount",
+     "A very small amount",
+     "A small amount"
+    ],
+    "c": [
+     "Uncountable",
+     "Uncountable",
+     "Uncountable"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Certain determiners like some, any, no, and enough work with both countable and uncountable nouns.",
+   "t": "Take the word 'some'; you can say 'some tables' (countable) and also 'some time' (uncountable). Words like 'any', 'no', 'enough', and 'a lot of' fit both types of nouns to show indefinite amounts.",
+   "ex": "We have enough rice and enough houses for the family.",
+   "slip": "Some think 'any' is only for questions; it is also used in statements with both noun types.",
+   "key": "Some, any, no, and enough work with both countable and uncountable nouns.",
+   "show": {
+    "k": "compare",
+    "title": "With Countable | With Uncountable",
+    "a": [
+     "some",
+     "any",
+     "enough"
+    ],
+    "b": [
+     "some tables, some socks",
+     "any socks, any bathrooms",
+     "enough plates, enough houses"
+    ],
+    "c": [
+     "some time, some news",
+     "any advice, any soap",
+     "enough courage, enough oil"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Use the word no with both countable and uncountable nouns",
+   "t": "Open your desk and find zero pencils or zero water left in your bottle. When a quantity is completely zero, we describe it using the word no. It fits neatly in front of countable things like magazines and uncountable things like grass. This simple determiner shows absolute absence.",
+   "ex": "Tanvir has no magazines left to read and no grass to cut in his small courtyard.",
+   "slip": "Students often think no only works for countable objects. It works for both types.",
+   "key": "No means zero quantity for countable and uncountable nouns alike.",
+   "p": 24
+  },
+  {
+   "h": "Use a lot of and lots of for large amounts of any noun",
+   "t": "Imagine walking through the busy New Market in Dhaka and seeing endless shops and crowds. When you have a very large quantity of something, you can use the phrase a lot of or lots of. These friendly phrases do not mind whether you are counting animals or measuring helpful advice. They describe big heaps of both countable and uncountable nouns.",
+   "ex": "There are lots of computers in the Dhaka computer lab and a lot of cake at the birthday party.",
+   "slip": "Some believe a lot of is only for uncountable money or water. It applies to countable nouns too.",
+   "key": "A lot of and lots of describe large amounts of any noun.",
+   "p": 24
+  },
+  {
+   "h": "The word no works for both countable and uncountable nouns",
+   "t": "If you have zero chocolates, you have no chocolates. If you have zero trouble, you have no trouble. The word no is very useful because it works for both types of nouns. You can use it to show that the amount is exactly zero.",
+   "ex": "There is no milk in the jug. There are no students in the playground today.",
+   "slip": "Some think no only works for one type. It works for everything.",
+   "key": "No means zero for any noun.",
+   "p": 24
+  },
+  {
+   "h": "The expressions a little and a few mean some, while little and few mean hardly any.",
+   "t": "Say 'I have a little money' to mean you have some money. If you drop the 'a' and say 'I have little money', it means you have hardly any money left. The tiny letter 'a' completely changes the meaning.",
+   "ex": "Kaberi has a few friends visiting her home today.",
+   "slip": "Students confuse 'few' with 'a few', missing that 'few' carries a negative meaning.",
+   "key": "Adding 'a' means some; without 'a' it means hardly any.",
+   "show": {
+    "k": "compare",
+    "title": "With 'a' (Positive) | Without 'a' (Negative)",
+    "a": [
+     "a little / a few",
+     "little / few"
+    ],
+    "b": [
+     "Means 'some'",
+     "a little money, a few friends"
+    ],
+    "c": [
+     "Means 'hardly any'",
+     "little money, few friends"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Use a few to show a small positive number of plural nouns",
+   "t": "Count the three mangoes lying nicely in your basket for a quick afternoon snack. When you have a small positive number of plural items, you describe them using the phrase a few. It means you definitely have some, even if the total is not large. We use a few exclusively with plural countable nouns like friends.",
+   "ex": "Kaberi invited a few friends from her Sylhet school to share some pithas.",
+   "slip": "Students confuse a few with singular nouns. It only works with plural countable nouns.",
+   "key": "A few points to a small positive number of plural countable nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Kaberi has a few friends",
+    "a": [
+     "Kaberi",
+     "has",
+     "a few",
+     "friends"
+    ],
+    "b": [
+     "the person",
+     "the action",
+     "some countable amount",
+     "plural noun"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Understand the difference between a few and few",
+   "t": "Notice how adding the tiny letter a completely changes whether you are happy or sad. When you say a few friends visited, you mean some people came and you are glad. When you drop the letter and say few friends visited, it means almost nobody came and you feel lonely. We call this contrast the difference between a positive some and a negative hardly any.",
+   "ex": "A few students joined the football match, but few students stayed until the heavy rain stopped.",
+   "slip": "Many think a few and few mean the same thing. The article a turns a negative absence into a positive presence.",
+   "key": "A few means some, while few means hardly any.",
+   "show": {
+    "k": "compare",
+    "title": "Positive meaning | Negative meaning",
+    "a": [
+     "Phrase used",
+     "Meaning",
+     "Feeling"
+    ],
+    "b": [
+     "a few friends visited me",
+     "some friends came",
+     "happy and welcoming"
+    ],
+    "c": [
+     "few friends visited me",
+     "hardly any friends came",
+     "sad and lonely"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Exercises test classification of nouns and choice of correct determiners.",
+   "t": "Practice identifying if words like water, fruit, and bread are countable or uncountable. Then choose correct determiners like a, an, some, or any for sentences containing everyday items to test your full understanding.",
+   "ex": "Decide whether 'milk' and 'sandwich' take countable or uncountable rules.",
+   "slip": "Students guess randomly instead of applying the rule of whether an item can be counted.",
+   "key": "Practice confirms mastery of noun types and determiners.",
+   "p": 26
+  },
+  {
+   "h": "Classify everyday words into countable and uncountable groups",
+   "t": "Look around your kitchen table in Bangladesh to see what can be counted individually. Some items like pens and chairs come in separate pieces you can count with numbers. Other items like milk and oil flow or spread so you measure them instead. Sorting these words correctly helps you choose the right grammar every time.",
+   "ex": "Mother bought a fresh coconut and some milk from the local bazaar.",
+   "slip": "Students think all food words are uncountable. Things like biscuits and sandwiches are countable.",
+   "key": "Separate objects are countable, while substances and materials are uncountable.",
+   "show": {
+    "k": "compare",
+    "title": "Countable nouns | Uncountable nouns",
+    "a": [
+     "Items 1 to 4",
+     "Items 5 to 8",
+     "Items 9 to 10"
+    ],
+    "b": [
+     "DVD, ball, sandwich, pen",
+     "chair, table, insect, soap",
+     "glasses, sandwich (depends on context)"
+    ],
+    "c": [
+     "water, fruit, coconut, bread",
+     "meat, patrol, cream, money",
+     "oil, milk"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Sort common words into countable and uncountable groups",
+   "t": "Look at the things around your house. Some things like a chair or a pen can be counted. Other things like water, oil, or money are treated as a mass. Knowing the difference helps you use the right words.",
+   "ex": "I bought two sandwiches. I bought some bread. Notice we count sandwiches but measure bread.",
+   "slip": "Fruit is usually uncountable when talking about the food group. Use fruits only for different types.",
+   "key": "Count what you can touch individually; measure the rest.",
+   "show": {
+    "k": "tree",
+    "title": "Countable vs Uncountable",
+    "a": [
+     "Countable",
+     "Uncountable"
+    ],
+    "b": [
+     "DVD, ball, sandwich, glasses, pen, chair, insect, table, sofa",
+     "Water, fruit, coconut, bread, meat, milk, petrol, money, oil, cream, soap"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Adjectives describe, quantify, or identify nouns and pronouns",
+   "t": "Look at a new blue shirt hanging in your room. The word blue tells you what kind of shirt it is. Words that do this are called adjectives.",
+   "ex": "In Dhaka, you see many yellow rickshaws on the busy street.",
+   "slip": "Some think adjectives only show colours, but they also show quantity and order.",
+   "key": "Adjectives tell us more about nouns.",
+   "show": {
+    "k": "parts",
+    "title": "Adjective in a phrase",
+    "a": [
+     "blue",
+     "shirt"
+    ],
+    "b": [
+     "adjective",
+     "noun"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Adjectives of quality describe the nature of a noun",
+   "t": "Touch a large, bulky school bag on your desk. The words large and bulky describe its quality by answering what kind. These are adjectives of quality.",
+   "ex": "The kind teacher helped us solve the math problem.",
+   "key": "Quality adjectives answer what kind of noun.",
+   "show": {
+    "k": "tree",
+    "title": "Adjectives of Quality",
+    "a": [
+     "honest",
+     "kind",
+     "large"
+    ],
+    "b": [
+     "man",
+     "friend",
+     "bag"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Adjectives of quantity show an approximate amount",
+   "t": "Imagine you have a big pile of rice on your plate. You cannot count every grain, so you say you have 'some' or 'enough' rice. These words show an amount without an exact number, which makes them adjectives of quantity.",
+   "ex": "There is little water left in the jug after the long, hot day. Use 'little' because you cannot count the water drops one by one.",
+   "slip": "Students often think quantity adjectives must be numbers like 'ten'. They are actually words like 'some', 'much', or 'enough' that show a general amount.",
+   "key": "Quantity adjectives show approximate amounts, not exact counts.",
+   "p": 30
+  },
+  {
+   "h": "Adjectives of number show exact count or position",
+   "t": "Line up three pens on your desk and touch the first one. The word 'three' tells you the exact count, and 'first' tells you the exact position. Words that do this are called adjectives of number.",
+   "ex": "In our class, ten students stand in a row and the second student holds the flag.",
+   "slip": "Students often confuse 'many' (quantity) with 'ten' (number). Remember: if you can count it precisely, it is an adjective of number.",
+   "key": "Number adjectives show exact count or order.",
+   "show": {
+    "k": "compare",
+    "title": "Cardinals | Ordinals",
+    "a": [
+     "Type",
+     "Example"
+    ],
+    "b": [
+     "Cardinal",
+     "twenty pens"
+    ],
+    "c": [
+     "Ordinal",
+     "second pen"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Demonstrative adjectives point to specific nouns",
+   "t": "Point your finger at that fan spinning above you. Use 'this' for things close by and 'that' for things further away. These words point to specific nouns, so they are demonstrative adjectives.",
+   "ex": "Give me this pen in my hand, not that pen on your desk.",
+   "slip": "Students sometimes confuse these with pronouns. If the word is right before a noun like 'this book', it is an adjective.",
+   "key": "Demonstrative adjectives point to a specific thing.",
+   "p": 30
+  },
+  {
+   "h": "Interrogative adjectives ask questions about nouns",
+   "t": "When you want to know which bag is yours, you ask 'Which bag?'. The word 'which' comes before the noun to ask a question. These are called interrogative adjectives.",
+   "ex": "Whose umbrella is left in the hallway? What book are you reading?",
+   "slip": "Students often forget these must be placed directly before a noun to be adjectives.",
+   "key": "Interrogative adjectives ask questions before a noun.",
+   "p": 30
+  },
+  {
+   "h": "Adjectives of number count or order things",
+   "t": "Look at your fingers to count one, two, three. These are cardinal numbers used as adjectives. When you stand in a line, you are first, second, or third. These are ordinal numbers showing position.",
+   "ex": "I bought five mangoes at the market. My brother finished in second place.",
+   "slip": "People think all numbers are the same, but cardinals count and ordinals order.",
+   "key": "Cardinals count, ordinals rank.",
+   "show": {
+    "k": "tree",
+    "title": "Adjectives of Number",
+    "a": [
+     "Cardinals",
+     "Ordinals"
+    ],
+    "b": [
+     "I have two pens",
+     "She is first in class"
+    ]
+   },
+   "p": 30
+  },
+  {
+   "h": "Verbs describe an action, condition, or experience",
+   "t": "Watch a classmate run across the field or sit quietly in a chair. The word 'run' is an action, and 'sit' is a condition. Words that show what someone does or experiences are verbs.",
+   "ex": "The bird flies in the sky. The mango tastes sweet.",
+   "slip": "Students often think verbs are only things you can do with your body. Remember that states of being, like 'is' or 'tastes', are also verbs.",
+   "key": "Verbs show actions or states of being.",
+   "show": {
+    "k": "parts",
+    "title": "Verb in a sentence",
+    "a": [
+     "The boy",
+     "runs"
+    ],
+    "b": [
+     "Subject",
+     "Verb"
+    ]
+   },
+   "p": 31
+  },
+  {
+   "h": "Auxiliary verbs help the main verb",
+   "t": "Listen to the sentence 'I am eating rice'. The word 'eating' is the main action, but 'am' helps it show when it happens. Helping words like 'am' are called auxiliary verbs.",
+   "ex": "He is running to school. We have finished our work.",
+   "slip": "Students often try to use the main verb alone. You need the helper to make the tense clear.",
+   "key": "Auxiliary verbs help the main verb show time.",
+   "show": {
+    "k": "parts",
+    "title": "Verb phrase",
+    "a": [
+     "am",
+     "eating"
+    ],
+    "b": [
+     "Auxiliary",
+     "Main verb"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Verbs change based on number, person, and tense",
+   "t": "A verb changes to match the subject's number or person. It also changes to show if the action is past or present. These three factors define the grammatical form of a verb.",
+   "ex": "He eats rice (singular, third person). They eat rice (plural, third person).",
+   "slip": "Thinking verbs stay the same regardless of who is doing the action.",
+   "key": "Verbs change to fit the subject and time.",
+   "show": {
+    "k": "parts",
+    "title": "Verb Forms",
+    "a": [
+     "Number",
+     "Person",
+     "Tense"
+    ],
+    "b": [
+     "Singular or Plural",
+     "First, Second, Third",
+     "Past or Present"
+    ]
+   },
+   "p": 32
+  },
+  {
+   "h": "Common auxiliary verbs are be, do, and have",
+   "t": "Think of the words 'is', 'did', and 'has'. These are the most common helpers used in English to build sentences. We call these the 'be', 'do', and 'have' auxiliary verbs.",
+   "ex": "Does she like tea? I have seen that movie.",
+   "slip": "Students often forget that 'do' and 'did' are verbs. They are used to make questions and negatives.",
+   "key": "Be, do, and have are the main helper verbs.",
+   "show": {
+    "k": "tree",
+    "title": "Auxiliary groups",
+    "a": [
+     "Be",
+     "Do",
+     "Have"
+    ],
+    "b": [
+     "is, was, are",
+     "do, does, did",
+     "has, have, had"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Modal auxiliary verbs never change their form",
+   "t": "Say 'I can swim' and 'He can swim'. Notice that 'can' stays the same for 'I' and 'He'. Words like 'can', 'must', and 'should' are modal verbs that never change.",
+   "ex": "You must study hard. We should respect our elders.",
+   "slip": "Students often add 's' to modals like 'cans' or 'musts'. Modals are special and never take an 's'.",
+   "key": "Modal verbs never change their spelling.",
+   "p": 33
+  },
+  {
+   "h": "Regular verbs add d or ed for the past",
+   "t": "Take the word 'walk' and add 'ed' to make 'walked'. When a verb follows this simple rule of adding 'd' or 'ed' to show the past, it is a regular verb.",
+   "ex": "I cooked lunch yesterday. She opened the window.",
+   "slip": "Students sometimes forget the 'ed' ending. Always check if the action happened in the past.",
+   "key": "Regular verbs use -ed for the past.",
+   "show": {
+    "k": "flow",
+    "title": "Making past tense",
+    "a": [
+     "Base verb",
+     "Add suffix",
+     "Past verb"
+    ],
+    "b": [
+     "play",
+     "ed",
+     "played"
+    ]
+   },
+   "p": 33
+  },
+  {
+   "h": "Regular verbs ending in a vowel add only d",
+   "t": "When a verb ends in the letter e, it already has a vowel. You do not need to add ed to make it past tense. Simply add d to the end of the word.",
+   "ex": "I hope for a good grade. Yesterday, I hoped for a good grade.",
+   "slip": "Adding ed to words that already end in e creates an extra syllable.",
+   "key": "If it ends in e, just add d.",
+   "p": 33
+  },
+  {
+   "h": "Irregular verbs change their spelling completely",
+   "t": "Think of the word 'eat'. It does not become 'eated', but 'ate'. Verbs that change their entire shape instead of just adding 'ed' are called irregular verbs.",
+   "ex": "I drank water. He went to the market.",
+   "slip": "Students often try to add 'ed' to every verb. You must memorize the special irregular ones.",
+   "key": "Irregular verbs change their spelling in the past.",
+   "show": {
+    "k": "compare",
+    "title": "Base | Past",
+    "a": [
+     "Verb",
+     "Past form"
+    ],
+    "b": [
+     "eat",
+     "ate"
+    ],
+    "c": [
+     "write",
+     "wrote"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "Transitive verbs must have an object",
+   "t": "Say 'I kicked'. You feel like something is missing. If you say 'I kicked the ball', the action moves to the ball. A verb that needs an object to be complete is transitive.",
+   "ex": "She bought a pen. He read a story.",
+   "slip": "Students often think a sentence is finished without an object for these verbs. Always ask 'what?' after the verb.",
+   "key": "Transitive verbs need an object to make sense.",
+   "show": {
+    "k": "parts",
+    "title": "Transitive link",
+    "a": [
+     "I",
+     "kicked",
+     "the ball"
+    ],
+    "b": [
+     "Subject",
+     "Verb",
+     "Object"
+    ]
+   },
+   "p": 34
+  },
+  {
+   "h": "Irregular verbs change their spelling entirely",
+   "t": "Some verbs do not follow the ed rule for the past. They change their internal letters to show a different time. You must memorize these unique word forms.",
+   "ex": "I go to school daily. Yesterday, I went to the library instead.",
+   "slip": "Trying to add ed to irregular verbs like go or run.",
+   "key": "Irregular verbs change their spelling completely.",
+   "p": 34
+  },
+  {
+   "h": "Intransitive verbs do not need an object",
+   "t": "Say 'The baby sleeps'. The sentence is complete and clear. Because the action of sleeping does not pass to anything else, 'sleeps' is an intransitive verb.",
+   "ex": "Birds fly. The sun shines brightly.",
+   "slip": "Students often try to force an object after these verbs. If the sentence is complete without one, it is intransitive.",
+   "key": "Intransitive verbs stand alone without an object.",
+   "show": {
+    "k": "parts",
+    "title": "Intransitive link",
+    "a": [
+     "The baby",
+     "sleeps"
+    ],
+    "b": [
+     "Subject",
+     "Verb"
+    ]
+   },
+   "p": 35
+  },
+  {
+   "h": "Some verbs change between transitive and intransitive",
+   "t": "A verb is transitive if it needs an object to complete its meaning. It is intransitive if it makes sense alone. Some verbs can act as both depending on the sentence.",
+   "ex": "She sings a song (transitive). She sings beautifully (intransitive).",
+   "slip": "Assuming a verb is always one type, but context determines the role.",
+   "key": "Check if the verb has an object.",
+   "p": 35
+  },
+  {
+   "h": "Adverbs modify verbs, adjectives, or other adverbs",
+   "t": "If you run 'quickly', the word 'quickly' tells us how you run. Adverbs add more information to verbs, adjectives, or even other adverbs to make sentences descriptive.",
+   "ex": "He speaks very loudly. The tea is extremely hot.",
+   "slip": "Students often confuse adjectives and adverbs. Adjectives describe nouns; adverbs describe actions.",
+   "key": "Adverbs describe how, when, or where actions happen.",
+   "show": {
+    "k": "parts",
+    "title": "Adverb role",
+    "a": [
+     "runs",
+     "quickly"
+    ],
+    "b": [
+     "Verb",
+     "Adverb"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Adverbs answer questions about how, when, or where",
+   "t": "Ask 'how' did he run? 'Fast'. Ask 'when' did he go? 'Yesterday'. These answers are all adverbs that give us specific details about the action.",
+   "ex": "She walked home (where) yesterday (when) carefully (how).",
+   "slip": "Students often mix up the types. Always ask the question to find the right adverb.",
+   "key": "Adverbs answer how, when, and where.",
+   "show": {
+    "k": "tree",
+    "title": "Adverb types",
+    "a": [
+     "How",
+     "When",
+     "Where"
+    ],
+    "b": [
+     "slowly",
+     "today",
+     "here"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Adverbs can modify adjectives and whole sentences",
+   "t": "Adverbs do more than describe verbs. They can make an adjective stronger, like really handsome. They can also modify an entire sentence to show the speaker's view.",
+   "ex": "He is extremely tall. Clearly, we must leave now.",
+   "slip": "Thinking adverbs only describe how an action is performed.",
+   "key": "Adverbs can describe words, phrases, or sentences.",
+   "show": {
+    "k": "parts",
+    "title": "Adverb Functions",
+    "a": [
+     "Modifying Adjective",
+     "Modifying Sentence",
+     "Modifying Phrase"
+    ],
+    "b": [
+     "Really kind",
+     "Obviously, I know",
+     "Immediately after meeting"
+    ]
+   },
+   "p": 37
+  },
+  {
+   "h": "Adverbs can modify whole sentences",
+   "t": "Say 'Luckily, I found my lost pen'. The word 'Luckily' describes the whole situation, not just one verb. Adverbs can sit at the start to color the whole sentence.",
+   "ex": "Obviously, we must finish the work. Sadly, it rained today.",
+   "slip": "Students think adverbs only sit next to verbs. They can also start a sentence to set the tone.",
+   "key": "Adverbs can describe the whole sentence.",
+   "p": 38
+  },
+  {
+   "h": "Most adverbs are formed by adding ly",
+   "t": "Take the adjective 'slow' and add 'ly' to get 'slowly'. This is the most common way to turn an adjective into an adverb that describes an action.",
+   "ex": "He writes neatly. The sun shines brightly.",
+   "slip": "Students sometimes add 'ly' to nouns. Only add it to adjectives to make an adverb.",
+   "key": "Add -ly to adjectives to create adverbs.",
+   "show": {
+    "k": "flow",
+    "title": "Making an adverb",
+    "a": [
+     "Adjective",
+     "Add ly",
+     "Adverb"
+    ],
+    "b": [
+     "quick",
+     "ly",
+     "quickly"
+    ]
+   },
+   "p": 39
+  },
+  {
+   "h": "Some adjectives end in ly",
+   "t": "Most words ending in ly are adverbs, but not all. Some words like friendly describe a noun and are adjectives. They describe what someone is like, not how they act.",
+   "ex": "She is a friendly person. She acts in a friendly way.",
+   "slip": "Seeing ly and automatically calling it an adverb.",
+   "key": "If it describes a noun, it is an adjective.",
+   "show": {
+    "k": "tree",
+    "title": "Adjectives ending in ly",
+    "a": [
+     "Lovely",
+     "Lonely",
+     "Motherly",
+     "Friendly",
+     "Neighbourly"
+    ],
+    "b": [
+     "A lovely day",
+     "A lonely boy",
+     "Motherly care",
+     "Friendly dog",
+     "Neighbourly help"
+    ]
+   },
+   "p": 39
+  },
+  {
+   "h": "Adverbs can be placed in different spots",
+   "t": "You can say 'Always I study' or 'I always study'. Adverbs are flexible and can move to the start, middle, or end of a sentence for emphasis.",
+   "ex": "Yesterday I went to school. I went to school yesterday.",
+   "slip": "Students think there is only one 'right' place for an adverb. Most positions are fine as long as the meaning is clear.",
+   "key": "Adverbs are flexible in a sentence.",
+   "p": 40
+  },
+  {
+   "h": "Adverbs of manner describe how",
+   "t": "If someone acts 'happily' or 'sadly', that is the manner of their action. These adverbs explain the 'how' of an event, often ending in 'ly'.",
+   "ex": "The boy ran fast. She sang beautifully.",
+   "slip": "Students forget that 'fast' and 'hard' are also manner adverbs even without 'ly'.",
+   "key": "Adverbs of manner tell us how.",
+   "show": {
+    "k": "tree",
+    "title": "Manner adverbs",
+    "a": [
+     "happily",
+     "loudly",
+     "carefully"
+    ],
+    "b": [
+     "smile",
+     "speak",
+     "drive"
+    ]
+   },
+   "p": 41
+  },
+  {
+   "h": "Adverbs of manner can lack ly",
+   "t": "While many adverbs end in ly, some common ones do not. Words like well, hard, and fast describe how an action happens. They stay the same even when used as adverbs.",
+   "ex": "He drives fast on the highway. She works hard at her studies.",
+   "slip": "Adding ly to words like fast to make fastly, which is incorrect.",
+   "key": "Some adverbs do not need ly.",
+   "p": 42
+  },
+  {
+   "h": "Adverbs of place describe where",
+   "t": "If you play 'outside' or look 'here', you are using adverbs of place. They tell us the location of the action and usually come after the verb.",
+   "ex": "Put the book there. The cat is playing inside.",
+   "slip": "Students confuse these with prepositions. Adverbs of place stand alone, while prepositions need a noun after them.",
+   "key": "Adverbs of place tell us where.",
+   "p": 43
+  },
+  {
+   "h": "Adverbs of time describe when",
+   "t": "If you finish your work 'today' or 'soon', these words tell us the time. They help us understand when the action happened.",
+   "ex": "I will go tomorrow. We ate early.",
+   "slip": "Students often put these in the middle of sentences. They sound best at the very beginning or end.",
+   "key": "Adverbs of time tell us when.",
+   "p": 44
+  },
+  {
+   "h": "Adverbs of frequency describe how often",
+   "t": "If you 'always' brush your teeth or 'never' skip school, you are using adverbs of frequency. They tell us how many times an action happens.",
+   "ex": "I often play cricket. She rarely eats fish.",
+   "slip": "Students often put these at the end of the sentence. They usually go before the main verb.",
+   "key": "Adverbs of frequency tell us how often.",
+   "p": 46,
+   "pic": {
+    "f": "183Cy93ab-QHG86sVkboKgP4wqiXSOzNc/p/1-97-aa33313b.jpg",
+    "p": 41,
+    "w": 720,
+    "h": 504,
+    "cap": "A cricket match with players taking great catches"
+   }
+  },
+  {
+   "h": "Prepositions link nouns to other words",
+   "t": "Put your pen 'on' the desk. The word 'on' connects the pen to the desk. Prepositions act like bridges between words to show place or time.",
+   "ex": "The cat is under the chair. We meet at noon.",
+   "slip": "Students often confuse prepositions with adverbs. A preposition must have a noun after it to complete the link.",
+   "key": "Prepositions show the relationship between words.",
+   "show": {
+    "k": "parts",
+    "title": "Preposition link",
+    "a": [
+     "pen",
+     "on",
+     "desk"
+    ],
+    "b": [
+     "Noun",
+     "Preposition",
+     "Noun"
+    ]
+   },
+   "p": 48
+  },
+  {
+   "h": "Prepositions of place show exact location",
+   "t": "When you say a book is 'in' the bag or 'at' the shop, you are using prepositions of place. They define the exact spot where someone or something is.",
+   "ex": "He lives at 5 Road. The keys are on the table.",
+   "slip": "Students often use 'in' for everything. Use 'at' for specific addresses and 'on' for surfaces.",
+   "key": "Prepositions of place show exact location.",
+   "show": {
+    "k": "tree",
+    "title": "Place prepositions",
+    "a": [
+     "In",
+     "At",
+     "On"
+    ],
+    "b": [
+     "inside a room",
+     "a specific spot",
+     "on a surface"
+    ]
+   },
+   "p": 49
+  },
+  {
+   "h": "Prepositions of place show where things are",
+   "t": "We use specific words to show the location of objects. Words like under, above, and beside tell us exactly where something is. These help us visualize a scene clearly.",
+   "ex": "The cat is under the table. My house is opposite the school.",
+   "slip": "Confusing next to and beside, which mean almost the same thing.",
+   "key": "Prepositions tell us where things are located.",
+   "show": {
+    "k": "tree",
+    "title": "Prepositions of Place",
+    "a": [
+     "Under",
+     "Above",
+     "Next to",
+     "Beside",
+     "Opposite",
+     "Behind"
+    ],
+    "b": [
+     "Under the desk",
+     "Above the door",
+     "Next to me",
+     "Beside the wall",
+     "Opposite the shop",
+     "Behind the tree"
+    ]
+   },
+   "p": 50
+  },
+  {
+   "h": "Use in, at, and on for locations correctly",
+   "t": "Use in for large areas like cities or countries. Use at for specific addresses or buildings. Use on for surfaces like floors or tables.",
+   "ex": "I live in Dhaka at 5 Mirpur Road. The book is on the table.",
+   "slip": "Using in for a specific address instead of at.",
+   "key": "In for areas, at for addresses, on for surfaces.",
+   "show": {
+    "k": "tree",
+    "title": "Location Prepositions",
+    "a": [
+     "In",
+     "At",
+     "On"
+    ],
+    "b": [
+     "Dhaka, Bangladesh",
+     "10 Green Road",
+     "The floor, the table"
+    ]
+   },
+   "p": 50
+  },
+  {
+   "h": "Prepositions of movement show direction",
+   "t": "If you walk 'across' the field or 'towards' the river, you are using prepositions of movement. They explain the direction of travel.",
+   "ex": "He ran into the room. We walked along the road.",
+   "slip": "Students often use place prepositions for movement. Remember: movement needs a direction word like 'into' or 'towards'.",
+   "key": "Prepositions of movement show direction.",
+   "p": 52
+  }
+ ],
+ "words": [
+  {
+   "w": "Noun",
+   "m": "A word naming a person, animal, place, thing, or idea."
+  },
+  {
+   "w": "Pronoun",
+   "m": "A word that takes the place of a noun."
+  },
+  {
+   "w": "Adjective",
+   "m": "A word used to describe, quantify, or identify a noun or pronoun."
+  },
+  {
+   "w": "Verb",
+   "m": "A word describing an action, condition, or experience."
+  },
+  {
+   "w": "Adverb",
+   "m": "A word that modifies a verb, adjective, or another adverb."
+  },
+  {
+   "w": "Preposition",
+   "m": "A word showing relationships between words in a sentence."
+  },
+  {
+   "w": "Conjunction",
+   "m": "A word joining words, phrases, or clauses."
+  },
+  {
+   "w": "Interjection",
+   "m": "A word expressing strong emotion."
+  },
+  {
+   "w": "Auxiliary verb",
+   "m": "A helping verb accompanying a main verb to express tense or mood."
+  },
+  {
+   "w": "Transitive verb",
+   "m": "A verb that takes an object to complete its meaning."
+  },
+  {
+   "w": "Intransitive verb",
+   "m": "A verb that does not take an object."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What is a word that replaces a noun called?",
+   "a": "A pronoun"
+  },
+  {
+   "q": "Are common nouns general or specific names?",
+   "a": "General names"
+  },
+  {
+   "q": "Can abstract nouns be touched or seen?",
+   "a": "No, they cannot be touched or seen"
+  },
+  {
+   "q": "What do we add to regular singular nouns to make them plural?",
+   "a": "An s"
+  },
+  {
+   "q": "Do uncountable nouns take singular or plural verbs?",
+   "a": "Singular verbs"
+  },
+  {
+   "q": "What does an adjective of quality answer?",
+   "a": "What kind of noun."
+  },
+  {
+   "q": "What is a verb that takes an object called?",
+   "a": "A transitive verb."
+  },
+  {
+   "q": "Do intransitive verbs take an object?",
+   "a": "No, they do not take an object."
+  },
+  {
+   "q": "What do most adverbs end with?",
+   "a": "The suffix ly."
+  },
+  {
+   "q": "Which preposition is used for specific street addresses?",
+   "a": "At."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In the sentence 'Sumona is a brilliant student', what part of speech is the word 'brilliant'?",
+   "o": [
+    "Noun",
+    "Verb",
+    "Adjective",
+    "Pronoun"
+   ],
+   "a": 2,
+   "why": "'brilliant' describes the student, making it an adjective. Students sometimes choose noun because it sits near student.",
+   "p": 6,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "Which of the following sentences uses a pronoun correctly to replace a noun?",
+   "o": [
+    "Elina took Elina's bag.",
+    "Elina took her bag.",
+    "Elina took she bag.",
+    "Elina took his bag."
+   ],
+   "a": 1,
+   "why": "'her' is the correct pronoun replacing Elina's. 'she' is a subject pronoun, not a possessive one here.",
+   "p": 8,
+   "lv": 3,
+   "s": 5
+  },
+  {
+   "q": "In the sentence 'Matin is intelligent', what is the function of the word 'is'?",
+   "o": [
+    "Action verb",
+    "Linking verb",
+    "Adjective",
+    "Adverb"
+   ],
+   "a": 1,
+   "why": "'is' connects the subject Matin to the adjective intelligent, making it a linking verb.",
+   "p": 8,
+   "lv": 2,
+   "s": 6
+  },
+  {
+   "q": "Which word in 'The teacher carefully checks the homework' is an adverb?",
+   "o": [
+    "teacher",
+    "carefully",
+    "checks",
+    "homework"
+   ],
+   "a": 1,
+   "why": "'carefully' describes how the teacher checks, modifying the verb. Students often pick 'teacher' as a noun.",
+   "p": 9,
+   "lv": 2,
+   "s": 9
+  },
+  {
+   "q": "How does the word 'well' function in 'The student did well'?",
+   "o": [
+    "Adjective",
+    "Adverb",
+    "Interjection",
+    "Noun"
+   ],
+   "a": 1,
+   "why": "Here 'well' describes how the student did the action, making it an adverb.",
+   "p": 10,
+   "lv": 3,
+   "s": 13
+  },
+  {
+   "q": "Which of the following is a proper noun?",
+   "o": [
+    "city",
+    "writer",
+    "Dhaka",
+    "school"
+   ],
+   "a": 2,
+   "why": "Dhaka is a specific name of a place and starts with a capital letter. The others are general common nouns.",
+   "p": 13,
+   "lv": 1,
+   "s": 18
+  },
+  {
+   "q": "Which of the following is an abstract noun?",
+   "o": [
+    "table",
+    "laptop",
+    "honesty",
+    "cow"
+   ],
+   "a": 2,
+   "why": "'honesty' is an abstract quality that cannot be touched or seen. Table and laptop are concrete nouns.",
+   "p": 13,
+   "lv": 2,
+   "s": 22
+  },
+  {
+   "q": "In 'Maya kicked the ball', what is the grammatical job of 'ball'?",
+   "o": [
+    "Subject",
+    "Direct object",
+    "Indirect object",
+    "Object of preposition"
+   ],
+   "a": 1,
+   "why": "'ball' receives the action of the transitive verb directly, making it the direct object.",
+   "p": 16,
+   "lv": 2,
+   "s": 31
+  },
+  {
+   "q": "What is the correct plural form of the noun 'baby'?",
+   "o": [
+    "babys",
+    "babies",
+    "babyies",
+    "babs"
+   ],
+   "a": 1,
+   "why": "Nouns ending in a consonant followed by y drop the y and add ies. 'babys' is a common spelling mistake.",
+   "p": 19,
+   "lv": 2,
+   "s": 41
+  },
+  {
+   "q": "Which noun has the exact same form in both singular and plural?",
+   "o": [
+    "child",
+    "tooth",
+    "sheep",
+    "woman"
+   ],
+   "a": 2,
+   "why": "'sheep' remains unchanged in both forms. Child, tooth, and woman have irregular plurals.",
+   "p": 20,
+   "lv": 1,
+   "s": 47
+  },
+  {
+   "q": "Why is 'news' considered singular even though it ends in s?",
+   "o": [
+    "It is a proper noun",
+    "It is an uncountable noun with a fixed singular form",
+    "It is a collective noun",
+    "It is a verb"
+   ],
+   "a": 1,
+   "why": "'news' has a fixed singular form and takes a singular verb like 'the news is'.",
+   "p": 21,
+   "lv": 3,
+   "s": 49
+  },
+  {
+   "q": "Which determiner should be used with the uncountable noun 'money'?",
+   "o": [
+    "many",
+    "few",
+    "much",
+    "a"
+   ],
+   "a": 2,
+   "why": "'much' is used exclusively with uncountable nouns like money. 'Many' is for countable nouns.",
+   "p": 23,
+   "lv": 2,
+   "s": 53
+  },
+  {
+   "q": "What does the sentence 'Kaberi has a few friends' mean?",
+   "o": [
+    "She has no friends",
+    "She has some friends",
+    "She has too many friends",
+    "She has only one friend"
+   ],
+   "a": 1,
+   "why": "'a few' with an article means 'some'. Without 'a', 'few' would mean hardly any.",
+   "p": 25,
+   "lv": 2,
+   "s": 61
+  },
+  {
+   "q": "Look at the phrase 'many yellow rickshaws'. What kind of word is 'yellow'?",
+   "o": [
+    "Adjective",
+    "Noun",
+    "Verb",
+    "Adverb"
+   ],
+   "a": 0,
+   "why": "Yellow describes the kind of rickshaw, which makes it an adjective. Students sometimes mistake color words for nouns, but they describe nouns.",
+   "p": 29,
+   "lv": 2,
+   "s": 67
+  },
+  {
+   "q": "You touch a large, bulky school bag on your desk. What do the words 'large' and 'bulky' show?",
+   "o": [
+    "Adjectives of quantity",
+    "Adjectives of quality",
+    "Adjectives of number",
+    "Demonstrative adjectives"
+   ],
+   "a": 1,
+   "why": "Large and bulky describe the nature and quality of the bag by answering what kind. Students might confuse this with quantity, but they tell us the quality.",
+   "p": 30,
+   "lv": 1,
+   "s": 68
+  },
+  {
+   "q": "You have a big pile of rice and say you have 'some' rice. What kind of adjective is 'some'?",
+   "o": [
+    "Adjective of number",
+    "Interrogative adjective",
+    "Adjective of quantity",
+    "Demonstrative adjective"
+   ],
+   "a": 2,
+   "why": "Some shows an approximate amount without an exact count, which makes it an adjective of quantity. Students often mistakenly think all amount words are numbers.",
+   "p": 30,
+   "lv": 2,
+   "s": 69
+  },
+  {
+   "q": "You line up three pens on your desk and touch the first one. What kind of word is 'first'?",
+   "o": [
+    "Cardinal number",
+    "Ordinal number",
+    "Quantity adjective",
+    "Demonstrative adjective"
+   ],
+   "a": 1,
+   "why": "First tells the exact position, making it an ordinal adjective of number. Students sometimes mix it up with cardinal numbers like three.",
+   "p": 30,
+   "lv": 2,
+   "s": 70
+  },
+  {
+   "q": "You point to a fan and say 'that fan spinning above you'. What type of word is 'that'?",
+   "o": [
+    "Demonstrative adjective",
+    "Interrogative adjective",
+    "Auxiliary verb",
+    "Adjective of quality"
+   ],
+   "a": 0,
+   "why": "That points directly to a specific noun placed right after it, so it is a demonstrative adjective. Students often confuse demonstratives with pronouns when they stand alone.",
+   "p": 30,
+   "lv": 3,
+   "s": 71
+  },
+  {
+   "q": "In the sentence 'The mango tastes sweet', what is the word 'tastes'?",
+   "o": [
+    "A noun",
+    "A verb",
+    "An adjective",
+    "A preposition"
+   ],
+   "a": 1,
+   "why": "Tastes is a state of being verb that shows an experience or condition. Students often wrongly think verbs must only be physical actions you do with your body.",
+   "p": 31,
+   "lv": 2,
+   "s": 74
+  },
+  {
+   "q": "In the sentence 'He is running to school', what is the function of the word 'is'?",
+   "o": [
+    "Main verb",
+    "Auxiliary verb",
+    "Transitive verb",
+    "Interrogative adjective"
+   ],
+   "a": 1,
+   "why": "Is is an auxiliary verb that helps the main verb 'running' show when the action happens. Students often forget helper verbs are needed to make tenses clear.",
+   "p": 32,
+   "lv": 1,
+   "s": 75
+  },
+  {
+   "q": "You want to say 'I swim' for both yourself and your friend, keeping the modal verb unchanged. Which word should you use?",
+   "o": [
+    "Cans",
+    "Can",
+    "Canned",
+    "Do"
+   ],
+   "a": 1,
+   "why": "Modal verbs like 'can' never change their form or take an 's'. Students frequently make the mistake of adding an 's' for third-person singular.",
+   "p": 33,
+   "lv": 3,
+   "s": 78
+  },
+  {
+   "q": "You want to change the regular verb 'walk' into the past tense. What do you add to it?",
+   "o": [
+    "ed",
+    "ly",
+    "ing",
+    "s"
+   ],
+   "a": 0,
+   "why": "Regular verbs follow the simple rule of adding 'd' or 'ed' to show the past. Students sometimes forget the ending and leave the verb in present form.",
+   "p": 33,
+   "lv": 1,
+   "s": 79
+  },
+  {
+   "q": "You say 'I kicked', but something feels missing. What must you add to make a transitive verb complete?",
+   "o": [
+    "An adjective",
+    "An object",
+    "An adverb of time",
+    "A preposition"
+   ],
+   "a": 1,
+   "why": "Transitive verbs must have an object like 'the ball' to make complete sense. Students often think the sentence is finished without checking for an object.",
+   "p": 34,
+   "lv": 2,
+   "s": 82
+  },
+  {
+   "q": "Look at the sentence 'The baby sleeps'. Why is 'sleeps' an intransitive verb?",
+   "o": [
+    "It needs an object to make sense",
+    "It is followed by a noun",
+    "It stands alone without needing an object",
+    "It shows an exact count"
+   ],
+   "a": 2,
+   "why": "Intransitive verbs do not need an object because the action does not pass to anything else. Students sometimes try to force an unnecessary object after them.",
+   "p": 35,
+   "lv": 2,
+   "s": 84
+  },
+  {
+   "q": "You want to turn the adjective 'slow' into a word that describes how an action is done. What do you add?",
+   "o": [
+    "ed",
+    "ly",
+    "at",
+    "ing"
+   ],
+   "a": 1,
+   "why": "Adding 'ly' to the adjective 'slow' creates the adverb 'slowly'. Students sometimes make mistakes by adding 'ly' to nouns instead of adjectives.",
+   "p": 39,
+   "lv": 1,
+   "s": 90
+  },
+  {
+   "q": "In the sentence 'Put the book there', what kind of word is 'there'?",
+   "o": [
+    "Adverb of place",
+    "Adverb of time",
+    "Preposition of movement",
+    "Interrogative adjective"
+   ],
+   "a": 0,
+   "why": "There tells us the location of the action, making it an adverb of place. Students often confuse these with prepositions, but adverbs of place stand alone without a following noun.",
+   "p": 43,
+   "lv": 2,
+   "s": 95
+  },
+  {
+   "q": "You want to connect a pen to a desk by saying your pen is 'on' the desk. What is the word 'on'?",
+   "o": [
+    "Adverb of place",
+    "Preposition",
+    "Modal verb",
+    "Adjective of quality"
+   ],
+   "a": 1,
+   "why": "On acts like a bridge connecting the noun pen to the noun desk, which is a preposition. Students often confuse prepositions with adverbs, but a preposition always links to a following noun.",
+   "p": 48,
+   "lv": 3,
+   "s": 98
+  }
+ ],
+ "fill": [
+  {
+   "t": "Words in English are classified into eight ___ of speech.",
+   "o": [
+    "parts",
+    "types",
+    "kinds"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Pronouns replace ___ to avoid repetition.",
+   "o": [
+    "nouns",
+    "verbs",
+    "adjectives"
+   ],
+   "a": 0,
+   "s": 5
+  },
+  {
+   "t": "Verbs express action or a state of ___.",
+   "o": [
+    "being",
+    "feeling",
+    "moving"
+   ],
+   "a": 0,
+   "s": 6
+  },
+  {
+   "t": "Adverbs modify verbs, adjectives, or other ___.",
+   "o": [
+    "adverbs",
+    "nouns",
+    "pronouns"
+   ],
+   "a": 0,
+   "s": 9
+  },
+  {
+   "t": "The same word can function as different parts of ___ depending on context.",
+   "o": [
+    "speech",
+    "grammar",
+    "sentences"
+   ],
+   "a": 0,
+   "s": 13
+  },
+  {
+   "t": "Nouns can name people, animals, places, things, or ___.",
+   "o": [
+    "ideas",
+    "actions",
+    "feelings"
+   ],
+   "a": 0,
+   "s": 17
+  },
+  {
+   "t": "Proper nouns name specific items and always begin with a capital ___.",
+   "o": [
+    "letter",
+    "word",
+    "noun"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "Abstract nouns like peace cannot be touched or ___.",
+   "o": [
+    "seen",
+    "felt",
+    "heard"
+   ],
+   "a": 0,
+   "s": 22
+  },
+  {
+   "t": "Collective nouns refer to groups of things like an ___.",
+   "o": [
+    "army",
+    "individual",
+    "person"
+   ],
+   "a": 0,
+   "s": 23
+  },
+  {
+   "t": "In 'Maya kicked the ball', 'Maya' acts as the ___.",
+   "o": [
+    "subject",
+    "object",
+    "verb"
+   ],
+   "a": 0,
+   "s": 31
+  },
+  {
+   "t": "Adding an ___ to a singular countable noun makes it plural.",
+   "o": [
+    "s",
+    "es",
+    "ies"
+   ],
+   "a": 0,
+   "s": 39
+  },
+  {
+   "t": "Nouns ending in a consonant followed by y form plurals by adding ___.",
+   "o": [
+    "ies",
+    "s",
+    "es"
+   ],
+   "a": 0,
+   "s": 41
+  },
+  {
+   "t": "The plural form of the irregular noun 'child' is ___.",
+   "o": [
+    "children",
+    "childs",
+    "childes"
+   ],
+   "a": 0,
+   "s": 47
+  },
+  {
+   "t": "Uncountable nouns have only a singular form and take ___ verbs.",
+   "o": [
+    "singular",
+    "plural",
+    "double"
+   ],
+   "a": 0,
+   "s": 49
+  },
+  {
+   "t": "General uncountable nouns include materials like gold, silver, and ___.",
+   "o": [
+    "cotton",
+    "coin",
+    "shirt"
+   ],
+   "a": 0,
+   "s": 53
+  },
+  {
+   "t": "Use the determiner 'many' only with ___ nouns.",
+   "o": [
+    "countable",
+    "uncountable",
+    "abstract"
+   ],
+   "a": 0,
+   "s": 57
+  },
+  {
+   "t": "The word 'some' can be used with both countable and ___ nouns.",
+   "o": [
+    "uncountable",
+    "proper",
+    "singular"
+   ],
+   "a": 0,
+   "s": 61
+  },
+  {
+   "t": "Without an article, 'few' means hardly ___.",
+   "o": [
+    "any",
+    "some",
+    "many"
+   ],
+   "a": 0,
+   "s": 64
+  },
+  {
+   "t": "Exercise 1 instructs students to determine whether twenty listed nouns are countable or ___.",
+   "o": [
+    "uncountable",
+    "proper",
+    "abstract"
+   ],
+   "a": 0,
+   "s": 0
+  }
+ ],
+ "match": [
+  [
+   "Pronoun",
+   "Replaces a noun"
+  ],
+  [
+   "Adjective",
+   "Describes a noun"
+  ],
+  [
+   "Preposition",
+   "Connects nouns to other words"
+  ],
+  [
+   "Interjection",
+   "Expresses strong emotion"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "Countable Noun",
+   "Uncountable Noun"
+  ],
+  "items": [
+   [
+    "Suitcase",
+    0
+   ],
+   [
+    "Orange",
+    0
+   ],
+   [
+    "Song",
+    0
+   ],
+   [
+    "Music",
+    1
+   ],
+   [
+    "Gold",
+    1
+   ],
+   [
+    "Advice",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to form regular noun plurals",
+  "items": [
+   "Identify if the singular noun is regular",
+   "Add s for normal nouns ending in letters like house",
+   "Add es for nouns ending in s, x, ch, or sh",
+   "Change y to ies for nouns ending in a consonant followed by y"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Write a short sentence about a student studying in Bangladesh, then identify parts of speech.",
+   "parts": [
+    {
+     "q": "Name the part of speech for a proper noun representing a city in Bangladesh.",
+     "m": 1,
+     "a": "Proper noun"
+    },
+    {
+     "q": "Give an example of a common noun representing a school object.",
+     "m": 2,
+     "a": "pencil or book"
+    },
+    {
+     "q": "Explain why 'honesty' is an abstract noun in a school context.",
+     "m": 3,
+     "a": "Because honesty is a quality that cannot be touched or seen with the five senses."
+    },
+    {
+     "q": "Write a sentence using a countable noun in plural form and an uncountable noun together.",
+     "m": 4,
+     "a": "I need to buy four new books and some paper for my homework."
+    }
+   ]
+  },
+  {
+   "stem": "Consider the sentence 'The clever student read many interesting books in Dhaka.'",
+   "parts": [
+    {
+     "q": "Identify the adjective in the sentence.",
+     "m": 1,
+     "a": "clever or interesting"
+    },
+    {
+     "q": "Identify the proper noun in the sentence.",
+     "m": 2,
+     "a": "Dhaka"
+    },
+    {
+     "q": "Explain why 'books' is a countable noun while 'homework' is uncountable.",
+     "m": 3,
+     "a": "Books can be counted with numbers like one or two, whereas homework cannot be counted individually."
+    },
+    {
+     "q": "Write the plural form of a noun ending in consonant-y and explain the spelling rule applied.",
+     "m": 4,
+     "a": "City becomes cities; drop the y and add ies because it ends in a consonant followed by y."
+    }
+   ]
+  },
+  {
+   "stem": "Rahim sees a yellow rickshaw on the busy Dhaka street. He notices his kind teacher walking towards school and holding a large bag.",
+   "parts": [
+    {
+     "q": "Identify the word that tells what kind of rickshaw Rahim sees.",
+     "m": 1,
+     "a": "Yellow"
+    },
+    {
+     "q": "State the grammatical term for words like 'large' and 'kind' that describe a noun's nature.",
+     "m": 2,
+     "a": "Adjectives of quality"
+    },
+    {
+     "q": "Explain why the word 'yellow' in this context is classified as an adjective rather than a noun.",
+     "m": 3,
+     "a": "Yellow describes the noun rickshaw by telling us its color, which qualifies it as an adjective."
+    },
+    {
+     "q": "Write a sentence using a demonstrative adjective to point to a specific bag close to you.",
+     "m": 4,
+     "a": "This large bag belongs to my friend."
+    }
+   ]
+  },
+  {
+   "stem": "Mina is running quickly to school on a hot morning. She always drinks some water from her jug before starting her class.",
+   "parts": [
+    {
+     "q": "Identify the auxiliary verb in the sentence about Mina running.",
+     "m": 1,
+     "a": "Is"
+    },
+    {
+     "q": "Distinguish between the regular verb 'cook' and the irregular verb 'eat' in the past tense.",
+     "m": 2,
+     "a": "Regular verbs like cook add ed to become cooked, whereas irregular verbs like eat change their spelling completely to ate."
+    },
+    {
+     "q": "Explain why the word 'some' in front of water is an adjective of quantity and not an adjective of number.",
+     "m": 3,
+     "a": "Water cannot be counted as individual units like numbers, so 'some' shows an approximate general amount instead of an exact count."
+    },
+    {
+     "q": "Compose a sentence that includes both a transitive verb with an object and an adverb of manner.",
+     "m": 4,
+     "a": "She drank cold water quickly."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "Look around your classroom in Dhaka and list three common nouns and one proper noun you can see.",
+  "Think of an abstract noun like 'courage' or 'honesty' that you showed during a football match or school exam.",
+  "Look around your classroom and find three adjectives that describe your wooden desk.",
+  "Think of your journey to school today and name two adverbs that describe how you walked or traveled."
+ ],
+ "scenes": [],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You are writing a letter to your friend in Rajshahi and need to describe your new school bag.",
+   "options": [
+    {
+     "t": "Use nouns for the bag and adjectives to describe its color and size.",
+     "ok": true,
+     "say": "Correct! Using nouns and adjectives helps your friend picture the bag clearly."
+    },
+    {
+     "t": "Use only interjections to describe the bag.",
+     "ok": false,
+     "say": "Interjections only show surprise or emotion, not descriptions."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 18,
+   "title": "tap everything that is a proper noun",
+   "text": "Select the words from the list below that are proper nouns requiring a capital letter.",
+   "options": [
+    {
+     "t": "Dhaka",
+     "ok": true,
+     "say": "Dhaka is the specific name of a capital city."
+    },
+    {
+     "t": "city",
+     "ok": false,
+     "say": "City is a general common noun."
+    },
+    {
+     "t": "Rabindranath Tagore",
+     "ok": true,
+     "say": "Rabindranath Tagore is the specific name of a writer."
+    },
+    {
+     "t": "writer",
+     "ok": false,
+     "say": "Writer is a general common noun."
+    },
+    {
+     "t": "pencil",
+     "ok": false,
+     "say": "Pencil is a common everyday object."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 69,
+   "title": "Tap all adjectives of quantity",
+   "text": "Which of these words show an amount without an exact number?",
+   "options": [
+    {
+     "t": "many",
+     "ok": true,
+     "say": "Yes, it shows an amount."
+    },
+    {
+     "t": "five",
+     "ok": false,
+     "say": "No, that is a number."
+    },
+    {
+     "t": "enough",
+     "ok": true,
+     "say": "Yes, it shows an amount."
+    },
+    {
+     "t": "some",
+     "ok": true,
+     "say": "Yes, it shows an amount."
+    },
+    {
+     "t": "first",
+     "ok": false,
+     "say": "No, that is an order."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 86,
+   "title": "What is the adverb?",
+   "text": "You are running quickly to catch the bus. Which word describes how you are running?",
+   "options": [
+    {
+     "t": "running",
+     "ok": false,
+     "say": "That is the action itself."
+    },
+    {
+     "t": "quickly",
+     "ok": true,
+     "say": "Correct! It describes how you run."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 23,
+   "x": 0.465,
+   "y": 0.272,
+   "k": "q",
+   "i": 11
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Words in a sentence belong to eight parts of speech according to their roles.",
+   "pages": [
+    6,
+    27
+   ]
+  },
+  {
+   "at": 67,
+   "h": "Adjectives describe, quantify, or identify nouns and pronouns",
+   "pages": [
+    28,
+    52
+   ]
+  }
+ ]
+}

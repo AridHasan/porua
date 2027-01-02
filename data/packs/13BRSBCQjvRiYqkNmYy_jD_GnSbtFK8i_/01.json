@@ -1,0 +1,2008 @@
+{
+ "book": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_",
+ "no": 1,
+ "title": "The Importance of Information and Communication Technology",
+ "lang": "en",
+ "from": 7,
+ "to": 29,
+ "by": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+ "checkedBy": "gemma-4-31b-it, gemini-decision-2",
+ "made": "2027-01-02",
+ "at": "2027-01-02T09:22:18.341Z",
+ "checked": true,
+ "reviewed": false,
+ "full": true,
+ "v": 2,
+ "hook": "How did freedom fighters use a radio song as a secret signal to launch a daring naval attack in 1971?",
+ "goal": "You can use AI tools, understand digital workplace automation, identify communication methods, and create and use email accounts for formal tasks.",
+ "summary": [
+  {
+   "h": "Information and communication technology transforms daily life",
+   "t": "Open a web browser on a phone and solve a maths problem using an AI assistant. People use digital tools to study, manage businesses, or learn new skills. This system of using computers and networks is called information and communication technology. It helps people solve problems, learn from home, and build confidence.",
+   "ex": "Ratul's mother receives food orders online and runs a cloud kitchen in her small town.",
+   "slip": "Many think computers are only for playing games, but ICT helps solve real life problems.",
+   "key": "ICT solves problems and transforms daily life.",
+   "show": {
+    "k": "flow",
+    "title": "ICT in daily life",
+    "a": [
+     "Student has a problem",
+     "Opens browser on phone",
+     "Uses digital tool",
+     "Solves homework successfully"
+    ],
+    "b": [
+     "Maths doubt occurs at home",
+     "Accesses artificial intelligence",
+     "Applies technology to learn",
+     "Prepares well for the next class"
+    ]
+   },
+   "p": 7,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-0-9e368ad0.jpg",
+    "p": 7,
+    "w": 720,
+    "h": 257,
+    "cap": "Icons of four popular AI Assistants"
+   }
+  },
+  {
+   "h": "The internet helps businesses grow and learn",
+   "t": "Think of a nursery where a father learns new grafting techniques online. He uses the internet to find better ways to grow his saplings. City customers then buy these healthy plants from his business. This shows how information technology helps local shops reach new markets.",
+   "ex": "A farmer in Gazipur watches a YouTube video to learn how to grow organic strawberries.",
+   "slip": "People think the internet is only for fun, but it is a powerful tool for learning trade skills.",
+   "key": "The internet turns information into better business results.",
+   "show": {
+    "k": "flow",
+    "title": "How the nursery grows",
+    "a": [
+     "Search online",
+     "Learn grafting",
+     "Grow saplings",
+     "Sell to city"
+    ],
+    "b": [
+     "Find new methods",
+     "Improve plant health",
+     "Create better stock",
+     "Reach more buyers"
+    ]
+   },
+   "p": 7
+  },
+  {
+   "h": "Artificial intelligence gives machines the ability to think",
+   "t": "Speak to your phone and ask for the weather without pressing any buttons. Through artificial intelligence, or AI, computers are given the ability to think, learn, and make decisions like humans. This system makes machines intelligent to help us with various tasks.",
+   "ex": "Rabeya asks Siri for the weather forecast on her mobile phone every morning.",
+   "slip": "Some believe AI has human feelings, but AI cannot understand emotions or ethics.",
+   "key": "AI gives machines the ability to think and learn.",
+   "show": {
+    "k": "compare",
+    "title": "Human mind | AI system",
+    "a": [
+     "Core function",
+     "Learning method",
+     "Problem solving"
+    ],
+    "b": [
+     "Natural thinking and reasoning",
+     "Life experience and study",
+     "Human brain networks"
+    ],
+    "c": [
+     "Machine data analysis",
+     "Machine Learning and Deep Learning",
+     "Algorithms and neural networks"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "Distance learning connects students to global classrooms",
+   "t": "Imagine sitting in Dhaka while attending a university class in the UK. Neela does this through online classes that happen once a week. She also teaches Bengali to a British person using the same digital tools. This is distance learning, where location does not limit your education.",
+   "ex": "You can join a coding club in Chittagong while the teacher is in Sylhet.",
+   "slip": "Some think you must be in a physical building to learn, but digital presence is enough.",
+   "key": "Distance learning brings the world to your screen.",
+   "p": 8
+  },
+  {
+   "h": "Deep learning mimics the human brain",
+   "t": "A computer can learn to recognize patterns just like you do. Deep learning is a special type of machine learning that uses a neural network. This network acts like the connections in your brain to process complex information. It helps computers make smart decisions based on data.",
+   "ex": "A computer looks at thousands of photos of cats to learn what a cat looks like.",
+   "slip": "Computers do not 'think' like humans, they calculate patterns very quickly.",
+   "key": "Deep learning uses neural networks to solve complex problems.",
+   "show": {
+    "k": "parts",
+    "title": "How deep learning works",
+    "a": [
+     "Input data",
+     "Neural network",
+     "Pattern recognition",
+     "Smart decision"
+    ],
+    "b": [
+     "Raw information",
+     "Brain-like structure",
+     "Finding the logic",
+     "The final result"
+    ]
+   },
+   "p": 8
+  },
+  {
+   "h": "AI makes daily life and work easier",
+   "t": "You likely use AI every day without noticing it. It powers voice assistants, translation apps, and social media recommendations. Rabeya uses it in Google Maps to find the fastest route while avoiding traffic. These tools save us time by predicting what we need.",
+   "ex": "Your phone suggests a faster road home because it knows where traffic is heavy.",
+   "slip": "AI is not just for robots; it is inside the apps you use every day.",
+   "key": "AI predicts and simplifies our daily tasks.",
+   "show": {
+    "k": "tree",
+    "title": "AI in daily life",
+    "a": [
+     "Navigation",
+     "Communication",
+     "Learning",
+     "Assistance"
+    ],
+    "b": [
+     "Google Maps",
+     "Translation apps",
+     "Online platforms",
+     "Voice assistants"
+    ]
+   },
+   "p": 9
+  },
+  {
+   "h": "AI solves problems in medicine and farming",
+   "t": "AI is changing how we heal and how we grow food. Doctors use it to scan X-rays and diagnose diseases faster. Farmers use it to analyze soil quality so they know exactly when to water their crops. This precision helps save lives and increases food production.",
+   "ex": "A doctor uses AI to find a small shadow on a lung X-ray that a human might miss.",
+   "slip": "AI does not replace the doctor or farmer, it gives them better information to act.",
+   "key": "AI brings precision to medicine and agriculture.",
+   "p": 9
+  },
+  {
+   "h": "Robots and AI boost industrial production",
+   "t": "In factories, robots perform tasks that are repetitive or dangerous for humans. They work with high speed and perfect accuracy to build products. This automation makes manufacturing much faster and cheaper. It allows humans to focus on more creative and complex work.",
+   "ex": "A car factory uses robot arms to weld parts together without stopping for breaks.",
+   "slip": "Robots are not just human-shaped machines; they are any automated tool in a factory.",
+   "key": "Robots provide speed and accuracy in production.",
+   "show": {
+    "k": "parts",
+    "title": "Industrial benefits",
+    "a": [
+     "Speed",
+     "Accuracy",
+     "Safety",
+     "Efficiency"
+    ],
+    "b": [
+     "Faster production",
+     "Fewer mistakes",
+     "No human risk",
+     "Lower costs"
+    ]
+   },
+   "p": 9,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-7-de039c8f.jpg",
+    "p": 9,
+    "w": 606,
+    "h": 620,
+    "cap": "Multiple Uses of AI"
+   }
+  },
+  {
+   "h": "Automation changes jobs from labour-based to skill-based",
+   "t": "Watch robots assemble goods in factories and chatbots answer customer questions all day. This automation uses software and artificial intelligence to manage tasks without constant human touch. It changes work from being labour-based to knowledge and skill-based.",
+   "ex": "Banks use online transactions and mobile banking to provide fast customer service.",
+   "slip": "Many fear automation destroys all jobs, but it creates new jobs in programming and robotics.",
+   "key": "Automation turns labour jobs into skill jobs.",
+   "show": {
+    "k": "tree",
+    "title": "Automated workplace systems",
+    "a": [
+     "Factory Robots",
+     "Banking ATMs",
+     "Warehouse Software"
+    ],
+    "b": [
+     "Produce goods quickly",
+     "Provide 24-hour service",
+     "Manage inventory easily"
+    ]
+   },
+   "p": 10
+  },
+  {
+   "h": "AI has risks and changes the job market",
+   "t": "While AI is helpful, it also brings challenges. It can put our private data at risk if not protected. Also, when machines do human jobs, people must learn new skills. We now need more engineers and data analysts to manage these smart systems.",
+   "ex": "A bank uses AI to protect your account, but you must keep your password secret.",
+   "slip": "Automation does not just end jobs; it changes the type of skills we need to learn.",
+   "key": "New technology requires new skills to stay employed.",
+   "p": 10
+  },
+  {
+   "h": "Robotics and IoT connect the physical world",
+   "t": "See a smart watch track your footsteps and sleep while sensors check soil moisture in fields. A robot uses a sensor to collect environmental data, a control system to decide, and an actuator to move. When everyday objects connect to the internet to exchange information, it is the Internet of Things, or IoT.",
+   "ex": "A smart watch shows your heartbeat and sleep status on your mobile phone screen.",
+   "slip": "Some think robots work by magic, but they rely on sensors, programs, and actuators.",
+   "key": "Sensors, control systems, and actuators make robots work.",
+   "show": {
+    "k": "parts",
+    "title": "Main parts of a robot",
+    "a": [
+     "Sensor",
+     "Control system",
+     "Actuator"
+    ],
+    "b": [
+     "Collects environmental info",
+     "Makes decisions by program",
+     "Helps the robot move"
+    ]
+   },
+   "p": 11,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-10-37944be1.jpg",
+    "p": 11,
+    "w": 720,
+    "h": 567,
+    "cap": "Robots have made human work easier"
+   }
+  },
+  {
+   "h": "Robotics builds machines that act automatically",
+   "t": "Robotics is the science of designing and building machines that act on their own. These robots follow human instructions to perform tasks in factories or even in space. They are used everywhere from household chores to complex medical surgeries. They are built to make our lives safer and easier.",
+   "ex": "A robotic vacuum cleaner moves around your room to clean the floor automatically.",
+   "slip": "A robot is not always a machine that walks; it is any machine that follows programmed tasks.",
+   "key": "Robotics uses programming to automate physical tasks.",
+   "show": {
+    "k": "tree",
+    "title": "Where robots work",
+    "a": [
+     "Industry",
+     "Medicine",
+     "Space",
+     "Home"
+    ],
+    "b": [
+     "Factories",
+     "Surgeries",
+     "Research",
+     "Cleaning"
+    ]
+   },
+   "p": 11
+  },
+  {
+   "h": "ICT transforms business operations",
+   "t": "Observe how businesses track stock using cloud software and deliver goods accurately with GPS. ICT transforms commerce by improving inventory management, production management, and digital communication. Using ERP systems and digital transactions makes business fast and secure without cash.",
+   "ex": "A shop owner uses QR codes and mobile banking to receive payments from buyers instantly.",
+   "slip": "Some believe business requires physical cash offices, but cloud platforms allow remote work.",
+   "key": "ICT makes business faster, cheaper, and global.",
+   "show": {
+    "k": "flow",
+    "title": "Modern business management",
+    "a": [
+     "Inventory software",
+     "Production automation",
+     "Digital transaction",
+     "Customer service"
+    ],
+    "b": [
+     "Tracks goods in stock",
+     "Increases factory output",
+     "Processes mobile payments",
+     "Resolves complaints via AI"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "IoT connects devices to save energy",
+   "t": "The Internet of Things, or IoT, connects your home devices to the internet. You can control lights, fans, and ACs from your phone to save electricity. In cities, street lights turn on and off automatically based on the time. This smart control saves time and resources.",
+   "ex": "A farmer uses IoT sensors to check if the soil is dry before turning on the water.",
+   "slip": "IoT is not just about phones; it is about devices talking to each other.",
+   "key": "IoT makes devices smart by connecting them to the internet.",
+   "show": {
+    "k": "flow",
+    "title": "Smart home control",
+    "a": [
+     "Sensor/Phone",
+     "Internet",
+     "Device",
+     "Result"
+    ],
+    "b": [
+     "Give command",
+     "Send signal",
+     "Turn on/off",
+     "Save electricity"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "ICT makes business faster and more efficient",
+   "t": "Every business wants to produce goods quickly at the lowest cost. ICT helps by managing information through accounting software and spreadsheets. These tools handle complex numbers so business owners can make better decisions. This is how modern companies stay competitive.",
+   "ex": "A shopkeeper uses a computer to track which items sell the most each week.",
+   "slip": "ICT in business is not just for big companies; it helps small shops too.",
+   "key": "ICT tools lower costs and speed up business operations.",
+   "show": {
+    "k": "sum",
+    "title": "Business efficiency",
+    "a": [
+     "Use software",
+     "Manage data",
+     "Lower costs",
+     "Faster delivery"
+    ],
+    "b": [
+     "Organize records",
+     "Track sales",
+     "Save money",
+     "Happy customers"
+    ]
+   },
+   "p": 12
+  },
+  {
+   "h": "Communication methods connect people in different ways",
+   "t": "Talk to your friend face-to-face or wave your hand to signal someone across the street. The process of conveying thoughts, feelings, or opinions is called communication. It can be verbal using speech, written using text or Braille, or nonverbal using body language and sign language.",
+   "ex": "A person with hearing difficulties communicates using sign language.",
+   "slip": "Some think communication is only speaking, but writing and body language are also communication.",
+   "key": "Communication can be verbal, written, or nonverbal.",
+   "show": {
+    "k": "tree",
+    "title": "Types of communication",
+    "a": [
+     "Verbal Communication",
+     "Written Communication",
+     "Nonverbal Communication"
+    ],
+    "b": [
+     "Speaking directly",
+     "Using letters and Braille",
+     "Using body language"
+    ]
+   },
+   "p": 13
+  },
+  {
+   "h": "One-way and two-way communication carry messages across distances",
+   "t": "Listen to a radio news broadcast where you cannot reply immediately. When information is sent without immediate recipient response, it is one-way communication or broadcast. When parties mutually exchange information and opinions, like phone calls, it is two-way communication.",
+   "ex": "During the 1971 Liberation War, Akashbani Radio broadcasted a song signal to naval commandos.",
+   "slip": "Some think all broadcasts are two-way, but radio news is one-way communication.",
+   "key": "One-way broadcasts send news; two-way exchanges share opinions.",
+   "show": {
+    "k": "compare",
+    "title": "One-way | Two-way",
+    "a": [
+     "Flow direction",
+     "Receiver response",
+     "Common example"
+    ],
+    "b": [
+     "From source to receiver",
+     "No immediate reaction",
+     "Radio or TV broadcast"
+    ],
+    "c": [
+     "Between two or more parties",
+     "Mutually shared opinions",
+     "Phone call or online meeting"
+    ]
+   },
+   "p": 14
+  },
+  {
+   "h": "Choose the right tool for your message",
+   "t": "We use different tools for different types of communication. For friends, we use social apps like WhatsApp or Messenger. For school or work, we use formal email. Email is professional and keeps your message secure and organized.",
+   "ex": "Send a funny photo to your friend on WhatsApp, but send your homework to your teacher via email.",
+   "slip": "Email is not just for old people; it is the standard for professional communication.",
+   "key": "Use social apps for friends and email for work.",
+   "p": 14,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-17-4dbc509a.jpg",
+    "p": 15,
+    "w": 720,
+    "h": 406,
+    "cap": "Benefits of Email Communication"
+   }
+  },
+  {
+   "h": "Email provides secure and professional communication",
+   "t": "Look at an official digital message sent through a web platform instead of a casual text. This digital letter arrives instantly, keeps messages private, and lets you attach large files. Because of these features, we call it email.",
+   "ex": "An employee sends a project report as a file attachment via Gmail to the manager in Dhaka.",
+   "slip": "Some think casual social apps are formal enough, but institutional communication requires email.",
+   "key": "Email offers fast, secure, and formal communication.",
+   "show": {
+    "k": "tree",
+    "title": "Benefits of Email",
+    "a": [
+     "Fast Communication",
+     "Privacy and Security",
+     "Easy Attachment"
+    ],
+    "b": [
+     "Instant messaging",
+     "Only recipient sees it",
+     "Attaching files and pictures"
+    ]
+   },
+   "p": 15
+  },
+  {
+   "h": "Email services offer storage and professional tools",
+   "t": "Popular email services like Gmail, Outlook, and Yahoo are free to use. When you create a Gmail account, you also get Google Drive for storage. An Outlook account gives you OneDrive. These accounts help you keep your files safe and accessible from anywhere.",
+   "ex": "You can save your school project on Google Drive and open it at a library computer.",
+   "slip": "Email is not just a mailbox; it is a gateway to online storage.",
+   "key": "Email accounts provide both communication and secure storage.",
+   "p": 15
+  },
+  {
+   "h": "Creating and sending emails requires structured steps",
+   "t": "Open a browser and search 'Create Gmail Account' to set up your personal profile. Choose a unique username and create a strong password with letters, numbers, and symbols. Click Compose, enter your recipient address, and write your message. When you send this digital letter through these ordered parts, it is called composing an email.",
+   "ex": "Ratul writes an assignment submission email to his teacher using the subject line.",
+   "slip": "Some write down passwords on paper, but you should choose a strong password you can remember.",
+   "key": "Compose, To, Subject, and Body make up an email.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to send an email",
+    "a": [
+     "Create Account",
+     "Click Compose",
+     "Enter To address",
+     "Type Body and Send"
+    ],
+    "b": [
+     "Set secure password",
+     "Open new message window",
+     "Write recipient email",
+     "Dispatch message instantly"
+    ]
+   },
+   "p": 16,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-20-9b3e82bb.jpg",
+    "p": 16,
+    "w": 720,
+    "h": 385,
+    "cap": "Steps to open a Gmail account"
+   }
+  },
+  {
+   "h": "Create a secure email account",
+   "t": "To start, search for 'Create Gmail Account' in your browser. Choose 'Personal Use' and enter your name and birth date. Pick a unique username, adding numbers if needed. Finally, create a strong password using letters, numbers, and symbols to keep your account safe.",
+   "ex": "Use a password like 'BlueSky2024!' instead of your name to keep it secure.",
+   "slip": "Never use your birthday or simple words as a password, as they are easy to guess.",
+   "key": "A strong password protects your digital life.",
+   "show": {
+    "k": "flow",
+    "title": "Steps to create an account",
+    "a": [
+     "Search",
+     "Enter info",
+     "Pick username",
+     "Set password"
+    ],
+    "b": [
+     "Find the page",
+     "Name and birthday",
+     "Make it unique",
+     "Use symbols/numbers"
+    ]
+   },
+   "p": 16
+  },
+  {
+   "h": "Email folders keep your messages organized.",
+   "t": "Your inbox holds new messages. Sent items show what you sent. Drafts save unfinished work. Junk folders catch suspicious fraud emails.",
+   "ex": "If you write a letter to your friend but are not ready to send it, save it in the Draft folder.",
+   "slip": "Some think spam is just annoying ads, but it can be dangerous fraud.",
+   "key": "Keep passwords secret and never click suspicious links.",
+   "show": {
+    "k": "tree",
+    "title": "Email Folders",
+    "a": [
+     "Inbox",
+     "Sent",
+     "Draft",
+     "Spam"
+    ],
+    "b": [
+     "Incoming mail",
+     "Outgoing mail",
+     "Saved work",
+     "Suspicious mail"
+    ]
+   },
+   "p": 18,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-22-906dd756.jpg",
+    "p": 18,
+    "w": 720,
+    "h": 525,
+    "cap": "Introduction to Email Folders"
+   }
+  },
+  {
+   "h": "Social media changes how we communicate.",
+   "t": "Television sends information only one way to you. Social media is different because it lets you talk back. You can comment, share, and connect with people all over the world.",
+   "ex": "You can watch a news report on TV, but on Facebook you can write your own opinion about it.",
+   "slip": "Some think social media is only for fun, but it is a powerful tool for professional work.",
+   "key": "Social media turns viewers into active participants.",
+   "show": {
+    "k": "compare",
+    "title": "Television | Social Media",
+    "a": [
+     "Direction",
+     "User role",
+     "Interaction"
+    ],
+    "b": [
+     "One-way only",
+     "Passive viewer",
+     "None"
+    ],
+    "c": [
+     "Two-way",
+     "Active creator",
+     "Live comments"
+    ]
+   },
+   "p": 19,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-23-3b6471ba.jpg",
+    "p": 19,
+    "w": 720,
+    "h": 521,
+    "cap": "Icons of popular social media"
+   }
+  },
+  {
+   "h": "Protect your private data on shared computers",
+   "t": "When you use a computer at school, always click the log out button. This stops the next person from seeing your private emails or files. If you stay logged in, your personal information is not safe. Logging out keeps your digital life private and secure.",
+   "ex": "Imagine using a computer at a library in Dhaka to check your results. If you do not log out, the next student can read your messages.",
+   "slip": "Many think closing the browser tab logs them out. You must click the actual log out button to end your session.",
+   "key": "Always log out to keep your account safe.",
+   "p": 19
+  },
+  {
+   "h": "Mass media shares information with many people",
+   "t": "Television and newspapers share stories with thousands of people at the exact same time. We call this mass media because it reaches a large audience quickly. It helps everyone know what is happening in our country and the world.",
+   "ex": "When the Prime Minister speaks on TV, millions of people hear the message at once through mass media.",
+   "key": "Mass media delivers one message to many people.",
+   "show": {
+    "k": "parts",
+    "title": "Mass Media Channels",
+    "a": [
+     "Television",
+     "Newspapers",
+     "Radio",
+     "Internet News"
+    ],
+    "b": [
+     "Broadcasts events live",
+     "Prints daily reports",
+     "Sends audio updates",
+     "Posts instant news"
+    ]
+   },
+   "p": 20
+  },
+  {
+   "h": "Check if news is neutral or trying to sell something",
+   "t": "Some stories are honest news, but others are ads trying to sell products. Look closely to see if the writer wants to influence your choices. Always read the whole story before you decide to share it online. This helps you avoid spreading false or biased information to others.",
+   "ex": "A post saying a drink makes you smarter is likely an advertisement, not a news report.",
+   "slip": "Many think everything they read online is true news. You must check if the goal is to inform or to sell.",
+   "key": "Read the whole story and check the source.",
+   "p": 20
+  },
+  {
+   "h": "Verify information before you believe it.",
+   "t": "Check the source of the news. Is it a fact or just an opinion? Look for official websites, not just photocards.",
+   "ex": "If a scary news story appears on a random page, check if BBC or BTV is reporting it too.",
+   "slip": "Many believe news just because it has a trusted logo.",
+   "key": "Verify before you share.",
+   "show": {
+    "k": "flow",
+    "title": "Verifying News",
+    "a": [
+     "Check source",
+     "Verify link",
+     "Check other outlets",
+     "Wait for confirmation"
+    ],
+    "b": [
+     "Who sent it?",
+     "Is it a real website?",
+     "Are others reporting it?",
+     "Is it reliable?"
+    ]
+   },
+   "p": 21
+  },
+  {
+   "h": "ICT creates new job opportunities.",
+   "t": "Technology makes work efficient. New roles include software development, graphic design, and video editing. These skills are in high demand.",
+   "ex": "A graphic designer can create a logo for a new local shop.",
+   "slip": "Some think technology destroys all jobs, but it actually creates many new ones.",
+   "key": "Learn digital skills to find new work.",
+   "show": {
+    "k": "tree",
+    "title": "New ICT Careers",
+    "a": [
+     "Software",
+     "Design",
+     "Marketing"
+    ],
+    "b": [
+     "Coding apps",
+     "Creating logos",
+     "Online promotion"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "New careers use computer skills and creativity",
+   "t": "Many modern jobs happen entirely on a computer. Developers write code in languages like Python to build programs or mobile apps. Graphic designers create images, while video editors make animations look smooth. These roles turn your creativity into digital products.",
+   "ex": "A person in Khulna can design a logo for a company in London using these skills.",
+   "key": "Digital jobs combine technical skills with creative talent.",
+   "show": {
+    "k": "tree",
+    "title": "Digital Careers",
+    "a": [
+     "Software Developer",
+     "App Developer",
+     "Graphic Designer",
+     "Video Editor"
+    ],
+    "b": [
+     "Writes Python code",
+     "Builds phone apps",
+     "Draws company logos",
+     "Cuts and animates"
+    ]
+   },
+   "p": 22
+  },
+  {
+   "h": "Specialized roles keep digital businesses running",
+   "t": "Digital marketing uses social media and YouTube to promote brands to customers. Data analysts look at numbers to help companies make smart business decisions. Cyber security experts work to protect this data from hackers who want to steal it.",
+   "ex": "A cyber security expert ensures your bank account details remain hidden from unauthorized people.",
+   "key": "Marketing, analysis, and security are vital digital professions.",
+   "show": {
+    "k": "parts",
+    "title": "Digital Business Roles",
+    "a": [
+     "Digital Marketer",
+     "Data Analyst",
+     "Cyber Security Expert"
+    ],
+    "b": [
+     "Promotes products online",
+     "Interprets business data",
+     "Protects data from hackers"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "The Orange Economy values your creative ideas",
+   "t": "The Orange Economy is a sector based on your own talent and ideas. It includes fields like gaming, animation, and digital design. You own the rights to your creations, which is called intellectual property. This field rewards people who can think of new, original things.",
+   "ex": "If you design a unique character for a video game, that character is your intellectual property.",
+   "key": "The Orange Economy turns creativity into economic value.",
+   "p": 23
+  },
+  {
+   "h": "Digital marketing promotes products online using social media and search engines.",
+   "t": "Open your phone and you see ads for clothes and food on your screen. Sellers use popular platforms so more buyers can find their shops easily. When businesses use the internet to sell goods, we call it digital marketing.",
+   "ex": "A small shop in Dhaka posts pictures of new dresses on Facebook to reach buyers across Bangladesh.",
+   "slip": "Some think marketing is only putting up paper posters. Digital marketing reaches buyers through mobile screens.",
+   "key": "Digital marketing uses the internet to sell products.",
+   "show": {
+    "k": "tree",
+    "title": "Ways of digital marketing",
+    "a": [
+     "Social media",
+     "SEO",
+     "Email marketing",
+     "YouTube promotions"
+    ],
+    "b": [
+     "Facebook ads",
+     "Google search",
+     "Sending messages",
+     "Video ads"
+    ]
+   },
+   "p": 23
+  },
+  {
+   "h": "Freelancing allows working from home for global clients.",
+   "t": "You can provide services like web design or content writing. Use platforms like Upwork or Fiverr. You need English and computer skills.",
+   "ex": "A student in a village can write content for a company in another country.",
+   "slip": "Some think freelancing is easy money, but it requires discipline and quality work.",
+   "key": "Freelancing offers freedom of time and place.",
+   "show": {
+    "k": "flow",
+    "title": "Freelancing Steps",
+    "a": [
+     "Learn skill",
+     "Create profile",
+     "Apply for work",
+     "Complete task"
+    ],
+    "b": [
+     "Graphic design",
+     "On platform",
+     "To clients",
+     "On time"
+    ]
+   },
+   "p": 24
+  },
+  {
+   "h": "Success in freelancing requires specific habits",
+   "t": "Freelancing lets you work from home for clients all over the world. To succeed, you need creativity, computer skills, and good English communication. You must also be punctual, which means finishing your work on time. This modern profession helps you earn money for yourself and our country.",
+   "ex": "Being punctual means sending your project to your client by the deadline you promised.",
+   "slip": "Some think freelancing is easy money. It requires hard work and professional habits to succeed.",
+   "key": "Freelancing offers freedom through skill and discipline.",
+   "show": {
+    "k": "parts",
+    "title": "Freelancing Success",
+    "a": [
+     "Creativity",
+     "Computer Skills",
+     "English",
+     "Punctuality"
+    ],
+    "b": [
+     "New ideas",
+     "Using software",
+     "Global talking",
+     "On time work"
+    ]
+   },
+   "p": 24,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-34-030aba8b.jpg",
+    "p": 24,
+    "w": 720,
+    "h": 461,
+    "cap": "Freelancing from home"
+   }
+  },
+  {
+   "h": "Government services are now available online",
+   "t": "You can find government information easily at the national portal www.bangladesh.gov.bd. Online platforms also let you share your opinions on new laws. This helps the public participate in policy-making for our country. Using these tools makes government work faster and more open.",
+   "ex": "You can check official government notices on the website instead of visiting an office.",
+   "key": "Digital portals connect citizens to their government.",
+   "show": {
+    "k": "flow",
+    "title": "Digital Government",
+    "a": [
+     "Visit Portal",
+     "Find Info",
+     "Give Feedback"
+    ],
+    "b": [
+     "Go to gov.bd",
+     "Read official news",
+     "Comment on policy"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "The government sends fast text warnings about disasters and health alerts.",
+   "t": "When a big storm comes, your phone beeps with an important government message. Officials use mobile networks to reach millions of people instantly with warnings and health tips. This quick way of sending urgent news is called mobile alert messaging.",
+   "ex": "People living near the coast in Barisal receive cyclone warnings on their mobile phones hours before the storm hits.",
+   "slip": "People sometimes ignore warning texts. Every mobile alert from the government helps keep your family safe.",
+   "key": "Government text messages warn citizens about danger fast.",
+   "show": {
+    "k": "compare",
+    "title": "Emergency message types | How they help",
+    "a": [
+     "Disaster warnings",
+     "Health messages"
+    ],
+    "b": [
+     "Cyclone or flood alerts",
+     "Vaccination and disease tips"
+    ],
+    "c": [
+     "Move to safety quickly",
+     "Keep your family healthy"
+    ]
+   },
+   "p": 25
+  },
+  {
+   "h": "Government services are now digital.",
+   "t": "In the past, you had to visit many offices to get official papers. Now, the government puts these services on websites and mobile apps. This makes getting information faster and more honest for everyone.",
+   "ex": "Instead of traveling to a government office, you can download your school textbook directly from the NCTB website.",
+   "slip": "Some think you must visit offices for everything, but many services are online now.",
+   "key": "Digital services save time and increase transparency.",
+   "show": {
+    "k": "tree",
+    "title": "Digital Government Services",
+    "a": [
+     "Land Records",
+     "Education",
+     "Health"
+    ],
+    "b": [
+     "e-Porcha website",
+     "NCTB textbooks",
+     "Telemedicine apps"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Online portals let citizens check land records and download school books.",
+   "t": "Visiting government offices used to mean waiting in long lines for papers. Now you can type a web address into your phone and find official documents at home. Using government websites to get papers easily is called digital public service.",
+   "ex": "A student in a village downloads the new class textbook from www.nctb.gov.bd without buying a printed copy.",
+   "slip": "Some think official papers need a physical office visit. Many documents are ready online anytime.",
+   "key": "Government websites bring land records and books to your screen.",
+   "show": {
+    "k": "flow",
+    "title": "Getting services online",
+    "a": [
+     "Open website",
+     "Search record",
+     "Download file"
+    ],
+    "b": [
+     "Type www.land.gov.bd",
+     "Find your land porcha",
+     "Save document on phone"
+    ]
+   },
+   "p": 26,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-38-70781b16.jpg",
+    "p": 26,
+    "w": 720,
+    "h": 382,
+    "cap": "Paying Tax Online"
+   }
+  },
+  {
+   "h": "Farmers check weather and market prices on their mobile phones.",
+   "t": "Stand in a green field and look at a farmer holding a simple mobile phone. He needs to know when rain will fall and how much his crops can sell for today. By using apps and text messages, we call this digital farming support.",
+   "ex": "A farmer in Bogra checks potato prices via mobile before taking his crop to the local market.",
+   "slip": "Many think farmers only use traditional tools. Mobile phones are now vital farming tools in Bangladesh.",
+   "key": "Mobile messages help farmers know weather and market prices.",
+   "show": {
+    "k": "parts",
+    "title": "What farmers need on their phone",
+    "a": [
+     "Weather updates",
+     "Market prices",
+     "Agricultural advice"
+    ],
+    "b": [
+     "Rain and storm news",
+     "Cost of rice and vegetables",
+     "Tips for better crops"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "Citizens pay taxes online and file returns through mobile financial services.",
+   "t": "At the end of the year, adults must pay money to support the country's roads and schools. Instead of carrying cash to a busy bank, you can send money securely through your phone. Filing tax forms online and paying via mobile wallets is called digital taxation.",
+   "ex": "A businessman in Sylhet pays his yearly income tax using bKash on his smartphone.",
+   "slip": "Some believe tax payment requires standing in long bank queues. Mobile financial services make it instant.",
+   "key": "File taxes online and pay using mobile wallets.",
+   "show": {
+    "k": "sum",
+    "title": "Paying tax from home",
+    "a": [
+     "www.etaxnbr.gov.bd",
+     "Fill tax form online",
+     "Choose bKash, Nagad or Rocket",
+     "Payment complete"
+    ],
+    "b": [
+     "Open government tax portal",
+     "Enter your income details",
+     "Send money securely",
+     "Get digital receipt"
+    ]
+   },
+   "p": 26
+  },
+  {
+   "h": "ICT makes daily payments simple and fast.",
+   "t": "Paying bills for electricity or water used to mean waiting in long queues. Now, you can use mobile apps to pay these bills instantly from your home. This technology saves you time and keeps your money safe.",
+   "ex": "You can use bKash or Nagad on your phone to pay your monthly electricity bill in seconds.",
+   "slip": "Some fear online payments are unsafe, but they are secure if you keep your PIN private.",
+   "key": "Technology makes daily life comfortable.",
+   "show": {
+    "k": "flow",
+    "title": "Paying a Bill",
+    "a": [
+     "Open app",
+     "Enter details",
+     "Confirm payment",
+     "Receive receipt"
+    ],
+    "b": [
+     "Log in to account",
+     "Type bill number",
+     "Enter your secret pin",
+     "Get digital proof"
+    ]
+   },
+   "p": 27
+  },
+  {
+   "h": "Digital transport tickets and smart passes make travel smooth in Dhaka.",
+   "t": "Think of the long lines at railway stations when everyone wants to go home for Eid. Now you can tap a screen, book your seat, and walk past the crowd. Using online booking and smart cards for travel is called digital transit.",
+   "ex": "A commuter in Dhaka taps their Rapid Pass card at the station gate to board the Metrorail quickly.",
+   "slip": "Some think you always need paper tickets. Digital passes save time at every station gate.",
+   "key": "Online booking and smart cards make travel fast and easy.",
+   "show": {
+    "k": "compare",
+    "title": "Old travel | Digital travel",
+    "a": [
+     "Booking a seat",
+     "Metrorail entry"
+    ],
+    "b": [
+     "Standing in station lines",
+     "Buying paper tokens"
+    ],
+    "c": [
+     "Booking online via phone",
+     "Tapping a Rapid Pass card"
+    ]
+   },
+   "p": 27,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-42-69942f90.jpg",
+    "p": 27,
+    "w": 720,
+    "h": 561,
+    "cap": "Use of Metro Card for Transport Service"
+   }
+  },
+  {
+   "h": "Roni uses online platforms to grow his clothing business",
+   "t": "Think about how people sell clothes in crowded markets like New Market in Dhaka. Roni stays at home and shows his dresses on Facebook and YouTube to reach buyers everywhere. When buyers message him, he uses WhatsApp to take orders and discuss delivery. Using these digital tools to promote products is called online marketing. Businesses grow fast when owners use the internet.",
+   "ex": "A weaver in Tangail can now sell sarees directly to a customer in Sylhet without opening a physical shop.",
+   "slip": "Some think Facebook is only for chatting with friends. In truth, it is a powerful tool to sell products.",
+   "key": "Online marketing brings buyers and sellers together instantly.",
+   "show": {
+    "k": "flow",
+    "title": "Roni's business steps",
+    "a": [
+     "Facebook and YouTube",
+     "WhatsApp",
+     "Home delivery"
+    ],
+    "b": [
+     "Show clothes to customers",
+     "Take orders from buyers",
+     "Send parcels across Bangladesh"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Government portals help citizens access important official services",
+   "t": "Imagine standing in a long line at a government office under the hot sun to collect land papers. Now you can visit government websites from your phone or a computer to find those land documents easily. You can also get expert agricultural advice for your paddy fields and file your yearly income tax. Using digital networks for public services is called e-governance.",
+   "ex": "A farmer in Rajshahi can check crop disease solutions on a government portal using a mobile phone.",
+   "slip": "Many believe official papers can only be collected in person. In fact, digital copies save time and travel.",
+   "key": "Government online services save time and reduce hassle.",
+   "show": {
+    "k": "tree",
+    "title": "Government digital services",
+    "a": [
+     "Land documents",
+     "Agricultural advice",
+     "Income tax"
+    ],
+    "b": [
+     "Check ownership records online",
+     "Learn better farming methods",
+     "Pay taxes without visiting offices"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Freelancing lets you earn money by working from home",
+   "t": "Think about traveling through heavy traffic every morning to reach an office job in Motijheel. Freelancing means you use your computer skills to do tasks for clients all over the world right from your bedroom. You do not need a fixed office or a daily commute to earn a good income. Working independently like this is called freelancing.",
+   "ex": "A youth in Khulna designs website banners for a company in America while sitting at home.",
+   "slip": "Some think a job requires a traditional office building. In reality, internet skills let you work from anywhere.",
+   "key": "Freelancing offers global work opportunities from home.",
+   "p": 28
+  },
+  {
+   "h": "Roni uses digital tools for marketing, government services, and taxes.",
+   "t": "Picture Roni sitting at his desk managing his growing clothing business with a smartphone. He chats with buyers on WhatsApp, checks land papers on government sites, and pays his taxes online. Using digital tools for every part of work is called running a connected enterprise.",
+   "ex": "Roni receives a clothing order on WhatsApp, confirms it, and later files his business tax using his mobile phone.",
+   "slip": "Some think online tools are only for fun. Business owners use them to manage every daily task.",
+   "key": "Connect all business and personal tasks using digital tools.",
+   "show": {
+    "k": "flow",
+    "title": "Roni's daily digital work",
+    "a": [
+     "Marketing",
+     "Government services",
+     "Tax payment"
+    ],
+    "b": [
+     "Facebook and WhatsApp orders",
+     "Checking land documents online",
+     "Filing tax at www.etaxnbr.gov.bd"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Roni uses digital tools to grow his clothing business",
+   "t": "Think about how a shopkeeper reaches many customers without leaving their home. Roni uses Facebook to show his clothes and YouTube to share videos of them. He uses WhatsApp to talk to buyers and take their orders quickly. This digital connection helps his small business reach people far away.",
+   "ex": "A weaver in Tangail can now sell sarees directly to a buyer in Dhaka using these same apps.",
+   "slip": "Some think you need a big office to sell goods. You only need a phone and internet access.",
+   "key": "Digital tools turn your phone into a global storefront.",
+   "show": {
+    "k": "tree",
+    "title": "Roni's Digital Business Tools",
+    "a": [
+     "Marketing",
+     "Visual Showcase",
+     "Direct Communication"
+    ],
+    "b": [
+     "Facebook posts",
+     "YouTube videos",
+     "WhatsApp messages"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Government portals simplify official tasks for citizens",
+   "t": "Sometimes getting official papers feels slow and difficult for many people. Roni uses government websites to get land documents and advice for farming. He also files his income tax online instead of visiting an office. These online portals save him time and make government services easy to access.",
+   "ex": "You can check your exam results or apply for a birth certificate online through these portals.",
+   "slip": "People often think official work requires long lines and paper forms. Online portals make it paperless.",
+   "key": "Government portals bring official services to your fingertips.",
+   "show": {
+    "k": "parts",
+    "title": "Benefits of Government Portals",
+    "a": [
+     "Land records",
+     "Agricultural advice",
+     "Tax filing"
+    ],
+    "b": [
+     "Accessing property papers",
+     "Getting farming tips",
+     "Paying taxes digitally"
+    ]
+   },
+   "p": 28
+  },
+  {
+   "h": "Computer networks connect devices to share information",
+   "t": "Look at how mobile phones send pictures to another phone using wireless signals. When two or more computers connect with cables or radio waves, they can share files and messages easily. This linked system of computers and devices is called a computer network. Networks make sharing data fast and reliable.",
+   "ex": "The computers in a school computer lab in Chattogram are linked together so all of them share one printer.",
+   "slip": "Many think a single computer can do everything alone. In truth, connecting them unlocks much more power.",
+   "key": "A computer network links devices to share data.",
+   "show": {
+    "k": "flow",
+    "title": "How a network works",
+    "a": [
+     "Sender device",
+     "Communication path",
+     "Receiver device"
+    ],
+    "b": [
+     "Creates data like a message",
+     "Carries signals through cables or air",
+     "Gets the data successfully"
+    ]
+   },
+   "p": 29
+  },
+  {
+   "h": "Networks use specific types, layouts, and equipment",
+   "t": "Think of how roads connect small villages to big cities in Bangladesh. Computer networks also have different types based on size, and specific layouts called topologies that show how devices are arranged. They need special network equipment like routers and cables to function properly in daily life. Understanding these components helps us build strong digital systems.",
+   "ex": "A bank connects its branches across Dhaka using a wide area network with secure routers.",
+   "slip": "Some believe computers connect magically without rules. In reality, specific layouts and equipment are essential.",
+   "key": "Types, topologies, and equipment make networks work.",
+   "show": {
+    "k": "parts",
+    "title": "Parts of a computer network system",
+    "a": [
+     "Network types",
+     "Topologies",
+     "Equipment"
+    ],
+    "b": [
+     "Sizes like LAN and WAN",
+     "Layouts like star or bus",
+     "Devices like routers and switches"
+    ]
+   },
+   "p": 29,
+   "pic": {
+    "f": "13BRSBCQjvRiYqkNmYy_jD_GnSbtFK8i_/p/1-50-88261263.jpg",
+    "p": 29,
+    "w": 720,
+    "h": 503,
+    "cap": "Computer Network and Communication Technology"
+   }
+  }
+ ],
+ "words": [
+  {
+   "w": "Artificial Intelligence",
+   "m": "Systems that make machines intelligent to think and learn like humans."
+  },
+  {
+   "w": "Automation",
+   "m": "Operating tasks using robots and software without human labour."
+  },
+  {
+   "w": "Robotics",
+   "m": "Science and engineering dealing with the design and use of robots."
+  },
+  {
+   "w": "Internet of Things",
+   "m": "System connecting ordinary objects to the internet to exchange data."
+  },
+  {
+   "w": "Communication",
+   "m": "The process of conveying thoughts, feelings, or information to others."
+  },
+  {
+   "w": "Email",
+   "m": "An electronic medium for fast, secure, and formal communication."
+  },
+  {
+   "w": "Inbox",
+   "m": "The folder where incoming emails are collected."
+  },
+  {
+   "w": "Freelancing",
+   "m": "Working from home for clients around the world."
+  },
+  {
+   "w": "Mass media",
+   "m": "Reaching many people with the same information at once."
+  },
+  {
+   "w": "Cyber security",
+   "m": "Protecting computers and data from hacking."
+  },
+  {
+   "w": "e-Governance",
+   "m": "Providing government services through digital technology."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What does AI stand for?",
+   "a": "Artificial Intelligence."
+  },
+  {
+   "q": "What are the three main parts of a robot?",
+   "a": "Sensor, control system, and actuator."
+  },
+  {
+   "q": "What does IoT stand for?",
+   "a": "Internet of Things."
+  },
+  {
+   "q": "What type of communication is a radio broadcast?",
+   "a": "One-way communication."
+  },
+  {
+   "q": "Which button opens a new message window in Gmail?",
+   "a": "Compose."
+  },
+  {
+   "q": "What is the purpose of the Draft folder?",
+   "a": "To save emails you write but want to send later."
+  },
+  {
+   "q": "Why should you verify news before sharing?",
+   "a": "To avoid spreading false or misleading information."
+  },
+  {
+   "q": "What is the Orange Economy?",
+   "a": "An economic sector based on creative work and intellectual property."
+  },
+  {
+   "q": "Name two platforms for freelancing.",
+   "a": "Upwork and Fiverr."
+  },
+  {
+   "q": "How can farmers use ICT?",
+   "a": "To get weather updates and crop disease information via apps."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did Ratul solve his difficult maths problem when his teacher was not available?",
+   "o": [
+    "He asked his elder sister to solve it completely",
+    "He opened ChatGPT in his sister's browser to get step-by-step help",
+    "He guessed the answer using a mobile calculator app",
+    "He waited until the next morning at school"
+   ],
+   "a": 1,
+   "why": "Ratul used ChatGPT on his sister's browser to understand the steps. Option 3 is wrong because he did not wait.",
+   "p": 7,
+   "lv": 2,
+   "s": 0
+  },
+  {
+   "q": "What is the learning process called when AI collects data and learns to make decisions by analysing it?",
+   "o": [
+    "Cloud Kitchen",
+    "Machine Learning",
+    "Data Encryption",
+    "Braille System"
+   ],
+   "a": 1,
+   "why": "Machine Learning is the process where AI analyses data to make decisions. Cloud Kitchen is a food business.",
+   "p": 8,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "What is one major limitation of Artificial Intelligence mentioned in the textbook?",
+   "o": [
+    "It runs too slowly on modern computers",
+    "It cannot understand emotions or ethics the way humans can",
+    "It requires physical cash to operate",
+    "It cannot connect to the internet"
+   ],
+   "a": 1,
+   "why": "AI lacks human emotional and ethical understanding. Option 1 is wrong because AI processes data quickly.",
+   "p": 10,
+   "lv": 1,
+   "s": 2
+  },
+  {
+   "q": "Which part of a robot collects information from the environment such as light and temperature?",
+   "o": [
+    "Control system",
+    "Actuator",
+    "Sensor",
+    "Screen"
+   ],
+   "a": 2,
+   "why": "Sensors collect environmental data. Actuators help the robot move.",
+   "p": 11,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "What technology turns ordinary everyday objects into smart objects connected to the internet?",
+   "o": [
+    "Enterprise Resource Planning",
+    "Internet of Things (IoT)",
+    "Braille System",
+    "Cloud Kitchen"
+   ],
+   "a": 1,
+   "why": "IoT connects everyday items to the internet to exchange information.",
+   "p": 11,
+   "lv": 1,
+   "s": 10
+  },
+  {
+   "q": "How does ICT help in inventory and supply management for modern businesses?",
+   "o": [
+    "By eliminating the need for any factory workers",
+    "By using modern software and AI to predict future demand and track stock",
+    "By printing paper cash for international transactions",
+    "By stopping all digital communication"
+   ],
+   "a": 1,
+   "why": "Inventory management uses software and AI to track stock and predict demand. Option 0 is wrong because workers are still needed.",
+   "p": 12,
+   "lv": 2,
+   "s": 12
+  },
+  {
+   "q": "Which communication method is used by people who have vision problems to read and write?",
+   "o": [
+    "Sign language",
+    "Braille system",
+    "Radio broadcast",
+    "QR code"
+   ],
+   "a": 1,
+   "why": "The Braille system is used by those with vision problems. Sign language is for speech or hearing difficulties.",
+   "p": 13,
+   "lv": 1,
+   "s": 15
+  },
+  {
+   "q": "Why is a television news broadcast classified as one-way communication?",
+   "o": [
+    "Because only one person can watch it at a time",
+    "Because information is sent from a source but the receiver cannot give an immediate response",
+    "Because it requires an email account to operate",
+    "Because it is only used during wartime"
+   ],
+   "a": 1,
+   "why": "One-way communication means the receiver cannot immediately respond to the broadcast.",
+   "p": 14,
+   "lv": 2,
+   "s": 16
+  },
+  {
+   "q": "During the 1971 Liberation War, how did Akashbani Radio communicate the signal to naval commandos?",
+   "o": [
+    "By sending a secret email message",
+    "By playing the song 'Ami Tomay Jato Shunieychilam Gaan'",
+    "By launching a chatbot service",
+    "By using an automated ERP system"
+   ],
+   "a": 1,
+   "why": "The song played on August 13 served as a secret signal for the commandos.",
+   "p": 14,
+   "lv": 1,
+   "s": 16
+  },
+  {
+   "q": "What is the main purpose of the 'Subject' field when writing an email?",
+   "o": [
+    "To type the recipient's personal email address",
+    "To write the short topic or heading of the email, such as Assignment Submission",
+    "To attach pictures and documents",
+    "To create a secure password"
+   ],
+   "a": 1,
+   "why": "The Subject field states the email's topic. The 'To' field holds the recipient's address.",
+   "p": 17,
+   "lv": 1,
+   "s": 20
+  },
+  {
+   "q": "Where should you save an email you are not ready to send?",
+   "o": [
+    "Inbox",
+    "Sent",
+    "Draft",
+    "Spam"
+   ],
+   "a": 2,
+   "why": "The Draft folder is specifically for saving unfinished emails.",
+   "p": 18,
+   "lv": 1,
+   "s": 22
+  },
+  {
+   "q": "What is the best way to handle a suspicious email?",
+   "o": [
+    "Reply to it",
+    "Click the link",
+    "Delete it",
+    "Forward it"
+   ],
+   "a": 2,
+   "why": "Deleting it prevents you from accidentally clicking harmful links.",
+   "p": 18,
+   "lv": 2,
+   "s": 22
+  },
+  {
+   "q": "Why is social media considered an interactive platform?",
+   "o": [
+    "It is free",
+    "Viewers can comment",
+    "It is on TV",
+    "It has logos"
+   ],
+   "a": 1,
+   "why": "Interactive means users can give feedback or comments.",
+   "p": 19,
+   "lv": 2,
+   "s": 23
+  },
+  {
+   "q": "What should you do before sharing a piece of news?",
+   "o": [
+    "Read the headline",
+    "Check the logo",
+    "Verify with reliable sources",
+    "Share it immediately"
+   ],
+   "a": 2,
+   "why": "Verification ensures you do not spread false information.",
+   "p": 21,
+   "lv": 2,
+   "s": 27
+  },
+  {
+   "q": "Which profession involves creating computer programs?",
+   "o": [
+    "Data analyst",
+    "Software developer",
+    "Graphic designer",
+    "Video editor"
+   ],
+   "a": 1,
+   "why": "Software developers write code to build programs.",
+   "p": 22,
+   "lv": 1,
+   "s": 28
+  },
+  {
+   "q": "What is a requirement for successful freelancing?",
+   "o": [
+    "Going to an office",
+    "English communication skills",
+    "No computer skills",
+    "Fixed working hours"
+   ],
+   "a": 1,
+   "why": "Freelancers often work with international clients, so English is essential.",
+   "p": 24,
+   "lv": 2,
+   "s": 33
+  },
+  {
+   "q": "Which website provides access to government information?",
+   "o": [
+    "www.nctb.gov.bd",
+    "www.bangladesh.gov.bd",
+    "www.etaxnbr.gov.bd",
+    "www.land.gov.bd"
+   ],
+   "a": 1,
+   "why": "The national web portal is www.bangladesh.gov.bd.",
+   "p": 25,
+   "lv": 1,
+   "s": 37
+  },
+  {
+   "q": "How can farmers benefit from ICT?",
+   "o": [
+    "By using social media",
+    "By getting weather updates via SMS",
+    "By filing taxes",
+    "By watching TV"
+   ],
+   "a": 1,
+   "why": "SMS and apps provide timely agricultural information.",
+   "p": 26,
+   "lv": 2,
+   "s": 37
+  },
+  {
+   "q": "What is the benefit of the Rapid Pass?",
+   "o": [
+    "It is a phone app",
+    "It is for Metrorail travel",
+    "It is for paying taxes",
+    "It is for land records"
+   ],
+   "a": 1,
+   "why": "The Rapid Pass is specifically for comfortable Metrorail service.",
+   "p": 27,
+   "lv": 1,
+   "s": 41
+  },
+  {
+   "q": "What is an advantage of freelancing?",
+   "o": [
+    "Fixed office hours",
+    "Freedom of time and place",
+    "No need to work",
+    "Working in a team"
+   ],
+   "a": 1,
+   "why": "Freelancers can choose when and where they work.",
+   "p": 24,
+   "lv": 2,
+   "s": 33
+  }
+ ],
+ "fill": [
+  {
+   "t": "Ratul used the AI assistant ___ in his sister's browser to solve a maths problem.",
+   "o": [
+    "ChatGPT",
+    "Siri",
+    "Google Maps"
+   ],
+   "a": 0,
+   "s": 0
+  },
+  {
+   "t": "Artificial intelligence gives computers the ability to think and ___ like humans.",
+   "o": [
+    "learn",
+    "sleep",
+    "cry"
+   ],
+   "a": 0,
+   "s": 2
+  },
+  {
+   "t": "Automation changes the nature of work from being labour-based to skill-___.",
+   "o": [
+    "based",
+    "heavy",
+    "driven"
+   ],
+   "a": 0,
+   "s": 8
+  },
+  {
+   "t": "A robot's ___ helps it move or carry out specific tasks.",
+   "o": [
+    "actuator",
+    "sensor",
+    "screen"
+   ],
+   "a": 0,
+   "s": 10
+  },
+  {
+   "t": "In modern factories, automated machines and ___ enable greater output in less time.",
+   "o": [
+    "robots",
+    "manual tools",
+    "textbooks"
+   ],
+   "a": 0,
+   "s": 12
+  },
+  {
+   "t": "People with vision problems communicate in writing through the ___ system.",
+   "o": [
+    "Braille",
+    "Morse",
+    "sign language"
+   ],
+   "a": 0,
+   "s": 15
+  },
+  {
+   "t": "One-way communication in English is also called ___.",
+   "o": [
+    "Broadcast",
+    "Chat",
+    "Exchange"
+   ],
+   "a": 0,
+   "s": 16
+  },
+  {
+   "t": "Among web-based email services, Gmail, Outlook, and ___ are the most popular.",
+   "o": [
+    "Yahoo",
+    "Facebook",
+    "Instagram"
+   ],
+   "a": 0,
+   "s": 18
+  },
+  {
+   "t": "When writing an email, you put the recipient's email address in the ___ field.",
+   "o": [
+    "To",
+    "Subject",
+    "Compose"
+   ],
+   "a": 0,
+   "s": 20
+  },
+  {
+   "t": "The ___ folder stores emails you have sent.",
+   "o": [
+    "Sent",
+    "Inbox",
+    "Draft"
+   ],
+   "a": 0,
+   "s": 22
+  },
+  {
+   "t": "___ is a digital platform for communication and sharing opinions.",
+   "o": [
+    "Social media",
+    "Television",
+    "Newspaper"
+   ],
+   "a": 0,
+   "s": 23
+  },
+  {
+   "t": "Always verify news by checking if ___ sources are reporting it.",
+   "o": [
+    "reliable",
+    "unknown",
+    "random"
+   ],
+   "a": 0,
+   "s": 27
+  },
+  {
+   "t": "___ developers create programs using languages like Python.",
+   "o": [
+    "Software",
+    "Graphic",
+    "Data"
+   ],
+   "a": 0,
+   "s": 28
+  },
+  {
+   "t": "Freelancers use ___ to find work from clients.",
+   "o": [
+    "online platforms",
+    "notice boards",
+    "newspapers"
+   ],
+   "a": 0,
+   "s": 33
+  },
+  {
+   "t": "The government portal ___ provides access to information.",
+   "o": [
+    "www.bangladesh.gov.bd",
+    "www.google.com",
+    "www.facebook.com"
+   ],
+   "a": 0,
+   "s": 37
+  },
+  {
+   "t": "You can pay bills using ___ apps.",
+   "o": [
+    "mobile",
+    "paper",
+    "radio"
+   ],
+   "a": 0,
+   "s": 41
+  }
+ ],
+ "match": [
+  [
+   "Sensor",
+   "Collects information from the environment"
+  ],
+  [
+   "Actuator",
+   "Helps the robot move or carry out tasks"
+  ],
+  [
+   "IoT",
+   "Turns ordinary objects into smart objects"
+  ],
+  [
+   "ERP system",
+   "Maintains accounts and business information accurately"
+  ],
+  [
+   "Braille system",
+   "Written communication for people with vision problems"
+  ]
+ ],
+ "sort": {
+  "bins": [
+   "AI and Robotics Tools",
+   "Communication Methods"
+  ],
+  "items": [
+   [
+    "ChatGPT",
+    0
+   ],
+   [
+    "Factory Robot",
+    0
+   ],
+   [
+    "Smart Watch",
+    0
+   ],
+   [
+    "Siri Voice Assistant",
+    0
+   ],
+   [
+    "Verbal Speech",
+    1
+   ],
+   [
+    "Braille Writing",
+    1
+   ],
+   [
+    "Radio Broadcast",
+    1
+   ],
+   [
+    "Email Message",
+    1
+   ]
+  ]
+ },
+ "order": {
+  "title": "Steps to Send a New Email",
+  "items": [
+   "Open browser and log into email account",
+   "Click the Compose button to open a new message window",
+   "Type the recipient's address in the To field",
+   "Write the topic in the Subject field and message in the Body",
+   "Click Send to deliver the email"
+  ]
+ },
+ "written": [
+  {
+   "stem": "Rufaida wants to submit her school assignment to her teacher online using an email account and also check the weather using artificial intelligence.",
+   "parts": [
+    {
+     "q": "What tool does Rufaida need to open to start writing a new email message?",
+     "m": 1,
+     "a": "The Compose button."
+    },
+    {
+     "q": "Name two popular web-based email services mentioned in the textbook.",
+     "m": 2,
+     "a": "Gmail and Outlook (or Yahoo)."
+    },
+    {
+     "q": "Explain why a voice assistant like Siri does not require buttons when checking the weather.",
+     "m": 3,
+     "a": "Because it uses artificial intelligence to understand spoken human language directly."
+    },
+    {
+     "q": "Describe the four key fields to fill out when sending an institutional email.",
+     "m": 4,
+     "a": "The 'To' field for the recipient address, the 'Subject' field for the email topic, the 'Body' for the main message, and the 'Attachment' option for files or pictures."
+    }
+   ]
+  },
+  {
+   "stem": "An industrial factory in Bangladesh uses modern automation, IoT sensors, and robots to increase production quality and reduce costs.",
+   "parts": [
+    {
+     "q": "What is the main goal of any business according to the text?",
+     "m": 1,
+     "a": "To produce goods or services quickly at the lowest cost and deliver them quickly."
+    },
+    {
+     "q": "State two benefits of using Internet of Things (IoT) technology in agriculture.",
+     "m": 2,
+     "a": "Monitoring soil moisture and weather so farmers apply water and fertiliser at the right time to increase production and reduce waste."
+    },
+    {
+     "q": "Explain how automation changes the nature of human employment.",
+     "m": 3,
+     "a": "Automation changes the nature of work from labour-based to knowledge and skill-based, increasing demand for technical skills like programming and robotics."
+    },
+    {
+     "q": "List the three main parts of a robot and describe what each part does.",
+     "m": 4,
+     "a": "A sensor collects environmental information, a control system makes decisions according to a program, and an actuator helps the robot move or carry out tasks."
+    }
+   ]
+  },
+  {
+   "stem": "Roni wants to start a new business from his village. He has a computer and internet access.",
+   "parts": [
+    {
+     "q": "Name two digital skills Roni could learn to help his business.",
+     "m": 1,
+     "a": "Digital marketing and graphic design."
+    },
+    {
+     "q": "How can Roni use social media for his business?",
+     "m": 2,
+     "a": "He can share pictures of his products and collect orders from customers."
+    },
+    {
+     "q": "Why should Roni use government online services?",
+     "m": 3,
+     "a": "To save time and get agricultural advice or land documents easily."
+    },
+    {
+     "q": "Explain how Roni can become self-reliant through ICT.",
+     "m": 4,
+     "a": "By acquiring skills like web development or digital marketing, he can work for international clients as a freelancer and earn money."
+    }
+   ]
+  },
+  {
+   "stem": "You see a message on Facebook claiming a new medicine cures all diseases, but it has no link to a reliable source.",
+   "parts": [
+    {
+     "q": "Should you share this message?",
+     "m": 1,
+     "a": "No, you should not."
+    },
+    {
+     "q": "Why is it dangerous to share such messages?",
+     "m": 2,
+     "a": "It could be false information that misleads people and causes harm."
+    },
+    {
+     "q": "What steps should you take to check if it is true?",
+     "m": 3,
+     "a": "Check if reliable news outlets or health organizations are reporting it."
+    },
+    {
+     "q": "What does the logo of a trusted media outlet mean in this context?",
+     "m": 4,
+     "a": "It does not guarantee the news is reliable, as opportunists often use fake logos to make false news look real."
+    }
+   ]
+  }
+ ],
+ "think": [
+  "How can you use AI tools responsibly to help with your school homework without copying answers directly?",
+  "In what ways does Internet of Things (IoT) technology save electricity and time in your home or school?",
+  "How can you use the internet to help your family with their work or daily tasks?",
+  "What are some ways you can check if a message you received on your phone is true?"
+ ],
+ "scenes": [
+  {
+   "m": "network",
+   "at": 12,
+   "say": "Observe how computers and routers connect to manage business data and communications."
+  }
+ ],
+ "acts": [
+  {
+   "k": "story",
+   "at": 0,
+   "title": "What do you do?",
+   "text": "You have a difficult homework question in science and no one at home knows the answer.",
+   "options": [
+    {
+     "t": "Use ICT on a phone to search and learn the answer",
+     "ok": true,
+     "say": "You find the correct explanation instantly using digital tools."
+    },
+    {
+     "t": "Close the book and wait for next week",
+     "ok": false,
+     "say": "You miss the chance to learn using technology."
+    }
+   ]
+  },
+  {
+   "k": "pickall",
+   "at": 20,
+   "title": "tap everything that belongs to sending an email",
+   "text": "Choose the correct parts used when sending a message.",
+   "options": [
+    {
+     "t": "Compose button",
+     "ok": true,
+     "say": "Opens a new message window."
+    },
+    {
+     "t": "To field",
+     "ok": true,
+     "say": "Holds the recipient address."
+    },
+    {
+     "t": "Subject line",
+     "ok": true,
+     "say": "Describes the topic of the message."
+    },
+    {
+     "t": "Physical coin",
+     "ok": false,
+     "say": "Coins are used for cash payments, not emails."
+    }
+   ]
+  },
+  {
+   "k": "story",
+   "at": 27,
+   "title": "What do you do?",
+   "text": "You see a scary message on Facebook saying a big storm is coming tonight. What is the best thing to do?",
+   "options": [
+    {
+     "t": "Share it with everyone immediately",
+     "ok": false,
+     "say": "Sharing without checking can spread false panic."
+    },
+    {
+     "t": "Check BTV or a trusted news site first",
+     "ok": true,
+     "say": "Great! Always verify news with reliable sources before acting."
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "p": 7,
+   "x": 0.5,
+   "y": 0.52,
+   "k": "q",
+   "i": 0
+  },
+  {
+   "p": 11,
+   "x": 0.7,
+   "y": 0.18,
+   "k": "q",
+   "i": 3
+  },
+  {
+   "p": 17,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 9
+  },
+  {
+   "p": 18,
+   "x": 0.5,
+   "y": 0.6,
+   "k": "q",
+   "i": 10
+  },
+  {
+   "p": 19,
+   "x": 0.5,
+   "y": 0.55,
+   "k": "q",
+   "i": 12
+  },
+  {
+   "p": 24,
+   "x": 0.5,
+   "y": 0.45,
+   "k": "q",
+   "i": 15
+  },
+  {
+   "p": 26,
+   "x": 0.5,
+   "y": 0.2,
+   "k": "q",
+   "i": 17
+  },
+  {
+   "p": 27,
+   "x": 0.7,
+   "y": 0.15,
+   "k": "q",
+   "i": 18
+  }
+ ],
+ "parts": [
+  {
+   "at": 0,
+   "h": "Information and communication technology transforms daily life",
+   "pages": [
+    7,
+    17
+   ]
+  },
+  {
+   "at": 22,
+   "h": "Email folders keep your messages organized.",
+   "pages": [
+    18,
+    29
+   ]
+  }
+ ]
+}
